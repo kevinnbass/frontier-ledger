@@ -1,0 +1,184 @@
+{
+  "bioguide": "J000294",
+  "member": {
+    "bioguide": "J000294",
+    "member_key": "jeffries",
+    "member": "Hakeem S. Jeffries",
+    "state": "NY",
+    "seat": "NY-08",
+    "chamber": "House",
+    "party": "D",
+    "employee_net_usd": "3500.00",
+    "pac_net_usd": "0.00",
+    "lobbyist_net_usd": "0.00",
+    "records": "1",
+    "roster_date": "2026-11-26",
+    "fec_candidates": "H2NY10092",
+    "principal_committees": "C00503052",
+    "member_website": "https://jeffries.house.gov",
+    "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/J000294.jpg"
+  },
+  "tables": {
+    "contributions": [
+      {
+        "date": "2025-12-12",
+        "amount_usd": "3500.00",
+        "source": "Employees",
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "member": "Hakeem S. Jeffries",
+        "state": "NY",
+        "seat": "NY-08",
+        "chamber": "House",
+        "party": "D",
+        "contributor": "Markov, Todor",
+        "name_as_filed": "Markov, Todor",
+        "donor_key": "e-markov-todor",
+        "donor_group": "MARKOV,TODOR",
+        "employer": "Anthropic",
+        "occupation": "Member Of Technical Staff",
+        "city": "San Francisco",
+        "donor_state": "CA",
+        "payee": "JEFFRIES FOR CONGRESS",
+        "recipient_key": "C00503052",
+        "payee_id": "C00503052",
+        "type": "campaign committee",
+        "attribution": "direct",
+        "owned_usd": "3500.00",
+        "other_usd": "0.00",
+        "untraced_usd": "0.00",
+        "report": "Employee contribution",
+        "filer": "C00503052",
+        "file_number": "1941951",
+        "filing_line": "14991",
+        "schedule": "SA11AI",
+        "transaction": "9318108",
+        "pack_references": "HM912",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6/data/money/frozen_employee_gifts.tsv#L496",
+        "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00503052/1941951/",
+        "source_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601319795543491",
+        "record_key": "e-J000294-1",
+        "archive_day": "20260131",
+        "archive_url": "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/20260131.zip",
+        "archive_bytes": "2793912709"
+      }
+    ],
+    "employer-comparison": [
+      {
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "member": "Hakeem S. Jeffries",
+        "state": "NY",
+        "seat": "NY-08",
+        "chamber": "House",
+        "party": "D",
+        "anthropic_employee_usd": "3500.00",
+        "google_employee_usd": "5099.00",
+        "microsoft_employee_usd": "19659.00",
+        "goldman_sachs_employee_usd": "5027.00",
+        "amazon_employee_usd": "3705.25",
+        "anthropic_pac_usd": "0.00",
+        "google_pac_usd": "15000.00",
+        "microsoft_pac_usd": "15000.00",
+        "goldman_sachs_pac_usd": "17500.00",
+        "amazon_pac_usd": "20000.00"
+      }
+    ],
+    "energy-members": [
+      {
+        "bioguide": "J000294",
+        "member": "Hakeem S. Jeffries",
+        "group": "Other matched House members",
+        "through": "2026-11-23",
+        "net_usd": "3500.00"
+      }
+    ],
+    "network-index": [
+      {
+        "id": "J000294",
+        "name": "Hakeem S. Jeffries",
+        "cohort": "Study roster",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "individual_usd": "949800.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "3500.00",
+        "outside_support_usd": "0.00",
+        "outside_oppose_usd": "0.00",
+        "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "records-in-full": [
+      {
+        "view": "Anthropic and its network",
+        "member": "Hakeem S. Jeffries",
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "kind": "Campaign gifts",
+        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
+        "count": "9",
+        "usd": "953300.00",
+        "open": "#/network/J000294"
+      },
+      {
+        "view": "Anthropic and its network",
+        "member": "Hakeem S. Jeffries",
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "kind": "Other records, such as public statements and bill mentions",
+        "records": "In the story: named the network in public",
+        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218)."
+      },
+      {
+        "view": "Anthropic alone",
+        "member": "Hakeem S. Jeffries",
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "kind": "Money to the member’s committees",
+        "records": "Employees’ gifts",
+        "count": "1",
+        "usd": "3500.00",
+        "open": "#/member/jeffries?view=records&by=employee"
+      },
+      {
+        "view": "Anthropic alone",
+        "member": "Hakeem S. Jeffries",
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "kind": "Words on record",
+        "records": "Statements naming Anthropic",
+        "count": "1",
+        "open": "#/member/jeffries?view=public"
+      }
+    ],
+    "statements": [
+      {
+        "statement_id": "MS9404",
+        "date": "2026-02-27",
+        "bioguide": "J000294",
+        "member_key": "jeffries",
+        "member": "Hakeem S. Jeffries",
+        "state": "NY",
+        "seat": "NY-08",
+        "chamber": "House",
+        "party": "D",
+        "where": "Statement",
+        "quote": "Anthropic, a leading American company, has courageously pushed back against this shocking invasion of privacy scheme. In response, Donald Trump and Pete Hegseth, the least qualified Secretary of Defense in our nation’s history, are trying to punish Anthropic.",
+        "url": "https://jeffries.house.gov/2026/02/27/leader-jeffries-statement-on-trump-administrations-attack-on-civil-liberties-and-american-ai-leadership/"
+      }
+    ]
+  }
+}

@@ -21,7 +21,23 @@ Search for a member of Congress by name, state or district. Open a contribution 
 | [Committees](https://kevinnbass.github.io/frontier-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 100 CSV tables, their field guide and a printable directory. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 100 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+
+## Use it with an AI
+
+Every table is also published as plain files that a chatbot or an AI agent can read without a browser. Give the tool this address and ask your question:
+
+`https://kevinnbass.github.io/frontier-ledger/llms.txt`
+
+That file lists every table, what each column means, how the tables join and where the counts stop. From there a tool can reach:
+
+- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): one plain page for each member of Congress on the roster, at `members/{member_key}.html`.
+- [The catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its address, row count, SHA-256, key and joins, and every column with its type and meaning.
+- Each table as CSV at `data/tables/{name}.csv`, with a page that explains it at `data/tables/{name}.md`.
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite) and [in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip).
+- [How to read the tables](https://kevinnbass.github.io/frontier-ledger/data/README.md): the joins and the limits to read before adding anything up.
+
+These files are made by the site's own build from the same rows as its pages, and a release is refused when they differ.
 
 ## New in the December 17, 2026 edition
 
@@ -46,7 +62,7 @@ Congressional panel totals describe money associated with members on each roster
 
 The studies use different rosters and closing dates. For example, the [committee referral analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis/commerce) uses a November 23 snapshot. The December 16 service history on a member’s profile does not change that roster. Each analysis links to the records and definitions behind it.
 
-The [methodology](https://kevinnbass.github.io/frontier-ledger/#/methodology) explains the dates, matching decisions and limitations. The [contributions and posts study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/407389c0227772fb281ba990f6af46a6624da476) and [wider network study](https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7) use different inclusion rules.
+The [methodology](https://kevinnbass.github.io/frontier-ledger/#/methodology) explains the dates, matching decisions and limitations. The [contributions and posts study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6) and [wider network study](https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7) use different inclusion rules.
 
 ## Offline access
 

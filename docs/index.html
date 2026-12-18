@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#faf9f5">
+  <link rel="alternate" type="text/markdown" href="./llms.txt" title="For programs and AI agents">
+  <link rel="alternate" type="application/json" href="./data/catalog.json" title="Data catalog">
+  <link rel="sitemap" type="application/xml" href="./sitemap.xml">
+  <script>document.documentElement.classList.add('js')</script>
+  <style>.js #plain{display:none}html:not(.js) .opening{display:none}</style>
   <meta name="description" content="Public records on the money, the people and the rules around frontier AI. Follow campaign contributions, AI bills, lobbying disclosures, former officials, chip exports and research funding in Frontier Ledger.">
   <title>Public records on frontier AI · Frontier Ledger</title>
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
@@ -23,6 +28,7 @@
   <script defer src="./data/signals.js"></script>
   <script defer src="./data/story.js"></script>
   <script defer src="./data/giving.js"></script>
+  <script defer src="./data/agentfiles.js"></script>
   <script defer src="./core.js"></script>
   <script defer src="./explore.js"></script>
   <script defer src="./records.js"></script>
@@ -52,16 +58,18 @@
       <p>Opening the interactive records…</p>
       <p>If loading stalls, refresh the page or <a class="textlink" href="./directory.html">open the text directory</a>.</p>
     </div>
-    <noscript>
-      <style>.opening{display:none}</style>
-      <div class="wrap inner">
+    <section id="plain" class="wrap inner">
       <h1>Frontier Ledger</h1>
-      <p><a class="btn primary" href="./directory.html">Open the funding directory</a></p>
-      <p>Use a browser with JavaScript for the interactive explorer. The data behind this site are also available in the
-      <a href="https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/f57d4627b4b1ad0da5fc7a874dd8ebfdc38a688b/data/money">campaign contribution tables</a> and
-      <a href="https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7">wider network research</a>.</p>
-      </div>
-    </noscript>
+      <p>Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source. Follow campaign contributions, AI bills, lobbying disclosures, former officials, chip exports and research funding in Frontier Ledger.</p>
+      <p>The interactive site needs a browser that runs JavaScript. These plain pages do not:</p>
+      <ul>
+        <li><a href="./members/index.html">Members of Congress, one plain page each</a></li>
+        <li><a href="./directory.html">The text directory</a></li>
+        <li><a href="./llms.txt">llms.txt, a guide for programs and AI agents</a></li>
+        <li><a href="./data/catalog.json">The data catalog</a></li>
+      </ul>
+      <p>A page address <code>#/member/&lt;key&gt;</code> has a plain version at <code>members/&lt;key&gt;.html</code>.</p>
+    </section>
   </main>
   <footer id="foot"></footer>
   <dialog id="drawer" aria-labelledby="paneltitle"></dialog>

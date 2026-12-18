@@ -182,6 +182,16 @@ function methodsPage(){
     `<div class="method"><nav aria-label="On this page">${stamp('On this page')}${sections.map(([id,title])=>`<a href="${href('methodology',{section:id})}" data-section="${id}">${esc(title)}</a>`).join('')}</nav><div>${sections.map(s=>part(...s)).join('')}</div></div>`);
 }
 
+const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which lists every table, what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
+function agentBlock(){
+  // sizes come from data/agentfiles.js, which tools/agentdata.cjs writes from the files it makes
+  const pub='https://kevinnbass.github.io/frontier-ledger/',files=window.agentFiles||{},box='white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;margin:10px 0;padding:10px 12px;background:#f1efe8;border-radius:6px;font-size:14px;line-height:1.5';
+  const size=f=>f&&f.bytes?' ('+(f.bytes/1e6).toFixed(1)+' MB)':'';
+  return note('Copy this prompt into any chatbot, then add your question.')+`<pre class="agentprompt" style="${box}">${esc(AGENT_PROMPT)}</pre>`+
+    `<p><button class="btn subtle small" data-action="copy-prompt">${icon('link',16)}Copy prompt</button></p>`+
+    note('Or give an AI tool one file: '+external(pub+'data/frontier-ledger.sqlite','all tables in one SQLite file'+size(files.sqlite))+' or '+external(pub+'data/frontier-ledger-data.zip','all tables as CSV files in one ZIP'+size(files.archive))+'.')+
+    note('A coding agent can fetch the SQLite file with this command:')+`<pre class="agentprompt" style="${box}">${esc('curl -LO '+pub+'data/frontier-ledger.sqlite')}</pre>`;
+}
 function dataPage(){
   setTitle('Download data');
   const sheet=(title,description,name,rows,fn=x=>x)=>`<div class="sheet"><span>${icon('file',23)}</span><div><h3>${esc(title)}</h3><p>${esc(description)}</p></div><span>${wordCount(rows.length,'row')}</span>${exportButton(name,rows,fn)}</div>`;
@@ -222,6 +232,7 @@ function dataPage(){
     sheet('Member and candidate index','Each source type and outside spending direction in separate columns.','network-index',wide.all,networkCsv)+
     sheet('Counted financial records','Only rows included by the wider study’s member index.','network-records',wide.records,wideRowCsv)+
     atlasSheets(sheet)+band('Original studies')+sourceRepositories()+extraRepositoryLinks()+note('The directories draw on fixed public releases and supplementary research. '+link('methodology','Read the scope and coverage before combining records','textlink')+'.')+
+    band('Use it with an AI')+agentBlock()+
     band('Credits')+licenseLinks());
 }
 function csvString(arr,mapper){
@@ -338,6 +349,18 @@ function toast(s){
   const el=drawer.open?$('.drawer-note',drawer)||$('#notice'):$('#notice');
   el.textContent=s;el.classList.add('visible');
   toastTimer=setTimeout(()=>el.classList.remove('visible'),2800);
+}
+async function copyText(text,done){
+  try{
+    await navigator.clipboard.writeText(text);
+  }catch{
+    const field=document.createElement('textarea');field.value=text;
+    document.body.appendChild(field);field.select();
+    const ok=document.execCommand('copy');
+    field.remove();
+    if(!ok){prompt('Copy this text',text);return;}
+  }
+  toast(done);
 }
 async function copyURL(){
   const url=location.href;
@@ -568,6 +591,7 @@ function actions(btn){
     case 'download':downloadCSV(exportData[+btn.dataset.key]);break;
     case 'all':saveFile(zipTables(),'capitol-ledger-data.zip');toast('ZIP prepared · '+wordCount(exportData.length,'table'));break;
     case 'copy':copyURL();break;
+    case 'copy-prompt':copyText(AGENT_PROMPT,'Prompt copied');break;
     case 'retry':render();break;
   }
 }

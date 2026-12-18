@@ -1,0 +1,167 @@
+# Frontier Ledger data
+
+This folder holds the tables of the site's Data page as plain files. Each table is `tables/<name>.csv`: UTF-8, no byte-order mark, LF line ends, a header row, every cell quoted. The names drop the `capitol-ledger-` prefix the browser download uses.
+`catalog.json` lists every table with its columns, types, meanings, keys, joins, row counts and sha256. `members/<bioguide>.json` holds one member's rows. `frontier-ledger-data.zip` holds this guide, the catalog and the tables.
+The guide the Data page puts in its download follows as written.
+
+```
+FRONTIER LEDGER
+
+Research snapshot. Roster as of 2026-11-26. Check the website methodology for coverage, dates and qualifications.
+Amounts in US dollars. Dates use year-month-day order. Preserve identifiers as text when importing these UTF-8 files.
+A zero indicates no positive net amount in this series. A blank in an unavailable committee total means no usable matched roster.
+
+How to join the tables
+• Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.
+• Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.
+• LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.
+• Use seats.committee with panels.code and seats.member_id with members.bioguide. Only seats marked counted=true enter the published panel totals. A member may serve on several panels. Panel totals belong to members and overlap.
+• Match roles and lobbying reports to bills on both congress and bill. Report links document disclosure of an issue. They do not establish an official position or explain a vote.
+• Separate payments, announcements, outside committee receipts and spending. Some describe different steps in a single flow of money.
+• The employer comparison has its own period and counting rules. The posting comparison is a draft study with a separate sample. Neither replaces the main contribution ledger.
+• Match network-records.member_id with network-index.id. Direction matters for outside spending. The wider study overlaps the main ledger and covers a different period.
+
+AI bills, statements and staff
+• Match ai-bill-sponsors to ai-bills on both congress and bill, and to members by bioguide where november_roster is true.
+• The bills table holds three groups that overlap. Use ai_words, chip_exports and named_in_anthropic_reports to separate them.
+• The statements come from searches and are not a full record. A missing member is not evidence of silence.
+• Match letter-signers to joint-letters on letter_id. A joint letter can also appear in statements, once for each signer the study holds.
+
+Government
+• Amounts in lobbying-reports must not be added across registrants. Anthropic’s own figure includes what it paid its firms.
+• The posts in lobbyists-by-company overlap. One person can have served in several places.
+
+AI safety
+• Amounts in testing-groups-paid and groups-led-by-trustees cover grants on any subject. Do not add them to each other or to ai-safety-grants. The same awards appear in more than one.
+• In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed.
+
+People
+• people-roles joins people on person_id. Roles are copied from the other tables. Do not count them as separate facts.
+
+Profiles and independent comparisons
+• Link background.member_id to network-index.id. Congressional service uses Bioguide IDs. Blank end dates mean no end recorded by 2026-12-16. The original roster is still dated 2026-11-26.
+• Match organizations by organization_id. Keep FEC committee IDs, lobbying IDs and organization keys separate. Spellings alone cannot establish that two names identify the same group.
+• The Senate Banking comparison uses LD-203 only for lobbyists. Other senators have yes/no flags. The supplementary FEC column belongs to the broader ledger.
+• Same-day and Energy and Commerce comparisons use their own definitions and dates. State money, grant records, announcements and spending can overlap. Do not add across tables.
+• The six-company study tests direct links. The Anthropic routes study also follows shared investors and funders. It cannot establish the independence of an evaluation.
+• Read each analysis for its scope and limitations. Public records describe activity and do not establish causation.
+
+https://github.com/kevinnbass/energy-and-commerce-ai-bills/tree/18458ddba869ccd543d59d21e756722f5c182409
+https://github.com/kevinnbass/huang-three-chairmen-ties/tree/c210b4a761082378883b60ba467e360921079e4f
+https://github.com/kevinnbass/huang-hearings-eight-leaders/tree/1ce0f7449f633f1681e9cc5b1af3e3e00d7e4f81
+https://github.com/kevinnbass/anthropic-political-money-and-network/tree/d0b0a88362048bfe745facd6e3ddde09b616a275
+https://github.com/kevinnbass/chip-rules-record/tree/42f3f7aca3ee031466617e366dd01f42802458bf
+https://github.com/kevinnbass/nvidia-doj-letter-network/tree/bc5170103bb10365dc338917e59fa475dc1d3871
+https://github.com/kevinnbass/ai-evaluator-ties/tree/78fa9c86b5c0ae9c0e9e086e02bf5db965e5e90d
+https://github.com/kevinnbass/metr-deep/tree/6ece4ef9a0d82185edbbb38892eab92e7e8e3cc0
+https://github.com/unitedstates/congress-legislators/tree/c02ec2a4974f7c965b4cd2e3142fe384b000648f
+https://www.fec.gov/campaign-finance-data/committee-master-file-description/
+
+Research releases
+https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6
+https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7
+The site also incorporates supplementary committee, lobbying, filing and bill records described in Methodology.
+
+Included tables
+capitol-ledger-members.csv  533 rows
+capitol-ledger-contributions.csv  2,100 rows
+capitol-ledger-donors.csv  130 rows
+capitol-ledger-recipients.csv  752 rows
+capitol-ledger-giving-by-category.csv  9 rows
+capitol-ledger-giving-by-donor.csv  476 rows
+capitol-ledger-giving-refunds.csv  43 rows
+capitol-ledger-panels.csv  279 rows
+capitol-ledger-seats.csv  5,190 rows
+capitol-ledger-bills.csv  41 rows
+capitol-ledger-bill-roles.csv  506 rows
+capitol-ledger-reports-by-bill.csv  83 rows
+capitol-ledger-ai-bills.csv  601 rows
+capitol-ledger-ai-bill-sponsors.csv  3,645 rows
+capitol-ledger-statements.csv  158 rows
+capitol-ledger-joint-letters.csv  22 rows
+capitol-ledger-letter-signers.csv  348 rows
+capitol-ledger-staff-moves.csv  42 rows
+capitol-ledger-funded-travel.csv  35 rows
+capitol-ledger-money-and-actions.csv  535 rows
+capitol-ledger-signals-chain.csv  9 rows
+capitol-ledger-signals-races.csv  53 rows
+capitol-ledger-signals-committees.csv  7 rows
+capitol-ledger-signals-coverage.csv  8 rows
+capitol-ledger-records-in-full.csv  1,879 rows
+capitol-ledger-former-officials.csv  58 rows
+capitol-ledger-advisory-council.csv  14 rows
+capitol-ledger-biden-ai-officials.csv  27 rows
+capitol-ledger-lobbying-reports.csv  68 rows
+capitol-ledger-lobbyists-by-company.csv  6 rows
+capitol-ledger-government-timeline.csv  47 rows
+capitol-ledger-ai-safety-grants.csv  639 rows
+capitol-ledger-testing-groups-paid.csv  16 rows
+capitol-ledger-funder-and-anthropic.csv  9 rows
+capitol-ledger-groups-led-by-trustees.csv  8 rows
+capitol-ledger-people-on-both-sides.csv  90 rows
+capitol-ledger-officials-at-funded-groups.csv  21 rows
+capitol-ledger-metr-payments.csv  71 rows
+capitol-ledger-metr-companies.csv  13 rows
+capitol-ledger-metr-unknown.csv  22 rows
+capitol-ledger-release-cells.csv  137 rows
+capitol-ledger-release-open.csv  6 rows
+capitol-ledger-release-notread.csv  1 row
+capitol-ledger-people.csv  213 rows
+capitol-ledger-people-roles.csv  465 rows
+capitol-ledger-chips-events.csv  66 rows
+capitol-ledger-chips-studies.csv  12 rows
+capitol-ledger-posted-cards.csv  45 rows
+capitol-ledger-posted-compare.csv  603 rows
+capitol-ledger-posted-gifts.csv  228 rows
+capitol-ledger-posted-timeline.csv  91 rows
+capitol-ledger-posted-range.csv  36 rows
+capitol-ledger-posted-reach.csv  17 rows
+capitol-ledger-posted-channels.csv  14 rows
+capitol-ledger-posted-employers.csv  105 rows
+capitol-ledger-posted-funders.csv  293 rows
+capitol-ledger-posted-ads.csv  4,645 rows
+capitol-ledger-posted-california.csv  15 rows
+capitol-ledger-posted-public-first.csv  25 rows
+capitol-ledger-outside-committees.csv  13 rows
+capitol-ledger-super.csv  23 rows
+capitol-ledger-pledge.csv  2 rows
+capitol-ledger-nonprofit.csv  25 rows
+capitol-ledger-expense.csv  7 rows
+capitol-ledger-employer-comparison.csv  533 rows
+capitol-ledger-posting-comparison.csv  9 rows
+capitol-ledger-network-index.csv  1,085 rows
+capitol-ledger-network-records.csv  10,532 rows
+capitol-ledger-background.csv  1,085 rows
+capitol-ledger-service.csv  3,485 rows
+capitol-ledger-organizations.csv  140 rows
+capitol-ledger-registrations.csv  759 rows
+capitol-ledger-banking-hearing.csv  24 rows
+capitol-ledger-banking-comparison.csv  76 rows
+capitol-ledger-house-appearances.csv  3 rows
+capitol-ledger-same-day.csv  42 rows
+capitol-ledger-committee-actions.csv  59 rows
+capitol-ledger-chip-bills.csv  9 rows
+capitol-ledger-frontier-companies.csv  10 rows
+capitol-ledger-frontier-filings.csv  26 rows
+capitol-ledger-energy-members.csv  431 rows
+capitol-ledger-ai-referrals.csv  31 rows
+capitol-ledger-lobbyists.csv  49 rows
+capitol-ledger-advisers.csv  11 rows
+capitol-ledger-policy-overlap.csv  13 rows
+capitol-ledger-data-centers.csv  42 rows
+capitol-ledger-chip-group.csv  124 rows
+capitol-ledger-ai-clients.csv  10 rows
+capitol-ledger-ai-measures.csv  8 rows
+capitol-ledger-state-gifts.csv  545 rows
+capitol-ledger-signers.csv  15 rows
+capitol-ledger-policy-funding.csv  51 rows
+capitol-ledger-advocacy.csv  75 rows
+capitol-ledger-time-credits.csv  95 rows
+capitol-ledger-reporting.csv  9 rows
+capitol-ledger-company-matrix.csv  258 rows
+capitol-ledger-search-results.csv  860 rows
+capitol-ledger-anthropic-routes.csv  43 rows
+capitol-ledger-evaluation-records.csv  413 rows
+capitol-ledger-metr-commitments.csv  6 rows
+
+```

@@ -1,0 +1,266 @@
+{
+  "bioguide": "S001214",
+  "member": {
+    "bioguide": "S001214",
+    "member_key": "steube",
+    "member": "W. Gregory Steube",
+    "state": "FL",
+    "seat": "FL-17",
+    "chamber": "House",
+    "party": "R",
+    "employee_net_usd": "3500.00",
+    "pac_net_usd": "0.00",
+    "lobbyist_net_usd": "0.00",
+    "records": "1",
+    "roster_date": "2026-11-26",
+    "fec_candidates": "H8FL17053",
+    "principal_committees": "C00671891",
+    "member_website": "https://steube.house.gov",
+    "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/S001214.jpg"
+  },
+  "tables": {
+    "ai-bill-sponsors": [
+      {
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "S001214",
+        "name": "W. Gregory Steube",
+        "party": "R",
+        "state": "FL",
+        "role": "cosponsor",
+        "date": "2026-02-04",
+        "november_roster": "true"
+      }
+    ],
+    "contributions": [
+      {
+        "date": "2026-09-07",
+        "amount_usd": "3500.00",
+        "source": "Employees",
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "member": "W. Gregory Steube",
+        "state": "FL",
+        "seat": "FL-17",
+        "chamber": "House",
+        "party": "R",
+        "contributor": "BROWN, THOMAS",
+        "name_as_filed": "BROWN, THOMAS",
+        "donor_key": "e-brown-thomas",
+        "donor_group": "BROWN,THOMAS",
+        "employer": "ANTHROPIC",
+        "occupation": "EXECUTIVE",
+        "city": "SAN FRANCISCO",
+        "donor_state": "CA",
+        "payee": "GREG STEUBE FOR CONGRESS",
+        "recipient_key": "C00671891",
+        "payee_id": "C00671891",
+        "type": "campaign committee",
+        "attribution": "direct",
+        "owned_usd": "3500.00",
+        "other_usd": "0.00",
+        "untraced_usd": "0.00",
+        "report": "Employee contribution",
+        "filer": "C00671891",
+        "file_number": "2022926",
+        "filing_line": "20",
+        "schedule": "SA11AI",
+        "transaction": "A84E1CD4C0B134D039B5",
+        "pack_references": "HM20142",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6/data/money/frozen_employee_gifts.tsv#L1166",
+        "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00671891/2022926/",
+        "source_url": "https://api.open.fec.gov/v1/schedules/schedule_a/?committee_id=C00671891&contributor_name=BROWN%2C+THOMAS&two_year_transaction_period=2026&sub_id=4111620261692814082&per_page=100",
+        "record_key": "e-S001214-1",
+        "archive_day": "20261015",
+        "archive_url": "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/20261015.zip",
+        "archive_bytes": "1029917761"
+      }
+    ],
+    "employer-comparison": [
+      {
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "member": "W. Gregory Steube",
+        "state": "FL",
+        "seat": "FL-17",
+        "chamber": "House",
+        "party": "R",
+        "anthropic_employee_usd": "3500.00",
+        "google_employee_usd": "0.00",
+        "microsoft_employee_usd": "0.00",
+        "goldman_sachs_employee_usd": "1875.00",
+        "amazon_employee_usd": "250.00",
+        "anthropic_pac_usd": "0.00",
+        "google_pac_usd": "0.00",
+        "microsoft_pac_usd": "0.00",
+        "goldman_sachs_pac_usd": "0.00",
+        "amazon_pac_usd": "0.00"
+      }
+    ],
+    "energy-members": [
+      {
+        "bioguide": "S001214",
+        "member": "W. Gregory Steube",
+        "group": "Other matched House members",
+        "through": "2026-11-23",
+        "net_usd": "3500.00"
+      }
+    ],
+    "network-index": [
+      {
+        "id": "S001214",
+        "name": "W. Gregory Steube",
+        "cohort": "Study roster",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "individual_usd": "3500.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "1500.00",
+        "outside_support_usd": "0.00",
+        "outside_oppose_usd": "0.00",
+        "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "records-in-full": [
+      {
+        "view": "Anthropic and its network",
+        "member": "W. Gregory Steube",
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "kind": "Campaign gifts",
+        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
+        "count": "3",
+        "usd": "5000.00",
+        "open": "#/network/S001214"
+      },
+      {
+        "view": "Anthropic alone",
+        "member": "W. Gregory Steube",
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "kind": "Money to the member’s committees",
+        "records": "Employees’ gifts",
+        "count": "1",
+        "usd": "3500.00",
+        "open": "#/member/steube?view=records&by=employee"
+      }
+    ],
+    "seats": [
+      {
+        "date": "2026-12-07",
+        "committee": "IG00",
+        "panel": "Permanent Select Committee on Intelligence",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6/data/committees/MA1-all-committees/seats.tsv#L515"
+      },
+      {
+        "date": "2026-12-07",
+        "committee": "WM00",
+        "panel": "Committee on Ways and Means",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6/data/committees/MA1-all-committees/seats.tsv#L822"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HLIG",
+        "panel": "House Permanent Select Committee on Intelligence",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HLIG02",
+        "panel": "National Security Agency and Cyber",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HLIG04",
+        "panel": "Defense Intelligence and Overhead Architecture",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HLIG11",
+        "panel": "Open Source Intelligence",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HSWM",
+        "panel": "House Committee on Ways and Means",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HSWM02",
+        "panel": "Health",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      },
+      {
+        "date": "2026-04-16",
+        "committee": "apr-HSWM04",
+        "panel": "Trade",
+        "chamber": "House",
+        "name_as_listed": "W. Gregory Steube",
+        "source_id": "S001214",
+        "member_id": "S001214",
+        "member": "W. Gregory Steube",
+        "counted": "true",
+        "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ]
+  }
+}
