@@ -15,6 +15,15 @@ const relVerdict=(d,q)=>(relCell(d,q)||relCell(d,0)).verdict;
 const relLaw=relDocs.filter(d=>d.kind==='enacted'), relBills=relDocs.filter(d=>d.kind==='pending'), relOrders=relDocs.filter(d=>d.kind==='order');
 // A narrow wait has a kind: own-step (the step is the developer's own) or one-class (the wait covers only one class of work).
 const relNarrow=kind=>relLive.filter(d=>kind?relFact(d,'narrow')===kind:relFact(d,'narrow'));
+// The four figures of question 2 over the live texts: the strip at the top of the page and the rules screen of the front page read them here.
+const relFour=()=>{const outside=relBy2('wait','yes').filter(d=>!relFact(d,'narrow'));
+  return [{k:'official',docs:relBy2('official','yes'),label:'An official or public body can stop it or must approve it'},
+    {k:'outside',docs:outside,label:'It must wait for something the developer cannot do alone'},
+    {k:'narrow',docs:relNarrow(),label:'It must wait, but the wait is narrow',sub:'A step of the developer’s own, or one class of work'},
+    {k:'neither',docs:relNeither(),label:'Neither holds'}].map(r=>({...r,n:r.docs.length}));};
+const relFourNote=()=>{const all=relFour().flatMap(r=>r.docs),seen=unique(all).length;
+  return (all.length>seen?'A text can count in more than one group. ':'')+(relLive.length>seen?`${capital(numberWord(relLive.length-seen))} of the ${numberWord(relLive.length)} ${relLive.length-seen===1?'is':'are'} in no group, because the text leaves the point open.`:'');};
+const relStrip=()=>stats(relFour().map(r=>entry(r.label,`<span data-four="${r.k}">${r.n} of ${relLive.length}</span>`,esc(r.sub||''))),'release-four')+caption(`The first release of an AI model, under the ${numberWord(relLive.length)} pending bills and enacted laws read here. ${relFourNote()}`);
 // Short names for lists in sentences.
 function relShort(d){
   if(d.law==='order')return d.name.split(',')[0];
@@ -101,7 +110,7 @@ function releasePage(){
   const passed=ds=>{const b=ds.filter(d=>d.kind==='pending'),l=ds.filter(d=>d.kind==='enacted');
     if(!l.length)return ` All ${numberWord(b.length)} are bills that have not passed.`;
     return ` Of these ${numberWord(ds.length)}, `+(b.length?`${numberWord(b.length)} ${are(b,'are bills that have','is a bill that has')} not passed (${esc(relList(b))}) and `:'')+`${numberWord(l.length)} ${are(l,'are enacted laws','is an enacted law')} (${esc(relList(l))}).`;};
-  return container(headline('Bills and rules','Who could stop a release?',`Under each bill, law or rule, could anyone in government stop or delay the first release of an AI model, or order a released model withdrawn or limited? The answers come from the official texts only.`,[shared()])+
+  return container(headline('Bills and rules','Who could stop a release?',`Under each bill, law or rule, could anyone in government stop or delay the first release of an AI model, or order a released model withdrawn or limited? The answers come from the official texts only.`,[shared()])+relStrip()+
     prose(`This page covers ${numberWord(relDocs.length)} documents: ${numberWord(relText.length)} with an official text read, and ${numberWord(relNone.length)} with none found (${relNone.map(d=>`the ${esc(relShort(d))}, reported by ${esc(d.reports[0].label)}`).join(' and ')}). The counts here cover the ${numberWord(relLive.length)} that are live texts: ${numberWord(relBills.length)} pending bills and ${numberWord(relLaw.length)} enacted laws. The others are ${relOrders.map(d=>esc(relShort(d))).join(', ')} and ${numberWord(relGone.length)} texts no longer live (${esc(relList(relGone))}), shown at the end of the table.`,
       // the order of the lead: who can stop it; a wait on others; a narrow wait; neither; left open; flat bans
       `Under ${numberWord(off.length)} of the ${numberWord(relLive.length)} live texts an official or public body can stop a first release or must approve it (${esc(relList(off))}).${off.length?passed(off):''}`,

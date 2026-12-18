@@ -47,9 +47,9 @@ const oldest='2022-10-30', studyDate='2026-11-26', committeeDate='2026-12-07', s
 const chan={employee:'Employees',pac:'AnthroPAC',lobbyist:'Lobbyists'};
 const fullChan={employee:'Employee contributions',pac:'AnthroPAC contributions',lobbyist:'Lobbyist contributions'};
 const channelNotes={
-  employee:'People who listed Anthropic as their employer, including founders and executives. Contributions dated Oct 2022 through Oct 2026, net of documented refunds through Nov 17, 2026.',
+  employee:'People who listed Anthropic as their employer, including founders and executives.',
   pac:'The political action committee’s own disbursements, including voids. Reports through Nov 23, 2026.',
-  lobbyist:'Personal giving by lobbyists named in filings for Anthropic in the relevant quarter. Lobbyist disclosures and additional committee records through Sep 2026.'
+  lobbyist:'Personal giving by lobbyists named in filings for Anthropic in the relevant quarter, from lobbyist disclosures and additional committee records.'
 };
 const channelOrder=Object.keys(chan);
 const networkTypes={t1:'Individuals',t2:'PACs',t4b:'Lobbyists',t3b:'Outside spending'};
@@ -154,13 +154,24 @@ for(const p of panels){
 const mainPanels=panels.filter(p=>p.ranked);
 const fullPanels=panels.filter(p=>p.date===committeeDate);
 const ledgerName=r=>r.channel==='pac'?'AnthroPAC':r.channel==='lobbyist'?titleName(r.name):r.name;
-function groupLabel(r){
+// An employee donor's name is made from the study's key (last,first), whose letters carry no hyphen, apostrophe or space. Each part
+// takes those marks as the donor's own filed lines give them: of the filed spellings of that part with the same letters, the one on
+// the most lines (a tie keeps the key's spelling). 'SOHLDICKSTEIN' filed 'Sohl-Dickstein' on 8 lines and without the hyphen on 5.
+const nameLetters=s=>s.toUpperCase().replace(/[^A-Z]/g,'');
+function filedPart(part,filed){
+  const n=new Map();
+  for(const s of filed){const form=s.toUpperCase().replace(/[^A-Z\-' ]/g,'').replace(/\s+/g,' ').trim();if(form&&nameLetters(form)===nameLetters(part))n.set(form,(n.get(form)||0)+1);}
+  const best=[...n].sort((a,b)=>b[1]-a[1]||(a[0]<b[0]?-1:1));
+  return best.length&&(best.length===1||best[0][1]>best[1][1])?best[0][0]:part;
+}
+function groupLabel(r,items=[r]){
   if(r.channel!=='employee')return ledgerName(r);
-  const [last,first]=r.group.split(',');
-  return titleName(first.replace(/#\d+$/,'')+' '+last);
+  const [last,first]=r.group.split(','),key=first.replace(/#\d+$/,'');
+  const filed=items.map(t=>String(t.name||'').replace(/"/g,'').split(',')).filter(p=>p.length===2);
+  return titleName(filedPart(key,filed.map(p=>p[1]))+' '+filedPart(last,filed.map(p=>p[0])));
 }
 const donors=Array.from(groupBy(gifts,'donor'),([id,items])=>{
-  const r=items[0], name=groupLabel(r);
+  const r=items[0], name=groupLabel(r,items);
   const firms=unique(items.map(t=>t.firm).filter(Boolean));
   return {id,name,channel:r.channel,items,firms,group:r.group,amount:sum(items),recipients:Array.from(groupBy(items,'b').values()).filter(a=>sum(a)>0).length,
     search:norm([name,id,r.group,r.channel==='pac'?'Anthropic PAC C00946111 political action committee':'',...firms,...unique(items.map(r=>r.name))].join(' '))};
@@ -236,9 +247,73 @@ const dlink=d=>href('donor/'+d.id);
 const rlink=r=>href('recipient/'+r.id);
 function update(values){return href(page+(param?'/'+param:''),{...query,...values});}
 function recordUrl(r){return update({record:typeof r==='string'?r:r.id});}
-function setTitle(title){document.title=title+' · Capitol Ledger';}
+// The sections of the site, in menu order (DESIGN.md). This one table draws the top bar, the panel under each top item, the tab row under
+// each title, the phone menu and the footer. A section: its address, its name in the menu, its name above the title, the routes it holds
+// (its profile pages too) and its tabs. A tab: address, label, one line on what the page holds, the routes it stands for, and a second row.
+const sections=[
+  {path:'congress',label:'Congress',name:'Capitol Ledger',scope:['network'],owns:'congress members member compare patterns kinds committees committee bills bill ledger donors donor recipients recipient funds fund outside network statements letters staff travel',tabs:[
+    {path:'congress',label:'Overview',line:()=>'Money from Anthropic’s people, by source and by state'},
+    {path:'members',label:'Members',line:()=>count(people.length)+' members',routes:['members','compare']},
+    {path:'patterns',label:'Money and actions',line:()=>'Money and dated acts on record, member by member'},
+    {path:'kinds',label:'Records in full',line:()=>'Every member’s records, kind by kind'},
+    {path:'committees',label:'Committees',line:()=>'Panels and the money linked to their members'},
+    {path:'bills',label:'Bills',line:()=>count(laws.length)+' bills'},
+    {path:'ledger',label:'Money',line:()=>'Who gave, who received, and through what',routes:['ledger','donors','recipients','funds','outside'],sub:[
+      {path:'ledger',label:'Contribution records'},{path:'donors',label:'Donors'},{path:'recipients',label:'Campaign recipients'},{path:'funds',label:'Outside committees'},{path:'outside',label:'Other money'}]},
+    {path:'statements',label:'Statements and staff',line:()=>'What members said, letters, staff moves and travel',routes:['statements','letters','staff','travel'],sub:[
+      {path:'statements',label:'Statements'},{path:'letters',label:'Joint letters'},{path:'staff',label:'Staff moves'},{path:'travel',label:'Funded travel'}]},
+    {path:'network',label:'Wider network',line:()=>'A separate study of more giving and spending'}]},
+  {path:'government',label:'Government',scope:['network'],owns:'government',tabs:[
+    {path:'government',label:'Overview',line:()=>'Who moved between government and Anthropic'},
+    {path:'government/people',label:'Former officials',line:()=>count(govAround.length)+' people who held federal posts'},
+    {path:'government/timeline',label:'Timeline',line:()=>count(gov.events.length)+' dated events'},
+    {path:'government/biden',label:'Biden’s AI officials',line:()=>'Where they went next'},
+    {path:'government/firms',label:'Firms and offices',line:()=>'Every lobbying report for Anthropic since 2023'}]},
+  {path:'safety',label:'AI safety',scope:['network'],owns:'safety',tabs:[
+    {path:'safety',label:'Overview',line:()=>usd(safeTotal)+' from one funder'},
+    {path:'safety/grants',label:'Grants',line:()=>count(safe.grants.length)+' grants'},
+    {path:'safety/people',label:'People on both sides',line:()=>count(safePeople.length)+' people'},
+    {path:'safety/metr',label:'METR',line:()=>'Who pays for METR'}]},
+  {path:'release',label:'Rules',scope:['industry'],alias:true,owns:'release'},
+  {path:'chips',label:'Chips',scope:['industry'],owns:'chips'},
+  {path:'bills',label:'Bills in Congress',scope:['industry'],alias:true,owns:'bills bill'},
+  {path:'people',label:'People',scope:['network'],owns:'people person'},{path:'organizations',label:'Organizations',scope:['network'],owns:'organizations organization'},
+  {path:'analysis',label:'Analysis',scope:['network','industry'],owns:'analysis release'},{path:'methodology',label:'Methodology',scope:['network','industry'],owns:'methodology'}];
+// Two scopes of one site, chosen at the top left beside the wordmark. A section belongs to one scope or both; an alias section (Rules, Bills
+// in Congress) opens a page that another section holds and is drawn only in its scope. SCOPES_ON=false turns the switch off: the site then
+// reads as one scope, the sections without the aliases. A page held by one scope's sections only selects that scope; a shared page keeps it.
+const SCOPES_ON=true;
+const scopes={network:{label:'Anthropic and its network',home:''},industry:{label:'AI industry',home:'industry'}};
+let siteScope='network';
+const siteSections=()=>sections.filter(s=>!s.alias);
+function pageScope(p=page,was=siteScope){
+  if(!SCOPES_ON)return null;
+  if(p==='')return 'network';
+  if(p==='industry')return 'industry';
+  // a story about one company and every card-set page are in the network scope
+  if(p==='analysis'&&p===page&&param&&!industryStories.includes(param))return 'network';
+  const owners=sections.filter(s=>s.owns.split(' ').includes(p));
+  if(!owners.length)return was;
+  if(owners.some(s=>s.scope.includes(was)))return was;
+  return owners[0].scope[0];
+}
+const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):siteSections();
+const sectionOf=(p=page)=>{const own=s=>s.owns.split(' ').includes(p);return navSections().find(own)||siteSections().find(own);};
+const sectionNamed=path=>sections.find(s=>s.path===path);
+const tabHere=t=>(t.routes||[t.path]).includes(param?page+'/'+param:page);
+// The tab row under the title of a section page, with a second, smaller row where the tab has one. Profile pages have none.
+function sectionTabs(){
+  const s=sectionOf(), t=s?.tabs?.find(tabHere);
+  if(!t)return '';
+  const row=(items,label,cls='')=>`<nav class="tabs subnav ${cls}" aria-label="${esc(label)}">${items.map(x=>activeLink(x.path,x.label,tabHere(x))).join('')}</nav>`;
+  return row(s.tabs,s.label+' pages','section-tabs')+(t.sub?row(t.sub,t.label+' pages','second-tabs'):'');
+}
+// The site is Frontier Ledger. Capitol Ledger is its Congress section: these routes say so in the breadcrumb or in the label above the title.
+const ledgerPages=new Set(sectionNamed('congress').owns.split(' '));
+const ledgerLabel=()=>ledgerPages.has(page)&&!param&&page!=='compare'?'Capitol Ledger  /  ':'';
+function setTitle(title){document.title=title+' · Frontier Ledger';}
 function bread(items){
-  return `<nav class="crumbs" aria-label="Breadcrumb">${[[ '', 'Overview'],...items].map(([path,label],i)=>`${i?icon('next',13):''}${path==null?`<span aria-current="page">${esc(label)}</span>`:link(path,label)}`).join('')}</nav>`;
+  return `<nav class="crumbs" aria-label="Breadcrumb">${[ledgerPages.has(page)?['congress','Capitol Ledger']:['','Frontier Ledger'],...items].map(([path,label],i)=>`${i?icon('next',13):''}${path==null?`<span aria-current="page">${esc(label)}</span>`:link(path,label)}`).join('')}</nav>`;
 }
 const anchor=(href,html,cls='')=>`<a class="${esc(cls)}" href="${esc(href)}">${html}</a>`;
 const shared=(label='Copy link')=>`<button class="btn subtle small" data-action="copy">${icon('link',16)}${label}</button>`;
@@ -290,7 +365,7 @@ const stats=(items,cls='')=>`<dl class="stats ${cls}">${items.join('')}</dl>`;
 const clickable=(target,summary,cls='',label='')=>`<a class="${cls}" href="${esc(target)}"${label?' aria-label="'+esc(label)+'"':''}>${summary}</a>`;
 const container=(html,cls='')=>`<div class="wrap inner ${cls}">${html}</div>`;
 const activeLink=(path,title,yes,params={})=>`<a href="${esc(href(path,params))}" ${yes?'aria-current="page"':''}>${esc(title)}</a>`;
-const headline=(kicker,title,desc,buttons='')=>`<div class="page-intro"><div>${stamp(kicker)}<h1>${esc(title)}</h1>${desc?`<p class="lead">${desc}</p>`:''}</div>${buttons?links(buttons,'actions'):''}</div>`;
+const headline=(kicker,title,desc,buttons='')=>`<div class="page-intro"><div>${stamp(ledgerLabel()+kicker)}<h1>${esc(title)}</h1>${desc?`<p class="lead">${desc}</p>`:''}</div>${buttons?links(buttons,'actions'):''}</div>`+sectionTabs();
 const noResults=(path=page,extras={})=>empty('No matches for these filters','Try a different search or clear your filters.',resetLink(path,extras));
 const fstate=(extra={})=>select('state','State',{'':'All states',...allStates,...extra});
 const fchamber=()=>select('house','Chamber',{'':'Both chambers',House:'House',Senate:'Senate'});
@@ -304,8 +379,6 @@ const exportButton=(name,rows,mapper=x=>x,title='Download CSV')=>{
   if(!rows.length)return '';
   return dl(exportData.push({name,rows,mapper})-1,title);
 };
-const primaryTabs=(section=page)=>`<nav class="tabs subnav" aria-label="Explore committees">${activeLink('committees','Congressional panels',section==='committees')+activeLink('recipients','Campaign recipients',section==='recipients')+activeLink('funds','Outside committees',section==='funds')}</nav>`;
-const recordTabs=(section=page)=>`<nav class="tabs subnav" aria-label="Financial records">${activeLink('ledger','Contributions',section==='ledger')+activeLink('outside','Other money',section==='outside')+activeLink('network','Wider network',section==='network')}</nav>`;
 const personCsv=m=>({bioguide:m.id,member_key:m.key,member:m.name,state:m.state,seat:m.seat,chamber:m.chamber,party:m.party});
 const moneyCsv=o=>Object.fromEntries(channelOrder.map(c=>[c+'_net_usd',(o[c]/100).toFixed(2)]));
 const membersCsv=m=>({...personCsv(m),...moneyCsv(m.totals),records:m.items.length,roster_date:studyDate,fec_candidates:m.candidate,principal_committees:m.principal,member_website:m.url,portrait_source:m.portrait});
@@ -314,7 +387,14 @@ const panelCsv=p=>({committee:p.name,code:p.id,chamber:p.chamber,kind:p.kind,ros
   ...(p.voters.length?{matched:p.voters.length,...Object.fromEntries(channelOrder.map(c=>[c+'_members',nActive(p.voters,c)])),...moneyCsv(p.totals)}:{})});
 const donorCsv=d=>({donor_key:d.id,name:d.name,source:chan[d.channel],source_group:d.group,as_filed:unique(d.items.map(r=>r.name)).join(' | '),firm:d.firms.join(' | '),members_net_positive:d.recipients,records:d.items.length,net_usd:(d.amount/100).toFixed(2)});
 const payeeCsv=t=>({recipient_key:t.id,name:t.name,committee_id:t.id.startsWith('ld-')?'':t.id,aliases:t.names.join(' | '),kind:t.kind,records:t.n,members:t.people.map(p=>p.name).join(' | '),...moneyCsv(t.totals)});
-const fmtSourceDate=c=>({employee:'Oct 2022 – Oct 2026',pac:'Jun – Oct 2026',lobbyist:'Jan 2023 – Sep 2026'}[c]);
+// the employee range is read from the rows (the late lines run to Nov. 2026); the other two as the studies give them
+const chanSpan=c=>{const d=gifts.filter(r=>r.channel===c&&r.amount>0).map(r=>r.date).sort(),m=x=>new Date(x+'T00:00:00Z').toLocaleString('en-US',{month:'short',year:'numeric',timeZone:'UTC'});return m(d[0])+' – '+m(d.at(-1));};
+const fmtSourceDate=c=>({employee:chanSpan('employee'),pac:'Jun – Oct 2026',lobbyist:chanSpan('lobbyist')}[c]);
+// The date lines of the employee and lobbyist channels follow their rows: contributions (rows above zero) from the first month to the last,
+// refunds (rows below zero) to the last one's date. The PAC line gives the reports' date, which its rows do not carry.
+const chanThrough=c=>{const d=gifts.filter(r=>r.channel===c&&r.amount>0).map(r=>r.date).sort();return date(d[0].slice(0,7))+' through '+date(d.at(-1).slice(0,7));};
+const chanRefunds=c=>{const d=gifts.filter(r=>r.channel===c&&r.amount<0).map(r=>r.date).sort();return !d.length?'':d.length===1?', net of a documented refund of '+date(d[0]):', net of documented refunds through '+date(d.at(-1));};
+for(const c of ['employee','lobbyist'])channelNotes[c]+=' Contributions dated '+chanThrough(c)+chanRefunds(c)+'.';
 const channelTally=(items,options={})=>{
   const tally=totals(items);
   return stats(channelOrder.map(c=>{

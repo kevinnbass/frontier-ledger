@@ -9,7 +9,9 @@ const partyTally=(p,c)=>sum(partyGroups.get(p),m=>m.totals[c]);
 const partyGap=Math.abs(partyTally('D','employee')-partyTally('R','employee'));
 const sep=sum(employeeRows.filter(r=>r.date.startsWith('2026-09')));
 const jointNet=sum(employeeRows.filter(r=>r.basis==='joint'));
-const preReturns=employeeRows.filter(r=>r.amount>0);
+// the study's published rows; the gifts first filed Nov. 29 to Dec. 9, 2026 (edition-late-20261218) are apart
+const preReturns=employeeRows.filter(r=>r.amount>0&&!r.late);
+const lateRows=employeeRows.filter(r=>r.late);
 const returned=employeeRows.filter(r=>r.amount<0);
 const anyKey=m=>channelOrder.filter(k=>active(m,k)).join('-')||'none';
 const overlap=groupBy(people,anyKey);
@@ -56,6 +58,10 @@ const storyDetails=[...studyDetails,
 ];
 const stories=storyDetails.map(([id,topic,title,description,period],index)=>({id,topic,title,description,period,index,search:norm([id,topic,title,description].join(' '))}));
 const storyMap=indexBy(stories);
+// The AI industry scope lists only the stories that are not about one company. Every other story, and every card-set page, is in Anthropic and its network.
+const industryStories=['chips','frontier','pauses','activity','advocacy','evaluators'];
+const inIndustry=()=>SCOPES_ON&&pageScope()==='industry';
+const scopeStories=()=>inIndustry()?stories.filter(s=>industryStories.includes(s.id)):stories;
 const palette={dark:'#192c35',accent:'#c74b2c',faint:'#dfdcd0',blue:'#32618a',teal:'#35776e',red:'#bb452f',paper:'#faf8f0'};
 function artSvg(id){
   const {dark,accent,faint,blue,teal,red,paper}=palette;
@@ -102,8 +108,8 @@ function featureLink(story,full=false){
 }
 function analysisPage(){
   setTitle('Analysis');
-  return container(headline('Stories from the filings','Analysis','Explore the patterns behind the totals. Each story links to the members, records and methods used in the comparison.',[link('ledger','Explore the filings','btn primary')])+
-    releaseLine()+gallery()+chipsAnalysisLine());
+  return container(headline('Stories from the filings','Analysis','Explore the patterns behind the totals. Each story links to the members, records and methods used in the comparison.',inIndustry()?'':[link('ledger','Explore the filings','btn primary')])+
+    releaseLine()+gallery()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
 }
 const prose=(...para)=>`<div class="prose">${para.map(t=>`<p>${t}</p>`).join('')}</div>`;
 const subhead=title=>`<h2 class="story-heading">${esc(title)}</h2>`;
@@ -152,7 +158,7 @@ function donorStory(){
   const reach=Array.from(groupBy(arr.flatMap(d=>d.items),'b').values()).filter(rs=>sum(rs)>0).length;
   const entries=arr.map(d=>({name:d.name,n:d.amount,sub:wordCount(d.recipients,'member')+' · '+wordCount(d.items.length,'record'),href:dlink(d)}));
   return prose(`The first ${halfGroup-1} employee donors, ranked by net contributions, account for ${pct(orderDonors(halfGroup-1),totalsAll.employee,1)}. Add ${esc(empDonors[halfGroup-1].name)} and the share crosses 50%. The remaining ${empDonors.length-halfGroup} donor groups account for the other ${pct(totalsAll.employee-orderDonors(halfGroup),totalsAll.employee,1)}.`)+
-    articleView('How many donors make up the total?',chart,'Each segment scales with the donor’s net amount. Figures use the study’s employee name groups and the November roster. Oct 2022 through Oct 2026, with later refunds.',select('top','Number of donors',choices,String(n)))+
+    articleView('How many donors make up the total?',chart,'Each segment scales with the donor’s net amount. Figures use the study’s employee name groups and the November roster. Contributions dated '+chanThrough('employee')+chanRefunds('employee')+'.',select('top','Number of donors',choices,String(n)))+
     subhead('One name reaches dozens of campaigns')+
     prose(`${anchor(dlink(top),esc(top.name),'textlink')} ranks first at ${cash(top.amount)} across ${top.recipients} members with a positive balance. The selected ${n===1?'donor appears':'donors appear'} in the net records of ${wordCount(reach,'distinct member')}. Counting each donor’s reach separately would count some members more than once.`)+
     articleView('Inside the selected group',rankRows(entries,{numbered:true}),'Open any contributor for reported names, affiliations and recipient committees. A record may represent one share of a joint gift. The study’s identity groupings can split or combine similar names.',select('top','Displayed donors',choices,String(n)))+
@@ -290,8 +296,8 @@ function refundsStory(){
   const original=sum(people,m=>m.originalPac);
   const refunds=descending(returned,r=>-r.amount).map(r=>({name:members.get(r.b).name,sub:date(r.date)+' · '+refundNames[r.refund],href:recordUrl(r),n:-r.amount,text:cash(r.amount)}));
   const earlier=sum(preReturns);
-  const examples=`<div class="calc"><div><span>Original employee series</span><b>${cash(earlier)}</b></div><div><span>Four reversals</span><b>${cash(sum(returned))}</b></div><div><span>Updated net</span><b>${cash(totalsAll.employee)}</b></div></div>`;
-  return prose(`The original employee table assigns ${cash(earlier)} to the November roster. Four reversals reduce it to ${cash(totalsAll.employee)}. Only three were returned by recipients. The largest reversal happened before the money could reach a campaign.`)+
+  const examples=`<div class="calc"><div><span>Original employee series</span><b>${cash(earlier)}</b></div><div><span>Four reversals</span><b>${cash(sum(returned))}</b></div>${lateRows.length?`<div><span>First filed Nov. 29 to Dec. 9, 2026</span><b>${cash(sum(lateRows))}</b></div>`:''}<div><span>Updated net</span><b>${cash(totalsAll.employee)}</b></div></div>`;
+  return prose(`The original employee table assigns ${cash(earlier)} to the November roster. Four reversals reduce it to ${cash(earlier+sum(returned))}.${lateRows.length?` ${wordCount(lateRows.length,'gift','gifts')} first filed in reports received Nov. 29 to Dec. 9, 2026 add ${cash(sum(lateRows))}, for ${cash(totalsAll.employee)}.`:''} Only three were returned by recipients. The largest reversal happened before the money could reach a campaign.`)+
     articleView('From published rows to net dollars',examples+rankRows(refunds),'Source · '+external(studyFile(sourcePaths.employee),'Original employee entries')+'. Select a refund to see its filing and possible related entries.')+
     subhead('The check that never arrived')+
     prose(`An earmark for ${memberText('bluntrochester')} appeared on the conduit’s Sept 20, 2026 report lines. A second entry on that same date reversed it. Matching identifiers link the entries. Treating the ${cash(-returned.find(r=>r.source==='conduit').amount)} as campaign money would leave out half the record.`,
@@ -327,7 +333,7 @@ function identitiesStory(){
     articleView('Amounts after partial refunds',block(partial,r=>cash(r.evidence.asReported)+' disclosed · '+cash(r.evidence.amount)+' returned '+date(r.evidence.date)),
       'These lobbyist records already include the refunds. Employee and PAC reversals appear separately as negative entries in the ledger.')+
     subhead('One more reason to read both forms')+
-    prose(`A ${anchor(recordUrl(payee),cash(payee.amount)+' disclosure','textlink')} lists “${esc(payee.recipient)}” as payee and “${esc(payee.honoree)}” as honoree. The receiving committee’s filing links the contribution to ${memberText(members.get(payee.b))}. In the recipient directory, the original payee spelling stays visible so a reader can retrace the match.`,
+    prose(`A ${anchor(recordUrl(payee),cash(payee.amount)+' disclosure','textlink')} lists “${esc(payee.recipient)}” as payee and “${esc(payee.honoree)}” as honoree. The receiving committee’s filing links the contribution to ${memberText(members.get(payee.b))}. In the recipient directory, the original payee spelling stays visible so the match can be retraced.`,
       'These are personal contributions by lobbyists registered to work for Anthropic during the relevant quarter. Registration alone cannot show that the company directed a gift.')+
     sourceLinks([link('ledger','All seven member entries','textlink',{type:'matched'}),external(studyFile(sourcePaths.ld),'Published lobbyist table'),storyLink('refunds','Other returns and voids')]);
 }
@@ -335,7 +341,7 @@ function storyPage(s){
   if(!s)return missing('analysis','analysis');
   setTitle(s.title);
   const views={...studyViews,parties:partyStory,concentration:donorStory,employers:employerStory,posts:postingStory,seats:seatsStory,identities:identitiesStory,joint:jointStory,'public-first':publicFirstStory,timing:timingStory,lobbying:lobbyingStory,overlap:overlapStory,refunds:refundsStory};
-  const more=[1,2].map(n=>stories[(s.index+n)%stories.length]);
+  const list=scopeStories(), more=[1,2].map(n=>list[(list.indexOf(s)+n)%list.length]);
   return container(bread([['analysis','Analysis'],[null,s.topic]])+
     `<article class="story"><header><div>${stamp(s.topic)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.description)}</p>
     <div class="article-meta"><span>${esc(s.period)}</span>${shared('Copy story link')}</div></div>${artSvg(s.id)}</header>
@@ -395,14 +401,14 @@ function postingStory(){
   const source='expected/analysis_'+w+'/';
   const combined=posts.both.estimates;
   const menu=tabs(windowNames,'window',w);
-  return info('<b>Draft research.</b> The study used two AI readers working independently under the same codebook. The post collection and the links between accounts, members and filings still await an independent source audit.')+
+  return info('<b>Draft research.</b> The study had two AI models classify each post separately under the same codebook. The post collection and the links between accounts, members and filings still await an independent source audit.')+
     prose(`Across both windows, ${h(combined[1]).text} of members with employee contributions posted criticism of Nvidia or Jensen Huang, compared with ${h(combined[1],1).text} of those without. But a member who never wrote about the topic also counted as someone who never criticized them.`,
       `Restrict the comparison to members who posted on the subject and the rates draw closer, to ${h(combined[2]).text} and ${h(combined[2],1).text}. The study’s topic includes Nvidia and Huang as well as advanced chip exports, diversion and smuggling involving China.`)+
     articleView('Change the time window',menu+`<p class="frame-intro">${dates[w]} · ${n} members in the study</p>`+chart,
       'The first two comparisons include all covered members. The last includes only those who posted on the subject. Odds ratios compare the gift group with the group without gifts. Intervals come from the original study. Each bar runs from 0% to 100%.')+
     subhead('Why the denominator matters')+
     prose(`In this view, ${h(first).sub} with gifts posted on the topic, as did ${h(first,1).sub} without gifts. That difference in participation changes the overall criticism rate. Among the posters, the 95% confidence interval for the odds ratio runs from ${last.lo.toFixed(2)} to ${last.hi.toFixed(2)}. It includes 1, the value for equal odds. It does not establish that the groups are identical.`,
-      'The researchers added the participation comparison after seeing the first results. Members also differ in party, committee assignments and posting frequency. These comparisons cannot show that a gift changed a post. The study classified a post as critical or hostile only when both primary readers agreed. They received no donation data or separate author labels, though a post could identify its author.')+
+      'The researchers added the participation comparison after seeing the first results. Members also differ in party, committee assignments and posting frequency. These comparisons cannot show that a gift changed a post. The study classified a post as critical or hostile only when both primary classifications agreed. The models received no donation data or separate author labels, though a post could identify its author.')+
     subhead('What went into the study')+
     prose('The first window covers all 533 members. Five lacked complete account coverage for the later window, so the hearing-week and pooled results cover 528. Collection ended just before 6:44:10 p.m. Central on December 4, 2026. The analysis keeps the original study’s frozen employee-gift indicator. The website’s later refund changes do not enter this comparison.',
       'The author also posted on the topic. Two collected posts quoted him. The study reports that setting them aside left the main member counts unchanged. '+external(studyFile('expected/author_posts_sensitivity.tsv'),'See that comparison')+'.')+

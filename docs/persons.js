@@ -272,7 +272,7 @@ function peoplePage(){
   setTitle('People');
   const part=pick(prsParts,query.part,'');
   const rows=prsOrdered.filter(p=>(!part||p.parts.includes(part))&&matches(p.search,query.q)), pg=pagination(rows.length,25);
-  const head=headline('Records','People','Everyone named in this site’s tables on Anthropic, the government, the AI safety funder, the groups that test AI, and lobbying. Each page gathers what they hold on one person.',[shared()]);
+  const head=headline('Directory','People','Everyone named in this site’s tables on Anthropic, the government, the AI safety funder, the groups that test AI, and lobbying. Each page gathers what they hold on one person.',[shared()]);
   return container(head+
     filterbar([filter('Find a person or an organization'),select('part','Section of the site',{'':'All sections',...prsParts},part)])+
     resultbar(rows.length,'of '+wordCount(prsAll.length,'person','people'),(hasFilters(['q','part'])?resetLink('people'):'')+exportButton('people',rows,prsCsv)+exportButton('people-roles',prsRoleRows().filter(r=>rows.includes(r.p)),prsRoleCsv,'Roles CSV'))+

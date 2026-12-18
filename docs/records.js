@@ -5,6 +5,9 @@ const networkRoot='https://github.com/kevinnbass/anthropic-network-money-congres
 const studyFile=(path,row)=>studyRoot+'/blob/'+sources.study+'/'+path+(row?'#L'+row:'');
 const networkFile=path=>networkRoot+'/blob/'+sources.pack+'/research/'+path;
 const em12='figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/';
+// The study's corrected members table beside its frozen one (tools/build.py: pinned, holds every late line added here); linked through
+// studyFile once the study commit the site pins holds it.
+const correctedSay=()=>{const c=sources.corrected,t='its corrected table of '+longDate(c.date);return c.linked?external(studyFile(c.path+'/NOTE.md'),t):t;};
 const sourcePaths={employee:'data/money/frozen_employee_gifts.tsv',conduit:'figures/BR1-blunt-rochester-campaign-refunds/record/conduit_lines.tsv',
   ld:'data/money/anthropic_lobbyist_gifts.tsv',pac:em12+'panel2_pac_gifts_lines.tsv',super:em12+'row5_superpacs_lines.tsv',pledge:em12+'row4_public_first.tsv',
   nonprofit:em12+'public_first_action_gave.tsv',expense:em12+'panel3_five_reports.tsv'};
@@ -114,6 +117,7 @@ function giftTable(items,options={}){
   return filters+rollup+controls+picked+(arr.length?table(rowHead,body,'records')+pag.html:noResults(path,extras));
 }
 function ledger(){
+  if(query.section==='giving')return givingView();
   setTitle('Contribution records');
   const p=committees.get(query.panel), d=donorMap.get(query.donor), m=byKey.get(query.member), t=recipientMap.get(query.payee);
   const ids=new Set(p?.voters.map(m=>m.id));
@@ -124,12 +128,12 @@ function ledger(){
   const applied=[p?.label,d?.name,m?.name,t?.name,query.month?date(query.month):null,
     query.match?'Member search “'+query.match+'”':'',query.group?'Members · '+fundingFilters[query.group]:'',
     query.combo?'Only '+groupName(query.combo):''].filter(Boolean);
-  return container(headline('Records  /  119th Congress','Contribution records',
+  return container(headline('Money  /  119th Congress','Contribution records',
     'Open a row to inspect the filing, amount and recipient as reported. The totals reflect the current filters. A refund can appear in a later month than the gift it reverses.',[shared()])+
-    recordTabs()+(!valid?info('This filter no longer matches the directory. '+resetLink()):applied.length?info('Selected · '+esc(applied.join(' · '))+' '+resetLink()):'')+
+    (!valid?info('This filter no longer matches the directory. '+resetLink()):applied.length?info('Selected · '+esc(applied.join(' · '))+' '+resetLink()):'')+
     (query.type==='returns'?note('These are standalone negative entries. Two additional lobbyist amounts already reflect partial refunds. '+link('ledger','See the net amounts','textlink',{type:'partial'})+'.'):'')+
     (['matched','partial'].includes(query.type)?note('The ledger uses the amount attributed to each member. Open an entry to compare both disclosures. '+storyLink('identities','Read how the records match')+'.'):'')+
-    giftTable(items,{global:true})+sourceNote());
+    givingPointer()+giftTable(items,{global:true})+sourceNote());
 }
 function evidenceNote(r){
   const x=r.evidence;
@@ -149,6 +153,7 @@ function evidenceNote(r){
 
 function noteFor(r){
   if(r.refund==='conduit'||r.reversed==='conduit')return 'The conduit reversed this earmark on the same day. The paired entries net to zero. The evidence does not show that the campaign received this money.';
+  if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026; added from the gifts study’s list of late lines, which its frozen table does not hold; '+correctedSay()+' adds them.'+(r.basis==='joint'?' The gift stands whole at the joint fundraising committee: its shares are not yet filed.':'');
   if(r.added)return 'Refund added from the committee’s filing; the study’s table does not hold it yet. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='recipient')return 'The receiving committee filed a refund. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='void'||r.reversed==='void')return 'The PAC voided a payment. This ledger keeps the disbursement and the negative entry so that the void reduces the balance once.';
@@ -217,7 +222,7 @@ function outsidePage(){
     <th scope="row">${anchor(recordUrl(r),esc(fmtReported(r.name)),'table-name')}</th>
     <td class="reported" data-label="${isExpense?'Quarter':'Recipient'}">${esc(isExpense?r.quarter:fmtReported(r.recipient))}</td>
     <td class="moneycol">${anchor(recordUrl(r),`<b>${cash(r.amount)}</b>`)}</td></tr>`).join('');
-  return container(headline('Financial records','Other money','Explore super PAC receipts, company announcements, nonprofit transfers and lobbying reports separately. None goes into the member contribution balances.',[shared()])+recordTabs()+
+  return container(headline('Money','Other money','Explore super PAC receipts, company announcements, nonprofit transfers and lobbying reports separately. None goes into the member contribution balances.',[shared()])+
     filterbar([select('by','Record category',otherTypes,k),filter('Search filings'),fyear(base)])+
     `<section class="record-stat">${stamp(otherTypes[k])}<h2>${cash(sum(rows))} ${isAnnouncement?'announced':isExpense?'in expenses':'in receipts'}</h2>${note(outsideNotes[k])}
     ${links([link('analysis/'+(isExpense?'lobbying':'public-first'),'Read the analysis','textlink'),isExpense?'':link('funds','Browse outside committees','textlink')])}</section>`+
@@ -273,7 +278,7 @@ function widePage(){
   const pag=pagination(arr.length);
   const rows=pag.take(arr).map(x=>`<tr ${rowLink(href('network/'+x.id))}><th scope="row">${anchor(href('network/'+x.id),`<strong>${esc(x.name)}</strong><small>${esc(netSub(x))}</small>`,'table-name')}</th>
     ${Object.entries(networkTypes).map(([k,l])=>`<td data-label="${l}" class="moneycol">${moneyCell(x[k])}</td>`).join('')}</tr>`).join('');
-  return container(headline('Financial records  /  Separate study','Wider network',networkText,[shared()])+recordTabs()+
+  return container(headline('Separate study','Wider network',networkText,[shared()])+
     info(wideWarning+' '+link('methodology','Scope and dates','textlink')+'.')+
     filterbar([filter('Search members and candidates'),select('cohort','Cohort',{'':'All cohorts',...netCohorts}),select('by','Has funding',{'':'All records',...networkTypes}),fchamber(),fstate()])+
     resultbar(arr.length,'people and candidates',(hasFilters(['q','by','house','state','cohort'])?resetLink():'')+resultOrder(opts,'t1')+exportButton('wider-network',arr,networkCsv))+
@@ -326,8 +331,8 @@ function fundsPage(){
   const head=sortable('Committee','name','super','namecol')+sortable('Employee receipts','super','super')+sortable('Public First Action','nonprofit','super');
   const rows=arr.map(f=>`<tr ${rowLink(href('fund/'+f.id))}><th scope="row">${anchor(href('fund/'+f.id),`<strong>${esc(f.name)}</strong><small>${esc(f.id)}</small>`,'table-name')}</th>
     <td class="moneycol" data-label="Employee receipts">${cash(f.super||null)}</td><td class="moneycol" data-label="Public First Action">${cash(f.nonprofit||null)}</td></tr>`).join('');
-  return container(headline('Committee explorer  /  2025–26','Outside committees','These organizations appear in two sets of filings. One covers super PAC receipts from people listing Anthropic as employer. The other covers receipts from the nonprofit Public First Action.',[shared()])+
-    primaryTabs()+filterbar([filter('Find a committee, donor or FEC ID'),select('type','Receipt source',{'':'All committees',super:'Employee receipts',nonprofit:'Public First Action'})])+
+  return container(headline('Money  /  2025–26','Outside committees','These organizations appear in two sets of filings. One covers super PAC receipts from people listing Anthropic as employer. The other covers receipts from the nonprofit Public First Action.',[shared()])+
+    filterbar([filter('Find a committee, donor or FEC ID'),select('type','Receipt source',{'':'All committees',super:'Employee receipts',nonprofit:'Public First Action'})])+
     resultbar(arr.length,'committees',(hasFilters(['q','type'])?resetLink():'')+resultOrder(names,'super')+exportButton('outside-committees',arr,fundCsv))+
     (arr.length?table(head,rows,'directory funds-grid'):noResults())+
     note('A dash means the study has no entry for this committee in that series. These figures cannot establish the original source of money transferred by the nonprofit. '+link('analysis/public-first','Read the analysis','textlink')+'.'));

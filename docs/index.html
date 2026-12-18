@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#faf9f5">
-  <meta name="description" content="Explore the people and organizations behind AI policy. Follow campaign contributions, AI bills, committee hearings, lobbying disclosures and research funding in Capitol Ledger.">
-  <title>Anthropic &amp; Congress · Capitol Ledger</title>
+  <meta name="description" content="Public records on the money, the people and the rules around frontier AI. Follow campaign contributions, AI bills, lobbying disclosures, former officials, chip exports and research funding in Frontier Ledger.">
+  <title>Public records on frontier AI · Frontier Ledger</title>
   <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./posted.css">
   <script defer src="./data/main.js"></script>
   <script defer src="./data/panels.js"></script>
   <script defer src="./data/policy.js"></script>
@@ -18,6 +19,10 @@
   <script defer src="./data/safety.js"></script>
   <script defer src="./data/persons.js"></script>
   <script defer src="./data/chips.js"></script>
+  <script defer src="./data/posted.js"></script>
+  <script defer src="./data/signals.js"></script>
+  <script defer src="./data/story.js"></script>
+  <script defer src="./data/giving.js"></script>
   <script defer src="./core.js"></script>
   <script defer src="./explore.js"></script>
   <script defer src="./records.js"></script>
@@ -31,6 +36,11 @@
   <script defer src="./metr.js"></script>
   <script defer src="./chips.js"></script>
   <script defer src="./release.js"></script>
+  <script defer src="./posted.js"></script>
+  <script defer src="./patterns.js"></script>
+  <script defer src="./sweep.js"></script>
+  <script defer src="./giving.js"></script>
+  <script defer src="./front.js"></script>
   <script defer src="./app.js"></script>
 </head>
 <body>
@@ -38,14 +48,14 @@
   <header id="header"></header>
   <main id="main" tabindex="-1">
     <div class="opening wrap inner">
-      <strong>Capitol Ledger</strong>
+      <strong>Frontier Ledger</strong>
       <p>Opening the interactive records…</p>
       <p>If loading stalls, refresh the page or <a class="textlink" href="./directory.html">open the text directory</a>.</p>
     </div>
     <noscript>
       <style>.opening{display:none}</style>
       <div class="wrap inner">
-      <h1>Anthropic &amp; Congress</h1>
+      <h1>Frontier Ledger</h1>
       <p><a class="btn primary" href="./directory.html">Open the funding directory</a></p>
       <p>Use a browser with JavaScript for the interactive explorer. The data behind this site are also available in the
       <a href="https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/f57d4627b4b1ad0da5fc7a874dd8ebfdc38a688b/data/money">campaign contribution tables</a> and
@@ -55,7 +65,7 @@
   </main>
   <footer id="foot"></footer>
   <dialog id="drawer" aria-labelledby="paneltitle"></dialog>
-  <dialog id="searchbox" aria-label="Search Capitol Ledger"></dialog>
+  <dialog id="searchbox" aria-label="Search Frontier Ledger"></dialog>
   <div id="notice" role="status" aria-live="polite"></div>
 </body>
 </html>

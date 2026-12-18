@@ -80,7 +80,7 @@ function chipMissing(){
 }
 function chipsPage(){
   setTitle('Chips and Nvidia');
-  return container(headline('Records','Chips and Nvidia',`Exports of advanced AI chips to China, ${chipYears[0]} to ${chipYears.at(-1)}: ${count(chipEvents.length)} dated events, each with its source, and ${numberWord(chipStudies.length)} published studies on the subject.`,[shared()])+
+  return container(headline('Chips','Chips and Nvidia',`Exports of advanced AI chips to China, ${chipYears[0]} to ${chipYears.at(-1)}: ${count(chipEvents.length)} dated events, each with its source, and ${numberWord(chipStudies.length)} published studies on the subject.`,[shared()])+
     chipIntro()+chipShortList()+chipTimeline()+chipStudiesTable()+chipAlso()+chipMissing()+
     note(`The timeline holds only events whose source was opened and saved on ${longDate(chipData.read)}.`)+
     sourceLinks([link('safety','AI safety funding','textlink'),storyLink('chips'),link('data','Download data','textlink')]));
@@ -91,4 +91,4 @@ const chipsSheets=sheet=>band('Chips and Nvidia')+
   sheet('Chips and Nvidia: events','Dated events on exports of advanced AI chips to China, each with its source, quote and the study that cites it.','chips-events',chipEvents,chipEventCsv)+
   sheet('Chips and Nvidia: studies','Published studies on the subject, with their pages and repositories and the number of events that name each.','chips-studies',chipStudies,chipStudyCsv);
 const chipsMatch=q=>matches(norm('chips and nvidia export controls china h20 h200 timeline smuggling megaspeed huang'),q);
-const chipsFound=q=>chipsMatch(q)?searchSection('Records',[1],()=>found(href('chips'),'Chips and Nvidia','Timeline of chip exports to China · '+chipEvents.length+' events','receipt'),'chips',q,1):'';
+const chipsFound=q=>chipsMatch(q)?searchSection('Chips',[1],()=>found(href('chips'),'Chips and Nvidia','Timeline of chip exports to China · '+chipEvents.length+' events','receipt'),'chips',q,1):'';

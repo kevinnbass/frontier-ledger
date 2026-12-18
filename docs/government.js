@@ -3,14 +3,14 @@
 const gov=data.government;
 const numberWord=n=>['zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve'][n]||count(n);
 const capital=s=>s[0].toUpperCase()+s.slice(1);
-const govViews={'':'Overview',people:'Former officials',timeline:'Timeline',biden:'Biden’s AI officials',firms:'Firms and offices'};
+// The tabs come from the one table of sections in core.js.
+const govViews=Object.fromEntries(sectionNamed('government').tabs.map(t=>[t.path.split('/')[1]||'',t.label]));
 const govKinds={white_house:'White House',state:'State Department',defense:'Defense',intelligence:'Intelligence',commerce:'Commerce',homeland:'Homeland Security',justice:'Justice',treasury:'Treasury',energy:'Energy',other_executive:'Other agencies',congress:'Congress'};
 const govLobbyist=indexBy(atlas.lobbyists);
 const govPeople=sorted(gov.people.map(r=>({...govLobbyist.get(r.id),...r})),r=>titleName(r.name));
 for(const r of govPeople)r.search=norm(r.name+' '+r.firm+' '+r.words+' '+r.kinds.map(k=>govKinds[k]).join(' '));
 const govMe=gov.rivals.find(r=>r.name==='Anthropic');
 const govNow=gov.council.filter(r=>r.now), govServed=govNow.filter(r=>r.posts.some(k=>k!=='congress'));
-const govTabs=()=>`<nav class="tabs subnav" aria-label="Government pages">${Object.entries(govViews).map(([k,label])=>activeLink('government'+(k&&'/'+k),label,(param||'')===k)).join('')}</nav>`;
 const govMeasures={white_house:'White House',executive:'Any federal agency',congress:'Congress'};
 const govRate=(r,k)=>r[k]/r.all;
 const govRateCsv=r=>({company:r.name,lobbyists_named:r.all,in_house:r.staff,past_post_listed:r.posted,white_house:r.white_house,any_federal_agency:r.executive,state:r.state,defense:r.defense,intelligence:r.intelligence,commerce:r.commerce,homeland:r.homeland,justice:r.justice,treasury:r.treasury,other_agencies:r.other_executive,congress:r.congress});
@@ -39,17 +39,21 @@ const govGroups2={board:'Board and trustees',staff:'Staff',council:'Advisory cou
 const govCircle=sorted(gov.circle.map(r=>{const l=r.id&&govLobbyist.get(r.id);return {...r,show:l?titleName(r.name):r.name,l,quarters:r.id&&govPeople.find(p=>p.id===r.id).quarters};}),r=>r.show.split(' ').at(-1)+r.show);
 for(const r of govCircle)r.search=norm([r.show,r.role,r.posts,r.also||'',govGroups2[r.group],r.l?r.l.firm:'',...r.kinds.map(k=>govKinds[k])].join(' '));
 const govAround=govCircle.filter(r=>r.group!=='away');
+// White House, State Department, defense and intelligence: people around Anthropic with a post in any of the four, and its lobbyists who list one.
+const govFour=['white_house','state','defense','intelligence'], govInFour=r=>r.kinds.some(k=>govFour.includes(k));
+const govFourHeld=govAround.filter(govInFour).length, govFourLobby=govPeople.filter(govInFour).length;
 const govHeld=k=>govAround.filter(r=>r.kinds.includes(k)).length;
+const govOfficeRows=()=>descending(Object.keys(govKinds).filter(k=>k!=='congress'&&govHeld(k)).map(k=>({k,n:govHeld(k)})),r=>r.n-(r.k==='other_executive'?1000:0)).map(r=>({name:govKinds[r.k],n:r.n,text:String(r.n),href:href('government/people',{kind:r.k}),k:r.k,cls:['white_house','state'].includes(r.k)?'employee':'pac'}));
 function govOffices(){
-  const rows=descending(Object.keys(govKinds).filter(k=>k!=='congress'&&govHeld(k)).map(k=>({k,n:govHeld(k)})),r=>r.n-(r.k==='other_executive'?1000:0)).map(r=>({name:govKinds[r.k],n:r.n,text:String(r.n),href:href('government/people',{kind:r.k}),cls:['white_house','state'].includes(r.k)?'employee':'pac'}));
+  const rows=govOfficeRows();
   return articleView(`Where ${govAround.length} people around Anthropic had worked`,rankRows(rows),`Staff, directors, trustees, advisers and lobbyists who held a federal executive post, at any time. A person who served in two places counts in both. The White House count includes the National Security Council, the budget office, the Council of Economic Advisers and the offices for science and drug policy. Jobs in Congress and seats on advisory boards are not counted. The list comes from public pages and is not complete, and no such list was made for other companies.`,link('government/people','See every person','btn subtle'));
 }
 function govOverview(){
   const wh=govPeople.filter(r=>r.kinds.includes('white_house')).length;
-  return prose(`At least ${govAround.length} people who lobby for Anthropic, work for it, direct it or advise it, or once did, have held a post in the federal executive branch. Of these, ${govHeld('white_house')} served in the White House and ${numberWord(govHeld('state'))} at the State Department.`,
+  return prose(`At least ${govAround.length} people who lobby for Anthropic, work for it, direct it or advise it, or once did, have held a post in the federal executive branch. Of these, ${govHeld('white_house')} served in the White House and ${numberWord(govHeld('state'))} at the State Department. With defense and intelligence added, ${count(govFourHeld)} held a post in at least one of the four.`,
       'In 2026 the company fought the Pentagon in two courts, and the Commerce Department put two of its models under an export license rule for 18 days. Its chief executive also dined with President Trump and signed an accord at the White House.')+
     govOffices()+
-    prose(`Other companies can be compared on one group, their lobbyists. Reports name ${govMe.all} people who lobbied for Anthropic, and ${numberWord(wh)} of them list a past post in the White House. That is a larger share than at any of the five other companies checked here.`)+govComparison()+
+    prose(`Other companies can be compared on one group, their lobbyists. Reports name ${govMe.all} people who lobbied for Anthropic, and ${numberWord(wh)} of them list a past post in the White House. That is a larger share than at any of the five other companies checked here. With the State Department, defense and intelligence added, ${count(govFourLobby)} of the ${govMe.all} list a post in at least one of the four.`)+govComparison()+
     `<section class="gov-events">${band('Key dates',link('government/timeline','All '+gov.events.length+' events','textlink'))}${govEventList(gov.events.filter(r=>r.key))}${note(govEventNote)}</section>`+
     `<div class="gov-next">${[['people','Former officials',`${govAround.length} people, the posts they held and their role at Anthropic.`],['biden','Biden’s AI officials','Where 27 people went when the administration ended.'],['firms','Firms and offices','What Anthropic and nine firms reported each quarter, and the offices they named.']].map(([k,t,s])=>`<div>${link('government/'+k,t,'table-link')}${caption(esc(s))}</div>`).join('')}</div>`;
 }
@@ -123,7 +127,7 @@ const govSheets=sheet=>band('Government')+
   sheet('Dated events','Anthropic and the government from July 2025 through December 2026.','government-timeline',gov.events,govEventCsv);
 const govGuide=()=>['Government','• Amounts in lobbying-reports must not be added across registrants. Anthropic’s own figure includes what it paid its firms.','• The posts in lobbyists-by-company overlap. One person can have served in several places.',''];
 const govMethods=()=>[['government','Government',prose(
-    `The past posts come from federal lobbying reports. The law requires a lobbyist to list certain government jobs held in the last 20 years. For Anthropic and five other companies, we took every person named on a report from 2023 through the third quarter of 2026, as published on December 12, 2026, and read every post they listed. Two separate passes agreed on all but 11 of 2,456 entries, and those 11 were settled on the words of the report.`,
+    `The past posts come from federal lobbying reports. The law requires a lobbyist to list certain government jobs held in the last 20 years. For Anthropic and five other companies, the count takes every person named on a report from 2023 through the third quarter of 2026, as published on December 12, 2026, and every post they listed. Two separate passes agreed on all but 11 of 2,456 entries, and those 11 were settled on the words of the report.`,
     'The share for each company counts people, not time or money. A large company names more lobbyists, most of them at outside firms with many clients. Nvidia, Google, Microsoft and Amazon are there because they also sell AI or the chips behind it. Goldman Sachs is there as a company outside the industry. One of its lobbyists lists a post as an assistant to a director of media affairs and names no office. It is not counted as a White House post. If it was one, Goldman’s count is 2 of 46.',
     'The 27 Biden officials were taken from White House and Commerce Department pages before anyone looked up where they went. Where a person now works comes from the employer’s page, a public biography, a government filing or a news report. When nothing settled it, the table says so.',
     'The quarterly table uses the newest version of each report. The timeline uses company statements, lobbying reports and news reports, and each event links to its source.')+
@@ -135,5 +139,5 @@ function governmentPage(){
     timeline:['Anthropic and the administration, by date','Contracts, court cases, limits on its models, meetings and people.'],
     biden:['Where Biden’s AI officials went','Three of 27 went to Anthropic.'],firms:['Firms and offices','Every quarterly lobbying report for Anthropic since 2023.']};
   setTitle(titles[view][0]);
-  return container(headline(view?'Government  /  '+govViews[view]:'Government',titles[view][0],titles[view][1],[shared()])+govTabs()+{'':govOverview,people:govPeoplePage,timeline:govTimelinePage,biden:govBidenPage,firms:govFirmsPage}[view]());
+  return container(headline(view?'Government  /  '+govViews[view]:'Government',titles[view][0],titles[view][1],[shared()])+{'':govOverview,people:govPeoplePage,timeline:govTimelinePage,biden:govBidenPage,firms:govFirmsPage}[view]());
 }

@@ -51,7 +51,7 @@ function membersPage(){
     selected+filterbar([filter('Find a member, state or district'),...commonFilters(),
       select('by','Funding source',fundingFilters)])+sumPanel+
     resultbar(arr.length,'of '+people.length+' members',all+resultOrder(memberSort,field)+exportButton('members',arr,membersCsv))+
-    memberList(arr,{def:field})+sourceNote()+note(zeroNote+' '+link('network','Look up former members and other candidates','textlink')+'.'));
+    memberList(arr,{def:field})+note(link('patterns','Money and actions: each member’s money and dated acts on record, in one table','textlink'))+sourceNote()+note(zeroNote+' '+link('network','Look up former members and other candidates','textlink')+'.'));
 }
 
 function comparePage(){
@@ -103,7 +103,7 @@ function committeesPage(){
   }).join('');
   return container(headline('Committee explorer','Congressional committees',
     'See contributions linked to members who sit on each panel. The panels receive none of the amounts shown here. Members serve on multiple panels, so panel totals overlap.',[shared()])+
-    primaryTabs()+filterbar([filter('Find a committee or topic'),select('scope','Roster',opts,kind),select('house','Chamber',{'':'All chambers',House:'House',Senate:'Senate',Joint:'Joint'}),select('by','Measure reach by',Object.fromEntries(channelOrder.map(k=>[k,reachLabel(k)])),c)])+
+    filterbar([filter('Find a committee or topic'),select('scope','Roster',opts,kind),select('house','Chamber',{'':'All chambers',House:'House',Senate:'Senate',Joint:'Joint'}),select('by','Measure reach by',Object.fromEntries(channelOrder.map(k=>[k,reachLabel(k)])),c)])+
     resultbar(rows.length,'panels',(hasFilters()?resetLink():'')+resultOrder(order,c)+exportButton('panels',rows,panelCsv))+
     (rows.length?table(head,body,'directory panels-grid')+pag.html:noResults())+
     note('Reach counts members with a positive net balance in the selected source. '+link('analysis/seats','Compare panels with their chamber','textlink')+'.')+
@@ -163,7 +163,7 @@ function recipientsPage(){
   const head=sortable('Reported recipient','name',basis,'namecol')+channelOrder.map(c=>sortable(chan[c],c,basis)).join('');
   const rows=pag.take(arr).map(t=>`<tr ${rowLink(rlink(t))}><th scope="row">${anchor(rlink(t),`<strong>${esc(t.name)}</strong><small>${esc(payeeIntro(t))}</small>`,'table-name')}</th>
       ${channelOrder.map(c=>`<td data-label="${chan[c]}" class="moneycol">${totalBar(t.totals[c],max[c],c)}</td>`).join('')}</tr>`).join('');
-  return container(headline('Committee explorer','Campaign recipients','Follow the money to campaign committees, leadership PACs, joint fundraising committees and other payees named in lobbyist reports.',[shared()])+primaryTabs()+
+  return container(headline('Money','Campaign recipients','Follow the money to campaign committees, leadership PACs, joint fundraising committees and other payees named in lobbyist reports.',[shared()])+
     filterbar([filter('Find a recipient, member or FEC ID'),select('kind','Recipient type',kinds),fchannel()])+
     resultbar(arr.length,'recipients',(hasFilters(['q','kind','by'])?resetLink():'')+resultOrder(orderOptions,basis)+exportButton('recipients',arr,payeeCsv))+
     (arr.length?table(head,rows,'directory')+pag.html:noResults())+
@@ -196,7 +196,7 @@ function donorsPage(){
   const rows=pag.take(ordered).map(d=>`<tr ${rowLink(dlink(d))}><th scope="row">${anchor(dlink(d),`<strong>${esc(d.name)}</strong><small>${esc(donorSub(d))}</small>`,'table-name')}</th>
     <td class="channelcol" data-label="Source">${badge(d.channel)}</td><td data-label="Members" class="moneycol">${d.recipients}</td><td data-label="Records" class="moneycol">${d.items.length}</td>
     <td data-label="Amount" class="moneycol"><b>${cash(d.amount)}</b></td></tr>`).join('');
-  return container(headline('Contribution explorer','Donors','Look up an employee, registered lobbyist or AnthroPAC. Each entry shows the reported names, the recipients and the filings that support the amount.',[link('ledger','View records','btn primary'),shared()])+
+  return container(headline('Money','Donors','Look up an employee, registered lobbyist or AnthroPAC. Each entry shows the reported names, the recipients and the filings that support the amount.',[link('ledger','View records','btn primary'),shared()])+
     filterbar([filter('Find a donor or lobbying firm'),fchannel()])+
     resultbar(arr.length,'contributor entries',(hasFilters()?resetLink():'')+resultOrder(opts,'amount')+exportButton('donors',ordered,donorCsv))+
     (arr.length?table(head,rows,'directory donors-grid')+pag.html:noResults())+
@@ -217,7 +217,7 @@ function donorPage(d){
   const summary=stats([entry('Net amount',cash(d.amount),wordCount(d.items.length,'record'),d.channel),entry('Members reached',d.recipients,'With a positive balance'),entry('Reported payees',unique(list.map(x=>x.payee)).length,'Across the member roster')]);
   const split=vals.length>8;
   const recipientPanel=`<div class="compact-ranks ${kind}">${vals.map(({m,value,n})=>anchor(mlink(m),byline(m,38)+`<span class="chartbar"><i style="width:${width(value,vals[0].value)}"></i></span><b>${cash(value)}</b>`)).join('')}</div>`;
-  return container(head+summary+donorContext(d)+namesBox+band('Members in the records',caption(wordCount(vals.length,'member')))+
+  return container(head+summary+donorContext(d)+namesBox+givingDonor(d)+band('Members in the records',caption(wordCount(vals.length,'member')))+
     (split?details('Show all members and amounts',recipientPanel):recipientPanel)+band('Contribution records')+giftTable(d.items,{path:'donor/'+d.id,file:d.id,channel:kind}));
 }
 function details(title,html,open=false){return `<details class="details" ${open?'open':''}><summary>${esc(title)}</summary><div>${html}</div></details>`;}
@@ -234,7 +234,7 @@ function memberPage(m){
     `<div class="profile-intro">${face(m,116,false)}<div>${stamp(chamberNames[m.chamber]+'  /  '+shortSeat(m))}
     <h1>${esc(m.name)}</h1><div class="identity">${party(m)} ${parties[m.party]} <span>·</span> ${esc(stateNames[m.state])} <span>·</span> ${district(m)}</div></div>
     ${links([link('compare','Compare','btn subtle small',{m0:m.key,m1:comp.key}),shared()],'actions')}</div>`+
-    caption('Seat and party on Nov 26, 2026. '+decNote(m))+
+    caption('Seat and party on Nov 26, 2026. '+decNote(m))+patternsBlock(m)+
     channelTally(m.items,{to:k=>mlink(m,{view:'records',by:k}),sub:(k,rows)=>{
       const pos=standing(m,people,k);
       return (pos?'Rank '+pos+' of '+people.length:'No net amount')+' · '+wordCount(rows.length,'record');

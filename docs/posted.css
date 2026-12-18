@@ -1,0 +1,25 @@
+/* Stories told in cards (posted.js): the posted card images, the month bars of the dated table, the index of the sets. */
+.posted-card{margin:34px 0;padding-top:18px;border-top:1px solid var(--line)}
+.posted-head{display:flex;flex-direction:column;gap:4px;margin:0 0 12px}
+.posted-img{display:block;max-width:560px}
+.posted-img img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.posted-diff,.posted-read{display:block}
+.posted-read{color:var(--muted)}
+.posted-names{margin:18px 0 0}
+.posted-named td small{display:block}
+.posted-bar{display:block;width:100%;height:8px;margin:0 0 4px;background:var(--soft)}
+.posted-bar i{display:block;height:100%}
+.posted-timeline td small{display:block;margin:2px 0}
+.posted-outside td small{display:block}
+/* the first section after the opening paragraphs has the space other sections have above their heading (.staff-group+.staff-group) */
+.posted-page .prose+.posted-cards{margin-top:48px}
+.posted-page .staff-group>h3{margin:26px 0 10px}
+/* every cell of a row starts at the top; an amount cell is a cell, not a flex box, so it lines up with the others */
+.posted-page tbody :is(th,td){vertical-align:top}
+.posted-page tbody .table-name{justify-content:flex-start}
+@media(min-width:731px){.posted-page :is(th,td).amount{display:table-cell;text-align:right}}
+.posted-files{display:flex;flex-wrap:wrap;gap:6px 16px}
+.posted-more{margin:10px 0 0}
+.posted-thumb{display:block;width:100%;max-width:180px;height:220px;object-fit:cover;object-position:top;border:1px solid var(--line)}
+.posted-group{margin:28px 0}
+.posted-list p,.posted-page td,.posted-page th,.posted-page .note{overflow-wrap:anywhere}

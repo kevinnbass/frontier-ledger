@@ -1,37 +1,42 @@
-# Capitol Ledger
+# Frontier Ledger
 
-**[Explore Anthropic & Congress](https://kevinnbass.github.io/capitol-ledger/)**
+**[Open Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/)**
 
-Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. Use the [28 analyses](https://kevinnbass.github.io/capitol-ledger/#/analysis) to explore questions about contributions, legislation, lobbying and AI research.
+Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source. The front page tells the story one point at a time, and each point opens its records. [Capitol Ledger](https://kevinnbass.github.io/frontier-ledger/#/congress) is the section on Congress.
+
+Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. Use the [28 analyses](https://kevinnbass.github.io/frontier-ledger/#/analysis) to explore questions about contributions, legislation, lobbying and AI research.
 
 | Explore | What you can do |
 | --- | --- |
-| [Members](https://kevinnbass.github.io/capitol-ledger/#/members) | Compare profiles and follow contributions to campaign committees. |
-| [Bills](https://kevinnbass.github.io/capitol-ledger/#/bills) | Find AI and chip export bills since 2013, with sponsors, dates and status. |
-| [Who could stop a release?](https://kevinnbass.github.io/capitol-ledger/#/release) | Read the bills, laws and rules that answer one question: could anyone in government stop or delay the first release of an AI model? |
-| [Statements and staff](https://kevinnbass.github.io/capitol-ledger/#/statements) | Read what members have said about Anthropic. See staff moves and three privately funded trips. |
-| [Organizations](https://kevinnbass.github.io/capitol-ledger/#/organizations) | Follow the records for 140 companies, nonprofits, public agencies, research groups and other organizations. |
-| [AI safety funding](https://kevinnbass.github.io/capitol-ledger/#/safety) | Search the grants of one large funder and see its ties to Anthropic. |
-| [Chips and Nvidia](https://kevinnbass.github.io/capitol-ledger/#/chips) | Follow dated events on exports of advanced AI chips to China, each with its source, and the published studies they draw on. |
-| [Committees](https://kevinnbass.github.io/capitol-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
-| [Analysis](https://kevinnbass.github.io/capitol-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
-| [Records](https://kevinnbass.github.io/capitol-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
-| [Download data](https://kevinnbass.github.io/capitol-ledger/#/data) | Get 79 CSV tables, their field guide and a printable directory. |
+| [Capitol Ledger](https://kevinnbass.github.io/frontier-ledger/#/congress) | Start here for Congress: totals by source, top recipients and funding by state. |
+| [Government](https://kevinnbass.github.io/frontier-ledger/#/government) | See which people around Anthropic held federal posts, and follow dated events and lobbying reports. |
+| [People](https://kevinnbass.github.io/frontier-ledger/#/people) | Find one page for each person named in the tables. |
+| [Members](https://kevinnbass.github.io/frontier-ledger/#/members) | Compare profiles and follow contributions to campaign committees. |
+| [Bills](https://kevinnbass.github.io/frontier-ledger/#/bills) | Find AI and chip export bills since 2013, with sponsors, dates and status. |
+| [Who could stop a release?](https://kevinnbass.github.io/frontier-ledger/#/release) | Read the bills, laws and rules that answer one question: could anyone in government stop or delay the first release of an AI model? |
+| [Statements and staff](https://kevinnbass.github.io/frontier-ledger/#/statements) | Read what members have said about Anthropic. See staff moves and three privately funded trips. |
+| [Organizations](https://kevinnbass.github.io/frontier-ledger/#/organizations) | Follow the records for 140 companies, nonprofits, public agencies, research groups and other organizations. |
+| [AI safety funding](https://kevinnbass.github.io/frontier-ledger/#/safety) | Search the grants of one large funder and see its ties to Anthropic. |
+| [Chips and Nvidia](https://kevinnbass.github.io/frontier-ledger/#/chips) | Follow dated events on exports of advanced AI chips to China, each with its source, and the published studies they draw on. |
+| [Committees](https://kevinnbass.github.io/frontier-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
+| [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
+| [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 100 CSV tables, their field guide and a printable directory. |
 
 ## New in the December 17, 2026 edition
 
-- Search [601 bills](https://kevinnbass.github.io/capitol-ledger/#/bills). The list has 570 whose titles name AI or a use of it, such as deepfakes or chatbots, 22 on chip exports and the 41 named in lobbying reports for Anthropic. Some belong to more than one group. It comes from the government's own status files for every bill since 2013.
-- See [who pays for AI safety work](https://kevinnbass.github.io/capitol-ledger/#/safety). Coefficient Giving, formerly Open Philanthropy, has awarded 639 grants for work on advanced AI, worth $1.12 billion. The pages show the people who have held roles at both it and Anthropic, the groups led by Anthropic's trustees, the 16 testing groups it has paid and [65 people](https://kevinnbass.github.io/capitol-ledger/#/safety/people) with roles on both sides.
-- See [54 people around Anthropic](https://kevinnbass.github.io/capitol-ledger/#/government/people) who have held federal executive posts. Of these, 34 served in the White House and ten at the State Department.
-- Follow [47 dated events](https://kevinnbass.github.io/capitol-ledger/#/government/timeline) between the company and the government, from contracts to the dispute with the Pentagon.
-- Compare [the firms that lobby for Anthropic](https://kevinnbass.github.io/capitol-ledger/#/government/firms), the offices they reported contacting and the past posts their lobbyists list, with five other companies beside them.
-- Read [158 statements](https://kevinnbass.github.io/capitol-ledger/#/statements) by 81 members about Anthropic, its models or its chief executive. Each one quotes and links to the original.
-- See [22 joint letters](https://kevinnbass.github.io/capitol-ledger/#/letters) that name Anthropic, with all 194 signers.
-- See [who worked for a member](https://kevinnbass.github.io/capitol-ledger/#/staff) before lobbying for Anthropic, and the [travel forms](https://kevinnbass.github.io/capitol-ledger/#/travel) for three trips whose sponsors include groups in the funding records.
-- Compare the [Senate Banking hearing](https://kevinnbass.github.io/capitol-ledger/#/analysis/hearing) with the rest of the Senate. See which people the webcast captions identify and how refunds change the totals.
-- [Trace nine chip bills](https://kevinnbass.github.io/capitol-ledger/#/analysis/chips) into a defense proposal and read [what lobbyists reported](https://kevinnbass.github.io/capitol-ledger/#/analysis/frontier) about the FRONTIER Act.
-- Compare [state campaigns](https://kevinnbass.github.io/capitol-ledger/#/analysis/states), inspect [the 15 signatures on the Nvidia letter](https://kevinnbass.github.io/capitol-ledger/#/analysis/letter) or explore [the AI evaluation field](https://kevinnbass.github.io/capitol-ledger/#/analysis/evaluators).
-- Look up a person’s career, service dates and related records. The [wider index](https://kevinnbass.github.io/capitol-ledger/#/network) covers 1,085 people and includes the members in the main directory. An index entry can have no counted transactions.
+- Search [601 bills](https://kevinnbass.github.io/frontier-ledger/#/bills). The list has 570 whose titles name AI or a use of it, such as deepfakes or chatbots, 22 on chip exports and the 41 named in lobbying reports for Anthropic. Some belong to more than one group. It comes from the government's own status files for every bill since 2013.
+- See [who pays for AI safety work](https://kevinnbass.github.io/frontier-ledger/#/safety). Coefficient Giving, formerly Open Philanthropy, has awarded 639 grants for work on advanced AI, worth $1.12 billion. The pages show the people who have held roles at both it and Anthropic, the groups led by Anthropic's trustees, the 16 testing groups it has paid and [65 people](https://kevinnbass.github.io/frontier-ledger/#/safety/people) with roles on both sides.
+- See [54 people around Anthropic](https://kevinnbass.github.io/frontier-ledger/#/government/people) who have held federal executive posts. Of these, 34 served in the White House and ten at the State Department.
+- Follow [47 dated events](https://kevinnbass.github.io/frontier-ledger/#/government/timeline) between the company and the government, from contracts to the dispute with the Pentagon.
+- Compare [the firms that lobby for Anthropic](https://kevinnbass.github.io/frontier-ledger/#/government/firms), the offices they reported contacting and the past posts their lobbyists list, with five other companies beside them.
+- Read [158 statements](https://kevinnbass.github.io/frontier-ledger/#/statements) by 81 members about Anthropic, its models or its chief executive. Each one quotes and links to the original.
+- See [22 joint letters](https://kevinnbass.github.io/frontier-ledger/#/letters) that name Anthropic, with all 194 signers.
+- See [who worked for a member](https://kevinnbass.github.io/frontier-ledger/#/staff) before lobbying for Anthropic, and the [travel forms](https://kevinnbass.github.io/frontier-ledger/#/travel) for three trips whose sponsors include groups in the funding records.
+- Compare the [Senate Banking hearing](https://kevinnbass.github.io/frontier-ledger/#/analysis/hearing) with the rest of the Senate. See which people the webcast captions identify and how refunds change the totals.
+- [Trace nine chip bills](https://kevinnbass.github.io/frontier-ledger/#/analysis/chips) into a defense proposal and read [what lobbyists reported](https://kevinnbass.github.io/frontier-ledger/#/analysis/frontier) about the FRONTIER Act.
+- Compare [state campaigns](https://kevinnbass.github.io/frontier-ledger/#/analysis/states), inspect [the 15 signatures on the Nvidia letter](https://kevinnbass.github.io/frontier-ledger/#/analysis/letter) or explore [the AI evaluation field](https://kevinnbass.github.io/frontier-ledger/#/analysis/evaluators).
+- Look up a person’s career, service dates and related records. The [wider index](https://kevinnbass.github.io/frontier-ledger/#/network) covers 1,085 people and includes the members in the main directory. An index entry can have no counted transactions.
 
 ## Reading the numbers
 
@@ -39,10 +44,10 @@ The member directory uses the November 26, 2026 roster. Personal contributions b
 
 Congressional panel totals describe money associated with members on each roster. A member can serve on several panels, so adding their totals would count some contributions more than once. A contribution alone cannot establish why a member acted.
 
-The studies use different rosters and closing dates. For example, the [committee referral analysis](https://kevinnbass.github.io/capitol-ledger/#/analysis/commerce) uses a November 23 snapshot. The December 16 service history on a member’s profile does not change that roster. Each analysis links to the records and definitions behind it.
+The studies use different rosters and closing dates. For example, the [committee referral analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis/commerce) uses a November 23 snapshot. The December 16 service history on a member’s profile does not change that roster. Each analysis links to the records and definitions behind it.
 
-The [methodology](https://kevinnbass.github.io/capitol-ledger/#/methodology) explains the dates, matching decisions and limitations. The [contributions and posts study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/d65231234845b115dfa5a9c50ac75906d82fd69b) and [wider network study](https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7) use different inclusion rules.
+The [methodology](https://kevinnbass.github.io/frontier-ledger/#/methodology) explains the dates, matching decisions and limitations. The [contributions and posts study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/407389c0227772fb281ba990f6af46a6624da476) and [wider network study](https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7) use different inclusion rules.
 
 ## Offline access
 
-Download and extract the repository, then open `docs/index.html` in a browser. The [text directory](https://kevinnbass.github.io/capitol-ledger/directory.html) also works without JavaScript. External filing links require internet access.
+Download and extract the repository, then open `docs/index.html` in a browser. The [text directory](https://kevinnbass.github.io/frontier-ledger/directory.html) also works without JavaScript. External filing links require internet access.

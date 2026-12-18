@@ -68,12 +68,14 @@ const metrCompanyCsv=r=>({company:r.company,what:metrWhat(r),date:r.day,date_is:
 const metrUnknownCsv=r=>({question:r.q||r.question,what_was_searched:metrFill(r.searched||r.what_was_searched),answer_found:r.answer,who_could_answer:r.who,research_wording:r.q?r.question:'',research_searched:r.q?r.what_was_searched:''});
 const metrDoc=r=>external(r.url,r.doc);
 
-function metrFigure(){
-  const max=Math.max(...metrBars.map(b=>b.total));
-  return `<section class="inline-figure metr-figure">${band('What METR reports, and the part a document names')}`+metrBars.map(b=>`<div style="margin:18px 0 22px">
+// One period's bar: what METR reports, split by whether a document names the giver.
+const metrBar=(b,max)=>`<div style="margin:18px 0 22px">
     <p style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px"><strong>${esc(b.label)}</strong><span>${cash(b.total*100)} reported · ${pct(metrNamedShare(b),b.total,1)} named</span></p>
     <div role="img" aria-label="${esc(b.label+': '+b.parts.map(p=>p[1]+' '+cash(p[2]*100)).join(', '))}" style="display:flex;width:${(100*b.total/max).toFixed(2)}%;height:34px;border:1px solid var(--line);background:var(--soft)">${b.parts.map(p=>`<i style="display:block;flex:none;width:${(100*p[2]/b.total).toFixed(3)}%;min-width:${p[2]?2:0}px;background:${metrColor[p[0]]}"></i>`).join('')}</div>
-    <ul style="list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px">${b.parts.map(p=>`<li><i style="display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;background:${metrColor[p[0]]};border:1px solid var(--line)"></i>${esc(p[1])} <b>${cash(p[2]*100)}</b></li>`).join('')}</ul></div>`).join('')+
+    <ul style="list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px">${b.parts.map(p=>`<li><i style="display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;background:${metrColor[p[0]]};border:1px solid var(--line)"></i>${esc(p[1])} <b>${cash(p[2]*100)}</b></li>`).join('')}</ul></div>`;
+function metrFigure(){
+  const max=Math.max(...metrBars.map(b=>b.total));
+  return `<section class="inline-figure metr-figure">${band('What METR reports, and the part a document names')}`+metrBars.map(b=>metrBar(b,max)).join('')+
     caption(`Contributions as METR reports them: its federal return for ${esc(metrT24.period)} and its Washington charity filing for ${esc(metrT25.period)}. The named parts are lines in other bodies’ tax returns. Vanguard Charitable’s ${cash(metrBy.get('P07').usd*100)} was paid in its year from July 2024 to June 2025, so it could fall in either period. It is left out of both bars. ARC’s own return gives ${cash(metrBy.get('P03').usd*100)} for the spin-off, ${cash((metrBy.get('P03').usd-metrBy.get('P04').usd)*100)} more than METR’s figure used here.`)+'</section>';
 }
 function metrFiledRow(r){

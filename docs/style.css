@@ -75,15 +75,16 @@ a.textlink,button.textlink,.external{font-size:14px;line-height:1.45}
 .brand img{width:32px;height:32px;flex-shrink:0}
 .brand span{font-family:var(--serif);font-size:30px;letter-spacing:-.05em;font-weight:625;padding-top:7px}
 #topnav{display:flex;flex-grow:1;align-self:stretch;justify-content:space-between;gap:10px;align-items:stretch;white-space:nowrap}
-.nav-records{position:relative;display:flex;align-items:center;flex-shrink:0}
-.nav-records summary{display:flex;align-items:center;gap:3px;list-style:none;height:100%;font-weight:510;font-size:14px;color:var(--body)}
-.nav-records summary::-webkit-details-marker{display:none}
-.nav-records[open] summary svg{transform:rotate(180deg)}
-.nav-records summary:hover,.nav-records[open] summary,.nav-records.current summary{color:var(--accent)}
-.nav-records.current:after{content:"";height:2px;position:absolute;bottom:-1px;left:0;right:0;background:var(--orange)}
-.nav-records>div{position:absolute;top:calc(100% - 7px);left:-22px;width:224px;background:var(--paper);border:1px solid var(--line);box-shadow:0 7px 22px #13233515;border-radius:7px;padding:7px;overflow:auto;max-height:calc(100dvh - 90px)}
-#topnav .nav-records a{min-height:41px;padding:6px 14px;border-radius:4px}
-#topnav .nav-records a:hover,#topnav .nav-records a:focus-visible{background:var(--alt)}
+/* A section in the top bar: its name opens its overview; its panel lists its tabs (the table of sections in core.js) */
+.nav-item{position:relative;display:flex;align-items:center;flex-shrink:0}
+.nav-item.current:after{content:"";height:2px;position:absolute;bottom:-1px;left:0;right:0;background:var(--orange)}
+.nav-open{display:none;background:none;border:0;padding:0;color:var(--body);cursor:pointer}
+.nav-panel{display:none;position:absolute;top:calc(100% - 7px);left:-22px;width:286px;background:var(--paper);border:1px solid var(--line);box-shadow:0 7px 22px #13233515;border-radius:7px;padding:7px;overflow:auto;max-height:calc(100dvh - 90px)}
+@media(min-width:1001px){.nav-item:is(:hover,:focus-within):not(.shut)>.nav-panel{display:block}}
+#topnav .nav-panel a{flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;min-height:41px;padding:7px 14px;border-radius:4px;white-space:normal}
+#topnav .nav-panel a:hover,#topnav .nav-panel a:focus-visible{background:var(--alt)}
+.nav-panel strong{font-weight:560}
+.nav-panel small{font-size:13px;font-weight:430;color:var(--muted)}
 #topnav a{display:flex;align-items:center;position:relative;font-size:14px;font-weight:510;color:var(--body);transition:color .15s}
 #topnav a:hover,#topnav a[aria-current]{color:var(--accent)}
 #topnav>a[aria-current]:after{content:"";height:2px;position:absolute;bottom:-1px;left:0;right:0;background:var(--orange)}
@@ -178,6 +179,7 @@ small{font-size:13px;color:var(--muted);font-weight:450;line-height:1.45;display
 .footer-main .brand img{width:28px;height:28px}
 .footer-col{display:flex;flex-direction:column;gap:9px;align-items:start}
 .footer-col .eyebrow{margin:6px 0 8px}
+.footer-col>a+.eyebrow{margin-top:24px}
 .footer-col a{font-size:14px;font-weight:490}
 .footer-col a:hover{color:var(--accent)}
 .footer-note{display:flex;gap:14px;justify-content:space-between;margin-top:1px;border-top:1px solid #d4d5cc;padding:21px 0;color:var(--muted);font-size:14px}
@@ -591,7 +593,7 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
 @media(max-width:1110px){
   :root{--gutter:4.45vw}
   .nav-wrap{height:72px}
-  #topnav a,.nav-records summary{font-size:13px}
+  #topnav .nav-top{font-size:13px}
   .nav-actions .btn{font-size:13px;padding:8px 12px}
   .metric strong{font-size:37px}
   .metric svg{max-width:24%}
@@ -627,10 +629,18 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
   .nav-actions{gap:9px}
 }
 @media(max-width:1000px){
-  .nav-records{display:none}
+  .nav-item{display:grid;grid-template-columns:minmax(0,1fr) auto;border-bottom:1px solid var(--faint)}
+  .nav-item.current:after{display:none}
+  #topnav .nav-item>.nav-top{border-bottom:0}
+  .nav-open{display:grid;place-items:center;width:47px;min-height:47px}
+  .nav-item.open .nav-open svg{transform:rotate(180deg)}
+  .nav-item.open>.nav-panel{display:block}
+  .nav-panel{grid-column:1/-1;position:static;width:auto;max-height:none;padding:0 0 10px 14px;border:0;border-radius:0;box-shadow:none;background:none}
+  #topnav .nav-panel a{min-height:42px;padding:6px 0;border-bottom:0;font-size:15px}
+  .nav-panel small{display:none}
   .nav-actions .btn{font-size:14px}
   #topnav{display:none;position:absolute;left:0;top:100%;width:100%;background:var(--paper);padding:15px var(--gutter) 30px;border-block:1px solid var(--line);max-height:calc(100dvh - 70px);overflow:auto;box-shadow:0 16px 25px #13233518}
-  #header.is-open #topnav{display:grid;grid-template-columns:1fr 1fr;gap:0 26px}
+  #header.is-open #topnav{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
   #topnav a{min-height:47px;font-size:16px;border-bottom:1px solid var(--faint)}
   #topnav>a[aria-current]:after{display:none}
   .menu-btn{display:grid}
@@ -1115,7 +1125,7 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
 }
 @media(min-width:1001px) and (max-width:1185px){
   .nav-wrap{width:94%;gap:20px}
-  #topnav>a,.nav-records summary{font-size:13px}
+  #topnav .nav-top{font-size:13px}
   .nav-wrap .brand span{font-size:26px}
   .nav-actions{gap:8px}
   .nav-actions .btn svg{display:none}
@@ -1445,3 +1455,125 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
 .release-list dt{font-weight:600;font-size:15px;color:var(--ink)}
 .release-list dd{margin:4px 0 0;font-size:15px;color:var(--body)}
 @media(max-width:730px){.release-table .release-cell,.release-table .release-more td{grid-column:1/-1}.release-table .release-more td:before{display:none}}
+
+/* The longer wordmark of Frontier Ledger: room for the eight menu items between 1,186 and 1,290 pixels */
+@media(min-width:1186px) and (max-width:1290px){.nav-wrap .brand span{font-size:26px}}
+@media(min-width:1186px) and (max-width:1230px){.nav-actions .btn svg{display:none}}
+
+/* The front page of the whole site: one point a screen */
+.front-hero .hero-main{min-height:clamp(430px,calc(100svh - 190px),620px)}
+.front-sections{grid-template-columns:repeat(6,minmax(0,1fr));margin-top:0;border-top:1.5px solid var(--ink);border-bottom:0}
+.front-sections>a{padding:20px 14px 24px}
+.front-sections>a:first-child{padding-left:0}
+.front-sections strong{font-size:21px}
+.front-sections small{color:var(--muted)}
+.front-screen{display:flex;align-items:center;min-height:min(calc(100svh - 78px),900px);padding-block:72px;border-top:1px solid var(--line);scroll-margin-top:78px}
+.front-screen>.wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(44px,7vw,104px)}
+.front-text>.btn svg{margin-right:-4px}
+.front-numbers{display:flex;flex-wrap:wrap;gap:24px clamp(28px,3.4vw,48px);margin:26px 0 30px;font-variant-numeric:lining-nums}
+.front-numbers strong{display:block;white-space:nowrap;font:500 clamp(50px,5vw,70px)/1 var(--serif);letter-spacing:-.045em}
+.front-numbers>div:only-child strong{font-size:clamp(72px,8vw,104px)}
+.front-numbers strong span{font-size:.46em;letter-spacing:-.03em;color:var(--muted)}
+.front-numbers p{max-width:180px;margin-top:10px;font-size:14px;line-height:1.45;color:var(--muted)}
+.front-say{max-width:34em;margin-bottom:28px;font-size:clamp(17px,1.4vw,19px);line-height:1.6;color:var(--body);text-wrap:pretty}
+.front-screen .article-figure{min-width:0;margin:0}
+.front-screen .article-figure h3{font-size:24px}
+.front-numbers>div:only-child p{max-width:260px}
+.front-screen .congress-bars.years{gap:6px}
+.front-screen .congress-bars.years b{font-size:15px}
+.front-screen .congress-bars.years span{font-size:0;min-height:0}
+.front-screen .congress-bars.years span::after{content:attr(data-short);font-size:12.5px}
+.front-dots{color:var(--ink)}
+.front-dots svg{display:block;width:100%;height:auto}
+.front-names h3{margin-bottom:18px}
+.front-names>div{display:flex;gap:10px}
+.front-names .caption{margin-top:14px}
+.front-checks>.wrap{display:block}
+.front-checks ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);list-style:none;margin:28px 0 44px;padding:0}
+.front-checks li{border-top:1px solid var(--ink);padding-top:18px;font:500 clamp(23px,2.1vw,29px)/1.25 var(--serif);letter-spacing:-.025em;text-wrap:balance}
+@media(max-width:1000px){
+  .front-hero .hero-main{min-height:400px}
+  .front-screen{min-height:0;padding-block:60px}
+  .front-screen>.wrap{grid-template-columns:minmax(0,1fr);gap:36px}
+}
+@media(min-width:731px) and (max-width:1000px){
+  .front-sections{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .front-sections>a:nth-child(3n){border-right:0}
+  .front-sections>a:nth-child(3n+1){padding-left:0}
+  .front-sections>a:nth-child(n+4){border-top:1px solid var(--line)}
+}
+@media(max-width:730px){
+  .front-hero .hero-main{min-height:0}
+  .front-sections{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .front-sections>a{padding:15px 14px}
+  .front-sections>a:nth-child(even){border-right:0}
+  .front-sections>a:nth-child(odd){padding-left:0}
+  .front-sections>a:nth-child(n+3){border-top:1px solid var(--line)}
+  .front-screen{padding-block:48px}
+  .front-screen .article-figure{padding:20px 16px}
+  .front-checks ul{grid-template-columns:minmax(0,1fr);gap:22px;margin:24px 0 32px}
+}
+@media print{.front-screen{min-height:0;padding-block:24px;break-inside:avoid}}
+
+/* The tab row of a section, and the smaller second row under the tabs Money and Statements and staff */
+.subnav.section-tabs,.subnav.second-tabs{flex-wrap:wrap;row-gap:0}
+.inner>.section-tabs:has(+.second-tabs){margin-bottom:0}
+.inner>.second-tabs{margin:0 0 28px;gap:0 22px}
+.second-tabs a{font-size:14px;padding-block:9px}
+.section-wrap>.subnav{margin:26px 0 0}
+/* The footer: the sections of the table in core.js as headings, each with its tabs */
+.footer-main.footer-sections{grid-template-columns:1.6fr repeat(4,minmax(0,1fr))}
+@media(max-width:1000px){.footer-main.footer-sections{grid-template-columns:repeat(4,minmax(0,1fr))}.footer-sections>div:first-child{grid-column:1/-1}}
+@media(max-width:730px){.footer-main.footer-sections{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Money and actions: the table scrolls inside its frame; the block under a member's header */
+.patterns-grid,.sig-committees,.sig-seat-races,.sig-party{overflow-x:auto}.patterns-grid td small,.patterns-grid th small{display:block}.kind-tabs{flex-wrap:wrap;row-gap:8px;margin:0 0 14px}.kind-tabs a{white-space:normal;justify-content:flex-start}
+.patterns-grid .namecol{width:auto;min-width:192px}.patterns-grid .adscol{min-width:180px}.patterns-grid td:not(.adscol) .quiet{font-size:12.5px;line-height:1.3;overflow-wrap:normal;display:inline-block}.patterns-grid .adscol,.patterns-grid td small,.patterns-grid td .quiet,.patterns-grid thead th a{white-space:normal}.patterns-grid thead th a{overflow-wrap:normal;word-break:keep-all;font-size:13.5px}.patterns-grid .adscol>span:not(.quiet){white-space:nowrap}.patterns-grid td small{overflow-wrap:normal}.patterns-grid td[data-label^=Largest]{min-width:104px}.patterns-grid th,.patterns-grid td{padding-inline:6px}.patterns-grid .moneycol:not(.adscol){width:1%}.patterns-grid thead th:not([aria-sort]) a svg{display:none}.sig-committees th[scope=row]{min-width:136px;overflow-wrap:break-word;word-break:normal}.sig-range{max-width:710px;margin:12px auto 0;padding-left:20px}.sig-range li{font-size:16px;line-height:1.62;color:var(--body);margin:0 0 7px}.sig-strip+.caption{margin:-12px 0 26px}.sig-said{font-size:15px;line-height:1.6;color:var(--muted);margin:10px 0 0}.sig-lead p{margin:0 0 8px}.sig-block{margin:18px 0 26px}.sig-ads,.sig-burst{margin-top:16px}.sig-block .plain-list{margin:6px 0 10px;padding-left:18px}.sig-block .plain-list li{overflow-wrap:anywhere}
+/* The scope switch: two small links at the top left, above the wordmark's row */
+.scope-switch{display:flex;flex-wrap:wrap;gap:4px 18px;padding-top:7px;font-size:13px;line-height:1.3;letter-spacing:-.01em}
+.scope-switch a{color:var(--muted);font-weight:520;padding:3px 0;border-bottom:2px solid transparent}
+.scope-switch a:hover{color:var(--accent)}
+.scope-switch a[aria-current]{color:var(--ink);border-bottom-color:var(--orange)}
+html{scroll-padding-top:110px}
+.front-screen{scroll-margin-top:108px}
+/* Tiny bar graphs beside the front page's figures: the Congress overview's own graph and colours */
+:root{--olive:#8a7a52}
+.front-numbers>.has-spark{display:flex;align-items:center;gap:14px;min-width:0}
+.front-numbers>.has-spark svg{color:var(--col);width:clamp(58px,5.3vw,78px);flex:0 0 auto}
+.front-numbers>.has-spark p{max-width:170px}
+.front-wide>.wrap{grid-template-columns:minmax(0,1fr)}
+.front-net{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;border-top:1.5px solid var(--ink)}
+.front-net a{display:block;padding:18px 0;border-bottom:1px solid var(--line)}
+.front-net strong{display:block;font:500 23px/1.2 var(--serif);letter-spacing:-.02em}
+.front-net small{color:var(--muted);font-size:14px}
+.front-net a:hover strong{color:var(--accent)}
+/* The chamber of dots */
+.front-sweep>.wrap{display:block}
+.front-sweep .front-text{max-width:none}
+.sweep-block{margin:18px 0 28px;min-width:0}
+.sweep-switch,.sweep-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.sweep-switch button,.sweep-chips button{border:1px solid #c7ccc9;border-radius:999px;padding:6px 13px;font-size:14px;line-height:1.3;color:var(--body);background:transparent;max-width:100%;text-align:left}
+.sweep-switch button[aria-pressed=true],.sweep-chips button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.sweep-say{max-width:44em;font-size:clamp(16px,1.3vw,18px);line-height:1.6;color:var(--body);margin:0 0 10px}
+.sweep-fill,.sweep-posted{max-width:44em;font-size:15px;color:var(--muted);margin:0 0 16px}.sweep-fill+.sweep-posted{margin-top:-8px}
+.sweep-fig{max-width:900px;margin:6px 0 8px;border-radius:6px}
+.sweep-fig svg{display:block;width:100%;height:auto}
+.sweep-fig .seat{cursor:pointer}.sweep-fig .seat .none,.sweep-fig .seat .ring{pointer-events:all}
+.sweep-fig .seat[aria-selected=true] .seg{stroke:var(--ink);stroke-width:1.6}
+.sweep-fig[data-only=k0] .seg:not(.k0):not(.ring):not(.none),.sweep-fig[data-only=k1] .seg:not(.k1):not(.ring):not(.none),
+.sweep-fig[data-only=k2] .seg:not(.k2):not(.ring):not(.none),.sweep-fig[data-only=k3] .seg:not(.k3):not(.ring):not(.none){opacity:.13}
+.sweep-read{min-height:3.2em;font-size:15px;color:var(--body);margin:0 0 14px;overflow-wrap:anywhere}
+.sweep-key{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px 24px}
+.sweep-key li{display:flex;gap:10px;align-items:flex-start;min-width:0}
+.sweep-key svg{width:18px;height:18px;margin-top:3px}
+.sweep-key strong{display:block;font-size:15px;font-weight:560;line-height:1.35}
+.sweep-key small{display:block;font-size:13.5px;color:var(--muted)}
+.sweep-links{margin-top:12px}
+.ties-grid td small{display:block}
+/* The four figures above the release page's lead: labels of different lengths, numbers on one line. On a phone the rules screen's bars run under their labels. */
+@media(min-width:731px){.release-four .stat dt{min-height:4.2em;line-height:1.4;align-items:flex-start}}
+@media(max-width:730px){#front-rules .rank-row{grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding:10px 0}#front-rules .chartbar{grid-column:1/-1;grid-row:2;height:9px}#front-rules .rank-row b{grid-row:1;grid-column:2}}
+.ties-grid td[data-label=Open] .quiet{font-size:13.5px;display:block;max-width:30em}
+@media(max-width:730px){.front-net{grid-template-columns:minmax(0,1fr)}.front-numbers>.has-spark svg{width:52px}.scope-switch{font-size:12.5px;gap:2px 14px}}
+/* Giving by category (giving.js): the table on the Money page and on donor pages. */
+.giving,.giving-donor{margin-top:44px}.giving{scroll-margin-top:90px}.giving-grid .namecol{width:34%}.giving-grid{overflow-x:auto}.giving-grid td small{display:block;color:var(--muted);font-weight:400}.giving-total th,.giving-total td{border-top:1px solid var(--ink)}
+@media(max-width:730px){.giving-grid tbody tr{grid-template-columns:1fr 1fr}}

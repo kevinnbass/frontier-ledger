@@ -1,48 +1,51 @@
 'use strict';
-const brand=()=>`<a class="brand" href="#/" aria-label="Capitol Ledger home"><img width="34" height="34" src="${localAsset('mark.svg')}" alt=""><span>Capitol Ledger</span></a>`;
-const navigation=[['members','Members',['members','member','compare']],['committees','Committees',['committees','committee','recipient','recipients','fund','funds']],['bills','Bills',['bills','bill']],['government','Government',['government']],['organizations','Organizations',['organization','organizations']],['analysis','Analysis',['analysis']],['methodology','Methodology',['methodology']]];
-const recordLinks=[['ledger','Contribution records'],['donors','Donors'],['recipients','Campaign recipients'],['funds','Outside committees'],['outside','Other money'],['network','Wider network'],['statements','Statements & staff'],['safety','AI safety funding'],['chips','Chips and Nvidia'],['people','People']];
+const brand=()=>`<a class="brand" href="#/" aria-label="Frontier Ledger home"><img width="34" height="34" src="${localAsset('mark.svg')}" alt=""><span>Frontier Ledger</span></a>`;
+// The top bar holds the eight sections of the table in core.js, in its order (DESIGN.md). Clicking a section opens its overview. A section
+// with tabs has a panel with exactly those tabs: on a desktop it opens while the item is pointed at or focused; on a phone the button beside
+// the name opens it in place. The footer draws the same table.
+const sectionPanel=s=>`<div class="nav-panel" id="nav-${s.path}">${s.tabs.map(t=>`<a href="${esc(href(t.path))}"${tabHere(t)?' aria-current="page"':''}><strong>${esc(t.label)}</strong><small>${esc(t.line())}</small></a>`).join('')}</div>`;
+function sectionItem(s){
+  const here=sectionOf()===s, mark=here?(s.tabs?' aria-current="true"':' aria-current="page"'):'';
+  const top=`<a class="nav-top" href="${esc(href(s.path))}"${mark}>${esc(s.label)}</a>`;
+  if(!s.tabs)return top;
+  return `<div class="nav-item${here?' current':''}">${top}<button class="nav-open" type="button" data-action="section" aria-expanded="false" aria-controls="nav-${s.path}" aria-label="${esc(s.label)} pages">${icon('down',16)}</button>${sectionPanel(s)}</div>`;
+}
+// The scope switch: two links at the top left, above the wordmark's row; each opens its scope's front page.
+function scopeSwitch(){
+  if(!SCOPES_ON)return '';
+  const here=pageScope(page,siteScope);
+  return `<nav class="wrap scope-switch" aria-label="Scope of the site">${Object.entries(scopes).map(([k,s])=>`<a href="${esc(href(s.home))}"${k===here?' aria-current="true"':''}>${esc(s.label)}</a>`).join('')}</nav>`;
+}
 function siteHeader(){
-  const records=[...recordLinks,['compare','Compare members']];
-  const menu=items=>items.map(([key,title])=>activeLink(key,title,key===page)).join('');
-  const entry=([target,label,pages])=>activeLink(target,label,pages.includes(page));
-  return `<div class="wrap nav-wrap">${brand()}<nav aria-label="Main navigation" id="topnav">
-  ${navigation.slice(0,3).map(entry).join('')}
-  <details class="nav-records ${['ledger','donors','donor','network','outside','statements','letters','staff','travel','safety','chips','people','person'].includes(page)?'current':''}"><summary>Records${icon('down',14)}</summary><div>${menu(records)}</div></details>
-  ${navigation.slice(3).map(entry).join('')}<div class="phone-links">${menu([...records,['data','Download data']])}</div></nav>
+  return `${scopeSwitch()}<div class="wrap nav-wrap">${brand()}<nav aria-label="Main navigation" id="topnav">
+  ${navSections().map(sectionItem).join('')}<div class="phone-links">${activeLink('data','Download data',page==='data')}</div></nav>
   <div class="nav-actions"><button class="icon-btn" title="Search (/)" aria-label="Search all records" data-action="search">${icon('search',21)}</button>
   ${anchor(href('data'),icon('download',17)+'Download data','btn primary')}
   <button class="icon-btn menu-btn" aria-label="Toggle menu" aria-controls="topnav" aria-expanded="false" data-action="menu">${icon('menu',23)}</button></div></div>`;
 }
 function siteFooter(){
-  const column=(name,items)=>`<div class="footer-col">${stamp(name)}${items.map(([key,label])=>link(key,label)).join('')}</div>`;
-  return `<div class="wrap"><div class="footer-main"><div>${brand()}<p>Independent research on campaign finance, lobbying and the U.S. Congress.</p>
-    <p>119th Congress · 2026 edition</p></div>
-    ${column('Explore',[['members','Members of Congress'],['committees','Committees'],['bills','AI bills'],['government','Government'],['organizations','Organizations'],['compare','Compare members'],['analysis','Analysis'],['release','Who could stop a release?']])}
-    ${column('Records',recordLinks)}
-    <div class="footer-col">${stamp('Research')+link('methodology','Methodology')+link('data','Sources & downloads')+external(directoryURL(),'Printable directory')}</div></div>
+  const column=list=>`<div class="footer-col">${list.map(s=>link(s.path,s.label,'eyebrow')+(s.tabs||[]).map(t=>link(t.path,t.label)).join('')).join('')}</div>`;
+  return `<div class="wrap"><div class="footer-main footer-sections"><div>${brand()}<p>Public records on the money, the people and the rules around frontier AI.</p>
+    <p>2026 edition</p></div>
+    ${[...siteSections().filter(s=>s.tabs).map(s=>[s]),siteSections().filter(s=>!s.tabs)].map(column).join('')}</div>
     <div class="footer-note"><span>Built from public disclosures. A contribution alone cannot establish influence.</span><button class="textlink" data-action="top">Back to top</button></div></div>`;
 }
 function spark(key){
   if(key==='reach'){
-    const layers=[23,29,35,41,47,53,59,65,71,77,83,89];
-    const pts=[];
-    const total=sum(layers,x=>x);
-    layers.forEach((r,i)=>{
-      const n=Math.round(people.length*r/total);
-      for(let j=0;j<n;j++)pts.push({a:(j+.5)/n,r});
-    });
-    while(pts.length<people.length)pts.push({a:.5,r:17+3*(people.length-pts.length)});
-    const spots=pts.slice(0,people.length).sort((a,b)=>a.a-b.a);
+    const spots=chamberSpots(people.length);
     return `<svg viewBox="0 0 188 98" aria-hidden="true">${spots.map(({a,r},i)=>`<circle cx="${(94-r*Math.cos(a*Math.PI)).toFixed(1)}" cy="${(95-r*Math.sin(a*Math.PI)).toFixed(1)}" r="1.94" fill="${i<totalCovered?'currentColor':'#ccd0cd'}"/>`).join('')}</svg>`;
   }
-  const base=groups.get(key);
-  const months=Array.from({length:11},(_,i)=>'2026-'+String(i+1).padStart(2,'0'));
-  const hits=months.map(month=>sum(base.filter(r=>r.date.startsWith(month))));
+  return sparkBars(sparkMonths(key));
+}
+// Monthly net amounts of one channel, Jan–Nov 2026.
+const sparkMonths=key=>{const base=groups.get(key);return Array.from({length:11},(_,i)=>'2026-'+String(i+1).padStart(2,'0')).map(month=>sum(base.filter(r=>r.date.startsWith(month))));};
+// The tiny bar graph: one bar a period, the tallest full, a zero a faint stub. With words, it is an image with that text alternative.
+function sparkBars(hits,alt=''){
   const high=Math.max(...hits),low=Math.min(0,...hits);
-  const h=n=>Math.abs(n)*40/(high-low);
-  const zero=43-h(low);
-  return `<svg viewBox="0 0 91 48" aria-hidden="true">${hits.map((n,i)=>`<rect x="${2+i*8}" y="${n<0?zero+1:zero-Math.max(h(n),1.5)}" width="5.15" height="${Math.max(h(n),1.5)}" fill="currentColor" opacity="${n===0?.18:n===high?1:.67}" rx=".7"/>`).join('')}</svg>`;
+  const h=n=>high===low?0:Math.abs(n)*40/(high-low);
+  const zero=43-h(low),step=hits.length<=11?8:88/hits.length,w=step*5.15/8,off=hits.length>=11?2:(91-((hits.length-1)*step+w))/2;
+  const head=alt?`role="img" aria-label="${esc(alt)}"><title>${esc(alt)}</title>`:'aria-hidden="true">';
+  return `<svg viewBox="0 0 91 48" ${head}${hits.map((n,i)=>`<rect x="${+(off+i*step).toFixed(2)}" y="${n<0?zero+1:zero-Math.max(h(n),1.5)}" width="${+w.toFixed(2)}" height="${Math.max(h(n),1.5)}" fill="currentColor" opacity="${n===0?.18:n===high?1:.67}" rx=".7"/>`).join('')}</svg>`;
 }
 function homeMetrics(){
   const items=[...channelOrder,'reach'].map(k=>{
@@ -84,13 +87,14 @@ function overviewPage(){
   const c=channel();
   const mainList=ranking(people,c).slice(0,5);
   return `<section class="hero"><div class="wrap hero-main">
-    <div class="hero-content"><div class="eyebrow kicker"><span></span>Campaign finance explorer</div>
+    <div class="hero-content"><div class="eyebrow kicker"><span></span>Capitol Ledger</div>
       <h1>Anthropic<br><em>&amp;</em> Congress</h1>
       <p>Trace contributions from Anthropic employees, its PAC and its lobbyists to members of the U.S. Congress.</p>
       <button class="search-open" data-action="search">${icon('search',22)}<span>Search people, committees and organizations</span><kbd>/</kbd></button>
     </div>
     <div class="hero-image"><img alt="" src="${localAsset('capitol.webp')}" width="1536" height="1024" fetchpriority="high"></div>
     </div></section>
+    <div class="wrap section-wrap">${sectionTabs()}</div>
     ${homeMetrics()}
     <div class="wrap front">
       <div class="snapshot"><span>119th Congress · Nov 26, 2026 roster</span><span>Oct 2022 – Nov 2026 · ${link('methodology','Coverage by source','textlink')}</span></div>
@@ -121,18 +125,22 @@ function methodsPage(){
     ['coverage','Scope and dates',prose(
     `The member directory covers ${people.length} sitting members of the 119th Congress on November 26, 2026. It includes ${people.filter(m=>m.chamber==='House').length} representatives and ${people.filter(m=>m.chamber==='Senate').length} senators. Two House seats were vacant. The state, party and district on a profile refer to that date. The site is a snapshot and does not update in real time.`,
     'These figures describe contributions to political committees linked to a member. No amount represents a personal payment to a legislator. A reported employer is evidence about the person who made a gift. It cannot establish who directed it, why someone gave, how a member voted or whether someone obtained access.',
-    'Each category uses its own reporting window. We count a member as reached when at least one category has a positive net amount. '+zeroNote
+    'Each category uses its own reporting window. A member counts as reached when at least one category has a positive net amount. '+zeroNote
     )+fieldList(channelOrder.map(k=>[chan[k],channelNotes[k]]))+
-    note('The dates on the overview span all three series. Amounts there are rounded. Open any figure for the underlying dollars and cents. Monthly miniatures cover Jan–Nov 2026. The semicircle uses one dot per member.')],
+    note('The dates on the Capitol Ledger overview span all three series. Amounts there are rounded. Open any figure for the underlying dollars and cents. Monthly miniatures cover Jan–Nov 2026. The semicircle uses one dot per member.')],
     ...atlasMethods(),
     ...publicMethods(),
+    ...patternsMethods(),
+    ...sweepMethods(),
     ...govMethods(),
     ...safeMethods(),
     ['employee','Employee contributions',prose(
       `The study starts with individual contributions for which a donor listed Anthropic as employer. The published table contains ${count(preReturns.length)} entries, from October 30, 2022 to October 29, 2026. It includes founders, executives and other employees. A donor’s reported affiliation may vary across filings. The employee classification reflects what donors reported when they gave.`,
       `The original employee amount of ${cash(sum(preReturns))} falls by ${cash(-sum(returned))} after a same-day conduit reversal and three committee refunds. These four negative entries reduce the balance of the corresponding member and donor. The latest return is dated November 17, 2026. The donation amount and the reversal remain visible separately. ${storyLink('refunds','Read the reconciliation')}.`,
       '“Direct” and “joint” describe how a contribution was routed. Joint fundraising can involve one contribution allocated among multiple participants. The ledger preserves the shares assigned in the study. A gift to a joint committee can include amounts for party organizations. The joint total therefore differs from the amount members’ own committees reported. '+storyLink('joint','Compare definitions')+'.',
-      'Each ledger row is an entry. The same original gift can have several shares, so row counts can exceed the number of checks. Donor profiles follow the research grouping key, including separate entries for unresolved names. Open a row for the filed name, employer, occupation and available transaction identifiers.'
+      'Each ledger row is an entry. The same original gift can have several shares, so row counts can exceed the number of checks. Donor profiles follow the research grouping key, including separate entries for unresolved names. Open a row for the filed name, employer, occupation and available transaction identifiers.',
+      `Gifts to members’ committees first filed in reports received Nov. 29 to Dec. 9, 2026, which the study’s frozen table does not hold (${correctedSay()} adds them), are added from the study’s list of late lines, each with its filing and line: ${wordCount(gifts.filter(r=>r.late).length,'gift','gifts')} totaling ${cash(sum(gifts.filter(r=>r.late)))}; a gift to a member’s joint fundraising committee stands whole at that committee, since its shares are not yet filed. `+
+      `Where the study counts one person filed under two names, this ledger shows one donor page with the gifts of both names (${wordCount(unique(gifts.map(r=>r.recordKey).filter(Boolean)).length,'name','names')} joined this way).`
     )+links([external(studyFile(sourcePaths.employee),'Employee table'),external(studyFile(sourcePaths.conduit),'Conduit record'),link('ledger','Employee entries','textlink',{by:'employee'})])],
     ['pac','AnthroPAC',prose(
       `The PAC series follows disbursements reported by ${external(fecCommittee('C00946111'),'AnthroPAC, C00946111')}. It covers member-linked checks dated June 29 through October 21, 2026, in reports through November 23. It counts the PAC’s own negative void entries, including those in later reports. This produces ${cash(totalsAll.pac)} across ${countedMembers.pac} members with positive balances.`,
@@ -140,7 +148,7 @@ function methodsPage(){
     )+links([external(studyFile(sourcePaths.pac),'PAC ledger'),link('donor/anthropac','View AnthroPAC','textlink')])],
     ['lobbyists','Lobbyists’ personal contributions',prose(
       `The research matches donors to the registered lobbyists named for Anthropic in the quarter of a contribution. The main series uses ${wordCount(l1.length,'LD-203 entry','LD-203 entries')} totaling ${cash(sum(l1))} and ${l2.length} additional gifts totaling ${cash(sum(l2))} from the receiving committees’ FEC reports. These additional entries were included in the member research after a separate matching step. Contributions run from January 23, 2023 through September 30, 2026.`,
-      'LD-203 filings identify a donor, a payee and an honoree. If the study provides no FEC committee ID, we keep that payee under the exact name on the disclosure. A committee can appear under multiple names or under both a name and an ID. The employer and the client are separate roles. Lobbying fees and expenses stay outside these personal contributions.',
+      'LD-203 filings identify a donor, a payee and an honoree. If the study provides no FEC committee ID, that payee stays under the exact name on the disclosure. A committee can appear under multiple names or under both a name and an ID. The employer and the client are separate roles. Lobbying fees and expenses stay outside these personal contributions.',
       `The ${l1.length} member entries come from ${unique(l1.map(r=>r.item)).length} disclosure items. One joint contribution has two member shares. Two amounts already reflect partial refunds, and the study uses campaign receipts to resolve three payee or honoree discrepancies. ${storyLink('identities','See the seven entries and their matching documents')}.`,
       `Of the additional FEC entries, ${l2.filter(r=>r.coverage==='due').length} fell in a period for which the lobbyist report was still pending at the study cutoff. For another ${l2.filter(r=>r.coverage==='absent').length}, the corresponding public report did not list the item. The committee filings establish the receipts. The employer match links each contribution to the named lobbyist.`,
       `Where a receiving committee’s own report lists a refund of a counted gift that the study’s tables do not hold yet, the refund is added from that filed line as a negative entry. ${wordCount(gifts.filter(r=>r.added).length,'refund','refunds')} totaling ${cash(-sum(gifts.filter(r=>r.added)))} came in this way; refunds of gifts the ledger does not count, such as the general-election half of a gift whose primary half it counts, change nothing.`
@@ -156,7 +164,7 @@ function methodsPage(){
       'The lobbying expense table uses the latest version in the research for each quarter from 2025 Q1 through 2026 Q3. It covers in-house reporting. The disclosures do not price individual bills. Company announcements about Public First Action, super PAC receipts and contributions from that nonprofit have separate ledgers. Never add them to member balances.'
     )+links([link('bills','Bills named in the reports','textlink',{topic:'named'}),link('outside','Other money','textlink'),storyLink('public-first','Public First and Public First Action')])],
     ['comparisons','Separate comparisons',prose(
-      'For the five-employer analysis, both the time period and the employee matching rules differ from the member ledger. The research used a second count of contributions from January 2025, matched across filings and corrected using its published recipe. We reproduced that count, including its exclusion of the returned earmark and its rule to keep only positive member balances for each employer. The analysis on X uses its original frozen gift indicator and the covered members in each window. Its posting categories come from the published draft.',
+      'For the five-employer analysis, both the time period and the employee matching rules differ from the member ledger. The research used a second count of contributions from January 2025, matched across filings and corrected using its published recipe. This site reproduced that count, including its exclusion of the returned earmark and its rule to keep only positive member balances for each employer. The analysis on X uses its original frozen gift indicator and the covered members in each window. Its posting categories come from the published draft.',
       storyLink('employers','Explore the five employers')+' · '+storyLink('posts','Read the posting comparison')
     )],
     ['network','Wider network study',prose(networkText,
@@ -165,12 +173,12 @@ function methodsPage(){
       'Use the newer directories for the main employee, AnthroPAC and lobbyist figures. The wider network uses different donors, dates and counting rules. Its earlier totals cannot be added to the main series.'
     )+links([external(networkFile('members_network.csv'),'Member index'),link('network','Wider network profiles','textlink')])],
     ['provenance','Sources and limitations',prose(
-      'Capitol Ledger is an independent, AI-assisted presentation of Kevin Bass’s Congress research. It has no affiliation with Anthropic, Congress or the filing agencies. The data come from preserved research tables and underlying public records. The linked study versions are fixed. Later filings, amendments or changes to committee lists may alter results.',
+      'Frontier Ledger is an independent, AI-assisted presentation of Kevin Bass’s research. Capitol Ledger is its Congress section. The site has no affiliation with Anthropic, Congress or the filing agencies. The data come from preserved research tables and underlying public records. The linked study versions are fixed. Later filings, amendments or changes to committee lists may alter results.',
       'Employee and PAC balances here include the later adjustments described above. The supplementary lobbyist records, bill links and April panel archive use working research tables. This website has its own calculation checks. It has not received a separate independent evidence audit. Source coverage and the original studies’ qualifications still apply.',
       'Amounts use integer cents before display rounding. Rankings use net values. Members with equal amounts share a rank on profile pages. Source IDs and filing links can help locate a report if the original portal changes. The site includes downloadable tables for independent comparison.'
     )+sourceRepositories()+note('Portraits come from Images of Congress and official member pages. Each profile lists its source. The Capitol illustration was generated for this project. Typography uses Inter and Newsreader.')+licenseLinks()]
   ];
-  return container(headline('The research','Methodology','How we connected campaign filings, lobbying reports and congressional rosters, and where those connections stop.',[link('data','Download data','btn primary'),shared()])+
+  return container(headline('The research','Methodology','How campaign filings, lobbying reports and congressional rosters are connected, and where those connections stop.',[link('data','Download data','btn primary'),shared()])+
     `<div class="method"><nav aria-label="On this page">${stamp('On this page')}${sections.map(([id,title])=>`<a href="${href('methodology',{section:id})}" data-section="${id}">${esc(title)}</a>`).join('')}</nav><div>${sections.map(s=>part(...s)).join('')}</div></div>`);
 }
 
@@ -188,6 +196,7 @@ function dataPage(){
     sheet('Contribution ledger','Individual entries, returns, reported recipients and links to filings.','contributions',gifts,giftCsv)+
     sheet('Donor groups','Employee groups, AnthroPAC and lobbyist identifiers.','donors',donors,donorCsv)+
     sheet('Recipient directory','FEC committees and separately reported LD-203 payees.','recipients',recipients,payeeCsv)+
+    givingSheets(sheet)+
     band('Congress and lobbying')+
     sheet('Panel directory','Committee totals, reach, snapshot dates and source links.','panels',panels,panelCsv)+
     sheet('Committee assignments','Listed seats with matching and exclusion reasons. Vacancies are outside this list.','seats',seats)+
@@ -195,11 +204,14 @@ function dataPage(){
     sheet('Sponsors and cosponsors','Matched member roles and dates.','bill-roles',sponsorships)+
     sheet('Reports by bill','Each named bill and its associated disclosure forms.','reports-by-bill',reportsRows)+
     publicSheets(sheet)+
+    patternsSheets(sheet)+
+    tiesSheets(sheet)+
     govSheets(sheet)+
     safeSheets(sheet)+
     releaseSheets(sheet)+
     prsSheets(sheet)+
     chipsSheets(sheet)+
+    postedSheets(sheet)+
     band('Other records')+
     sheet('Outside committees','Super PAC receipts and transfers from Public First Action, tracked separately.','outside-committees',funds,fundCsv)+
     Object.entries(otherTypes).map(([key,title])=>sheet(title,outsideNotes[key],key,outsideRows(key),otherCsv)).join('')+
@@ -233,7 +245,7 @@ function downloadCSV({rows,mapper,name}){
 }
 function bundleGuide(){
   return [
-    'CAPITOL LEDGER  /  Anthropic & Congress','',
+    'FRONTIER LEDGER','',
     'Research snapshot. Roster as of '+studyDate+'. Check the website methodology for coverage, dates and qualifications.',
     'Amounts in US dollars. Dates use year-month-day order. Preserve identifiers as text when importing these UTF-8 files.',
     'A zero indicates no positive net amount in this series. A blank in an unavailable committee total means no usable matched roster.',
@@ -304,8 +316,21 @@ function zipTables(){
 }
 function missing(kind='page',target=''){
   setTitle('Page unavailable');
-  return container(empty('This '+kind+' is unavailable','Try a different entry or use site search.',link(target,target?'Back to the directory':'Return to overview','btn primary')+' <button class="btn subtle" data-action="search">Search</button>','h1'));
+  return container(empty('This '+kind+' is unavailable','Try a different entry or use site search.',link(target,target?'Back to the directory':'Return to the front page','btn primary')+' <button class="btn subtle" data-action="search">Search</button>','h1'));
 }
+// Until the new front page, '#/?by=pac' and '#/?map=pac' were tabs of the Congress overview. They still open it.
+const oldOverview=(page,query)=>page===''&&Boolean(query.by||query.map);
+// A donor page merged into the page of the key the study counts it under (data.main.moved): its old address opens the kept page.
+const keptDonor=(page,param)=>page==='donor'&&Object.hasOwn(data.main.moved||{},param)?data.main.moved[param]:null;
+const routes={
+  '':frontPage,congress:overviewPage,members:membersPage,member:()=>memberPage(byKey.get(param)),compare:comparePage,
+  organizations:orgDirectory,organization:()=>orgPage(orgMap.get(param)),
+  funds:fundsPage,fund:()=>fundPage(fundIndex.get(param)),
+  committees:committeesPage,committee:()=>panelPage(committees.get(param)),recipients:recipientsPage,
+  recipient:()=>recipientPage(recipientMap.get(param)),donors:donorsPage,donor:()=>donorPage(donorMap.get(keptDonor('donor',param)||param)),
+  bills:billsPage,kinds:tiesPage,industry:industryPage,bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
+  data:dataPage,analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
+};
 const main=$('#main'),drawer=$('#drawer'),searchBox=$('#searchbox');
 let toastTimer,navToken=0,hideMenu=false,returnTo=null;
 function toast(s){
@@ -329,20 +354,14 @@ async function copyURL(){
   toast('Link copied');
 }
 
-const routes={
-  '':overviewPage,members:membersPage,member:()=>memberPage(byKey.get(param)),compare:comparePage,
-  organizations:orgDirectory,organization:()=>orgPage(orgMap.get(param)),
-  funds:fundsPage,fund:()=>fundPage(fundIndex.get(param)),
-  committees:committeesPage,committee:()=>panelPage(committees.get(param)),recipients:recipientsPage,
-  recipient:()=>recipientPage(recipientMap.get(param)),donors:donorsPage,donor:()=>donorPage(donorMap.get(param)),
-  bills:billsPage,bill:()=>billPage(lawMap.get(param)),statements:statementsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
-  data:dataPage,analysis:()=>param?storyPage(storyMap.get(param)):analysisPage(),methodology:methodsPage
-};
 function parseHash(){
   const hash=location.hash.slice(1).replace(/^\/+/,'');
   const [path,search]=[hash.split('?')[0],hash.slice(hash.indexOf('?')<0?hash.length:hash.indexOf('?')+1)];
   [page,param='']=path.split('/');
   query=Object.fromEntries(new URLSearchParams(search));
+  if(oldOverview(page,query))page='congress';
+  const kept=keptDonor(page,param);
+  if(kept){param=kept;history.replaceState(history.state,'','#/donor/'+kept+(search?'?'+search:''));}
 }
 const cleanURL=()=>update({record:null});
 let shownPage='',rendered=false;
@@ -371,8 +390,12 @@ async function render(options={}){
   if(drawer.open)drawer.close();
   const savedY=scrollY;
   rendered=false;
-  if(!options.filter)$('#header').innerHTML=siteHeader();
-  if((page==='network'||page==='data')&&!wide){
+  if(!options.filter){
+    $('#header').innerHTML=siteHeader();
+    // A panel just used to open this page stays closed until the pointer leaves its section.
+    for(const el of $$('#topnav .nav-item:hover'))el.classList.add('shut');
+  }
+  if((page==='network'||page==='data'||page==='kinds')&&!wide){
     main.innerHTML=container('<div class="loading" role="status">Opening the wider network records…</div>');
     try{await loadWider();}
     catch(e){
@@ -396,7 +419,7 @@ async function render(options={}){
     }else if(options.stay){
       scrollTo(0,savedY);
       if(options.focus)$$('a[data-stay]',main).find(a=>a.getAttribute('href')===options.focus)?.focus({preventScroll:true});
-    }else if((page==='methodology'||(page==='analysis'&&param==='states'))&&query.section&&document.getElementById('read-'+query.section)){
+    }else if((page==='methodology'||(page==='analysis'&&param==='states')||(page==='ledger'&&!options.restore))&&query.section&&document.getElementById('read-'+query.section)){
       document.getElementById('read-'+query.section).scrollIntoView({block:'start'});
     }else{
       main.focus({preventScroll:true});
@@ -404,7 +427,7 @@ async function render(options={}){
     }
     showRecord();
   }catch(e){
-    main.innerHTML=container(empty('Unable to display this view','Reset the filters to start again.',link('','Return to overview','btn primary'),'h1'));
+    main.innerHTML=container(empty('Unable to display this view','Reset the filters to start again.',link('','Return to the front page','btn primary'),'h1'));
     console.error(e);
   }
 }
@@ -450,7 +473,7 @@ function searchResults(input){
   const q=tidy(input);
   const box=$('#results');
   if(!q){
-    box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['safety','AI safety funding','One funder’s grants, the testing groups it has paid and its ties to Anthropic','bars'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
+    box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['congress','Capitol Ledger','The Congress section: contributions, members, committees and bills','building'],['government','Government','Former officials around Anthropic, dated events and lobbying reports','file'],['people','People','Everyone named in the tables, one page each','users'],['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['safety','AI safety funding','One funder’s grants, the testing groups it has paid and its ties to Anthropic','bars'],['chips','Chips and Nvidia','Dated events on exports of AI chips to China','calendar'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
     return;
   }
   const memberResults=searchRank(people,q,r=>r.name);
@@ -509,8 +532,12 @@ function openSearch(){
   searchBox.showModal();
   $('#global-search').focus();
 }
+// Close every open section list in the phone menu except the one in use, and let a desktop panel closed with Escape open again.
+function closeLists(keep){
+  for(const el of $$('.nav-item.open,.nav-item.shut'))if(el!==keep){el.classList.remove('open','shut');$('.nav-open',el).setAttribute('aria-expanded','false');}
+}
 function hideNavigation(){
-  $('.nav-records')?.removeAttribute('open');
+  closeLists();
   const menu=$('.menu-btn');
   if(menu?.getAttribute('aria-expanded')==='true'){
     menu.setAttribute('aria-expanded','false');
@@ -531,6 +558,10 @@ function actions(btn){
       const open=$('#header').classList.toggle('is-open');
       btn.setAttribute('aria-expanded',String(open));btn.innerHTML=icon(open?'close':'menu',23);break;
     }
+    case 'section':{
+      const item=btn.closest('.nav-item'), open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',String(open));break;
+    }
     case 'search':openSearch();break;
     case 'close':closeDialog();break;
     case 'top':scrollTo(0,0);$('.brand').focus({preventScroll:true});break;
@@ -548,7 +579,7 @@ function doClick(event){
     return;
   }
   if(!target.closest('#header'))hideNavigation();
-  else if(!target.closest('.nav-records'))$('.nav-records')?.removeAttribute('open');
+  else if(!$('#header.is-open'))closeLists(target.closest('.nav-item'));
   const btn=target.closest('[data-action]');
   if(btn){actions(btn);return;}
   const a=target.closest('a');
@@ -577,9 +608,19 @@ function keyboard(event){
     }
     return;
   }
+  const item=event.target.closest?.('#topnav .nav-item');
   if(event.key==='Escape'){
-    const nav=$('.nav-records[open] summary')||$('.menu-btn[aria-expanded="true"]');
+    // A desktop panel closes and the focus goes back to its section; on a phone the menu closes.
+    if(item&&!$('#header.is-open')){item.classList.add('shut');$('.nav-top',item).focus({preventScroll:true});return;}
+    const nav=$('.menu-btn[aria-expanded="true"]')||$('.nav-item.open .nav-open');
     hideNavigation();nav?.focus({preventScroll:true});return;
+  }
+  // On a desktop the arrows move through a section's panel, from its name down.
+  if(item&&!$('#header.is-open')&&(event.key==='ArrowDown'||event.key==='ArrowUp')){
+    const list=[$('.nav-top',item),...$$('.nav-panel a',item)], at=list.indexOf(document.activeElement);
+    if(at<0)return;
+    event.preventDefault();item.classList.remove('shut');
+    list[Math.max(0,Math.min(list.length-1,at+(event.key==='ArrowDown'?1:-1)))].focus({preventScroll:true});return;
   }
   if(drawer.open)return;
   if(((event.key==='/'&&!event.metaKey&&!event.ctrlKey)&&!event.target.closest('input,select,textarea'))||((event.ctrlKey||event.metaKey)&&event.key==='k')){
@@ -590,15 +631,21 @@ drawer.addEventListener('cancel',e=>{e.preventDefault();closeDialog();});
 searchBox.addEventListener('cancel',e=>{e.preventDefault();closeDialog();});
 document.addEventListener('click',doClick);
 document.addEventListener('focusin',event=>{
-  if(!event.target.closest('.nav-records'))$('.nav-records[open]')?.removeAttribute('open');
+  // In the phone menu an open list stays open: closing it would move the item under the finger.
+  if(!$('#header.is-open'))closeLists(event.target.closest('.nav-item'));
   if(!event.target.closest('#header')&&$('#header.is-open'))hideNavigation();
 });
 document.addEventListener('keydown',keyboard);
+document.addEventListener('pointerout',e=>{const item=e.target.closest?.('.nav-item.shut');if(item&&!item.contains(e.relatedTarget))item.classList.remove('shut');});
 document.addEventListener('input',e=>{
   if(e.target.id==='global-search')searchResults(e.target.value);
   if(e.target.matches('input[data-field]')&&!e.isComposing)updateField(e.target);
 });
 document.addEventListener('change',e=>{if(e.target.matches('select[data-field]'))updateField(e.target);});
+document.addEventListener('submit',e=>{
+  if(!e.target.matches('[data-names]'))return;
+  e.preventDefault();navigate(href('people',{q:tidy(new FormData(e.target).get('q')||'')}));
+});
 document.addEventListener('compositionend',e=>{if(e.target.matches('input[data-field]'))updateField(e.target);});
 for(const name of ['focusin','pointerover']){
   document.addEventListener(name,e=>{const t=e.target.closest('[data-state]');if(t)$('.map-detail').textContent=t.dataset.desc;});

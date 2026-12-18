@@ -1,8 +1,8 @@
 'use strict';
 // AI safety: one funder's grants, the testing groups it has paid, its ties to Anthropic, and people who worked on both sides.
 const safe=data.safety;
-const safeViews={'':'Overview',grants:'Grants',people:'People on both sides',metr:'METR'};
-const safeTabs=()=>`<nav class="tabs subnav" aria-label="AI safety pages">${Object.entries(safeViews).map(([k,label])=>activeLink('safety'+(k&&'/'+k),label,(param||'')===k)).join('')}</nav>`;
+// The tabs come from the one table of sections in core.js.
+const safeViews=Object.fromEntries(sectionNamed('safety').tabs.map(t=>[t.path.split('/')[1]||'',t.label]));
 const safeList='https://coefficientgiving.org/funds/navigating-transformative-ai/#featured-grants';
 const usd=n=>n>=1e9?'$'+(n/1e9).toFixed(2)+' billion':n>=1e6?'$'+(n/1e6).toFixed(n>=1e8?0:1)+' million':cash(n*100);
 const safeTotal=sum(safe.grants,r=>r.usd), safePaid=sum(safe.testers,r=>r.usd);
@@ -29,9 +29,14 @@ const safeTieCsv=r=>({person:r.name,at_coefficient_giving:r.funder,at_anthropic:
 const safePersonCsv=r=>({person:r.name,group:safeName(r.org),role_there:r.role,other_side:safeSides[r.side],role_on_other_side:r.other,sources:r.urls.join('; ')});
 const safeBridgeCsv=r=>({person:r.name,at_anthropic:safeCircle.get(r.name)?.role||'',in_government:r.office,funded_group:r.org,role_there:r.role,dates:r.when||'',source:r.url});
 
+// One column a year: rows {y,n}, the number above the column and the words a screen reader says.
+function yearColumns(rows,top,say){
+  const max=Math.max(...rows.map(r=>r.n));
+  return `<div class="congress-bars quarters years" style="--n:${rows.length}">${rows.map(r=>`<div role="img" aria-label="${esc(r.y+': '+say(r.n))}"><b>${top(r.n)}</b><i style="--part:${(r.n/max).toFixed(4)}"></i><span data-short="’${r.y.slice(2)}">${r.y}</span></div>`).join('')}</div>`;
+}
+const safeYearColumns=()=>yearColumns(safeYears.map(y=>({y,n:sum(safe.grants.filter(r=>r.date.startsWith(y)),r=>r.usd)})),n=>(n/1e6).toFixed(n<1e7?1:0),usd);
 function safeColumns(){
-  const rows=safeYears.map(y=>({y,n:sum(safe.grants.filter(r=>r.date.startsWith(y)),r=>r.usd)})), max=Math.max(...rows.map(r=>r.n));
-  return `<section class="inline-figure">${band('What it awarded each year',link('safety/grants','All '+safe.grants.length+' grants','textlink'))}<div class="congress-bars quarters years" style="--n:${rows.length}">${rows.map(r=>`<div role="img" aria-label="${esc(r.y+': '+usd(r.n))}"><b>${(r.n/1e6).toFixed(r.n<1e7?1:0)}</b><i style="--part:${(r.n/max).toFixed(4)}"></i><span data-short="’${r.y.slice(2)}">${r.y}</span></div>`).join('')}</div>${caption(`Millions of dollars by year of award. These are the grants the funder lists under “Navigating Transformative AI,” read on ${longDate(safe.read)}.`)}</section>`;
+  return `<section class="inline-figure">${band('What it awarded each year',link('safety/grants','All '+safe.grants.length+' grants','textlink'))}${safeYearColumns()}${caption(`Millions of dollars by year of award. These are the grants the funder lists under “Navigating Transformative AI,” read on ${longDate(safe.read)}.`)}</section>`;
 }
 function safeTesters(){
   const unpaid=safeGroups.filter(k=>!safePaidIds.has(k));
@@ -117,5 +122,5 @@ function safetyPage(){
     grants:['Grants for work on advanced AI','Every grant Coefficient Giving lists under its heading for advanced AI since 2015.'],
     people:['People on both sides',`${safePeople.length} people who have worked with a testing group and with Anthropic or the funder.`],metr:metrTitle()};
   setTitle(titles[view][0]);
-  return container(headline(view?'AI safety  /  '+safeViews[view]:'AI safety',titles[view][0],titles[view][1],[shared()])+safeTabs()+{'':safeOverview,grants:safeGrantsPage,people:safePeoplePage,metr:metrPage}[view]());
+  return container(headline(view?'AI safety  /  '+safeViews[view]:'AI safety',titles[view][0],titles[view][1],[shared()])+{'':safeOverview,grants:safeGrantsPage,people:safePeoplePage,metr:metrPage}[view]());
 }
