@@ -3,8 +3,8 @@
   "base": "https://kevinnbass.github.io/frontier-ledger/",
   "guide": "data/README.md",
   "sources": {
-    "study": "3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6",
-    "study_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6",
+    "study": "64872b5ecea454bc5095aeca4beebea32a65fbf5",
+    "study_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/64872b5ecea454bc5095aeca4beebea32a65fbf5",
     "pack": "1abad0ee86424e64b65364cd81906c026bd190f7",
     "pack_url": "https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7",
     "corrected": {
@@ -12,16 +12,16 @@
       "date": "2026-12-18",
       "holds": 43,
       "linked": true,
-      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/64872b5ecea454bc5095aeca4beebea32a65fbf5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
       "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026, which the study's frozen table does not hold and the site adds."
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "1bc81ed98a409de9d417b3a50735c2e44d9c5996b063e46d51a56d0c41391f14",
+  "data_sha256": "ed33a76f1c8507e9f950bbfb76eff47e364dfacea85734808bc2a9d6808ef16e",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1371659,
-    "sha256": "65c4160a28230e52556251be7c9c9f2a7b2eabb6defe3623793e84a33732adb1"
+    "bytes": 1372797,
+    "sha256": "def1c5ae32317cb2511b609859eb2a57c447a4848cc24cfd8c982c0ea230b6ae"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -52,8 +52,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 15978496,
-    "sha256": "755d579b4a833983b987cba409ee1b86471ded78727fb2d7b81fe27a7919ee6f",
+    "bytes": 16003072,
+    "sha256": "b5d4560d0ceb48c6bf1eb673ab560d1a781a3f423039a44314d32e0a55739fce",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -188,7 +188,7 @@
       "about": "data/tables/contributions.md",
       "rows": 2100,
       "bytes": 1887458,
-      "sha256": "c819af75c7a6e14b89406c99fe3983457accc439413361f3029b750c3b154f07",
+      "sha256": "65780cdbad716a6232077eba69bbdbeb610993dbf90190be513fb9016d51aafa",
       "key": [
         "record_key"
       ],
@@ -706,9 +706,9 @@
       "page": null,
       "path": "data/tables/giving-by-category.csv",
       "about": "data/tables/giving-by-category.md",
-      "rows": 9,
-      "bytes": 1982,
-      "sha256": "08330d84ccde0d9d5a6397332ceb9647023c02fe4e6ac4360883a040667f2b8a",
+      "rows": 10,
+      "bytes": 2334,
+      "sha256": "7805456b7a1610a2a00c5bda2c355d61577fec193e149672f54dbed2d8266035",
       "key": [
         "category_key"
       ],
@@ -732,7 +732,7 @@
         {
           "name": "outside_the_record_usd",
           "type": "usd",
-          "meaning": "Federal gifts in this category by people outside the record who name Anthropic as employer, refunded money out."
+          "meaning": "Federal gifts in this category by people outside the record who name Anthropic as employer, refunded money out; the reconciliation of Dec. 18, 2026 is in its own column."
         },
         {
           "name": "first_filed_nov29_to_dec9_2026_usd",
@@ -740,19 +740,24 @@
           "meaning": "Gifts in this category first filed in reports received Nov. 29 to Dec. 9, 2026."
         },
         {
+          "name": "found_by_reconciliation_dec18_2026_usd",
+          "type": "usd",
+          "meaning": "What the study's reconciliation of Dec. 18, 2026 with a count made by one method found in this category: lines naming Anthropic its tables did not hold, less refunds of those gifts, plus the cents of filed amounts its tables held in whole dollars."
+        },
+        {
           "name": "together_usd",
           "type": "usd",
-          "meaning": "The three amounts above added together for this category."
+          "meaning": "The four amounts above added together for this category (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026)."
         },
         {
           "name": "givers",
           "type": "integer",
-          "meaning": "Number of people whose net gifts in this category, 2025 on, across all three parts (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026), are above zero."
+          "meaning": "Number of names as filed whose net gifts in this category, 2025 on, across all four parts (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026), are above zero. Names as filed, not people: an upper bound on the people, since one person filed two ways counts twice."
         },
         {
           "name": "lines",
           "type": "integer",
-          "meaning": "Number of filing lines in this category, 2025 on, that name Anthropic as employer, across all three parts; refund lines are not counted."
+          "meaning": "Number of filing lines in this category, 2025 on, that name Anthropic as employer, across all four parts; refund lines and lines of cents are not counted."
         },
         {
           "name": "refunds_taken_out_usd",
@@ -775,7 +780,7 @@
           "meaning": "Last date of filings received that the table counts."
         }
       ],
-      "note": "People can give in several categories, so the givers column must not be added across rows. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules."
+      "note": "The givers column counts names as filed, an upper bound on people; a name can give in several categories, so the column must not be added across rows. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules."
     },
     {
       "name": "giving-by-donor",
@@ -784,9 +789,9 @@
       "page": null,
       "path": "data/tables/giving-by-donor.csv",
       "about": "data/tables/giving-by-donor.md",
-      "rows": 476,
-      "bytes": 64463,
-      "sha256": "0c5a08177f328a6da7b99c68d85a35ea73dd62a3f2c916077771928400edf435",
+      "rows": 532,
+      "bytes": 75694,
+      "sha256": "c1bef651bad549379d539ea2870ca14a31baa4da17a7962a98d0f54d33704fa2",
       "key": [
         "person_key",
         "part",
@@ -803,7 +808,7 @@
           "to": [
             "category_key"
           ],
-          "matched": 476,
+          "matched": 532,
           "unmatched": 0
         }
       ],
@@ -816,7 +821,7 @@
         {
           "name": "part",
           "type": "string",
-          "meaning": "Which part of the study the row comes from: record donors, or gifts first filed in reports received Nov. 29 to Dec. 9, 2026."
+          "meaning": "Which part of the study the row comes from: record donors; gifts first filed in reports received Nov. 29 to Dec. 9, 2026; or found by the reconciliation with the one-method count of Dec. 18, 2026."
         },
         {
           "name": "period",
@@ -836,7 +841,7 @@
         {
           "name": "basis",
           "type": "string",
-          "meaning": "The basis the amount is counted on, in the study's words; bases must not be added together."
+          "meaning": "The basis the amount is counted on, in the study's words (since Dec. 18, 2026 also: cents of the filed amount, where the tables held whole dollars); bases must not be added together."
         },
         {
           "name": "lines",
@@ -858,9 +863,9 @@
       "page": null,
       "path": "data/tables/giving-refunds.csv",
       "about": "data/tables/giving-refunds.md",
-      "rows": 43,
-      "bytes": 15486,
-      "sha256": "ca1ff8ca13a6fa65c53e23efe4d5da9072fad4a89f0fc4f89352c9cf9dfbface",
+      "rows": 45,
+      "bytes": 16059,
+      "sha256": "86b6fe29fac1ff379c722a0602b9af6b82942cf1ab328a71232422e2e0b6a3d3",
       "key": [
         "person_key",
         "category_key",
@@ -876,7 +881,7 @@
           "to": [
             "category_key"
           ],
-          "matched": 43,
+          "matched": 45,
           "unmatched": 0
         }
       ],
@@ -889,7 +894,7 @@
         {
           "name": "part",
           "type": "string",
-          "meaning": "Whether the giver is one of the record donors or outside the record."
+          "meaning": "Which part of the study the refund is in: record donors, outside the record, or found by the reconciliation with the one-method count of Dec. 18, 2026 (a refund of a gift that reconciliation found)."
         },
         {
           "name": "category_key",
@@ -1035,7 +1040,7 @@
       "about": "data/tables/seats.md",
       "rows": 5190,
       "bytes": 1155342,
-      "sha256": "e9b12d3edd3093281aab15e58112edb8951edc865f0ad13525cea347f1aa3082",
+      "sha256": "b6d7b7d72176af57481c35ae6d9d49a9c0f9778dfa3e25488b3b1b57a2e26ab4",
       "key": [
         "date",
         "committee",
@@ -4931,7 +4936,7 @@
       "about": "data/tables/super.md",
       "rows": 23,
       "bytes": 13271,
-      "sha256": "8a9038f0281ff16eac467957d8beb0c0f63eac4774ab3eb48f8dbdc687565b8f",
+      "sha256": "8843eb9e39b414c4847147fc2a358dd66b66fde03216fb0a252859e49fab4127",
       "key": [
         "record_key"
       ],
@@ -5051,7 +5056,7 @@
       "about": "data/tables/pledge.md",
       "rows": 2,
       "bytes": 993,
-      "sha256": "6325abf3ef854553a40a15da8fb8153a21d2d382a4bd468b68c1c71e8c6fdc3c",
+      "sha256": "037add55a844aff20d06f639264af26123881266bc6a1c007822a710f6d62897",
       "key": [
         "record_key"
       ],
@@ -5159,7 +5164,7 @@
       "about": "data/tables/nonprofit.md",
       "rows": 25,
       "bytes": 14066,
-      "sha256": "6bf1b043fa1601b4a96969778cd470a89a269a62544c400a7e705e18a834c60d",
+      "sha256": "70426253765dc9e44d0dc5e0aa83dc5d4a4e145c7c06ce59654f8d2e7df60290",
       "key": [
         "record_key"
       ],
@@ -5279,7 +5284,7 @@
       "about": "data/tables/expense.md",
       "rows": 7,
       "bytes": 3063,
-      "sha256": "9c18ba3946d37a7903ecd1f81f6f3e05713a66f784927987e9c262e862406107",
+      "sha256": "cbeec6b984ad6dc0ac21e20e25d71d55682ea1ed0eac41a3ef827a3bb2e43dfc",
       "key": [
         "record_key"
       ],
@@ -5502,7 +5507,7 @@
       "about": "data/tables/posting-comparison.md",
       "rows": 9,
       "bytes": 2319,
-      "sha256": "d1de7d5d7a6a716f8724a7e465cef9f7719d9cbfca6e1d678307851b5254b4be",
+      "sha256": "a1bc41ef7881937fb32fda4231406d9a00fd449fd0e3591c6ff1cce1fc4ecee7",
       "key": [
         "window",
         "outcome"
@@ -5837,7 +5842,7 @@
       "about": "data/tables/service.md",
       "rows": 3485,
       "bytes": 642794,
-      "sha256": "c4aeeba86567333f796e9d210d915084a8379ed87e48238903d6abe3de2c2434",
+      "sha256": "31f739d9f30fed44756757cfd20698a0f7231fb183d8335deb20108fd530d732",
       "key": [
         "bioguide",
         "start"
@@ -5913,7 +5918,7 @@
       "about": "data/tables/organizations.md",
       "rows": 140,
       "bytes": 48790,
-      "sha256": "f010a0df1c24b90116a5cbd48bdaf6dd155c0533758911c863f20b258b8b4e4e",
+      "sha256": "81ef7e9021f6356b7adfb4b7ec22d6e1547b782dc9459c414c7fbd0029dda6b7",
       "key": [
         "organization_id"
       ],

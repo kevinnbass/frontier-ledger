@@ -58,7 +58,7 @@ https://github.com/unitedstates/congress-legislators/tree/c02ec2a4974f7c965b4cd2
 https://www.fec.gov/campaign-finance-data/committee-master-file-description/
 
 Research releases
-https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/3b7a0f4bfd6d45ea7eabb9128cac62cddea35ac6
+https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/64872b5ecea454bc5095aeca4beebea32a65fbf5
 https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7
 The site also incorporates supplementary committee, lobbying, filing and bill records described in Methodology.
 
@@ -67,9 +67,9 @@ capitol-ledger-members.csv  533 rows
 capitol-ledger-contributions.csv  2,100 rows
 capitol-ledger-donors.csv  130 rows
 capitol-ledger-recipients.csv  752 rows
-capitol-ledger-giving-by-category.csv  9 rows
-capitol-ledger-giving-by-donor.csv  476 rows
-capitol-ledger-giving-refunds.csv  43 rows
+capitol-ledger-giving-by-category.csv  10 rows
+capitol-ledger-giving-by-donor.csv  532 rows
+capitol-ledger-giving-refunds.csv  45 rows
 capitol-ledger-panels.csv  279 rows
 capitol-ledger-seats.csv  5,190 rows
 capitol-ledger-bills.csv  41 rows

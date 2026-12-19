@@ -6,7 +6,7 @@ One row is: One giver's gifts in one part, period, category and basis, as the st
 
 Note: Do not add it to the table above, and do not add the bases together.
 
-- Rows: 476
+- Rows: 532
 - CSV: [giving-by-donor.csv](giving-by-donor.csv)
 - Key: `person_key`, `part`, `period`, `category_key`, `basis`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
@@ -16,7 +16,7 @@ Note: Do not add it to the table above, and do not add the bases together.
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| category_key | giving-by-category | category_key | 476 | 0 |
+| category_key | giving-by-category | category_key | 532 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -25,17 +25,17 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | type | meaning |
 | --- | --- | --- |
 | person_key | id | The study's key for the giver (surname,first name). |
-| part | string | Which part of the study the row comes from: record donors, or gifts first filed in reports received Nov. 29 to Dec. 9, 2026. |
+| part | string | Which part of the study the row comes from: record donors; gifts first filed in reports received Nov. 29 to Dec. 9, 2026; or found by the reconciliation with the one-method count of Dec. 18, 2026. |
 | period | string | Gift period: before 2025 or 2025 on. |
 | category_key | id | Short key of the giving category; joins giving-by-category.category_key. |
 | category | string | Name of the giving category as the study gives it. |
-| basis | string | The basis the amount is counted on, in the study's words; bases must not be added together. |
+| basis | string | The basis the amount is counted on, in the study's words (since Dec. 18, 2026 also: cents of the filed amount, where the tables held whole dollars); bases must not be added together. |
 | lines | integer | Number of filing lines in this row. |
 | amount_usd | usd | This person's gifts in this part, period, category and basis, as the study gives them. |
 
 ## Rows
 
-All 476 rows.
+All 532 rows.
 
 | person_key | part | period | category_key | category | basis | lines | amount_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@ All 476 rows.
 | BALLINGER,THOMAS | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | BELL,MATT | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 12000.00 |
 | BELL,MATT | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.00 |
+| BELL,MATT | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | cents of the filed amount, where the tables held whole dollars | 2 | 0.22 |
 | BELL,MATT | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 12 | 57722.23 |
 | BELL,MATT | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 11 | 32477.55 |
 | BELL,MATT | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 1 | -3500.00 |
@@ -58,6 +59,7 @@ All 476 rows.
 | BERKOW,WILSON | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 999.00 |
 | BILLS,STEVEN | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 5000.00 |
 | BILLS,STEVEN | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | party | Party committees | names Anthropic on the line | 1 | 10000.00 |
+| BILLS,STEVEN | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | held_for_nominee | Gifts earmarked for a party’s nominee and held by the conduit | names Anthropic on the line | 1 | 3500.00 |
 | BILLS,STEVEN | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 126 | 565500.00 |
 | BILLS,STEVEN | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 1 | 5000.00 |
 | BILLS,STEVEN | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 29 | 106500.00 |
@@ -113,6 +115,7 @@ All 476 rows.
 | CLOUD,KIRKWOOD | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 3500.00 |
 | CLOUD,KIRKWOOD | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 4 | 10500.00 |
 | CLOUD,KIRKWOOD | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
+| COHEN,DANIELLE | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 50.00 |
 | COHEN,DANIELLE | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 100.00 |
 | COLLINS,BRENDAN | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 13000.00 |
 | COLLINS,BRENDAN | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.00 |
@@ -122,23 +125,27 @@ All 476 rows.
 | DEMPSEY,HENRY | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 250.00 |
 | DENISON,CARSON | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 1 | 3960.01 |
 | DENISON,CARSON | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 34300.00 |
+| DENISON,CARSON | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | cents of the filed amount, where the tables held whole dollars | 1 | 0.93 |
 | DENISON,CARSON | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 38 | 284300.00 |
 | DENISON,CARSON | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 49747.00 |
+| EARLE,KATHERINE | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 1 | 2.00 |
 | EARLE,KATHERINE | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 2000.00 |
 | EARLE,KATHERINE | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 7000.00 |
 | EARLE,KATHERINE | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | EARLE,KATHERINE | record donors | before 2025 | members | Members of Congress | names Anthropic on the line | 2 | 6600.00 |
 | EDWARDSAPPELL,ELIZABETH | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 3500.00 |
 | EDWARDSAPPELL,ELIZABETH | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 3 | 15000.00 |
+| EDWARDSAPPELL,ELIZABETH | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 50.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 37 | 205513.22 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | refunded money on a line naming no employer or another, taken out | 1 | -50.00 |
-| EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 3 | 30150.00 |
+| EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 2 | 30100.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 3 | 10500.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | candidates | Candidates not in Congress | refunded money on a line naming no employer or another, taken out | 1 | -3500.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 2 | 7000.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 8500.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | EDWARDSAPPELL,ELIZABETH | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 1 | 5000.00 |
+| EHRLICH,JACOB | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | cents of the filed amount, where the tables held whole dollars | 3 | 1.63 |
 | EHRLICH,JACOB | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 26 | 427111.57 |
 | EHRLICH,JACOB | record donors | 2025 on | party | Party committees | names Anthropic on the line | 1 | 10000.00 |
 | EHRLICH,JACOB | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 2 | 49862.00 |
@@ -159,11 +166,16 @@ All 476 rows.
 | FISH,KYLE | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | GALLIVAN,MATT | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 4000.00 |
 | GALLIVAN,MATT | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 3000.00 |
-| GALLIVAN,MATT | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 35 | 18412.11 |
+| GALLIVAN,MATT | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | cents of the filed amount, where the tables held whole dollars | 29 | 23.78 |
+| GALLIVAN,MATT | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | held_for_nominee | Gifts earmarked for a party’s nominee and held by the conduit | names Anthropic on the line | 6 | 3076.93 |
+| GALLIVAN,MATT | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 34 | 17899.29 |
 | GALLIVAN,MATT | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 2 | 7000.00 |
 | GALLIVAN,MATT | record donors | 2025 on | other | Other or not stated | same person, line names no employer or another | 1 | -512.00 |
+| GARDNERPRICE,DELIA | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 4 | 125.00 |
+| GARDNERPRICE,DELIA | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 6 | 222.00 |
+| GARDNERPRICE,DELIA | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 3 | 35.00 |
+| GARDNERPRICE,DELIA | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 21 | 88.00 |
 | GARDNERPRICE,DELIA | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 8 | 360.00 |
-| GARDNERPRICE,DELIA | record donors | 2025 on | other_pacs | Other PACs | lead only (never added) | 3 | 57.00 |
 | GETTEN,THOMAS | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 3 | 4250.00 |
 | GETTEN,THOMAS | record donors | before 2025 | members | Members of Congress | names Anthropic on the line | 1 | 100.00 |
 | GOLDBERG,LANDON | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.00 |
@@ -175,6 +187,7 @@ All 476 rows.
 | GOLDMANWETZLER,JACOB | record donors | 2025 on | candidates | Candidates not in Congress | refunded money on a line naming no employer or another, taken out | 1 | -3500.00 |
 | GOLDMANWETZLER,JACOB | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 2 | 7000.00 |
 | GOLDMANWETZLER,JACOB | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
+| GRONIM,WILLIAM | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 1 | 12.50 |
 | GRONIM,WILLIAM | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 500.00 |
 | GUPTA,RISHI | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 36 | 265500.00 |
 | GUPTA,RISHI | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 1 | 15000.00 |
@@ -184,6 +197,8 @@ All 476 rows.
 | GUPTA,RISHI | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | GUPTA,RISHI | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 3 | 15000.00 |
 | HARLEY,SARAH | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 150.00 |
+| HARLEY,SARAH | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 100.00 |
+| HARLEY,SARAH | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 1 | 3.00 |
 | HARLEY,SARAH | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 27.00 |
 | HARLEY,SARAH | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 25.00 |
 | HARLEY,SARAH | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 4 | 400.00 |
@@ -228,6 +243,7 @@ All 476 rows.
 | JERMYN,ADAM | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | JERMYN,ADAM | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 2 | 10000.00 |
 | JERMYN,ADAM | record donors | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 5000.00 |
+| JIMENEZ,SOPHIA | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 3 | 45.00 |
 | JIMENEZ,SOPHIA | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 2 | 25.00 |
 | JOHNSTON,SCOTT | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 32 | 206000.00 |
 | JOHNSTON,SCOTT | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 1 | 7000.00 |
@@ -250,23 +266,30 @@ All 476 rows.
 | JUDD,DAVID | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 4000.00 |
 | JUDD,DAVID | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | KEARNS,DEVON | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 125.01 |
+| KEARNS,DEVON | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | company_pac | AnthroPAC | cents of the filed amount, where the tables held whole dollars | 1 | 0.34 |
 | KEARNS,DEVON | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 120.00 |
 | KEARNS,DEVON | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 83.00 |
 | KENNEDY,EMMA | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 500.00 |
+| KERNION,JACKSON | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 50.00 |
 | KERNION,JACKSON | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 250.00 |
 | KERNION,JACKSON | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 7 | 11500.00 |
 | KINGSLAND,NEERAV | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 8 | 26000.00 |
 | KINGSLAND,NEERAV | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 6 | 14000.00 |
 | KINGSLAND,NEERAV | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | KINGSLAND,NEERAV | record donors | before 2025 | members | Members of Congress | names Anthropic on the line | 1 | 2900.00 |
+| KLEIMAN,ALEX | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | cents of the filed amount, where the tables held whole dollars | 1 | 0.67 |
+| KLEIMAN,ALEX | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 5 | 466.67 |
 | KLEIMAN,ALEX | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 66.67 |
 | KLEIMAN,ALEX | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 266.00 |
+| KLEIN,JACOB | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 2 | 200.00 |
+| KLEIN,JACOB | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 150.00 |
 | KLEIN,JACOB | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 4 | 1500.00 |
 | KLEIN,JACOB | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 8 | 3950.00 |
 | KLEIN,JACOB | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 250.00 |
 | KORNBLITH,SIMON | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 1000.00 |
 | KORNBLITH,SIMON | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 2000.00 |
 | KRIEGER,MICHEL | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.00 |
+| KRIEGER,MICHEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 2 | 25000.00 |
 | KRIEGER,MICHEL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 3500.00 |
 | KRIEGER,MICHEL | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 3700.00 |
 | KRIEGER,MICHEL | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 6 | 2496.00 |
@@ -279,12 +302,16 @@ All 476 rows.
 | LAI,MICHAEL | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 3500.00 |
 | LAI,MICHAEL | record donors | 2025 on | party | Party committees | names Anthropic on the line | 4 | 5295.00 |
 | LAI,MICHAEL | record donors | before 2025 | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 1 | 3300.00 |
+| LEE,RAPHAEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | cents of the filed amount, where the tables held whole dollars | 6 | 0.67 |
+| LEE,RAPHAEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | party | Party committees | cents of the filed amount, where the tables held whole dollars | 1 | 0.11 |
+| LEE,RAPHAEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | held_for_nominee | Gifts earmarked for a party’s nominee and held by the conduit | names Anthropic on the line | 1 | 1111.11 |
 | LEE,RAPHAEL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 11 | 64111.11 |
 | LEE,RAPHAEL | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 11 | 24166.00 |
 | LEE,RAPHAEL | record donors | 2025 on | party | Party committees | names Anthropic on the line | 1 | 1111.00 |
 | LEE,RAPHAEL | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 1 | 5000.00 |
 | LEE,RAPHAEL | record donors | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 150000.00 |
 | LEE,ZAKERY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.99 |
+| LEE,ZAKERY | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | company_pac | AnthroPAC | cents of the filed amount, where the tables held whole dollars | 2 | 1.02 |
 | LEE,ZAKERY | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 5000.00 |
 | LEE,ZAKERY | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 2 | 3749.00 |
 | LEIKE,JAN | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 3 | 10500.00 |
@@ -297,13 +324,19 @@ All 476 rows.
 | LEIKE,JAN | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 4 | 5000.00 |
 | LEIKE,JAN | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 5 | 25000.00 |
 | LEIKE,JAN | record donors | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 3 | 600000.00 |
+| LEWENSTEIN,JOEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 192.31 |
+| LEWENSTEIN,JOEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 7 | 1346.15 |
+| LEWENSTEIN,JOEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 192.30 |
+| LEWENSTEIN,JOEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 1 | 125.00 |
 | LEWENSTEIN,JOEL | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 1000.00 |
 | LIBRANDE,JORDAN | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.99 |
+| LIBRANDE,JORDAN | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | company_pac | AnthroPAC | cents of the filed amount, where the tables held whole dollars | 3 | 1.98 |
 | LIBRANDE,JORDAN | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 7 | 51500.00 |
 | LIBRANDE,JORDAN | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | same person, line names no employer or another | 1 | 8500.00 |
 | LIBRANDE,JORDAN | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 3 | 1248.00 |
 | LIDDELL,CHRISTOPHER | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 3500.00 |
 | LIN,TAO | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | party | Party committees | names Anthropic on the line | 1 | 10000.00 |
+| LIN,TAO | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | cents of the filed amount, where the tables held whole dollars | 1 | 0.11 |
 | LIN,TAO | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 66 | 279074.12 |
 | LIN,TAO | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 2 | 6000.00 |
 | LIN,TAO | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 4 | 13000.00 |
@@ -353,6 +386,8 @@ All 476 rows.
 | MAXWELL,TIMOTHY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 5000.00 |
 | MAXWELL,TIMOTHY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | party | Party committees | names Anthropic on the line | 1 | 100.00 |
 | MAXWELL,TIMOTHY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.99 |
+| MAXWELL,TIMOTHY | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | party | Party committees | names Anthropic on the line | 4 | 330.00 |
+| MAXWELL,TIMOTHY | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | company_pac | AnthroPAC | cents of the filed amount, where the tables held whole dollars | 3 | 1.65 |
 | MAXWELL,TIMOTHY | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 26 | 123500.00 |
 | MAXWELL,TIMOTHY | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 11 | 38500.00 |
 | MAXWELL,TIMOTHY | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 1 | -3500.00 |
@@ -363,14 +398,18 @@ All 476 rows.
 | MCCAIN,ROBERT | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 500.00 |
 | MCCAIN,ROBERT | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 6 | 2288.00 |
 | MERRILL,NICHOLAS | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.99 |
+| MERRILL,NICHOLAS | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | cents of the filed amount, where the tables held whole dollars | 1 | 0.99 |
+| MERRILL,NICHOLAS | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | company_pac | AnthroPAC | cents of the filed amount, where the tables held whole dollars | 4 | 2.64 |
 | MERRILL,NICHOLAS | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 3 | 18500.00 |
 | MERRILL,NICHOLAS | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 4 | 14000.00 |
 | MERRILL,NICHOLAS | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 280.00 |
 | MERRILL,NICHOLAS | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 4 | 1664.00 |
 | MERZ,JULIA | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 3000.00 |
-| MERZ,JULIA | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | other | Gifts to the conduit ActBlue itself | names Anthropic on the line | 1 | 20.00 |
+| MERZ,JULIA | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 1 | 20.00 |
 | MERZ,JULIA | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 1000.00 |
 | METWALLY,AMRE | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 4 | 250.00 |
+| MIHAYLOV,TODOR | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 500.00 |
+| MIHAYLOV,TODOR | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | refunded money the tables still held, taken out | 1 | -500.00 |
 | MIHAYLOV,TODOR | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 6 | 27500.00 |
 | MOHIUDDIN,SYED | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 17000.00 |
 | MOHIUDDIN,SYED | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 2 | 7000.00 |
@@ -378,6 +417,7 @@ All 476 rows.
 | MUELLER,JARED | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 3 | 4000.00 |
 | MUELLER,JARED | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 1000.00 |
 | MUELLER,JARED | record donors | before 2025 | members | Members of Congress | names Anthropic on the line | 2 | 1250.00 |
+| NORDBY,ROSS | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 2 | 40.00 |
 | NORDBY,ROSS | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 19 | 139500.00 |
 | NORDBY,ROSS | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 7 | 21000.00 |
 | NORDBY,ROSS | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 1 | -3500.00 |
@@ -385,16 +425,18 @@ All 476 rows.
 | NORDBY,ROSS | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 3 | 15000.00 |
 | NORELL,THOMAS | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 5000.00 |
 | NORELL,THOMAS | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 15 | 63500.00 |
+| OLSSON,CATHERINE | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | company_pac | AnthroPAC | cents of the filed amount, where the tables held whole dollars | 2 | 1.00 |
 | OLSSON,CATHERINE | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 500.00 |
 | OLSSON,CATHERINE | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 2 | 4999.00 |
+| ORR,DAVID | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 7000.00 |
 | ORR,DAVID | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 17 | 48000.00 |
 | ORR,DAVID | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 2 | 7000.00 |
 | ORR,DAVID | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 4 | 17100.00 |
-| ORR,DAVID | record donors | 2025 on | candidates | Candidates not in Congress | lead only (never added) | 2 | 7000.00 |
 | ORR,DAVID | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 5 | 7000.00 |
 | ORR,DAVID | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | PAINE,DANIEL | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 250.00 |
 | PAINE,DANIEL | record donors | before 2025 | members | Members of Congress | names Anthropic on the line | 4 | 560.00 |
+| PARROTT,NATHANIEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 100.00 |
 | PARROTT,NATHANIEL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 100.00 |
 | PAYNE,SUSAN | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 50.00 |
 | POWERS,ROBERT | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 1 | 500.00 |
@@ -412,6 +454,7 @@ All 476 rows.
 | REYNOLDSHAERTLE,SAUL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 4 | 24143.56 |
 | REYNOLDSHAERTLE,SAUL | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 6 | 2496.00 |
 | ROBERTS,JACOB | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 110.00 |
+| ROBERTS,JOSIAH | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 109.00 |
 | ROBERTS,JOSIAH | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 2 | 8000.00 |
 | SACHAN,KSHITIJ | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 12 | 46500.00 |
 | SACHAN,KSHITIJ | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | names Anthropic on the line | 2 | 7000.00 |
@@ -422,6 +465,7 @@ All 476 rows.
 | SAUNDERS,WILLIAM | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 162 | 580500.00 |
 | SAUNDERS,WILLIAM | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | party | Party committees | names Anthropic on the line | 1 | 10000.00 |
 | SAUNDERS,WILLIAM | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 44300.00 |
+| SAUNDERS,WILLIAM | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | held_for_nominee | Gifts earmarked for a party’s nominee and held by the conduit | names Anthropic on the line | 1 | 3500.00 |
 | SAUNDERS,WILLIAM | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 37 | 162300.00 |
 | SAUNDERS,WILLIAM | record donors | 2025 on | members | Members of Congress | refunded money the tables still held, taken out | 1 | -1500.00 |
 | SAUNDERS,WILLIAM | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 28 | 101500.00 |
@@ -442,6 +486,7 @@ All 476 rows.
 | SINCLAIR,ADELINE | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 1000.00 |
 | SINCLAIR,ADELINE | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 4 | 4000.00 |
 | SINCLAIR,ADELINE | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 6 | 2288.00 |
+| SMITH,PAUL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 1 | 10.00 |
 | SMITH,PAUL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 100.00 |
 | SOHLDICKSTEIN,JASCHA | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 4 | 42000.00 |
 | SOHLDICKSTEIN,JASCHA | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.00 |
@@ -450,10 +495,13 @@ All 476 rows.
 | SOHLDICKSTEIN,JASCHA | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 1 | -3500.00 |
 | SOHLDICKSTEIN,JASCHA | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 6 | 2496.00 |
 | SOHLDICKSTEIN,JASCHA | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 2 | 10000.00 |
+| SUDIRGO,MONIQUE | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 3 | 125.00 |
+| SUDIRGO,MONIQUE | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 50.00 |
 | SUDIRGO,MONIQUE | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 15.00 |
 | TEMPLETON,ADLY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 4 | 14000.00 |
 | TEMPLETON,ADLY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | party | Party committees | names Anthropic on the line | 1 | 10000.00 |
 | TEMPLETON,ADLY | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 624.00 |
+| TEMPLETON,ADLY | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | held_for_nominee | Gifts earmarked for a party’s nominee and held by the conduit | names Anthropic on the line | 1 | 3500.00 |
 | TEMPLETON,ADLY | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 33 | 132500.00 |
 | TEMPLETON,ADLY | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 2 | 7000.00 |
 | TEMPLETON,ADLY | record donors | 2025 on | candidates | Candidates not in Congress | lead only (never added) | 1 | 3500.00 |
@@ -472,24 +520,31 @@ All 476 rows.
 | THOMAS,DRAKE | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 7000.00 |
 | THOMAS,DRAKE | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 1 | 5000.00 |
 | THOMAS,DRAKE | record donors | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 5000.00 |
+| THOMPSON,MADELEINE | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 5 | 17500.00 |
 | THOMPSON,MADELEINE | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 33 | 186500.00 |
 | THOMPSON,MADELEINE | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 7 | 24500.00 |
 | THOMPSON,MADELEINE | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 1 | -3500.00 |
-| THOMPSON,MADELEINE | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 5 | 17500.00 |
 | THOMPSON,MADELEINE | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | THOMPSONPAINE,D | record donors | before 2025 | members | Members of Congress | names Anthropic on the line | 1 | 500.00 |
+| TULEK,CAGDAS | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 3 | 10.00 |
 | TULEK,CAGDAS | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 5 | 105.00 |
 | WANG,CORRY | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 6 | 500.00 |
 | WANG,CORRY | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 2 | 200.00 |
 | WEEARBUS,EDWIN | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 500.00 |
 | WEEARBUS,EDWIN | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 1 | 250.00 |
+| WEINBERG,GAVIN | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 6600.00 |
+| WEINBERG,GAVIN | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 1 | -3500.00 |
+| WEINBERG,GAVIN | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 100.00 |
 | WEINBERG,GAVIN | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 1000.00 |
-| WEINBERG,GAVIN | record donors | 2025 on | candidates | Candidates not in Congress | lead only (never added) | 2 | 6500.00 |
 | WEINBERG,GAVIN | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 3500.00 |
 | WEINBERG,GAVIN | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 2 | 1000.00 |
 | WEINBERG,GAVIN | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 1 | 5000.00 |
 | WEINBERG,GAVIN | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 1000.00 |
+| WESLEYGURNEE,ROBERT | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 50.00 |
+| WESLEYGURNEE,ROBERT | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | other | Gifts to a conduit itself | names Anthropic on the line | 2 | 10.00 |
 | WESLEYGURNEE,ROBERT | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 1 | 50.00 |
+| WONG,CHRISTOPHER | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 200.00 |
+| WONG,CHRISTOPHER | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 7 | 1400.00 |
 | WONG,CHRISTOPHER | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 1 | 400.00 |
 | WONG,CHRISTOPHER | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 400.00 |
 | WONNACOTT,ANDREW | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 3 | 5005.00 |
@@ -502,12 +557,13 @@ All 476 rows.
 | ZIEGLER,DANIEL | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | members | Members of Congress | names Anthropic on the line | 5 | 56500.00 |
 | ZIEGLER,DANIEL | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 2 | 7000.00 |
 | ZIEGLER,DANIEL | first filed in reports received Nov. 29 to Dec. 9, 2026 | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 1 | 30000.00 |
+| ZIEGLER,DANIEL | found by the reconciliation with the one-method count of Dec. 18, 2026 | 2025 on | held_for_nominee | Gifts earmarked for a party’s nominee and held by the conduit | names Anthropic on the line | 1 | 3500.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 93 | 546000.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | lead only (never added) | 8 | 28000.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | members_other_lines | Members’ committees, lines the study’s count does not hold | same person, line names no employer or another | 7 | 24000.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | candidates | Candidates not in Congress | names Anthropic on the line | 28 | 106000.00 |
-| ZIEGLER,DANIEL | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 2 | -7000.00 |
-| ZIEGLER,DANIEL | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 5 | 10500.00 |
+| ZIEGLER,DANIEL | record donors | 2025 on | candidates | Candidates not in Congress | refunded money the tables still held, taken out | 3 | -10500.00 |
+| ZIEGLER,DANIEL | record donors | 2025 on | candidates | Candidates not in Congress | same person, line names no employer or another | 4 | 14000.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | party | Party committees | names Anthropic on the line | 7 | 158600.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 2 | 19000.00 |
 | ZIEGLER,DANIEL | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |

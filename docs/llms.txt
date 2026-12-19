@@ -17,7 +17,7 @@ This file is for programs and AI agents that read the site without a browser. Ev
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 15978496 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16003072 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
 - [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 100 tables.
 - Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 20 tables).
 
@@ -29,7 +29,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [contributions](data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](data/tables/contributions.csv), 2100 rows)
 - [donors](data/tables/donors.md): One donor group the study counts: an Anthropic employee, AnthroPAC, or a lobbyist named for Anthropic. ([CSV](data/tables/donors.csv), 130 rows)
 - [recipients](data/tables/recipients.md): One recipient of the ledger's entries: an FEC committee, or an LD-203 payee kept under its name on the disclosure. ([CSV](data/tables/recipients.csv), 752 rows)
-- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out. ([CSV](data/tables/giving-by-category.csv), 9 rows)
+- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out. ([CSV](data/tables/giving-by-category.csv), 10 rows)
 - [ai-bills](data/tables/ai-bills.md): One bill since 2013 under the title rule on AI or chip exports, or named in lobbying reports for Anthropic. ([CSV](data/tables/ai-bills.csv), 601 rows)
 - [bill-roles](data/tables/bill-roles.md): One matched member's role as sponsor or cosponsor of one bill named in the lobbying reports. ([CSV](data/tables/bill-roles.csv), 506 rows)
 - [statements](data/tables/statements.md): One quotation by a member that names Anthropic, with date, place and link. ([CSV](data/tables/statements.csv), 158 rows)
@@ -158,9 +158,9 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 
 ### Study tables shown inside analysis pages
 
-- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out. ([CSV](data/tables/giving-by-category.csv), 9 rows)
-- [giving-by-donor](data/tables/giving-by-donor.md): One giver's gifts in one part, period, category and basis, as the study gives them. ([CSV](data/tables/giving-by-donor.csv), 476 rows)
-- [giving-refunds](data/tables/giving-refunds.md): One case of refunded money taken out of the giving tables, with the filing lines that show it. ([CSV](data/tables/giving-refunds.csv), 43 rows)
+- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out. ([CSV](data/tables/giving-by-category.csv), 10 rows)
+- [giving-by-donor](data/tables/giving-by-donor.md): One giver's gifts in one part, period, category and basis, as the study gives them. ([CSV](data/tables/giving-by-donor.csv), 532 rows)
+- [giving-refunds](data/tables/giving-refunds.md): One case of refunded money taken out of the giving tables, with the filing lines that show it. ([CSV](data/tables/giving-refunds.csv), 45 rows)
 - [posted-cards](data/tables/posted-cards.md): One card of a set of cards posted on X, with its text and image. ([CSV](data/tables/posted-cards.csv), 45 rows)
 - [posted-compare](data/tables/posted-compare.md): One figure on a posted card beside the record's figure today. ([CSV](data/tables/posted-compare.csv), 603 rows)
 - [posted-gifts](data/tables/posted-gifts.md): One gift line with employer Anthropic for a set's person. ([CSV](data/tables/posted-gifts.csv), 228 rows)

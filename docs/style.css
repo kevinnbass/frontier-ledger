@@ -1577,3 +1577,23 @@ html{scroll-padding-top:110px}
 /* Giving by category (giving.js): the table on the Money page and on donor pages. */
 .giving,.giving-donor{margin-top:44px}.giving{scroll-margin-top:90px}.giving-grid .namecol{width:34%}.giving-grid{overflow-x:auto}.giving-grid td small{display:block;color:var(--muted);font-weight:400}.giving-total th,.giving-total td{border-top:1px solid var(--ink)}
 @media(max-width:730px){.giving-grid tbody tr{grid-template-columns:1fr 1fr}}
+/* the by-category tables (the giving view, seven columns since the study's section 19; the donor pages' block) */
+@media(min-width:1001px){
+  .giving-grid thead th{vertical-align:bottom;line-height:1.25;overflow-wrap:normal;word-break:normal}
+  .giving-grid thead th.moneycol{white-space:normal}
+  .giving-grid .namecol{width:25%}
+  .giving-grid .moneycol{width:auto}
+  .giving .giving-grid thead th:last-child{width:8%}
+}
+.giving-grid th[scope=row] strong{overflow-wrap:normal;word-break:normal}
+@media(min-width:731px) and (max-width:1000px){
+  .giving-grid table,.giving-grid tbody{display:block}
+  .giving-grid thead{position:absolute;overflow:hidden;clip:rect(1px,1px,1px,1px);width:1px;height:1px;white-space:nowrap}
+  .giving-grid tbody{border-top:1px solid var(--ink)}
+  .giving-grid tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:16px 0 19px;gap:12px 10px;align-items:center}
+  .giving-grid tbody td,.giving-grid tbody th{padding:0}
+  .giving-grid th[scope=row]{grid-column:1/-1;font-size:16px}
+  .giving-grid tbody td.moneycol{font-size:15px;letter-spacing:-.022em;white-space:normal;text-align:left;font-weight:560}
+  .giving-grid td[data-label]:before{content:attr(data-label);display:block;color:var(--muted);font-size:13px;font-weight:460;margin-bottom:5px}
+}
+@media(max-width:1000px){.giving-grid .giving-total th,.giving-grid .giving-total td{border-top:0}.giving-grid tr.giving-total{border-top:1px solid var(--ink)}}
