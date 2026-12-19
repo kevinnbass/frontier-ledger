@@ -4,7 +4,7 @@ Table `outside-committees` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action.
 
-Note: Separate payments, announcements, outside committee receipts and spending.
+Note: Covers super PACs that reported money from people who list Anthropic as employer, dated January 2025 to Nov. 23, 2026, and every committee that reported money from Public First Action. Those people’s gifts to hybrid PACs are left out. The row super_hybrid of giving-by-category counts their gifts to super PACs and hybrid PACs together and is larger. Do not add the two amount columns.
 
 - Rows: 13
 - CSV: [outside-committees.csv](outside-committees.csv)
@@ -24,7 +24,7 @@ No joins are declared for this table.
 | committee_id | id | FEC ID of the committee. |
 | employee_receipts_at_super_pac_usd | usd | Receipts the committee reported from individuals listing Anthropic as employer; their own money, outside member totals. |
 | reported_from_public_first_action_usd | usd | Receipts the committee reported from Public First Action; the money's source inside the nonprofit is unknown. |
-| reports | integer | Number of rows for this committee across super and nonprofit. |
+| reports | integer | Number of records for this committee: its rows in super and nonprofit together. It does not count the reports filed; one report can hold several of these records. |
 | fec_profile | url | FEC page of the committee. |
 
 ## Rows

@@ -3,8 +3,8 @@
   "base": "https://kevinnbass.github.io/frontier-ledger/",
   "guide": "data/README.md",
   "sources": {
-    "study": "64872b5ecea454bc5095aeca4beebea32a65fbf5",
-    "study_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/64872b5ecea454bc5095aeca4beebea32a65fbf5",
+    "study": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+    "study_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5",
     "pack": "1abad0ee86424e64b65364cd81906c026bd190f7",
     "pack_url": "https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7",
     "corrected": {
@@ -12,16 +12,16 @@
       "date": "2026-12-18",
       "holds": 43,
       "linked": true,
-      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/64872b5ecea454bc5095aeca4beebea32a65fbf5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
       "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026, which the study's frozen table does not hold and the site adds."
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "7ad78f545aa5082180d781d0053a63c6d6453e3076b5550e2271bce287ae8dca",
+  "data_sha256": "57ad5baeeab01b1e91ca568144c3154d72959180ea1f73fa9010c2f486e50307",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1375641,
-    "sha256": "6258a6db509c12d110dc9bc80e29b934f991b2e71c7415f1c0adc1942fcebbad"
+    "bytes": 1375960,
+    "sha256": "fd8e43cf512e012413cb631940fce8fd7c7abf8bfc1e95bce1db24dac92fb89a"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -84,7 +84,7 @@
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
     "bytes": 16035840,
-    "sha256": "c419fa5a69daf324d89007b1f7e354b06c88a9d092131cd4ed62e59c804ec3d3",
+    "sha256": "8fe66acdf0efb0d15218d64b19e540dfc83c079d7e2062c0d70d70afe96946c6",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -219,7 +219,7 @@
       "about": "data/tables/contributions.md",
       "rows": 2100,
       "bytes": 1887458,
-      "sha256": "65780cdbad716a6232077eba69bbdbeb610993dbf90190be513fb9016d51aafa",
+      "sha256": "c1c78041a74f02d517da80bc358dcf0115616eec4807748d90bafba8f09faf9f",
       "key": [
         "record_key"
       ],
@@ -739,7 +739,7 @@
       "about": "data/tables/giving-by-category.md",
       "rows": 10,
       "bytes": 2334,
-      "sha256": "7805456b7a1610a2a00c5bda2c355d61577fec193e149672f54dbed2d8266035",
+      "sha256": "bfae58f86b953deb35d57733c5050412bcd5c352e86df22b1c2d63d6c9efb5ce",
       "key": [
         "category_key"
       ],
@@ -753,7 +753,7 @@
         {
           "name": "category",
           "type": "string",
-          "meaning": "Name of the category of recipient, such as Members of Congress or party committees."
+          "meaning": "Name of the category of recipient, such as Members of Congress or party committees. A committee is placed by what it was on the date of the gift, not by what the FEC's committee list calls it now (section 20 of the study's ruling, Dec. 19, 2026)."
         },
         {
           "name": "record_donors_usd",
@@ -811,7 +811,7 @@
           "meaning": "Last date of filings received that the table counts."
         }
       ],
-      "note": "The givers column counts names as filed, an upper bound on people; a name can give in several categories, so the column must not be added across rows. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules."
+      "note": "The givers column counts names as filed, an upper bound on people; a name can give in several categories, so the column must not be added across rows. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. A gift is placed by what the committee was on the date of the gift (section 20, Dec. 19, 2026): two committees that were candidates' campaign committees then and hybrid PACs later count in the row Candidates not in Congress (category_key candidates)."
     },
     {
       "name": "giving-by-donor",
@@ -820,9 +820,9 @@
       "page": null,
       "path": "data/tables/giving-by-donor.csv",
       "about": "data/tables/giving-by-donor.md",
-      "rows": 532,
-      "bytes": 75694,
-      "sha256": "c1bef651bad549379d539ea2870ca14a31baa4da17a7962a98d0f54d33704fa2",
+      "rows": 531,
+      "bytes": 75505,
+      "sha256": "ae9e34bea023ce333f8cf3b4b55485e0509c30a39fb50672642018ab7b7652ae",
       "key": [
         "person_key",
         "part",
@@ -839,7 +839,7 @@
           "to": [
             "category_key"
           ],
-          "matched": 532,
+          "matched": 531,
           "unmatched": 0
         }
       ],
@@ -867,7 +867,7 @@
         {
           "name": "category",
           "type": "string",
-          "meaning": "Name of the giving category as the study gives it."
+          "meaning": "Name of the giving category as the study gives it; a committee is placed by what it was on the date of the gift (section 20 of the study's ruling, Dec. 19, 2026)."
         },
         {
           "name": "basis",
@@ -1071,7 +1071,7 @@
       "about": "data/tables/seats.md",
       "rows": 5190,
       "bytes": 1155342,
-      "sha256": "b6d7b7d72176af57481c35ae6d9d49a9c0f9778dfa3e25488b3b1b57a2e26ab4",
+      "sha256": "0ed0bb700077cf3c731d413586cdb68210dedbbb0ebf7fece45ef0862c088b51",
       "key": [
         "date",
         "committee",
@@ -4953,7 +4953,7 @@
         {
           "name": "reports",
           "type": "integer",
-          "meaning": "Number of rows for this committee across super and nonprofit."
+          "meaning": "Number of records for this committee: its rows in super and nonprofit together. It does not count the reports filed; one report can hold several of these records."
         },
         {
           "name": "fec_profile",
@@ -4961,7 +4961,7 @@
           "meaning": "FEC page of the committee."
         }
       ],
-      "note": "Separate payments, announcements, outside committee receipts and spending."
+      "note": "Covers super PACs that reported money from people who list Anthropic as employer, dated January 2025 to Nov. 23, 2026, and every committee that reported money from Public First Action. Those people’s gifts to hybrid PACs are left out. The row super_hybrid of giving-by-category counts their gifts to super PACs and hybrid PACs together and is larger. Do not add the two amount columns."
     },
     {
       "name": "super",
@@ -4972,7 +4972,7 @@
       "about": "data/tables/super.md",
       "rows": 23,
       "bytes": 13271,
-      "sha256": "8843eb9e39b414c4847147fc2a358dd66b66fde03216fb0a252859e49fab4127",
+      "sha256": "ecde3698067938ae8b713511fc187e7d380d7e77044dfacb2a7adc6af54ffba8",
       "key": [
         "record_key"
       ],
@@ -5092,7 +5092,7 @@
       "about": "data/tables/pledge.md",
       "rows": 2,
       "bytes": 993,
-      "sha256": "037add55a844aff20d06f639264af26123881266bc6a1c007822a710f6d62897",
+      "sha256": "7076ef411116e80faadd03b21ee9091488b7e154db8bca0ec463b19a8842f70a",
       "key": [
         "record_key"
       ],
@@ -5200,7 +5200,7 @@
       "about": "data/tables/nonprofit.md",
       "rows": 25,
       "bytes": 14066,
-      "sha256": "70426253765dc9e44d0dc5e0aa83dc5d4a4e145c7c06ce59654f8d2e7df60290",
+      "sha256": "67a640b414d3716b0fbce1f0cbda0f8f6b5ad6ff09b20cdf067231453e3e1766",
       "key": [
         "record_key"
       ],
@@ -5320,7 +5320,7 @@
       "about": "data/tables/expense.md",
       "rows": 7,
       "bytes": 3063,
-      "sha256": "cbeec6b984ad6dc0ac21e20e25d71d55682ea1ed0eac41a3ef827a3bb2e43dfc",
+      "sha256": "f97a102a5433cd3d0b730c29f84083b483f9bb9e6e7efff3e694a30beae60b44",
       "key": [
         "record_key"
       ],
@@ -5637,7 +5637,7 @@
       "about": "data/tables/posting-comparison.md",
       "rows": 9,
       "bytes": 2319,
-      "sha256": "a1bc41ef7881937fb32fda4231406d9a00fd449fd0e3591c6ff1cce1fc4ecee7",
+      "sha256": "d85f88690999f636389ee346e0d7166ce4a7d53063ed0b60f2d843c1c700b378",
       "key": [
         "window",
         "outcome"
@@ -5972,7 +5972,7 @@
       "about": "data/tables/service.md",
       "rows": 3485,
       "bytes": 642794,
-      "sha256": "31f739d9f30fed44756757cfd20698a0f7231fb183d8335deb20108fd530d732",
+      "sha256": "65ed969c1b73a11fe4dabe43b292b5c296cb8ac1ae2f431fc8c7599dba0304ea",
       "key": [
         "bioguide",
         "start"
@@ -6048,7 +6048,7 @@
       "about": "data/tables/organizations.md",
       "rows": 140,
       "bytes": 48790,
-      "sha256": "81ef7e9021f6356b7adfb4b7ec22d6e1547b782dc9459c414c7fbd0029dda6b7",
+      "sha256": "c2fb597e0221e236f7fadb3a57e18a351d4a39e8a217ecc133abc0205d718317",
       "key": [
         "organization_id"
       ],

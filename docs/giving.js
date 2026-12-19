@@ -1,5 +1,5 @@
 'use strict';
-// The final table is pinned (sources/edition-wide-20261218, RULING.md sections 15 to 17, its table superseded by section 18 and again by section 19). If the study's owner holds the total again, set this to
+// The final table is pinned (sources/edition-wide-20261218, RULING.md sections 15 to 17, its table superseded by section 18 and again by section 19; section 20 places a gift by what the committee was on its date). If the study's owner holds the total again, set this to
 // true: the pages then say the figures are not final.
 const GIVING_HOLD=false;
 // All federal giving on file, by category: the section on the Money page, the numbers of the front page's screen, the block on a donor's page
@@ -58,6 +58,7 @@ function givingSection(){
     ${note(`<b>Counted once.</b> A gift sent through ActBlue or WinRed is in the filings twice and counts once, at the committee it was meant for. A joint fundraising gift and the shares passed on from it are one gift. A transaction in both the FEC’s bulk file and an electronic filing counts once. Memo lines are out. At a PAC that passes gifts on, ${count(giving.conduit.lines)} earmarked lines (${cash(giving.conduit.usd)}) are out: they repeat gifts counted at the committee named, or a gift since refunded.`)}
     ${note(givTakenSay())}
     ${note(givNineteenSay())}
+    ${note(givTwentySay())}
     ${note(`<b>Apart, never added.</b> ${cash(a.off)} on lines of the record’s donors that name no employer or another one (${a.offDonors} donors with a sum above zero). ${cash(a.leads)} in leads, lines that may or may not be the person’s. ${cash(a.before)} on lines dated before 2025 that the study holds. State gifts of ${cash(q.stateUsd)} from ${q.stateDonors} donors, as the study stated on ${givDate(q.ruled)}; not every state’s register could be searched.`)}
     ${note(`<b>What the table is short of or uncertain in,</b> as the study stated on ${givDate(q.ruled)}: gifts under $200 given straight to a committee (not itemized); reports filed after ${givDate(q.received)}; state gifts; the identity of people outside the record (name, city and state as filed); ${q.unmatched} conduit refund lines that name no committee, not matched to any gift.`)}
     ${GIVING_HOLD?note('<b>Not final.</b> The study that made this table is taking out more refunds and counting more gifts; it will issue the table again, and these figures will change.'):''}
@@ -87,6 +88,13 @@ function givNineteenSay(){
   return `<b>Corrected again on ${givDate(givQ.ruled)}.</b> Matched line by line against a count of the same day made by one method, the table, which had stated ${cash(n.before)}, gains ${cash(n.more)}: `+
     `${count(n.added[0])} lines naming Anthropic it lacked (${cash(n.added[1])}), less ${wordCount(n.addedRefunds[0],'refund')} of those gifts (${cash(-n.addedRefunds[1])}); one refund now netted on its line (${cash(-n.netted)} out); one refund it had taken against a gift the committee still holds (${cash(n.notTaken)} back); one line of a report its amendment replaced (${cash(-n.superseded)} out); and the filed cents on ${count(n.cents[0])} lines held in whole dollars (${cash(n.cents[1])}). `+
     `${capital(numberWord(n.sameOut[0]))} lines of the same people naming no employer or another (${cash(n.sameOut[1])}) and ${numberWord(n.leadsOut[0])} leads (${cash(n.leadsOut[1])}) leave the lists apart, because the same gifts now count at the conduit’s line that names Anthropic.`;
+}
+// What section 20 changed: a committee is placed by what it was on the date of the gift (tools/wide.py proves each figure line by line and donor by donor).
+function givTwentySay(){
+  const n=giving.taken.twenty,from=givRow(n.from),to=givRow(n.to);
+  return `<b>Placed by what the committee was on the date of the gift.</b> On ${givDate(n.ruled)} the study ruled that a gift counts under what the committee was on the day it was given; a later change of the committee’s kind under the same FEC number does not move it. `+
+    `${capital(numberWord(n.committees))} committees were the campaign committees of candidates not in Congress when the gifts were made and became hybrid PACs later. ${capital(numberWord(n.lines))} lines (${cash(n.usd)}) therefore move from the row ${esc(from.name)} to the row ${esc(to.name)}: ${numberWord(n.record[0])} of the record’s donors’ lines (${cash(n.record[1])}) and ${numberWord(n.found[0])} lines found by the reconciliation (${cash(n.found[1])}). `+
+    `${esc(from.name)}: ${cash(n.rows[n.from].before)} before, now ${cash(from.both)}. ${esc(to.name)}: ${cash(n.rows[n.to].before)} before, now ${cash(to.both)}. The total does not change. One lead of ${cash(n.leads[1])} moves too and stays out of every total.`;
 }
 // At the top of the records: where the by-category table is (its own view, ledger?section=giving).
 const givingPointer=()=>note(`The records listed here are gifts to members’ committees. All federal gifts dated ${givDate(givQ.from)} or later, ${givReceived}, from people who name Anthropic as employer on the line come to ${cash(giving.total.both)}. `+link('ledger','See them by category','textlink',{section:'giving'})+'.');

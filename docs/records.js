@@ -338,6 +338,12 @@ const funds=Array.from(groupBy(other.filter(t=>t.cid),'cid'),([id,items])=>{
 });
 const fundIndex=indexBy(funds);
 const fundCsv=f=>({name:f.name,committee_id:f.id,employee_receipts_at_super_pac_usd:f.super?(f.super/100).toFixed(2):'',reported_from_public_first_action_usd:f.nonprofit?(f.nonprofit/100).toFixed(2):'',reports:f.items.length,fec_profile:fecCommittee(f.id)});
+// What the table covers, beside the by-category row that counts super and hybrid PACs together. Every figure and date: tools/outside_scope.py.
+function fundsScope(){
+  const s=data.giving.outsideScope,kinds=wordCount(s.hybrid.n,'hybrid PAC')+' and '+numberWord(s.super.n)+' super PAC with a '+cash(s.super.usd)+' gift';
+  return `This table covers super PACs that reported money from people who list Anthropic as employer, dated ${longDate(s.from.slice(0,7))} to ${givDate(s.to)}, and every committee that reported money from Public First Action. It leaves out those people’s gifts to hybrid PACs. The `+
+    link('ledger','table of all federal giving by category','textlink',{section:'giving'})+` counts their gifts to both kinds: ${cash(s.both)}, which is ${cash(s.more)} more than the employee receipts here, to ${count(s.committees)} committees not listed here (${kinds}).`;
+}
 function fundsPage(){
   setTitle('Outside committees');
   const names={super:'Employee receipts',nonprofit:'Public First Action',name:'Committee A–Z'};
@@ -347,6 +353,7 @@ function fundsPage(){
   const rows=arr.map(f=>`<tr ${rowLink(href('fund/'+f.id))}><th scope="row">${anchor(href('fund/'+f.id),`<strong>${esc(f.name)}</strong><small>${esc(f.id)}</small>`,'table-name')}</th>
     <td class="moneycol" data-label="Employee receipts">${cash(f.super||null)}</td><td class="moneycol" data-label="Public First Action">${cash(f.nonprofit||null)}</td></tr>`).join('');
   return container(headline('Money  /  2025–26','Outside committees','These organizations appear in two sets of filings. One covers super PAC receipts from people listing Anthropic as employer. The other covers receipts from the nonprofit Public First Action.',[shared()])+
+    note(fundsScope())+
     filterbar([filter('Find a committee, donor or FEC ID'),select('type','Receipt source',{'':'All committees',super:'Employee receipts',nonprofit:'Public First Action'})])+
     resultbar(arr.length,'committees',(hasFilters(['q','type'])?resetLink():'')+resultOrder(names,'super')+exportButton('outside-committees',arr,fundCsv))+
     (arr.length?table(head,rows,'directory funds-grid'):noResults())+
