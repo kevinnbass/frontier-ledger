@@ -31,12 +31,12 @@ const windowNames={both:'Both windows',w1:'First month',w2:'Hearing week'};
 const postMetrics=['Posted on the subject','Posted criticism','Criticism among subject posters'];
 const postExport=()=>Object.entries(posts).flatMap(([id,v])=>v.estimates.map((r,k)=>({window:windowNames[id],outcome:postMetrics[k],gifts_with_outcome:r.cells[0],gifts_without_outcome:r.cells[1],no_gifts_with_outcome:r.cells[2],no_gifts_without_outcome:r.cells[3],odds_ratio:r.ratio,ci_low:r.lo,ci_high:r.hi,study_source:studyFile('expected/analysis_'+id+'/results_or.tsv',r.row)})));
 const storyDetails=[...studyDetails,
-  ['parties','The party split','An almost even split hides a 40-member gap',
+  ['parties','The party split',`An almost even split hides a ${Math.abs(nActive(partyGroups.get('D'),'employee')-nActive(partyGroups.get('R'),'employee'))}-member gap`,
    `Democratic and Republican members are just ${cash(partyGap)} apart in employee contributions. The money reached many more Democrats.`,'Oct 2022 – Nov 2026'],
   ['concentration','Donor concentration',`${halfGroup===9?'Nine':halfGroup} donors account for half the employee money`,
    `Employee gifts total ${compact(totalsAll.employee)}. A small group of contributors accounts for more than half, and their largest gifts went to different places.`,'Oct 2022 – Nov 2026'],
-  ['employers','Five employers','More employee money than four large firms combined',
-   'In a comparison using the same filing rules for five employers, Anthropic comes first in employee dollars. Its own PAC ranks last.','Jan 2025 – Nov 2026'],
+  ['employers','Five employers',`More employee money than ${titleNumber(companies.length-1)} large firms combined`,
+   'In a comparison using the same filing rules for '+titleNumber(companies.length)+' employers, Anthropic comes first in employee dollars. Its own PAC ranks last.','Jan 2025 – Nov 2026'],
   ['posts','Congress on X','Who posted about Nvidia? Who criticized it?',
    'Members with employee gifts posted on the subject more often. Among those who posted, the gap in criticism was much smaller.','Oct 27 – Dec 4, 2026'],
   ['seats','Committee rosters',`${compact(namedSenate.totals.employee)} tied to one Senate committee’s members`,
@@ -51,10 +51,10 @@ const storyDetails=[...studyDetails,
    'September 2026 stands out even in a year of record contributions for this study. Look inside the surge, month by month.', 'Oct 2022 – Nov 2026'],
   ['lobbying','Lobbying & legislation',`${compact(sum(spend))} in lobbying expenses. Which bills show up?`,
    'Quarterly reports show a rise in lobbying expenses. A separate set of disclosures identifies bills and links them to sponsors and cosponsors.', '2023–26 reports'],
-  ['overlap','Reach in Congress',`${allThree.length} members appear in all three categories`,
+  ['overlap','Reach in Congress',`${allThree.length} members appear in all ${titleNumber(channelOrder.length)} categories`,
    'The same member can show up in employee, PAC and lobbyist records. Counting each member once reveals how broadly the money reached.', 'Nov 26, 2026 roster'],
   ['refunds','Inside the filings',`Why the employee total fell by ${cash(-sum(returned))}`,
-   'A failed transfer and three refunds change four member profiles. Voids in the PAC records tell a different story.', 'Filings through Nov 2026']
+   `A failed transfer and ${titleNumber(returned.filter(r=>r.allocation!=='conduit').length)} refunds change ${titleNumber(unique(returned.map(r=>r.b)).length)} member profiles. Voids in the PAC records tell a different story.`, 'Filings through Nov 2026']
 ];
 const stories=storyDetails.map(([id,topic,title,description,period],index)=>({id,topic,title,description,period,index,search:norm([id,topic,title,description].join(' '))}));
 const storyMap=indexBy(stories);

@@ -1,0 +1,287 @@
+{
+ "card": "activity",
+ "files_read": {
+  "data/tables/ai-clients.md": "86671b66a08b2dfa623fca15db73a6667994b33ae3d1bdef65570b3a758bc1a7",
+  "data/tables/ai-clients.csv": "568629e2ea9e68c410cc657c2591a824d8cb8dd3c1bd9449e0cb5e40c1209e0c"
+ },
+ "texts": [
+  "AI lobbying",
+  "Lobbying clients naming AI rose from 7 in 2016 to 994 in 2025",
+  "994",
+  "clients whose 2025 reports named artificial intelligence or used AI as a standalone term",
+  "7",
+  "clients in 2016, by the same rule",
+  "Distinct clients naming AI in their lobbying reports, by year",
+  "2016",
+  "7",
+  "2017",
+  "34",
+  "2018",
+  "78",
+  "2019",
+  "126",
+  "2020",
+  "175",
+  "2021",
+  "171",
+  "2022",
+  "197",
+  "2023",
+  "556",
+  "2024",
+  "807",
+  "2025",
+  "994",
+  "A client can appear in several years, so the years are not added. Counting only the full phrase gives smaller numbers.",
+  "Source: federal lobbying reports, the latest quarterly versions in a register snapshot of April 2026. The count depends on the words counted.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "snapshot": {
+   "value": "April 2026",
+   "format": "raw",
+   "shown": "April 2026",
+   "source": "data/tables/ai-clients.md",
+   "rows": [],
+   "arithmetic": "the one match of /Note: Counts use the latest quarterly reports in an ([A-Z][a-z]+ \\d{4}) register snapshot/ in data/tables/ai-clients.md"
+  },
+  "n": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "ai-clients",
+   "rows": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 3145,
+   "format": "int",
+   "shown": "3,145",
+   "source": "ai-clients",
+   "rows": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025"
+   ],
+   "arithmetic": "sum of clients_either over all rows"
+  },
+  "bar1.label": {
+   "value": "2016",
+   "format": "raw",
+   "shown": "2016",
+   "source": "ai-clients",
+   "rows": [
+    "2016"
+   ],
+   "arithmetic": "column year of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-clients",
+   "rows": [
+    "2016"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar2.label": {
+   "value": "2017",
+   "format": "raw",
+   "shown": "2017",
+   "source": "ai-clients",
+   "rows": [
+    "2017"
+   ],
+   "arithmetic": "column year of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 34,
+   "format": "int",
+   "shown": "34",
+   "source": "ai-clients",
+   "rows": [
+    "2017"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar3.label": {
+   "value": "2018",
+   "format": "raw",
+   "shown": "2018",
+   "source": "ai-clients",
+   "rows": [
+    "2018"
+   ],
+   "arithmetic": "column year of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 78,
+   "format": "int",
+   "shown": "78",
+   "source": "ai-clients",
+   "rows": [
+    "2018"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar4.label": {
+   "value": "2019",
+   "format": "raw",
+   "shown": "2019",
+   "source": "ai-clients",
+   "rows": [
+    "2019"
+   ],
+   "arithmetic": "column year of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 126,
+   "format": "int",
+   "shown": "126",
+   "source": "ai-clients",
+   "rows": [
+    "2019"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar5.label": {
+   "value": "2020",
+   "format": "raw",
+   "shown": "2020",
+   "source": "ai-clients",
+   "rows": [
+    "2020"
+   ],
+   "arithmetic": "column year of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 175,
+   "format": "int",
+   "shown": "175",
+   "source": "ai-clients",
+   "rows": [
+    "2020"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar6.label": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "ai-clients",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "column year of rank 6 in the order the spec gives"
+  },
+  "bar6.value": {
+   "value": 171,
+   "format": "int",
+   "shown": "171",
+   "source": "ai-clients",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar7.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "ai-clients",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column year of rank 7 in the order the spec gives"
+  },
+  "bar7.value": {
+   "value": 197,
+   "format": "int",
+   "shown": "197",
+   "source": "ai-clients",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar8.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "ai-clients",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column year of rank 8 in the order the spec gives"
+  },
+  "bar8.value": {
+   "value": 556,
+   "format": "int",
+   "shown": "556",
+   "source": "ai-clients",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar9.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "ai-clients",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column year of rank 9 in the order the spec gives"
+  },
+  "bar9.value": {
+   "value": 807,
+   "format": "int",
+   "shown": "807",
+   "source": "ai-clients",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column clients_either"
+  },
+  "bar10.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "ai-clients",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column year of rank 10 in the order the spec gives"
+  },
+  "bar10.value": {
+   "value": 994,
+   "format": "int",
+   "shown": "994",
+   "source": "ai-clients",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column clients_either"
+  }
+ }
+}

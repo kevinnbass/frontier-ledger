@@ -241,7 +241,7 @@ function postedPage(s){
   if(!s)return postedIndex();
   const c=postedCalc(s), rows=postedCompare(s), diff=rows.filter(r=>!r.same), none=diff.filter(postedNoReason);
   setTitle(s.name+': the story told in cards');
-  const title=`${c.givers} Anthropic employees gave ${s.name}’s ${s.to} ${cash(c.total)}`, printed=+(s.cards[0].text.match(/\b1 \/ (\d+)\b/)||[])[1], result=postedResult(s);
+  const title=`${c.givers} people who list Anthropic as employer gave ${s.name}’s ${s.to} ${cash(c.total)}`, printed=+(s.cards[0].text.match(/\b1 \/ (\d+)\b/)||[])[1], result=postedResult(s);
   return container(bread([['analysis','Analysis'],['analysis/cards','Stories told in cards'],[null,s.name]])+
     `<article class="story posted-page"><header><div>${stamp('Stories told in cards')}<h1>${esc(title)}</h1><p class="lead">${esc(`${s.lead}${result?' '+result:''} This page shows the ${numberWord(s.cards.length)} cards posted on X about ${s.short}, then each card’s figures as the record gives them today, then the gifts and the acts by date.`)}</p>
     <div class="article-meta"><span>${esc(s.office)}</span>${shared('Copy story link')}</div></div></header>

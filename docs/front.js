@@ -65,7 +65,7 @@ const frontScreens=()=>[
     figure:frontFigure('Where they had served',rankRows(govOfficeRows().filter(r=>govFour.includes(r.k))),'People around Anthropic, by office. A person who served in two places counts in both.')},
   {id:'safety',label:'AI safety funding',open:'safety',
     numbers:[['grants-usd',usd(safeTotal),'awarded by one funder',frontSeries(safe.grants,r=>r.date.slice(0,4),r=>r.usd,usd,'Grants awarded by year'),'reach'],['grants-n',count(safe.grants.length),'grants for work on advanced AI']],
-    say:`Coefficient Giving has made these grants since ${safeYears[0]}, it has paid ${safe.testers.length} of ${safeGroups.length} groups that test AI models, and ${numberWord(safe.ties.length)} people have had roles at both it and Anthropic.`,
+    say:`Coefficient Giving has made these grants since ${safeYears[0]}, it has awarded grants to ${safe.testers.length} of ${safeGroups.length} groups that test AI models, and ${numberWord(safe.ties.length)} people have had roles at both it and Anthropic.`,
     figure:frontFigure('Awarded each year',safeYearColumns(),`Millions of dollars by year of award, from the funder’s own list as read on ${longDate(safe.read)}.`)},
   {id:'metr',label:'Who pays for METR',open:'safety/metr',
     numbers:[['metr-total',usd(metrBars[1].total),`in contributions reported for ${metrBars[1].label}`],['metr-named',pct(metrNamedShare(metrBars[1]),metrBars[1].total,1),'of it has a giver named in a tax return']],

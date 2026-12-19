@@ -17,11 +17,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "0501bbed364ceb2c3dcdc2f078a31a25bfbfeff050e5036382d032260a7b1587",
+  "data_sha256": "08d97ad49c83de2218e2f3edef882c74405ede252b7a08a67f51535500ad3434",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1405841,
-    "sha256": "510f8b2d8f6f3904a1c0ff768de512bc862ddb91ebe8a4ca95fe8e8de0dabd58"
+    "bytes": 1406048,
+    "sha256": "85c08d65f42a893e71e21ceb2d678cd512ee6a52bb4bdf633c8cfc7bbf680f43"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -98,14 +98,40 @@
       "assets/cards/metr.png",
       "assets/cards/metr.facts.json",
       "assets/cards/wiener.png",
-      "assets/cards/wiener.facts.json"
+      "assets/cards/wiener.facts.json",
+      "assets/cards/chairs.png",
+      "assets/cards/chairs.facts.json",
+      "assets/cards/parties.png",
+      "assets/cards/parties.facts.json",
+      "assets/cards/advisers.png",
+      "assets/cards/advisers.facts.json",
+      "assets/cards/seats.png",
+      "assets/cards/seats.facts.json",
+      "assets/cards/letter.png",
+      "assets/cards/letter.facts.json",
+      "assets/cards/employers.png",
+      "assets/cards/employers.facts.json",
+      "assets/cards/journalism.png",
+      "assets/cards/journalism.facts.json",
+      "assets/cards/chips.png",
+      "assets/cards/chips.facts.json",
+      "assets/cards/evaluators.png",
+      "assets/cards/evaluators.facts.json",
+      "assets/cards/pauses.png",
+      "assets/cards/pauses.facts.json",
+      "assets/cards/activity.png",
+      "assets/cards/activity.facts.json",
+      "assets/cards/frontier.png",
+      "assets/cards/frontier.facts.json",
+      "assets/cards/advocacy.png",
+      "assets/cards/advocacy.facts.json"
     ],
     "note": "Short analysis pages, one point each from the site's tables. data/briefs.js holds each page's filled text, every figure with how it was computed, and the table rows as shown."
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
     "bytes": 16420864,
-    "sha256": "8e768066fd5271a1bc8d1c0642a83475f8f36427faa7e42f55a0930e1a7238b3",
+    "sha256": "3df5a4b5241fc86564da30b769ca1bd10084e0f9e483b3a416876e17d985d4c9",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -692,7 +718,7 @@
       "about": "data/tables/recipients.md",
       "rows": 752,
       "bytes": 100298,
-      "sha256": "c4ff200436938710342e2674cd308beece09c6b56881c4e53523ba962234b467",
+      "sha256": "b56af63b79761b1f4ff5ffd9658cc4e77e78207dbde84fbb950f25e8ed9ce1fd",
       "key": [
         "recipient_key"
       ],
@@ -3168,8 +3194,8 @@
     },
     {
       "name": "testing-groups-paid",
-      "title": "Testing groups it has paid",
-      "one_row_is": "One of 16 testing groups the funder has paid, with its grants on any subject and what it did with Anthropic.",
+      "title": "Testing groups it has awarded grants to",
+      "one_row_is": "One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic.",
       "page": "safety",
       "path": "data/tables/testing-groups-paid.csv",
       "about": "data/tables/testing-groups-paid.md",
@@ -5738,7 +5764,7 @@
       "about": "data/tables/outside-committees.md",
       "rows": 13,
       "bytes": 1460,
-      "sha256": "71a817a9e99c152482175f5396d78598a683e7e2ae6085bd6b5ef47c4dd8966a",
+      "sha256": "3f960a56cf1e5271de4eb2bb853eb0e222666282299636f84f3d963f9ece62c0",
       "key": [
         "committee_id"
       ],

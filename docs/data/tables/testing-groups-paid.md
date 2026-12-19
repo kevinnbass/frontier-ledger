@@ -1,8 +1,8 @@
-# Testing groups it has paid
+# Testing groups it has awarded grants to
 
 Table `testing-groups-paid` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One of 16 testing groups the funder has paid, with its grants on any subject and what it did with Anthropic.
+One row is: One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic.
 
 Note: Amounts in testing-groups-paid and groups-led-by-trustees cover grants on any subject. Do not add them to each other or to ai-safety-grants.
 

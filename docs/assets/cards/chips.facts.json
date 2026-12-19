@@ -1,0 +1,212 @@
+{
+ "card": "chips",
+ "files_read": {
+  "data/tables/chip-bills.md": "1155a8a7be4e704b13a9e32604f1979cb8671dbd880e96493c3eb1e2bdeb2ccc",
+  "data/tables/chip-bills.csv": "fe1bf27f4ce723269297c482e90339f966202aa08f2c0752122875cd38462cf6"
+ },
+ "texts": [
+  "Export controls",
+  "Four of five chip proposals appear in the December 8 defense text",
+  "4 of 5",
+  "Chip proposals found there by title or in revised language; the other overlaps only in part",
+  "9",
+  "House and Senate bills behind the proposals, each named in Anthropic’s lobbying reports",
+  "The bills, by how the December 8 text matches their proposal",
+  "Revised language",
+  "4",
+  "By title",
+  "3",
+  "Partial overlap",
+  "2",
+  "Bill texts on congress.gov and the December 8 version of the House defense measure, compared by the site’s study. The House rejected the rule for the measure; nothing here says a provision became law. A report naming a bill does not show a position.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "textday": {
+   "value": "December 8",
+   "format": "raw",
+   "shown": "December 8",
+   "source": "data/tables/chip-bills.md",
+   "rows": [],
+   "arithmetic": "the one match of /# ([A-Z][a-z]+ \\d{1,2}) defense proposal/ in data/tables/chip-bills.md"
+  },
+  "props": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170",
+    "119-s5252",
+    "119-s3150",
+    "119-hr5885"
+   ],
+   "arithmetic": "distinct proposal"
+  },
+  "inprops": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170",
+    "119-s5252"
+   ],
+   "arithmetic": "distinct proposal over rows where {\"match\": [\"By title\", \"Revised language\"]}"
+  },
+  "bills": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170",
+    "119-s5252",
+    "119-s3150",
+    "119-hr5885"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170",
+    "119-s5252",
+    "119-s3150",
+    "119-hr5885"
+   ],
+   "arithmetic": "count of distinct match"
+  },
+  "bar1.label": {
+   "value": "Revised language",
+   "format": "raw",
+   "shown": "Revised language",
+   "source": "chip-bills",
+   "rows": [
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170"
+   ],
+   "arithmetic": "value of match, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "chip-bills",
+   "rows": [
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170"
+   ],
+   "arithmetic": "count of rows where match is Revised language"
+  },
+  "bar1.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "chip-bills",
+   "rows": [
+    "119-s4456",
+    "119-hr6875",
+    "119-s4281",
+    "119-hr8170"
+   ],
+   "arithmetic": "count of rows where match is Revised language"
+  },
+  "bar2.label": {
+   "value": "By title",
+   "format": "raw",
+   "shown": "By title",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s5252"
+   ],
+   "arithmetic": "value of match, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s5252"
+   ],
+   "arithmetic": "count of rows where match is By title"
+  },
+  "bar2.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "chip-bills",
+   "rows": [
+    "119-s1705",
+    "119-hr3447",
+    "119-s5252"
+   ],
+   "arithmetic": "count of rows where match is By title"
+  },
+  "bar3.label": {
+   "value": "Partial overlap",
+   "format": "raw",
+   "shown": "Partial overlap",
+   "source": "chip-bills",
+   "rows": [
+    "119-s3150",
+    "119-hr5885"
+   ],
+   "arithmetic": "value of match, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "chip-bills",
+   "rows": [
+    "119-s3150",
+    "119-hr5885"
+   ],
+   "arithmetic": "count of rows where match is Partial overlap"
+  },
+  "bar3.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "chip-bills",
+   "rows": [
+    "119-s3150",
+    "119-hr5885"
+   ],
+   "arithmetic": "count of rows where match is Partial overlap"
+  }
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "card": "letter",
+ "files_read": {
+  "data/tables/signers.md": "8a963f68882676861bf08500c48428e079ae65a72cb9e6f66e917c9a7a015e9b",
+  "data/tables/signers.csv": "0e5e23614b7ed00d147b9bfab3d5316b5cc89bfb0db44b526aefcb7680ad3413"
+ },
+ "texts": [
+  "Public advocacy",
+  "Six to 11 of 15 Nvidia letter signers have funding connections, depending on definition",
+  "Six to 11",
+  "Signers counted by a study that began with three investors named in Anthropic’s financing announcements. Low end: one funder’s award list alone. High end: adds other funders’ records, a nonprofit’s co-founder and a sponsored commission",
+  "four",
+  "Signers outside every count",
+  "The 15 signers by the kind of record the study files each one under",
+  "Coefficient award list",
+  "6",
+  "Other funder records",
+  "3",
+  "Former public service",
+  "2",
+  "No qualifying funding record",
+  "2",
+  "Separate nonprofit role",
+  "1",
+  "Sponsored commission",
+  "1",
+  "A grant to an employer does not show that money went to the signer or paid for the letter.",
+  "The November 18 letter to the Justice Department as printed; Coefficient Giving’s grant list and other funder records",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "ldate": {
+   "value": "November 18",
+   "format": "raw",
+   "shown": "November 18",
+   "source": "data/tables/signers.md",
+   "rows": [],
+   "arithmetic": "the one match of /One signer of the ([A-Z][a-z]+ \\d{1,2}) letter/ in data/tables/signers.md"
+  },
+  "lo": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "signers",
+   "rows": [
+    "Brad Carson",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Jake Steckler"
+   ],
+   "arithmetic": "count of rows over rows where {\"classification\": \"Coefficient award list\"}"
+  },
+  "hi": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "signers",
+   "rows": [
+    "Jason Baker",
+    "Brad Carson",
+    "David Feith",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Varun Krovi",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Craig Singleton",
+    "Jake Steckler",
+    "Chris Stewart"
+   ],
+   "arithmetic": "count of rows over rows where {\"classification\": [\"Coefficient award list\", \"Other funder records\", \"Separate nonprofit role\", \"Sponsored commission\"]}"
+  },
+  "outside": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "signers",
+   "rows": [
+    "David Buckley",
+    "Geoffrey Cain",
+    "Randy Manner",
+    "Colin McGlynn"
+   ],
+   "arithmetic": "count of rows over rows where {\"classification\": [\"Former public service\", \"No qualifying funding record\"]}"
+  },
+  "nsign": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "signers",
+   "rows": [
+    "Jason Baker",
+    "David Buckley",
+    "Geoffrey Cain",
+    "Brad Carson",
+    "David Feith",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Varun Krovi",
+    "Randy Manner",
+    "Colin McGlynn",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Craig Singleton",
+    "Jake Steckler",
+    "Chris Stewart"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "signers",
+   "rows": [
+    "Jason Baker",
+    "David Buckley",
+    "Geoffrey Cain",
+    "Brad Carson",
+    "David Feith",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Varun Krovi",
+    "Randy Manner",
+    "Colin McGlynn",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Craig Singleton",
+    "Jake Steckler",
+    "Chris Stewart"
+   ],
+   "arithmetic": "count of distinct classification"
+  },
+  "bar1.label": {
+   "value": "Coefficient award list",
+   "format": "raw",
+   "shown": "Coefficient award list",
+   "source": "signers",
+   "rows": [
+    "Brad Carson",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Jake Steckler"
+   ],
+   "arithmetic": "value of classification, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "signers",
+   "rows": [
+    "Brad Carson",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Jake Steckler"
+   ],
+   "arithmetic": "count of rows where classification is Coefficient award list"
+  },
+  "bar1.count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "signers",
+   "rows": [
+    "Brad Carson",
+    "Tim Fist",
+    "Samuel Hammond",
+    "Chris McGuire",
+    "Morgan Plummer",
+    "Jake Steckler"
+   ],
+   "arithmetic": "count of rows where classification is Coefficient award list"
+  },
+  "bar2.label": {
+   "value": "Other funder records",
+   "format": "raw",
+   "shown": "Other funder records",
+   "source": "signers",
+   "rows": [
+    "Jason Baker",
+    "Varun Krovi",
+    "Craig Singleton"
+   ],
+   "arithmetic": "value of classification, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "signers",
+   "rows": [
+    "Jason Baker",
+    "Varun Krovi",
+    "Craig Singleton"
+   ],
+   "arithmetic": "count of rows where classification is Other funder records"
+  },
+  "bar2.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "signers",
+   "rows": [
+    "Jason Baker",
+    "Varun Krovi",
+    "Craig Singleton"
+   ],
+   "arithmetic": "count of rows where classification is Other funder records"
+  },
+  "bar3.label": {
+   "value": "Former public service",
+   "format": "raw",
+   "shown": "Former public service",
+   "source": "signers",
+   "rows": [
+    "David Buckley",
+    "Randy Manner"
+   ],
+   "arithmetic": "value of classification, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "signers",
+   "rows": [
+    "David Buckley",
+    "Randy Manner"
+   ],
+   "arithmetic": "count of rows where classification is Former public service"
+  },
+  "bar3.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "signers",
+   "rows": [
+    "David Buckley",
+    "Randy Manner"
+   ],
+   "arithmetic": "count of rows where classification is Former public service"
+  },
+  "bar4.label": {
+   "value": "No qualifying funding record",
+   "format": "raw",
+   "shown": "No qualifying funding record",
+   "source": "signers",
+   "rows": [
+    "Geoffrey Cain",
+    "Colin McGlynn"
+   ],
+   "arithmetic": "value of classification, rank 4 by size"
+  },
+  "bar4.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "signers",
+   "rows": [
+    "Geoffrey Cain",
+    "Colin McGlynn"
+   ],
+   "arithmetic": "count of rows where classification is No qualifying funding record"
+  },
+  "bar4.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "signers",
+   "rows": [
+    "Geoffrey Cain",
+    "Colin McGlynn"
+   ],
+   "arithmetic": "count of rows where classification is No qualifying funding record"
+  },
+  "bar5.label": {
+   "value": "Separate nonprofit role",
+   "format": "raw",
+   "shown": "Separate nonprofit role",
+   "source": "signers",
+   "rows": [
+    "Chris Stewart"
+   ],
+   "arithmetic": "value of classification, rank 5 by size"
+  },
+  "bar5.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "signers",
+   "rows": [
+    "Chris Stewart"
+   ],
+   "arithmetic": "count of rows where classification is Separate nonprofit role"
+  },
+  "bar5.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "signers",
+   "rows": [
+    "Chris Stewart"
+   ],
+   "arithmetic": "count of rows where classification is Separate nonprofit role"
+  },
+  "bar6.label": {
+   "value": "Sponsored commission",
+   "format": "raw",
+   "shown": "Sponsored commission",
+   "source": "signers",
+   "rows": [
+    "David Feith"
+   ],
+   "arithmetic": "value of classification, rank 6 by size"
+  },
+  "bar6.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "signers",
+   "rows": [
+    "David Feith"
+   ],
+   "arithmetic": "count of rows where classification is Sponsored commission"
+  },
+  "bar6.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "signers",
+   "rows": [
+    "David Feith"
+   ],
+   "arithmetic": "count of rows where classification is Sponsored commission"
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "card": "frontier",
+ "files_read": {
+  "data/tables/frontier-companies.csv": "4980885a613b75ad56410c38cf844a1e774bf9d1d22f7c0813ee67d17cf5a491",
+  "data/tables/frontier-filings.csv": "1e4c01bb76ca4dd23230061aa1ede4332078815366d9e2ec69c2b51f32d00097"
+ },
+ "texts": [
+  "Lobbying disclosures",
+  "Of six Frontier Model Forum companies, only Anthropic’s third-quarter reports named the FRONTIER Act",
+  "1 of 6",
+  "companies on the forum’s membership list whose third-quarter reports name the bill",
+  "4 of 26",
+  "reports by any client naming the bill that state a position: two opposed, two sought changes; Anthropic’s states none",
+  "Did the company’s third-quarter reports name the bill? The six companies on the forum’s list",
+  "Did not name the bill",
+  "5",
+  "Named the bill",
+  "1",
+  "A report that names a bill states no position unless it says so.",
+  "Source: third-quarter lobbying reports naming the bill, filed Oct. 13, 2026 to Oct. 23, 2026, and the forum’s membership page as the study read it. A report can cover a bill without its number.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "forum": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic",
+    "OpenAI",
+    "Google (and Alphabet)",
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "arithmetic": "count of rows over rows where {\"forum\": \"true\"}"
+  },
+  "named": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "count of rows over rows where {\"forum\": \"true\", \"named\": \"yes\"}"
+  },
+  "named_by": {
+   "value": "ANTHROPIC",
+   "format": "title",
+   "shown": "Anthropic",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/"
+   ],
+   "arithmetic": "the one value of client over rows where {\"client\": \"ANTHROPIC\", \"position\": \"\"}"
+  },
+  "opposed": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/9c415108-dbc3-4540-809a-eb402d2c6afd/print/",
+    "https://lda.gov/filings/public/filing/ad329e7d-4a70-4958-9ea8-4d7a6d930e6c/print/"
+   ],
+   "arithmetic": "count of rows over rows where {\"position\": \"opposed\"}"
+  },
+  "changes": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/4f3e7247-951b-43a7-a7f1-12b65e8b279f/print/",
+    "https://lda.gov/filings/public/filing/39e429b6-80ba-4185-83da-5b069be79065/print/"
+   ],
+   "arithmetic": "count of rows over rows where {\"position\": \"sought changes or provisions\"}"
+  },
+  "first_filed": {
+   "value": "2026-10-13",
+   "format": "date",
+   "shown": "Oct. 13, 2026",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
+    "https://lda.gov/filings/public/filing/62c99b5d-020c-4219-93bb-5faa8431d74c/print/",
+    "https://lda.gov/filings/public/filing/37c0b26b-2987-4420-8d92-b9c395b8f811/print/",
+    "https://lda.gov/filings/public/filing/e6e16978-4827-451b-b1b9-4295bd211f67/print/",
+    "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+    "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/",
+    "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/",
+    "https://lda.gov/filings/public/filing/6596dda6-fa1c-448a-9967-688ee49e3b6b/print/",
+    "https://lda.gov/filings/public/filing/9717c12d-4329-4bd1-9688-c64ffa2aa4c3/print/",
+    "https://lda.gov/filings/public/filing/9c415108-dbc3-4540-809a-eb402d2c6afd/print/",
+    "https://lda.gov/filings/public/filing/be7aa42a-24b7-4bcb-a98d-debeb9e001bd/print/",
+    "https://lda.gov/filings/public/filing/9be97df8-a0d0-4574-8566-b6c1ec9dea10/print/",
+    "https://lda.gov/filings/public/filing/b0a4902c-6633-4648-b5ae-b94aa817c247/print/",
+    "https://lda.gov/filings/public/filing/dba17d5d-3a11-4616-841b-3b02109e0c5a/print/",
+    "https://lda.gov/filings/public/filing/fe44cbcf-b64b-4403-b92e-5d8a3421fb75/print/",
+    "https://lda.gov/filings/public/filing/42cee678-7b46-4fec-bcc9-d67a7b34c86e/print/",
+    "https://lda.gov/filings/public/filing/4bcc7cd8-f649-4434-ab7b-c6414244f1c1/print/",
+    "https://lda.gov/filings/public/filing/ad329e7d-4a70-4958-9ea8-4d7a6d930e6c/print/",
+    "https://lda.gov/filings/public/filing/4f3e7247-951b-43a7-a7f1-12b65e8b279f/print/",
+    "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "https://lda.gov/filings/public/filing/39e429b6-80ba-4185-83da-5b069be79065/print/",
+    "https://lda.gov/filings/public/filing/ba49b18d-b4c3-4c9c-afbc-2b4fa5024ae8/print/",
+    "https://lda.gov/filings/public/filing/ff56bc5b-921e-4e9c-9625-1f360340ce3a/print/",
+    "https://lda.gov/filings/public/filing/d05fe810-f549-4973-9280-92131edc576a/print/",
+    "https://lda.gov/filings/public/filing/b08665ed-884a-4920-af01-80a135ef105d/print/"
+   ],
+   "arithmetic": "smallest of filed"
+  },
+  "last_filed": {
+   "value": "2026-10-23",
+   "format": "date",
+   "shown": "Oct. 23, 2026",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
+    "https://lda.gov/filings/public/filing/62c99b5d-020c-4219-93bb-5faa8431d74c/print/",
+    "https://lda.gov/filings/public/filing/37c0b26b-2987-4420-8d92-b9c395b8f811/print/",
+    "https://lda.gov/filings/public/filing/e6e16978-4827-451b-b1b9-4295bd211f67/print/",
+    "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+    "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/",
+    "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/",
+    "https://lda.gov/filings/public/filing/6596dda6-fa1c-448a-9967-688ee49e3b6b/print/",
+    "https://lda.gov/filings/public/filing/9717c12d-4329-4bd1-9688-c64ffa2aa4c3/print/",
+    "https://lda.gov/filings/public/filing/9c415108-dbc3-4540-809a-eb402d2c6afd/print/",
+    "https://lda.gov/filings/public/filing/be7aa42a-24b7-4bcb-a98d-debeb9e001bd/print/",
+    "https://lda.gov/filings/public/filing/9be97df8-a0d0-4574-8566-b6c1ec9dea10/print/",
+    "https://lda.gov/filings/public/filing/b0a4902c-6633-4648-b5ae-b94aa817c247/print/",
+    "https://lda.gov/filings/public/filing/dba17d5d-3a11-4616-841b-3b02109e0c5a/print/",
+    "https://lda.gov/filings/public/filing/fe44cbcf-b64b-4403-b92e-5d8a3421fb75/print/",
+    "https://lda.gov/filings/public/filing/42cee678-7b46-4fec-bcc9-d67a7b34c86e/print/",
+    "https://lda.gov/filings/public/filing/4bcc7cd8-f649-4434-ab7b-c6414244f1c1/print/",
+    "https://lda.gov/filings/public/filing/ad329e7d-4a70-4958-9ea8-4d7a6d930e6c/print/",
+    "https://lda.gov/filings/public/filing/4f3e7247-951b-43a7-a7f1-12b65e8b279f/print/",
+    "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "https://lda.gov/filings/public/filing/39e429b6-80ba-4185-83da-5b069be79065/print/",
+    "https://lda.gov/filings/public/filing/ba49b18d-b4c3-4c9c-afbc-2b4fa5024ae8/print/",
+    "https://lda.gov/filings/public/filing/ff56bc5b-921e-4e9c-9625-1f360340ce3a/print/",
+    "https://lda.gov/filings/public/filing/d05fe810-f549-4973-9280-92131edc576a/print/",
+    "https://lda.gov/filings/public/filing/b08665ed-884a-4920-af01-80a135ef105d/print/"
+   ],
+   "arithmetic": "largest of filed"
+  },
+  "stated": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/9c415108-dbc3-4540-809a-eb402d2c6afd/print/",
+    "https://lda.gov/filings/public/filing/ad329e7d-4a70-4958-9ea8-4d7a6d930e6c/print/",
+    "https://lda.gov/filings/public/filing/4f3e7247-951b-43a7-a7f1-12b65e8b279f/print/",
+    "https://lda.gov/filings/public/filing/39e429b6-80ba-4185-83da-5b069be79065/print/"
+   ],
+   "arithmetic": "count of rows over rows where {\"position\": [\"opposed\", \"sought changes or provisions\"]}"
+  },
+  "filings": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "frontier-filings",
+   "rows": [
+    "https://lda.gov/filings/public/filing/81e8f17a-e7cc-456f-9c97-fd1429a14646/print/",
+    "https://lda.gov/filings/public/filing/62c99b5d-020c-4219-93bb-5faa8431d74c/print/",
+    "https://lda.gov/filings/public/filing/37c0b26b-2987-4420-8d92-b9c395b8f811/print/",
+    "https://lda.gov/filings/public/filing/e6e16978-4827-451b-b1b9-4295bd211f67/print/",
+    "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
+    "https://lda.gov/filings/public/filing/5ba3c793-d597-45e1-896b-4f44b0e904db/print/",
+    "https://lda.gov/filings/public/filing/3754d07c-7ecc-4531-85c0-e4c3de7642a6/print/",
+    "https://lda.gov/filings/public/filing/6596dda6-fa1c-448a-9967-688ee49e3b6b/print/",
+    "https://lda.gov/filings/public/filing/9717c12d-4329-4bd1-9688-c64ffa2aa4c3/print/",
+    "https://lda.gov/filings/public/filing/9c415108-dbc3-4540-809a-eb402d2c6afd/print/",
+    "https://lda.gov/filings/public/filing/be7aa42a-24b7-4bcb-a98d-debeb9e001bd/print/",
+    "https://lda.gov/filings/public/filing/9be97df8-a0d0-4574-8566-b6c1ec9dea10/print/",
+    "https://lda.gov/filings/public/filing/b0a4902c-6633-4648-b5ae-b94aa817c247/print/",
+    "https://lda.gov/filings/public/filing/dba17d5d-3a11-4616-841b-3b02109e0c5a/print/",
+    "https://lda.gov/filings/public/filing/fe44cbcf-b64b-4403-b92e-5d8a3421fb75/print/",
+    "https://lda.gov/filings/public/filing/42cee678-7b46-4fec-bcc9-d67a7b34c86e/print/",
+    "https://lda.gov/filings/public/filing/4bcc7cd8-f649-4434-ab7b-c6414244f1c1/print/",
+    "https://lda.gov/filings/public/filing/ad329e7d-4a70-4958-9ea8-4d7a6d930e6c/print/",
+    "https://lda.gov/filings/public/filing/4f3e7247-951b-43a7-a7f1-12b65e8b279f/print/",
+    "https://lda.gov/filings/public/filing/ac082771-05ae-4460-85b7-e2130233bb8d/print/",
+    "https://lda.gov/filings/public/filing/1aaac5db-7283-4c33-9685-2b4bda32ef08/print/",
+    "https://lda.gov/filings/public/filing/39e429b6-80ba-4185-83da-5b069be79065/print/",
+    "https://lda.gov/filings/public/filing/ba49b18d-b4c3-4c9c-afbc-2b4fa5024ae8/print/",
+    "https://lda.gov/filings/public/filing/ff56bc5b-921e-4e9c-9625-1f360340ce3a/print/",
+    "https://lda.gov/filings/public/filing/d05fe810-f549-4973-9280-92131edc576a/print/",
+    "https://lda.gov/filings/public/filing/b08665ed-884a-4920-af01-80a135ef105d/print/"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic",
+    "OpenAI",
+    "Google (and Alphabet)",
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "arithmetic": "count of distinct named"
+  },
+  "bar1.label": {
+   "value": "no",
+   "format": "raw",
+   "shown": "no",
+   "source": "frontier-companies",
+   "rows": [
+    "OpenAI",
+    "Google (and Alphabet)",
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "arithmetic": "value of named, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "Did not name the bill",
+   "format": "raw",
+   "shown": "Did not name the bill",
+   "source": "frontier-companies",
+   "rows": [
+    "OpenAI",
+    "Google (and Alphabet)",
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "arithmetic": "the words the spec gives named value no"
+  },
+  "bar1.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "frontier-companies",
+   "rows": [
+    "OpenAI",
+    "Google (and Alphabet)",
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "arithmetic": "count of rows where named is no"
+  },
+  "bar1.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "frontier-companies",
+   "rows": [
+    "OpenAI",
+    "Google (and Alphabet)",
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "arithmetic": "count of rows where named is no"
+  },
+  "bar2.label": {
+   "value": "yes",
+   "format": "raw",
+   "shown": "yes",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "value of named, rank 2 by size"
+  },
+  "bar2.words": {
+   "value": "Named the bill",
+   "format": "raw",
+   "shown": "Named the bill",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "the words the spec gives named value yes"
+  },
+  "bar2.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "count of rows where named is yes"
+  },
+  "bar2.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "count of rows where named is yes"
+  }
+ }
+}

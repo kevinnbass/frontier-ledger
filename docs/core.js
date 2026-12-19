@@ -81,7 +81,7 @@ const wordCount=(num,noun,plural=noun+'s')=>count(num)+' '+(num===1?noun:plural)
 const tidy = text => text.trim().replace(/\s+/g,' ');
 const norm = s => tidy(String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’"“”]/g,'').replace(/[^a-z0-9]+/g,' '));
 const matches=(target,query)=>!query||norm(query).split(' ').every(t=>target.includes(t));
-const titleName=str=>str.toLowerCase().replace(/(^|[\s\-'])\p{L}/gu,x=>x.toUpperCase()).replace(/\b(Ii|Iii|Iv|Pac|Llc|Afl|Cio|Ai|Dc|Usa|Us|Gop|Ny|Ma|Ca|Tx|Va|Nj|Dnc|Rnc)\b/g,w=>w.toUpperCase());
+const titleName=str=>str.toLowerCase().replace(/(^|[\s\-'])\p{L}/gu,x=>x.toUpperCase()).replace(/\b(Ii|Iii|Iv|Pac|Llc|Afl|Cio|Ai|Dc|Usa|Us|Gop|Ny|Ma|Ca|Tx|Va|Nj|Dnc|Rnc)\b/g,w=>w.toUpperCase()).replace(/ (For|And|Of|The)(?= )/g,w=>w.toLowerCase()).replace(/\bMc[a-z]/g,w=>'Mc'+w[2].toUpperCase());
 const shortSeat=m=>m.chamber==='Senate'?m.state:m.seat.replace('-00','-AL');
 const district=m=>m.chamber==='Senate'?'Senate':m.seat.endsWith('-00')?'House at large':'House District '+Number(m.seat.split('-')[1]);
 const partySeat=m=>m.party+' · '+shortSeat(m);
@@ -179,7 +179,7 @@ const donors=Array.from(groupBy(gifts,'donor'),([id,items])=>{
 const donorMap=indexBy(donors);
 const recipients=Array.from(groupBy(gifts,'payee'),([id,items])=>{
   const names=unique(items.map(r=>r.recipient)), kind=items.find(t=>t.kind)?.kind||'';
-  const name=names[0]===names[0].toUpperCase()?titleName(names[0]):names[0];
+  const name=names[0]===names[0].toUpperCase()?titleName(names[0]):names[0].replace(/ (For|And|Of|The)(?= )/g,w=>w.toLowerCase());
   return {id,name,names,kind,...makeSummary(items),people:unique(items.map(r=>members.get(r.b))),
     search:norm([id,...names,...unique(items.map(t=>members.get(t.b).name))].join(' '))};
 });

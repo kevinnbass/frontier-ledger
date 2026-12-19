@@ -34,13 +34,13 @@ All 13 rows.
 | name | committee_id | employee_receipts_at_super_pac_usd | reported_from_public_first_action_usd | reports | fec_profile |
 | --- | --- | --- | --- | --- | --- |
 | Dream Nyc | C00928069 | 790000.00 |  | 6 | https://www.fec.gov/data/committee/C00928069/ |
-| Jobs And Democracy PAC | C00928374 | 100000.00 | 15398985.04 | 11 | https://www.fec.gov/data/committee/C00928374/ |
+| Jobs and Democracy PAC | C00928374 | 100000.00 | 15398985.04 | 11 | https://www.fec.gov/data/committee/C00928374/ |
 | Defending Our Values PAC | C00928390 | 105000.00 | 7935067.63 | 9 | https://www.fec.gov/data/committee/C00928390/ |
 | Public First | C00930503 | 3154900.00 | 1000000.00 | 7 | https://www.fec.gov/data/committee/C00930503/ |
 | Project 218 | C00871368 | 925000.00 |  | 3 | https://www.fec.gov/data/committee/C00871368/ |
 | Everyday People | C00720029 | 550.00 |  | 2 | https://www.fec.gov/data/committee/C00720029/ |
 | Slf PAC | C00571703 | 250000.00 |  | 1 | https://www.fec.gov/data/committee/C00571703/ |
-| Families For An Affordable San Francisco | C00923813 | 30000.00 |  | 1 | https://www.fec.gov/data/committee/C00923813/ |
+| Families for An Affordable San Francisco | C00923813 | 30000.00 |  | 1 | https://www.fec.gov/data/committee/C00923813/ |
 | Security Is Strength PAC | C00573733 | 34300.00 |  | 1 | https://www.fec.gov/data/committee/C00573733/ |
 | Latino Victory Fund | C00562777 |  | 2000000.00 | 2 | https://www.fec.gov/data/committee/C00562777/ |
 | Unidosus Action PAC | C00684258 |  | 50000.00 | 1 | https://www.fec.gov/data/committee/C00684258/ |

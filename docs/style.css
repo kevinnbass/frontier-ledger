@@ -220,6 +220,8 @@ small{font-size:13px;color:var(--muted);font-weight:450;line-height:1.45;display
 table{width:100%;border-collapse:collapse;text-align:left;line-height:1.4;font-size:15px}
 thead{border-top:1px solid var(--ink);background:#f0efe9}
 thead th{padding:13px 16px;font-weight:580;color:var(--body);font-size:14px;white-space:nowrap}
+/* on a tablet a heading may wrap between its words, so the whole words of the cells below it, not a one-line heading, set how narrow its column can be */
+@media(min-width:731px) and (max-width:1000px){thead th{white-space:normal;vertical-align:bottom;line-height:1.25}}
 thead a{display:inline-flex;align-items:center;gap:4px}
 thead svg{color:#899193}
 thead th[aria-sort] svg,thead th[aria-sort] a,thead a:hover{color:var(--accent)}
@@ -227,7 +229,10 @@ thead th[aria-sort="ascending"] svg{transform:rotate(180deg)}
 tbody tr{border-bottom:1px solid var(--line);transition:background .14s}
 tbody tr[data-dest]{cursor:pointer}
 tbody tr:hover{background:#f2f0e7}
-th,td{vertical-align:middle;padding:16px;font-weight:440;overflow-wrap:anywhere}
+/* a cell breaks a word only when the word alone is wider than the table can give it (break-word): a column is never narrower than its longest word, amount or date (anywhere let it shrink below that and cut "$234,500" in two) */
+th,td{vertical-align:middle;padding:16px;font-weight:440;overflow-wrap:break-word}
+/* web addresses may still break anywhere: the sources column of the people tables on safety/people prints each link as its host name (safeSource in safety.js) */
+.safe-people td.gov-links{overflow-wrap:anywhere}
 th:first-child,td:first-child{padding-left:14px}
 td:last-child,th:last-child{padding-right:14px}
 .namecol{width:36%}
@@ -842,7 +847,8 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
   .table-wrap thead{position:absolute;overflow:hidden;clip:rect(1px,1px,1px,1px);width:1px;height:1px;white-space:nowrap}
   .table-wrap thead:focus-within{position:relative;clip:auto;width:100%;height:auto;display:block;overflow:auto}
   .table-wrap tbody{border-top:1px solid var(--ink)}
-  .directory tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:16px 0 19px;gap:12px 10px;align-items:center}
+  /* on a phone a row is three columns; a column takes at least its longest word (as the brief tables' rule of round 24) */
+  .directory tbody tr{display:grid;grid-template-columns:repeat(3,minmax(min-content,1fr));padding:16px 0 19px;gap:12px 10px;align-items:center}
   .directory tbody td,.directory tbody th{padding:0}
   .directory th[scope=row]{grid-column:1/-1;font-size:16px}
   .directory .byline .face{width:42px;height:42px}
@@ -1040,7 +1046,9 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
 
 
 @media(max-width:730px){
-  .table-wrap.directory tbody tr>th,.table-wrap.directory tbody tr>td{width:auto;max-width:none}
+  /* a column width set for the desktop table never applies to a phone row's cells, however specific its selector (width:1% on the
+     patterns table's money cells and 50% on a staff record's words squeezed them to a letter a line) */
+  .table-wrap.directory tbody tr>th,.table-wrap.directory tbody tr>td{width:auto!important;max-width:none!important}
 }
 @media(max-width:370px){
   .brand img{width:23px;height:23px}

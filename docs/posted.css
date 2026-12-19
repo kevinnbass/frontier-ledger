@@ -22,4 +22,5 @@
 .posted-more{margin:10px 0 0}
 .posted-thumb{display:block;width:100%;max-width:180px;height:220px;object-fit:cover;object-position:top;border:1px solid var(--line)}
 .posted-group{margin:28px 0}
-.posted-list p,.posted-page td,.posted-page th,.posted-page .note{overflow-wrap:anywhere}
+/* table cells take the general rule in style.css (break-word: no word, amount or date cut in a cell) */
+.posted-list p,.posted-page .note{overflow-wrap:anywhere}
