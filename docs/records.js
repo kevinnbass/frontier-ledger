@@ -162,6 +162,38 @@ function evidenceNote(r){
     archiveLink(x)+details('Study text on this match',note(esc(x.rule)));
 }
 
+// Round 24 (g24): the table first-filed-then-amended (tools/amended.py, from the gifts study's entry BK1): ledger lines whose report as
+// first filed gives Anthropic as the employer and whose amended report gives otherwise. Every figure comes from that table; the lines stay
+// in every count. Neither amended report says why these lines changed, and these notes say what each version reads and no more.
+const AMENDED='first-filed-then-amended';
+const amendedRows=()=>(((window.LEDGER||{}).analyses||{}).tables||{})[AMENDED]||[];
+const amendedSource=()=>((((window.LEDGER||{}).analyses||{}).sources||{})['gifts-study-BK1'])||null;
+const amendedTableUrl=()=>((window.LEDGER||{}).briefs||{base:''}).base+'data/tables/'+AMENDED+'.md';
+const AP_MONTHS=['Jan.','Feb.','March','April','May','June','July','Aug.','Sept.','Oct.','Nov.','Dec.'];
+const apDay=s=>{const [y,m,d]=s.split('-');return AP_MONTHS[+m-1]+' '+Number(d)+', '+y;};
+const amendedOf=id=>amendedRows().find(r=>r.record_key===id)||null;
+const amendedCents=rs=>rs.reduce((a,r)=>a+Math.round(Number(r.amount_usd)*100),0);
+const amendedList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const amendedAll=(rs,k)=>[...new Set(rs.map(r=>r[k]))];
+// the record drawer: one line
+const amendedLine=r=>`As first filed (report ${r.first_filed_report}, received ${apDay(r.first_filed_received)}). The amended report (${r.amended_report}, received ${apDay(r.amended_received)}) gives the employer as '${r.employer_amended}'.`;
+// the member page: one note under the gifts of people who name Anthropic as their employer (emp: the member's employee lines)
+function amendedNote(b,emp){
+  const rs=amendedRows().filter(r=>r.bioguide===b);
+  if(!rs.length)return '';
+  const s=amendedSource(),same=rs.every(r=>r.giver_date_amount_occupation_unchanged==='yes');
+  const days=k=>amendedList(amendedAll(rs,k).map(apDay));
+  return note(`<b>As first filed, and as amended.</b> ${count(rs.length)} of the ${count(emp.length)} lines from people who name Anthropic as their employer (${decimalCash.format(amendedCents(rs)/100)} of ${cash(sum(emp))}) name Anthropic only in the reports as first filed: reports ${amendedList(amendedAll(rs,'first_filed_report'))}, received ${days('first_filed_received')}. `+
+    `The amended reports, ${amendedList(amendedAll(rs,'amended_report'))}, received ${days('amended_received')}, give the employer on these lines as ${amendedList(amendedAll(rs,'employer_amended').map(x=>'“'+esc(x)+'”'))}`+
+    `${same?'; the giver, date, amount and occupation read the same':''}. The site counts each line as first filed. Neither amended report says why these lines changed. `+
+    (s?external(s.entry,'The gifts study’s entry','textlink')+' · ':'')+external(amendedTableUrl(),'The table '+AMENDED,'textlink'));
+}
+// the hearing page (analysis/hearing): one sentence for a senator of its table with such lines (employee: the amount the page's table gives)
+function amendedHearing(roster){
+  return roster.map(x=>{const rs=amendedRows().filter(r=>r.bioguide===x.b);if(!rs.length)return '';
+    return note(`Of ${legislatorLink(x.b)}’s ${cash(x.employee)} from employees in this table, ${count(rs.length)} lines (${decimalCash.format(amendedCents(rs)/100)}) give Anthropic as the employer only in the reports as first filed (received ${amendedList(amendedAll(rs,'first_filed_received').map(apDay))}); the amended reports (received ${amendedList(amendedAll(rs,'amended_received').map(apDay))}) give ${amendedList(amendedAll(rs,'employer_amended').map(x=>'“'+esc(x)+'”'))}, and the study counts the employer as first filed. `+external(amendedTableUrl(),'The table '+AMENDED,'textlink'));}).join('');
+}
+
 function noteFor(r){
   if(r.refund==='conduit'||r.reversed==='conduit')return 'The conduit reversed this earmark on the same day. The paired entries net to zero. The evidence does not show that the campaign received this money.';
   if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026; added from the gifts study’s list of late lines, which its frozen table does not hold; '+correctedSay()+' adds them.'+(r.basis==='joint'?' The gift stands whole at the joint fundraising committee: its shares are not yet filed.':'');
@@ -211,7 +243,7 @@ function panelBody(id){
     ['Transaction',r.tran],['FEC sub-ID',r.sub],['Disclosure item',r.item],['Filing UUID',r.uid],['Network references',r.pack],['Network reference',isNet?r.id:'']];
   return control+`<div class="drawer-hero">${badge(r.channel||r.source,title)}<h2 id="paneltitle">${cash(r.amount)}</h2>
     <p>${r.quarter?'Filed ':''}${longDate(r.date)} ${r.refund?' · '+refundNames[r.refund]:''}</p></div>
-    ${fieldList(values)}${note(noteFor(r))}${evidenceNote(r)}${own}${duplicates}${rel}
+    ${fieldList(values)}${note(noteFor(r))}${amendedOf(r.id)?note(esc(amendedLine(amendedOf(r.id)))):''}${evidenceNote(r)}${own}${duplicates}${rel}
     <h3>Sources</h3>${filingLinks(r)}${fieldList(filing)}${archiveLink(r)}
     ${note('Agency links may require a separate visit to the filing index. '+link('methodology','How this entry is counted','textlink')+'.')}`;
 }

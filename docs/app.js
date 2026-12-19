@@ -222,6 +222,7 @@ function dataPage(){
     prsSheets(sheet)+
     chipsSheets(sheet)+
     postedSheets(sheet)+
+    analysesSheets(sheet)+
     band('Other records')+
     sheet('Outside committees','Super PAC receipts and transfers from Public First Action, tracked separately.','outside-committees',funds,fundCsv)+
     Object.entries(otherTypes).filter(([key])=>key!=='inaugural').map(([key,title])=>sheet(title,outsideNotes[key],key,outsideRows(key),otherCsv)).join('')+

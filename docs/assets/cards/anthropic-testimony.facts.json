@@ -1,0 +1,274 @@
+{
+ "card": "anthropic-testimony",
+ "files_read": {
+  "data/tables/anthropic-testimony.csv": "cd3125dcfb83bb97ad9c06517c46ea95340d5d7946a646f724ae8e3c268cd167"
+ },
+ "texts": [
+  "Before Congress",
+  "Witnesses from Anthropic testified at six congressional hearings in this record",
+  "6",
+  "hearings with a witness from Anthropic",
+  "Each hearing by its date and committee, 2022 to 2025",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026",
+  "Sept. 29, 2022",
+  "Senate Commerce",
+  "July 25, 2023",
+  "Senate Judiciary",
+  "Feb. 6, 2024",
+  "House Science",
+  "June 25, 2025",
+  "House China Select",
+  "Dec. 2, 2025",
+  "Senate Foreign Relations",
+  "Dec. 17, 2025",
+  "House Homeland Security",
+  "Hearing records of the Government Publishing Office, the House and the Senate Foreign Relations Committee; hearings of Sept. 29, 2022 to Dec. 17, 2025.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n_hearings": {
+   "value": 6,
+   "format": "words",
+   "shown": "six",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1",
+    "AT2",
+    "AT3",
+    "AT4",
+    "AT5",
+    "AT6"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_hearings_n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1",
+    "AT2",
+    "AT3",
+    "AT4",
+    "AT5",
+    "AT6"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "first_date": {
+   "value": "2022-09-29",
+   "format": "date",
+   "shown": "Sept. 29, 2022",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1",
+    "AT2",
+    "AT3",
+    "AT4",
+    "AT5",
+    "AT6"
+   ],
+   "arithmetic": "smallest of date"
+  },
+  "last_date": {
+   "value": "2025-12-17",
+   "format": "date",
+   "shown": "Dec. 17, 2025",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1",
+    "AT2",
+    "AT3",
+    "AT4",
+    "AT5",
+    "AT6"
+   ],
+   "arithmetic": "largest of date"
+  },
+  "h1_date": {
+   "value": "2022-09-29",
+   "format": "date",
+   "shown": "Sept. 29, 2022",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1"
+   ],
+   "arithmetic": "column date of row 1 by date"
+  },
+  "h1_committee": {
+   "value": "Senate Commerce",
+   "format": "raw",
+   "shown": "Senate Commerce",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1"
+   ],
+   "arithmetic": "column committee_short of row 1 by date"
+  },
+  "h2_date": {
+   "value": "2023-07-25",
+   "format": "date",
+   "shown": "July 25, 2023",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT2"
+   ],
+   "arithmetic": "column date of row 2 by date"
+  },
+  "h2_committee": {
+   "value": "Senate Judiciary",
+   "format": "raw",
+   "shown": "Senate Judiciary",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT2"
+   ],
+   "arithmetic": "column committee_short of row 2 by date"
+  },
+  "h3_date": {
+   "value": "2024-02-06",
+   "format": "date",
+   "shown": "Feb. 6, 2024",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT3"
+   ],
+   "arithmetic": "column date of row 3 by date"
+  },
+  "h3_committee": {
+   "value": "House Science",
+   "format": "raw",
+   "shown": "House Science",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT3"
+   ],
+   "arithmetic": "column committee_short of row 3 by date"
+  },
+  "h4_date": {
+   "value": "2025-06-25",
+   "format": "date",
+   "shown": "June 25, 2025",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT4"
+   ],
+   "arithmetic": "column date of row 4 by date"
+  },
+  "h4_committee": {
+   "value": "House China Select",
+   "format": "raw",
+   "shown": "House China Select",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT4"
+   ],
+   "arithmetic": "column committee_short of row 4 by date"
+  },
+  "h5_date": {
+   "value": "2025-12-02",
+   "format": "date",
+   "shown": "Dec. 2, 2025",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT5"
+   ],
+   "arithmetic": "column date of row 5 by date"
+  },
+  "h5_committee": {
+   "value": "Senate Foreign Relations",
+   "format": "raw",
+   "shown": "Senate Foreign Relations",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT5"
+   ],
+   "arithmetic": "column committee_short of row 5 by date"
+  },
+  "h6_date": {
+   "value": "2025-12-17",
+   "format": "date",
+   "shown": "Dec. 17, 2025",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT6"
+   ],
+   "arithmetic": "column date of row 6 by date"
+  },
+  "h6_committee": {
+   "value": "House Homeland Security",
+   "format": "raw",
+   "shown": "House Homeland Security",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT6"
+   ],
+   "arithmetic": "column committee_short of row 6 by date"
+  },
+  "first_year": {
+   "value": "2022",
+   "format": "year",
+   "shown": "2022",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT1"
+   ],
+   "arithmetic": "year of the earliest date"
+  },
+  "last_year": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "anthropic-testimony",
+   "rows": [
+    "AT6"
+   ],
+   "arithmetic": "year of the latest date"
+  },
+  "tick2022": {
+   "value": "2022",
+   "format": "year",
+   "shown": "2022",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "Jan. 1 of each year from 2022 to 2026"
+  },
+  "tick2023": {
+   "value": "2023",
+   "format": "year",
+   "shown": "2023",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "Jan. 1 of each year from 2022 to 2026"
+  },
+  "tick2024": {
+   "value": "2024",
+   "format": "year",
+   "shown": "2024",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "Jan. 1 of each year from 2022 to 2026"
+  },
+  "tick2025": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "Jan. 1 of each year from 2022 to 2026"
+  },
+  "tick2026": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "Jan. 1 of each year from 2022 to 2026"
+  }
+ }
+}

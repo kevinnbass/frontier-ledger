@@ -1,0 +1,439 @@
+{
+ "card": "hearings-in-the-record",
+ "files_read": {
+  "data/tables/hearings.csv": "98695abca9403483ab69cbc207a7dba74bebf5821ab3ad4a85c7fb997510e3c5"
+ },
+ "texts": [
+  "Hearings index",
+  "This record holds 27 congressional hearings, from 2022 to 2026",
+  "27",
+  "hearings in this record",
+  "7",
+  "with a witness from Anthropic or Nvidia",
+  "Hearings by year",
+  "Other hearings",
+  "A witness from Anthropic or Nvidia",
+  "1",
+  "1",
+  "2",
+  "9",
+  "14",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026",
+  "Hearing records of the Government Publishing Office, the House and Senate committees; hearings of Sept. 29, 2022 to Dec. 17, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n_hearings": {
+   "value": 27,
+   "format": "int",
+   "shown": "27",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HR04",
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6",
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_ai_company_witness": {
+   "value": 7,
+   "format": "words",
+   "shown": "seven",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HA4",
+    "HA5",
+    "HA6",
+    "HR26"
+   ],
+   "arithmetic": "count of rows over rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  },
+  "n_ai_company_witness_n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HA4",
+    "HA5",
+    "HA6",
+    "HR26"
+   ],
+   "arithmetic": "count of rows over rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  },
+  "first_date": {
+   "value": "2022-09-29",
+   "format": "date",
+   "shown": "Sept. 29, 2022",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HR04",
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6",
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "smallest of date"
+  },
+  "last_date": {
+   "value": "2026-12-17",
+   "format": "date",
+   "shown": "Dec. 17, 2026",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HR04",
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6",
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "largest of date"
+  },
+  "first_year": {
+   "value": "2022-09-29",
+   "format": "year",
+   "shown": "2022",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HR04",
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6",
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "smallest of date"
+  },
+  "last_year": {
+   "value": "2026-12-17",
+   "format": "year",
+   "shown": "2026",
+   "source": "hearings",
+   "rows": [
+    "HA1",
+    "HA2",
+    "HA3",
+    "HR04",
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6",
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "largest of date"
+  },
+  "y2022.year": {
+   "value": "2022",
+   "format": "year",
+   "shown": "2022",
+   "source": "hearings",
+   "rows": [
+    "HA1"
+   ],
+   "arithmetic": "year of date"
+  },
+  "y2022.n": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "hearings",
+   "rows": [
+    "HA1"
+   ],
+   "arithmetic": "count of rows where date is in 2022"
+  },
+  "y2022.part": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "hearings",
+   "rows": [
+    "HA1"
+   ],
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  },
+  "y2023.year": {
+   "value": "2023",
+   "format": "year",
+   "shown": "2023",
+   "source": "hearings",
+   "rows": [
+    "HA2"
+   ],
+   "arithmetic": "year of date"
+  },
+  "y2023.n": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "hearings",
+   "rows": [
+    "HA2"
+   ],
+   "arithmetic": "count of rows where date is in 2023"
+  },
+  "y2023.part": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "hearings",
+   "rows": [
+    "HA2"
+   ],
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  },
+  "y2024.year": {
+   "value": "2024",
+   "format": "year",
+   "shown": "2024",
+   "source": "hearings",
+   "rows": [
+    "HA3",
+    "HR04"
+   ],
+   "arithmetic": "year of date"
+  },
+  "y2024.n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "hearings",
+   "rows": [
+    "HA3",
+    "HR04"
+   ],
+   "arithmetic": "count of rows where date is in 2024"
+  },
+  "y2024.part": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "hearings",
+   "rows": [
+    "HA3"
+   ],
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  },
+  "y2025.year": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "hearings",
+   "rows": [
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6"
+   ],
+   "arithmetic": "year of date"
+  },
+  "y2025.n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "hearings",
+   "rows": [
+    "HR05",
+    "HR06",
+    "HA4",
+    "HR08",
+    "HR09",
+    "HR10",
+    "HA5",
+    "HR12",
+    "HA6"
+   ],
+   "arithmetic": "count of rows where date is in 2025"
+  },
+  "y2025.part": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "hearings",
+   "rows": [
+    "HA4",
+    "HA5",
+    "HA6"
+   ],
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  },
+  "y2026.year": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "hearings",
+   "rows": [
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "year of date"
+  },
+  "y2026.n": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "hearings",
+   "rows": [
+    "HR14",
+    "HR15",
+    "HR16",
+    "HR17",
+    "HR18",
+    "HR19",
+    "HR20",
+    "HR21",
+    "HR22",
+    "HR23",
+    "HR24",
+    "HR25",
+    "HR26",
+    "HR27"
+   ],
+   "arithmetic": "count of rows where date is in 2026"
+  },
+  "y2026.part": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "hearings",
+   "rows": [
+    "HR26"
+   ],
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+  }
+ }
+}

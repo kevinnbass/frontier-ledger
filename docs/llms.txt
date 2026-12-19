@@ -17,9 +17,9 @@ This file is for programs and AI agents that read the site without a browser. Ev
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16035840 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 101 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 20 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16420864 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 111 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 23 tables).
 
 ## Start here
 
@@ -39,6 +39,18 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [network-index](data/tables/network-index.md): One member, former member or candidate in the wider network study, with each source type and outside spending direction. ([CSV](data/tables/network-index.csv), 1085 rows)
 
 ## Every table, by the section of the site that shows it
+
+### analysis (`#/analysis`)
+
+- [times-spy-claim-statements](data/tables/times-spy-claim-statements.md): One statement of the spy claim in a Times report, with its source. ([CSV](data/tables/times-spy-claim-statements.csv), 30 rows)
+- [times-attributions-by-kind](data/tables/times-attributions-by-kind.md): One Times report and kind of source: attributions in two readings. ([CSV](data/tables/times-attributions-by-kind.csv), 66 rows)
+- [h200-licence-applications](data/tables/h200-licence-applications.md): One licence application on the Commerce table of May 11, 2026. ([CSV](data/tables/h200-licence-applications.csv), 54 rows)
+- [huang-claims-by-day](data/tables/huang-claims-by-day.md): One day and coding of statements on two Alice Huang claims. ([CSV](data/tables/huang-claims-by-day.csv), 1028 rows)
+- [huang-claims-stance-check](data/tables/huang-claims-stance-check.md): One of 120 coded statements, read again. ([CSV](data/tables/huang-claims-stance-check.csv), 120 rows)
+- [lutnick-hearing](data/tables/lutnick-hearing.md): One senator who spoke at the Lutnick hearing, with three lines of gifts. ([CSV](data/tables/lutnick-hearing.csv), 24 rows)
+- [lutnick-comparison](data/tables/lutnick-comparison.md): One senator not on Senate Banking, with three lines of gifts. ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
+- [anthropic-testimony](data/tables/anthropic-testimony.md): One hearing with a witness from Anthropic. ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
+- [hearings](data/tables/hearings.md): One congressional hearing this site's tables touch. ([CSV](data/tables/hearings.csv), 27 rows)
 
 ### bills (`#/bills`)
 
@@ -91,6 +103,10 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 
 - [joint-letters](data/tables/joint-letters.md): One letter or statement by two or more members that names Anthropic. ([CSV](data/tables/joint-letters.csv), 22 rows)
 - [letter-signers](data/tables/letter-signers.md): One signer of one joint letter. ([CSV](data/tables/letter-signers.csv), 348 rows)
+
+### member (`#/member`)
+
+- [first-filed-then-amended](data/tables/first-filed-then-amended.md): One ledger line naming Anthropic as employer as first filed, not as amended. ([CSV](data/tables/first-filed-then-amended.csv), 12 rows)
 
 ### members (`#/members`)
 
@@ -212,10 +228,16 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 
 ## Short analyses
 
-Each is one point from one table, with the table, its limits, its sources and how each figure was computed. [All of them](https://kevinnbass.github.io/frontier-ledger/analysis/index.html); the interactive address #/analysis/{slug} has its plain version at https://kevinnbass.github.io/frontier-ledger/analysis/{slug}.html. Every figure with its computation is also in [data/briefs.js](data/briefs.js).
+Each makes one point from one table, with its limits, sources and how each figure was computed. [All of them](https://kevinnbass.github.io/frontier-ledger/analysis/index.html); the interactive address #/analysis/{slug} has its plain version at https://kevinnbass.github.io/frontier-ledger/analysis/{slug}.html. Every figure with its computation is also in [data/briefs.js](data/briefs.js).
 
-- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](https://kevinnbass.github.io/frontier-ledger/analysis/testing-group-grants.html): AI safety funding. From the table [testing-groups-paid](data/tables/testing-groups-paid.md).
-- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](https://kevinnbass.github.io/frontier-ledger/analysis/coefficient-awards-traced.html): AI safety funding. From the table [policy-funding](data/tables/policy-funding.md).
-- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html): AI safety funding. From the table [ai-safety-grants](data/tables/ai-safety-grants.md).
-- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](https://kevinnbass.github.io/frontier-ledger/analysis/cset-three-records.html): AI safety funding. From the table [policy-funding](data/tables/policy-funding.md).
-- [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](https://kevinnbass.github.io/frontier-ledger/analysis/tim-scott-victory-fund.html): Campaign money. From the table [contributions](data/tables/contributions.md).
+- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html): AI safety funding. Table [testing-groups-paid](data/tables/testing-groups-paid.md).
+- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
+- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html): AI safety funding. Table [ai-safety-grants](data/tables/ai-safety-grants.md).
+- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
+- [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html): Campaign money. Table [contributions](data/tables/contributions.md).
+- [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html): Press sourcing. Table [times-spy-claim-statements](data/tables/times-spy-claim-statements.md).
+- [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html): Chip licences. Table [h200-licence-applications](data/tables/h200-licence-applications.md).
+- [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html): Who said what. Table [huang-claims-by-day](data/tables/huang-claims-by-day.md).
+- [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html): Lutnick hearing. Table [lutnick-hearing](data/tables/lutnick-hearing.md).
+- [This record holds 27 congressional hearings, from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html): Hearings index. Table [hearings](data/tables/hearings.md).
+- [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html): Before Congress. Table [anthropic-testimony](data/tables/anthropic-testimony.md).

@@ -107,7 +107,7 @@ function hearingStudy(){
     filterbar([select('list','Roster',{all:'All 24 members',matched:'23 with a label'},all),select('book','Lobbyist records',{ld:'Hearing study · LD-203',plus:'Ledger · includes FEC'},method)])+
     resultbar(roster.length,'members',exportButton('banking-hearing',membersShown,hearingCsv))+
     labeledRows(roster,['Senator · first label','Employees','PAC','Lobbyists'],'hearing-list')+
-    note('The member profiles also include FEC records for '+roll.all.filter(r=>r.added).map(r=>legislatorLink(r.b)+' (+'+cash(r.added)+')').join(', ')+'. Switch to the ledger to see those amounts in the last column. The comparison above always follows the hearing study.')+
+    note('The member profiles also include FEC records for '+roll.all.filter(r=>r.added).map(r=>legislatorLink(r.b)+' (+'+cash(r.added)+')').join(', ')+'. Switch to the ledger to see those amounts in the last column. The comparison above always follows the hearing study.')+amendedHearing(roll.all)+
     sourceLinks([external(hearingUrl,'Senate hearing and video'),link('committee/SSBK','Senate Banking','textlink'),figRef('BH1','Webcast cues','record/who_spoke.tsv'),figRef('BH1','Contribution rows','record/card_rows.tsv'),studyDetailsLink('Counting rules','BH1'),storyLink('chairs','The House inquiry')]);
 }
 const houseRepo='huang-hearings-eight-leaders';

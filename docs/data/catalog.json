@@ -17,11 +17,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "57ad5baeeab01b1e91ca568144c3154d72959180ea1f73fa9010c2f486e50307",
+  "data_sha256": "0501bbed364ceb2c3dcdc2f078a31a25bfbfeff050e5036382d032260a7b1587",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1375960,
-    "sha256": "fd8e43cf512e012413cb631940fce8fd7c7abf8bfc1e95bce1db24dac92fb89a"
+    "bytes": 1405841,
+    "sha256": "510f8b2d8f6f3904a1c0ff768de512bc862ddb91ebe8a4ca95fe8e8de0dabd58"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -38,9 +38,12 @@
       "data-centers",
       "employer-comparison",
       "energy-members",
+      "first-filed-then-amended",
       "funded-travel",
       "house-appearances",
       "letter-signers",
+      "lutnick-comparison",
+      "lutnick-hearing",
       "network-index",
       "policy-overlap",
       "records-in-full",
@@ -59,7 +62,13 @@
       "analysis/coefficient-awards-traced.html",
       "analysis/ai-grants-by-year.html",
       "analysis/cset-three-records.html",
-      "analysis/tim-scott-victory-fund.html"
+      "analysis/tim-scott-victory-fund.html",
+      "analysis/times-spy-claim-sourcing.html",
+      "analysis/approved-not-shipped.html",
+      "analysis/huang-spy-claim-stated.html",
+      "analysis/lutnick-hearing.html",
+      "analysis/hearings-in-the-record.html",
+      "analysis/anthropic-testimony.html"
     ],
     "cards": [
       "assets/cards/testing-group-grants.png",
@@ -72,6 +81,18 @@
       "assets/cards/cset-three-records.facts.json",
       "assets/cards/tim-scott-victory-fund.png",
       "assets/cards/tim-scott-victory-fund.facts.json",
+      "assets/cards/times-spy-claim-sourcing.png",
+      "assets/cards/times-spy-claim-sourcing.facts.json",
+      "assets/cards/approved-not-shipped.png",
+      "assets/cards/approved-not-shipped.facts.json",
+      "assets/cards/huang-spy-claim-stated.png",
+      "assets/cards/huang-spy-claim-stated.facts.json",
+      "assets/cards/lutnick-hearing.png",
+      "assets/cards/lutnick-hearing.facts.json",
+      "assets/cards/hearings-in-the-record.png",
+      "assets/cards/hearings-in-the-record.facts.json",
+      "assets/cards/anthropic-testimony.png",
+      "assets/cards/anthropic-testimony.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -83,8 +104,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 16035840,
-    "sha256": "8fe66acdf0efb0d15218d64b19e540dfc83c079d7e2062c0d70d70afe96946c6",
+    "bytes": 16420864,
+    "sha256": "8e768066fd5271a1bc8d1c0642a83475f8f36427faa7e42f55a0930e1a7238b3",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -96,7 +117,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 542
+    "urls": 548
   },
   "types": {
     "string": "Any text.",
@@ -3967,8 +3988,8 @@
       "path": "data/tables/chips-events.csv",
       "about": "data/tables/chips-events.md",
       "rows": 66,
-      "bytes": 61990,
-      "sha256": "5128c910de1b5af0fbb4852127e4da1ad9fd66ea50baa50d1123e390b3f3b60f",
+      "bytes": 62122,
+      "sha256": "e36aa9df641c805dfefc0f301ee7eb8fbaca9726b446138b05bc95873144abbb",
       "key": [
         "id"
       ],
@@ -4914,6 +4935,799 @@
           "meaning": "The research file, and line where given, from which the site read this row (a path in the research record, not an address on this site)."
         }
       ]
+    },
+    {
+      "name": "times-spy-claim-statements",
+      "title": "Times statements of the spy claim",
+      "one_row_is": "One statement of the spy claim in a Times report, with its source.",
+      "page": "analysis/times-spy-claim-sourcing",
+      "path": "data/tables/times-spy-claim-statements.csv",
+      "about": "data/tables/times-spy-claim-statements.md",
+      "rows": 30,
+      "bytes": 14421,
+      "sha256": "fc8fdeb7940e0b0b73269234cac742ca0ba31c98cfa2ddbb4d96db2fb305e025",
+      "key": [
+        "key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "report_id"
+          ],
+          "table": "times-attributions-by-kind",
+          "to": [
+            "report_id"
+          ],
+          "matched": 30,
+          "unmatched": 0,
+          "note": "Many to many: each report has several kinds."
+        }
+      ],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "The study's line id (TA and four digits), unique; the same id as in the study's research/claims_lines.tsv."
+        },
+        {
+          "name": "report_id",
+          "type": "id",
+          "meaning": "The study's id for the report (links.tsv id)."
+        },
+        {
+          "name": "report_date",
+          "type": "date",
+          "meaning": "Date the report was published, as links.tsv gives it."
+        },
+        {
+          "name": "report_short",
+          "type": "string",
+          "meaning": "The study's own short title for the report (scripts/rows_sourcing.py), for narrow screens."
+        },
+        {
+          "name": "headline",
+          "type": "string",
+          "meaning": "The report's headline as links.tsv gives it."
+        },
+        {
+          "name": "address",
+          "type": "url",
+          "meaning": "The report's address on the newspaper's site."
+        },
+        {
+          "name": "place",
+          "type": "integer",
+          "meaning": "Order of this attribution among the report's attributions in the study's first reading, counted from 1."
+        },
+        {
+          "name": "source_words",
+          "type": "string",
+          "meaning": "The article's own words for the source at this place."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of attribution both readers gave: unnamed, agency-conclusion, intelligence-or-memo, earlier-report."
+        },
+        {
+          "name": "kind_label",
+          "type": "string",
+          "meaning": "The kind of attribution in words, as the study's figure key names it."
+        },
+        {
+          "name": "cites_earlier_report",
+          "type": "string",
+          "meaning": "yes if the kind is earlier-report or the sentence cites the paper's own earlier report (script rule of the study)."
+        },
+        {
+          "name": "names_us_agency",
+          "type": "string",
+          "meaning": "yes if the place names a U.S. agency by the study's script rule; no for all 30."
+        },
+        {
+          "name": "sentence_id",
+          "type": "id",
+          "meaning": "The study's hash of the sentence holding the place; two places in one sentence share it."
+        },
+        {
+          "name": "times_words",
+          "type": "string",
+          "meaning": "The newspaper's words stating the claim at this place, cut to the first 25 words (an ellipsis marks a cut)."
+        }
+      ],
+      "note": "A count of statements says nothing about whether the claim is true. The study is a draft; which claim a place states and its kind of source are the readers' judgments."
+    },
+    {
+      "name": "times-attributions-by-kind",
+      "title": "Times attributions by report and kind",
+      "one_row_is": "One Times report and kind of source: attributions in two readings.",
+      "page": "analysis/times-spy-claim-sourcing",
+      "path": "data/tables/times-attributions-by-kind.csv",
+      "about": "data/tables/times-attributions-by-kind.md",
+      "rows": 66,
+      "bytes": 9000,
+      "sha256": "baede52538ca89c1c6114be0dc66f39871f7b1a88f6058c02e486ebe88bbfdd1",
+      "key": [
+        "key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "report_id and source_kind joined by a vertical bar."
+        },
+        {
+          "name": "report_id",
+          "type": "id",
+          "meaning": "The study's id for the report (links.tsv id)."
+        },
+        {
+          "name": "report_date",
+          "type": "date",
+          "meaning": "Date the report was published."
+        },
+        {
+          "name": "report_short",
+          "type": "string",
+          "meaning": "The study's own short title for the report."
+        },
+        {
+          "name": "source_kind",
+          "type": "string",
+          "meaning": "Kind of source in the study's first reading: unnamed, named_person, institution, document, own_observation or other_outlet."
+        },
+        {
+          "name": "reading_a",
+          "type": "integer",
+          "meaning": "Attributions of this kind in this report in the first reading (the 345 the study counts)."
+        },
+        {
+          "name": "reading_b",
+          "type": "integer",
+          "meaning": "Attributions of this kind in this report in the study's second reading, made apart from the first; kept as a check."
+        }
+      ],
+      "note": "Sum reading_a for the study's count (345); reading_b is the second reading, kept as a check. A source cited five times counts five times."
+    },
+    {
+      "name": "h200-licence-applications",
+      "title": "H200 licence applications",
+      "one_row_is": "One licence application on the Commerce table of May 11, 2026.",
+      "page": "analysis/approved-not-shipped",
+      "path": "data/tables/h200-licence-applications.csv",
+      "about": "data/tables/h200-licence-applications.md",
+      "rows": 54,
+      "bytes": 5002,
+      "sha256": "9e439d2ab6b813b0744867641199d05f72f0ad413920e88bf8903a117240c8be",
+      "key": [
+        "row"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "row",
+          "type": "id",
+          "meaning": "Key. The row's place in the Commerce table, 1 to 54, in page order as the committee's PDF prints it."
+        },
+        {
+          "name": "page",
+          "type": "integer",
+          "meaning": "Page of the committee's PDF (1 to 4) on which the row is printed."
+        },
+        {
+          "name": "date_submitted",
+          "type": "date",
+          "meaning": "Date Submitted column of the table: the day the export licence application was filed."
+        },
+        {
+          "name": "exporter",
+          "type": "string",
+          "meaning": "Exporter column as printed: Nvidia, AMD or Semsotai USA."
+        },
+        {
+          "name": "consignee",
+          "type": "string",
+          "meaning": "Consignee column as printed (the company or body the application names), at most 12 words."
+        },
+        {
+          "name": "chip_count",
+          "type": "integer",
+          "meaning": "Chip Count column: covered chips (Nvidia H200 or AMD MI325X) in the application."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Status column as printed: \"Approved, not shipped\", \"RWA\" (returned without action), \"Submitted\" or \"Rejected\"."
+        },
+        {
+          "name": "location",
+          "type": "string",
+          "meaning": "Location column as printed: China, Malaysia, Indonesia or Thailand."
+        }
+      ],
+      "note": "A status as of May 11, 2026, not later. The table gives no reasons. Its Value column is blacked out in every row and is not carried. RWA is not expanded on the table."
+    },
+    {
+      "name": "huang-claims-by-day",
+      "title": "Statements on the Huang claims by day",
+      "one_row_is": "One day and coding of statements on two Alice Huang claims.",
+      "page": "analysis/huang-spy-claim-stated",
+      "path": "data/tables/huang-claims-by-day.csv",
+      "about": "data/tables/huang-claims-by-day.md",
+      "rows": 1028,
+      "bytes": 131119,
+      "sha256": "b24f427d62f4d597f84c36a09fc3ec00fff9322d22649b21799b9ec4fa779d0b",
+      "key": [
+        "key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Date (or \"undated\"), claim_group, how_stated, who_says_it and kind joined by \"|\"; one per row."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day the documents stand on, as the repository dates them; blank for the 105 statements its table leaves undated (the key then says undated)."
+        },
+        {
+          "name": "claim_group",
+          "type": "string",
+          "meaning": "intelligence (the repository's SPY code) or affair (its four codes for claims of an affair, counted as one group)."
+        },
+        {
+          "name": "how_stated",
+          "type": "string",
+          "meaning": "The repository's code for how the sentence states the claim: asserts, hedged, context, disputes, denial, question, declined."
+        },
+        {
+          "name": "who_says_it",
+          "type": "string",
+          "meaning": "The repository's code for whom the sentence puts the claim to: outlet_own_voice, unnamed_source, named_person, organization, other_outlet, document."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "The repository's kind of document: outlet, statement, or for the four papers it names paper: and news, newsletter, opinion, editorial, live or column."
+        },
+        {
+          "name": "statements",
+          "type": "integer",
+          "meaning": "Number of statements (sentences, headlines or captions) in this group. One source quoted in ten sentences is ten statements."
+        },
+        {
+          "name": "documents",
+          "type": "integer",
+          "meaning": "Number of distinct documents (address and title) holding them. A document counts once per row; rows do not add up to documents."
+        }
+      ],
+      "note": "A count of statements says nothing about whether a claim is true; one source quoted in ten sentences is ten statements. Documents do not add across rows. The coding is by automated readers, not checked line by line by a person."
+    },
+    {
+      "name": "huang-claims-stance-check",
+      "title": "Check of 120 coded statements",
+      "one_row_is": "One of 120 coded statements, read again.",
+      "page": "analysis/huang-spy-claim-stated",
+      "path": "data/tables/huang-claims-stance-check.csv",
+      "about": "data/tables/huang-claims-stance-check.md",
+      "rows": 120,
+      "bytes": 6870,
+      "sha256": "b7cbead5e4a6dea9193a730e366d375dde7a3115a293146b66acfbcd588b5b98",
+      "key": [
+        "sample"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "sample",
+          "type": "integer",
+          "meaning": "Number of the statement in the check, 1 to 120, in the order of the check's verdicts file; the key."
+        },
+        {
+          "name": "claim_group",
+          "type": "string",
+          "meaning": "intelligence (the repository's SPY code) or affair (its three codes for claims of an affair in this sample)."
+        },
+        {
+          "name": "coded_how_stated",
+          "type": "string",
+          "meaning": "How the repository coded the sentence's statement of the claim: asserts, hedged, context, disputes, denial, question or declined."
+        },
+        {
+          "name": "reader_how_stated",
+          "type": "string",
+          "meaning": "How the checking reader, which did not code the rows, read the full sentence, in the same codes; cannot tell when the sentence alone does not show it."
+        },
+        {
+          "name": "verdict",
+          "type": "string",
+          "meaning": "agree when the reader's code equals the repository's, disagree when it differs, cannot tell when the reader could not decide."
+        },
+        {
+          "name": "sentence_shows_claim",
+          "type": "string",
+          "meaning": "yes when the sentence alone shows that it bears on the coded claim; cannot tell when it needs the sentences around it."
+        }
+      ],
+      "note": "A check made for this site; the full sentences are not published. The rows were drawn with Python's random.sample under random.seed(20261219) over the data rows of the coded statements in file order; the reader's task is kept with the site's sources (sources/edition-analyses-20261219/stance-check/task.md). Count agreement among the decidable rows (verdict agree or disagree)."
+    },
+    {
+      "name": "lutnick-hearing",
+      "title": "Senators at the Lutnick hearing",
+      "one_row_is": "One senator who spoke at the Lutnick hearing, with three lines of gifts.",
+      "page": "analysis/lutnick-hearing",
+      "path": "data/tables/lutnick-hearing.csv",
+      "about": "data/tables/lutnick-hearing.md",
+      "rows": 24,
+      "bytes": 3850,
+      "sha256": "199b94e86c76748ca76136b93c0536aafee869b7521a5bb93db1ba50e7896b3c",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 24,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The senator's Bioguide ID; joins members.bioguide. Key of the table."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The senator's name as the gifts study's record gives it."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter: D, R or I."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter postal code of the senator's state."
+        },
+        {
+          "name": "speaking_order",
+          "type": "integer",
+          "meaning": "Place of the senator's first speaker label in the committee's webcast captions, 1 to 24."
+        },
+        {
+          "name": "caption_label",
+          "type": "string",
+          "meaning": "The speaker label the committee's captions put on the senator's first stretch."
+        },
+        {
+          "name": "identified_by",
+          "type": "string",
+          "meaning": "How the study identifies the speaker: the caption label, or for one senator C-SPAN's captions of the same words."
+        },
+        {
+          "name": "employee_usd",
+          "type": "usd",
+          "meaning": "Gifts from people who list Anthropic as their employer, on the gifts study's corrected tables (reports on file the day in gifts_on_file)."
+        },
+        {
+          "name": "pac_usd",
+          "type": "usd",
+          "meaning": "Gifts from Anthropic's PAC (Anthropic PBC Political Action Committee), on the study's corrected tables."
+        },
+        {
+          "name": "lobbyist_usd",
+          "type": "usd",
+          "meaning": "Lobbyists' own gifts on form LD-203, in quarters when a filing names them for Anthropic."
+        },
+        {
+          "name": "any_line",
+          "type": "integer",
+          "meaning": "1 when any of the three amounts is above zero, else 0."
+        },
+        {
+          "name": "hearing_date",
+          "type": "date",
+          "meaning": "Day of the hearing."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "The hearing's one witness."
+        },
+        {
+          "name": "gifts_on_file",
+          "type": "date",
+          "meaning": "Gifts are those on reports on file this day, with the study's two corrections."
+        },
+        {
+          "name": "lobbyist_table_ends",
+          "type": "date",
+          "meaning": "Last day the study's table of lobbyists' gifts covers."
+        }
+      ],
+      "note": "Three kinds of giver, never added: employees, Anthropic's PAC, lobbyists' own gifts. Reports on file Nov. 26, 2026; the site's contribution ledger also holds later reports."
+    },
+    {
+      "name": "lutnick-comparison",
+      "title": "The other 76 senators",
+      "one_row_is": "One senator not on Senate Banking, with three lines of gifts.",
+      "page": "analysis/lutnick-hearing",
+      "path": "data/tables/lutnick-comparison.csv",
+      "about": "data/tables/lutnick-comparison.md",
+      "rows": 76,
+      "bytes": 4353,
+      "sha256": "5b03c0f4744f123c05ac48003475d88bfcb90bd0e9e5ca01c0aaea4c7cf4a225",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 76,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The senator's Bioguide ID; joins members.bioguide. Key of the table."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The senator's name as the gifts study's record gives it."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter: D, R or I."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter postal code of the senator's state."
+        },
+        {
+          "name": "employee_usd",
+          "type": "usd",
+          "meaning": "Gifts from people who list Anthropic as their employer, on the gifts study's corrected tables (reports on file Nov. 26, 2026)."
+        },
+        {
+          "name": "pac_usd",
+          "type": "usd",
+          "meaning": "Gifts from Anthropic's PAC, on the study's corrected tables."
+        },
+        {
+          "name": "lobbyist_usd",
+          "type": "usd",
+          "meaning": "Lobbyists' own gifts on form LD-203, in quarters when a filing names them for Anthropic."
+        },
+        {
+          "name": "any_line",
+          "type": "integer",
+          "meaning": "1 when any of the three amounts is above zero, else 0."
+        }
+      ],
+      "note": "Three kinds of giver, never added. Reports on file Nov. 26, 2026."
+    },
+    {
+      "name": "anthropic-testimony",
+      "title": "Hearings with a witness from Anthropic",
+      "one_row_is": "One hearing with a witness from Anthropic.",
+      "page": "analysis/anthropic-testimony",
+      "path": "data/tables/anthropic-testimony.csv",
+      "about": "data/tables/anthropic-testimony.md",
+      "rows": 6,
+      "bytes": 2787,
+      "sha256": "cd3125dcfb83bb97ad9c06517c46ea95340d5d7946a646f724ae8e3c268cd167",
+      "key": [
+        "key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "date"
+          ],
+          "table": "hearings",
+          "to": [
+            "date"
+          ],
+          "matched": 6,
+          "unmatched": 0,
+          "note": "The six hearings are the six rows of hearings whose key starts HA."
+        }
+      ],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Row key, AT1 to AT6 in date order."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the hearing as the official page prints it."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "Senate or House."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee and subcommittees as the official page prints them, each name separated by a comma."
+        },
+        {
+          "name": "committee_short",
+          "type": "string",
+          "meaning": "The committee in at most three words, for the card and narrow tables; a short form written for this site, not printed on the official page."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Hearing title as the official page prints it."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "The witness from Anthropic, as named on the official page."
+        },
+        {
+          "name": "witness_title",
+          "type": "string",
+          "meaning": "The witness title and employer as the official page prints them."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Address of the official page: GPO (govinfo), the House repository (docs.house.gov) or the committee site."
+        },
+        {
+          "name": "pack_witness_row",
+          "type": "id",
+          "meaning": "Row of the pack table travel (task C156 witness rows) for this hearing; empty when the pack holds none."
+        },
+        {
+          "name": "other_record",
+          "type": "string",
+          "meaning": "Where else this record holds the hearing when the pack's witness table does not (members' ties rows, by row id); blank otherwise."
+        },
+        {
+          "name": "site_more",
+          "type": "string",
+          "meaning": "The site's other rows on this hearing, as table:key, joined by semicolons; blank when the site holds none."
+        }
+      ],
+      "note": "Compiled for this site from official pages; hearings only (no roundtables or briefings). A hearing the searches missed is not here."
+    },
+    {
+      "name": "hearings",
+      "title": "Hearings in the record",
+      "one_row_is": "One congressional hearing this site's tables touch.",
+      "page": "analysis/hearings-in-the-record",
+      "path": "data/tables/hearings.csv",
+      "about": "data/tables/hearings.md",
+      "rows": 27,
+      "bytes": 11172,
+      "sha256": "98695abca9403483ab69cbc207a7dba74bebf5821ab3ad4a85c7fb997510e3c5",
+      "key": [
+        "key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Row key: HA1 to HA6 are the hearings of anthropic-testimony; HR keys the others."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The hearing's date, from the official page, written YYYY-MM-DD."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "Senate or House."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Full committee as the official page prints it."
+        },
+        {
+          "name": "subcommittee",
+          "type": "string",
+          "meaning": "Subcommittee or subcommittees as printed, joined by semicolons; empty for a full committee or when the page names none."
+        },
+        {
+          "name": "committee_short",
+          "type": "string",
+          "meaning": "The committee, for the card and narrow tables; a short form written for this site, not printed on the official page."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Hearing title as the official page prints it."
+        },
+        {
+          "name": "who_testified",
+          "type": "string",
+          "meaning": "Witness named by the site rows or the table anthropic-testimony; empty when those rows do not say. Not a full witness list."
+        },
+        {
+          "name": "witness_from",
+          "type": "string",
+          "meaning": "The employer printed beside that witness on the official page; blank when no witness is named."
+        },
+        {
+          "name": "site_holds",
+          "type": "string",
+          "meaning": "What the site holds on the hearing, in a few words: testimony, member statements, the senators who spoke."
+        },
+        {
+          "name": "route",
+          "type": "string",
+          "meaning": "The page of this site a reader goes to next: an address of the interactive site (#/...) or a plain page (analysis/<slug>.html)."
+        },
+        {
+          "name": "site_refs",
+          "type": "string",
+          "meaning": "The site rows that bring the hearing into the record, as table:key; banking-hearing:* means the whole table."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Address of the official page: GPO (govinfo), the House repository (docs.house.gov) or the committee site."
+        }
+      ],
+      "note": "Compiled for this site; not every hearing on AI. A blank witness means the site's rows name none, not that no one testified; a named witness is not the full list. The row HR27, the hearing of Dec. 17, 2026, takes its \"On this site\" text (site_holds) and its route from the site's adapter (tools/analyses.py), not from the compiled file."
+    },
+    {
+      "name": "first-filed-then-amended",
+      "title": "Lines first filed with Anthropic, amended",
+      "one_row_is": "One ledger line naming Anthropic as employer as first filed, not as amended.",
+      "page": "member/banks",
+      "path": "data/tables/first-filed-then-amended.csv",
+      "about": "data/tables/first-filed-then-amended.md",
+      "rows": 12,
+      "bytes": 2973,
+      "sha256": "97c1f0c3f93ea4371725efd3721913bd5d31194d607a8f9a6ee1919b349fbe3f",
+      "key": [
+        "record_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "record_key"
+          ],
+          "table": "contributions",
+          "to": [
+            "record_key"
+          ],
+          "matched": 12,
+          "unmatched": 0
+        },
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 12,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_key",
+          "type": "id",
+          "meaning": "Key of the line's row in contributions (joins contributions.record_key), found by committee, transaction id, date and amount, one row each. Key of the table."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The member's Bioguide ID; joins members.bioguide."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The member's name as the site shows it."
+        },
+        {
+          "name": "contributor",
+          "type": "string",
+          "meaning": "The giver's name as the site shows it on the ledger row."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "The committee that filed both reports, as its filings name it."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC ID of that committee."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date of the gift, the same in both reports."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount of the gift, the same in both reports."
+        },
+        {
+          "name": "occupation",
+          "type": "string",
+          "meaning": "Occupation as both reports print it."
+        },
+        {
+          "name": "first_filed_report",
+          "type": "id",
+          "meaning": "FEC file number of the report as first filed."
+        },
+        {
+          "name": "first_filed_received",
+          "type": "date",
+          "meaning": "Day the FEC received the report as first filed (the gifts study's record, filed_day)."
+        },
+        {
+          "name": "employer_first_filed",
+          "type": "string",
+          "meaning": "Employer as the report first filed prints it."
+        },
+        {
+          "name": "amended_report",
+          "type": "id",
+          "meaning": "FEC file number of the amended report."
+        },
+        {
+          "name": "amended_received",
+          "type": "date",
+          "meaning": "Day the FEC received the amended report."
+        },
+        {
+          "name": "employer_amended",
+          "type": "string",
+          "meaning": "Employer as the amended report prints it."
+        },
+        {
+          "name": "giver_date_amount_occupation_unchanged",
+          "type": "string",
+          "meaning": "yes when the giver's name, the date, the amount and the occupation read the same in both reports, else no."
+        },
+        {
+          "name": "other_fields_unchanged",
+          "type": "string",
+          "meaning": "yes when every field of the line but the employer reads the same in both reports, else no."
+        }
+      ],
+      "note": "From the gifts study's entry BK1. The line stays in contributions and in every count. Neither amended report says why these lines changed: the table gives what each version reads."
     },
     {
       "name": "outside-committees",

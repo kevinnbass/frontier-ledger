@@ -24,8 +24,10 @@ function briefTable(b,t){
   const pag=t.per_page?pagination(t.rows.length,t.per_page):null,rows=pag?pag.take(t.rows):t.rows;
   const total=t.total?`<tr class="giving-total">${t.total.map((x,i)=>cols[i].header?`<th scope="row">${esc(x.text)}</th>`:`<td data-label="${esc(cols[i].heading)}"${cols[i].numeric?' class="amount"':''}>${esc(x.text)}</td>`).join('')}</tr>`:'';
   const csv=briefData().base+t.csv;
-  return `<section class="staff-group">${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?', rows where '+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.`)}`+
-    table(head,rows.map(r=>`<tr>${r.map((x,i)=>cell(x,cols[i])).join('')}</tr>`).join('')+total,'directory brief-table')+(pag?pag.html:'')+'</section>';
+  return `<section class="staff-group">${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' The table holds the repository’s codes; this page shows them in words.':''}`)}`+
+    table(head,rows.map(r=>`<tr>${r.map((x,i)=>cell(x,cols[i])).join('')}</tr>`).join('')+total,'directory brief-table')+(pag?pag.html:'')+
+    // a table cut to its first rows links the whole table; each line under the table carries one link (tools/briefs.cjs more, lines)
+    (t.more?note(`${esc(t.more.text)} ${external(csv,'CSV')}, ${external(briefData().base+t.about,t.name)}.`):'')+(t.lines||[]).map(l=>note(external(l.url,l.text,'textlink'))).join('')+'</section>';
 }
 function briefPage(b){
   if(!b)return missing('analysis','analysis');
@@ -49,3 +51,16 @@ function briefsGroup(){
   if(!list.length)return '';
   return `<section class="posted-group briefs-group">${band('Short analyses')}${prose('Each makes one point from one of the site’s tables, with the table, what it does not show and its sources.')}<div class="more-stories">${list.map(briefEntry).join('')}</div></section>`;
 }
+// The tables made for the short analyses of round 24 (tools/analyses.py, data/analyses.js): one sheet each on the Data page, rows as built.
+const ANALYSES_SHEETS=[
+  ['times-spy-claim-statements','Times statements of the spy claim','Each place where a New York Times report states, by both readers of a published study, that Alice Huang worked for Chinese intelligence, with its source.'],
+  ['times-attributions-by-kind','Times attributions by report and kind','Every attribution in the Times reports on Jensen Huang, counted by report and kind of source, in two readings.'],
+  ['h200-licence-applications','H200 licence applications','The Commerce status table of applications to sell Nvidia H200 or AMD MI325X chips, as of May 11, 2026, released by the House Foreign Affairs Committee.'],
+  ['huang-claims-by-day','Statements on the Huang claims by day','A repository’s coded statements on two claims about Alice Huang, counted by day, claim group, how stated, whom put to and kind of source.'],
+  ['huang-claims-stance-check','Check of 120 coded statements','A second reading of 120 statements drawn at random from the same repository, with the verdict on each code.'],
+  ['lutnick-hearing','Senators at the Lutnick hearing','The 24 senators who spoke at the Senate Banking hearing of Dec. 17, 2026, with three lines of gifts, from the gifts study’s record.'],
+  ['lutnick-comparison','The other 76 senators','The senators not on the Senate Banking Committee, with the same three lines of gifts.'],
+  ['anthropic-testimony','Hearings with a witness from Anthropic','Each congressional hearing in this record at which a person from Anthropic testified, from the official pages.'],
+  ['hearings','Hearings in the record','Each congressional hearing that this site’s tables touch, with its official page.'],
+  ['first-filed-then-amended','Lines first filed with Anthropic, amended','Each contribution line whose report as first filed gives Anthropic as the employer and whose amended report gives otherwise, from the gifts study’s entry BK1.']];
+const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

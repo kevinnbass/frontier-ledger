@@ -122,6 +122,16 @@ capitol-ledger-posted-funders.csv  293 rows
 capitol-ledger-posted-ads.csv  4,645 rows
 capitol-ledger-posted-california.csv  15 rows
 capitol-ledger-posted-public-first.csv  25 rows
+capitol-ledger-times-spy-claim-statements.csv  30 rows
+capitol-ledger-times-attributions-by-kind.csv  66 rows
+capitol-ledger-h200-licence-applications.csv  54 rows
+capitol-ledger-huang-claims-by-day.csv  1,028 rows
+capitol-ledger-huang-claims-stance-check.csv  120 rows
+capitol-ledger-lutnick-hearing.csv  24 rows
+capitol-ledger-lutnick-comparison.csv  76 rows
+capitol-ledger-anthropic-testimony.csv  6 rows
+capitol-ledger-hearings.csv  27 rows
+capitol-ledger-first-filed-then-amended.csv  12 rows
 capitol-ledger-outside-committees.csv  13 rows
 capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows

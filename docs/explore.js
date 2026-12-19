@@ -264,7 +264,7 @@ function memberSummary(m){
   const joint=emp.filter(r=>r.basis==='joint');
   const rollup=emp.length?details('How the employee amount breaks down',stats([entry('Direct',cash(sum(direct)),wordCount(direct.length,'record')),entry('Joint fundraising',cash(sum(joint)),wordCount(joint.length,'record')),entry('Net employee amount',cash(sum(emp)),'After returns')])+
     note('The joint category includes allocated shares. Some money can go to other participants. '+link('analysis/joint','Explore how attribution works','textlink')+'.')):'';
-  return giftSection+rollup+(m.n?sourceNote():'')+eventTimeline(m)+
+  return giftSection+rollup+amendedNote(m.id,emp)+(m.n?sourceNote():'')+eventTimeline(m)+
     `<div class="split equal"><section>${band('Committee assignments',link('member/'+m.key,'All rosters','textlink',{view:'panels'}))}
     ${panelLinks(panelsFor(m))||note('No assignment matched this person in the December roster. The April archive has a separate lookup.')}
     ${caption('Dec 7, 2026 · seats listed individually')}</section>

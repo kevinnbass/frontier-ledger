@@ -1627,3 +1627,5 @@ html{scroll-padding-top:110px}
 }
 @media(min-width:731px) and (max-width:1000px){.brief-table :is(th,td){padding-left:7px;padding-right:7px;font-size:.8rem}}
 @media(max-width:730px){.brief-table td.amount{display:block;line-height:inherit}}
+/* on a phone a row is three columns; a column takes at least its longest word, so no word breaks inside a cell */
+@media(max-width:730px){.directory.brief-table tbody tr{grid-template-columns:repeat(3,minmax(min-content,1fr))}.directory.brief-table :is(th,td){overflow-wrap:break-word;word-break:normal}}
