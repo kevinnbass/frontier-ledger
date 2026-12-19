@@ -1,0 +1,209 @@
+{
+ "card": "cset-three-records",
+ "files_read": {
+  "data/tables/policy-funding.md": "ffe41ec53998020f5afed97c96728c213da6f0666a96c04ed5acf3eef0927758",
+  "data/tables/policy-funding.csv": "bd38d5973ef938e54ba876d19ee3e428460326c8ac064cfb07477731b80d55a7",
+  "data/tables/ai-safety-grants.csv": "d9dc1a7e444adecd2ebe86d38238753a5caffc97d5ac8461375923f58998319f"
+ },
+ "texts": [
+  "AI safety funding",
+  "Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center",
+  "$105.25 million",
+  "paid to Georgetown, on Good Ventures’ tax returns",
+  "Three records, each with its own total",
+  "Paid, on Good Ventures Foundation’s tax returns",
+  "11 entries on tax returns for July 1, 2018 to June 30, 2024",
+  "$105.25 million",
+  "Awarded, on Coefficient Giving’s list, all subjects",
+  "5 awards, Jan. 25, 2019 to April 2, 2026",
+  "$107.75 million",
+  "Awarded, on Coefficient Giving’s list for advanced AI",
+  "4 awards, Jan. 25, 2019 to April 2, 2026",
+  "$104.42 million",
+  "Good Ventures Foundation tax returns and Coefficient Giving’s grants list, in Frontier Ledger’s tables. Roster as of Nov. 26, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "asof": {
+   "value": "2026-11-26",
+   "format": "date",
+   "shown": "Nov. 26, 2026",
+   "source": "data/tables/policy-funding.md",
+   "rows": [],
+   "arithmetic": "the one match of /Roster as of (\\d{4}-\\d{2}-\\d{2})\\./ in data/tables/policy-funding.md"
+  },
+  "bar1.label": {
+   "value": "Paid, on Good Ventures Foundation’s tax returns",
+   "format": "raw",
+   "shown": "Paid, on Good Ventures Foundation’s tax returns",
+   "source": "policy-funding",
+   "rows": [
+    "line.gv.cset"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"from_id\": \"goodventures\", \"organization_id\": \"cset\", \"type\": \"paid\"}"
+  },
+  "bar1.value": {
+   "value": 105250000.0,
+   "format": "m2",
+   "shown": "$105.25 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.gv.cset"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"from_id\": \"goodventures\", \"organization_id\": \"cset\", \"type\": \"paid\"}"
+  },
+  "bar1.count": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "policy-funding",
+   "rows": [
+    "line.gv.cset"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar1.first": {
+   "value": "2018-07-01",
+   "format": "date",
+   "shown": "July 1, 2018",
+   "source": "policy-funding",
+   "rows": [
+    "line.gv.cset"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar1.last": {
+   "value": "2024-06-30",
+   "format": "date",
+   "shown": "June 30, 2024",
+   "source": "policy-funding",
+   "rows": [
+    "line.gv.cset"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar2.label": {
+   "value": "Awarded, on Coefficient Giving’s list, all subjects",
+   "format": "raw",
+   "shown": "Awarded, on Coefficient Giving’s list, all subjects",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"from_id\": \"coefficient\", \"organization_id\": \"cset\", \"type\": \"awarded\"}"
+  },
+  "bar2.value": {
+   "value": 107750000.0,
+   "format": "m2",
+   "shown": "$107.75 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"from_id\": \"coefficient\", \"organization_id\": \"cset\", \"type\": \"awarded\"}"
+  },
+  "bar2.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar2.first": {
+   "value": "2019-01-25",
+   "format": "date",
+   "shown": "Jan. 25, 2019",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar2.last": {
+   "value": "2026-04-02",
+   "format": "date",
+   "shown": "April 2, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar3.label": {
+   "value": "Awarded, on Coefficient Giving’s list for advanced AI",
+   "format": "raw",
+   "shown": "Awarded, on Coefficient Giving’s list for advanced AI",
+   "source": "ai-safety-grants",
+   "rows": [
+    "grants-2002-0",
+    "grants-1226-0",
+    "grants-7039-0",
+    "grants-40083-0"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"recipient\": \"Center for Security and Emerging Technology\"}"
+  },
+  "bar3.value": {
+   "value": 104420000,
+   "format": "m2",
+   "shown": "$104.42 million",
+   "source": "ai-safety-grants",
+   "rows": [
+    "grants-2002-0",
+    "grants-1226-0",
+    "grants-7039-0",
+    "grants-40083-0"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"recipient\": \"Center for Security and Emerging Technology\"}"
+  },
+  "bar3.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-safety-grants",
+   "rows": [
+    "grants-2002-0",
+    "grants-1226-0",
+    "grants-7039-0",
+    "grants-40083-0"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar3.first": {
+   "value": "2019-01-25",
+   "format": "date",
+   "shown": "Jan. 25, 2019",
+   "source": "ai-safety-grants",
+   "rows": [
+    "grants-2002-0",
+    "grants-1226-0",
+    "grants-7039-0",
+    "grants-40083-0"
+   ],
+   "arithmetic": "smallest award_date"
+  },
+  "bar3.last": {
+   "value": "2026-04-02",
+   "format": "date",
+   "shown": "April 2, 2026",
+   "source": "ai-safety-grants",
+   "rows": [
+    "grants-2002-0",
+    "grants-1226-0",
+    "grants-7039-0",
+    "grants-40083-0"
+   ],
+   "arithmetic": "largest award_date"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "policy-funding",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

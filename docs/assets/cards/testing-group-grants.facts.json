@@ -1,0 +1,422 @@
+{
+ "card": "testing-group-grants",
+ "files_read": {
+  "data/tables/ai-safety-grants.md": "a533f90317ffb9199f41165b23b4ddaa511e5dc673fc7b47a3c42a146519b0c6",
+  "data/safety.js": "88e29e363c6f36d4eb7bf3e9d82ca32cf101f922faa5a144a9105bbfa928e1b9",
+  "data/tables/testing-groups-paid.csv": "4aa8ce1bcf006978940ff86934695e63d6f004fdc388132847c355083530cb02"
+ },
+ "texts": [
+  "AI safety funding",
+  "Coefficient Giving has awarded $474.2 million to 16 groups that test AI models",
+  "$474.2 million",
+  "awarded to 16 groups, on any subject",
+  "$411.1 million",
+  "of it for work on advanced AI",
+  "For work on advanced AI",
+  "On other subjects",
+  "Redwood Research",
+  "$99.4 million",
+  "Epoch AI",
+  "$93.3 million",
+  "RAND Corporation",
+  "$87.0 million",
+  "FAR.AI",
+  "$59.3 million",
+  "GovAI",
+  "$46.7 million",
+  "SecureBio",
+  "$25.5 million",
+  "OpenMined",
+  "$17.0 million",
+  "Center for AI Safety",
+  "$12.5 million",
+  "The other eight groups",
+  "$33.5 million",
+  "Coefficient Giving’s own grant list, copied Dec. 17, 2026. Awards on any subject.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "funder": {
+   "value": "Coefficient Giving",
+   "format": "raw",
+   "shown": "Coefficient Giving",
+   "source": "data/tables/ai-safety-grants.md",
+   "rows": [],
+   "arithmetic": "the one match of /One row is: One grant on ([A-Z][A-Za-z ]+?)['’]s list/ in data/tables/ai-safety-grants.md"
+  },
+  "read": {
+   "value": "2026-12-17",
+   "format": "date",
+   "shown": "Dec. 17, 2026",
+   "source": "data/safety.js",
+   "rows": [],
+   "arithmetic": "top-level key read of window.LEDGER.safety in data/safety.js"
+  },
+  "n": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Redwood Research",
+    "Epoch AI",
+    "RAND Corporation",
+    "FAR.AI",
+    "GovAI",
+    "SecureBio",
+    "OpenMined",
+    "Center for AI Safety",
+    "Stanford NLP",
+    "Irregular",
+    "AVERI",
+    "Apollo Research",
+    "Palisade Research",
+    "Princeton Holistic Agent Leaderboard",
+    "ARC",
+    "Faculty"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 474184711,
+   "format": "m1",
+   "shown": "$474.2 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Redwood Research",
+    "Epoch AI",
+    "RAND Corporation",
+    "FAR.AI",
+    "GovAI",
+    "SecureBio",
+    "OpenMined",
+    "Center for AI Safety",
+    "Stanford NLP",
+    "Irregular",
+    "AVERI",
+    "Apollo Research",
+    "Palisade Research",
+    "Princeton Holistic Agent Leaderboard",
+    "ARC",
+    "Faculty"
+   ],
+   "arithmetic": "sum of amount_usd over all rows"
+  },
+  "part_total": {
+   "value": 411099871,
+   "format": "m1",
+   "shown": "$411.1 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Redwood Research",
+    "Epoch AI",
+    "RAND Corporation",
+    "FAR.AI",
+    "GovAI",
+    "SecureBio",
+    "OpenMined",
+    "Center for AI Safety",
+    "Stanford NLP",
+    "Irregular",
+    "AVERI",
+    "Apollo Research",
+    "Palisade Research",
+    "Princeton Holistic Agent Leaderboard",
+    "ARC",
+    "Faculty"
+   ],
+   "arithmetic": "sum of ai_amount_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "Redwood Research",
+   "format": "raw",
+   "shown": "Redwood Research",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Redwood Research"
+   ],
+   "arithmetic": "column group of rank 1 by amount_usd, descending"
+  },
+  "bar1.value": {
+   "value": 99414603,
+   "format": "m1",
+   "shown": "$99.4 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Redwood Research"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar1.part": {
+   "value": 99414603,
+   "format": "m1",
+   "shown": "$99.4 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Redwood Research"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar2.label": {
+   "value": "Epoch AI",
+   "format": "raw",
+   "shown": "Epoch AI",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Epoch AI"
+   ],
+   "arithmetic": "column group of rank 2 by amount_usd, descending"
+  },
+  "bar2.value": {
+   "value": 93309897,
+   "format": "m1",
+   "shown": "$93.3 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Epoch AI"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar2.part": {
+   "value": 93309897,
+   "format": "m1",
+   "shown": "$93.3 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Epoch AI"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar3.label": {
+   "value": "RAND Corporation",
+   "format": "raw",
+   "shown": "RAND Corporation",
+   "source": "testing-groups-paid",
+   "rows": [
+    "RAND Corporation"
+   ],
+   "arithmetic": "column group of rank 3 by amount_usd, descending"
+  },
+  "bar3.value": {
+   "value": 86955751,
+   "format": "m1",
+   "shown": "$87.0 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "RAND Corporation"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar3.part": {
+   "value": 56030751,
+   "format": "m1",
+   "shown": "$56.0 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "RAND Corporation"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar4.label": {
+   "value": "FAR.AI",
+   "format": "raw",
+   "shown": "FAR.AI",
+   "source": "testing-groups-paid",
+   "rows": [
+    "FAR.AI"
+   ],
+   "arithmetic": "column group of rank 4 by amount_usd, descending"
+  },
+  "bar4.value": {
+   "value": 59347676,
+   "format": "m1",
+   "shown": "$59.3 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "FAR.AI"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar4.part": {
+   "value": 59347676,
+   "format": "m1",
+   "shown": "$59.3 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "FAR.AI"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar5.label": {
+   "value": "GovAI",
+   "format": "raw",
+   "shown": "GovAI",
+   "source": "testing-groups-paid",
+   "rows": [
+    "GovAI"
+   ],
+   "arithmetic": "column group of rank 5 by amount_usd, descending"
+  },
+  "bar5.value": {
+   "value": 46705815,
+   "format": "m1",
+   "shown": "$46.7 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "GovAI"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar5.part": {
+   "value": 46705815,
+   "format": "m1",
+   "shown": "$46.7 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "GovAI"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar6.label": {
+   "value": "SecureBio",
+   "format": "raw",
+   "shown": "SecureBio",
+   "source": "testing-groups-paid",
+   "rows": [
+    "SecureBio"
+   ],
+   "arithmetic": "column group of rank 6 by amount_usd, descending"
+  },
+  "bar6.value": {
+   "value": 25455291,
+   "format": "m1",
+   "shown": "$25.5 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "SecureBio"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar6.part": {
+   "value": 95450,
+   "format": "m1",
+   "shown": "$0.1 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "SecureBio"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar7.label": {
+   "value": "OpenMined",
+   "format": "raw",
+   "shown": "OpenMined",
+   "source": "testing-groups-paid",
+   "rows": [
+    "OpenMined"
+   ],
+   "arithmetic": "column group of rank 7 by amount_usd, descending"
+  },
+  "bar7.value": {
+   "value": 16971720,
+   "format": "m1",
+   "shown": "$17.0 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "OpenMined"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar7.part": {
+   "value": 16971720,
+   "format": "m1",
+   "shown": "$17.0 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "OpenMined"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "bar8.label": {
+   "value": "Center for AI Safety",
+   "format": "raw",
+   "shown": "Center for AI Safety",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Center for AI Safety"
+   ],
+   "arithmetic": "column group of rank 8 by amount_usd, descending"
+  },
+  "bar8.value": {
+   "value": 12485288,
+   "format": "m1",
+   "shown": "$12.5 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Center for AI Safety"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar8.part": {
+   "value": 12485288,
+   "format": "m1",
+   "shown": "$12.5 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Center for AI Safety"
+   ],
+   "arithmetic": "column ai_amount_usd"
+  },
+  "others.n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Stanford NLP",
+    "Irregular",
+    "AVERI",
+    "Apollo Research",
+    "Palisade Research",
+    "Princeton Holistic Agent Leaderboard",
+    "ARC",
+    "Faculty"
+   ],
+   "arithmetic": "count of rows ranked below 8"
+  },
+  "others.value": {
+   "value": 33538670,
+   "format": "m1",
+   "shown": "$33.5 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Stanford NLP",
+    "Irregular",
+    "AVERI",
+    "Apollo Research",
+    "Palisade Research",
+    "Princeton Holistic Agent Leaderboard",
+    "ARC",
+    "Faculty"
+   ],
+   "arithmetic": "sum of amount_usd over rows ranked below 8"
+  },
+  "others.part": {
+   "value": 26738671,
+   "format": "m1",
+   "shown": "$26.7 million",
+   "source": "testing-groups-paid",
+   "rows": [
+    "Stanford NLP",
+    "Irregular",
+    "AVERI",
+    "Apollo Research",
+    "Palisade Research",
+    "Princeton Holistic Agent Leaderboard",
+    "ARC",
+    "Faculty"
+   ],
+   "arithmetic": "sum of ai_amount_usd over rows ranked below 8"
+  }
+ }
+}

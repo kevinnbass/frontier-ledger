@@ -1,0 +1,92 @@
+{
+ "card": "metr",
+ "files_read": {
+  "studies.js": "8daf882cb368eb7a9a7090f28d6c5637e4491727cfaaa75d290df541be64cdc1",
+  "data/tables/metr-commitments.csv": "61ec001464022f91f12509c3c64667498623d54cf227e2f652968436ca283aaf"
+ },
+ "texts": [
+  "Research funding",
+  "Of about $71 million METR announced, a records search found one possible match: $350,000",
+  "$71 million",
+  "New commitments, approximately, announced Aug. 14, 2026",
+  "$350,000",
+  "David and Lucile Packard Foundation",
+  "Possible match: a listing dated July 6, 2026, about 0.5% of the total",
+  "≈ $70.65 million",
+  "Not matched to any record in the search",
+  "METR’s announcement and the David and Lucile Packard Foundation’s grantee listing, as the site’s study reads them",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "payer": {
+   "value": "David and Lucile Packard Foundation",
+   "format": "raw",
+   "shown": "David and Lucile Packard Foundation",
+   "source": "studies.js",
+   "rows": [],
+   "arithmetic": "the one match of /The only compatible item in that reconstruction was a \\$[\\d,]+ grant from the ([A-Z][A-Za-z ]+?)\\. The listing/ in studies.js"
+  },
+  "whole.value": {
+   "value": 71000000.0,
+   "format": "m0",
+   "shown": "$71 million",
+   "source": "metr-commitments",
+   "rows": [
+    "METR estimate"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "whole.date": {
+   "value": "2026-08-14",
+   "format": "date",
+   "shown": "Aug. 14, 2026",
+   "source": "metr-commitments",
+   "rows": [
+    "METR estimate"
+   ],
+   "arithmetic": "column date"
+  },
+  "part.value": {
+   "value": 350000.0,
+   "format": "cash",
+   "shown": "$350,000",
+   "source": "metr-commitments",
+   "rows": [
+    "Packard Foundation"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "part.date": {
+   "value": "2026-07-06",
+   "format": "date",
+   "shown": "July 6, 2026",
+   "source": "metr-commitments",
+   "rows": [
+    "Packard Foundation"
+   ],
+   "arithmetic": "column date"
+  },
+  "rest.value": {
+   "value": 70650000.0,
+   "format": "m2",
+   "shown": "$70.65 million",
+   "source": "metr-commitments",
+   "rows": [
+    "METR estimate",
+    "Packard Foundation"
+   ],
+   "arithmetic": "whole.value minus part.value"
+  },
+  "share": {
+   "value": 0.004929577464788733,
+   "format": "pct1",
+   "shown": "0.5%",
+   "source": "metr-commitments",
+   "rows": [
+    "METR estimate",
+    "Packard Foundation"
+   ],
+   "arithmetic": "part.value / whole.value"
+  }
+ }
+}

@@ -1,0 +1,630 @@
+{
+ "card": "coefficient-awards-traced",
+ "files_read": {
+  "data/tables/ai-safety-grants.md": "a533f90317ffb9199f41165b23b4ddaa511e5dc673fc7b47a3c42a146519b0c6",
+  "data/tables/policy-funding.md": "ffe41ec53998020f5afed97c96728c213da6f0666a96c04ed5acf3eef0927758",
+  "data/tables/policy-funding.csv": "bd38d5973ef938e54ba876d19ee3e428460326c8ac064cfb07477731b80d55a7"
+ },
+ "texts": [
+  "AI safety funding",
+  "Coefficient Giving awarded $521.0 million to 17 organizations this site tracks",
+  "$521.0 million",
+  "awarded to 17 organizations, in 104 awards",
+  "CSET",
+  "5 awards, Jan. 25, 2019 to April 2, 2026",
+  "$107.8 million",
+  "Epoch AI",
+  "8 awards, June 15, 2022 to Aug. 20, 2026",
+  "$93.3 million",
+  "RAND Corporation",
+  "17 awards, Jan. 23, 2020 to Nov. 5, 2025",
+  "$87.0 million",
+  "80,000 Hours",
+  "14 awards, March 17, 2017 to Sept. 11, 2025",
+  "$47.1 million",
+  "GovAI",
+  "15 awards, May 29, 2020 to March 12, 2026",
+  "$46.7 million",
+  "Institute for AI Policy and Strategy (IAPS)",
+  "4 awards, Jan. 10, 2024 to May 27, 2026",
+  "$34.2 million",
+  "Tarbell Center for AI Journalism",
+  "4 awards, Nov. 17, 2024 to Feb. 11, 2026",
+  "$22.1 million",
+  "Institute for Progress",
+  "3 awards, Oct. 19, 2021 to July 13, 2026",
+  "$21.5 million",
+  "The other nine organizations",
+  "34 awards, March 1, 2015 to July 9, 2026",
+  "$61.4 million",
+  "Awards on the funder’s list, for all purposes.",
+  "Coefficient Giving’s grants list, in Frontier Ledger’s table of policy and reporting grants. Roster as of Nov. 26, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "funder": {
+   "value": "Coefficient Giving",
+   "format": "raw",
+   "shown": "Coefficient Giving",
+   "source": "data/tables/ai-safety-grants.md",
+   "rows": [],
+   "arithmetic": "the one match of /One row is: One grant on ([A-Z][A-Za-z ]+?)['’]s list/ in data/tables/ai-safety-grants.md"
+  },
+  "asof": {
+   "value": "2026-11-26",
+   "format": "date",
+   "shown": "Nov. 26, 2026",
+   "source": "data/tables/policy-funding.md",
+   "rows": [],
+   "arithmetic": "the one match of /Roster as of (\\d{4}-\\d{2}-\\d{2})\\./ in data/tables/policy-funding.md"
+  },
+  "n": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset",
+    "line.cg.epoch",
+    "line.cg.rand",
+    "line.cg.k80",
+    "line.cg.govai",
+    "line.cg.iaps",
+    "line.cg.tarbell",
+    "line.cg.ifp",
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 520969551.0,
+   "format": "m1",
+   "shown": "$521.0 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset",
+    "line.cg.epoch",
+    "line.cg.rand",
+    "line.cg.k80",
+    "line.cg.govai",
+    "line.cg.iaps",
+    "line.cg.tarbell",
+    "line.cg.ifp",
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "sum of amount_usd over all rows"
+  },
+  "entries": {
+   "value": 104,
+   "format": "int",
+   "shown": "104",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset",
+    "line.cg.epoch",
+    "line.cg.rand",
+    "line.cg.k80",
+    "line.cg.govai",
+    "line.cg.iaps",
+    "line.cg.tarbell",
+    "line.cg.ifp",
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "sum of entries over all rows"
+  },
+  "bar1.label": {
+   "value": "CSET",
+   "format": "raw",
+   "shown": "CSET",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "column organization of rank 1 by amount_usd, descending"
+  },
+  "bar1.value": {
+   "value": 107750000.0,
+   "format": "m1",
+   "shown": "$107.8 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar1.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar1.first": {
+   "value": "2019-01-25",
+   "format": "date",
+   "shown": "Jan. 25, 2019",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar1.last": {
+   "value": "2026-04-02",
+   "format": "date",
+   "shown": "April 2, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cset"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar2.label": {
+   "value": "Epoch AI",
+   "format": "raw",
+   "shown": "Epoch AI",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.epoch"
+   ],
+   "arithmetic": "column organization of rank 2 by amount_usd, descending"
+  },
+  "bar2.value": {
+   "value": 93309897.0,
+   "format": "m1",
+   "shown": "$93.3 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.epoch"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar2.count": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.epoch"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar2.first": {
+   "value": "2022-06-15",
+   "format": "date",
+   "shown": "June 15, 2022",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.epoch"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar2.last": {
+   "value": "2026-08-20",
+   "format": "date",
+   "shown": "Aug. 20, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.epoch"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar3.label": {
+   "value": "RAND Corporation",
+   "format": "raw",
+   "shown": "RAND Corporation",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.rand"
+   ],
+   "arithmetic": "column organization of rank 3 by amount_usd, descending"
+  },
+  "bar3.value": {
+   "value": 86955751.0,
+   "format": "m1",
+   "shown": "$87.0 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.rand"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar3.count": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.rand"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar3.first": {
+   "value": "2020-01-23",
+   "format": "date",
+   "shown": "Jan. 23, 2020",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.rand"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar3.last": {
+   "value": "2025-11-05",
+   "format": "date",
+   "shown": "Nov. 5, 2025",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.rand"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar4.label": {
+   "value": "80,000 Hours",
+   "format": "raw",
+   "shown": "80,000 Hours",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.k80"
+   ],
+   "arithmetic": "column organization of rank 4 by amount_usd, descending"
+  },
+  "bar4.value": {
+   "value": 47055325.0,
+   "format": "m1",
+   "shown": "$47.1 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.k80"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar4.count": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.k80"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar4.first": {
+   "value": "2017-03-17",
+   "format": "date",
+   "shown": "March 17, 2017",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.k80"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar4.last": {
+   "value": "2025-09-11",
+   "format": "date",
+   "shown": "Sept. 11, 2025",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.k80"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar5.label": {
+   "value": "GovAI",
+   "format": "raw",
+   "shown": "GovAI",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.govai"
+   ],
+   "arithmetic": "column organization of rank 5 by amount_usd, descending"
+  },
+  "bar5.value": {
+   "value": 46705815.0,
+   "format": "m1",
+   "shown": "$46.7 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.govai"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar5.count": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.govai"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar5.first": {
+   "value": "2020-05-29",
+   "format": "date",
+   "shown": "May 29, 2020",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.govai"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar5.last": {
+   "value": "2026-03-12",
+   "format": "date",
+   "shown": "March 12, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.govai"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar6.label": {
+   "value": "Institute for AI Policy and Strategy (IAPS)",
+   "format": "raw",
+   "shown": "Institute for AI Policy and Strategy (IAPS)",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.iaps"
+   ],
+   "arithmetic": "column organization of rank 6 by amount_usd, descending"
+  },
+  "bar6.value": {
+   "value": 34207471.0,
+   "format": "m1",
+   "shown": "$34.2 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.iaps"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar6.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.iaps"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar6.first": {
+   "value": "2024-01-10",
+   "format": "date",
+   "shown": "Jan. 10, 2024",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.iaps"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar6.last": {
+   "value": "2026-05-27",
+   "format": "date",
+   "shown": "May 27, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.iaps"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar7.label": {
+   "value": "Tarbell Center for AI Journalism",
+   "format": "raw",
+   "shown": "Tarbell Center for AI Journalism",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.tarbell"
+   ],
+   "arithmetic": "column organization of rank 7 by amount_usd, descending"
+  },
+  "bar7.value": {
+   "value": 22101930.0,
+   "format": "m1",
+   "shown": "$22.1 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.tarbell"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar7.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.tarbell"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar7.first": {
+   "value": "2024-11-17",
+   "format": "date",
+   "shown": "Nov. 17, 2024",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.tarbell"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar7.last": {
+   "value": "2026-02-11",
+   "format": "date",
+   "shown": "Feb. 11, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.tarbell"
+   ],
+   "arithmetic": "largest last"
+  },
+  "bar8.label": {
+   "value": "Institute for Progress",
+   "format": "raw",
+   "shown": "Institute for Progress",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ifp"
+   ],
+   "arithmetic": "column organization of rank 8 by amount_usd, descending"
+  },
+  "bar8.value": {
+   "value": 21456660.0,
+   "format": "m1",
+   "shown": "$21.5 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ifp"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar8.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ifp"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "bar8.first": {
+   "value": "2021-10-19",
+   "format": "date",
+   "shown": "Oct. 19, 2021",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ifp"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "bar8.last": {
+   "value": "2026-07-13",
+   "format": "date",
+   "shown": "July 13, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ifp"
+   ],
+   "arithmetic": "largest last"
+  },
+  "others.n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "count of rows ranked below 8"
+  },
+  "others.value": {
+   "value": 61426702.0,
+   "format": "m1",
+   "shown": "$61.4 million",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "sum of amount_usd over rows ranked below 8"
+  },
+  "others.count": {
+   "value": 34,
+   "format": "int",
+   "shown": "34",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "others.first": {
+   "value": "2015-03-01",
+   "format": "date",
+   "shown": "March 1, 2015",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "smallest first"
+  },
+  "others.last": {
+   "value": "2026-07-09",
+   "format": "date",
+   "shown": "July 9, 2026",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.cnas",
+    "line.cg.cais",
+    "line.cg.lawai",
+    "line.cg.carnegie",
+    "line.cg.fai",
+    "line.cg.ari",
+    "line.cg.ari_cri",
+    "line.cg.chinatalk",
+    "line.cg.cfr"
+   ],
+   "arithmetic": "largest last"
+  }
+ }
+}

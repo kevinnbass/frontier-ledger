@@ -87,7 +87,7 @@ capitol-ledger-signals-chain.csv  9 rows
 capitol-ledger-signals-races.csv  53 rows
 capitol-ledger-signals-committees.csv  7 rows
 capitol-ledger-signals-coverage.csv  8 rows
-capitol-ledger-records-in-full.csv  1,879 rows
+capitol-ledger-records-in-full.csv  1,888 rows
 capitol-ledger-former-officials.csv  58 rows
 capitol-ledger-advisory-council.csv  14 rows
 capitol-ledger-biden-ai-officials.csv  27 rows
@@ -127,6 +127,7 @@ capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows
 capitol-ledger-nonprofit.csv  25 rows
 capitol-ledger-expense.csv  7 rows
+capitol-ledger-inaugural-gifts.csv  12 rows
 capitol-ledger-employer-comparison.csv  533 rows
 capitol-ledger-posting-comparison.csv  9 rows
 capitol-ledger-network-index.csv  1,085 rows

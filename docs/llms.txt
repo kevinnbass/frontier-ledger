@@ -17,8 +17,8 @@ This file is for programs and AI agents that read the site without a browser. Ev
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16003072 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 100 tables.
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16035840 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 101 tables.
 - Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 20 tables).
 
 ## Start here
@@ -75,9 +75,13 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [lobbyists-by-company](data/tables/lobbyists-by-company.md): One of six companies, with counts of the people named on its lobbying reports and the past posts they list. ([CSV](data/tables/lobbyists-by-company.csv), 6 rows)
 - [government-timeline](data/tables/government-timeline.md): One dated event between Anthropic and the government, July 2025 through December 2026. ([CSV](data/tables/government-timeline.csv), 47 rows)
 
+### industry (`#/industry`)
+
+- [inaugural-gifts](data/tables/inaugural-gifts.md): One donation or refund line of a company this site follows, as the Trump Vance Inaugural Committee, Inc. reported it to the FEC on Form 13: the company's own money. ([CSV](data/tables/inaugural-gifts.csv), 12 rows)
+
 ### kinds (`#/kinds`)
 
-- [records-in-full](data/tables/records-in-full.md): One member and one kind of record, in one of the two views of the chamber of dots. ([CSV](data/tables/records-in-full.csv), 1879 rows)
+- [records-in-full](data/tables/records-in-full.md): One member and one kind of record, in one of the two views of the chamber of dots. ([CSV](data/tables/records-in-full.csv), 1888 rows)
 
 ### ledger (`#/ledger`)
 
@@ -205,3 +209,13 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [search-results](data/tables/search-results.md): One organization, company and category of tie, with the search result. ([CSV](data/tables/search-results.csv), 860 rows)
 - [anthropic-routes](data/tables/anthropic-routes.md): One organization with the four broader routes of links to Anthropic marked. ([CSV](data/tables/anthropic-routes.csv), 43 rows)
 - [evaluation-records](data/tables/evaluation-records.md): One map entry of the evaluation study: a funding, lab work or government tie from one organization to another, with its source document. ([CSV](data/tables/evaluation-records.csv), 413 rows)
+
+## Short analyses
+
+Each is one point from one table, with the table, its limits, its sources and how each figure was computed. [All of them](https://kevinnbass.github.io/frontier-ledger/analysis/index.html); the interactive address #/analysis/{slug} has its plain version at https://kevinnbass.github.io/frontier-ledger/analysis/{slug}.html. Every figure with its computation is also in [data/briefs.js](data/briefs.js).
+
+- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](https://kevinnbass.github.io/frontier-ledger/analysis/testing-group-grants.html): AI safety funding. From the table [testing-groups-paid](data/tables/testing-groups-paid.md).
+- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](https://kevinnbass.github.io/frontier-ledger/analysis/coefficient-awards-traced.html): AI safety funding. From the table [policy-funding](data/tables/policy-funding.md).
+- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html): AI safety funding. From the table [ai-safety-grants](data/tables/ai-safety-grants.md).
+- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](https://kevinnbass.github.io/frontier-ledger/analysis/cset-three-records.html): AI safety funding. From the table [policy-funding](data/tables/policy-funding.md).
+- [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](https://kevinnbass.github.io/frontier-ledger/analysis/tim-scott-victory-fund.html): Campaign money. From the table [contributions](data/tables/contributions.md).

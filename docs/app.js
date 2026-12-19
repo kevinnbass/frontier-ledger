@@ -224,7 +224,8 @@ function dataPage(){
     postedSheets(sheet)+
     band('Other records')+
     sheet('Outside committees','Super PAC receipts and transfers from Public First Action, tracked separately.','outside-committees',funds,fundCsv)+
-    Object.entries(otherTypes).map(([key,title])=>sheet(title,outsideNotes[key],key,outsideRows(key),otherCsv)).join('')+
+    Object.entries(otherTypes).filter(([key])=>key!=='inaugural').map(([key,title])=>sheet(title,outsideNotes[key],key,outsideRows(key),otherCsv)).join('')+
+    sheet('Company gifts to the 2025 inaugural committee','Each company’s own gift as the committee filed it, one row per line, for the companies this site follows.','inaugural-gifts',inaugural.rows,inaugCsv)+
     band('Separate comparisons')+
     sheet('Five employers by member','Second employee count and associated PACs from January 2025. Definitions differ from the main ledger.','employer-comparison',people,employerCsv)+
     sheet('Posting outcomes','Draft study counts and published confidence intervals for each window.','posting-comparison',postExport())+
@@ -340,7 +341,7 @@ const routes={
   committees:committeesPage,committee:()=>panelPage(committees.get(param)),recipients:recipientsPage,
   recipient:()=>recipientPage(recipientMap.get(param)),donors:donorsPage,donor:()=>donorPage(donorMap.get(keptDonor('donor',param)||param)),
   bills:billsPage,kinds:tiesPage,industry:industryPage,bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
-  data:dataPage,analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
+  data:dataPage,analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):briefIs(param)?briefPage(briefOf(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
 };
 const main=$('#main'),drawer=$('#drawer'),searchBox=$('#searchbox');
 let toastTimer,navToken=0,hideMenu=false,returnTo=null;
@@ -510,7 +511,7 @@ function searchResults(input){
   const grantsFound=descending(safe.grants.filter(r=>matches(r.search,q)),r=>r.usd);
   const said=statements.filter(s=>matches(s.search,q));
   const orgResults=searchRank(orgRows,q,orgName);
-  const articles=searchRank(stories,q,r=>r.title);
+  const articles=[...searchRank(stories,q,r=>r.title),...searchRank(briefList().map(b=>({id:b.slug,title:b.headline,topic:b.kicker,search:norm([b.slug,b.kicker,b.headline,b.dek].join(' '))})),q,r=>r.title)];
   const stateResults=searchRank(stateNamesFiled,q,r=>r.name);
   const orgHeading=searchSection('Organizations',orgResults,o=>found(href('organization/'+o.id),orgName(o),o.area,'building'),'organizations',q,4);
   const namedOrg=orgResults.length&&norm(orgResults[0].name)===norm(q)&&

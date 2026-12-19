@@ -1597,3 +1597,33 @@ html{scroll-padding-top:110px}
   .giving-grid td[data-label]:before{content:attr(data-label);display:block;color:var(--muted);font-size:13px;font-weight:460;margin-bottom:5px}
 }
 @media(max-width:1000px){.giving-grid .giving-total th,.giving-grid .giving-total td{border-top:0}.giving-grid tr.giving-total{border-top:1px solid var(--ink)}}
+/* short analyses (briefs.js): the card at most 600 px wide, full width on a phone; an entry without a card uses the whole row */
+.brief-card{margin:0 0 28px;max-width:600px}.brief-card img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.feature.brief-plain{grid-template-columns:1fr}
+/* the patterns page's wide tables fit their frames on a desktop (round 22; found by tables_whole) */
+.sig-committees thead th{white-space:normal;vertical-align:bottom;line-height:1.25;overflow-wrap:normal;word-break:normal}
+.sig-committees th,.sig-committees td{padding-inline:8px}
+.sig-committees td[data-label="First gift"]{white-space:nowrap}
+@media(min-width:1001px) and (max-width:1179px){
+  .patterns-grid .namecol{min-width:148px}
+  .patterns-grid th,.patterns-grid td{padding-inline:4px}
+  .patterns-grid td[data-label^=Largest]{min-width:90px}
+  .patterns-grid thead th a{font-size:12.5px}
+  .patterns-grid .adscol{min-width:150px}
+  .sig-committees th,.sig-committees td{padding-inline:6px}
+  .sig-committees th[scope=row]{min-width:124px}
+  .sig-committees td small{white-space:normal}
+  .sig-committees td[data-label="First gift"]{white-space:normal;min-width:68px}
+}
+.brief-table th small,.brief-table td small{display:block;color:var(--muted);font-weight:400}
+@media(max-width:1000px){.brief-table .giving-total th,.brief-table .giving-total td{border-top:0}.brief-table tr.giving-total{border-top:1px solid var(--ink)}}
+/* the tables of the short analyses (briefs.js): columns by their content, no break inside a word, an amount or a date; room above each table */
+.brief .article-body>.staff-group{margin-top:38px}
+@media(min-width:731px){
+  .brief-table table{table-layout:auto}
+  .brief-table th,.brief-table td{overflow-wrap:normal;word-break:normal}
+  .brief-table :is(th,td).amount{display:table-cell;text-align:right;white-space:nowrap;line-height:inherit}
+  .brief-table :is(.brief-date,.brief-short){white-space:nowrap}
+}
+@media(min-width:731px) and (max-width:1000px){.brief-table :is(th,td){padding-left:7px;padding-right:7px;font-size:.8rem}}
+@media(max-width:730px){.brief-table td.amount{display:block;line-height:inherit}}

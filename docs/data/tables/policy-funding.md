@@ -32,8 +32,8 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | type | string | The verb the source record uses for the amount: awarded, paid, disbursed or recommended; a recommended amount is not a payment. |
 | amount_usd | usd | The amount the source record gives from this funder for this organization under the verb in type (awarded, paid, disbursed or recommended); a recommendation is not a payment, and records overlap across sources, so do not add rows. |
 | entries | integer | Number of entries summed. |
-| first | string | Date of the first entry: a full date, or a year where the source gives only the year. |
-| last | string | Date of the last entry: a full date, or a year where the source gives only the year. |
+| first | string | Date of the first entry: a full date, or a year where the source gives only the year. For payments reported on a tax return, the first day of the first tax year with an entry. |
+| last | string | Date of the last entry: a full date, or a year where the source gives only the year. For payments reported on a tax return, the last day of the last tax year with an entry. |
 | via | list | Intermediaries the money passed through, separated by a vertical bar. |
 | payees | list | Payees as written, separated by a vertical bar. |
 | purposes | list | Purposes as written, separated by a vertical bar. |

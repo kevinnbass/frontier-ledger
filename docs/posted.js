@@ -245,7 +245,7 @@ function postedPage(s){
   return container(bread([['analysis','Analysis'],['analysis/cards','Stories told in cards'],[null,s.name]])+
     `<article class="story posted-page"><header><div>${stamp('Stories told in cards')}<h1>${esc(title)}</h1><p class="lead">${esc(`${s.lead}${result?' '+result:''} This page shows the ${numberWord(s.cards.length)} cards posted on X about ${s.short}, then each card’s figures as the record gives them today, then the gifts and the acts by date.`)}</p>
     <div class="article-meta"><span>${esc(s.office)}</span>${shared('Copy story link')}</div></div></header>
-    <div class="article-body">`+
+    <div class="article-body">${typeof pageCard==='function'?pageCard('analysis/'+s.route):''}`+
     prose(esc(s.postedNote)+(s.postedUrl?' '+external(s.postedUrl,'Open the post'):'')+(printed>s.cards.length?` The cards number themselves 1 to ${printed}; cards 1 to ${s.cards.length} were posted and are shown here.`:'')+' The cards are shown as posted.'+(s.noResult?' '+esc(s.noResult):''),
       `Under each card, its figures are counted again from the filings on file today. ${diff.length?`${capital(wordCount(rows.length,'figure'))} are compared and ${count(diff.length)} differ. The note beside each difference gives the reason${none.length?`; for ${numberWord(none.length)} of them the record does not show why, or not in full`:''}.`:`${capital(wordCount(rows.length,'figure'))} are compared and all are the same.`} Card text is quoted as posted.`)+
     `<section class="staff-group posted-cards">${band('The cards as posted',postedExport(s,'compare','Download the comparison'))}${s.cards.map(card=>postedCardBlock(s,card,rows)).join('')}</section>`+

@@ -17,11 +17,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "ed33a76f1c8507e9f950bbfb76eff47e364dfacea85734808bc2a9d6808ef16e",
+  "data_sha256": "7ad78f545aa5082180d781d0053a63c6d6453e3076b5550e2271bce287ae8dca",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1372797,
-    "sha256": "def1c5ae32317cb2511b609859eb2a57c447a4848cc24cfd8c982c0ea230b6ae"
+    "bytes": 1375641,
+    "sha256": "6258a6db509c12d110dc9bc80e29b934f991b2e71c7415f1c0adc1942fcebbad"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -50,10 +50,41 @@
     ],
     "note": "Blank cells are left out of the member files: a column missing from a row object is blank in the CSV."
   },
+  "briefs": {
+    "data": "data/briefs.js",
+    "index": "analysis/index.html",
+    "pattern": "analysis/{slug}.html",
+    "pages": [
+      "analysis/testing-group-grants.html",
+      "analysis/coefficient-awards-traced.html",
+      "analysis/ai-grants-by-year.html",
+      "analysis/cset-three-records.html",
+      "analysis/tim-scott-victory-fund.html"
+    ],
+    "cards": [
+      "assets/cards/testing-group-grants.png",
+      "assets/cards/testing-group-grants.facts.json",
+      "assets/cards/coefficient-awards-traced.png",
+      "assets/cards/coefficient-awards-traced.facts.json",
+      "assets/cards/ai-grants-by-year.png",
+      "assets/cards/ai-grants-by-year.facts.json",
+      "assets/cards/cset-three-records.png",
+      "assets/cards/cset-three-records.facts.json",
+      "assets/cards/tim-scott-victory-fund.png",
+      "assets/cards/tim-scott-victory-fund.facts.json",
+      "assets/cards/hearing.png",
+      "assets/cards/hearing.facts.json",
+      "assets/cards/metr.png",
+      "assets/cards/metr.facts.json",
+      "assets/cards/wiener.png",
+      "assets/cards/wiener.facts.json"
+    ],
+    "note": "Short analysis pages, one point each from the site's tables. data/briefs.js holds each page's filled text, every figure with how it was computed, and the table rows as shown."
+  },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 16003072,
-    "sha256": "b5d4560d0ceb48c6bf1eb673ab560d1a781a3f423039a44314d32e0a55739fce",
+    "bytes": 16035840,
+    "sha256": "c419fa5a69daf324d89007b1f7e354b06c88a9d092131cd4ed62e59c804ec3d3",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -65,7 +96,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 536
+    "urls": 542
   },
   "types": {
     "string": "Any text.",
@@ -2614,9 +2645,9 @@
       "page": "kinds",
       "path": "data/tables/records-in-full.csv",
       "about": "data/tables/records-in-full.md",
-      "rows": 1879,
-      "bytes": 434708,
-      "sha256": "ba24ce443fa8c8b55ab783e7434e5db089b21b6dcefe1fc7a4b429e46452209f",
+      "rows": 1888,
+      "bytes": 453469,
+      "sha256": "9fe71d22fbda93734856e1547e11bbd3e2429db49ea15bde93ef599f20e05f1e",
       "key": [
         "view",
         "bioguide",
@@ -2632,7 +2663,7 @@
           "to": [
             "bioguide"
           ],
-          "matched": 1879,
+          "matched": 1888,
           "unmatched": 0
         }
       ],
@@ -2701,9 +2732,14 @@
           "name": "note",
           "type": "string",
           "meaning": "What is shown, or why the site does not hold the rows."
+        },
+        {
+          "name": "joined",
+          "type": "string",
+          "meaning": "Blank where the row is the story series' own. Otherwise what this site's own gift records add to the story's table for the member, by money channel (employee, pac, lobbyist): 'added: ...' where the member's campaign-gifts row comes from those records alone; 'filled: ...' where they give the member a gift of the network's own people or groups that the story's table lacks. Rows of the view Anthropic alone are always blank."
         }
       ],
-      "note": "Read the view column first. Rows of the view Anthropic and its network count the wider network study's records (people, PACs and lobbyists of the wider network, and committees they fund), over that study's own period; they are not the member's amounts in the contribution ledger and must not be added to them or to the rows of the other view."
+      "note": "Read the view column first. Rows of the view Anthropic and its network count the wider network study's records (people, PACs and lobbyists of the wider network, and committees they fund), over that study's own period; they are not the member's amounts in the contribution ledger and must not be added to them or to the rows of the other view. Exception: a row whose joined column begins 'added' counts the member's own contribution ledger rows of the channels it names, which the site joins to the story's table."
     },
     {
       "name": "former-officials",
@@ -5384,6 +5420,100 @@
       "note": "Lobbying expenses are separate from political contributions."
     },
     {
+      "name": "inaugural-gifts",
+      "title": "Company gifts to the 2025 inaugural committee",
+      "one_row_is": "One donation or refund line of a company this site follows, as the Trump Vance Inaugural Committee, Inc. reported it to the FEC on Form 13: the company's own money.",
+      "page": "industry",
+      "path": "data/tables/inaugural-gifts.csv",
+      "about": "data/tables/inaugural-gifts.md",
+      "rows": 12,
+      "bytes": 3062,
+      "sha256": "7687c053ff2e790e61f2ce4395bd5f26e99f813956393b7d18910f99feff2d4c",
+      "key": [
+        "file",
+        "transaction"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "The company as this site names it."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The company's key in the organizations table; blank for a company listed only in the frontier-companies table."
+        },
+        {
+          "name": "name_as_filed",
+          "type": "string",
+          "meaning": "The donor's name as the committee filed it."
+        },
+        {
+          "name": "entry",
+          "type": "string",
+          "meaning": "donation (a Form 13 line F132) or refund (a line F133), as filed."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date of the donation or refund as filed."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount of the line as filed; a refund would be negative. The company's own money, not its employees' or its PAC's."
+        },
+        {
+          "name": "in_kind",
+          "type": "boolean",
+          "meaning": "true when the filed description starts IN-KIND: goods or services, not cash."
+        },
+        {
+          "name": "description_as_filed",
+          "type": "string",
+          "meaning": "The line's description as filed; blank for most cash gifts."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "The committee that reported the line, as filed."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC ID of the inaugural committee."
+        },
+        {
+          "name": "file",
+          "type": "id",
+          "meaning": "FEC file number of the report the line was read from, the newest amendment on file."
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "meaning": "Line number of the entry in the report's .fec file, counted from 1."
+        },
+        {
+          "name": "transaction",
+          "type": "id",
+          "meaning": "Transaction ID of the line on the report."
+        },
+        {
+          "name": "in_original_report_1889684",
+          "type": "boolean",
+          "meaning": "true when the same transaction ID is in the original version of the report (FEC file 1889684)."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Address of the report on the FEC site."
+        }
+      ],
+      "note": "Not a gift by the company's employees or its PAC. In-kind lines are goods or services, not cash. AI and chip companies the site does not follow are not in the table."
+    },
+    {
       "name": "employer-comparison",
       "title": "Five employers by member",
       "one_row_is": "One member of the November roster, with the positive balance (or zero) of gifts by employees and by associated PACs of five employers from January 2025, under the comparison's own rules.",
@@ -7325,12 +7455,12 @@
         {
           "name": "first",
           "type": "string",
-          "meaning": "Date of the first entry: a full date, or a year where the source gives only the year."
+          "meaning": "Date of the first entry: a full date, or a year where the source gives only the year. For payments reported on a tax return, the first day of the first tax year with an entry."
         },
         {
           "name": "last",
           "type": "string",
-          "meaning": "Date of the last entry: a full date, or a year where the source gives only the year."
+          "meaning": "Date of the last entry: a full date, or a year where the source gives only the year. For payments reported on a tax return, the last day of the last tax year with an entry."
         },
         {
           "name": "via",

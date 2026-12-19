@@ -109,7 +109,7 @@ function featureLink(story,full=false){
 function analysisPage(){
   setTitle('Analysis');
   return container(headline('Stories from the filings','Analysis','Explore the patterns behind the totals. Each story links to the members, records and methods used in the comparison.',inIndustry()?'':[link('ledger','Explore the filings','btn primary')])+
-    releaseLine()+gallery()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
+    releaseLine()+gallery()+briefsGroup()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
 }
 const prose=(...para)=>`<div class="prose">${para.map(t=>`<p>${t}</p>`).join('')}</div>`;
 const subhead=title=>`<h2 class="story-heading">${esc(title)}</h2>`;
@@ -345,7 +345,7 @@ function storyPage(s){
   return container(bread([['analysis','Analysis'],[null,s.topic]])+
     `<article class="story"><header><div>${stamp(s.topic)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.description)}</p>
     <div class="article-meta"><span>${esc(s.period)}</span>${shared('Copy story link')}</div></div>${artSvg(s.id)}</header>
-    <div class="article-body">${views[s.id]()}${note('The records describe documented activity and connections. They do not establish a motive or an effect on a decision. '+link('methodology','Read the methodology','textlink')+'.')}</div>
+    <div class="article-body">${typeof pageCard==='function'?pageCard('analysis/'+s.id):''}${views[s.id]()}${note('The records describe documented activity and connections. They do not establish a motive or an effect on a decision. '+link('methodology','Read the methodology','textlink')+'.')}</div>
     </article><section>${band('More analysis',link('analysis','All stories','textlink'))}<div class="more-stories">${more.map(s=>featureLink(s)).join('')}</div></section>`);
 }
 

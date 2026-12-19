@@ -53,7 +53,7 @@ const channelNotes={
 };
 const channelOrder=Object.keys(chan);
 const networkTypes={t1:'Individuals',t2:'PACs',t4b:'Lobbyists',t3b:'Outside spending'};
-const otherTypes={super:'Super PAC receipts',pledge:'Company announcements',nonprofit:'Receipts from Public First Action',expense:'Lobbying expenses'};
+const otherTypes={super:'Super PAC receipts',pledge:'Company announcements',nonprofit:'Receipts from Public First Action',expense:'Lobbying expenses',inaugural:'Gift to the inaugural committee'};
 const purposeNames={
   'campaign committee':'Campaign', 'joint fundraising committee':'Joint fundraising', 'leadership PAC':'Leadership PAC'
 };
@@ -291,6 +291,8 @@ function pageScope(p=page,was=siteScope){
   if(p==='')return 'network';
   if(p==='industry')return 'industry';
   // a story about one company and every card-set page are in the network scope
+  // a short analysis (briefs.js) of one set selects that scope; one of both sets keeps the scope
+  if(p==='analysis'&&p===page&&param&&typeof briefScope==='function'&&briefScope(param))return briefScope(param)==='both'?was:briefScope(param);
   if(p==='analysis'&&p===page&&param&&!industryStories.includes(param))return 'network';
   const owners=sections.filter(s=>s.owns.split(' ').includes(p));
   if(!owners.length)return was;

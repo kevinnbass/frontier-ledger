@@ -1,7 +1,8 @@
 'use strict';
 // The chamber of dots, the ties in full and the industry front page. One dot a seat, divided by the kinds of record the member has.
 // Two views: "Anthropic and its network" (the story series' current cover, read from data/story.js, which tools/network454.py builds from a
-// pinned table and stops unless the counts the current story build prints hold) and "Anthropic alone" (four families computed from data/signals.js and the site's own data).
+// pinned table and stops unless the counts the current story build prints hold, then joins the site's own gift records of the three money channels:
+// employees, AnthroPAC, lobbyists; a member the join changes keeps the story's own groups in `story` and its channels in `joined`) and "Anthropic alone" (four families computed from data/signals.js and the site's own data).
 // No number is typed here.
 const SWEEP_LAYOUT='split'; // 'split': the dot is divided evenly among the kinds present; 'quarters': each kind owns a fixed quarter
 // The colours of employees, AnthroPAC and lobbyists (style.css), and one new muted tone (--olive).
@@ -86,6 +87,8 @@ function sweepKey(view,layout=SWEEP_LAYOUT){
 }
 // The block on the front page: the switch, the number, the sentence, the chips, the figure, the key and the links.
 // The figure of the earlier published build, beside the current one: both read from data/story.js.
+// What the join adds to the story's table, beside the big number: both counts and the hollow seats it fills, read from data/story.js.
+const sweepJoined=()=>storyData&&storyData.printed?`<p class="sweep-posted sweep-joined" data-story="${storyData.printed.any}" data-added="${storyData.added}" data-from-hollow="${storyData.fromHollow}">The story series counts ${count(storyData.printed.any)}; ${count(storyData.added)} more ${storyData.added===1?'member has':'members have'} a gift in this site’s own records that its table does not count.${storyData.fromHollow?` The same records hold a gift of the network’s own people or groups for ${wordCount(storyData.fromHollow,'member')} whose records in the story are outside spending or lobbyists’ own gifts and nothing else.`:''}</p>`:'';
 const sweepPosted=()=>storyData&&storyData.posted?`<p class="sweep-posted" data-posted="${storyData.posted.any}">An earlier build of this figure, published in ${longDate(storyData.posted.when)}, gave ${count(storyData.posted.any)}. The record has changed since then, and ${count(sweepCounts('network').any)} is the current number.</p>`:'';
 function sweepBlock(view=sweepDefault(),layout=SWEEP_LAYOUT){
   const v=sweepViews[view],c=sweepCounts(view),views=sweepViewList();
@@ -93,7 +96,7 @@ function sweepBlock(view=sweepDefault(),layout=SWEEP_LAYOUT){
   const chips=`<div class="sweep-chips" role="group" aria-label="Show one kind">${[['','All kinds'],...v.kinds].map(([k,name],i)=>`<button type="button" data-sweep-only="${i?'k'+(i-1):''}" aria-pressed="${!k}">${esc(name)}</button>`).join('')}</div>`;
   const filled=c.filled==null?'':`<p class="sweep-fill" data-filled="${c.filled}">${count(c.filled)} of them have a record of the network’s own people or groups; for the other ${count(c.any-c.filled)}, the records are outside spending or lobbyists’ own gifts and nothing else.</p>`;
   return `<div class="sweep-block" data-view="${view}" data-layout="${layout}">${sw}
-    <div class="front-numbers"><div><strong data-figure="sweep-${view}">${count(c.any)}<span> of ${count(c.all)}</span></strong><p>members of Congress with a record of at least one of these kinds</p></div></div>
+    <div class="front-numbers"><div><strong data-figure="sweep-${view}">${count(c.any)}<span> of ${count(c.all)}</span></strong><p>members of Congress with a record of at least one of these kinds</p></div></div>${view==='network'?sweepJoined():''}
     <p class="sweep-say">${esc(v.say())}</p>${filled}${view==='network'?sweepPosted():''}${chips}
     <div class="sweep-fig" data-only="" role="listbox" tabindex="0" aria-label="${esc(v.label)}: ${count(c.all)} seats. Use the arrow keys to move between seats and Enter to open a member." aria-activedescendant="">${sweepSvg(view,layout)}</div>
     <p class="sweep-read" aria-live="polite">Point at, tap or move to a seat for the name, state and kinds of record.</p>
@@ -137,7 +140,11 @@ const tieWhat={employee:'Employees’ gifts',pac:'AnthroPAC gifts',lobbyist:'Lob
   staff:'Former staff who lobby for Anthropic',statements:'Statements naming Anthropic',letters:'Joint letters'};
 const tieOpen={employee:m=>mlink(m,{view:'records',by:'employee'}),pac:m=>mlink(m,{view:'records',by:'pac'}),lobbyist:m=>mlink(m,{view:'records',by:'lobbyist'}),
   ads:m=>mlink(m),bills:m=>mlink(m,{view:'bills'}),staff:m=>mlink(m,{view:'public'}),statements:m=>mlink(m,{view:'public'}),letters:m=>mlink(m,{view:'public'})};
-const storySource='the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218)';
+const storySource='the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)';
+// A gift of the member's in the site's own records that the story's table does not count (data/story.js `joined`): the row says so.
+const joinedChannels={employee:'employees’ gifts',pac:'AnthroPAC gifts',lobbyist:'lobbyists’ own gifts'};
+const joinedWords=chs=>chs.map(c=>joinedChannels[c]).join(', ');
+const joinedMark=s=>!s.joined?'':[s.joined.campaign?'added: '+s.joined.campaign.join(' '):'',s.joined.filled?'filled: '+s.joined.filled.join(' '):''].filter(Boolean).join('; ');
 function networkTies(m){
   const s=storyById.get(m.id);if(!s)return [];
   const w=wide?.people.get(m.id),items=w?.items||[];
@@ -145,9 +152,15 @@ function networkTies(m){
   const what=['Gifts from network people, PACs or lobbyists to the member’s committees','Outside spending for the member by committees that took network money, from all their donors','Outside spending against the member by the same committees, from all their donors',''];
   return sweepViews.network.kinds.map(([kind,label],i)=>{
     if(!s.g[i])return null;
+    if(i===0&&s.joined?.campaign){
+      const chs=s.joined.campaign,gs=m.items.filter(r=>chs.includes(r.channel));
+      return {view:'network',kind,kindLabel:label,m,what:'Gifts in this site’s own records that the story’s table does not count: '+joinedWords(chs),n:gs.length,usd:sum(chs,c=>m.totals[c]),
+        url:chs.length===1?tieOpen[chs[0]](m):mlink(m,{view:'records'}),held:true,shown:0,whatShown:'',joined:joinedMark(s)};
+    }
     const rows=held[i];
     const story=s.kinds.filter(k=>i===3?!['gifts from network people','gifts from network PACs','lobbyists’ own gifts','state-level gifts','outside spending'].includes(k):i===0?['gifts from network people','gifts from network PACs','lobbyists’ own gifts','state-level gifts'].includes(k):k==='outside spending');
-    const base={view:'network',kind,kindLabel:label,m,what:i===3?'In the story: '+story.join('; '):what[i]};
+    const base={view:'network',kind,kindLabel:label,m,what:(i===3?'In the story: '+story.join('; '):what[i])+(i===0&&s.joined?.filled?'. This site’s own records also hold '+joinedWords(s.joined.filled)+' to the member, which the story’s table does not count; they make the seat one with a record of the network’s own people':''),
+      joined:i===0?joinedMark(s):''};
     if(rows&&rows.length){
       const ch=unique(rows.map(r=>r.channel)),q=i===0?(ch.length===1?{by:ch[0]}:{}):{by:'t3b',side:i===1?'support':'oppose'};
       // the Wider network page filters by one channel and one side; a group of several channels opens them all and says how many are its own
@@ -182,7 +195,7 @@ function tieSort(rows,k){
   return rows.slice().sort((a,b)=>(b[k]??-1)-(a[k]??-1)||byName(a,b));
 }
 const tieCsv=r=>({view:sweepViews[r.view].label,member:r.m.name,bioguide:r.m.id,member_key:r.m.key,chamber:r.m.chamber,state:r.m.state,party:r.m.party,kind:r.kindLabel,records:r.what,
-  count:r.n??'',usd:r.usd==null?'':(r.usd/100).toFixed(2),open:r.held?r.url:'',note:r.held?(r.whatShown||''):r.why});
+  count:r.n??'',usd:r.usd==null?'':(r.usd/100).toFixed(2),open:r.held?r.url:'',note:r.held?(r.whatShown||''):r.why,joined:r.joined||''});
 function tiesPage(){
   setTitle('Records in full');
   const views=sweepViewList(),view=views.includes(query.view)?query.view:views[0],v=sweepViews[view];
@@ -211,14 +224,30 @@ function industryPage(){
   const story=id=>storyMap.get(id)?anchor(href('analysis/'+id),`<strong>${esc(storyMap.get(id).title)}</strong><small>${esc(storyMap.get(id).topic)}</small>`):'';
   return container(headline('AI industry','The rules and the field','The pages here are about the industry as a whole, not one company.')+
     prose('Today this scope holds the rules a first AI release would meet, the timeline of chip exports to China, the AI bills in Congress, and the stories that are not about one company.',
-      'It holds no company-by-company money records. The money records on this site are about Anthropic and its network.')+
+      'Its only company-by-company money records are the companies’ own gifts to the 2025 inaugural committee, below. The other money records on this site are about Anthropic and its network.')+
     `<nav class="deep-links front-sections" aria-label="AI industry pages">${[anchor(href('release'),'<strong>Rules</strong><small>Could a first release be stopped?</small>'),anchor(href('chips'),'<strong>Chips</strong><small>Exports to China</small>'),
       anchor(href('bills'),'<strong>Bills in Congress</strong><small>'+esc(wordCount(laws.length,'bill'))+'</small>'),story('frontier'),story('evaluators'),anchor(href('methodology'),'<strong>Methodology</strong><small>How it is counted</small>')].join('')}</nav>`+
-    note('The scope switch at the top left returns to Anthropic and its network.'));
+    inaugSection()+note('The scope switch at the top left returns to Anthropic and its network.'));
+}
+// Company gifts to the 2025 inaugural committee: every line of the table, A to Z by company as tools/inaugural.py orders them; no total, ranking or bar.
+function inaugSection(){
+  const rows=inaugural.rows,kind=rows.filter(r=>r.inKind).length,back=rows.filter(r=>r.entry==='refund').length,firms=new Set(rows.map(r=>r.company)).size;
+  const short=s=>inaugFiled(s).replace(/,?\s+(Inc\.?|Incorporated|Corporation|Corp\.?|LLC|LLP)$/i,'');
+  const list=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+  const gap=inaugural.gap.map(short);
+  const head=th('Company','namecol')+th('Name as filed')+th('Date')+th('Gift')+th('Amount','moneycol')+th('Filing');
+  const body=rows.map(r=>`<tr data-inaugural="${esc(r.tran)}"><th scope="row" class="namecol">${esc(r.company)}</th><td data-label="Name as filed" class="reported">${esc(inaugFiled(r.name))}</td>
+    <td data-label="Date" class="datecol">${date(r.date)}</td><td data-label="Gift">${r.entry==='refund'?'Refund':r.inKind?esc('In kind: '+r.desc.replace(/^IN-KIND:\s*/,'').toLowerCase()):'Cash'}</td>
+    <td data-label="Amount" class="moneycol"><span data-usd="${r.amount}">${esc(inaugCash(r))}</span></td><td data-label="Filing">${external(r.url,'Line '+r.line)}</td></tr>`).join('');
+  return `<section class="inaugural-gifts" id="inaugural-gifts">${band('Company gifts to the 2025 inaugural committee',caption(esc(wordCount(rows.length,'line')+' of '+wordCount(firms,'company','companies'))))}`+
+    prose(`Each line is the company’s own money, as the ${esc(inaugCommittee.replace(/,\s*Inc\.$/,''))} reported it to the FEC; none of it is a gift by the company’s employees or its PAC. The table lists the companies this site already follows, not every AI or chip company in the report. ${capital(numberWord(kind))} ${kind===1?'line is an in-kind gift':'lines are in-kind gifts'}, not cash. `+
+      (back?`${capital(numberWord(back))} ${back===1?'line is a refund':'lines are refunds'}, shown as filed.`:'The report shows no refund to these companies.'))+
+    table(head,body,'directory inaugural-table')+
+    note(`The report also lists gifts from other AI and chip companies this site does not follow, among them ${esc(list(gap))}; they are not in this table. Source: ${external(rows[0].url,'the committee’s report to the FEC')}, file ${esc(rows[0].file)}, the amendment received ${longDate(inaugural.received)}.`)+'</section>';
 }
 // Methodology: what the chamber of dots and the records in full count.
 const sweepMethods=()=>[['sweep','The chamber of dots',prose(
   'The front page draws one dot for each seat of '+longDate(studyDate)+', Democrats from the left, then independents, then Republicans, each party by state and name, in the rows of the Congress overview’s semicircle. A dot is divided by the kinds of record the member has; a member with none is a faint ring.',
-  'Anthropic and its network: the four groups of the story series’ opening slide, which overlap. They are read from the story’s own per-member data in its current build, pinned with the site’s sources, and the build stops unless they give the counts that build prints. The figure posted on X in '+longDate(storyData?storyData.posted.when:'')+' came from an earlier build; its table is kept and printed beside the current figure. Outside spending is by committees that took network money, from all their donors.',
+  'Anthropic and its network: the four groups of the story series’ opening slide, which overlap. They are read from the story’s own per-member data in its current build, pinned with the site’s sources, and the build stops unless they give the counts that build prints. The site then joins its own gift records of Anthropic’s employees, AnthroPAC and its lobbyists, by the rule of the story’s own table: a member with such a gift counts among the campaign gifts, and a gift of employees or AnthroPAC is a record of the network’s own people; a lobbyist’s own gift alone is not. The story counts '+count(storyData?storyData.printed.any:0)+'; the joined count is '+count(storyData?storyData.joinedCounts.any:0)+'. Records in full marks each row the join adds or changes. The figure posted on X in '+longDate(storyData?storyData.posted.when:'')+' came from an earlier build; its table is kept and printed beside the current figure. Outside spending is by committees that took network money, from all their donors.',
   'Anthropic alone: money to the member’s committees from Anthropic’s employees, AnthroPAC or its lobbyists (net, as on the member page); ads that name the member, for or against, by committees Public First Action paid, on or after its first gift to the committee; bills the member sponsored or cosponsored that Anthropic’s lobbying reports name, and former staff who lobby for Anthropic; statements naming Anthropic and joint letters. Each is computed from the same data as the Money and actions page.',
   'Records in full gives one row per member per kind of record. A row opens the records where this site holds them; where it does not, the row says so and names where the group comes from. A record is not an allegation.')+links([link('','The chamber of dots','textlink'),link('kinds','Records in full','textlink')])]];

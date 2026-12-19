@@ -75,6 +75,17 @@ const giftCsv=r=>({
 });
 const otherCsv=r=>({record_key:r.id,type:sourceNames[r.source],date:r.date,amount_usd:(r.amount/100).toFixed(2),payer:r.name,recipient:r.recipient,committee_id:r.cid,quarter:r.quarter,
   form:r.form,versions:r.versions,employer:r.employer,occupation:r.job,file:r.file,line:r.schedule,tran:r.tran,study_table:sourceTable(r),filing_url:primaryFiling(r),archive_url:archiveURL(r.file)});
+// Company gifts to the 2025 inaugural committee (tools/inaugural.py): each company's own money, kept out of `other` so that `funds` does not take the committee in.
+const inaugural=data.government.inaugural;
+const inaugFiled=s=>titleName(s).replace(/\b(Pbc|Llc|Llp|Ibm)\b/g,m=>m.toUpperCase());
+const inaugCommittee=inaugFiled(inaugural.committee);
+const inaugCash=r=>decimalCash.format(r.amount/100);
+const inaugCsv=r=>({company:r.company,organization_id:r.org||'',name_as_filed:r.name,entry:r.entry,date:r.date,amount_usd:(r.amount/100).toFixed(2),in_kind:String(r.inKind),
+  description_as_filed:r.desc||'',recipient:r.recipient,committee_id:r.cid,file:r.file,line:r.line,transaction:r.tran,in_original_report_1889684:String(r.original),filing_url:r.url});
+const inaugOwn=inaugural.rows.filter(r=>r.org==='anthropic');
+const inaugOwnNote=(()=>{const gave=inaugOwn.filter(r=>r.entry==='donation'),back=inaugOwn.filter(r=>r.entry==='refund');
+  return `${esc(inaugFiled(inaugOwn[0].name))} gave ${gave.map(r=>inaugCash(r)+(r.inKind?' in kind':'')+' to the '+esc(inaugCommittee)+', dated '+longDate(r.date)).join('; ')}, by the committee’s report to the FEC. This is the company’s own money, not a gift by its employees or by AnthroPAC. `+
+    (back.length?`The report shows ${back.length===1?'a refund':'refunds'} of ${back.map(r=>decimalCash.format(-r.amount/100)+', dated '+longDate(r.date)).join('; ')}.`:'The report shows no refund of it.');})();
 const sortDates={recent:'Newest first',old:'Oldest first',amount:'Largest amount',small:'Smallest amount'};
 const orderedRecords=arr=>pick(sortDates,query.sort)==='amount'?descending(arr,r=>r.amount):query.sort==='small'?descending(arr,r=>-r.amount):query.sort==='old'?sorted(arr,r=>r.date):sorted(arr,r=>r.date).reverse();
 const yearMatches=r=>!query.year||r.date?.startsWith(query.year);
@@ -208,25 +219,29 @@ const outsideNotes={
   super:'Receipts reported by independent-expenditure committees from individuals listing Anthropic as employer. They sit outside the member contribution totals.',
   pledge:'Anthropic announced support for the nonprofit Public First Action. An announcement alone cannot establish that a payment occurred. The company described restrictions on election use.',
   nonprofit:'Recipient filings identify Public First Action as the contributor. The money’s source inside the nonprofit is unknown. These entries cannot be assigned to Anthropic.',
-  expense:'Anthropic’s in-house lobbying expenses, using the latest report in the study for each quarter. The dates are filing dates. Lobbying expenses are separate from political contributions.'
+  expense:'Anthropic’s in-house lobbying expenses, using the latest report in the study for each quarter. The dates are filing dates. Lobbying expenses are separate from political contributions.',
+  inaugural:inaugOwnNote
 };
-const outsideRows=k=>other.filter(r=>r.source===k);
+const outsideRows=k=>k==='inaugural'?inaugOwn:other.filter(r=>r.source===k);
 function outsidePage(){
   const k=pick(otherTypes,query.by,'super');
   setTitle(otherTypes[k]);
   const base=outsideRows(k);
   const rows=orderedRecords(base.filter(r=>yearMatches(r)&&matches(norm([r.name,r.recipient,r.cid,r.quarter,r.date,r.file,r.employer].join(' ')),query.q)));
-  const isExpense=k==='expense', isAnnouncement=k==='pledge';
+  const isExpense=k==='expense', isAnnouncement=k==='pledge', isGift=k==='inaugural';
   const head=th(isExpense?'Date filed':'Date')+th(isExpense?'Registrant':'Source')+th(isExpense?'Quarter':'Recipient')+th('Amount','moneycol');
-  const body=rows.map(r=>`<tr ${rowLink(recordUrl(r))}><td class="datecol">${date(r.date)}</td>
+  const body=rows.map(r=>isGift?`<tr data-inaugural="${esc(r.tran)}"><td class="datecol">${date(r.date)}</td>
+    <th scope="row"><span class="table-name">${esc(inaugFiled(r.name))}</span></th>
+    <td class="reported" data-label="Recipient">${esc(inaugFiled(r.recipient))}</td>
+    <td class="moneycol"><b>${esc(inaugCash(r))}</b><small>${external(r.url,'FEC file '+r.file+', line '+r.line)}</small></td></tr>`:`<tr ${rowLink(recordUrl(r))}><td class="datecol">${date(r.date)}</td>
     <th scope="row">${anchor(recordUrl(r),esc(fmtReported(r.name)),'table-name')}</th>
     <td class="reported" data-label="${isExpense?'Quarter':'Recipient'}">${esc(isExpense?r.quarter:fmtReported(r.recipient))}</td>
     <td class="moneycol">${anchor(recordUrl(r),`<b>${cash(r.amount)}</b>`)}</td></tr>`).join('');
-  return container(headline('Money','Other money','Explore super PAC receipts, company announcements, nonprofit transfers and lobbying reports separately. None goes into the member contribution balances.',[shared()])+
+  return container(headline('Money','Other money','Explore super PAC receipts, company announcements, nonprofit transfers, lobbying reports and Anthropic’s own gift to the inaugural committee separately. None goes into the member contribution balances.',[shared()])+
     filterbar([select('by','Record category',otherTypes,k),filter('Search filings'),fyear(base)])+
-    `<section class="record-stat">${stamp(otherTypes[k])}<h2>${cash(sum(rows))} ${isAnnouncement?'announced':isExpense?'in expenses':'in receipts'}</h2>${note(outsideNotes[k])}
-    ${links([link('analysis/'+(isExpense?'lobbying':'public-first'),'Read the analysis','textlink'),isExpense?'':link('funds','Browse outside committees','textlink')])}</section>`+
-    resultbar(rows.length,'of '+base.length+' records',(hasFilters(['q','year'])?resetLink('outside',{by:k}):'')+resultOrder(sortDates,'recent')+exportButton(k,rows,otherCsv))+
+    `<section class="record-stat">${stamp(otherTypes[k])}<h2>${cash(sum(rows))} ${isAnnouncement?'announced':isExpense?'in expenses':isGift?'given':'in receipts'}</h2>${note(outsideNotes[k])}
+    ${links(isGift?[link('industry','Every company’s gift, on the AI industry page','textlink')]:[link('analysis/'+(isExpense?'lobbying':'public-first'),'Read the analysis','textlink'),isExpense?'':link('funds','Browse outside committees','textlink')])}</section>`+
+    resultbar(rows.length,'of '+base.length+' records',(hasFilters(['q','year'])?resetLink('outside',{by:k}):'')+resultOrder(sortDates,'recent')+exportButton(k,rows,isGift?inaugCsv:otherCsv))+
     (rows.length?table(head,body,'records outside-table'):noResults('outside',{by:k})));
 }
 

@@ -1,0 +1,338 @@
+{
+ "card": "tim-scott-victory-fund",
+ "files_read": {
+  "data/tables/contributions.md": "d503371a14d77ce54c6c913c0b384165f653079b1d2a411cb1fb84ff9d4fb312",
+  "data/tables/contributions.csv": "65780cdbad716a6232077eba69bbdbeb610993dbf90190be513fb9016d51aafa",
+  "data/tables/bill-roles.csv": "f6ed6951ad43b2c81969b329f822a40fef98fa159cb8813414e2b8f4a9d9fb79"
+ },
+ "texts": [
+  "Campaign money",
+  "Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days",
+  "$75,000",
+  "gifts to the Tim Scott Victory Fund",
+  "9",
+  "gifts from 9 people who name Anthropic as their employer",
+  "One dot per gift, its area by amount:",
+  "$12,000",
+  "$3,500",
+  "July 13",
+  "July 20",
+  "July 27",
+  "Aug. 3",
+  "Aug. 10",
+  "July 13",
+  "First gifts: five of $8,500",
+  "Aug. 5",
+  "S. 5252 BLADE Act introduced; Tim Scott a cosponsor",
+  "Aug. 10",
+  "Last gift: $12,000",
+  "FEC records of gifts from people who name Anthropic as their employer; bill roles from Congress.gov. Roster as of Nov. 26, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "asof": {
+   "value": "2026-11-26",
+   "format": "date",
+   "shown": "Nov. 26, 2026",
+   "source": "data/tables/contributions.md",
+   "rows": [],
+   "arithmetic": "the one match of /Roster as of (\\d{4}-\\d{2}-\\d{2})\\./ in data/tables/contributions.md"
+  },
+  "count": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5",
+    "e-S001184-6",
+    "e-S001184-7",
+    "e-S001184-8",
+    "e-S001184-9"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 75000.0,
+   "format": "cash",
+   "shown": "$75,000",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5",
+    "e-S001184-6",
+    "e-S001184-7",
+    "e-S001184-8",
+    "e-S001184-9"
+   ],
+   "arithmetic": "sum of amount_usd"
+  },
+  "first_date": {
+   "value": "2026-07-13",
+   "format": "date",
+   "shown": "July 13, 2026",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "last_date": {
+   "value": "2026-08-10",
+   "format": "date",
+   "shown": "Aug. 10, 2026",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-9"
+   ],
+   "arithmetic": "largest date"
+  },
+  "span_days": {
+   "value": 29,
+   "format": "int",
+   "shown": "29",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5",
+    "e-S001184-6",
+    "e-S001184-7",
+    "e-S001184-8",
+    "e-S001184-9"
+   ],
+   "arithmetic": "last_date minus first_date plus one"
+  },
+  "first_day_count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5"
+   ],
+   "arithmetic": "rows on first_date"
+  },
+  "first_day_total": {
+   "value": 42500.0,
+   "format": "cash",
+   "shown": "$42,500",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5"
+   ],
+   "arithmetic": "sum of amount_usd on first_date"
+  },
+  "first_day_each": {
+   "value": 8500.0,
+   "format": "cash",
+   "shown": "$8,500",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5"
+   ],
+   "arithmetic": "the one amount_usd of the rows on first_date"
+  },
+  "last_day_total": {
+   "value": 12000.0,
+   "format": "cash",
+   "shown": "$12,000",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-9"
+   ],
+   "arithmetic": "sum of amount_usd on last_date"
+  },
+  "name": {
+   "value": "TIM SCOTT VICTORY FUND",
+   "format": "title",
+   "shown": "Tim Scott Victory Fund",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5",
+    "e-S001184-6",
+    "e-S001184-7",
+    "e-S001184-8",
+    "e-S001184-9"
+   ],
+   "arithmetic": "the one value of column payee, in title case"
+  },
+  "distinct": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1",
+    "e-S001184-2",
+    "e-S001184-3",
+    "e-S001184-4",
+    "e-S001184-5",
+    "e-S001184-6",
+    "e-S001184-7",
+    "e-S001184-8",
+    "e-S001184-9"
+   ],
+   "arithmetic": "distinct donor_key"
+  },
+  "key.max": {
+   "value": 12000.0,
+   "format": "cash",
+   "shown": "$12,000",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-9"
+   ],
+   "arithmetic": "largest amount_usd (size key)"
+  },
+  "key.min": {
+   "value": 3500.0,
+   "format": "cash",
+   "shown": "$3,500",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-8"
+   ],
+   "arithmetic": "smallest amount_usd (size key)"
+  },
+  "mark1.date": {
+   "value": "2026-07-13",
+   "format": "day",
+   "shown": "July 13",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-1"
+   ],
+   "arithmetic": "column date"
+  },
+  "mark2.date": {
+   "value": "2026-08-05",
+   "format": "day",
+   "shown": "Aug. 5",
+   "source": "bill-roles",
+   "rows": [
+    "S. 5252|S001184"
+   ],
+   "arithmetic": "column introduced"
+  },
+  "mark2.bill": {
+   "value": "S. 5252",
+   "format": "raw",
+   "shown": "S. 5252",
+   "source": "bill-roles",
+   "rows": [
+    "S. 5252|S001184"
+   ],
+   "arithmetic": "column bill"
+  },
+  "mark2.member": {
+   "value": "Tim Scott",
+   "format": "raw",
+   "shown": "Tim Scott",
+   "source": "bill-roles",
+   "rows": [
+    "S. 5252|S001184"
+   ],
+   "arithmetic": "column member"
+  },
+  "mark2.role": {
+   "value": "cosponsor",
+   "format": "raw",
+   "shown": "cosponsor",
+   "source": "bill-roles",
+   "rows": [
+    "S. 5252|S001184"
+   ],
+   "arithmetic": "column role"
+  },
+  "mark2.title": {
+   "value": "BLADE Act",
+   "format": "raw",
+   "shown": "BLADE Act",
+   "source": "bill-roles",
+   "rows": [
+    "S. 5252|S001184"
+   ],
+   "arithmetic": "column title"
+  },
+  "mark3.date": {
+   "value": "2026-08-10",
+   "format": "day",
+   "shown": "Aug. 10",
+   "source": "contributions",
+   "rows": [
+    "e-S001184-9"
+   ],
+   "arithmetic": "column date"
+  },
+  "tick1": {
+   "value": "2026-07-13",
+   "format": "day",
+   "shown": "July 13",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "a week (Monday) start between 2026-07-09 and 2026-08-14"
+  },
+  "tick2": {
+   "value": "2026-07-20",
+   "format": "day",
+   "shown": "July 20",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "a week (Monday) start between 2026-07-09 and 2026-08-14"
+  },
+  "tick3": {
+   "value": "2026-07-27",
+   "format": "day",
+   "shown": "July 27",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "a week (Monday) start between 2026-07-09 and 2026-08-14"
+  },
+  "tick4": {
+   "value": "2026-08-03",
+   "format": "day",
+   "shown": "Aug. 3",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "a week (Monday) start between 2026-07-09 and 2026-08-14"
+  },
+  "tick5": {
+   "value": "2026-08-10",
+   "format": "day",
+   "shown": "Aug. 10",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "a week (Monday) start between 2026-07-09 and 2026-08-14"
+  }
+ }
+}
