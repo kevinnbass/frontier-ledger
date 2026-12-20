@@ -4,7 +4,7 @@ Table `giving-lines` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One gift line or one signed adjustment in the count of federal giving by people who name Anthropic as employer.
 
-Note: Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026.
+Note: Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published. See also line 1361 for another nominee earmark under members_other_lines.
 
 - Rows: 3398
 - CSV: [giving-lines.csv](giving-lines.csv)
@@ -29,7 +29,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | --- | --- | --- |
 | line_no | id | Unique row number in this edition. The filing pointer is separate. |
 | category | id | Study category key, matched to giving-by-category.category_key. |
-| category_name | string | Original handoff label. Use site_category for the current category wording, including the five conduit lines for members' committees. |
+| category_name | string | Original label in the supplied line index. All five members_other_lines entries name Anthropic despite that label. Use site_category for the study’s category wording. |
 | kind_of_row | string | Gift line, refund taken out, share held twice and taken out, or cents of a filed amount. Only gift lines count as gifts. |
 | part | string | Which source of the study count supplied this row. |
 | giver_key | id | Name grouping used by the study. Some keys include the town and state as filed. |
@@ -38,7 +38,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | occupation_as_filed | string | Occupation as carried by the source, blank where unavailable. |
 | date | date | Gift date or, for a refund, the date of the refund. |
 | year | year | Year of the date column. |
-| usd_counted | usd | Signed amount this row contributes to its category. Add this column once, including the adjustments. |
+| usd_counted | usd | Signed amount in the study. Sum once with its adjustments. The missing refund of gift 3343 is outside these rows. |
 | usd_as_filed | usd | The study’s reference amount, where supplied. A share or adjusted balance can differ from the full transaction on the filing. Sum usd_counted only. |
 | note | string | Study explanation of an adjustment, a partial amount or an assigned committee ID. |
 | committee_id | id | Original committee field, including seven question marks and nine blanks. See recipient_id for the supported committee link. |
@@ -53,7 +53,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | recipient_status | string | Reported means a gift with an ID on the source. Study marks an assigned ID or an adjustment. Conduit marks seven gifts identified by the reporting committee and the study's ActBlue category. Unresolved marks the nine cents corrections without a unique committee. |
 | giver_id | id | Stable site identifier for the exact giver_key grouping. |
 | bioguide | id | Biographical Directory ID reached through the roster and the study's member key. |
-| site_category | string | Site wording for the published category. See the exception for C00916437 in the table notes. |
+| site_category | string | Site wording for the published category. See the table notes for C00916437 and the nominee receipts. |
 | recipient_name | string | Label from giving-recipients. Check name_basis for the label source. |
 | fec_file_number | id | FEC file number for the specific version cited. Where filing is blank this comes from the original receipt reference. No replacement with a later amendment. |
 | fec_filer_id | id | Committee that filed this report. This can be a conduit or a joint committee and may differ from the recipient. |

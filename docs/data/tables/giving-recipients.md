@@ -4,7 +4,7 @@ Table `giving-recipients` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One FEC committee ID with the lines and signed dollars assigned to it in giving-lines.
 
-Note: Committees can appear in more than one category. A conduit may hold money for someone else. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026.
+Note: Committees can appear in more than one category. A conduit may hold money for someone else. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published.
 
 - Rows: 550
 - CSV: [giving-recipients.csv](giving-recipients.csv)

@@ -38,7 +38,7 @@ const federal = (() => {
   const sourceRoot = 'https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/'+summary.revision+
     '/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record';
   const home = 'federal';
-  const viewLabels = {givers:'Givers',committees:'Committees',lines:'All lines'};
+  const viewLabels = {givers:'Givers',committees:'Committees',lines:'All lines',candidates:'Candidates','pac-members':'PAC by member','pac-other':'Other PAC payees'};
   const dates = 'Gifts dated '+givDate(givQ.from)+' onward, in reports received through '+givDate(givQ.received)+'.';
   const whose = 'Personal gifts by people who list Anthropic as employer. ';
   const own = 'The study counts personal gifts. The campaign ledger and the whole-person donor tables overlap with this count and use different rules. Keep them separate.';
@@ -50,11 +50,56 @@ const federal = (() => {
   const inJune = r=>r.recipient_id==='C00916437' && r.filing==='1997298' && r.date.startsWith('2026-06-');
   const exception = 'The study puts three June 2026 gifts to Graham for Maine (C00916437) in Other PACs. It was still a Senate campaign committee when it received them. The committee changed its designation in October. The figures keep the study’s categories so readers can reproduce its totals.';
   const sourceFile = (id,title)=>external('https://docquery.fec.gov/dcdev/posted/'+id+'.fec',title,'textlink');
-  const categoryNote = (rows=lines)=>rows.some(inJune)?note('<b>Category exception.</b> '+exception+' FEC filings (.fec) · '+
+  const juneNote = rows=>rows.some(inJune)?note('<b>Category exception.</b> '+exception+' FEC filings (.fec) · '+
     sourceFile('1923347','Candidate designation')+' · '+sourceFile('1923912','Committee registration')+' · '+
     sourceFile('1997298','June receipts')+' · '+sourceFile('2027026','October amendment')+'.'):'';
+  const {refund,zinc}=giving.nomineeNotes, amended=giving.memberNote;
+  const donorRefund=giving.donors[byLine.get(refund.number).giver_key].find(r=>r.k==='other'&&r.p==='now'&&r.b==='off'&&r.usd<0);
+  const refundText='ActBlue refunded the full '+cash(refund.cents)+' gift for the Alaska House nominee on '+longDate(refund.date)+'. The published study counts the gift without deducting this refund. The donor table lists the same return as '+cash(donorRefund.usd)+' on a whole-dollar line with a blank employer, outside the count.';
+  const zincText='Zinc’s September report lists technology services from DigiDems LLC. The service entries name Chris Pappas in the candidate fields. Their memos repeat donor names from August. No transaction reference links those entries to individual gifts.';
+  const mcText='McBride for Delaware first reported a '+cash(amended.cents)+' gift from Daisy Hollman. ActBlue also lists the earmark. An amendment received on '+longDate(amended.received)+' omits the name and transaction. The study counts the first report once. The filings give no reason for the change and do not establish a refund.';
+  const labelText='The supplied line index labels this group as naming another employer or none. All '+numberWord(amended.numbers.length)+' entries name Anthropic. The study lists these conduit gifts separately from its Members row.';
+  const refundShort='The study counts a '+cash(refund.cents)+' gift that ActBlue later refunded.';
+  const giftLink=n=>link('gift/'+n,'Line '+n,'textlink');
+  const hasNumber=(rows,n)=>rows.some(r=>String(r.line_no)===n);
+  const filed=(id,name)=>sourceFile(id,name+' '+id);
+  const refundNote=()=>note('<b>Refund missing from the count.</b> '+refundText+' '+giftLink(refund.number)+' · '+
+    filed(refund.receipt,'ActBlue receipt')+' · '+filed(refund.filing,'Refund')+', line '+refund.line+' ('+refund.transaction+').');
+  const mcNote=()=>note('<b>Amended campaign filing.</b> '+mcText+' '+giftLink(amended.number)+' · '+
+    filed(amended.receipt,'Original')+' · '+filed(amended.actblue,'ActBlue')+' · '+filed(amended.amendment,'Amendment')+'.');
+  const memberNote=rows=>hasNumber(rows,amended.number)?mcNote():'';
+  // Two counted portions of the same ActBlue earmark. WG1’s conduit reconciliation links the filings.
+  const craigPartial=byLine.get('1359'),craigCampaign=byLine.get('587');
+  const craigWhole=Math.round(Number(craigPartial.usd_as_filed)*100);
+  const splitApplies=rows=>rows.some(r=>r===craigPartial||r===craigCampaign);
+  const splitText='ActBlue reported a '+cash(craigWhole)+' earmark for Angie Craig. The study counts '+cash(craigCampaign.amount)+' on the campaign’s report and the remaining '+cash(craigPartial.amount)+' on the ActBlue line. Those two amounts make up one gift.';
+  const splitNote=rows=>splitApplies(rows)?note('<b>One gift on two lines.</b> '+splitText+' '+
+    giftLink(craigCampaign.line_no)+' · '+filed(craigCampaign.filing,'Campaign')+' · '+
+    giftLink(craigPartial.line_no)+' · '+filed(craigPartial.filing,'ActBlue')+'.'):'';
+  function filingNotes(rows){
+    const returned=hasNumber(rows,refund.number);
+    const mc=hasNumber(rows,amended.number);
+    const other=rows.some(r=>amended.numbers.includes(String(r.line_no)));
+    const here=z=>Object.entries(z).filter(([n])=>hasNumber(rows,n));
+    const primary=here(zinc.references), adjacent=here(zinc.adjacent);
+    const matches=[...primary,...adjacent];
+    const zincNote=matches.length?note('<b>New Hampshire nominee gifts.</b> '+zincText+
+      ' The category tells us neither how much Zinc still held nor whether it transferred or returned a particular gift.'+
+      (adjacent.length?' Zinc recorded Drake Thomas’s gift for the New Hampshire Democratic Senate nominee. The study puts it in a separate category for other member lines.':'')+
+      ' '+filed(zinc.receipt,'Receipts')+' · '+filed(zinc.filing,'Services')+'. Gift and service entries with the same name · '+
+      matches.map(([n,s])=>giftLink(n)+' and service line '+s).join(' · ')+'.'):'';
+    const earmarks=Object.entries(amended.earmarks).filter(([n])=>hasNumber(rows,n));
+    const intent=earmarks.length?note('<b>Named campaigns.</b> The Zinc receipts name the intended committees. Its technology service entries repeat the names without referencing specific gifts. These entries alone cannot establish receipt by a campaign. '+
+      filed(zinc.filing,'Zinc report')+' · '+earmarks.map(([n,[a,b,name]])=>giftLink(n)+' for '+esc(name)+' (receipt '+a+', service '+b+')').join(' · ')+'.'):'';
+    const parts=[returned?refundNote():'',zincNote,intent,splitNote(rows),mc?mcNote():'',other?note('<b>Employer label.</b> '+labelText):''].filter(Boolean);
+    if(parts.length<=2)return parts.join('');
+    return note('<b>Study totals.</b> '+[returned?refundShort:'',matches.length?'A nominee label does not establish a current balance.':'',
+      mc?'The McBride count uses a receipt omitted from an amendment.':''].filter(Boolean).join(' '))+
+      details('See the filings behind these amounts',parts.join(''));
+  }
+  const categoryNote=(rows=lines)=>filingNotes(rows)+juneNote(rows);
   const donorCategoryNote = key=>categoryNote(lines.filter(r=>r.giver_key===key));
-  const signed = 'Only gift lines count as gifts. The net adds all signed rows once, including refunds on their refund dates, duplicate shares removed and the cents restored to rounded amounts.';
+  const signed = 'Only gift lines count as gifts. The study net adds all its signed rows once, including recorded refunds on their refund dates, duplicate shares removed and the cents restored to rounded amounts.';
   const pin = ()=>external(sourceRoot,'Study records at '+summary.revision.slice(0,7),'textlink');
   const sourceNote = ()=>details('How to read these records',note(own)+note(grouped)+note(signed)+note(reach)+note(attribution)+note(limits)+
     note('The Federal Election Commission (FEC) filing links and exact study rows appear on each line. '+pin()+'. '+link('ledger','See the by-category table','textlink',{section:'giving'})+'.'));
@@ -173,6 +218,10 @@ const federal = (() => {
     '• Sum giving-lines.usd_counted once. Match giver_id to giving-givers and giving-giver-ranks, recipient_id to giving-recipients and category to giving-by-category.category_key. The summaries describe those same rows.',
     '• '+grouped+' '+own+' '+attribution+' '+limits,
     '• '+exception+' See FEC reports 1923347, 1923912, 1997298 and 2027026.',
+    '• '+refundText+' See FEC reports '+refund.receipt+' and '+refund.filing+', refund line '+refund.line+'.',
+    '• '+zincText+' See FEC reports '+zinc.receipt+' and '+zinc.filing+'. The published category does not establish a remaining balance.',
+    '• '+mcText+' See FEC reports '+amended.receipt+', '+amended.actblue+' and '+amended.amendment+'. '+labelText,
+    '• '+splitText+' See FEC reports '+craigCampaign.filing+' and '+craigPartial.filing+'.',
     '• Federal gift source '+sourceRoot
   ];
   const search = q=>{
@@ -217,7 +266,8 @@ const federal = (() => {
       (q.category?caption('Category · '+esc(labels[q.category]||q.category)):'');
   };
   const chooser = view=>'<nav class="fed-nav" aria-label="Federal gift directory">'+Object.entries(viewLabels).map(([v,name])=>{
-    const q={...cleanParams(query),kind:v==='lines'?query.kind:null};
+    const separate=k=>k==='candidates'||k==='pac-members'||k==='pac-other';
+    const q=(separate(v)||separate(view))?{}:{...cleanParams(query),kind:v==='lines'?query.kind:null};
     return '<a href="'+esc(destination(v,q))+'"'+(v===view?' aria-current="page"':'')+'>'+name+'</a>';
   }).join('')+'</nav>';
   const labelAmount = q=>q.kind?'Signed subtotal':'Net amount';
@@ -297,6 +347,8 @@ const federal = (() => {
   }
   function directory(){
     const view=pick(viewLabels,query.view,'givers');
+    if(view==='candidates')return candidateDirectory.render(chooser(view));
+    if(view==='pac-members'||view==='pac-other')return pacDirectory.render(chooser(view));
     const all=selectRows(lines,query),rows=view==='committees'?all.filter(r=>r.recipient_id):all;
     setTitle('Federal gifts · '+viewLabels[view]);
     return container(headline('Money','Federal gifts',intro(),[link('ledger','By category','btn subtle',{section:'giving'}),shared()])+
@@ -372,7 +424,7 @@ const federal = (() => {
     const fec=r.fec_url.includes('api.open.fec.gov')?'FEC API · key may be needed':
       r.fec_url.endsWith('.fec')?'FEC filing (.fec)':'FEC image';
     const status={reported:'Committee ID from the source.',study:'The study assigned the committee ID.',
-      conduit:'The report and the study identify ActBlue as the holder. '+external(summary.conduit_url,'Category source','textlink')+'.',
+      conduit:'The report and the study identify ActBlue as the conduit. '+external(summary.conduit_url,'Category source','textlink')+'.',
       unresolved:'The study could not place these cents with one committee. They count in the category and under the giver.'};
     setTitle(title+' · '+date(r.date));
     return container(bread([[home,'Federal gifts'],[null,'Line '+r.line_no]])+
@@ -398,6 +450,6 @@ const federal = (() => {
       note(rowsAt({giver:g.giver_id,...(c?{committee:c.recipient_id}:{unassigned:1})},'Other lines in this group')+' · '+pin())+
       sourceNote(),'fed');
   }
-  return {categoryNote,donorCategoryNote,directory,giver:()=>profile(true),committee:()=>profile(false),line,sheets,guide,search,
+  return {categoryNote,donorCategoryNote,memberNote,refundShort,splitNote,directory,giver:()=>profile(true),committee:()=>profile(false),line,sheets,guide,search,
     donorLink,payeeLink,memberLink,fundLink,campaign,sourceRoot,selectRows,rank,giverRank,profilePath,committeePath,rowPath};
 })();

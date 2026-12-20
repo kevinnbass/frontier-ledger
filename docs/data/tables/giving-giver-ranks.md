@@ -4,7 +4,7 @@ Table `giving-giver-ranks` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One study giver group ranked by net federal personal gifts, with a link to the full profile.
 
-Note: Amounts are dollars including signed adjustments. Category columns partition the net. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines.
+Note: Amounts are dollars including signed adjustments. Category columns partition the net. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published.
 
 - Rows: 345
 - CSV: [giving-giver-ranks.csv](giving-giver-ranks.csv)
@@ -46,8 +46,8 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | company_pac_usd | usd | Signed net dollars in the study category “AnthroPAC”. |
 | other_pacs_usd | usd | Signed net dollars in the study category “Other PACs”. |
 | super_hybrid_usd | usd | Signed net dollars in the study category “Super PACs and hybrid PACs”. |
-| members_other_lines_usd | usd | Signed net dollars in the study category “Gifts sent through a conduit for members’ committees, not in the Members row”. |
-| held_for_nominee_usd | usd | Signed net dollars in the study category “Gifts earmarked for a party’s nominee and held by the conduit”. |
+| members_other_lines_usd | usd | Study net for conduit entries outside the Members row. This includes a Senate nominee earmark on line 1361. |
+| held_for_nominee_usd | usd | Study net in the nominee category. The count includes a refunded gift and does not show a current balance. |
 | other_usd | usd | Signed net dollars in the study category “Gifts to a conduit itself”. |
 | recipient_1_id | id | Committee at position 1 by net dollars. FEC committee ID, with ties ordered by ID. |
 | recipient_1_name | string | Committee at position 1 by net dollars. Committee name from giving-recipients. |

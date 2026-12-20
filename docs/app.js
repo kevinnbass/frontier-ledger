@@ -144,7 +144,7 @@ function methodsPage(){
     )+links([external(studyFile(sourcePaths.employee),'Employee table'),external(studyFile(sourcePaths.conduit),'Conduit record'),link('ledger','Employee entries','textlink',{by:'employee'})])],
     ['pac','AnthroPAC',prose(
       `The PAC series follows disbursements reported by ${external(fecCommittee('C00946111'),'AnthroPAC, C00946111')}. It covers member-linked checks dated June 29 through October 21, 2026, in reports through November 23. It counts the PAC’s own negative void entries, including those in later reports. This produces ${cash(totalsAll.pac)} across ${countedMembers.pac} members with positive balances.`,
-      'A receipt reported by a campaign can differ from a check reported by the PAC. The PAC side controls here. Where the recipient filed a second receipt and then reversed it, subtracting the correction from a single PAC payment would count a second adjustment.'
+      'A receipt reported by a campaign can differ from a check reported by the PAC. The PAC side controls here. When a recipient reports two equal receipts and one return for a single PAC payment, we count the PAC payment once.'
     )+links([external(studyFile(sourcePaths.pac),'PAC ledger'),link('donor/anthropac','View AnthroPAC','textlink')])],
     ['lobbyists','Lobbyists’ personal contributions',prose(
       `The research matches donors to the registered lobbyists named for Anthropic in the quarter of a contribution. The main series uses ${wordCount(l1.length,'LD-203 entry','LD-203 entries')} totaling ${cash(sum(l1))} and ${l2.length} additional gifts totaling ${cash(sum(l2))} from the receiving committees’ FEC reports. These additional entries were included in the member research after a separate matching step. Contributions run from January 23, 2023 through September 30, 2026.`,
@@ -208,6 +208,8 @@ function dataPage(){
     sheet('Recipient directory','FEC committees and separately reported LD-203 payees.','recipients',recipients,payeeCsv)+
     givingSheets(sheet)+
     federal.sheets(sheet)+
+    candidateDirectory.sheet(sheet)+
+    pacDirectory.sheets(sheet)+
     band('Congress and lobbying')+
     sheet('Panel directory','Committee totals, reach, snapshot dates and source links.','panels',panels,panelCsv)+
     sheet('Committee assignments','Listed seats with matching and exclusion reasons. Vacancies are outside this list.','seats',seats)+
@@ -267,6 +269,8 @@ function bundleGuide(){
     '',
     'How to join the tables',
     ...federal.guide,
+    ...candidateDirectory.guide,
+    ...pacDirectory.guide,
     '• Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.',
     '• Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.',
     '• LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.',
@@ -538,6 +542,8 @@ function searchResults(input){
     searchSection('Outside money & lobbying',outside,r=>found(href('outside',{by:r.source,record:r.id}),fmtReported(r.name)+' · '+cash(r.amount),(r.recipient?fmtReported(r.recipient):r.quarter)+' · '+otherTypes[r.source]+' · '+date(r.date),'receipt'),'',q,6),
     searchSection('Recipients',payeeResults,t=>found(rlink(t),t.name,payeeIntro(t),'receipt'),'recipients',q,3),
     federal.search(q),
+    candidateDirectory.search(q),
+    pacDirectory.search(q),
     searchSection('Analysis',articles,s=>found(href('analysis/'+s.id),s.title,s.topic,'bars'),'',q,9),
     namedFormer?'':networkHeading,
     searchSection('State recipients',stateResults,r=>found(href('analysis/states',{payer:r.payer,q:r.name,section:'entries'}),r.name,statePayers[r.payer]+' · '+wordCount(r.n,'entry','entries'),'receipt'),'',q,5),

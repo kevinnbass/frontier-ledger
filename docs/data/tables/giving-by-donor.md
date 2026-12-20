@@ -4,7 +4,7 @@ Table `giving-by-donor` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One giver's gifts in one part, period, category and basis, as the study gives them.
 
-Note: Do not add it to the table above, and do not add the bases together.
+Note: Keep this table and its bases separate. The donor label for members_other_lines means outside the Members row. For Matt Gallivan, the −$512 whole-dollar line with a blank employer records the same refund as the $512.83 return. This line sits outside the count. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published.
 
 - Rows: 531
 - CSV: [giving-by-donor.csv](giving-by-donor.csv)

@@ -1,0 +1,81 @@
+/* Direct campaign entries, on the existing federal gifts page. */
+.cand-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:18px 0 8px}
+.cand-controls .filter-search{grid-column:span 2}
+.cand-tally{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:18px 0;margin:20px 0 12px;border-block:1px solid #acb3af}
+.cand-tally>div{display:grid;gap:4px}
+.cand-tally>div+div{border-left:1px solid var(--line);padding-left:24px}
+.cand-tally span,.cand-cards p,.cand-items{font-size:15px;color:var(--body)}
+.cand-tally strong{font:535 clamp(29px,3vw,42px)/1.1 var(--serif);color:var(--teal)}
+.cand-tally>div+div strong{color:var(--blue)}
+.cand small{display:block;font:440 13px/1.45 var(--sans);color:var(--muted)}
+.cand-table small,.cand-items small{margin-top:4px;white-space:normal}
+.cand-table .textlink,.cand-items .textlink,.cand-cards .textlink{font-size:inherit;line-height:inherit}
+.cand-table .table-name small{margin:0}
+.cand-table a:hover,.cand-cards h3 a:hover{color:var(--accent)}
+.cand-table>table th,.cand-table>table td{padding-inline:9px}
+.cand-table>table td:last-child{white-space:nowrap}
+.cand-table thead th{vertical-align:bottom}
+.cand-table tbody td{font-variant-numeric:tabular-nums}
+.cand-table tbody td:nth-child(4),.cand-table tbody td:nth-child(6){font-weight:620}
+.cand .cand-alert{color:var(--accent);margin-top:5px}
+.cand-cards,.cand-items{list-style:none;padding:0}
+.cand-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px}
+.cand-cards>li{min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--soft);padding:19px;border-radius:8px}
+.cand-cards h3{margin:8px 0 4px;font-size:clamp(22px,2vw,26px);line-height:1.17;overflow-wrap:break-word}
+.cand-cards p:not(:first-child){margin-top:10px}
+.cand-cards dl{border-top:1px solid var(--line);padding-top:10px;margin:13px 0 3px}
+.cand-cards dl>div,.cand-breakdown>div,.cand-open{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
+.cand-cards dt,.cand-cards dd{font-size:15px}
+.cand-cards dd,.cand-breakdown dd{font-weight:620;font-variant-numeric:tabular-nums}
+.cand-cards dl>div:first-child dd{font-size:18px;color:var(--teal)}
+.cand-cards dl+small+dl>div:first-child dd{color:var(--blue)}
+.cand-cards .cand-open{margin-top:auto;padding-top:16px;font-size:14px}
+.cand-breakdown{max-width:640px;margin:18px 0}
+.cand-breakdown>div{padding:6px 0}
+.cand-breakdown>div:last-child{border-top:1px solid #acb3af;font-weight:620}
+.cand .fields{margin-top:22px}
+.cand .details h3{margin-top:22px}
+.cand-items{margin-top:14px}
+.cand-items li{display:grid;gap:12px;grid-template-columns:minmax(152px,1fr) 3fr auto;border-top:1px solid var(--line);padding:15px 0}
+.cand-items li:last-child{border-bottom:1px solid var(--line)}
+.cand-items li span{min-width:0;overflow-wrap:break-word}
+.cand-items li b{color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:731px) and (max-width:1080px){
+  .cand-table>table td,.cand-table>table th{padding-inline:6px;font-size:13px}
+  .cand-table>table th{white-space:normal}
+  .cand-table>table small{font-size:12px}
+  .cand-table>table td:last-child{white-space:normal}
+  .cand-table a{overflow-wrap:anywhere}
+}
+@media(max-width:930px){
+  .cand-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .cand-controls .filter-search{grid-column:1/-1}
+}
+@media(max-width:730px){
+  .cand-table>table tbody td,.cand-table>table tbody th{padding:0}
+  .cand-table>table td[data-label]{text-align:left}
+  .cand-table td:last-child{grid-column:1/-1}
+  .cand-table small{margin-top:1px}
+  .cand-table>table td:last-child{white-space:normal}
+}
+@media(max-width:640px){
+  .cand-controls{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cand-controls .select:nth-last-child(-n+2){grid-column:1/-1}
+  .cand-tally{grid-template-columns:1fr;gap:14px}
+  .cand-tally>div{grid-template-columns:1fr auto;align-items:baseline}
+  .cand-tally>div+div{border:0;border-top:1px solid var(--line);padding:12px 0 0}
+  .cand-tally strong{font-size:25px}
+  .cand-tally small{grid-column:1/-1}
+  .cand-table>table tbody tr{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .cand-items li{grid-template-columns:minmax(0,1fr) auto}
+  .cand-items li span:nth-child(2){grid-column:1/-1}
+  .cand-items li b{grid-column:2;grid-row:1}
+}
+@media(max-width:390px){
+  .cand-tally>div{grid-template-columns:1fr}
+  .cand-cards>li{padding:14px}
+}
+@media(min-width:731px){
+  .cand-table thead a,.cand-table tbody .table-name small{overflow-wrap:normal;word-break:normal}
+  .cand-table tbody td:nth-child(3){white-space:nowrap}
+}

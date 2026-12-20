@@ -227,8 +227,8 @@ function panelBody(id){
   const own=r.owned!==undefined&&r.source==='employee'&&r.basis==='joint'?
     `<h3>Where the study traced it</h3>${fieldList([['Member’s committees',cash(r.owned)],['Party or others',cash(r.other)],['Untraced',cash(r.open)]])}`:'';
   const rel=relatedEntries(r);
-  const duplicates=r.duplicateReceipts?`<h3>Why the receipt differs</h3>${note('The receiving committee also reported a second receipt. The PAC reported one disbursement. The ledger counts it once.')}
-    ${r.duplicateReceipts.map(x=>fieldList([['Second report',external(fecPdf(r.cid,x.file),'FEC filing '+x.file),true],['Date',date(x.date)],['Line',x.line],['Transaction',x.tran]])).join('')}`:'';
+  const duplicates=r.duplicateReceipts?`<h3>Why the receipt differs</h3>${note('The committee reported two equal receipts and one return. The PAC reported one payment. This ledger counts it once.')}
+    ${r.duplicateReceipts.map(x=>fieldList([['Return filing',external(fecPdf(r.cid,x.file),'FEC filing '+x.file),true],['Date',date(x.date)],['Line',x.line],['Transaction',x.tran]])).join('')}`:'';
   const person=m?anchor(memberURL,esc(m.name),'textlink'):'';
   const identity=d?anchor(dlink(d),esc(d.name),'textlink'):esc(r.name);
   const values=[
@@ -243,7 +243,7 @@ function panelBody(id){
     ['Transaction',r.tran],['FEC sub-ID',r.sub],['Disclosure item',r.item],['Filing UUID',r.uid],['Network references',r.pack],['Network reference',isNet?r.id:'']];
   return control+`<div class="drawer-hero">${badge(r.channel||r.source,title)}<h2 id="paneltitle">${cash(r.amount)}</h2>
     <p>${r.quarter?'Filed ':''}${longDate(r.date)} ${r.refund?' · '+refundNames[r.refund]:''}</p></div>
-    ${fieldList(values)}${note(noteFor(r))}${amendedOf(r.id)?note(esc(amendedLine(amendedOf(r.id)))):''}${evidenceNote(r)}${own}${duplicates}${rel}
+    ${fieldList(values)}${note(noteFor(r))}${r.source==='pac'?note(anchor(pacDirectory.linePath({record_key:r.id,bioguide:r.b}),'Open AnthroPAC’s payment and filing details','textlink')):''}${amendedOf(r.id)?note(esc(amendedLine(amendedOf(r.id)))):''}${evidenceNote(r)}${own}${duplicates}${rel}
     <h3>Sources</h3>${filingLinks(r)}${fieldList(filing)}${archiveLink(r)}
     ${note('Agency links may require a separate visit to the filing index. '+link('methodology','How this entry is counted','textlink')+'.')}`;
 }

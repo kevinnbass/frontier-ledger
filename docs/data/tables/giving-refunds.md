@@ -4,6 +4,8 @@ Table `giving-refunds` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One case of refunded money taken out of the giving tables, with the filing lines that show it.
 
+Note: The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct.
+
 - Rows: 45
 - CSV: [giving-refunds.csv](giving-refunds.csv)
 - Key: `person_key`, `category_key`, `committee_id`, `basis`

@@ -170,14 +170,242 @@
     "federal_gifts": {
       "revision": "0f689c336143c80369e2b74cca0f3b345b7da8db",
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record"
+    },
+    "giving_candidates": {
+      "cycle": "2026",
+      "snapshot": "2026-11-26",
+      "fec": {
+        "ccl26.zip": {
+          "bytes": "91224",
+          "file": "ccl26.zip",
+          "member": "ccl.txt",
+          "member_sha256": "6f24db6fe04a9a4c51ec4512b48f37543092fb066e076086547f522440921f69",
+          "rows": 8442,
+          "sha256": "1d1f9ade4a18d8961ce48ad86e30705651875c1f8c51b3ea7eb7d9eafcb29008",
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip",
+          "accessed_utc_date": "2026-11-26"
+        },
+        "cm26.zip": {
+          "bytes": "883417",
+          "file": "cm26.zip",
+          "member": "cm.txt",
+          "member_sha256": "b4308e48ae95611af95e2eead8bae145c7c17f190647834790996015fe11e7cc",
+          "rows": 21123,
+          "sha256": "528364797ebd0786ce45c9e74d00ed6c2102d991eeb84d8106f5131262d31f6a",
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
+          "accessed_utc_date": "2026-11-26"
+        },
+        "cn26.zip": {
+          "bytes": "315166",
+          "file": "cn26.zip",
+          "member": "cn.txt",
+          "member_sha256": "76c220b9b05545d367ebfdb608bc9956216117523065d9ac75bd87e46a9484d0",
+          "rows": 8957,
+          "sha256": "2edb2235f91c8430ddce3e44da4798dfe181af932fed3a1079fc8339f692a985",
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip",
+          "accessed_utc_date": "2026-11-26"
+        }
+      },
+      "personal_revision": "0f689c336143c80369e2b74cca0f3b345b7da8db",
+      "pac_revision": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "pac_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/panel2_pac_gifts_lines.tsv",
+      "pac_sha256": "de321714295ceba8aabe7201a5ed8b9a81236ea6930005d9598da39dfb10bc83",
+      "report_url": "https://docquery.fec.gov/dcdev/posted/{file_number}.fec",
+      "archive_url": "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/{yyyymmdd}.zip",
+      "archive_day": "First appearance of each cited filing in a saved FEC daily archive."
+    },
+    "anthropac": {
+      "archive": {
+        "days": 708,
+        "end": "2026-12-09",
+        "examined": "All filings indexed by filer ID C00946111. Dates identify daily FEC archives. Coverage dates come from the forms.",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/{number}.fec",
+        "related": "Latest F3/F3X for periods intersecting June 29 to November 23, 2026 for the listed recipient committees. Only supplementary evidence.",
+        "start": "2025-01-01",
+        "url": "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/{day}.zip"
+      },
+      "committee_id": "C00946111",
+      "december": {
+        "member": "cm.txt",
+        "member_sha256": "79377816189e656b4e2e6695a07bd2381436242a374a878cafa75aecff1d6099",
+        "rows": 21216,
+        "sha256": "37a5e7dd94485f8c21f99356e76deae4fea9fe8d87d6515518752bb5595a0e01",
+        "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
+        "accessed_utc_date": "2026-12-17",
+        "modified_utc_date": "2026-12-17"
+      },
+      "docket": [
+        {
+          "bytes": 631,
+          "day": "20260403",
+          "form": "F1N",
+          "number": "1957481",
+          "sha256": "76004302f4cc8e95152676141ccc4ffc31bc310b8035a4ab986345f4018706bd"
+        },
+        {
+          "bytes": 419,
+          "day": "20260513",
+          "form": "F99",
+          "number": "1974471",
+          "sha256": "4f1d88e25f605510b76fa215de009d22d60ede4611a31c858d4d50034916cb65"
+        },
+        {
+          "bytes": 14075,
+          "day": "20260519",
+          "form": "F3XN",
+          "number": "1976505",
+          "sha256": "1306191e012872b8fc7dc7e5e2269a0e26a23cf310355f6d4042bb212203ac13"
+        },
+        {
+          "bytes": 16292,
+          "day": "20260616",
+          "form": "F3XN",
+          "number": "1983765",
+          "sha256": "3ea16bab0eb120758986a0e4fb9b1c765d16e0535733a0c19d35aa3c53099da7"
+        },
+        {
+          "bytes": 22348,
+          "day": "20260717",
+          "form": "F3XN",
+          "number": "1999114",
+          "sha256": "3a736c2590e8c50f1840d484e4411e61fe7fd0c9e9d03512c6b9496cad1db2d1"
+        },
+        {
+          "bytes": 25537,
+          "day": "20260818",
+          "form": "F3XN",
+          "number": "2007147",
+          "sha256": "c218914bd2d624208f73b474bd72ac4a639b4970063217fef5c5214a79eb9a83"
+        },
+        {
+          "bytes": 27396,
+          "day": "20260918",
+          "form": "F3XN",
+          "number": "2013792",
+          "sha256": "921ff5554c70fc55d51944eb3da0532ab91368f02c0333f569e1807a7659c8da"
+        },
+        {
+          "bytes": 476,
+          "day": "20261008",
+          "form": "F1MN",
+          "number": "2018212",
+          "sha256": "c46dd439b4710d91cdc40b9d4fd29d89fcbd545a8b611fb4a98b593762a8e94a"
+        },
+        {
+          "bytes": 39618,
+          "day": "20261020",
+          "form": "F3XN",
+          "number": "2031402",
+          "sha256": "4a528d87bc738470494d0e21a377848dc407f4e81ab2793776aee855f518307e"
+        },
+        {
+          "bytes": 1323,
+          "day": "20261020",
+          "form": "F3XN",
+          "number": "2031405",
+          "sha256": "ec50d4a50a9feb4dee9f151d9a8b9b16a5f6230a79324ae569d0d622a2150f4a"
+        },
+        {
+          "bytes": 26414,
+          "day": "20261203",
+          "form": "F3XN",
+          "number": "2055736",
+          "sha256": "35667b3e198d5247f732025b46d3a21a798029eaf03b0594efeb16ec5b1955fd"
+        }
+      ],
+      "files": {
+        "anthropac-filings.zip": {
+          "bytes": 28064,
+          "sha256": "390fe403f9b63c807ef1089e75061850b8d7404d3e485e40babf6a5f67192deb"
+        },
+        "registration.zip": {
+          "bytes": 95889,
+          "sha256": "87f874ae0c717d1d0246e9f06e0cc1f1c92c742e0baaccf374e0792738752b7f"
+        },
+        "related-filings.json": {
+          "bytes": 144591,
+          "sha256": "294272ecf44637c62c2003de5a89e7167ff3f8d06ca490af9da2f78d2c0f8c46"
+        },
+        "study.zip": {
+          "bytes": 95142,
+          "sha256": "db20b14cb9974505368788010634670c7e2a4fa74258459c2f89b2137a30a570"
+        }
+      },
+      "november": {
+        "ccl26.zip": {
+          "bytes": "91224",
+          "file": "ccl26.zip",
+          "member": "ccl.txt",
+          "member_sha256": "6f24db6fe04a9a4c51ec4512b48f37543092fb066e076086547f522440921f69",
+          "rows": 8442,
+          "sha256": "1d1f9ade4a18d8961ce48ad86e30705651875c1f8c51b3ea7eb7d9eafcb29008",
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/ccl26.zip",
+          "accessed_utc_date": "2026-11-26"
+        },
+        "cm26.zip": {
+          "bytes": "883417",
+          "file": "cm26.zip",
+          "member": "cm.txt",
+          "member_sha256": "b4308e48ae95611af95e2eead8bae145c7c17f190647834790996015fe11e7cc",
+          "rows": 21123,
+          "sha256": "528364797ebd0786ce45c9e74d00ed6c2102d991eeb84d8106f5131262d31f6a",
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
+          "accessed_utc_date": "2026-11-26"
+        }
+      },
+      "reference": {
+        "committee_fields": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/",
+        "committee_types": "https://www.fec.gov/campaign-finance-data/committee-type-code-descriptions/",
+        "form_3x": "https://www.fec.gov/resources/cms-content/documents/fecfrm3xi.pdf",
+        "format_8_5": {
+          "sha256": "c667016493df28c186445201cf8a2bcff43563bccc41b75b2bcc06366b69132b",
+          "sheets": [
+            "HDR",
+            "F3X",
+            "F3",
+            "Sch A",
+            "Sch B"
+          ],
+          "url": "https://docquery.fec.gov/formatspecs/FEC_EFO_Format_Specifications.xlsx"
+        },
+        "party_codes": "https://www.fec.gov/campaign-finance-data/party-code-descriptions/",
+        "report_codes": "https://www.fec.gov/campaign-finance-data/report-type-code-descriptions/"
+      },
+      "revision": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "roster_date": "2026-11-26",
+      "study": {
+        "anthropac_gifts.tsv": {
+          "bytes": 23978,
+          "sha256": "09ec25ca32b28dd71f272e5f94dc1483260969a9c7bc41bf92b8d274108ca37c",
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/anthropac_gifts.tsv"
+        },
+        "members.tsv": {
+          "bytes": 22451,
+          "sha256": "0d5968a0f4c92d5fcf0c8488ec67c3f04d985fb862991c5129c43716a2717b2b",
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/members/members.tsv"
+        },
+        "panel2_pac_gifts_by_month.tsv": {
+          "bytes": 4293,
+          "sha256": "32553096de7c49aa1d6a9abefd5b87aee27b912c94908d209d04904c3af3c79f",
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/panel2_pac_gifts_by_month.tsv"
+        },
+        "panel2_pac_gifts_lines.tsv": {
+          "bytes": 555272,
+          "sha256": "de321714295ceba8aabe7201a5ed8b9a81236ea6930005d9598da39dfb10bc83",
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/panel2_pac_gifts_lines.tsv"
+        }
+      },
+      "manifest_sha256": "d59be35ec2cfc6596a090d0840a95ee5b5cd87c49d7bebb594e927fcea9f0278",
+      "coverage_from": "2026-04-03",
+      "coverage_through": "2026-11-23"
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "b1216ebddcb4e88f25eb1e5b7c984488246e996000adde87ce97e3bf0cfce04b",
+  "data_sha256": "af0bff3b635625fd93fd3b82cb774f3422164fb92d56f6145f2401b9868a55c0",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1840135,
-    "sha256": "7a6e9c8e9a736f70b0f50254ce9f3cd9a4efa3c45915e94bf4f32504c38d7c0a"
+    "bytes": 1899820,
+    "sha256": "fec75ee98c2250e5685b17ef526159f9767c55d2a88b27d6ecd489b8d944dea7"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -185,6 +413,7 @@
     "tables": [
       "ai-bill-sponsors",
       "ai-bills",
+      "anthropac-by-recipient-type",
       "banking-comparison",
       "banking-hearing",
       "bill-roles",
@@ -197,6 +426,7 @@
       "energy-members",
       "first-filed-then-amended",
       "funded-travel",
+      "giving-candidates",
       "giving-lines",
       "house-appearances",
       "house-china-huang-interview",
@@ -405,8 +635,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 21987328,
-    "sha256": "8b821ec105bb49ecce2f2e4af9a4222ba0f2a0f77f3d9f997d4102160071514b",
+    "bytes": 22347776,
+    "sha256": "4ea6c8c1e1b29d8fb28dc61224dc25182d7f7a14ad5aa1396c6643c35cae8895",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -414,6 +644,11 @@
     "pattern": "members/{member_key}.html",
     "count": 533,
     "continued": [
+      "members/cotton-2.html",
+      "members/husted-2.html",
+      "members/lieu-2.html",
+      "members/lujan-2.html",
+      "members/moody-2.html",
       "members/obernolte-2.html",
       "members/rounds-2.html",
       "members/warner-2.html"
@@ -422,7 +657,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 576
+    "urls": 581
   },
   "types": {
     "string": "Any text.",
@@ -544,8 +779,8 @@
       "path": "data/tables/contributions.csv",
       "about": "data/tables/contributions.md",
       "rows": 2100,
-      "bytes": 1889436,
-      "sha256": "4489ad0ec4e3a88f7275734da094e45bc89acccb86818328c188076aeabe6470",
+      "bytes": 1889419,
+      "sha256": "4a86f0b149079bba1c5083326822109f7a2142d53419ca82db26c80cdf82f36c",
       "key": [
         "record_key"
       ],
@@ -1059,13 +1294,13 @@
     {
       "name": "giving-by-category",
       "title": "Giving by category",
-      "one_row_is": "One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out.",
+      "one_row_is": "One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once with the study’s recorded adjustments.",
       "page": null,
       "path": "data/tables/giving-by-category.csv",
       "about": "data/tables/giving-by-category.md",
       "rows": 10,
-      "bytes": 2334,
-      "sha256": "bfae58f86b953deb35d57733c5050412bcd5c352e86df22b1c2d63d6c9efb5ce",
+      "bytes": 2594,
+      "sha256": "e02966498f0e3c8505556f53b4b8a70af1ee97c26c0a899481f2162d1bb7f17e",
       "key": [
         "category_key"
       ],
@@ -1084,12 +1319,12 @@
         {
           "name": "record_donors_usd",
           "type": "usd",
-          "meaning": "Federal gifts in this category by the record's donors, people who name Anthropic as employer on the line, each gift once, refunded money out."
+          "meaning": "Gifts by the record’s donors naming Anthropic as employer on the line, each counted once with the study’s recorded adjustments."
         },
         {
           "name": "outside_the_record_usd",
           "type": "usd",
-          "meaning": "Federal gifts in this category by people outside the record who name Anthropic as employer, refunded money out; the reconciliation of Dec. 18, 2026 is in its own column."
+          "meaning": "Gifts by people outside the record who name Anthropic as employer, after the study’s recorded adjustments. The reconciliation has a separate column."
         },
         {
           "name": "first_filed_nov29_to_dec9_2026_usd",
@@ -1099,7 +1334,7 @@
         {
           "name": "found_by_reconciliation_dec18_2026_usd",
           "type": "usd",
-          "meaning": "What the study's reconciliation of Dec. 18, 2026 with a count made by one method found in this category: lines naming Anthropic its tables did not hold, less refunds of those gifts, plus the cents of filed amounts its tables held in whole dollars."
+          "meaning": "Gifts added in the Dec. 18 reconciliation, with the refunds and cents corrections recorded then. This includes gift 3343 without its July refund."
         },
         {
           "name": "together_usd",
@@ -1119,12 +1354,12 @@
         {
           "name": "refunds_taken_out_usd",
           "type": "usd",
-          "meaning": "Refunded money taken out of this category, as a negative amount."
+          "meaning": "Refunds deducted by the study as negative amounts. The return of gift 3343 is absent."
         },
         {
           "name": "basis",
           "type": "string",
-          "meaning": "The counting rule in words: names Anthropic as employer on the line, refunded money out."
+          "meaning": "The line names Anthropic as employer. Only adjustments recorded by the study enter the amount."
         },
         {
           "name": "dated_from",
@@ -1137,7 +1372,7 @@
           "meaning": "Last date of filings received that the table counts."
         }
       ],
-      "note": "The givers column counts study groups whose net is positive in each category. Do not add the counts across categories. See giving-givers for the keys and giving-lines for each original spelling. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. Section 20 of the study (Dec. 19, 2026) calls for the category on the gift date. It moved gifts to two campaign committees that later became hybrid PACs to Candidates not in Congress (category_key candidates). Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026."
+      "note": "The givers column counts study groups whose net is positive in each category. Do not add the counts across categories. See giving-givers for the keys and giving-lines for each original spelling. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. Section 20 of the study (Dec. 19, 2026) calls for the category on the gift date. It moved gifts to two campaign committees that later became hybrid PACs to Candidates not in Congress (category_key candidates). Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-by-donor",
@@ -1211,7 +1446,7 @@
           "meaning": "This person's gifts in this part, period, category and basis, as the study gives them."
         }
       ],
-      "note": "Do not add it to the table above, and do not add the bases together."
+      "note": "Keep this table and its bases separate. The donor label for members_other_lines means outside the Members row. For Matt Gallivan, the −$512 whole-dollar line with a blank employer records the same refund as the $512.83 return. This line sits outside the count. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-refunds",
@@ -1288,7 +1523,8 @@
           "type": "url",
           "meaning": "FEC page of the committee in committee_id, whose receipt was refunded or reversed."
         }
-      ]
+      ],
+      "note": "The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct."
     },
     {
       "name": "giving-lines",
@@ -1367,7 +1603,7 @@
         {
           "name": "category_name",
           "type": "string",
-          "meaning": "Original handoff label. Use site_category for the current category wording, including the five conduit lines for members' committees."
+          "meaning": "Original label in the supplied line index. All five members_other_lines entries name Anthropic despite that label. Use site_category for the study’s category wording."
         },
         {
           "name": "kind_of_row",
@@ -1412,7 +1648,7 @@
         {
           "name": "usd_counted",
           "type": "usd",
-          "meaning": "Signed amount this row contributes to its category. Add this column once, including the adjustments."
+          "meaning": "Signed amount in the study. Sum once with its adjustments. The missing refund of gift 3343 is outside these rows."
         },
         {
           "name": "usd_as_filed",
@@ -1487,7 +1723,7 @@
         {
           "name": "site_category",
           "type": "string",
-          "meaning": "Site wording for the published category. See the exception for C00916437 in the table notes."
+          "meaning": "Site wording for the published category. See the table notes for C00916437 and the nominee receipts."
         },
         {
           "name": "recipient_name",
@@ -1555,7 +1791,7 @@
           "meaning": "Public FEC filing index for the reporting committee. Look for fec_file_number if a direct link does not open."
         }
       ],
-      "note": "Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026."
+      "note": "Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published. See also line 1361 for another nominee earmark under members_other_lines."
     },
     {
       "name": "giving-recipients",
@@ -1641,7 +1877,7 @@
           "meaning": "Net counted amount assigned to this committee across categories."
         }
       ],
-      "note": "Committees can appear in more than one category. A conduit may hold money for someone else. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026."
+      "note": "Committees can appear in more than one category. A conduit may hold money for someone else. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-givers",
@@ -1717,7 +1953,7 @@
           "meaning": "Signed net dollars in giving-lines for this study key."
         }
       ],
-      "note": "A name can refer to more than one person. One person may appear under more than one key. Use giver_id to count groups across all categories. Distinct display names and spellings on the original lines are different measures. Counted dollars already include adjustments. Do not combine these figures with the separate whole-person basis."
+      "note": "A name can refer to more than one person. One person may appear under more than one key. Use giver_id to count groups across all categories. Distinct display names and spellings on the original lines are different measures. Counted dollars already include adjustments. Do not combine these figures with the separate whole-person basis. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-giver-ranks",
@@ -1881,12 +2117,12 @@
         {
           "name": "members_other_lines_usd",
           "type": "usd",
-          "meaning": "Signed net dollars in the study category “Gifts sent through a conduit for members’ committees, not in the Members row”."
+          "meaning": "Study net for conduit entries outside the Members row. This includes a Senate nominee earmark on line 1361."
         },
         {
           "name": "held_for_nominee_usd",
           "type": "usd",
-          "meaning": "Signed net dollars in the study category “Gifts earmarked for a party’s nominee and held by the conduit”."
+          "meaning": "Study net in the nominee category. The count includes a refunded gift and does not show a current balance."
         },
         {
           "name": "other_usd",
@@ -1939,7 +2175,810 @@
           "meaning": "Committee at position 3 by net dollars. Signed amount assigned to that committee."
         }
       ],
-      "note": "Amounts are dollars including signed adjustments. Category columns partition the net. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines."
+      "note": "Amounts are dollars including signed adjustments. Category columns partition the net. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+    },
+    {
+      "name": "giving-candidates",
+      "title": "Federal candidates",
+      "one_row_is": "One Federal Election Commission candidate ID with direct campaign entries in the 2026 filing cycle. Personal gifts and AnthroPAC payments have separate net amounts.",
+      "page": "federal",
+      "path": "data/tables/giving-candidates.csv",
+      "about": "data/tables/giving-candidates.md",
+      "rows": 331,
+      "bytes": 172139,
+      "sha256": "d4964174ebf3001bca399282f7708c8c68b0d129060900b4580c0462d4813bed",
+      "key": [
+        "candidate_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 192,
+          "unmatched": 0,
+          "note": "Members on the Nov. 26, 2026 roster, matched by FEC ID."
+        },
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 192,
+          "unmatched": 0,
+          "note": "Same roster match, for the member profile."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "giving-recipients",
+          "to": [
+            "recipient_id"
+          ],
+          "matched": 298,
+          "unmatched": 33,
+          "note": "Partial. A PAC-only committee may have no personal entry. Count only the keys in line_nos."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "contributions",
+          "to": [
+            "payee_id"
+          ],
+          "matched": 191,
+          "unmatched": 140,
+          "note": "Partial. Count only the campaign payment and void keys in pac_record_keys."
+        }
+      ],
+      "columns": [
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "FEC candidate ID. One row per ID in the 2026 filing cycle."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Candidate name as printed in the FEC candidate master."
+        },
+        {
+          "name": "office",
+          "type": "id",
+          "meaning": "Office in the Nov. 26, 2026 master. H means House and S means Senate."
+        },
+        {
+          "name": "state",
+          "type": "id",
+          "meaning": "State of the office, from the candidate master."
+        },
+        {
+          "name": "district",
+          "type": "id",
+          "meaning": "District as printed, including leading zeros. Senate entries may use 00 or a blank."
+        },
+        {
+          "name": "party",
+          "type": "id",
+          "meaning": "FEC candidate party code in the Nov. 26, 2026 master."
+        },
+        {
+          "name": "cycle",
+          "type": "year",
+          "meaning": "FEC two-year reporting cycle containing the transactions."
+        },
+        {
+          "name": "candidate_election_year",
+          "type": "year",
+          "meaning": "Election year in the candidate master. It can differ from the cycle or the designation on a gift."
+        },
+        {
+          "name": "linked_election_years",
+          "type": "list",
+          "meaning": "All election years for the same ID and committee in the linkage file. Values use | as the separator."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "Receiving campaign committee. Match giving-lines.recipient_id or contributions.payee_id and the listed row keys."
+        },
+        {
+          "name": "designation",
+          "type": "string",
+          "meaning": "P for principal, A for authorized, historical for campaign status established by dated Forms 1 and 2."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Match to members.bioguide through the FEC candidate ID when on the frozen roster."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "Member page key on the Nov. 26, 2026 roster, when matched."
+        },
+        {
+          "name": "roster_status",
+          "type": "string",
+          "meaning": "Whether the candidate ID belongs to a member on that roster."
+        },
+        {
+          "name": "gift_lines",
+          "type": "integer",
+          "meaning": "Personal gift lines before adjustments. A return does not increase this count."
+        },
+        {
+          "name": "giver_count",
+          "type": "integer",
+          "meaning": "Distinct filed name groups with a positive net at this campaign. Do not add these counts across campaigns."
+        },
+        {
+          "name": "all_giver_groups",
+          "type": "integer",
+          "meaning": "All distinct study giver keys on assigned personal rows, including offsets."
+        },
+        {
+          "name": "personal_gift_amount_usd",
+          "type": "usd",
+          "meaning": "Sum of the signed counted column on personal gift lines before separate adjustments."
+        },
+        {
+          "name": "personal_refunds_usd",
+          "type": "usd",
+          "meaning": "Signed refunds on separate personal rows. Some gifts already reflect returns."
+        },
+        {
+          "name": "personal_shares_usd",
+          "type": "usd",
+          "meaning": "Signed deductions for repeated shares on any assigned personal rows."
+        },
+        {
+          "name": "personal_cents_usd",
+          "type": "usd",
+          "meaning": "Separate adjustments for filed cents assigned by the study."
+        },
+        {
+          "name": "personal_net_usd",
+          "type": "usd",
+          "meaning": "Net personal gifts assigned to the campaign, including recorded adjustments. The McBride total includes the first filing for line 1360."
+        },
+        {
+          "name": "pac_payments",
+          "type": "integer",
+          "meaning": "Positive payments by AnthroPAC to the campaign in the member source. Blank outside that source."
+        },
+        {
+          "name": "pac_positive_usd",
+          "type": "usd",
+          "meaning": "Positive campaign payment lines on AnthroPAC reports. Blank outside the member source."
+        },
+        {
+          "name": "pac_voids_usd",
+          "type": "usd",
+          "meaning": "Negative AnthroPAC payment lines, including voids. Blank outside the member source."
+        },
+        {
+          "name": "pac_net_usd",
+          "type": "usd",
+          "meaning": "Signed AnthroPAC payments in the member source. Never add to personal gifts. Blank outside that source."
+        },
+        {
+          "name": "pac_scope",
+          "type": "string",
+          "meaning": "Distinguishes outside the member source, no assigned row, fully offset, and positive net."
+        },
+        {
+          "name": "source_overlap",
+          "type": "string",
+          "meaning": "Channels with a positive assigned net. Neither means the assigned entries were fully offset."
+        },
+        {
+          "name": "source_rows",
+          "type": "string",
+          "meaning": "Channels with assigned rows, including entries later offset."
+        },
+        {
+          "name": "line_nos",
+          "type": "list",
+          "meaning": "Personal row keys in giving-lines.line_no, including adjustments. Values use | as the separator."
+        },
+        {
+          "name": "pac_record_keys",
+          "type": "list",
+          "meaning": "PAC row keys in contributions.record_key, including voids. Values use | as the separator."
+        },
+        {
+          "name": "last_item_date",
+          "type": "date",
+          "meaning": "Latest assigned transaction date including any return or correction."
+        },
+        {
+          "name": "files",
+          "type": "list",
+          "meaning": "FEC report numbers on assigned items, including conduits, notices and supplemental receipt or offset references. Values use | as the separator."
+        },
+        {
+          "name": "unnumbered_rows",
+          "type": "integer",
+          "meaning": "Assigned rows still lacking a numbered filing after matching FEC image, submission and report references."
+        },
+        {
+          "name": "last_report_archive_day",
+          "type": "date",
+          "meaning": "Latest first appearance in a daily FEC archive among numbered reports cited by assigned items."
+        },
+        {
+          "name": "last_report_files",
+          "type": "list",
+          "meaning": "All numbered reports tied on that latest archive day. Values use | as the separator."
+        },
+        {
+          "name": "last_report_urls",
+          "type": "list",
+          "meaning": "FEC filing links for those reports, in the same order. Values use | as the separator."
+        },
+        {
+          "name": "candidate_master_line",
+          "type": "integer",
+          "meaning": "One-based row in cn.txt of the Nov. 26 FEC candidate master."
+        },
+        {
+          "name": "committee_master_line",
+          "type": "integer",
+          "meaning": "One-based row in cm.txt of the Nov. 26 FEC committee master."
+        },
+        {
+          "name": "linkage_rows",
+          "type": "list",
+          "meaning": "One-based rows of ccl.txt in the Nov. 26 FEC linkage archive. Values use | as the separator."
+        },
+        {
+          "name": "linkage_ids",
+          "type": "list",
+          "meaning": "FEC linkage IDs in the same order as linkage_rows. Values use | as the separator."
+        },
+        {
+          "name": "registration_files",
+          "type": "list",
+          "meaning": "Additional FEC Form 1 and 2 filing numbers checked for this committee, including later changes. Values use | as the separator."
+        },
+        {
+          "name": "registration_note",
+          "type": "string",
+          "meaning": "A qualification on the dated registration or geography where needed."
+        },
+        {
+          "name": "candidate_url",
+          "type": "url",
+          "meaning": "FEC candidate page. The live record can change after this edition."
+        },
+        {
+          "name": "committee_url",
+          "type": "url",
+          "meaning": "FEC committee page. Names and types can change after the gift."
+        }
+      ],
+      "note": "Office, district, party and roster as of Nov. 26, 2026. The master election year can differ from the cycle and the gift designation. Personal gifts by people who list Anthropic as employer, from Jan. 1, 2025 in reports received through Dec. 9, 2026. AnthroPAC payment reports through Nov. 23, 2026 cover the member series only. Blank PAC fields mean outside that source. Zero may mean no assigned payment or full cancellation. source_overlap uses positive net amounts, source_rows uses presence before offsets. Keep the two sources separate. Split line_nos and pac_record_keys on | to match giving-lines.line_no and contributions.record_key. Only those keys count. Rows 587 and 1359 each count part of one Craig earmark. Joint, leadership, shared and conflicting registrations stay outside the direct totals. The published Other PACs category retains three June gifts to C00916437, then a Senate campaign committee. Last report covers only the entries counted here. We check when each filing first appeared in the daily FEC archive and show the latest of those dates. Registration statements and excluded gifts do not set this date. A conduit report or notice can set it. Districts come from the dated FEC candidate file. The linked statements cover selected registration changes. Individual statements or payment reports can list another district. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+    },
+    {
+      "name": "anthropac-by-recipient-type",
+      "title": "AnthroPAC payments by member",
+      "one_row_is": "One member of the Nov. 26, 2026 roster with AnthroPAC payments and voids by receiving committee type.",
+      "page": "federal",
+      "path": "data/tables/anthropac-by-recipient-type.csv",
+      "about": "data/tables/anthropac-by-recipient-type.md",
+      "rows": 533,
+      "bytes": 140030,
+      "sha256": "4fb0ebc5224dc0dfd851e5822bf800cc752fd10c6b72d6f6403ae92f40465c13",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 533,
+          "unmatched": 0,
+          "note": "All members of the Nov. 26, 2026 study roster."
+        },
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 533,
+          "unmatched": 0,
+          "note": "Use the same member key for the interactive profile."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Member ID on the November 26, 2026 roster. Joins members.bioguide."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "Site member key on the same roster. Joins members.member_key."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Member name from the study roster."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "House or Senate on the roster date."
+        },
+        {
+          "name": "state",
+          "type": "id",
+          "meaning": "State code on that roster."
+        },
+        {
+          "name": "party",
+          "type": "id",
+          "meaning": "Roster party code for the member. This is separate from the payment recipient’s party."
+        },
+        {
+          "name": "roster_date",
+          "type": "date",
+          "meaning": "Date used for membership in the study."
+        },
+        {
+          "name": "coverage_through",
+          "type": "date",
+          "meaning": "Last day covered by the selected AnthroPAC reports."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Values are “Positive net”, “Fully offset” and “No line”. The last means EM12 lists no payment. A zero can also mean a full offset."
+        },
+        {
+          "name": "payments",
+          "type": "integer",
+          "meaning": "Positive payment lines to the three member-linked committee types together."
+        },
+        {
+          "name": "positive_usd",
+          "type": "usd",
+          "meaning": "Positive payments before voids to the three member-linked committee types together."
+        },
+        {
+          "name": "void_count",
+          "type": "integer",
+          "meaning": "Void lines to the three member-linked committee types together."
+        },
+        {
+          "name": "voids_usd",
+          "type": "usd",
+          "meaning": "Signed amount of voids to the three member-linked committee types together. Already included in the net."
+        },
+        {
+          "name": "net_usd",
+          "type": "usd",
+          "meaning": "Payments after voids to the three member-linked committee types together."
+        },
+        {
+          "name": "campaign_payments",
+          "type": "integer",
+          "meaning": "Positive payment lines to the member-linked campaign committee."
+        },
+        {
+          "name": "campaign_positive_usd",
+          "type": "usd",
+          "meaning": "Positive payments before voids to the member-linked campaign committee."
+        },
+        {
+          "name": "campaign_void_count",
+          "type": "integer",
+          "meaning": "Void lines to the member-linked campaign committee."
+        },
+        {
+          "name": "campaign_voids_usd",
+          "type": "usd",
+          "meaning": "Signed amount of voids to the member-linked campaign committee. Already included in the net."
+        },
+        {
+          "name": "campaign_net_usd",
+          "type": "usd",
+          "meaning": "Payments after voids to the member-linked campaign committee."
+        },
+        {
+          "name": "campaign_ids",
+          "type": "list",
+          "meaning": "Distinct FEC payee IDs on campaign committee lines, including voids. Values use | as the separator."
+        },
+        {
+          "name": "campaign_keys",
+          "type": "list",
+          "meaning": "All campaign committee payment and void keys in contributions.record_key, in date order. Values use | as the separator."
+        },
+        {
+          "name": "leadership_payments",
+          "type": "integer",
+          "meaning": "Positive payment lines to the member-linked leadership PAC."
+        },
+        {
+          "name": "leadership_positive_usd",
+          "type": "usd",
+          "meaning": "Positive payments before voids to the member-linked leadership PAC."
+        },
+        {
+          "name": "leadership_void_count",
+          "type": "integer",
+          "meaning": "Void lines to the member-linked leadership PAC."
+        },
+        {
+          "name": "leadership_voids_usd",
+          "type": "usd",
+          "meaning": "Signed amount of voids to the member-linked leadership PAC. Already included in the net."
+        },
+        {
+          "name": "leadership_net_usd",
+          "type": "usd",
+          "meaning": "Payments after voids to the member-linked leadership PAC."
+        },
+        {
+          "name": "leadership_ids",
+          "type": "list",
+          "meaning": "Distinct FEC payee IDs on leadership PAC lines, including voids. Values use | as the separator."
+        },
+        {
+          "name": "leadership_keys",
+          "type": "list",
+          "meaning": "All leadership PAC payment and void keys in contributions.record_key, in date order. Values use | as the separator."
+        },
+        {
+          "name": "joint_payments",
+          "type": "integer",
+          "meaning": "Positive payment lines to the member-linked joint fundraising committee."
+        },
+        {
+          "name": "joint_positive_usd",
+          "type": "usd",
+          "meaning": "Positive payments before voids to the member-linked joint fundraising committee."
+        },
+        {
+          "name": "joint_void_count",
+          "type": "integer",
+          "meaning": "Void lines to the member-linked joint fundraising committee."
+        },
+        {
+          "name": "joint_voids_usd",
+          "type": "usd",
+          "meaning": "Signed amount of voids to the member-linked joint fundraising committee. Already included in the net."
+        },
+        {
+          "name": "joint_net_usd",
+          "type": "usd",
+          "meaning": "Payments after voids to the member-linked joint fundraising committee."
+        },
+        {
+          "name": "joint_ids",
+          "type": "list",
+          "meaning": "Distinct FEC payee IDs on joint fundraising committee lines, including voids. Values use | as the separator."
+        },
+        {
+          "name": "joint_keys",
+          "type": "list",
+          "meaning": "All joint fundraising committee payment and void keys in contributions.record_key, in date order. Values use | as the separator."
+        },
+        {
+          "name": "shared_keys",
+          "type": "list",
+          "meaning": "Campaign keys with competing candidate IDs. Retained in EM12 and left out of candidate totals. Values use | as the separator."
+        },
+        {
+          "name": "first_item",
+          "type": "date",
+          "meaning": "First dated item on the member’s lines, including any payment later voided."
+        },
+        {
+          "name": "last_item",
+          "type": "date",
+          "meaning": "Last dated item, including any void."
+        },
+        {
+          "name": "files",
+          "type": "list",
+          "meaning": "Distinct FEC report numbers supporting these rows. Values use | as the separator."
+        },
+        {
+          "name": "filing_urls",
+          "type": "list",
+          "meaning": "Official electronic filings, in the same order as files. Values use | as the separator."
+        }
+      ],
+      "note": "Use #/federal?view=pac-members&member={member_key}. AnthroPAC reports cover April 3 through Nov. 23, 2026. Campaign committees, leadership PACs and joint fundraisers are separate. A joint fundraiser may split a payment among participants. The signed lines already appear in contributions. Split each committee type’s keys on | and use contributions.record_key. Keep all voids. Zero can mean no entry or a full offset. EM12 includes two campaign payments whose committees have multiple candidate IDs. The candidate directory excludes those payments. Keep the overlapping views and personal gifts separate."
+    },
+    {
+      "name": "anthropac-other-payments",
+      "title": "Other AnthroPAC payments",
+      "one_row_is": "One contribution reported by AnthroPAC outside the study’s member ledger.",
+      "page": "federal",
+      "path": "data/tables/anthropac-other-payments.csv",
+      "about": "data/tables/anthropac-other-payments.md",
+      "rows": 11,
+      "bytes": 10007,
+      "sha256": "a635f4e1fd0f585f692b218c607266dd2478e9c00f2e01480a229efea2184a93",
+      "key": [
+        "record_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "record_key",
+          "type": "id",
+          "meaning": "Unique payment key made from the filing and transaction IDs. Outside the contributions table."
+        },
+        {
+          "name": "filer_id",
+          "type": "id",
+          "meaning": "FEC ID of the reporting PAC."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Payment date on AnthroPAC’s Schedule B."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Signed contribution on line 23. Count this payment once."
+        },
+        {
+          "name": "payee",
+          "type": "string",
+          "meaning": "Payee name as printed in the PAC’s report."
+        },
+        {
+          "name": "payee_id",
+          "type": "id",
+          "meaning": "Committee ID as filed on Schedule B. Blank when the reporting PAC supplied none."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Committee type using the payee ID and FEC registration. A payment without an ID uses its filed joint fundraiser purpose."
+        },
+        {
+          "name": "entity",
+          "type": "id",
+          "meaning": "Filed entity code. PTY means party, PAC means PAC and COM means committee."
+        },
+        {
+          "name": "candidate_as_filed",
+          "type": "id",
+          "meaning": "Beneficiary candidate ID on Schedule B. Blank on these payments."
+        },
+        {
+          "name": "election",
+          "type": "id",
+          "meaning": "Election code on this disbursement, blank where omitted."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "Payment purpose as filed."
+        },
+        {
+          "name": "category_code",
+          "type": "id",
+          "meaning": "Schedule B spending category. Keep leading zeros."
+        },
+        {
+          "name": "memo_code",
+          "type": "id",
+          "meaning": "Schedule B memo flag. Rows marked X do not count."
+        },
+        {
+          "name": "memo_text",
+          "type": "string",
+          "meaning": "Filed text. A memo description alone does not mark a memo-only entry."
+        },
+        {
+          "name": "party_code",
+          "type": "id",
+          "meaning": "Committee master party code for the recipient. Only DEM or REP on a party committee enters a party subtotal."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Official party code label. A blank affiliation stays unassigned."
+        },
+        {
+          "name": "party_basis",
+          "type": "string",
+          "meaning": "Basis for the party subtotal or why this payment is outside both."
+        },
+        {
+          "name": "profile_id",
+          "type": "id",
+          "meaning": "ID used for the FEC profile. For Receipt ID only this is a separate filing reference."
+        },
+        {
+          "name": "profile_url",
+          "type": "url",
+          "meaning": "FEC committee profile for profile_id in the 2026 cycle."
+        },
+        {
+          "name": "registered_name",
+          "type": "string",
+          "meaning": "Committee master name for profile_id."
+        },
+        {
+          "name": "committee_type",
+          "type": "id",
+          "meaning": "Committee master type for profile_id. Y is a qualified party committee. Q and N are PAC codes."
+        },
+        {
+          "name": "designation",
+          "type": "id",
+          "meaning": "FEC designation for profile_id. J means joint fundraiser, D leadership PAC, B lobbyist or registrant PAC and U unauthorized."
+        },
+        {
+          "name": "master_line",
+          "type": "integer",
+          "meaning": "One-based row of cm.txt in the November 26, 2026 cm26.zip."
+        },
+        {
+          "name": "confirm_line",
+          "type": "integer",
+          "meaning": "Matching row in the December 17, 2026 cm26.zip."
+        },
+        {
+          "name": "file_number",
+          "type": "id",
+          "meaning": "AnthroPAC report number."
+        },
+        {
+          "name": "transaction_id",
+          "type": "id",
+          "meaning": "Schedule B transaction ID in that filing."
+        },
+        {
+          "name": "line_no",
+          "type": "integer",
+          "meaning": "One-based physical line in the .fec file, including the header."
+        },
+        {
+          "name": "schedule",
+          "type": "id",
+          "meaning": "SB23 is the contribution line on Form 3X Schedule B."
+        },
+        {
+          "name": "form",
+          "type": "id",
+          "meaning": "Filed form and version. F3XN denotes an original Form 3X."
+        },
+        {
+          "name": "report_code",
+          "type": "id",
+          "meaning": "FEC report code. The report month may follow the payment month."
+        },
+        {
+          "name": "report_type",
+          "type": "string",
+          "meaning": "FEC label for the payer’s report code."
+        },
+        {
+          "name": "coverage_from",
+          "type": "date",
+          "meaning": "First date covered by that report."
+        },
+        {
+          "name": "coverage_through",
+          "type": "date",
+          "meaning": "Last date covered by that report."
+        },
+        {
+          "name": "archive_day",
+          "type": "date",
+          "meaning": "Date of the daily FEC archive containing the filing."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Original .fec file for the payer."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "FEC browser view for that report number."
+        },
+        {
+          "name": "evidence",
+          "type": "string",
+          "meaning": "Both filings, Sender ID only, or Receipt ID only. Every row rests on the payer’s own filing."
+        },
+        {
+          "name": "evidence_note",
+          "type": "string",
+          "meaning": "ID match and any limitation. A missing match cannot establish nonreceipt."
+        },
+        {
+          "name": "receipt_filer",
+          "type": "id",
+          "meaning": "ID on the supporting recipient report, where available."
+        },
+        {
+          "name": "receipt_date",
+          "type": "date",
+          "meaning": "Date on that separate receipt, which may differ from the payment date."
+        },
+        {
+          "name": "receipt_file",
+          "type": "id",
+          "meaning": "Latest selected recipient report with the PAC ID and amount. Never count it as another payment."
+        },
+        {
+          "name": "receipt_line",
+          "type": "integer",
+          "meaning": "One-based line of the supporting receipt, including the file header."
+        },
+        {
+          "name": "receipt_transaction",
+          "type": "id",
+          "meaning": "Transaction ID of the supporting receipt."
+        },
+        {
+          "name": "receipt_schedule",
+          "type": "id",
+          "meaning": "Schedule A line on the recipient’s report."
+        },
+        {
+          "name": "receipt_form",
+          "type": "id",
+          "meaning": "Form as submitted. F3XA denotes an amendment."
+        },
+        {
+          "name": "receipt_report_code",
+          "type": "id",
+          "meaning": "FEC report code of the supporting receipt."
+        },
+        {
+          "name": "receipt_report_type",
+          "type": "string",
+          "meaning": "FEC label of the recipient report."
+        },
+        {
+          "name": "receipt_amends",
+          "type": "id",
+          "meaning": "Superseded recipient report number, if amended. Do not count both versions."
+        },
+        {
+          "name": "receipt_url",
+          "type": "url",
+          "meaning": "Original electronic filing containing the receipt."
+        },
+        {
+          "name": "examined_files",
+          "type": "list",
+          "meaning": "Selected recipient reports covering June 29 through November 23, ordered by coverage. Values use | as the separator."
+        }
+      ],
+      "note": "Use #/federal?view=pac-other&payment={record_key}. AnthroPAC reports cover April 3 through Nov. 23, 2026. Count only the PAC payment. The party subtotals use payee IDs on payments marked PTY with FEC type Y and party DEM or REP. A blank party stays unassigned. When the payment lacks an ID, profile_id is a separate reference from a receipt with a different date and address. Keep evidence_note with the profile. Recipient reports and amendments supply context only. An unmatched ID leaves receipt unconfirmed."
     },
     {
       "name": "panels",
