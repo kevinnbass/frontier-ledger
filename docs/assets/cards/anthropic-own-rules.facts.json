@@ -1,0 +1,148 @@
+{
+ "card": "anthropic-own-rules",
+ "files_read": {
+  "data/tables/anthropic-own-rules.csv": "c17e06542b723bf6792b3f991df996e89f03564ec2fd1d2203607f3a4b073a56"
+ },
+ "texts": [
+  "Anthropic’s Responsible Scaling Policy",
+  "When does Anthropic promise to delay an AI model release?",
+  "2 of 3",
+  "competitor scenarios call for a delay if needed",
+  "Situation",
+  "What the policy says",
+  "Clear evidence no rival is close",
+  "While Anthropic sees a significant lead, delay as needed to make a strong case that catastrophic risk is contained.",
+  "Strong evidence about peers",
+  "If all peers can make that case, delay as needed to match or exceed their overall risk reduction.",
+  "Strong evidence of a better safeguard",
+  "If cost or effort is similar or lower, work hard to match or beat a rival’s major gain on a priority risk. No automatic delay.",
+  "The pledges cover development and deployment of models Anthropic judges highly capable. In the first case, Anthropic has or is about to have one. Here, peers are rivals that have one or will soon. Other safety pauses remain possible.",
+  "Anthropic’s Responsible Scaling Policy v3.4, Appendix A. Effective July 8, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "issuer": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead"
+   ],
+   "arithmetic": "the one value of issuer over rows where {\"version\": \"3.4\", \"clause\": \"lead\"}"
+  },
+  "policy": {
+   "value": "Responsible Scaling Policy",
+   "format": "raw",
+   "shown": "Responsible Scaling Policy",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead"
+   ],
+   "arithmetic": "the one value of policy over rows where {\"version\": \"3.4\", \"clause\": \"lead\"}"
+  },
+  "latest": {
+   "value": "3.4",
+   "format": "raw",
+   "shown": "3.4",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead"
+   ],
+   "arithmetic": "the one value of version over rows where {\"version\": \"3.4\", \"clause\": \"lead\"}"
+  },
+  "latest_day": {
+   "value": "2026-07-08",
+   "format": "date",
+   "shown": "July 8, 2026",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead"
+   ],
+   "arithmetic": "the one value of effective over rows where {\"version\": \"3.4\", \"clause\": \"lead\"}"
+  },
+  "scenarios": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead",
+    "3.4|peers",
+    "3.4|measure"
+   ],
+   "arithmetic": "count of rows over rows where {\"version\": \"3.4\", \"role\": \"Competitors\"}"
+  },
+  "delays": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead",
+    "3.4|peers"
+   ],
+   "arithmetic": "count of rows over rows where {\"version\": \"3.4\", \"role\": \"Competitors\", \"delay\": \"As needed\"}"
+  },
+  "r1.short_case": {
+   "value": "Clear evidence no rival is close",
+   "format": "raw",
+   "shown": "Clear evidence no rival is close",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead"
+   ],
+   "arithmetic": "column short_case of row 1 in the table's order"
+  },
+  "r1.short_action": {
+   "value": "While Anthropic sees a significant lead, delay as needed to make a strong case that catastrophic risk is contained.",
+   "format": "raw",
+   "shown": "While Anthropic sees a significant lead, delay as needed to make a strong case that catastrophic risk is contained.",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|lead"
+   ],
+   "arithmetic": "column short_action of row 1 in the table's order"
+  },
+  "r2.short_case": {
+   "value": "Strong evidence about peers",
+   "format": "raw",
+   "shown": "Strong evidence about peers",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|peers"
+   ],
+   "arithmetic": "column short_case of row 2 in the table's order"
+  },
+  "r2.short_action": {
+   "value": "If all peers can make that case, delay as needed to match or exceed their overall risk reduction.",
+   "format": "raw",
+   "shown": "If all peers can make that case, delay as needed to match or exceed their overall risk reduction.",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|peers"
+   ],
+   "arithmetic": "column short_action of row 2 in the table's order"
+  },
+  "r3.short_case": {
+   "value": "Strong evidence of a better safeguard",
+   "format": "raw",
+   "shown": "Strong evidence of a better safeguard",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|measure"
+   ],
+   "arithmetic": "column short_case of row 3 in the table's order"
+  },
+  "r3.short_action": {
+   "value": "If cost or effort is similar or lower, work hard to match or beat a rival’s major gain on a priority risk. No automatic delay.",
+   "format": "raw",
+   "shown": "If cost or effort is similar or lower, work hard to match or beat a rival’s major gain on a priority risk. No automatic delay.",
+   "source": "anthropic-own-rules",
+   "rows": [
+    "3.4|measure"
+   ],
+   "arithmetic": "column short_action of row 3 in the table's order"
+  }
+ }
+}

@@ -37,7 +37,14 @@ function givRefundsSay(){
   return `<b>Refunds the study deducted.</b> ${cash(r.usd)} in ${count(r.cases)} cases: Members of Congress ${cash(by.members)}; candidates not in Congress ${cash(by.candidates)}; joint fundraising committees ${cash(by.joint_other)}; and ${cash(by.members_other_lines)} on a line naming no employer. Of it, ${cash(r.off)} was on lines that name no employer or another one, which are apart from this table; ${cash(sum(found,x=>x.usd))} is ${wordCount(found.length,'refund')} of gifts the reconciliation found, entered with them.`;
 }
 const givRefundCsv=r=>({person_key:r.giver,part:giving.parts[r.part],category_key:r.k,category:givDonorName(r.k,r.b==='back'),refunded_usd:(r.usd/100).toFixed(2),committee_id:r.cid,
-  basis:givBasisWords[r.b],filing_lines:r.lines,committee_page:fecCommittee(r.cid)});
+  basis:givBasisWords[r.b],filing_lines:r.lines,committee_page:fecCommittee(r.cid),
+  ...givCampaignStudy(r)});
+function givCampaignStudy(r){
+  // The campaign series is distinct from this ActBlue reversal. A link adds no dollar or case.
+  const match=r.cid==='C00843391'&&r.giver==='MARKOV,TODOR'&&r.k==='members'&&r.b==='back'&&
+    r.lines.includes('f2033365 l14411940 ');
+  return {committee_label:match?'Lisa Blunt Rochester for Senate':'',campaign_study_url:match?'https://kevinnbass.github.io/frontier-ledger/analysis/blunt-rochester-refunds.html':''};
+}
 const givDates=()=>`Gifts dated ${givDate(givQ.from)} or later, ${givReceived}.`;
 const givCsv=r=>({category_key:r.k,category:r.name,record_donors_usd:(r.record/100).toFixed(2),outside_the_record_usd:(r.outside/100).toFixed(2),first_filed_nov29_to_dec9_2026_usd:(r.late/100).toFixed(2),found_by_reconciliation_dec18_2026_usd:(r.found/100).toFixed(2),together_usd:(r.both/100).toFixed(2),givers:r.givers,lines:r.lines,
   refunds_taken_out_usd:(r.back/100).toFixed(2),basis:'names Anthropic as employer on the line, with the study’s recorded adjustments only',dated_from:givQ.from,filings_received_to:givQ.received});

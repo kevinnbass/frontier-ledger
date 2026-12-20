@@ -267,7 +267,7 @@ const sections=[
     {path:'government',label:'Overview',line:()=>'Who moved between government and Anthropic'},
     {path:'government/people',label:'Former officials',line:()=>count(govAround.length)+' people who held federal posts'},
     {path:'government/timeline',label:'Timeline',line:()=>count(gov.events.length)+' dated events'},
-    {path:'government/biden',label:'Biden’s AI officials',line:()=>'Where they went next'},
+    {path:'government/biden',label:'Biden officials',line:()=>'Main roles listed for selected officials'},
     {path:'government/firms',label:'Firms and offices',line:()=>'Every lobbying report for Anthropic since 2023'}]},
   {path:'safety',label:'AI safety',scope:['network'],owns:'safety',tabs:[
     {path:'safety',label:'Overview',line:()=>usd(safeTotal)+' from one funder'},

@@ -1,0 +1,192 @@
+{
+ "card": "slotkin-ai-committee",
+ "files_read": {
+  "data/tables/slotkin-ai-committee.csv": "bd7281d29e32c0267b6731d37eb640c8239114da8fb9c73f34334bcf70761382"
+ },
+ "texts": [
+  "AI oversight in Congress",
+  "Elissa Slotkin proposed a joint House and Senate committee on AI",
+  "18",
+  "Seats proposed on Dec. 2, 2026, with 10 Democrats and eight Republicans",
+  "Date",
+  "Record",
+  "What Slotkin said",
+  "Dec. 2, 2026",
+  "Rules proposal",
+  "Proposed a panel to draft legislation for both chambers.",
+  "Dec. 7, 2026",
+  "Public plan",
+  "Paired the panel with an AI Bill of Rights.",
+  "Dec. 10, 2026",
+  "Office statement",
+  "Said the incoming Senate Democratic caucus voted for the panel.",
+  "The Dec. 10, 2026 statement gave no tally or final rule text. Her letter said both chambers would need to act.",
+  "The four records from Elissa Slotkin’s office include her letter, plan, fact sheet and statement.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "joint_draft": {
+   "value": "2026-12-02",
+   "format": "date",
+   "shown": "Dec. 2, 2026",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "the one value of date over rows where {\"source_id\": \"S17\"}"
+  },
+  "joint_vote": {
+   "value": "2026-12-10",
+   "format": "date",
+   "shown": "Dec. 10, 2026",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S01"
+   ],
+   "arithmetic": "the one value of date over rows where {\"source_id\": \"S01\"}"
+  },
+  "joint_seats": {
+   "value": "18",
+   "format": "raw",
+   "shown": "18",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "the one value of seats over rows where {\"source_id\": \"S17\"}"
+  },
+  "joint_democrats": {
+   "value": "10",
+   "format": "raw",
+   "shown": "10",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "the one value of democrats over rows where {\"source_id\": \"S17\"}"
+  },
+  "joint_republicans": {
+   "value": "8",
+   "format": "words",
+   "shown": "eight",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "the one value of republicans over rows where {\"source_id\": \"S17\"}"
+  },
+  "joint_slotkin": {
+   "value": "Elissa Slotkin",
+   "format": "raw",
+   "shown": "Elissa Slotkin",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "the one value of member over rows where {\"source_id\": \"S17\"}"
+  },
+  "joint_records": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17",
+    "S07",
+    "S08",
+    "S01"
+   ],
+   "arithmetic": "count of rows over rows where {\"member_key\": \"slotkin\"}"
+  },
+  "r1.date_label": {
+   "value": "Dec. 2, 2026",
+   "format": "raw",
+   "shown": "Dec. 2, 2026",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "column date_label of row 1 in the table's order"
+  },
+  "r1.stage": {
+   "value": "Rules proposal",
+   "format": "raw",
+   "shown": "Rules proposal",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "column stage of row 1 in the table's order"
+  },
+  "r1.short": {
+   "value": "Proposed a panel to draft legislation for both chambers.",
+   "format": "raw",
+   "shown": "Proposed a panel to draft legislation for both chambers.",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S17"
+   ],
+   "arithmetic": "column short of row 1 in the table's order"
+  },
+  "r2.date_label": {
+   "value": "Dec. 7, 2026",
+   "format": "raw",
+   "shown": "Dec. 7, 2026",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S07"
+   ],
+   "arithmetic": "column date_label of row 2 in the table's order"
+  },
+  "r2.stage": {
+   "value": "Public plan",
+   "format": "raw",
+   "shown": "Public plan",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S07"
+   ],
+   "arithmetic": "column stage of row 2 in the table's order"
+  },
+  "r2.short": {
+   "value": "Paired the panel with an AI Bill of Rights.",
+   "format": "raw",
+   "shown": "Paired the panel with an AI Bill of Rights.",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S07"
+   ],
+   "arithmetic": "column short of row 2 in the table's order"
+  },
+  "r3.date_label": {
+   "value": "Dec. 10, 2026",
+   "format": "raw",
+   "shown": "Dec. 10, 2026",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S01"
+   ],
+   "arithmetic": "column date_label of row 3 in the table's order"
+  },
+  "r3.stage": {
+   "value": "Office statement",
+   "format": "raw",
+   "shown": "Office statement",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S01"
+   ],
+   "arithmetic": "column stage of row 3 in the table's order"
+  },
+  "r3.short": {
+   "value": "Said the incoming Senate Democratic caucus voted for the panel.",
+   "format": "raw",
+   "shown": "Said the incoming Senate Democratic caucus voted for the panel.",
+   "source": "slotkin-ai-committee",
+   "rows": [
+    "S01"
+   ],
+   "arithmetic": "column short of row 3 in the table's order"
+  }
+ }
+}

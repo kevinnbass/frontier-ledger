@@ -1,0 +1,354 @@
+{
+ "card": "cotton-three-listed-bills",
+ "files_read": {
+  "data/tables/cotton-bill-mentions.csv": "e559c18b8364f018bbf1ef823c7217a4dfe9ba28f1ab70155a4666bfb632a742"
+ },
+ "texts": [
+  "Lobbying for Anthropic · 2026 Q2 and 2026 Q3",
+  "Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor",
+  "14",
+  "bill references across nine activities in five reports.",
+  "References by bill",
+  "S. 1705 · Chip security",
+  "9",
+  "S. 4615 · Intelligence authorization",
+  "3",
+  "S. 3741 · Biosecurity",
+  "2",
+  "An activity can name several bills. The references give no position.",
+  "Federal lobbying reports · Read Dec. 9, 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "member": {
+   "value": "Tom Cotton",
+   "format": "raw",
+   "shown": "Tom Cotton",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "the one value of member"
+  },
+  "selected": {
+   "value": 3,
+   "format": "cwords",
+   "shown": "Three",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "distinct bill"
+  },
+  "first_period": {
+   "value": "2026 Q2",
+   "format": "raw",
+   "shown": "2026 Q2",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "smallest of quarter"
+  },
+  "last_period": {
+   "value": "2026 Q3",
+   "format": "raw",
+   "shown": "2026 Q3",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "largest of quarter"
+  },
+  "reports": {
+   "value": 5,
+   "format": "words",
+   "shown": "five",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "distinct filing_uuid"
+  },
+  "activities": {
+   "value": 9,
+   "format": "words",
+   "shown": "nine",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "distinct activity_id"
+  },
+  "mentions": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "reports_read": {
+   "value": "2026-12-09",
+   "format": "date",
+   "shown": "Dec. 9, 2026",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "the one value of reports_read"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741",
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "count of distinct bill_label"
+  },
+  "bar1.label": {
+   "value": "S. 1705 · Chip security",
+   "format": "raw",
+   "shown": "S. 1705 · Chip security",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705"
+   ],
+   "arithmetic": "value of bill_label, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705"
+   ],
+   "arithmetic": "count of rows where bill_label is S. 1705 · Chip security"
+  },
+  "bar1.count": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 1705",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 1705",
+    "9389667a-a5ea-4572-bf77-a71207627990|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 1705",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|3|S. 1705",
+    "7c921e66-2c9a-4838-afc6-82fc4633c673|1|S. 1705",
+    "2cc797fa-e091-4272-96a3-bc0f11dc1c3e|1|S. 1705"
+   ],
+   "arithmetic": "count of rows where bill_label is S. 1705 · Chip security"
+  },
+  "bar2.label": {
+   "value": "S. 4615 · Intelligence authorization",
+   "format": "raw",
+   "shown": "S. 4615 · Intelligence authorization",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "value of bill_label, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "count of rows where bill_label is S. 4615 · Intelligence authorization"
+  },
+  "bar2.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "812e5787-90df-48ef-a801-500468d63047|1|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|2|S. 4615",
+    "812e5787-90df-48ef-a801-500468d63047|3|S. 4615"
+   ],
+   "arithmetic": "count of rows where bill_label is S. 4615 · Intelligence authorization"
+  },
+  "bar3.label": {
+   "value": "S. 3741 · Biosecurity",
+   "format": "raw",
+   "shown": "S. 3741 · Biosecurity",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741"
+   ],
+   "arithmetic": "value of bill_label, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741"
+   ],
+   "arithmetic": "count of rows where bill_label is S. 3741 · Biosecurity"
+  },
+  "bar3.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "cotton-bill-mentions",
+   "rows": [
+    "d0b9f104-2212-4fcc-8304-5c978c366768|1|S. 3741",
+    "d0b9f104-2212-4fcc-8304-5c978c366768|2|S. 3741"
+   ],
+   "arithmetic": "count of rows where bill_label is S. 3741 · Biosecurity"
+  }
+ }
+}

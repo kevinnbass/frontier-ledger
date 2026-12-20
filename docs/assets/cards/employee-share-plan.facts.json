@@ -1,0 +1,221 @@
+{
+ "card": "employee-share-plan",
+ "files_read": {
+  "data/tables/employee-share-plan.csv": "d99f137b84373bbec32f55334ae71b6625a4180fd54f21830ff4b72693955f9a"
+ },
+ "texts": [
+  "Default match per donated share equivalent",
+  "How does Anthropic match employee donations?",
+  "3",
+  "Nonvoting shares for offer letters received before May 17, 2024",
+  "1",
+  "Nonvoting share for offer letters received on or after May 17, 2024",
+  "Decision",
+  "Who has a say",
+  "First recipient",
+  "The board or its committee approves who can receive shares.",
+  "Onward grant",
+  "The participant generally directs a fund’s onward grant.",
+  "Company match",
+  "The board or its committee picks the first recipient of the match.",
+  "Voting rights",
+  "The CEO normally holds the proxy on covered shares at two funds.",
+  "Final recipient",
+  "These filings do not trace a gift to its final recipient.",
+  "The administrator can change the terms. The company may make some or all of its match in cash.",
+  "Anthropic’s plan and proxy agreements filed Oct. 26, 2026 and prospectus dated Nov. 18, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "company": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "employee-share-plan",
+   "rows": [
+    "S1",
+    "S2",
+    "S3A",
+    "S3B",
+    "S4",
+    "S5",
+    "S6A",
+    "S6B",
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "arithmetic": "the one value of company"
+  },
+  "legacy_rate": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3B"
+   ],
+   "arithmetic": "sum of legacy_rate over rows where {\"cell_id\": \"S3B\"}"
+  },
+  "standard_rate": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3B"
+   ],
+   "arithmetic": "sum of standard_rate over rows where {\"cell_id\": \"S3B\"}"
+  },
+  "offer_cutoff": {
+   "value": "2024-05-17",
+   "format": "date",
+   "shown": "May 17, 2024",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3B"
+   ],
+   "arithmetic": "the one value of offer_cutoff over rows where {\"cell_id\": \"S3B\"}"
+  },
+  "filed": {
+   "value": "2026-10-26",
+   "format": "date",
+   "shown": "Oct. 26, 2026",
+   "source": "employee-share-plan",
+   "rows": [
+    "S1",
+    "S2",
+    "S3A",
+    "S3B",
+    "S4",
+    "S5",
+    "S6A",
+    "S6B",
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "arithmetic": "the one value of filed"
+  },
+  "prospectus_date": {
+   "value": "2026-11-18",
+   "format": "date",
+   "shown": "Nov. 18, 2026",
+   "source": "employee-share-plan",
+   "rows": [
+    "S1",
+    "S2",
+    "S3A",
+    "S3B",
+    "S4",
+    "S5",
+    "S6A",
+    "S6B",
+    "N1",
+    "N2",
+    "N3"
+   ],
+   "arithmetic": "the one value of prospectus_date"
+  },
+  "r1.topic": {
+   "value": "First recipient",
+   "format": "raw",
+   "shown": "First recipient",
+   "source": "employee-share-plan",
+   "rows": [
+    "S2"
+   ],
+   "arithmetic": "column topic of row 1 in the table's order"
+  },
+  "r1.card_line": {
+   "value": "The board or its committee approves who can receive shares.",
+   "format": "raw",
+   "shown": "The board or its committee approves who can receive shares.",
+   "source": "employee-share-plan",
+   "rows": [
+    "S2"
+   ],
+   "arithmetic": "column card_line of row 1 in the table's order"
+  },
+  "r2.topic": {
+   "value": "Onward grant",
+   "format": "raw",
+   "shown": "Onward grant",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3A"
+   ],
+   "arithmetic": "column topic of row 2 in the table's order"
+  },
+  "r2.card_line": {
+   "value": "The participant generally directs a fund’s onward grant.",
+   "format": "raw",
+   "shown": "The participant generally directs a fund’s onward grant.",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3A"
+   ],
+   "arithmetic": "column card_line of row 2 in the table's order"
+  },
+  "r3.topic": {
+   "value": "Company match",
+   "format": "raw",
+   "shown": "Company match",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3B"
+   ],
+   "arithmetic": "column topic of row 3 in the table's order"
+  },
+  "r3.card_line": {
+   "value": "The board or its committee picks the first recipient of the match.",
+   "format": "raw",
+   "shown": "The board or its committee picks the first recipient of the match.",
+   "source": "employee-share-plan",
+   "rows": [
+    "S3B"
+   ],
+   "arithmetic": "column card_line of row 3 in the table's order"
+  },
+  "r4.topic": {
+   "value": "Voting rights",
+   "format": "raw",
+   "shown": "Voting rights",
+   "source": "employee-share-plan",
+   "rows": [
+    "S4"
+   ],
+   "arithmetic": "column topic of row 4 in the table's order"
+  },
+  "r4.card_line": {
+   "value": "The CEO normally holds the proxy on covered shares at two funds.",
+   "format": "raw",
+   "shown": "The CEO normally holds the proxy on covered shares at two funds.",
+   "source": "employee-share-plan",
+   "rows": [
+    "S4"
+   ],
+   "arithmetic": "column card_line of row 4 in the table's order"
+  },
+  "r5.topic": {
+   "value": "Final recipient",
+   "format": "raw",
+   "shown": "Final recipient",
+   "source": "employee-share-plan",
+   "rows": [
+    "S6B"
+   ],
+   "arithmetic": "column topic of row 5 in the table's order"
+  },
+  "r5.card_line": {
+   "value": "These filings do not trace a gift to its final recipient.",
+   "format": "raw",
+   "shown": "These filings do not trace a gift to its final recipient.",
+   "source": "employee-share-plan",
+   "rows": [
+    "S6B"
+   ],
+   "arithmetic": "column card_line of row 5 in the table's order"
+  }
+ }
+}

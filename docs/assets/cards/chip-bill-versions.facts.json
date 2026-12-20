@@ -1,0 +1,227 @@
+{
+ "card": "chip-bill-versions",
+ "files_read": {
+  "data/tables/chip-bill-versions.csv": "c0116a83ac9e7069fb33223b09fb36f236eeaa162bb0986c7aef64a28c0a62a7"
+ },
+ "texts": [
+  "Chip Security Act",
+  "The House defense bill would allow alternatives to chip location checks",
+  "180 days",
+  "Deadline after enactment in S. 1705 and H.R. 3447",
+  "1 year",
+  "Deadline in the substitute and the House defense bill",
+  "Date",
+  "Text",
+  "Location checks",
+  "May 8, 2025",
+  "S. 1705",
+  "Required for covered products",
+  "May 15, 2025",
+  "H.R. 3447",
+  "Required for covered products",
+  "March 26, 2026",
+  "House substitute",
+  "One option to check for illegal diversion",
+  "Dec. 8, 2026",
+  "House defense bill",
+  "One option to check for illegal diversion",
+  "All four texts would let officials keep location records. The deadlines are for requiring an initial check.",
+  "S. 1705, H.R. 3447, the House substitute at markup and the defense text as introduced, dated Dec. 8, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "chip_security": {
+   "value": "Chip Security Act",
+   "format": "raw",
+   "shown": "Chip Security Act",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-A"
+   ],
+   "arithmetic": "the one value of proposal over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-A\"}"
+  },
+  "chip_senate": {
+   "value": "S. 1705",
+   "format": "raw",
+   "shown": "S. 1705",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-A"
+   ],
+   "arithmetic": "the one value of reference over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-A\"}"
+  },
+  "chip_house": {
+   "value": "H.R. 3447",
+   "format": "raw",
+   "shown": "H.R. 3447",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-B"
+   ],
+   "arithmetic": "the one value of reference over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-B\"}"
+  },
+  "chip_defense_date": {
+   "value": "2026-12-08",
+   "format": "date",
+   "shown": "Dec. 8, 2026",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-D"
+   ],
+   "arithmetic": "the one value of date over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-D\"}"
+  },
+  "chip_old_time": {
+   "value": "180 days",
+   "format": "raw",
+   "shown": "180 days",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R4-A"
+   ],
+   "arithmetic": "the one value of value over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R4-A\"}"
+  },
+  "chip_new_time": {
+   "value": "1 year",
+   "format": "raw",
+   "shown": "1 year",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R4-D"
+   ],
+   "arithmetic": "the one value of value over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R4-D\"}"
+  },
+  "chip_texts": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-A",
+    "chip_security_act|R1-B",
+    "chip_security_act|R1-C",
+    "chip_security_act|R1-D"
+   ],
+   "arithmetic": "count of rows over rows where {\"entry\": \"chip_security_act\", \"row_code\": \"R1\"}"
+  },
+  "r1.date_label": {
+   "value": "May 8, 2025",
+   "format": "raw",
+   "shown": "May 8, 2025",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-A"
+   ],
+   "arithmetic": "column date_label of row 1 in the table's order"
+  },
+  "r1.label": {
+   "value": "S. 1705",
+   "format": "raw",
+   "shown": "S. 1705",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-A"
+   ],
+   "arithmetic": "column label of row 1 in the table's order"
+  },
+  "r1.reading": {
+   "value": "Required for covered products",
+   "format": "raw",
+   "shown": "Required for covered products",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-A"
+   ],
+   "arithmetic": "column reading of row 1 in the table's order"
+  },
+  "r2.date_label": {
+   "value": "May 15, 2025",
+   "format": "raw",
+   "shown": "May 15, 2025",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-B"
+   ],
+   "arithmetic": "column date_label of row 2 in the table's order"
+  },
+  "r2.label": {
+   "value": "H.R. 3447",
+   "format": "raw",
+   "shown": "H.R. 3447",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-B"
+   ],
+   "arithmetic": "column label of row 2 in the table's order"
+  },
+  "r2.reading": {
+   "value": "Required for covered products",
+   "format": "raw",
+   "shown": "Required for covered products",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-B"
+   ],
+   "arithmetic": "column reading of row 2 in the table's order"
+  },
+  "r3.date_label": {
+   "value": "March 26, 2026",
+   "format": "raw",
+   "shown": "March 26, 2026",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-C"
+   ],
+   "arithmetic": "column date_label of row 3 in the table's order"
+  },
+  "r3.label": {
+   "value": "House substitute",
+   "format": "raw",
+   "shown": "House substitute",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-C"
+   ],
+   "arithmetic": "column label of row 3 in the table's order"
+  },
+  "r3.reading": {
+   "value": "One option to check for illegal diversion",
+   "format": "raw",
+   "shown": "One option to check for illegal diversion",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-C"
+   ],
+   "arithmetic": "column reading of row 3 in the table's order"
+  },
+  "r4.date_label": {
+   "value": "Dec. 8, 2026",
+   "format": "raw",
+   "shown": "Dec. 8, 2026",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-D"
+   ],
+   "arithmetic": "column date_label of row 4 in the table's order"
+  },
+  "r4.label": {
+   "value": "House defense bill",
+   "format": "raw",
+   "shown": "House defense bill",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-D"
+   ],
+   "arithmetic": "column label of row 4 in the table's order"
+  },
+  "r4.reading": {
+   "value": "One option to check for illegal diversion",
+   "format": "raw",
+   "shown": "One option to check for illegal diversion",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-D"
+   ],
+   "arithmetic": "column reading of row 4 in the table's order"
+  }
+ }
+}

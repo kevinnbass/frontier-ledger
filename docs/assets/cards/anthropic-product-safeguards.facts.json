@@ -1,0 +1,159 @@
+{
+ "card": "anthropic-product-safeguards",
+ "files_read": {
+  "data/tables/anthropic-product-safeguards.csv": "6b9e663232c32eb066040655c47571460d5d4f0e6777c1fffcb699ccbde13550"
+ },
+ "texts": [
+  "Product safeguards",
+  "Anthropic planned to block some AI research by default on its next Opus model",
+  "3",
+  "Steps for publicly released models, including the plan",
+  "5",
+  "Areas of language model research covered by the planned blocks",
+  "How the safeguards changed",
+  "Date",
+  "What the company described",
+  "June 2026",
+  "Weaker answers, then a visible switch to an earlier model.",
+  "Nov. 9, 2026",
+  "Anthropic disclosed training changes to slow gains in language model research.",
+  "Dec. 18, 2026",
+  "Default blocks announced for the next Opus, with a switch to an earlier model.",
+  "Anthropic said its internal research models had neither the training limits nor the planned blocks.",
+  "Sam McCandlish for Anthropic, Dec. 18, 2026, and the company’s launch announcement.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "publisher": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "arithmetic": "the one value of publisher"
+  },
+  "steps": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "1",
+    "2",
+    "3"
+   ],
+   "arithmetic": "count of rows over rows where {\"treatment\": \"public step\"}"
+  },
+  "day": {
+   "value": "2026-12-18",
+   "format": "date",
+   "shown": "Dec. 18, 2026",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "arithmetic": "the one value of article_date"
+  },
+  "target": {
+   "value": "next Opus",
+   "format": "raw",
+   "shown": "next Opus",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "the one value of topic over rows where {\"step_id\": \"3\"}"
+  },
+  "author": {
+   "value": "Sam McCandlish",
+   "format": "raw",
+   "shown": "Sam McCandlish",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "arithmetic": "the one value of author"
+  },
+  "areas_blocked": {
+   "value": "5",
+   "format": "raw",
+   "shown": "5",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "the one value of area_count over rows where {\"step_id\": \"3\"}"
+  },
+  "r1.display_date": {
+   "value": "June 2026",
+   "format": "raw",
+   "shown": "June 2026",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "1"
+   ],
+   "arithmetic": "column display_date of row 1 in the table's order"
+  },
+  "r1.card_text": {
+   "value": "Weaker answers, then a visible switch to an earlier model.",
+   "format": "raw",
+   "shown": "Weaker answers, then a visible switch to an earlier model.",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "1"
+   ],
+   "arithmetic": "column card_text of row 1 in the table's order"
+  },
+  "r2.display_date": {
+   "value": "Nov. 9, 2026",
+   "format": "raw",
+   "shown": "Nov. 9, 2026",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "column display_date of row 2 in the table's order"
+  },
+  "r2.card_text": {
+   "value": "Anthropic disclosed training changes to slow gains in language model research.",
+   "format": "raw",
+   "shown": "Anthropic disclosed training changes to slow gains in language model research.",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "column card_text of row 2 in the table's order"
+  },
+  "r3.display_date": {
+   "value": "Dec. 18, 2026",
+   "format": "raw",
+   "shown": "Dec. 18, 2026",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "column display_date of row 3 in the table's order"
+  },
+  "r3.card_text": {
+   "value": "Default blocks announced for the next Opus, with a switch to an earlier model.",
+   "format": "raw",
+   "shown": "Default blocks announced for the next Opus, with a switch to an earlier model.",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "column card_text of row 3 in the table's order"
+  }
+ }
+}

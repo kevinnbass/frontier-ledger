@@ -59,15 +59,15 @@
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
 <dt>n_unshown</dt><dd>7: count of rows (megaspeed-unshown, 7 rows)</dd>
-<dt>unshown_1</dt><dd>That chips sold to Megaspeed reached mainland China: no_document_shows of the one row where point is 1 (megaspeed-unshown, 1 rows)</dd>
-<dt>unshown_2</dt><dd>Who ultimately controls Swiftdata: no_document_shows of the one row where point is 2 (megaspeed-unshown, 1 rows)</dd>
-<dt>owner</dt><dd>Swiftdata: no_document_shows of the one row where point is 2, the part /controls (.+)$/ (megaspeed-unshown, 1 rows)</dd>
-<dt>unshown_3</dt><dd>What Nvidia knew when it approved the sales: no_document_shows of the one row where point is 3 (megaspeed-unshown, 1 rows)</dd>
-<dt>first_point</dt><dd>chips sold to Megaspeed reached mainland China: no_document_shows of the one row where point is 1, the part /^That (.+)$/ (megaspeed-unshown, 1 rows)</dd>
-<dt>company</dt><dd>Megaspeed: no_document_shows of the one row where point is 1, the part / sold to (\w+) reached/ (megaspeed-unshown, 1 rows)</dd>
+<dt>unshown_1</dt><dd>That chips sold to Megaspeed reached mainland China: no_document_shows of the one row where point is 1 (megaspeed-unshown, 1 row)</dd>
+<dt>unshown_2</dt><dd>Who ultimately controls Swiftdata: no_document_shows of the one row where point is 2 (megaspeed-unshown, 1 row)</dd>
+<dt>owner</dt><dd>Swiftdata: no_document_shows of the one row where point is 2, the part /controls (.+)$/ (megaspeed-unshown, 1 row)</dd>
+<dt>unshown_3</dt><dd>What Nvidia knew when it approved the sales: no_document_shows of the one row where point is 3 (megaspeed-unshown, 1 row)</dd>
+<dt>first_point</dt><dd>chips sold to Megaspeed reached mainland China: no_document_shows of the one row where point is 1, the part /^That (.+)$/ (megaspeed-unshown, 1 row)</dd>
+<dt>company</dt><dd>Megaspeed: no_document_shows of the one row where point is 1, the part / sold to (\w+) reached/ (megaspeed-unshown, 1 row)</dd>
 <dt>section</dt><dd>0.3 What nobody has shown: section of the 7 rows (all the same) (megaspeed-unshown, 7 rows)</dd>
 <dt>record_to</dt><dd>Nov. 26, 2026: record_to of the 7 rows (all the same) (megaspeed-unshown, 7 rows)</dd>
-<dt>study_name</dt><dd>The Megaspeed story: study of the one row where repository_name is megaspeed-story (chips-studies, 1 rows)</dd>
+<dt>study_name</dt><dd>The Megaspeed story: study of the one row where repository_name is megaspeed-story (chips-studies, 1 row)</dd>
 <dt>repo</dt><dd>https://github.com/kevinnbass/megaspeed-story/tree/87680d083d2b6ec2dc2f8db17e4eb43493a1fbd4: the one value of /&quot;megaspeed-record&quot;:\{[^}]*&quot;tree&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
 <dt>account</dt><dd>https://github.com/kevinnbass/megaspeed-story/blob/87680d083d2b6ec2dc2f8db17e4eb43493a1fbd4/account/PART0.md: the one value of /&quot;megaspeed-record&quot;:\{[^}]*&quot;record&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
 <dt>account_statement</dt><dd>November 16, 2026: the one value of /&quot;megaspeed-record&quot;:\{[^}]*&quot;account_statement&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
@@ -78,24 +78,24 @@
 <dt>events_linked_short</dt><dd>13: count of rows where study is the figure study_name and in_the_short_version is yes (chips-events, 13 rows)</dd>
 <dt>linked_first</dt><dd>Oct. 7, 2022: smallest date where study is the figure study_name (chips-events, 39 rows)</dd>
 <dt>linked_last</dt><dd>Dec. 3, 2026: largest date where study is the figure study_name (chips-events, 39 rows)</dd>
-<dt>linked_after_record</dt><dd>1: count of rows where study is the figure study_name and date is after the figure record_to (chips-events, 1 rows)</dd>
-<dt>after_record_date</dt><dd>Dec. 3, 2026: date of the one row where study is the figure study_name and date is after the figure record_to (chips-events, 1 rows)</dd>
+<dt>linked_after_record</dt><dd>1: count of rows where study is the figure study_name and date is after the figure record_to (chips-events, 1 row)</dd>
+<dt>after_record_date</dt><dd>Dec. 3, 2026: date of the one row where study is the figure study_name and date is after the figure record_to (chips-events, 1 row)</dd>
 <dt>linked_naming_megaspeed</dt><dd>4: count of rows where study is the figure study_name and event contains Megaspeed (chips-events, 4 rows)</dd>
-<dt>sg_inquiry</dt><dd>February 2025: quote of the one row where id is E61, the part /^In (\w+ \d{4}),/ (chips-events, 1 rows)</dd>
-<dt>joint_statement</dt><dd>Nov. 17, 2026: date of the one row where id is E43 (chips-events, 1 rows)</dd>
-<dt>inquiry_year</dt><dd>2024: event of the one row where id is E43, the part /opened an investigation in (\d{4})/ (chips-events, 1 rows)</dd>
-<dt>no_sell</dt><dd>June 2025: event of the one row where id is E43, the part /no-sell list in (\w+ \d{4})/ (chips-events, 1 rows)</dd>
-<dt>listing</dt><dd>Nov. 23, 2026: date of the one row where id is E49 (chips-events, 1 rows)</dd>
-<dt>listed_entities</dt><dd>7: count of the parts of people_and_organizations not matching /^Bureau of Industry and Security$/ where id is E49 (chips-events, 1 rows)</dd>
-<dt>listed_megaspeed_named</dt><dd>3: count of the parts of people_and_organizations matching /Megaspeed/ where id is E49 (chips-events, 1 rows)</dd>
-<dt>sg_url</dt><dd>https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/: url of the one row where id is E61 (chips-events, 1 rows)</dd>
-<dt>joint_url</dt><dd>https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation: url of the one row where id is E43 (chips-events, 1 rows)</dd>
-<dt>listing_url</dt><dd>https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt: url of the one row where id is E49 (chips-events, 1 rows)</dd>
-<dt>sg</dt><dd>Singapore: event of the one row where id is E61, the part /^(\w+)’s police/ (chips-events, 1 rows)</dd>
-<dt>commerce</dt><dd>Commerce: event of the one row where id is E43, the part /, (\w+) and Justice/ (chips-events, 1 rows)</dd>
-<dt>justice</dt><dd>Justice: event of the one row where id is E43, the part /Commerce and (\w+) said/ (chips-events, 1 rows)</dd>
-<dt>nvidia</dt><dd>Nvidia: event of the one row where id is E43, the part /and that (\w+) put/ (chips-events, 1 rows)</dd>
-<dt>entity_list</dt><dd>Entity List: event of the one row where id is E49, the part /to the (Entity List),/ (chips-events, 1 rows)</dd>
+<dt>sg_inquiry</dt><dd>February 2025: quote of the one row where id is E61, the part /^In (\w+ \d{4}),/ (chips-events, 1 row)</dd>
+<dt>joint_statement</dt><dd>Nov. 17, 2026: date of the one row where id is E43 (chips-events, 1 row)</dd>
+<dt>inquiry_year</dt><dd>2024: event of the one row where id is E43, the part /opened an investigation in (\d{4})/ (chips-events, 1 row)</dd>
+<dt>no_sell</dt><dd>June 2025: event of the one row where id is E43, the part /no-sell list in (\w+ \d{4})/ (chips-events, 1 row)</dd>
+<dt>listing</dt><dd>Nov. 23, 2026: date of the one row where id is E49 (chips-events, 1 row)</dd>
+<dt>listed_entities</dt><dd>7: count of the parts of people_and_organizations not matching /^Bureau of Industry and Security$/ where id is E49 (chips-events, 1 row)</dd>
+<dt>listed_megaspeed_named</dt><dd>3: count of the parts of people_and_organizations matching /Megaspeed/ where id is E49 (chips-events, 1 row)</dd>
+<dt>sg_url</dt><dd>https://www.mha.gov.sg/media-room/newsroom/singapore-investigations-into-alice-huang-huang-le-and-megaspeed-international-pte-ltd/: url of the one row where id is E61 (chips-events, 1 row)</dd>
+<dt>joint_url</dt><dd>https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation: url of the one row where id is E43 (chips-events, 1 row)</dd>
+<dt>listing_url</dt><dd>https://www.federalregister.gov/documents/full_text/text/2026/11/25/2026-23999.txt: url of the one row where id is E49 (chips-events, 1 row)</dd>
+<dt>sg</dt><dd>Singapore: event of the one row where id is E61, the part /^(\w+)’s police/ (chips-events, 1 row)</dd>
+<dt>commerce</dt><dd>Commerce: event of the one row where id is E43, the part /, (\w+) and Justice/ (chips-events, 1 row)</dd>
+<dt>justice</dt><dd>Justice: event of the one row where id is E43, the part /Commerce and (\w+) said/ (chips-events, 1 row)</dd>
+<dt>nvidia</dt><dd>Nvidia: event of the one row where id is E43, the part /and that (\w+) put/ (chips-events, 1 row)</dd>
+<dt>entity_list</dt><dd>Entity List: event of the one row where id is E49, the part /to the (Entity List),/ (chips-events, 1 row)</dd>
 <dt>k_congress</dt><dd>12: count of rows where study is the figure study_name and kind is Congress (chips-events, 12 rows)</dd>
 <dt>k_rules</dt><dd>9: count of rows where study is the figure study_name and kind is Rules (chips-events, 9 rows)</dd>
 <dt>k_courts</dt><dd>8: count of rows where study is the figure study_name and kind is Courts and investigations (chips-events, 8 rows)</dd>

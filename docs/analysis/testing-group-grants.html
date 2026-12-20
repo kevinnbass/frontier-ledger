@@ -64,8 +64,8 @@
 <li><a href="../#/analysis/evaluators">Who could evaluate the six companies?</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
-<dt>funder</dt><dd>Coefficient Giving: organization of the one row where organization_id is coefficient (organizations, 1 rows)</dd>
-<dt>funder_former</dt><dd>Open Philanthropy: context of the one row where organization_id is coefficient, the part /formerly ([A-Z][A-Za-z ]+?)[,.]/ (organizations, 1 rows)</dd>
+<dt>funder</dt><dd>Coefficient Giving: organization of the one row where organization_id is coefficient (organizations, 1 row)</dd>
+<dt>funder_former</dt><dd>Open Philanthropy: context of the one row where organization_id is coefficient, the part /formerly ([A-Z][A-Za-z ]+?)[,.]/ (organizations, 1 row)</dd>
 <dt>read</dt><dd>Dec. 17, 2026: the one value of /&quot;read&quot;:&quot;(\d{4}-\d\d-\d\d)&quot;/ in data/safety.js (data/safety.js)</dd>
 <dt>n</dt><dd>16: count of rows (testing-groups-paid, 16 rows)</dd>
 <dt>total</dt><dd>$474.2 million: sum of amount_usd (testing-groups-paid, 16 rows)</dd>
@@ -94,19 +94,19 @@
 <dt>bar5.label</dt><dd>GovAI: group of the row at rank 5 by amount_usd, descending (testing-groups-paid, 16 rows)</dd>
 <dt>top5_sum</dt><dd>$385.7 million: sum of amount_usd, ranks 1 to 5 by amount_usd (testing-groups-paid, 5 rows)</dd>
 <dt>top5_share</dt><dd>81%: top5_sum over total ((figures of this page))</dd>
-<dt>metr_home</dt><dd>ARC: organization of the one row where organization_id is arc and context contains original home of ARC Evals, now METR (organizations, 1 rows)</dd>
-<dt>arc_grants</dt><dd>two: grants_on_any_subject of the one row where group is the figure metr_home (testing-groups-paid, 1 rows)</dd>
-<dt>arc_year</dt><dd>2022: first_award of the one row where group is the figure metr_home (testing-groups-paid, 1 rows)</dd>
-<dt>arc_m</dt><dd>$1.5 million: amount_usd of the one row where group is the figure metr_home (testing-groups-paid, 1 rows)</dd>
-<dt>canary_m</dt><dd>$10 million: amount of the one row where line is P21 and to is RAND, for Canary (metr-payments, 1 rows)</dd>
-<dt>canary_date</dt><dd>September 2025: when of the one row where line is P21 (metr-payments, 1 rows)</dd>
-<dt>canary_project</dt><dd>Canary: organization of the one row where organization_id is canary and context contains joint project involving RAND and METR (organizations, 1 rows)</dd>
+<dt>metr_home</dt><dd>ARC: organization of the one row where organization_id is arc and context contains original home of ARC Evals, now METR (organizations, 1 row)</dd>
+<dt>arc_grants</dt><dd>two: grants_on_any_subject of the one row where group is the figure metr_home (testing-groups-paid, 1 row)</dd>
+<dt>arc_year</dt><dd>2022: first_award of the one row where group is the figure metr_home (testing-groups-paid, 1 row)</dd>
+<dt>arc_m</dt><dd>$1.5 million: amount_usd of the one row where group is the figure metr_home (testing-groups-paid, 1 row)</dd>
+<dt>canary_m</dt><dd>$10 million: amount of the one row where line is P21 and to is RAND, for Canary (metr-payments, 1 row)</dd>
+<dt>canary_date</dt><dd>September 2025: when of the one row where line is P21 (metr-payments, 1 row)</dd>
+<dt>canary_project</dt><dd>Canary: organization of the one row where organization_id is canary and context contains joint project involving RAND and METR (organizations, 1 row)</dd>
 <dt>n_work</dt><dd>13: count of rows where work_with_anthropic is not blank (testing-groups-paid, 13 rows)</dd>
-<dt>n_also_only</dt><dd>1: count of rows where work_with_anthropic is blank and also is not blank (testing-groups-paid, 1 rows)</dd>
+<dt>n_also_only</dt><dd>1: count of rows where work_with_anthropic is blank and also is not blank (testing-groups-paid, 1 row)</dd>
 <dt>n_examples</dt><dd>14: n_work plus n_also_only ((figures of this page))</dd>
 <dt>arc_paid</dt><dd>$1,515,000: sum of amount where giver is Good Ventures Foundation and to is ARC and what is Paid (metr-payments, 2 rows)</dd>
 <dt>arc_paid_n</dt><dd>two: count of rows where giver is Good Ventures Foundation and to is ARC and what is Paid (metr-payments, 2 rows)</dd>
-<dt>gv_searched_to</dt><dd>June 2025: answer_found of the one row where question contains paid METR, directly or through another charity, the part /Good Ventures returns after (\w+ \d{4}) and/ (metr-unknown, 1 rows)</dd>
+<dt>gv_searched_to</dt><dd>June 2025: answer_found of the one row where question contains paid METR, directly or through another charity, the part /Good Ventures returns after (\w+ \d{4}) and/ (metr-unknown, 1 row)</dd>
 <dt>n_ties</dt><dd>Nine: count of rows (funder-and-anthropic, 9 rows)</dd>
 </dl></section>
 </body></html>

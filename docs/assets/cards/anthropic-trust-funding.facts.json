@@ -1,0 +1,232 @@
+{
+ "card": "anthropic-trust-funding",
+ "files_read": {
+  "data/tables/anthropic-trust-funding.csv": "717b1200a088e1ad7560cbf0714342b8efa0903a2f36a9f58ee1ef713a143763"
+ },
+ "texts": [
+  "Trust funding · Nov. 18, 2026 prospectus",
+  "What Anthropic paid its Long-Term Benefit Trust",
+  "$8,425,213",
+  "paid for operations and trustee pay in the nine months ended Sept. 30, 2026",
+  "Payments to the Trust by period",
+  "Year ended Dec. 31, 2023",
+  "$2,716,750",
+  "Year ended Dec. 31, 2024",
+  "$0",
+  "Year ended Dec. 31, 2025",
+  "$906,089",
+  "Nine months ended Sept. 30, 2026",
+  "$8,425,213",
+  "Trustees set annual rates of $400,000 each and an extra $25,000 for the chair. The filing gives no breakdown of the payment.",
+  "Anthropic prospectus. Payments on pages 255, 295. Annual rates on pages 254–256.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "issuer": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2023-12-31",
+    "paid-2024-12-31",
+    "paid-2025-12-31",
+    "paid-2026-09-30",
+    "trustee",
+    "chair-extra"
+   ],
+   "arithmetic": "the one value of issuer"
+  },
+  "trust_name": {
+   "value": "Long-Term Benefit Trust",
+   "format": "raw",
+   "shown": "Long-Term Benefit Trust",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2023-12-31",
+    "paid-2024-12-31",
+    "paid-2025-12-31",
+    "paid-2026-09-30",
+    "trustee",
+    "chair-extra"
+   ],
+   "arithmetic": "the one value of trust_name"
+  },
+  "filing_date": {
+   "value": "2026-11-18",
+   "format": "date",
+   "shown": "Nov. 18, 2026",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2023-12-31",
+    "paid-2024-12-31",
+    "paid-2025-12-31",
+    "paid-2026-09-30",
+    "trustee",
+    "chair-extra"
+   ],
+   "arithmetic": "the one value of prospectus_date"
+  },
+  "trust_pages": {
+   "value": "255, 295",
+   "format": "raw",
+   "shown": "255, 295",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2023-12-31",
+    "paid-2024-12-31",
+    "paid-2025-12-31",
+    "paid-2026-09-30"
+   ],
+   "arithmetic": "the one value of pages over rows where {\"kind\": \"payment\"}"
+  },
+  "trust_rate_pages": {
+   "value": "254–256",
+   "format": "raw",
+   "shown": "254–256",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "chair-extra"
+   ],
+   "arithmetic": "the one value of pages over rows where {\"item\": \"chair-extra\"}"
+  },
+  "trust_paid": {
+   "value": 8425213,
+   "format": "cash",
+   "shown": "$8,425,213",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2026-09-30"
+   ],
+   "arithmetic": "sum of paid_to_trust_usd over rows where {\"item\": \"paid-2026-09-30\"}"
+  },
+  "trust_months": {
+   "value": 9,
+   "format": "words",
+   "shown": "nine",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2026-09-30"
+   ],
+   "arithmetic": "sum of months over rows where {\"item\": \"paid-2026-09-30\"}"
+  },
+  "trust_through": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2026-09-30"
+   ],
+   "arithmetic": "the one value of period_end over rows where {\"item\": \"paid-2026-09-30\"}"
+  },
+  "trust_pay": {
+   "value": 400000,
+   "format": "cash",
+   "shown": "$400,000",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "trustee"
+   ],
+   "arithmetic": "sum of annual_rate_usd over rows where {\"item\": \"trustee\"}"
+  },
+  "trust_chair": {
+   "value": 25000,
+   "format": "cash",
+   "shown": "$25,000",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "chair-extra"
+   ],
+   "arithmetic": "sum of annual_rate_usd over rows where {\"item\": \"chair-extra\"}"
+  },
+  "bar1.label": {
+   "value": "Year ended Dec. 31, 2023",
+   "format": "raw",
+   "shown": "Year ended Dec. 31, 2023",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2023-12-31"
+   ],
+   "arithmetic": "column description"
+  },
+  "bar1.value": {
+   "value": 2716750,
+   "format": "cash",
+   "shown": "$2,716,750",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2023-12-31"
+   ],
+   "arithmetic": "sum of paid_to_trust_usd over rows where {\"item\": \"paid-2023-12-31\"}"
+  },
+  "bar2.label": {
+   "value": "Year ended Dec. 31, 2024",
+   "format": "raw",
+   "shown": "Year ended Dec. 31, 2024",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2024-12-31"
+   ],
+   "arithmetic": "column description"
+  },
+  "bar2.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2024-12-31"
+   ],
+   "arithmetic": "sum of paid_to_trust_usd over rows where {\"item\": \"paid-2024-12-31\"}"
+  },
+  "bar3.label": {
+   "value": "Year ended Dec. 31, 2025",
+   "format": "raw",
+   "shown": "Year ended Dec. 31, 2025",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2025-12-31"
+   ],
+   "arithmetic": "column description"
+  },
+  "bar3.value": {
+   "value": 906089,
+   "format": "cash",
+   "shown": "$906,089",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2025-12-31"
+   ],
+   "arithmetic": "sum of paid_to_trust_usd over rows where {\"item\": \"paid-2025-12-31\"}"
+  },
+  "bar4.label": {
+   "value": "Nine months ended Sept. 30, 2026",
+   "format": "raw",
+   "shown": "Nine months ended Sept. 30, 2026",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2026-09-30"
+   ],
+   "arithmetic": "column description"
+  },
+  "bar4.value": {
+   "value": 8425213,
+   "format": "cash",
+   "shown": "$8,425,213",
+   "source": "anthropic-trust-funding",
+   "rows": [
+    "paid-2026-09-30"
+   ],
+   "arithmetic": "sum of paid_to_trust_usd over rows where {\"item\": \"paid-2026-09-30\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "anthropic-trust-funding",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

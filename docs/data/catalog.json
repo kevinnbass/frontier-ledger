@@ -81,6 +81,114 @@
         "records": 1134
       }
     },
+    "anthropic-access-cases": {
+      "repository": "https://github.com/kevinnbass/nvidia-doj-letter-network",
+      "commit": "0d214ec9c660e69eddf19a2a31492a1664c0cd16",
+      "tree": "https://github.com/kevinnbass/nvidia-doj-letter-network/tree/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF7-whom-anthropics-rules-cut-off",
+      "table_url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF7-whom-anthropics-rules-cut-off/tables/cases.tsv",
+      "originals": [
+        {
+          "url": "https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models/",
+          "publisher": "TechCrunch",
+          "date": "2025-06-03",
+          "captured_on": "2026-12-20",
+          "sha256": "1f6732516e15563459cc9809084e752d8b2224bb6c2b268bb8420e311b07f7df",
+          "study_sha256": "56475914e767454fcfaf11038e2beadb1653c22a1c0b14f0f0afdc7469804d37"
+        },
+        {
+          "url": "https://techcrunch.com/2025/06/05/anthropic-co-founder-on-cutting-access-to-windsurf-it-would-be-odd-for-us-to-sell-claude-to-openai/",
+          "publisher": "TechCrunch",
+          "date": "2025-06-05",
+          "captured_on": "2026-12-20",
+          "sha256": "fd519c069eb5fcedadba70c5d8ad5edd0d515d62c70ef84ff781d91acf77b4bd",
+          "study_sha256": "d7a91a10acad7a95315fa36d303294b4c8c828144fa2120efce94edec4d1fceb"
+        },
+        {
+          "url": "https://venturebeat.com/technology/anthropic-cracks-down-on-unauthorized-claude-usage-by-third-party-harnesses",
+          "publisher": "VentureBeat",
+          "date": "2026-01-09",
+          "captured_on": "2026-12-19",
+          "sha256": "c3504863e7aabf61c18ab78c61b1f7663694520bb4f5203cd72388c2c60477ee",
+          "study_sha256": "c3504863e7aabf61c18ab78c61b1f7663694520bb4f5203cd72388c2c60477ee"
+        },
+        {
+          "url": "https://www.wired.com/story/anthropic-revokes-openais-access-to-claude/",
+          "publisher": "WIRED",
+          "date": "2025-08-01",
+          "captured_on": "2026-12-19",
+          "sha256": "c77f71bbd09c233ea0a2cb5cf556b4c7e4a1726ef127c7b6b9ff609cf9eff1b6",
+          "study_sha256": "c77f71bbd09c233ea0a2cb5cf556b4c7e4a1726ef127c7b6b9ff609cf9eff1b6"
+        },
+        {
+          "url": "https://the-decoder.com/elon-musks-xai-reportedly-trained-its-coding-models-on-claude-outputs-for-months-before-getting-cut-off/",
+          "publisher": "The Decoder",
+          "date": "2026-06-06",
+          "captured_on": "2026-12-19",
+          "sha256": "db56fae8a3a3d6c85c24841565481b1fa516e0172b7bb1159f73861bf70a7bc4",
+          "study_sha256": "db56fae8a3a3d6c85c24841565481b1fa516e0172b7bb1159f73861bf70a7bc4"
+        },
+        {
+          "url": "https://techcrunch.com/2026/04/10/anthropic-temporarily-banned-openclaws-creator-from-accessing-claude/",
+          "publisher": "TechCrunch",
+          "date": "2026-04-10",
+          "captured_on": "2026-12-20",
+          "sha256": "5ee44df1680f180aff192e8aeaf4a6fb52043e315e7d3134b7825d3f09873a35",
+          "study_sha256": "553fb54a350933112319a43b4892155a3cd72872d87bb3897b4e74a4d2ec3817"
+        },
+        {
+          "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-nuked-a-companys-access-to-claude-stopping-60-employees-dead-in-their-tracks-support-via-google-form-is-the-only-recourse-for-vague-usage-policy-violation",
+          "publisher": "Tom’s Hardware",
+          "date": "2026-04-21",
+          "captured_on": "2026-12-19",
+          "sha256": "616cf5efd6a272d2e2e60707759a86f45d3d46107e484a03868f16ef1d7c22e2",
+          "study_sha256": "616cf5efd6a272d2e2e60707759a86f45d3d46107e484a03868f16ef1d7c22e2"
+        }
+      ],
+      "captured_on": "2026-12-20",
+      "about": "Cases selected by the published study and reporting on changes in Claude access. The case date follows the study. A personal account remains a claim."
+    },
+    "anthropic-account-reports": {
+      "repository": "https://github.com/kevinnbass/nvidia-doj-letter-network",
+      "commit": "0d214ec9c660e69eddf19a2a31492a1664c0cd16",
+      "tree": "https://github.com/kevinnbass/nvidia-doj-letter-network/tree/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF8-anthropics-own-count-of-banned-accounts",
+      "table_url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF8-anthropics-own-count-of-banned-accounts/tables/series.tsv",
+      "originals": [
+        {
+          "url": "https://assets.anthropic.com/m/545ed3faa0bf5093/original/Anthropic-Platform-Security-Web-Archive.pdf",
+          "publisher": "Anthropic",
+          "date": "Feb 27, 2025",
+          "captured_on": "2026-12-19",
+          "sha256": "813e5d07600d70557eee79db08f5b070efee83ff68979cfa0de2047acd901dac",
+          "study_sha256": "813e5d07600d70557eee79db08f5b070efee83ff68979cfa0de2047acd901dac"
+        },
+        {
+          "url": "https://assets.claude.com/1ad8a528583bdc77728d1e9a24492e69eeaa3b5f.pdf",
+          "publisher": "Anthropic",
+          "date": "August 7, 2025",
+          "captured_on": "2026-12-19",
+          "sha256": "4bc51eb8ba9b6d10d432ad4285c412122c018885ff0c75408a1dbbf7dc632061",
+          "study_sha256": "4bc51eb8ba9b6d10d432ad4285c412122c018885ff0c75408a1dbbf7dc632061"
+        },
+        {
+          "url": "https://assets.claude.com/96721850b17dfa09b4efe674ccf576a68906e508.pdf",
+          "publisher": "Anthropic",
+          "date": "January 29, 2026",
+          "captured_on": "2026-12-19",
+          "sha256": "c552204b8b0a9dc85069abf143b27b8b6ce3510cfcfdc7563b65d029d7fb864c",
+          "study_sha256": "c552204b8b0a9dc85069abf143b27b8b6ce3510cfcfdc7563b65d029d7fb864c"
+        },
+        {
+          "url": "https://www.anthropic.com/transparency/system-trust-reporting",
+          "publisher": "Anthropic",
+          "date": "July 23, 2026",
+          "captured_on": "2026-12-19",
+          "sha256": "23596f42bfc76764221681da4e39d22b9d41a5988b30a220b99de02f0f80f14f",
+          "study_sha256": "23596f42bfc76764221681da4e39d22b9d41a5988b30a220b99de02f0f80f14f"
+        }
+      ],
+      "captured_on": "2026-12-20",
+      "about": "Anthropic’s half-year figures for Banned Accounts, Appeals and Appeal Overturns. The reports describe the policies differently starting with July through December 2025."
+    },
     "published-money": {
       "repository": "https://github.com/kevinnbass/anthropic-political-money-and-network",
       "commit": "d0b0a88362048bfe745facd6e3ddde09b616a275",
@@ -200,6 +308,52 @@
         "1abad0e/HISTORY.md": "e4933a4cb2413e61745d6ad33609e99c687c656b626097b635d613d4c8a5213d"
       }
     },
+    "blunt-rochester-refunds": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commit": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "path": "figures/BR1-blunt-rochester-campaign-refunds/",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/BR1-blunt-rochester-campaign-refunds/LIMITS.md",
+      "files": {
+        "LIMITS.md": "0cabc1bc95e18ea5a564b9e101cbb79162b00c7e06dd2f45501f1a930a939fca",
+        "record.tsv": "e965c184ea0723bd4f5c818cc5735da4ef9098502a67904fe9ea2470e106288c",
+        "record/base_rate_by_committee.tsv": "2faf5158ebe1e391e819f8fb46e401b3940394533948d2c805419512191dc202",
+        "record/base_rate_committees.tsv": "272f9da6eb367cf1cb87aaf615cf7c428855033f5529c2cae2f52c915ac862e5",
+        "record/base_rate_files_read.tsv": "db43070b48c38ae77572a7a053a10c4166eba79fc907cdc4b59eb041ea8bd35a",
+        "record/base_rate_refund_lines.tsv": "eaa07212953d0035644ddfa5458ab11941981e570278411506d61925d5bbdbb8",
+        "record/base_rate_summary.tsv": "cb9e177d5856a53e421e1782157e7f22fc735cd05032e358204751a7cea156c0",
+        "record/base_rate_whole_gifts.tsv": "c0232110a8e7e5fdc268e1c825a08363d2f9763f8b1e5016ec8202f1088975e8",
+        "record/campaign_reports.tsv": "9f538a6a0a52b1c1240d1b81e709f6778e186ab79d2e234643cc850abb15257c",
+        "record/conduit_givers_elsewhere.tsv": "c0b2f5170c0635c9abe1abf67c6a49a4b6ec3a96dfe650f696e518d43b568526",
+        "record/conduit_lines.tsv": "125022e19eacb55d5b998827299824e12941e28524dfa2d64c68902a314f7c57",
+        "record/givers.tsv": "f55cf9ef50c2c43b151fc25397648bddfbf517add8f9b84f47fd919ebd661470",
+        "record/limit_page_lines.tsv": "381e04ec1e88334cc8efe04bb13cf1711451d4c42222c49d30b3ba37bf1e148d",
+        "record/lines_as_filed.tsv": "42131c91ee96ba605f338ef4954205cd2171c94655a08f1f5a5f3eaa989ea9d3",
+        "record/lines_as_filed_whole.tsv": "c7b3220bca220b095f5c3bad35dad9b9cd59a6e125c8eb3703f05e9cc1478e64",
+        "record/not_shown_refunded.tsv": "45f7618f231512e5b68c1fe3c8feeea35d6bb7017e7681b38c8ce8c52b55a5ae",
+        "record/report_refund_lines.tsv": "6975cb23ea8202e2b205935d682a8e390619e9cc7efb5f78c25ea775e0e2260b",
+        "sources.tsv": "9508578f305d4a09d9e909b4c6d35d35dd5a05aea86c81f22868c98be5d3c88e"
+      },
+      "manifest_sha256": "8350be0f82c67ffbb9c5462c08d4e1c7a3c09ca9db78996f50ec2f60a92c9f34"
+    },
+    "cotton-three-listed-bills": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commit": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "path": "figures/C1-cotton-three-listed-bills/",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/C1-cotton-three-listed-bills/LIMITS.md",
+      "files": {
+        "LIMITS.md": "3bee57a7974cff63a9027fdbc83845341c1b141d374286a5bc5f8b8b712b3bed",
+        "record.tsv": "f479019a9164282929fe9d951770ceb059706bb715b2c9c8b89895aed6cc076d",
+        "record/bill_actions.tsv": "5febe5da7843a6d0f91b15588a55ba7324f5ca2d9568706e8420975a499ff624",
+        "record/bills_named_34.tsv": "cf3e6e7a1735602864071308b0f49914c19ed1d500f674282519cda8b755113d",
+        "record/namings_by_number.tsv": "fdfa1656df5935d7be47607c24eb45751bb3075638769fd283360d8992afaf2f",
+        "record/s1705_client_name_pairs.tsv": "3097042c0b707a5003c4d67ca4a22f83f4f2a96c8482c8e21e644233ff7b0a36",
+        "record/s1705_client_names.tsv": "e683f9ebdb99c9160e314c0149d7431aba7b34b7686bd07103ffdbc07212c55e",
+        "record/s1705_clients.tsv": "91abbe5df5a296282a05fc35e5c8187f3b987896b201a5a97c0ed1cfced2a949",
+        "record/s1705_names_counted_as.tsv": "f5fee48544a5262f4abe10a3133d03a2e8fd8ab1b5150b4f1af3aca8a1102634",
+        "sources.tsv": "4024638b1ef7b936856594e40daf0ac384b89fce322691551a374b108c2a038d"
+      },
+      "manifest_sha256": "bbfea43711eef2710dfbabaf39de7abd9c60691becbf8e73d79ece9840aaed3f"
+    },
     "claude-development-limits": {
       "title": "Claude Fable 5 & Claude Mythos 5 System Card",
       "date": "2026-06-09",
@@ -230,6 +384,750 @@
         "expected/analysis_w1/results_dose.tsv": {
           "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/expected/analysis_w1/results_dose.tsv",
           "sha256": "2c6e22a7b306ff966d61e8a97e400da0d350cae25df5fa66fc904cbafb2cb895"
+        }
+      }
+    },
+    "chip-bill-versions-s1705-is": {
+      "repository": null,
+      "commit": null,
+      "about": "S. 1705, Chip Security Act, as introduced in the Senate (Mr. Cotton)",
+      "official_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1705is/html/BILLS-119s1705is.htm",
+      "sha256": "f62aca80cde5df5ae7ec6b15b1a9fef51dbf39f3dc28f454a602c1255620219b",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-hr3447-ih": {
+      "repository": null,
+      "commit": null,
+      "about": "H.R. 3447, Chip Security Act, as introduced in the House (Mr. Huizenga, for himself, Mr. Foster and six others)",
+      "official_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/html/BILLS-119hr3447ih.htm",
+      "sha256": "2b38ef755d23d274ab3a1a8a58dad21dee53bc7c0cfc398a7877147f05f63ba7",
+      "saved_date_utc": "2026-11-16"
+    },
+    "chip-bill-versions-hr3447-ans-20260326": {
+      "repository": null,
+      "commit": null,
+      "about": "H.R. 3447, amendment in the nature of a substitute offered by Mr. Huizenga, for the House Foreign Affairs Committee markup of March 26, 2026",
+      "official_url": "https://docs.house.gov/meetings/FA/FA00/20260326/118999/BILLS-1193447ANSih-U2.pdf",
+      "sha256": "b21cfe30c1377e32bb2020fbe1a8e42a61710123ad9074e271c14de5a95df977",
+      "saved_date_utc": "2026-11-16"
+    },
+    "chip-bill-versions-hr3447-billstatus": {
+      "repository": null,
+      "commit": null,
+      "about": "Bill status of H.R. 3447: its actions, with dates",
+      "official_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml",
+      "sha256": "d8d829eb669681ad5dc611ab934dd5831348b742a9a92e4d82a9da440bb97202",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-house-ndaa27-20261208": {
+      "repository": null,
+      "commit": null,
+      "about": "House defense authorization text as introduced, stamped Dec. 8, 2026",
+      "official_url": "https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf",
+      "sha256": "a540dbf42388d6ed03cf9031f8af3168cb626ac1522b4209c9e2f1f9af2d22a6",
+      "saved_date_utc": "2026-12-09"
+    },
+    "chip-bill-versions-hr8170-ih": {
+      "repository": null,
+      "commit": null,
+      "about": "H.R. 8170, MATCH Act, as introduced in the House (Mr. Baumgartner)",
+      "official_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm",
+      "sha256": "92572933a66bfdfb8c4bb2abd29f036678bbdcb58d02f9b76d6d10d3260a4654",
+      "saved_date_utc": "2026-11-16"
+    },
+    "chip-bill-versions-s4281-is": {
+      "repository": null,
+      "commit": null,
+      "about": "S. 4281, MATCH Act, as introduced in the Senate (Mr. Ricketts, for himself, Mr. Kim, Mr. Risch and Mr. Schumer)",
+      "official_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4281is/html/BILLS-119s4281is.htm",
+      "sha256": "3526fc6d3ca6651f82c17c03ad29188dd2d2dfd92f27f1278a78a689308aca0b",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-hr8170-ans-20260420": {
+      "repository": null,
+      "commit": null,
+      "about": "Amendment in the nature of a substitute to H.R. 8170 offered by Mr. Baumgartner of Washington, posted for the House Foreign Affairs Committee markup of April 22, 2026; its pages stamped April 20, 2026 (8:58 a.m.)",
+      "official_url": "https://docs.house.gov/meetings/FA/FA00/20260422/119191/BILLS-1198170ANSih-U1.pdf",
+      "sha256": "0931e904e762b0e5bab13a501085ea62dd013e8823919f9bed32cd635bb9b1eb",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-hr8170-billstatus": {
+      "repository": null,
+      "commit": null,
+      "about": "Bill status of H.R. 8170: its actions, with dates",
+      "official_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8170.xml",
+      "sha256": "71dd5fa2fd6cce2aa465f48d4cf36adfeff5eb5ab97fa48a4f5b332965dfe4d6",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-s4456-is": {
+      "repository": null,
+      "commit": null,
+      "about": "S. 4456, AI OVERWATCH Act, as introduced in the Senate (Mr. Banks)",
+      "official_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4456is/html/BILLS-119s4456is.htm",
+      "sha256": "a575e5a86f0d04dd78fa031065f1ade1da6a82f491646115307f58e2549bd54e",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-crec-2026-06-24-sa6451": {
+      "repository": null,
+      "commit": null,
+      "about": "Congressional Record, June 24, 2026, Senate, pages S3576-S3578: SA 6451 (Mr. Banks and six others), an amendment to S. 4784",
+      "official_url": "https://www.govinfo.gov/content/pkg/CREC-2026-06-24/html/CREC-2026-06-24-pt1-PgS3576-3.htm",
+      "sha256": "41f6c57fa271d71a711104da2edf0f77a3a440d937f8e9fef44ec8ed41ca3c01",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-crec-2026-07-13-sa6575": {
+      "repository": null,
+      "commit": null,
+      "about": "Congressional Record, July 13, 2026, Senate, pages S3772-S3773: SA 6575 (Mr. Banks for himself and Ms. Warren), an amendment to S. 4784",
+      "official_url": "https://www.govinfo.gov/content/pkg/CREC-2026-07-13/html/CREC-2026-07-13-pt1-PgS3772.htm",
+      "sha256": "abe85dd94d0983ed3abb45b6440a74f84428fdc9050c96e335fe1d66f6ebc557",
+      "saved_date_utc": "2026-12-07"
+    },
+    "chip-bill-versions-hr6875-ans-20260121": {
+      "repository": null,
+      "commit": null,
+      "about": "H.R. 6875, amendment in the nature of a substitute offered by Mr. Mast, House Foreign Affairs Committee markup of January 21, 2026",
+      "official_url": "https://docs.house.gov/meetings/FA/FA00/20260121/118876/BILLS-119-6875-M001199-Amdt-106-U5.pdf",
+      "sha256": "6920de712519267fe1989447d7de873eb2d3c07a2e3af1eceb903b5675159c86",
+      "saved_date_utc": "2026-11-16"
+    },
+    "slotkin-ai-committee-S01": {
+      "repository": null,
+      "commit": null,
+      "about": "Slotkin office release: Statement on the Advancement of her Joint Select Committee on AI",
+      "official_url": "https://www.slotkin.senate.gov/2026/12/10/slotkin-statement-on-the-advancement-of-her-joint-select-committee-on-ai/",
+      "sha256": "a6050d43d328da1d375b4c09ab1e30a81d148209333601d5571123255a0630f4",
+      "saved_date_utc": "2026-12-10"
+    },
+    "slotkin-ai-committee-S07": {
+      "repository": null,
+      "commit": null,
+      "about": "Slotkin office release: Slotkin Rolls Out AI Plan",
+      "official_url": "https://www.slotkin.senate.gov/2026/12/07/slotkin-rolls-out-ai-plan-for-critical-ai-oversight-an-ai-bill-of-rights-and-corporate-accountability/",
+      "sha256": "9027a57c4e65db17f168a1a926edfe4194efc43e8ca52368f538f24fc6739dbd",
+      "saved_date_utc": "2026-12-10"
+    },
+    "slotkin-ai-committee-S08": {
+      "repository": null,
+      "commit": null,
+      "about": "Senator Elissa Slotkin AI Plan Fact Sheet (PDF, 3 pages)",
+      "official_url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/2026.12.7-AI-Plan-Fact-Sheet.pdf",
+      "sha256": "3d562e6d25bc70dfa9b5a24589832e2a0a32694aa458420495df8a7756c9529f",
+      "saved_date_utc": "2026-12-10"
+    },
+    "slotkin-ai-committee-S17": {
+      "repository": null,
+      "commit": null,
+      "about": "Slotkin Dear Colleague and proposed amendment to Rule X of the Senate Democratic Conference Rules (PDF, 2 pages)",
+      "official_url": "https://www.slotkin.senate.gov/wp-content/uploads/2026/12/Proposed-AI-Joint-Select-Committee-Rules-Change.pdf",
+      "sha256": "f7923936c5039a7d61338678254fe5fc74c248a5030ce747afe1f746dfa7033a",
+      "saved_date_utc": "2026-12-10"
+    },
+    "slotkin-ai-committee-S27": {
+      "repository": null,
+      "commit": null,
+      "about": "S. Res. 918, 119th Congress, Introduced in Senate (GPO text)",
+      "official_url": "https://www.govinfo.gov/content/pkg/BILLS-119sres918is/html/BILLS-119sres918is.htm",
+      "sha256": "f08e0cdcefa4c78c5f1a69531c6a635f3998a74193cd9224a6ae7e69a23d9254",
+      "saved_date_utc": "2026-12-10"
+    },
+    "chip-bill-versions-matrix-chip-security-act": {
+      "repository": "https://github.com/kevinnbass/chip-rules-record",
+      "commit": "42f3f7aca3ee031466617e366dd01f42802458bf",
+      "about": "Chip Security Act provision comparison",
+      "official_url": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/figures/chip_security_act_in_the_defense_bill/record/cells.tsv",
+      "sha256": "931e68eb9c12b0ef9e1fdae0100ec703b04d61c8bf318a8a25be433f7e1ca8ec"
+    },
+    "chip-bill-versions-matrix-match-act": {
+      "repository": "https://github.com/kevinnbass/chip-rules-record",
+      "commit": "42f3f7aca3ee031466617e366dd01f42802458bf",
+      "about": "MATCH Act provision comparison",
+      "official_url": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/figures/match_act_in_the_defense_bill/record/cells.tsv",
+      "sha256": "15c847ac4dd35438a8c4a7fba969236b530bb85ec5095922555f703200750d4b"
+    },
+    "chip-bill-versions-matrix-overwatch": {
+      "repository": "https://github.com/kevinnbass/chip-rules-record",
+      "commit": "42f3f7aca3ee031466617e366dd01f42802458bf",
+      "about": "AI OVERWATCH Act provision comparison",
+      "official_url": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/figures/overwatch_in_the_defense_bill/record/cells.tsv",
+      "sha256": "db4a5a08d2dfe92df9ea47d821457ed7f1d70d9b2572bc7f3e63fc481e201ed3"
+    },
+    "employee-share-plan": {
+      "repository": "https://github.com/kevinnbass/chip-rules-record",
+      "commit": "42f3f7aca3ee031466617e366dd01f42802458bf",
+      "about": "One decision, disclosure limit or figure in the published account of Anthropic’s employee matching plan and voting proxies.",
+      "url": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/figures/one_pledged_share_in_anthropics_filings/record/cells.tsv",
+      "publisher": "Kevin Bass",
+      "license": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/LICENSE.md",
+      "records": {
+        "plan-ex107": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit107-sx1.htm",
+          "sha256": "42f55d00c105c97e3b500f80753d8dc1efbaddc1b1ac689a32142408b95c1486",
+          "saved_date": "2026-12-09"
+        },
+        "proxy-daffy": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1012-sx1.htm",
+          "sha256": "a92de0e47d050adcdc26a3d6abe3b91ead3d93fe06c0bba9892122045fce1a7d",
+          "saved_date": "2026-12-09"
+        },
+        "proxy-dechomai": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/exhibit1013-sx1.htm",
+          "sha256": "9eca472437c6666554b8f7e90781e01c7bbb2ab1b5e87dccb10e12eacee239ca",
+          "saved_date": "2026-12-09"
+        },
+        "s1-index": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/0001628280-26-067168-index.htm",
+          "sha256": "1311bd692ee6e5c194a3421f3f5e472a4ed0c9b68d8545ca4621950b0957b77d",
+          "saved_date": "2026-12-09"
+        },
+        "prospectus": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+          "saved_date": "2026-12-04"
+        },
+        "drs-20260601": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000213035726000005/filename1.htm",
+          "sha256": "3143073056dfd199efd00b65eab18294bf5bbef1bc470fc66f0f4aebd9b2f254",
+          "saved_date": "2026-12-09"
+        },
+        "drsa-20260710": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162827926000861/filename1.htm",
+          "sha256": "998903de8610b3e721a187a1e7393d735908017f062359f7b2b90cbf1fa9060b",
+          "saved_date": "2026-12-09"
+        },
+        "drsa-20260810": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162827926000993/filename1.htm",
+          "sha256": "7e820ba0d1218416f928e6c2b5ca7f83e4794ceff3e8d45158e138a2f96dcb09",
+          "saved_date": "2026-12-09"
+        },
+        "drsa-20260903": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162827926001111/filename1.htm",
+          "sha256": "26120131299d3c2ae3a3be827423b0710b6c2d0087d88de46a8c2e68a1cdb7fc",
+          "saved_date": "2026-12-09"
+        }
+      }
+    },
+    "mcguire-checks": {
+      "repository": "https://github.com/kevinnbass/chip-rules-record",
+      "commit": "42f3f7aca3ee031466617e366dd01f42802458bf",
+      "about": "One of Kevin Bass’s published checks of a statement by Chris McGuire.",
+      "url": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/claims_checked/INDEX.md",
+      "publisher": "Kevin Bass",
+      "license": "https://github.com/kevinnbass/chip-rules-record/blob/42f3f7aca3ee031466617e366dd01f42802458bf/LICENSE.md",
+      "records": {
+        "cloudmatrix": {
+          "url": "https://arxiv.org/pdf/2506.12708",
+          "sha256": "bd470455391f76f370ebeb409811e1dc8f1b31b948f68496564c031a79ca3b7e",
+          "saved_date": "2026-12-06"
+        },
+        "horinger": {
+          "url": "https://epoch.ai/publications/huawei-horinger-china-compute-gap",
+          "sha256": "e821ccc25b86d8fd96aba78db8de9a30e101fbd74b864fd9a17aba2f543ec4db",
+          "saved_date": "2026-11-17"
+        },
+        "doj": {
+          "url": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+          "sha256": "847119e94e46c94d5422d719bfb2c6938bfac7cbd74bf0a6778b0faba7fd3bfd",
+          "saved_date": "2026-11-20"
+        },
+        "cfr_dec": {
+          "url": "https://www.cfr.org/articles/chinas-ai-chip-deficit-why-huawei-cant-catch-nvidia-and-us-export-controls-should-remain",
+          "sha256": "e607fe6a434c7a4c3ad70ef48755afd13e93f5c60e9738fc8e7a7d50fecf979d",
+          "saved_date": "2026-11-20"
+        },
+        "semi": {
+          "url": "https://newsletter.semianalysis.com/p/huawei-ascend-production-ramp",
+          "sha256": "e115fe84f164dd80bf7c0589b4b23c4ba26ee6f3e8e166352a2a6e3315c24f39",
+          "saved_date": "2026-12-06"
+        },
+        "ear750": {
+          "url": "https://www.bis.gov/regulations/ear/750",
+          "sha256": "8ed355c8f2d20c3d265257da6305da52537512da2729f1493ef9a6258e515f2e",
+          "saved_date": "2026-11-23"
+        },
+        "cfr_jan": {
+          "url": "https://www.cfr.org/articles/new-ai-chip-export-policy-china-strategically-incoherent-and-unenforceable",
+          "sha256": "474afb165451eedc771567633886320c1fcb8750d22aa054c63018a32244528a",
+          "saved_date": "2026-11-25"
+        },
+        "fr_h200": {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-15/html/2026-00789.htm",
+          "sha256": "813948b8e90ca4bc90afac7e8364d92e90aa0dad5fa75d97fceadd63d6ee0032",
+          "saved_date": "2026-11-16"
+        },
+        "reuters910b": {
+          "url": "https://tech.yahoo.com/business/articles/tsmc-suspended-shipments-china-firm-150219938.html",
+          "sha256": "c2517c5e61885ba71587d37a6ec6af24dc97c9ed6b6e127da78892e6483da7ac",
+          "saved_date": "2026-12-06"
+        },
+        "ti910c": {
+          "url": "https://www.businesstimes.com.sg/companies-markets/huawei-used-tsmc-samsung-sk-hynix-components-top-ai-chips-techinsights/",
+          "sha256": "1dbf34c7da1cd6d92b6a0c12a5932250e99b44bbfb683ea1b3e1db1c1fa02397",
+          "saved_date": "2026-11-26"
+        },
+        "indictment": {
+          "url": "https://www.justice.gov/sites/default/files/2026-12/shao_indictment.pdf",
+          "sha256": "b37f1cbdc3ec58c767f6163ccfa9693b0eaceb7101d607b6392216b90dca8d5f",
+          "saved_date": "2026-12-09"
+        },
+        "doj-release": {
+          "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+          "sha256": "fd5076978b52faa79308627e3b77ad3d71bf09be9140439ac837698ebf4e7cae",
+          "saved_date": "2026-12-09"
+        }
+      }
+    },
+    "biden-officials-destinations": {
+      "repository": "https://github.com/kevinnbass/frontier-ledger",
+      "commit": "10db29db5be154835e9dced125c3c33d3e545742",
+      "publication": {
+        "tables/biden-ai-officials.csv": {
+          "file": "public/tables/biden-ai-officials.csv",
+          "bytes": 8641,
+          "sha256": "4cec0c73f3263a17a0ec3a4426b5d5f9999126c749b5cdac485371e332513a36",
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/10db29db5be154835e9dced125c3c33d3e545742/docs/data/tables/biden-ai-officials.csv"
+        },
+        "government.js": {
+          "file": "public/government.js",
+          "bytes": 76585,
+          "sha256": "7645b46ce33506bbd2117e4d17faac8a875af15a1fe56600afeba3ca598ee096",
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/10db29db5be154835e9dced125c3c33d3e545742/docs/data/government.js"
+        },
+        "persons.js": {
+          "file": "public/persons.js",
+          "bytes": 24298,
+          "sha256": "ec3cd7f7c83b0aaeacf778686da110384134f8002d0211673fbe09c3e5c83013",
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/10db29db5be154835e9dced125c3c33d3e545742/docs/data/persons.js"
+        },
+        "tables/people-roles.csv": {
+          "file": "public/tables/people-roles.csv",
+          "bytes": 102860,
+          "sha256": "a470ecf2b443a7ef3022fc5e4cae1e3aff6b2d1ed8b4da73983eda4b92a161b0",
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/10db29db5be154835e9dced125c3c33d3e545742/docs/data/tables/people-roles.csv"
+        }
+      },
+      "rosters": {
+        "institute": {
+          "url": "https://www.nist.gov/node/1839026",
+          "title": "AI Safety Institute leadership",
+          "date": "2024-02-07",
+          "file": "official/institute.html",
+          "bytes": 86729,
+          "sha256": "2cc2bef7e13b8ced16ab19f8fa1fb73fc428d361fbea0f064c04faad5acacbdb",
+          "fetched_date_utc": "2026-12-12"
+        },
+        "expansion": {
+          "url": "https://www.nist.gov/node/1845811",
+          "title": "AI Safety Institute leadership expansion",
+          "date": "2024-04-16",
+          "file": "official/expansion.html",
+          "bytes": 88456,
+          "sha256": "a117e405b733b15a9172f66cd11041704b3d5182d46ed72f3ae53bb69185bfbf",
+          "fetched_date_utc": "2026-12-12"
+        },
+        "staff": {
+          "url": "https://bidenwhitehouse.archives.gov/wp-content/uploads/2023/10/OSTP-Staff-List_October-2023.pdf",
+          "title": "Office of Science and Technology Policy staff list",
+          "date": "2023-10-02",
+          "file": "official/staff.pdf",
+          "bytes": 113668,
+          "sha256": "f7358527e12f115f57b7958ac6e7e11c9f057a61456340ae0191f7c4e663d959",
+          "text_layer": {
+            "file": "official/staff.txt",
+            "bytes": 7465,
+            "sha256": "b89124d898471b358665c44bd4244dbda088a462aa5c7b60384e61bc82434166",
+            "method": "pdftotext -layout with whitespace folded"
+          },
+          "fetched_date_utc": "2026-12-12"
+        },
+        "mayors": {
+          "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/07/06/readout-of-deputy-national-security-advisor-for-cyber-and-emerging-technology-anne-neubergers-meeting-with-bipartisan-u-s-conference-of-mayors/",
+          "title": "White House readout of the mayors’ meeting",
+          "date": "2021-07-06",
+          "file": "official/mayors.html",
+          "bytes": 139340,
+          "sha256": "ff40825eff93b72ff358c91daac08b288be53f3ed1aece89f1465b4e663ccd5e",
+          "fetched_date_utc": "2026-12-12"
+        },
+        "roundtable": {
+          "url": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2024/09/12/readout-of-white-house-roundtable-on-u-s-leadership-in-ai-infrastructure/",
+          "title": "White House roundtable on AI infrastructure",
+          "date": "2024-09-12",
+          "file": "official/roundtable.html",
+          "bytes": 143962,
+          "sha256": "928ce4018bd098d917db4f2d92fd4310dc8b56fb655a27b7919eb345823f488c",
+          "fetched_date_utc": "2026-12-12"
+        }
+      },
+      "commit_date_central": "2026-12-19",
+      "commit_date_utc": "2026-12-20"
+    },
+    "anthropic-trust-funding": {
+      "documents": {
+        "anthropicpbc-424b4.htm": {
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+          "bytes": 14400537,
+          "sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696",
+          "title": "Anthropic, PBC · Prospectus · Form 424(b)(4)",
+          "document_date": "2026-11-18",
+          "fetched_date_utc": "2026-12-04"
+        },
+        "the-long-term-benefit-trust.html": {
+          "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+          "bytes": 172742,
+          "sha256": "579a3ed0df87481460d9172ddddbe7841b7408db0370699c07897246daa0142f",
+          "title": "Anthropic · The Long-Term Benefit Trust",
+          "document_date": "2023-09-19",
+          "fetched_date_utc": "2026-11-12"
+        }
+      }
+    },
+    "anthropic-own-rules-calendar": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://www.anthropic.com/responsible-scaling-policy",
+      "sha256": "2134715b24d29a3596c960fb01a34b78b1d0a09bfa42c390a41c9b1dde8021a0",
+      "about": "Anthropic’s list of current and prior policies and effective dates.",
+      "updated": "2026-12-10",
+      "captured": "2026-12-20"
+    },
+    "anthropic-own-rules-v1-0": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/1adf000c8f675958c2ee23805d91aaade1cd4613.pdf",
+      "sha256": "14785337769bee567dd488d346f9cf6e36fed7792da9656a0a8b55b2f6d21c43",
+      "about": "Anthropic’s Responsible Scaling Policy, version 1.0.",
+      "effective": "2023-09-19",
+      "captured": "2026-11-27",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v2-0": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/616dee633636e5bd309cb73aed8622e80fe47839.pdf",
+      "sha256": "cc522e2770c6fec6c2808ce5abd8b757a8d7fe2078d029879295df8443185f7f",
+      "about": "Anthropic’s Responsible Scaling Policy, version 2.0.",
+      "effective": "2024-10-15",
+      "captured": "2026-12-20",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v2-1": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/17310f6d70ae5627f55313ed067afc1a762a4068.pdf",
+      "sha256": "f0ac67ca61b1726cbcd159e6d2f595ce4f26de2ee29c594ba488f53f780d4ee7",
+      "about": "Anthropic’s Responsible Scaling Policy, version 2.1.",
+      "effective": "2025-03-31",
+      "captured": "2026-12-20",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v2-2": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/872c653b2d0501d6ab44cf87f43e1dc4853e4d37.pdf",
+      "sha256": "4807f3970c76968a75a6dffa55d8ffe547014522b63c67e261cd02f7b6fc1e39",
+      "about": "Anthropic’s Responsible Scaling Policy, version 2.2.",
+      "effective": "2025-05-14",
+      "captured": "2026-11-26",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v3-0": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/e670587677525f28df69b59e5fb4c22cc5461a17.pdf",
+      "sha256": "a71bfa08a7fa4b750b2b408b4b9c8681ad50c6b53271c314f591c59c84c38064",
+      "about": "Anthropic’s Responsible Scaling Policy, version 3.0.",
+      "effective": "2026-02-24",
+      "captured": "2026-11-26",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v3-1": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/bf04581e4f329735fd90634f6a1962c13c0bd351.pdf",
+      "sha256": "5aa73a3b3155ef856e429711c8d156e18d9b5ce1e28c2e0a74019a2c3c764d7b",
+      "about": "Anthropic’s Responsible Scaling Policy, version 3.1.",
+      "effective": "2026-04-02",
+      "captured": "2026-11-26",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v3-2": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/28c6241900d90410628a8a2003a5572faae4365a.pdf",
+      "sha256": "5410e3d986cf6917e9105c3d3a661ccc91bfbcb8672bca18b7752ca394e3f2a1",
+      "about": "Anthropic’s Responsible Scaling Policy, version 3.2.",
+      "effective": "2026-04-29",
+      "captured": "2026-11-26",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v3-3": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/c11e84981d0a7281a1b229f3fa6af0da66eaf43f.pdf",
+      "sha256": "b7e7cc1e72e9371949415522ae3c9e61103cc739c5df64579af32dd941624f42",
+      "about": "Anthropic’s Responsible Scaling Policy, version 3.3.",
+      "effective": "2026-05-26",
+      "captured": "2026-11-26",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-own-rules-v3-4": {
+      "repository": null,
+      "commit": null,
+      "official_url": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+      "sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d",
+      "about": "Anthropic’s Responsible Scaling Policy, version 3.4.",
+      "effective": "2026-07-08",
+      "captured": "2026-11-26",
+      "inspected": "2026-12-20"
+    },
+    "anthropic-customer-terms": {
+      "repository": "https://github.com/kevinnbass/nvidia-doj-letter-network",
+      "commit": "0d214ec9c660e69eddf19a2a31492a1664c0cd16",
+      "about": "Usage policies and business terms. Repeat captures, live checks and consumer terms are separate.",
+      "files": {
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/MANIFEST.sha256": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/MANIFEST.sha256",
+          "sha256": "41fae7b22919a6ef7f4fac209844de9538e77092eb20ec30a1f44f705e84f966",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/LIMITS.md": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/LIMITS.md",
+          "sha256": "2d7db31e5193c3d77665205f2f7b53db159a576429c86bce39cc18200f7d05ae",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/versions.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/versions.tsv",
+          "sha256": "968ba1235bf8f4e41ffda14e6a521e2e0960772c8c3dcc60b91b8fee471b2a6b",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/clauses.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/clauses.tsv",
+          "sha256": "2178f3409db9b94a4bc49d235a29078b1bfe49fcaad3e7e4bcc0c9d9b731dcce",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/research_search.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/research_search.tsv",
+          "sha256": "c29ef2d738f77026b7f4562f58d88b417b61781e0a61dcdff52c55d4ef10a967",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/clause_changes.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/clause_changes.tsv",
+          "sha256": "bfe68d72dd8d8756844b043e1af087a82915d423170de20736b325c4531549b8",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/counts.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/counts.tsv",
+          "sha256": "44ff04273d4627fa6e884963b4348f792956ac8a110e6cae3646ed02d73f3c85",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/record/third_party_pages.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/record/third_party_pages.tsv",
+          "sha256": "deabd66745aba28026b639be4f221f7f2243b4eec1e9e074cdfdf367d8d49da6",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/record/numbers.json": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/record/numbers.json",
+          "sha256": "749172140428ce26c10aebba1287a1e94d43a0f629f5c43416e55e44a86fe827",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/timeline.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/tables/timeline.tsv",
+          "sha256": "642ace52ff5aa465c95dd3d9c6d0b75b440a6c35627bf5235cdec7d0770e4953",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/build/derive.py": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG4-anthropics-rulebook-version-by-version-and-the-block-on-ai-research/build/derive.py",
+          "sha256": "09fc693388cb7e370bc6ec6d4793edfd5a03b5b98a8bb313dc2c7a5be88f90d5",
+          "retrieved": "2026-12-20"
+        }
+      },
+      "originals": {
+        "https://web.archive.org/web/20230711140126id_/https://console.anthropic.com/legal/aup": {
+          "sha256": "74ac9301d06fd90ef99f02bab1e1beacdfe36e3d24865c1a292b1124a3c4f820",
+          "observed": "2023-07-11"
+        },
+        "https://web.archive.org/web/20230913014243id_/https://console.anthropic.com/legal/aup": {
+          "sha256": "d1b707f04d9776162d2aed3d0d7f41f47cf118482e975de69ce95909d40cc543",
+          "observed": "2023-09-13"
+        },
+        "https://www.anthropic.com/legal/archive/4903a61b-037c-4293-9996-88eb1908f0b2": {
+          "sha256": "674359c0f8fcdf9ea071648202d9ea6f1caab6fd09acbb7faccec80172e38bce",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/89e829b9-91a1-44e1-8915-d08ce3007cfe": {
+          "sha256": "af2fda0964945efd2fc5be3254c5180229c9dc5cff53e52fb48d7727cdd3f73a",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/7197103a-5e27-4ee4-93b1-f2d4c39ba1e7": {
+          "sha256": "61d464a7aa05b8034b3bd063d4a3c17b7027458211a60c3df3d42f1ca02ba91b",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/22742366-2ef0-4c7a-a833-6523f10d3944": {
+          "sha256": "8ed5342aa501589d3c5704a0851d25624d64894f97a3c4b68d59d3bd264ec7ac",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/fbaea72f-9ddc-47cc-bb3e-45c94c0b4dd1": {
+          "sha256": "fe4bac8cc8f6565e9385d2c6cc00ab9b828fc4da6e76301da546547c31ffa0eb",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/171e08fc-d2fb-42ed-9fb1-5032611013aa": {
+          "sha256": "23919775f3fe99c66e154b306c445a186c792f6dd8518868360ef61b220ea5d1",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/aup": {
+          "sha256": "96ed5f60d03fab6133fc32463c577d973ebfa206d64aab556e7318f1becb8417",
+          "observed": "2026-12-19"
+        },
+        "https://web.archive.org/web/20230609055239id_/https://console.anthropic.com/legal/terms": {
+          "sha256": "a655fbe969d4120ba8fb1dac58d1bfa459219fe7ad1779630cc17d8e8bdc9bf5",
+          "observed": "2023-06-09"
+        },
+        "https://web.archive.org/web/20231215131422id_/https://console.anthropic.com/legal/terms": {
+          "sha256": "95e5031071fb1533184169c3eec5948f1f1d5b9bf1f68b538d931e66dc251f50",
+          "observed": "2023-12-15"
+        },
+        "https://www.anthropic.com/legal/archive/22651267-10f6-43a1-a689-5276f8f1f5f7": {
+          "sha256": "c186efaefc3b4fa8ac69c6aaa9a6421a864b30bc5f7a68901eb6968e26035b4b",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/4f67d536-8430-4fa6-86a0-fe07f74ec12c": {
+          "sha256": "0f5891c05e1d05a6b225ea43676b756065ab5d864dc29555b4e5aad325a3aa29",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/ce2bb249-89c0-438c-b95f-fa55cbc0ae61": {
+          "sha256": "8e546f8b0f130348ddf7f2c28e2fa57ec253546c70056f548921ec19a79bfb01",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/c87a6bf8-106e-47d8-9b7b-47ae3a0fecbf": {
+          "sha256": "f5433c44607fa74874f26f507ec308f447440bc933c60e7b525caee7d6cd6aa6",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/7a267be3-2027-40f5-9fdf-230ff70e2cf6": {
+          "sha256": "78a6e8bb42bda9b45ad3eee7e59cabb3e4bc4044f3b580258aaaabdf3e372338",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/af81645b-040b-485c-a4a0-3205ccfb3792": {
+          "sha256": "32383e2420250f3e7d4889167f17457a83e27a60aa291d34808eaaad9825f8d5",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/commercial-terms": {
+          "sha256": "68cbe4f5fcad9c99dc77b4aeb486960bcfc7d4adb2b1ad8184239cc34f09f1fc",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/71085c3c-857c-464d-8075-ae918f0e5555": {
+          "sha256": "221b561326596b684628b494274d525572cacc32a2ab021e415ebf435d77ae33",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/60422e4b-4c80-462d-af4a-7ddd10289cf4": {
+          "sha256": "2a0dbb4782920476fe81e54780bc42aee24ade63bae9430babe084aa66a56e39",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/d1642ca5-a466-4326-ac3d-a9de6e60e627": {
+          "sha256": "f1f5039241a976c43fefe45d2c6a699950bbb5ed59a3d6323f94ff674dd102e2",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/90113ac5-6846-4777-84d8-edde3719ac06": {
+          "sha256": "abf6ba52b73f33ccaae953acf97a50a8128153ceb39686b9461936da0f5f91ff",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/df08d2e9-1a7d-4f92-8d52-ea57c42712d7": {
+          "sha256": "4c84bb6a0d912633425898b88cfee612a7f2c2a740f16cd9f656822c365f8535",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/99a99900-9830-4383-85ab-47896850d1e5": {
+          "sha256": "568344113b5805696a2005e2ff21b585bd1374e3cf632361d6bc806ec7ef7052",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/80e847ae-5c9e-4a7b-b2cb-88895aa972d5": {
+          "sha256": "3fe8d3e470385cf3f5a33c9147b2b2f9cade64b3263e56a93e9a0e3aaef175ce",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/legal/archive/17c53e48-57b3-4760-a7d5-58a05b0736a9": {
+          "sha256": "2fc6384792f03db9643a6eb010d98f61ea9b815a74c972883bb3bd9936d0d052",
+          "observed": "2026-12-19"
+        }
+      }
+    },
+    "anthropic-product-safeguards": {
+      "repository": "https://github.com/kevinnbass/nvidia-doj-letter-network",
+      "commit": "0d214ec9c660e69eddf19a2a31492a1664c0cd16",
+      "about": "The December company account and the November launch. The last step was prospective.",
+      "files": {
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/MANIFEST.sha256": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/MANIFEST.sha256",
+          "sha256": "614a3b5ad557b3d1d3763e663a2f3b007fd6ebf1369e129badec722f71d05c89",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/LIMITS.md": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/LIMITS.md",
+          "sha256": "83edbbd5281daec0bc8b24dae329bb85cf026f2e0fd75bfaffc1304edf1a3088",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/tables/steps.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/tables/steps.tsv",
+          "sha256": "bef0a5a9301fbf6c897f08093eed8b55948a47b5b9d037b58e28c4ace96cda79",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/tables/block_sentence.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/tables/block_sentence.tsv",
+          "sha256": "b66778494205534936859326867f7a9c6838bdf9c85b2e9dd907e7ca7ee35535",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/record/quotes.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/record/quotes.tsv",
+          "sha256": "45a7eb522175eb47d15873604949c024f7f17267d7ba363b1bc715b393c25051",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/record/numbers.json": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/record/numbers.json",
+          "sha256": "a9f29ac3fadf0934c73ab5f9a0cb7f1480159705e97b2ec5e39ec8b922fdbcd8",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/record/third_party_pages.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SG5-the-model-held-back-for-every-customer-in-anthropics-own-words/record/third_party_pages.tsv",
+          "sha256": "eef053ccec8d334684f1dd0fe67f7f171a7f2b7d2e431ec1f598ae2c5a601b53",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/MANIFEST.sha256": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/MANIFEST.sha256",
+          "sha256": "09bc1d8d3a029419bc4142cf92a9fb784ddfdeab0b13d2873047ed85724fdbe7",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/LIMITS.md": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/LIMITS.md",
+          "sha256": "3f9515c64bbd0a082d5580b635f034f0f418c44532dd52879cda980eede60c97",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/record/originals.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/record/originals.tsv",
+          "sha256": "ff0d10c96691a6956df5aa24cb0281eba7d00c03ad805f54ced6b93c9c52801f",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/tables/quotes.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/tables/quotes.tsv",
+          "sha256": "ac1688c7ac21737bd94e30bfd4fbe03f119ce43a28d51b0c51140bf36e298b5b",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/tables/areas.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/tables/areas.tsv",
+          "sha256": "73d66461e8f79bbd140ced3aeb9206daf5679447a93ca2e2db8f1abfeb1d3f92",
+          "retrieved": "2026-12-20"
+        },
+        "figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/tables/counts.tsv": {
+          "url": "https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF6-anthropics-next-model-blocks-ai-research-for-all-users/tables/counts.tsv",
+          "sha256": "ecfaf0609c7d128008889f2e60bd339595659660b40933118fc6e6de3c4ab437",
+          "retrieved": "2026-12-20"
+        }
+      },
+      "originals": {
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+          "sha256": "5b305a6c1b8b9bd4e36080be3a810126594ccbc5fd652d19e4c3d766db2fac94",
+          "observed": "2026-12-19"
+        },
+        "https://www.anthropic.com/claude-fable-and-mythos-5-2": {
+          "sha256": "70e347ac423d19d75b8695fa2839085928b42ce9b2d556b3015d3034059ba910",
+          "observed": "2026-12-20"
         }
       }
     },
@@ -555,11 +1453,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "2caf60f2a2b9201ff22b820ff97eb380ae3023191531ce25c8a9171ec433d859",
+  "data_sha256": "921a9fc481c0d28dcac16b940a678fd4a99115fd0b028e5f4d781c0a9997fca4",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 2970814,
-    "sha256": "7fb0dfe53464187b7e6b5a952e571a691ff94a1e1819a1458fd809ca8e541ae2"
+    "bytes": 3044657,
+    "sha256": "81713ca61b7a79716709a229ff1cb3ba3e3e6828623ae16624a9a388c1180eaf"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -571,10 +1469,13 @@
       "banking-comparison",
       "banking-hearing",
       "bill-roles",
+      "blunt-rochester-campaign-lines",
+      "chip-bill-versions",
       "chip-bills",
       "chip-group",
       "committee-leaders-gifts",
       "contributions",
+      "cotton-bill-mentions",
       "data-centers",
       "employer-comparison",
       "energy-members",
@@ -593,6 +1494,7 @@
       "policy-overlap",
       "records-in-full",
       "seats",
+      "slotkin-ai-committee",
       "staff-moves",
       "statements",
       "two-companies-by-member"
@@ -639,7 +1541,20 @@
       "analysis/september-gift-revision.html",
       "analysis/house-china-huang-interview.html",
       "analysis/frontier-act-beside-framework.html",
-      "analysis/claude-sabotage-documents.html"
+      "analysis/claude-sabotage-documents.html",
+      "analysis/blunt-rochester-refunds.html",
+      "analysis/cotton-three-listed-bills.html",
+      "analysis/biden-officials-destinations.html",
+      "analysis/anthropic-trust-funding.html",
+      "analysis/chip-bill-versions.html",
+      "analysis/slotkin-ai-committee.html",
+      "analysis/employee-share-plan.html",
+      "analysis/mcguire-checks.html",
+      "analysis/anthropic-customer-terms.html",
+      "analysis/anthropic-product-safeguards.html",
+      "analysis/anthropic-access-cases.html",
+      "analysis/anthropic-account-reports.html",
+      "analysis/anthropic-own-rules.html"
     ],
     "cards": [
       "assets/cards/testing-group-grants.png",
@@ -714,6 +1629,32 @@
       "assets/cards/frontier-act-beside-framework.facts.json",
       "assets/cards/claude-sabotage-documents.png",
       "assets/cards/claude-sabotage-documents.facts.json",
+      "assets/cards/blunt-rochester-refunds.png",
+      "assets/cards/blunt-rochester-refunds.facts.json",
+      "assets/cards/cotton-three-listed-bills.png",
+      "assets/cards/cotton-three-listed-bills.facts.json",
+      "assets/cards/biden-officials-destinations.png",
+      "assets/cards/biden-officials-destinations.facts.json",
+      "assets/cards/anthropic-trust-funding.png",
+      "assets/cards/anthropic-trust-funding.facts.json",
+      "assets/cards/chip-bill-versions.png",
+      "assets/cards/chip-bill-versions.facts.json",
+      "assets/cards/slotkin-ai-committee.png",
+      "assets/cards/slotkin-ai-committee.facts.json",
+      "assets/cards/employee-share-plan.png",
+      "assets/cards/employee-share-plan.facts.json",
+      "assets/cards/mcguire-checks.png",
+      "assets/cards/mcguire-checks.facts.json",
+      "assets/cards/anthropic-customer-terms.png",
+      "assets/cards/anthropic-customer-terms.facts.json",
+      "assets/cards/anthropic-product-safeguards.png",
+      "assets/cards/anthropic-product-safeguards.facts.json",
+      "assets/cards/anthropic-access-cases.png",
+      "assets/cards/anthropic-access-cases.facts.json",
+      "assets/cards/anthropic-account-reports.png",
+      "assets/cards/anthropic-account-reports.facts.json",
+      "assets/cards/anthropic-own-rules.png",
+      "assets/cards/anthropic-own-rules.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -789,8 +1730,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 32690176,
-    "sha256": "52c6c2b134899dabe0a6ca3e1f429f3464abbaaf452b4ab55b3d7b51a26a61b3",
+    "bytes": 33439744,
+    "sha256": "a9037914e0d375758aeb69b7ff37c17fc3b0f695848e48e13e6c2d804f38e246",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -798,12 +1739,14 @@
     "pattern": "members/{member_key}.html",
     "count": 533,
     "continued": [
+      "members/banks-2.html",
       "members/cotton-2.html",
       "members/husted-2.html",
       "members/lieu-2.html",
       "members/lujan-2.html",
       "members/moody-2.html",
       "members/obernolte-2.html",
+      "members/ricketts-2.html",
       "members/rounds-2.html",
       "members/warner-2.html"
     ],
@@ -811,7 +1754,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 581
+    "urls": 596
   },
   "types": {
     "string": "Any text.",
@@ -1610,8 +2553,8 @@
       "path": "data/tables/giving-refunds.csv",
       "about": "data/tables/giving-refunds.md",
       "rows": 45,
-      "bytes": 16059,
-      "sha256": "86b6fe29fac1ff379c722a0602b9af6b82942cf1ab328a71232422e2e0b6a3d3",
+      "bytes": 16481,
+      "sha256": "9f1fd23365f67339825b6cab317222b744ee71c2d816f22513336c0aec763523",
       "key": [
         "person_key",
         "category_key",
@@ -1676,9 +2619,19 @@
           "name": "committee_page",
           "type": "url",
           "meaning": "FEC page of the committee in committee_id, whose receipt was refunded or reversed."
+        },
+        {
+          "name": "committee_label",
+          "type": "string",
+          "meaning": "Committee named on the campaign cover for the linked ActBlue case. Blank where there is no separate campaign study."
+        },
+        {
+          "name": "campaign_study_url",
+          "type": "url",
+          "meaning": "Link to the separate campaign receipts and refunds. It adds no adjustment. Blank on cases without that link."
         }
       ],
-      "note": "The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct."
+      "note": "ActBlue returned a gift before it reached [Lisa Blunt Rochester for Senate](https://kevinnbass.github.io/frontier-ledger/analysis/blunt-rochester-refunds.html). The link opens the campaign’s own receipts and refunds. Those lines are outside this table. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct."
     },
     {
       "name": "giving-lines",
@@ -6597,8 +7550,8 @@
     },
     {
       "name": "biden-ai-officials",
-      "title": "Biden’s AI officials",
-      "one_row_is": "One of 27 AI officials under President Biden, with the post held and the main post found since.",
+      "title": "Biden officials",
+      "one_row_is": "One of 27 selected Biden administration officials, with the post held and the main role listed afterward, when known.",
       "page": "government",
       "path": "data/tables/biden-ai-officials.csv",
       "about": "data/tables/biden-ai-officials.md",
@@ -10056,6 +11009,405 @@
       "note": "A statement can address different aspects of an allegation. The classification describes how the article reports each aspect. A speaker can recur. The study’s automated coding had no line-by-line human check. Its article date can differ from the date of a later revision or a post. [Public study](https://github.com/kevinnbass/huang-claims-who-said-what/tree/211321854e3633106bd0767efac2187c58f0b8bb). SHA-256 of claims_public.tsv is 631f95ecf799dc20873c5903d13fbca5e2b6ec754e7054ab801b72967cb9bd30."
     },
     {
+      "name": "anthropic-access-cases",
+      "title": "Reported changes in access to Claude",
+      "one_row_is": "One selected case of a reported change in Claude access, with its stated outcome.",
+      "page": "analysis/anthropic-access-cases",
+      "path": "data/tables/anthropic-access-cases.csv",
+      "about": "data/tables/anthropic-access-cases.md",
+      "rows": 7,
+      "bytes": 12451,
+      "sha256": "770387fbf5206f090c52201f9f3d7e3ffc924ac180041a5b62a8a33c3f167726",
+      "key": [
+        "case_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "Only when a company named in the case has its own profile."
+        },
+        {
+          "columns": [
+            "provider_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "The company that supplies the service."
+        }
+      ],
+      "columns": [
+        {
+          "name": "case_id",
+          "type": "id",
+          "meaning": "Identifier in the published case list. Each row is a selected case, regardless of how many accounts it involved."
+        },
+        {
+          "name": "case_date",
+          "type": "date",
+          "meaning": "Date assigned by the study. It may refer to the reported event or the day a party spoke."
+        },
+        {
+          "name": "date_shown",
+          "type": "string",
+          "meaning": "Date as printed in the published list."
+        },
+        {
+          "name": "subject",
+          "type": "string",
+          "meaning": "Short label from the study for the customer, company or group concerned."
+        },
+        {
+          "name": "party_as_listed",
+          "type": "string",
+          "meaning": "Full description of the party in the published list."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Organization directory key when the named company has a profile here. Blank otherwise."
+        },
+        {
+          "name": "profile_route",
+          "type": "string",
+          "meaning": "Link to the organization’s profile on this site, when available."
+        },
+        {
+          "name": "provider",
+          "type": "string",
+          "meaning": "Company supplying access to the AI model."
+        },
+        {
+          "name": "provider_id",
+          "type": "id",
+          "meaning": "Provider’s key in the organization directory."
+        },
+        {
+          "name": "product",
+          "type": "string",
+          "meaning": "Name of the service discussed in the selected cases."
+        },
+        {
+          "name": "optional_key_model",
+          "type": "string",
+          "meaning": "Model for which Windsurf allowed customers to connect their own API keys. This was a separate option."
+        },
+        {
+          "name": "change",
+          "type": "string",
+          "meaning": "Short account of the reported change with its attribution. Personal claims remain unconfirmed."
+        },
+        {
+          "name": "outcome",
+          "type": "string",
+          "meaning": "What reporting or the published study says about later access and any dispute."
+        },
+        {
+          "name": "back",
+          "type": "string",
+          "meaning": "The study uses yes for a reported return, partly for access reserved for certain tests and not stated where it gives no return."
+        },
+        {
+          "name": "restored_access",
+          "type": "string",
+          "meaning": "Scope of the reported restoration. Blank for retained uses and cases with no reported return."
+        },
+        {
+          "name": "delay",
+          "type": "string",
+          "meaning": "Reported time to reinstatement, only where the press described a return."
+        },
+        {
+          "name": "basis",
+          "type": "string",
+          "meaning": "How the study attributes the initial account, including secondhand reporting."
+        },
+        {
+          "name": "account_date",
+          "type": "date",
+          "meaning": "Date on the initial account cited by the study. It can differ from case_date."
+        },
+        {
+          "name": "account_url",
+          "type": "url",
+          "meaning": "Study reference for the initial account. A social link documents attribution only."
+        },
+        {
+          "name": "report",
+          "type": "string",
+          "meaning": "Publication covering the change. Blank when the entry only describes what the study lists."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "Article about the access change, when a report is available."
+        },
+        {
+          "name": "report_date",
+          "type": "date",
+          "meaning": "Date of the linked article about the change."
+        },
+        {
+          "name": "report_fetched_utc",
+          "type": "string",
+          "meaning": "UTC timestamp for the article copy checked here, when available."
+        },
+        {
+          "name": "report_sha256",
+          "type": "string",
+          "meaning": "SHA-256 of that article copy. Later TechCrunch pages differed from the study copies. The cited passages matched."
+        },
+        {
+          "name": "outcome_source",
+          "type": "string",
+          "meaning": "Publication covering the outcome or continued use, if available."
+        },
+        {
+          "name": "outcome_url",
+          "type": "url",
+          "meaning": "Article about the return, retained access or use of other channels."
+        },
+        {
+          "name": "outcome_date",
+          "type": "date",
+          "meaning": "Date of the linked article covering the outcome or continued use."
+        },
+        {
+          "name": "outcome_fetched_utc",
+          "type": "string",
+          "meaning": "UTC timestamp for the checked copy of the article on the outcome."
+        },
+        {
+          "name": "outcome_sha256",
+          "type": "string",
+          "meaning": "SHA-256 of that article copy. A later TechCrunch page differed from the study copy. The cited passages matched."
+        },
+        {
+          "name": "change_link",
+          "type": "url",
+          "meaning": "Link on the reported change. Opens the article or the published case row where only a claim is available."
+        },
+        {
+          "name": "outcome_link",
+          "type": "url",
+          "meaning": "Link on the outcome. Opens the article or the study’s limits where no article supports a return."
+        },
+        {
+          "name": "study_url",
+          "type": "url",
+          "meaning": "Public case study at the cited revision."
+        },
+        {
+          "name": "case_url",
+          "type": "url",
+          "meaning": "Exact line of the selected case in the study table."
+        },
+        {
+          "name": "limits_url",
+          "type": "url",
+          "meaning": "Study’s notes on disputed and unconfirmed statements and on scope."
+        },
+        {
+          "name": "record_url",
+          "type": "url",
+          "meaning": "The study’s reference list with original addresses, speakers and dates."
+        },
+        {
+          "name": "words_key",
+          "type": "id",
+          "meaning": "Study reference for the initial account. Use the key column of the linked reference list."
+        },
+        {
+          "name": "reason_key",
+          "type": "id",
+          "meaning": "Study reference for the stated reason or response, if assigned. A general response does not establish a specific case."
+        },
+        {
+          "name": "back_key",
+          "type": "id",
+          "meaning": "Study reference for the report of restored or retained access, if assigned."
+        },
+        {
+          "name": "study_fetched_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when this edition retrieved the published case table."
+        }
+      ],
+      "note": "The press described some returns of access. A retained exception and an unconfirmed claim are separate outcomes. The cases do not measure a ban rate. [Published table](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF7-whom-anthropics-rules-cut-off/tables/cases.tsv)."
+    },
+    {
+      "name": "anthropic-account-reports",
+      "title": "Anthropic’s account reports",
+      "one_row_is": "One half-year of banned accounts, appeals and appeal overturns as Anthropic reported them.",
+      "page": "analysis/anthropic-account-reports",
+      "path": "data/tables/anthropic-account-reports.csv",
+      "about": "data/tables/anthropic-account-reports.md",
+      "rows": 4,
+      "bytes": 4002,
+      "sha256": "bb698b42f2a162d89ec68438f7c320859df9c080758c8cfec38624eb1c17d550",
+      "key": [
+        "half"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 4,
+          "unmatched": 0,
+          "note": "The company publishing these reports."
+        }
+      ],
+      "columns": [
+        {
+          "name": "half",
+          "type": "id",
+          "meaning": "Half-year identifier in the published series. H1 covers January through June and H2 covers July through December."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "Reporting period in the table and summary, using a dash between the months."
+        },
+        {
+          "name": "period_as_printed",
+          "type": "string",
+          "meaning": "Reporting period exactly as shown in the company report."
+        },
+        {
+          "name": "period_start",
+          "type": "date",
+          "meaning": "First calendar day of the stated reporting period."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last calendar day of the stated reporting period."
+        },
+        {
+          "name": "banned_as_printed",
+          "type": "string",
+          "meaning": "Anthropic’s rounded Banned Accounts figure with its original unit."
+        },
+        {
+          "name": "appeals_as_printed",
+          "type": "string",
+          "meaning": "Anthropic’s rounded Appeals figure with its original unit."
+        },
+        {
+          "name": "overturns_as_printed",
+          "type": "string",
+          "meaning": "Anthropic’s rounded Appeal Overturns figure with its original unit."
+        },
+        {
+          "name": "banned",
+          "type": "integer",
+          "meaning": "The printed Banned Accounts figure in units of accounts. Expanding thousands or millions preserves the rounding."
+        },
+        {
+          "name": "appeals",
+          "type": "integer",
+          "meaning": "The rounded Appeals figure expanded to individual appeals."
+        },
+        {
+          "name": "overturns",
+          "type": "integer",
+          "meaning": "The rounded Appeal Overturns figure expanded to decisions. Appeals may concern earlier bans."
+        },
+        {
+          "name": "policies_named",
+          "type": "string",
+          "meaning": "Policies named in the enforcement paragraph of this edition. The wording alone cannot establish a change in counting."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Company that published these figures in its Transparency Hub."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Publisher’s key in the organization directory."
+        },
+        {
+          "name": "document",
+          "type": "string",
+          "meaning": "Company report title in the published series."
+        },
+        {
+          "name": "report",
+          "type": "id",
+          "meaning": "Report identifier in the study’s list of originals."
+        },
+        {
+          "name": "updated_date",
+          "type": "date",
+          "meaning": "Date of the report’s update in calendar format."
+        },
+        {
+          "name": "last_updated",
+          "type": "string",
+          "meaning": "Update date as printed by the company."
+        },
+        {
+          "name": "address",
+          "type": "url",
+          "meaning": "Company report as linked from the study. The most recent report in this series was a changing web page."
+        },
+        {
+          "name": "served_from",
+          "type": "url",
+          "meaning": "Final address from which the study retrieved the saved report, including any redirect."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "Pages or section of the original report where the counts appear."
+        },
+        {
+          "name": "fetched_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when the study saved this report."
+        },
+        {
+          "name": "sha256",
+          "type": "string",
+          "meaning": "SHA-256 of the report saved at that time."
+        },
+        {
+          "name": "study_url",
+          "type": "url",
+          "meaning": "Public compilation of the half-year reports at the cited revision."
+        },
+        {
+          "name": "row_url",
+          "type": "url",
+          "meaning": "Exact line of this period in the published series."
+        },
+        {
+          "name": "study_fetched_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when this edition retrieved the published series."
+        }
+      ],
+      "note": "The reports cover July 2024 through June 2026. The enforcement paragraph names additional policies starting in July–December 2025. Counts are rounded. Appeals and overturns may refer to earlier bans. [Published table](https://github.com/kevinnbass/nvidia-doj-letter-network/blob/0d214ec9c660e69eddf19a2a31492a1664c0cd16/figures/SF8-anthropics-own-count-of-banned-accounts/tables/series.tsv)."
+    },
+    {
       "name": "first-filed-then-amended",
       "title": "Lines first filed with Anthropic, amended",
       "one_row_is": "One contribution that named Anthropic as employer only in the first version of a report, from the study's BK1 entry.",
@@ -12489,6 +13841,519 @@
       "note": "The morning and evening totals cover the same period. Do not add them. Only positive tallies enter the ranks. Outside spending is excluded. The evening revision changed the roster. The later correction covers multiple members. See correction_url and the supporting table links. All totals and ranks remain as published in September."
     },
     {
+      "name": "blunt-rochester-campaign-lines",
+      "title": "Lisa Blunt Rochester’s Senate campaign refunds",
+      "one_row_is": "One receipt or refund in the Senate campaign’s July–September 2026 report for a donor who listed Anthropic as employer.",
+      "page": "analysis/blunt-rochester-refunds",
+      "path": "data/tables/blunt-rochester-campaign-lines.csv",
+      "about": "data/tables/blunt-rochester-campaign-lines.md",
+      "rows": 20,
+      "bytes": 15026,
+      "sha256": "610b8b52b5e9e0520b859be0cfcbcac407792f6a6c48d29d6134eb15bb734c9b",
+      "key": [
+        "filing_number",
+        "transaction_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 20,
+          "unmatched": 0,
+          "note": "The member whose principal campaign committee filed these lines."
+        },
+        {
+          "columns": [
+            "donor_key"
+          ],
+          "table": "donors",
+          "to": [
+            "donor_key"
+          ],
+          "matched": 16,
+          "unmatched": 0,
+          "note": "Only when the donor directory has a matching employee donor group and the campaign city and state match."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The member's Bioguide ID, the identifier Congress assigns to each member."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site's short key for the member, used in the address of the member's page (#/member/<key>)."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The member's name as the site shows it."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the campaign filing the report."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name on the cover of the campaign report."
+        },
+        {
+          "name": "giver",
+          "type": "string",
+          "meaning": "First and last name on this filing line in reading order."
+        },
+        {
+          "name": "donor_key",
+          "type": "id",
+          "meaning": "A link to a donor group where the employer, name, city and state match. Blank means no matching donor page."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Received records a receipt. Refunded records a payment back to the donor. Both use positive amounts."
+        },
+        {
+          "name": "filing_number",
+          "type": "id",
+          "meaning": "FEC filing number of the campaign report."
+        },
+        {
+          "name": "line_number_in_the_filing",
+          "type": "integer",
+          "meaning": "One-based line number in the electronic filing, including the header."
+        },
+        {
+          "name": "form_type",
+          "type": "id",
+          "meaning": "FEC schedule code. SA11AI is a receipt from an individual. SB20A is a refund to an individual."
+        },
+        {
+          "name": "transaction_id",
+          "type": "id",
+          "meaning": "Transaction ID on this schedule line. Use with filing_number."
+        },
+        {
+          "name": "back_reference",
+          "type": "id",
+          "meaning": "Related transaction ID printed by the committee. Blank if absent."
+        },
+        {
+          "name": "last_name",
+          "type": "string",
+          "meaning": "Donor or payee surname as filed."
+        },
+        {
+          "name": "first_name",
+          "type": "string",
+          "meaning": "Donor or payee given name as filed."
+        },
+        {
+          "name": "street",
+          "type": "string",
+          "meaning": "Mailing address on the filing line, with both street fields joined by a space."
+        },
+        {
+          "name": "city",
+          "type": "string",
+          "meaning": "City on the filing line."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "State on the filing line."
+        },
+        {
+          "name": "election",
+          "type": "id",
+          "meaning": "Election code as filed. P2030 is the 2030 primary and G2030 is the 2030 general election."
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "meaning": "Date field as filed in YYYYMMDD form. Use entry_date for an ISO date."
+        },
+        {
+          "name": "amount",
+          "type": "usd",
+          "meaning": "Amount on this single receipt or refund line in dollars. Use kind for direction."
+        },
+        {
+          "name": "aggregate",
+          "type": "usd",
+          "meaning": "Amount from the aggregate field of the filing. Never add this to the line amount."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "Reported purpose. Blank on the receipts in this report."
+        },
+        {
+          "name": "employer",
+          "type": "string",
+          "meaning": "Employer as the donor reported it. Blank on the refund lines."
+        },
+        {
+          "name": "occupation",
+          "type": "string",
+          "meaning": "Occupation as the donor reported it. Blank on the refund lines."
+        },
+        {
+          "name": "memo_text",
+          "type": "string",
+          "meaning": "Text of the filing memo. Blank when there is no memo."
+        },
+        {
+          "name": "postal_code",
+          "type": "id",
+          "meaning": "Postal code from the full electronic filing line. Retains leading zeroes."
+        },
+        {
+          "name": "entry_date",
+          "type": "date",
+          "meaning": "Date on this receipt or refund in YYYY-MM-DD form."
+        },
+        {
+          "name": "receipt_date",
+          "type": "date",
+          "meaning": "Receipt date for the same donor, election and amount."
+        },
+        {
+          "name": "refund_date",
+          "type": "date",
+          "meaning": "Refund date for the same donor, election and amount."
+        },
+        {
+          "name": "elapsed_days",
+          "type": "integer",
+          "meaning": "Calendar days from receipt to refund for this donor and election. Zero means the same date."
+        },
+        {
+          "name": "receipt_to_refund",
+          "type": "string",
+          "meaning": "Receipt date followed by the refund date, both in September 2026. The chart groups refunds by this pair."
+        },
+        {
+          "name": "period_start",
+          "type": "date",
+          "meaning": "First day covered by the campaign’s report."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last day covered by the campaign’s report."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Federal Election Commission electronic filing containing this line."
+        },
+        {
+          "name": "source_line",
+          "type": "url",
+          "meaning": "Link to the corresponding receipt or refund in the published study."
+        },
+        {
+          "name": "study_as_of",
+          "type": "date",
+          "meaning": "Date of the gift table the study used to select the comparison committees."
+        },
+        {
+          "name": "study_committees",
+          "type": "integer",
+          "meaning": "Committees in the study’s comparison drawn from its Dec. 10 gift table. Same count on each row."
+        },
+        {
+          "name": "study_reports",
+          "type": "integer",
+          "meaning": "Saved reports checked across the comparison committees. Same count on each row."
+        },
+        {
+          "name": "committees_with_donor",
+          "type": "integer",
+          "meaning": "Comparison committees with a named donor whose employer field begins with Anthropic. Same count on each row."
+        },
+        {
+          "name": "committees_with_refund",
+          "type": "integer",
+          "meaning": "Among committees with a qualifying donor, those reporting a refund to a matching first and last name. Same count on each row."
+        },
+        {
+          "name": "committees_refunding_in_full",
+          "type": "integer",
+          "meaning": "Committees reporting refunds equal to all receipts from at least one qualifying donor there. Same count on each row."
+        },
+        {
+          "name": "donors_refunded_in_full",
+          "type": "integer",
+          "meaning": "Qualifying donors whose refunds equaled their receipts, counted separately at each committee. Same count on each row."
+        }
+      ],
+      "note": "Both schedules give positive amounts. Total receipts and refunds separately by donor and election. These campaign lines are outside the gift ledger and the 45 refund cases. See [the refund cases](giving-refunds.md) for the separate ActBlue reversal. The comparison counts repeat on every row. Never add them across rows."
+    },
+    {
+      "name": "cotton-bill-mentions",
+      "title": "Tom Cotton’s bills in lobbying reports for Anthropic",
+      "one_row_is": "One reference to a Senate bill in one lobbying activity filed for Anthropic, where the bill record lists Tom Cotton as sponsor.",
+      "page": "analysis/cotton-three-listed-bills",
+      "path": "data/tables/cotton-bill-mentions.csv",
+      "about": "data/tables/cotton-bill-mentions.md",
+      "rows": 14,
+      "bytes": 12032,
+      "sha256": "e559c18b8364f018bbf1ef823c7217a4dfe9ba28f1ab70155a4666bfb632a742",
+      "key": [
+        "filing_uuid",
+        "activity",
+        "bill"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 14,
+          "unmatched": 0,
+          "note": "The sponsor identified by the Senate bill record."
+        },
+        {
+          "columns": [
+            "congress",
+            "bill"
+          ],
+          "table": "bills",
+          "to": [
+            "congress",
+            "bill"
+          ],
+          "matched": 14,
+          "unmatched": 0,
+          "note": "The Senate bill cited in this activity."
+        },
+        {
+          "columns": [
+            "congress",
+            "bill",
+            "bioguide"
+          ],
+          "table": "bill-roles",
+          "to": [
+            "congress",
+            "bill",
+            "bioguide"
+          ],
+          "matched": 14,
+          "unmatched": 0,
+          "note": "Each linked role must be sponsor."
+        },
+        {
+          "columns": [
+            "congress",
+            "bill",
+            "filing_uuid"
+          ],
+          "table": "reports-by-bill",
+          "to": [
+            "congress",
+            "bill",
+            "report"
+          ],
+          "matched": 14,
+          "unmatched": 0,
+          "note": "An individual report can cite the same bill in several activities."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The member's Bioguide ID, the identifier Congress assigns to each member."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site's short key for the member, used in the address of the member's page (#/member/<key>)."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The member's name as the site shows it."
+        },
+        {
+          "name": "sponsor",
+          "type": "string",
+          "meaning": "Sponsor as printed in the published list of bills, with state and party."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Congress in which the Senate considered this bill."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Senate bill number with its chamber prefix. Use with congress."
+        },
+        {
+          "name": "quarter",
+          "type": "string",
+          "meaning": "Reporting period of this lobbying filing, written as year and quarter."
+        },
+        {
+          "name": "filer",
+          "type": "string",
+          "meaning": "Filer name in the study’s lobbying database. Aquia Group appears as AQUIA GROUP, LLC on the printed filing."
+        },
+        {
+          "name": "in_house_or_outside",
+          "type": "string",
+          "meaning": "In-house means Anthropic filed its own report. Outside firm means another registrant filed for Anthropic."
+        },
+        {
+          "name": "filing_uuid",
+          "type": "id",
+          "meaning": "Federal lobbying report identifier. Count distinct identifiers for the number of reports."
+        },
+        {
+          "name": "activity",
+          "type": "integer",
+          "meaning": "Activity number within this filing. An activity can cite more than one bill."
+        },
+        {
+          "name": "issue_code",
+          "type": "id",
+          "meaning": "General lobbying issue code on the activity, as filed."
+        },
+        {
+          "name": "words_as_filed",
+          "type": "string",
+          "meaning": "The exact bill reference from the activity in the published extract."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Senate bill title from the study’s bill record."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Short label for the bill’s subject. The label does not describe a position."
+        },
+        {
+          "name": "bill_label",
+          "type": "string",
+          "meaning": "Bill number and short subject used on the summary chart."
+        },
+        {
+          "name": "first_action",
+          "type": "date",
+          "meaning": "Date the bill was introduced or the committee reported it as an original measure."
+        },
+        {
+          "name": "first_step",
+          "type": "string",
+          "meaning": "First Senate action in the study, distinguishing bills introduced from an original committee measure."
+        },
+        {
+          "name": "sponsor_url",
+          "type": "url",
+          "meaning": "Congress.gov page for the Senate bill and sponsor."
+        },
+        {
+          "name": "filer_name",
+          "type": "string",
+          "meaning": "Filer in reading form. See filer for the database spelling."
+        },
+        {
+          "name": "activity_id",
+          "type": "id",
+          "meaning": "Report identifier and activity number joined by a colon. Count distinct values for activities."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "Official printable lobbying report containing this activity."
+        },
+        {
+          "name": "source_line",
+          "type": "url",
+          "meaning": "This bill and activity in the published list of references."
+        },
+        {
+          "name": "listed_bills",
+          "type": "integer",
+          "meaning": "Distinct House and Senate bills named by number in the full study period. Same count on each row."
+        },
+        {
+          "name": "senate_bills",
+          "type": "integer",
+          "meaning": "Senate bills among listed_bills. Same count on each row."
+        },
+        {
+          "name": "senate_sponsors",
+          "type": "integer",
+          "meaning": "Distinct senators listed as sponsors of those Senate bills. Same count on each row."
+        },
+        {
+          "name": "cosponsored_bills",
+          "type": "integer",
+          "meaning": "Bills in that list that Cotton cosponsored and that are excluded from the sponsor count. Same count on each row."
+        },
+        {
+          "name": "list_start",
+          "type": "string",
+          "meaning": "First quarter covered by the study’s search for bill numbers in reports filed for Anthropic."
+        },
+        {
+          "name": "list_end",
+          "type": "string",
+          "meaning": "Last quarter covered by that search."
+        },
+        {
+          "name": "bills_read",
+          "type": "date",
+          "meaning": "UTC date on which the study read the bill records."
+        },
+        {
+          "name": "reports_read",
+          "type": "date",
+          "meaning": "UTC date on which the study read the lobbying filings."
+        },
+        {
+          "name": "chip_clients",
+          "type": "integer",
+          "meaning": "Clients found in the wider search for the Chip Security Act by number after the study grouped names. The count repeats for each chip bill reference. Blank on other bills."
+        },
+        {
+          "name": "chip_near_pairs",
+          "type": "integer",
+          "meaning": "Similar client pairs kept separate in that search. The count repeats for each chip bill reference. Blank on other bills."
+        },
+        {
+          "name": "chip_client_start",
+          "type": "string",
+          "meaning": "First quarter represented in that wider search for the chip bill. Blank on other bills."
+        },
+        {
+          "name": "chip_client_end",
+          "type": "string",
+          "meaning": "Last quarter represented in that wider search for the chip bill. Blank on other bills."
+        }
+      ],
+      "note": "A report may include several activities, and an activity may name several bills. Count distinct filing_uuid values for reports, activity_id for activities and bill for bills. The study counts sponsors only. The references give no position on the bills. The intelligence committee reported its bill under its chair’s name."
+    },
+    {
       "name": "claude-development-limits",
       "title": "Claude and model development",
       "one_row_is": "One description or estimate in the company’s system card on safeguards for advanced language model development.",
@@ -12743,6 +14608,1566 @@
         }
       ],
       "note": "The study used frozen employee totals for committees linked to members. Reposts count. The comparison among posters was added after the initial results. These observations cannot establish causation."
+    },
+    {
+      "name": "chip-bill-versions",
+      "title": "How chip bills changed",
+      "one_row_is": "One provision in one dated text in a comparison of chip export proposals.",
+      "page": "analysis/chip-bill-versions",
+      "path": "data/tables/chip-bill-versions.csv",
+      "about": "data/tables/chip-bill-versions.md",
+      "rows": 92,
+      "bytes": 102067,
+      "sha256": "c0116a83ac9e7069fb33223b09fb36f236eeaa162bb0986c7aef64a28c0a62a7",
+      "key": [
+        "entry",
+        "cell_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bill_key"
+          ],
+          "table": "chip-bills",
+          "to": [
+            "bill_key"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "The original bill, also for a substitute offered to it. Senate amendments and the December House text have no matching bill key here."
+        },
+        {
+          "columns": [
+            "sponsor_id"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "Sponsor of the introduced bill. This does not attribute later wording to that member."
+        }
+      ],
+      "columns": [
+        {
+          "name": "entry",
+          "type": "id",
+          "meaning": "Published comparison key. The name identifies the earlier proposal."
+        },
+        {
+          "name": "proposal",
+          "type": "string",
+          "meaning": "Earlier proposal grouped with related texts, whether or not the later document uses its name."
+        },
+        {
+          "name": "cell_id",
+          "type": "id",
+          "meaning": "Published comparison cell within the entry, formed from the row and column."
+        },
+        {
+          "name": "cell_key",
+          "type": "id",
+          "meaning": "Entry and cell identifier together, separated by a slash."
+        },
+        {
+          "name": "source_key",
+          "type": "id",
+          "meaning": "Entry and document identifier together, separated by a slash. This distinguishes the sections of the December text."
+        },
+        {
+          "name": "row_code",
+          "type": "id",
+          "meaning": "Published row of the comparison within this proposal."
+        },
+        {
+          "name": "matrix_column",
+          "type": "id",
+          "meaning": "Column within the published comparison, in reading order from A through D."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Question or provision compared across the texts."
+        },
+        {
+          "name": "reading",
+          "type": "string",
+          "meaning": "Short reading of this text for this topic. Deadlines and powers are proposed and conditional."
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "meaning": "Bill or amendment identifier, with the relevant sections for the House defense text."
+        },
+        {
+          "name": "section",
+          "type": "string",
+          "meaning": "Sections compared in the House defense text. Blank for the earlier texts."
+        },
+        {
+          "name": "source_id",
+          "type": "id",
+          "meaning": "Government text key in the published comparison. It repeats across topics."
+        },
+        {
+          "name": "reference",
+          "type": "string",
+          "meaning": "Bill or amendment number. The December file leaves its House bill number blank."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "meaning": "Short document name used in the picture."
+        },
+        {
+          "name": "stage",
+          "type": "string",
+          "meaning": "Whether the text was introduced, offered for markup or submitted as an amendment."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Introduction, amendment or markup date. The House defense text uses its Dec. 8, 2026 stamp."
+        },
+        {
+          "name": "markup",
+          "type": "date",
+          "meaning": "Date of committee consideration for an offered substitute. Blank for other texts."
+        },
+        {
+          "name": "stamp",
+          "type": "date",
+          "meaning": "Date printed on the substitute or House defense file. Blank for the other texts."
+        },
+        {
+          "name": "bill_key",
+          "type": "id",
+          "meaning": "Site identifier of the original bill. Also given for a substitute offered to that bill."
+        },
+        {
+          "name": "date_label",
+          "type": "string",
+          "meaning": "Record date as printed in the comparison."
+        },
+        {
+          "name": "sponsor_id",
+          "type": "id",
+          "meaning": "Bioguide ID of the sponsor of the original bill, where linked."
+        },
+        {
+          "name": "sponsor",
+          "type": "string",
+          "meaning": "Sponsor of the original bill, where linked."
+        },
+        {
+          "name": "sponsor_key",
+          "type": "id",
+          "meaning": "Site key for the sponsor of the original bill, where linked."
+        },
+        {
+          "name": "original_url",
+          "type": "url",
+          "meaning": "Direct link to the complete government document."
+        },
+        {
+          "name": "markup_url",
+          "type": "url",
+          "meaning": "House action record used to date a markup. Blank for other texts."
+        },
+        {
+          "name": "original_sha256",
+          "type": "id",
+          "meaning": "SHA-256 of the complete saved government document."
+        },
+        {
+          "name": "saved_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when this government document was saved."
+        },
+        {
+          "name": "mark",
+          "type": "string",
+          "meaning": "The matrix uses filled for a matching passage, hollow for an unsuccessful search with a positive control, and word or number for a displayed value."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "meaning": "Word, number or interval printed in a value cell. Blank for other marks."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "Passage matched, with omissions marked by three dots, or search terms for a hollow mark, separated by a vertical bar."
+        },
+        {
+          "name": "scope",
+          "type": "string",
+          "meaning": "The search covered the whole text or a House section. subA covers sections 10301 to 10306. sec10321 and sec10323 identify those sections. sec10323_list covers only the equipment list."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "First match in the text layer, by line or by PDF page and printed line. Blank for hollow marks."
+        },
+        {
+          "name": "control_words",
+          "type": "string",
+          "meaning": "For an unsuccessful search, a passage found within the same range to check the search."
+        },
+        {
+          "name": "control_place",
+          "type": "string",
+          "meaning": "First match for the check passage, by line or by PDF page and printed line."
+        },
+        {
+          "name": "comparison_row",
+          "type": "id",
+          "meaning": "Supporting row in the published provision list, where one was cited."
+        },
+        {
+          "name": "text_url",
+          "type": "url",
+          "meaning": "Official document with the matching or check passage. PDF links include its page."
+        },
+        {
+          "name": "matrix_url",
+          "type": "url",
+          "meaning": "Published table of passages and search terms at the cited edition."
+        },
+        {
+          "name": "cell_url",
+          "type": "url",
+          "meaning": "Line of this entry in the published table, including its locator and any control."
+        },
+        {
+          "name": "test_detail",
+          "type": "string",
+          "meaning": "Initial technical thresholds in the restricted chip definition. Blank for other topics. Separate exclusions and powers to update the thresholds also apply."
+        },
+        {
+          "name": "test_url",
+          "type": "url",
+          "meaning": "Official text of the restricted chip definition, including the page in the House PDF. Blank for other topics."
+        },
+        {
+          "name": "performance",
+          "type": "integer",
+          "meaning": "Total processing performance sufficient on its own under the initial technical test for a restricted chip. Blank for other topics."
+        },
+        {
+          "name": "bandwidth_gbs",
+          "type": "integer",
+          "meaning": "Alternative total DRAM bandwidth threshold in gigabytes per second in the December restricted chip test. Blank elsewhere."
+        }
+      ],
+      "note": "The rows compare selected language in proposals, ending with the House defense text as introduced, dated Dec. 8, 2026. One document can appear in multiple comparisons. Substitutes are the copies offered for markup. Each version has its own coverage. An absent term describes the specified text and search only."
+    },
+    {
+      "name": "slotkin-ai-committee",
+      "title": "Proposals for AI committees",
+      "one_row_is": "One public document from Senator Elissa Slotkin’s office or the separate resolution Senator Ruben Gallego submitted.",
+      "page": "analysis/slotkin-ai-committee",
+      "path": "data/tables/slotkin-ai-committee.csv",
+      "about": "data/tables/slotkin-ai-committee.md",
+      "rows": 5,
+      "bytes": 2991,
+      "sha256": "bd7281d29e32c0267b6731d37eb640c8239114da8fb9c73f34334bcf70761382",
+      "key": [
+        "source_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 5,
+          "unmatched": 0,
+          "note": "The senator who issued the record or submitted the resolution."
+        },
+        {
+          "columns": [
+            "congress",
+            "bill"
+          ],
+          "table": "ai-bills",
+          "to": [
+            "congress",
+            "bill"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "The resolution only. The other records are a letter, a plan and two office releases."
+        }
+      ],
+      "columns": [
+        {
+          "name": "source_id",
+          "type": "id",
+          "meaning": "Short key for this public document."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date of the record."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site's short key for the member, used in the address of the member's page (#/member/<key>)."
+        },
+        {
+          "name": "stage",
+          "type": "string",
+          "meaning": "Role of this record in the proposal, statement or separate Senate resolution."
+        },
+        {
+          "name": "document",
+          "type": "string",
+          "meaning": "Short title or resolution number for this record."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "Pages, sections or release to read for the summary."
+        },
+        {
+          "name": "short",
+          "type": "string",
+          "meaning": "Condensed reading of this document."
+        },
+        {
+          "name": "summary",
+          "type": "string",
+          "meaning": "Summary of this document within the dated record."
+        },
+        {
+          "name": "date_label",
+          "type": "string",
+          "meaning": "Record date as printed in the comparison."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The member's name as the site shows it."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The member's Bioguide ID, the identifier Congress assigns to each member."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Congress in which Gallego submitted the resolution. Blank for the other records."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Senate resolution number, only for Gallego’s proposal."
+        },
+        {
+          "name": "panel_congress",
+          "type": "integer",
+          "meaning": "Congress proposed for establishing the panel, only where read from a draft or resolution."
+        },
+        {
+          "name": "draft_rule",
+          "type": "string",
+          "meaning": "Senate Democratic Conference rule Slotkin proposed changing. Blank outside the draft."
+        },
+        {
+          "name": "draft_paragraph",
+          "type": "integer",
+          "meaning": "Paragraph number in the proposed addition to that rule. Blank outside the draft."
+        },
+        {
+          "name": "seats",
+          "type": "integer",
+          "meaning": "Total seats in Slotkin’s proposed House and Senate panel. Blank outside the draft."
+        },
+        {
+          "name": "democrats",
+          "type": "integer",
+          "meaning": "Democratic seats in Slotkin’s draft. Blank outside the draft."
+        },
+        {
+          "name": "republicans",
+          "type": "integer",
+          "meaning": "Republican seats in Slotkin’s draft. Blank outside the draft."
+        },
+        {
+          "name": "max_senators",
+          "type": "integer",
+          "meaning": "Upper limit on senators in Gallego’s separate resolution. Blank elsewhere."
+        },
+        {
+          "name": "original_url",
+          "type": "url",
+          "meaning": "Direct link to the complete government document."
+        },
+        {
+          "name": "original_sha256",
+          "type": "id",
+          "meaning": "SHA-256 of the complete saved government document."
+        },
+        {
+          "name": "saved_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when this government document was saved."
+        }
+      ],
+      "note": "The seat split appears in Slotkin’s proposed conference rule. It gives no vote tally. Her Dec. 10, 2026 statement describes an incoming Senate Democratic caucus vote. These records do not establish congressional action creating a joint committee. The Gallego resolution concerns a separate Senate committee."
+    },
+    {
+      "name": "employee-share-plan",
+      "title": "Anthropic’s employee share plan",
+      "one_row_is": "One decision, disclosure limit or figure in the published account of Anthropic’s employee matching plan and voting proxies.",
+      "page": "analysis/employee-share-plan",
+      "path": "data/tables/employee-share-plan.csv",
+      "about": "data/tables/employee-share-plan.md",
+      "rows": 11,
+      "bytes": 13937,
+      "sha256": "d99f137b84373bbec32f55334ae71b6625a4180fd54f21830ff4b72693955f9a",
+      "key": [
+        "cell_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 11,
+          "unmatched": 0,
+          "note": "The issuer of the shares."
+        },
+        {
+          "columns": [
+            "holder_row"
+          ],
+          "table": "anthropic-holders",
+          "to": [
+            "row_no"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "Only the proxy row from the same ownership table. Do not add it to the named holder’s total."
+        },
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "Only the proxyholder named in the prospectus. No individual pledge is identified."
+        }
+      ],
+      "columns": [
+        {
+          "name": "cell_id",
+          "type": "id",
+          "meaning": "Cell identifier in the published share-plan record, including the letters that distinguish related decisions."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Decision, disclosure limit or financial measure covered by this row."
+        },
+        {
+          "name": "reading",
+          "type": "string",
+          "meaning": "Plain-language account of the filed terms, published search or reported figure."
+        },
+        {
+          "name": "qualification",
+          "type": "string",
+          "meaning": "Scope, timing or exception needed to read the account."
+        },
+        {
+          "name": "detail",
+          "type": "string",
+          "meaning": "Further conditions or limits from the listed sources."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "Sections or headings to consult in the linked records."
+        },
+        {
+          "name": "record_labels",
+          "type": "list",
+          "meaning": "Labels for the primary records, separated by a spaced semicolon in the order of record_urls."
+        },
+        {
+          "name": "record_urls",
+          "type": "list",
+          "meaning": "EDGAR records supporting this row, separated by a spaced semicolon in the order of record_labels."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Published source cell at the exact repository revision."
+        },
+        {
+          "name": "station",
+          "type": "string",
+          "meaning": "Stage in the published account. The value numbers groups the three financial rows together."
+        },
+        {
+          "name": "mark",
+          "type": "string",
+          "meaning": "The publisher uses filled for a filed statement, hollow for a disclosure gap and number for a reported figure."
+        },
+        {
+          "name": "printed_value",
+          "type": "string",
+          "meaning": "Amount or share exactly as printed for a financial row. Blank for the other rows."
+        },
+        {
+          "name": "supporting_facts",
+          "type": "list",
+          "meaning": "Additional fact IDs in the published record/facts.tsv, separated by a vertical bar. The linked cell is the starting point."
+        },
+        {
+          "name": "card_line",
+          "type": "string",
+          "meaning": "Short summary available for the accompanying picture."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Name of the company filing the plan and proxy agreements."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Organization directory key for the issuer."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Author credited in the published edition’s licence."
+        },
+        {
+          "name": "filed",
+          "type": "date",
+          "meaning": "Date the company filed the registration statement with the plan and the two voting proxies as exhibits."
+        },
+        {
+          "name": "prospectus_date",
+          "type": "date",
+          "meaning": "Date printed on the cover of the cited prospectus."
+        },
+        {
+          "name": "as_of",
+          "type": "date",
+          "meaning": "Date of the proxy holdings, end of the expense period or date of the underlying vested awards, as applicable."
+        },
+        {
+          "name": "offer_cutoff",
+          "type": "date",
+          "meaning": "The legacy definition generally requires receipt of an offer letter before this day."
+        },
+        {
+          "name": "standard_rate",
+          "type": "integer",
+          "meaning": "Default nonvoting shares per donated share equivalent for a participant outside the legacy group."
+        },
+        {
+          "name": "legacy_rate",
+          "type": "integer",
+          "meaning": "Default nonvoting shares per donated share equivalent for a legacy participant."
+        },
+        {
+          "name": "standard_cap",
+          "type": "string",
+          "meaning": "Default maximum pledge as a percent of vested shares under eligible awards for participants outside the legacy group."
+        },
+        {
+          "name": "legacy_cap",
+          "type": "string",
+          "meaning": "Default maximum pledge as a percent of vested shares under eligible awards for legacy participants."
+        },
+        {
+          "name": "match_months",
+          "type": "integer",
+          "meaning": "Length in months of the normal company matching period. See detail for the starting event."
+        },
+        {
+          "name": "proxy_shares",
+          "type": "integer",
+          "meaning": "Class A shares subject to the two agreements as reported in the prospectus ownership table."
+        },
+        {
+          "name": "holder_row",
+          "type": "id",
+          "meaning": "Row number including its leading zero in the prospectus ownership table, populated only for voting rights."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Directory key for the named proxyholder on the voting row."
+        },
+        {
+          "name": "proxyholder",
+          "type": "string",
+          "meaning": "Name of the chief executive identified as proxyholder in the prospectus."
+        },
+        {
+          "name": "proxy_a",
+          "type": "string",
+          "meaning": "Fund named in Exhibit 10.12. Identifies a party to a voting agreement."
+        },
+        {
+          "name": "proxy_b",
+          "type": "string",
+          "meaning": "Fund named in Exhibit 10.13. Identifies a party to a voting agreement."
+        },
+        {
+          "name": "date_a",
+          "type": "date",
+          "meaning": "Date of the proxy agreement with the fund in proxy_a."
+        },
+        {
+          "name": "date_b",
+          "type": "date",
+          "meaning": "Date of the proxy agreement with the fund in proxy_b."
+        },
+        {
+          "name": "ownership_note",
+          "type": "string",
+          "meaning": "Meaning of the asterisk on the ownership table’s Class A proxy row."
+        }
+      ],
+      "note": "The plan sets defaults. Receiving an offer and joining the company are different dates. A potential match, an expense and voting rights refer to different measures. None traces a payment to a final recipient."
+    },
+    {
+      "name": "mcguire-checks",
+      "title": "Chris McGuire’s chip claims",
+      "one_row_is": "One of Kevin Bass’s published checks of a statement by Chris McGuire.",
+      "page": "analysis/mcguire-checks",
+      "path": "data/tables/mcguire-checks.csv",
+      "about": "data/tables/mcguire-checks.md",
+      "rows": 8,
+      "bytes": 7561,
+      "sha256": "896bf97a8f1ffa06b5bc0fc86da68c879e7c663cd0570bb717773bc304e10055",
+      "key": [
+        "entry_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 8,
+          "unmatched": 0,
+          "note": "The speaker identified by name and Council on Foreign Relations affiliation. This link implies no connection to campaign giving."
+        }
+      ],
+      "columns": [
+        {
+          "name": "entry_id",
+          "type": "id",
+          "meaning": "Two-digit identifier in the publisher’s index, including leading zeroes."
+        },
+        {
+          "name": "post_date",
+          "type": "date",
+          "meaning": "Date of the linked post in U.S. Central time as listed in the check."
+        },
+        {
+          "name": "post_time",
+          "type": "string",
+          "meaning": "Local time and CST or CDT label as listed by the publisher."
+        },
+        {
+          "name": "post_url",
+          "type": "url",
+          "meaning": "Post linked by the check to identify the statement. Two entries link the same post."
+        },
+        {
+          "name": "speaker",
+          "type": "string",
+          "meaning": "Author of the statement that the publisher checked."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "People directory key for the author of the statement."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Subject of the selected check. Follow entry_url for the full context."
+        },
+        {
+          "name": "venue",
+          "type": "string",
+          "meaning": "Source of the statement, either a post or a Council on Foreign Relations publication."
+        },
+        {
+          "name": "claim_summary",
+          "type": "string",
+          "meaning": "Paraphrase of the particular statement as identified in the published entry."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Author credited for the published checks and their selection."
+        },
+        {
+          "name": "verdict",
+          "type": "string",
+          "meaning": "The publisher’s own verdict, transcribed from the linked entry."
+        },
+        {
+          "name": "comparison",
+          "type": "string",
+          "meaning": "What the author compared with that statement, in brief."
+        },
+        {
+          "name": "qualification",
+          "type": "string",
+          "meaning": "Limit on the inference the comparison supports."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Published check with its quotations, verdict and public source list at the cited revision."
+        },
+        {
+          "name": "record_labels",
+          "type": "list",
+          "meaning": "Labels of the documents, reports or calculation separated by a spaced semicolon in record_urls order."
+        },
+        {
+          "name": "record_urls",
+          "type": "list",
+          "meaning": "Links to the documents or reports in record_labels order, separated by a spaced semicolon. The arithmetic row links the published calculation."
+        },
+        {
+          "name": "context_url",
+          "type": "url",
+          "meaning": "Additional earlier post linked as context in the inquiry entry. Excluded from the count of posts checked."
+        },
+        {
+          "name": "card_day",
+          "type": "string",
+          "meaning": "The linked post’s Central date in a shorter form for the picture."
+        },
+        {
+          "name": "card_line",
+          "type": "string",
+          "meaning": "Short description of the comparison shown in the accompanying picture."
+        }
+      ],
+      "note": "Dates refer to linked posts in U.S. Central time. Count distinct post_url values for posts. Two checks concern the same post. Bass selected the statements and assigned the verdicts. This selection cannot give a rate for other statements."
+    },
+    {
+      "name": "biden-officials-destinations",
+      "title": "Main destinations of Biden officials",
+      "one_row_is": "One person on the Dec. 19, 2026 list of selected Biden administration officials.",
+      "page": "analysis/biden-officials-destinations",
+      "path": "data/tables/biden-officials-destinations.csv",
+      "about": "data/tables/biden-officials-destinations.md",
+      "rows": 27,
+      "bytes": 13527,
+      "sha256": "9f1c7a9b5ff4d9a0901835fb7bc6b421afea8170f734e1c54c2c4883d558ecfd",
+      "key": [
+        "person_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 27,
+          "unmatched": 0,
+          "note": "Each official has a profile."
+        },
+        {
+          "columns": [
+            "official"
+          ],
+          "table": "biden-ai-officials",
+          "to": [
+            "official"
+          ],
+          "matched": 27,
+          "unmatched": 0,
+          "note": "Same official in the original list."
+        }
+      ],
+      "columns": [
+        {
+          "name": "official",
+          "type": "string",
+          "meaning": "Name as printed in the published list of Biden officials."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Profile key for the person in the people table."
+        },
+        {
+          "name": "administration",
+          "type": "string",
+          "meaning": "Surname of the president in the government announcements."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Department or office as grouped in the list."
+        },
+        {
+          "name": "post_under_biden",
+          "type": "string",
+          "meaning": "Government post held under President Biden."
+        },
+        {
+          "name": "roster",
+          "type": "id",
+          "meaning": "Short key for the government source used to include this person."
+        },
+        {
+          "name": "roster_date",
+          "type": "date",
+          "meaning": "Date of the government readout, staff list or announcement."
+        },
+        {
+          "name": "post_source",
+          "type": "url",
+          "meaning": "Government record naming this person and post."
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "meaning": "Group for the main destination. Unresolved means the published list has no main role. Other companies excludes Anthropic."
+        },
+        {
+          "name": "destination",
+          "type": "string",
+          "meaning": "Organization listed for the main role since government or Unresolved."
+        },
+        {
+          "name": "main_role",
+          "type": "string",
+          "meaning": "Job or role as listed. Blank for unresolved destinations. Titles may have changed."
+        },
+        {
+          "name": "source_date",
+          "type": "date",
+          "meaning": "Date recorded for the main role source. Blank when the list gives no date, including unresolved cases."
+        },
+        {
+          "name": "source_label",
+          "type": "string",
+          "meaning": "Source date as displayed, or No date in list when a role has only a link. Blank for unresolved destinations."
+        },
+        {
+          "name": "role_source",
+          "type": "url",
+          "meaning": "Source for the main role. Blank for unresolved destinations."
+        },
+        {
+          "name": "other_roles",
+          "type": "string",
+          "meaning": "Additional affiliations as listed, separated by a semicolon and spaces. Excluded from the destination count."
+        },
+        {
+          "name": "other_sources",
+          "type": "string",
+          "meaning": "Links in the same order as other_roles, separated by a semicolon and spaces."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Qualification or later report in the published list, where present."
+        },
+        {
+          "name": "note_source",
+          "type": "url",
+          "meaning": "Link given for the note, where present."
+        },
+        {
+          "name": "snapshot",
+          "type": "date",
+          "meaning": "Date in the publication timestamp of the cited list revision. This date does not confirm current employment."
+        }
+      ],
+      "note": "Each person counts once. Unresolved means the list gives no main destination. A source date does not show when a job began. [List at the cited revision](https://github.com/kevinnbass/frontier-ledger/blob/10db29db5be154835e9dced125c3c33d3e545742/docs/data/tables/biden-ai-officials.csv). [Dates and additional roles](https://github.com/kevinnbass/frontier-ledger/blob/10db29db5be154835e9dced125c3c33d3e545742/docs/data/government.js)."
+    },
+    {
+      "name": "anthropic-trust-funding",
+      "title": "Payments to the Trust and annual rates",
+      "one_row_is": "One payment period for Anthropic’s Long-Term Benefit Trust or one annual cash rate for trustee service.",
+      "page": "analysis/anthropic-trust-funding",
+      "path": "data/tables/anthropic-trust-funding.csv",
+      "about": "data/tables/anthropic-trust-funding.md",
+      "rows": 6,
+      "bytes": 1675,
+      "sha256": "717b1200a088e1ad7560cbf0714342b8efa0903a2f36a9f58ee1ef713a143763",
+      "key": [
+        "item"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "Only the extra rate for the chair identifies an individual."
+        }
+      ],
+      "columns": [
+        {
+          "name": "item",
+          "type": "id",
+          "meaning": "Unique payment period or trustee rate. Payment keys use the period end date."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Payment to the Trust or annual rate for trustee service. The two measures use different amount columns."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "meaning": "Reporting period for payments or role for annual cash rates."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last day of the payment period. Blank for annual rates."
+        },
+        {
+          "name": "months",
+          "type": "integer",
+          "meaning": "Months in the reporting period. Blank for annual rates."
+        },
+        {
+          "name": "paid_to_trust_usd",
+          "type": "usd",
+          "meaning": "Amount Anthropic reports paying the Trust for operations and trustee compensation in this period. Zero is printed in the prospectus. Blank for rates."
+        },
+        {
+          "name": "annual_rate_usd",
+          "type": "usd",
+          "meaning": "Annual cash rate per trustee or the additional annual rate for the chair as disclosed in the prospectus. Blank for payments to the Trust."
+        },
+        {
+          "name": "prospectus_date",
+          "type": "date",
+          "meaning": "Date printed on the cover of Anthropic’s final prospectus."
+        },
+        {
+          "name": "pages",
+          "type": "string",
+          "meaning": "Printed pages of the prospectus. The company repeats the same payment series on pages 255 and 295."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Anthropic’s final prospectus in the SEC’s EDGAR archive."
+        },
+        {
+          "name": "issuer",
+          "type": "string",
+          "meaning": "Company that issued the prospectus."
+        },
+        {
+          "name": "trust_name",
+          "type": "string",
+          "meaning": "Name in the company’s announcement of the Trust."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Key for the named chair in the people table. Blank for transfers and the general trustee rate."
+        },
+        {
+          "name": "person_page",
+          "type": "string",
+          "meaning": "Link to the chair’s profile for the extra annual rate. Blank for the other rows."
+        }
+      ],
+      "note": "Use kind = payment for transfers to the Trust. The last period covers nine months. Annual rates describe pay terms at the prospectus date. Keep them separate from the transfers. The prospectus states no allocation of each transfer between operations and trustee pay. [Prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm)."
+    },
+    {
+      "name": "anthropic-own-rules",
+      "title": "Anthropic’s rules for releasing models",
+      "one_row_is": "One selected provision in one effective version of Anthropic’s Responsible Scaling Policy.",
+      "page": "analysis/anthropic-own-rules",
+      "path": "data/tables/anthropic-own-rules.csv",
+      "about": "data/tables/anthropic-own-rules.md",
+      "rows": 187,
+      "bytes": 130072,
+      "sha256": "c17e06542b723bf6792b3f991df996e89f03564ec2fd1d2203607f3a4b073a56",
+      "key": [
+        "version",
+        "clause"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "version",
+          "type": "id",
+          "meaning": "Version label in the company’s policy index. Preserve the decimal point and any trailing zero."
+        },
+        {
+          "name": "effective",
+          "type": "date",
+          "meaning": "Effective day printed on the policy cover and in the version list."
+        },
+        {
+          "name": "clause",
+          "type": "id",
+          "meaning": "Subject key within an edition. Some keys recur across editions with changed wording."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "Change selects one timeline entry per version. Competitors identifies each Appendix A scenario. Detail covers other provisions."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Subject of the provision in plain language."
+        },
+        {
+          "name": "summary",
+          "type": "string",
+          "meaning": "Paraphrase of the cited policy provision, including any stated conditions relevant to this comparison."
+        },
+        {
+          "name": "section",
+          "type": "string",
+          "meaning": "Number or heading of the section, appendix, note or dated changelog entry containing the provision."
+        },
+        {
+          "name": "pdf_page",
+          "type": "integer",
+          "meaning": "Page in the PDF viewer, counting the cover as page one. Printed numbers may differ."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "Short PDF page reference used alongside the section heading."
+        },
+        {
+          "name": "section_url",
+          "type": "url",
+          "meaning": "Anthropic’s PDF address with a fragment opening the cited page."
+        },
+        {
+          "name": "delay",
+          "type": "string",
+          "meaning": "For Appendix A only, whether the text calls for a delay as needed or allows the effort to proceed without a delay."
+        },
+        {
+          "name": "short_case",
+          "type": "string",
+          "meaning": "Brief label for an Appendix A scenario. Blank for other provisions."
+        },
+        {
+          "name": "short_action",
+          "type": "string",
+          "meaning": "Brief account of the response in that scenario. The summary states the conditions."
+        },
+        {
+          "name": "issuer",
+          "type": "string",
+          "meaning": "Company that published the policy."
+        },
+        {
+          "name": "policy",
+          "type": "string",
+          "meaning": "Name of the voluntary policy on the company’s version list."
+        },
+        {
+          "name": "policy_url",
+          "type": "url",
+          "meaning": "Stable address of the original policy PDF, using the final destination of any redirect."
+        },
+        {
+          "name": "pdf_sha256",
+          "type": "id",
+          "meaning": "SHA-256 of the policy PDF used for this reading."
+        },
+        {
+          "name": "captured_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when the original PDF was saved."
+        },
+        {
+          "name": "calendar_url",
+          "type": "url",
+          "meaning": "Company page listing effective versions, risk reports and other announcements."
+        },
+        {
+          "name": "calendar_updated",
+          "type": "date",
+          "meaning": "Last update shown on the company page when inspected. A new announcement need not change the policy."
+        },
+        {
+          "name": "calendar_captured_utc",
+          "type": "string",
+          "meaning": "UTC timestamp when the later copy of the company page was saved."
+        },
+        {
+          "name": "inspected",
+          "type": "date",
+          "meaning": "UTC day the policy texts and effective dates were compared with the later company page."
+        }
+      ],
+      "note": "Count distinct versions for the chronology. Competitors rows include every Appendix A scenario. Each paraphrase links to a PDF page, counting the cover. Capture times are in UTC. The record concerns published commitments and cannot establish compliance or legal duties."
+    },
+    {
+      "name": "anthropic-customer-terms",
+      "title": "Anthropic’s customer terms",
+      "one_row_is": "One saved copy of a usage policy or set of console, business or consumer terms.",
+      "page": "analysis/anthropic-customer-terms",
+      "path": "data/tables/anthropic-customer-terms.csv",
+      "about": "data/tables/anthropic-customer-terms.md",
+      "rows": 26,
+      "bytes": 41563,
+      "sha256": "3a63879968ef5ade5d191ad58cefbce4720814f808b311ecfc146cebb26c8cb6",
+      "key": [
+        "record_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 26,
+          "unmatched": 0,
+          "note": "Company issuing the documents."
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_id",
+          "type": "id",
+          "meaning": "Series and date, with a suffix for a live page or a repeated capture."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Company that published the rules."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The company’s key in the organizations table."
+        },
+        {
+          "name": "series",
+          "type": "string",
+          "meaning": "Document family in the study. The commercial series includes the earlier console terms."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title as printed on this copy."
+        },
+        {
+          "name": "version",
+          "type": "string",
+          "meaning": "The study’s label for the dated version or live page."
+        },
+        {
+          "name": "printed_version",
+          "type": "string",
+          "meaning": "Number printed in the archived console text, blank for other copies."
+        },
+        {
+          "name": "treatment",
+          "type": "string",
+          "meaning": "Counted version, second capture of the same version, consumer comparison or live comparison."
+        },
+        {
+          "name": "reason",
+          "type": "string",
+          "meaning": "Published reason for counting or omitting the copy."
+        },
+        {
+          "name": "effective_date",
+          "type": "date",
+          "meaning": "Effective date in the document, blank if absent."
+        },
+        {
+          "name": "printed_date",
+          "type": "string",
+          "meaning": "Effective date as printed, or the study’s note when it is absent."
+        },
+        {
+          "name": "effective_utc",
+          "type": "string",
+          "meaning": "Effective timestamp in the company’s page data in UTC, blank if absent."
+        },
+        {
+          "name": "source_type",
+          "type": "string",
+          "meaning": "Company archive, historical web capture or live page."
+        },
+        {
+          "name": "observed_date",
+          "type": "date",
+          "meaning": "UTC day of the historical capture or of saving the company page."
+        },
+        {
+          "name": "observed_utc",
+          "type": "string",
+          "meaning": "Exact UTC capture or save time, including the archive’s time for older texts."
+        },
+        {
+          "name": "display_date",
+          "type": "string",
+          "meaning": "Date shown in the analysis. Uses the capture day only when the effective date is absent."
+        },
+        {
+          "name": "document_label",
+          "type": "string",
+          "meaning": "Short name of the rules, including a note for the undated capture."
+        },
+        {
+          "name": "training_rule",
+          "type": "string",
+          "meaning": "Summary of the clause on model training. The linked clause gives the words."
+        },
+        {
+          "name": "material",
+          "type": "string",
+          "meaning": "Training material or competitive activity named in the clause."
+        },
+        {
+          "name": "permission",
+          "type": "string",
+          "meaning": "How the training clause describes approval, if at all."
+        },
+        {
+          "name": "wording",
+          "type": "string",
+          "meaning": "Training clause compared with the preceding version in its series or the last saved version for a live check."
+        },
+        {
+          "name": "competing_rule",
+          "type": "boolean",
+          "meaning": "The clause deals with building competing products or services."
+        },
+        {
+          "name": "names_distillation",
+          "type": "boolean",
+          "meaning": "The training clause explicitly includes model distillation."
+        },
+        {
+          "name": "block_notice",
+          "type": "boolean",
+          "meaning": "The policy says a block alone does not indicate a violation."
+        },
+        {
+          "name": "matching_lines",
+          "type": "integer",
+          "meaning": "English body lines matching a search term and a whole word from AI, model, models, LLM or research."
+        },
+        {
+          "name": "search_terms",
+          "type": "list",
+          "meaning": "Literal case-insensitive terms used by the published search, separated by semicolons."
+        },
+        {
+          "name": "term_count",
+          "type": "integer",
+          "meaning": "Number of terms sought per document."
+        },
+        {
+          "name": "control_count",
+          "type": "integer",
+          "meaning": "Distinct search terms found in the comparison announcement. This repeats for each row."
+        },
+        {
+          "name": "control_date",
+          "type": "date",
+          "meaning": "Publication date of the comparison announcement."
+        },
+        {
+          "name": "control_url",
+          "type": "url",
+          "meaning": "Company announcement used to check that the search detects these terms."
+        },
+        {
+          "name": "gap_versions",
+          "type": "string",
+          "meaning": "Earlier numbered usage policies missing from the record, shown where a policy number is printed."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Company document or dated web archive capture used for this row."
+        },
+        {
+          "name": "source_page",
+          "type": "url",
+          "meaning": "Readable page at the saved capture time or the original company address. The source_url field retains the exact address used for the saved text."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "SHA-256 of the saved company document."
+        },
+        {
+          "name": "version_url",
+          "type": "url",
+          "meaning": "Published row with the version, address, date and counting decision."
+        },
+        {
+          "name": "clause_url",
+          "type": "url",
+          "meaning": "Published row with the original training clause and the comparison."
+        },
+        {
+          "name": "search_url",
+          "type": "url",
+          "meaning": "Published row with this document’s research term search."
+        }
+      ],
+      "note": "Use treatment = counted for the version total. A second capture, consumer terms and live comparisons stay separate. Dates are effective dates except for the undated console capture. The rule links give the wording. The search concerns English lines in the document body."
+    },
+    {
+      "name": "anthropic-product-safeguards",
+      "title": "Anthropic’s product safeguards",
+      "one_row_is": "One step for released models or the separate exception for internal research models.",
+      "page": "analysis/anthropic-product-safeguards",
+      "path": "data/tables/anthropic-product-safeguards.csv",
+      "about": "data/tables/anthropic-product-safeguards.md",
+      "rows": 4,
+      "bytes": 13504,
+      "sha256": "6b9e663232c32eb066040655c47571460d5d4f0e6777c1fffcb699ccbde13550",
+      "key": [
+        "step_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 4,
+          "unmatched": 0,
+          "note": "Company issuing the documents."
+        }
+      ],
+      "columns": [
+        {
+          "name": "step_id",
+          "type": "id",
+          "meaning": "Published step number. Zero identifies the separate internal exception."
+        },
+        {
+          "name": "phase",
+          "type": "string",
+          "meaning": "Short name of the measure or exception."
+        },
+        {
+          "name": "treatment",
+          "type": "string",
+          "meaning": "Public step, including one announced plan, or internal exception excluded from that count."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Status in the company’s December account."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "Month and year of the step or statement."
+        },
+        {
+          "name": "exact_date",
+          "type": "date",
+          "meaning": "Day of the launch, announcement or statement where printed. Blank for June."
+        },
+        {
+          "name": "date_basis",
+          "type": "string",
+          "meaning": "What the stated date refers to and whether only the month is available."
+        },
+        {
+          "name": "date_url",
+          "type": "url",
+          "meaning": "Company page giving this date or month."
+        },
+        {
+          "name": "display_date",
+          "type": "string",
+          "meaning": "Calendar date, or month and year if no exact day is given."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "meaning": "Summary of the company’s account of this measure or exception."
+        },
+        {
+          "name": "card_text",
+          "type": "string",
+          "meaning": "Short version used for the picture of public steps."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Product, planned model or category as described by the company."
+        },
+        {
+          "name": "areas",
+          "type": "list",
+          "meaning": "Named research areas in the announced block, separated by vertical bars."
+        },
+        {
+          "name": "areas_text",
+          "type": "string",
+          "meaning": "The same list as written in the company announcement."
+        },
+        {
+          "name": "area_count",
+          "type": "integer",
+          "meaning": "Number of named research areas in the announced block. Blank for the other rows."
+        },
+        {
+          "name": "reference_model",
+          "type": "string",
+          "meaning": "Model the company used as the benchmark for research capabilities."
+        },
+        {
+          "name": "article_date",
+          "type": "date",
+          "meaning": "Publication date of the company’s account."
+        },
+        {
+          "name": "article_read_utc",
+          "type": "string",
+          "meaning": "Exact UTC time of the saved announcement in the comparison study."
+        },
+        {
+          "name": "author",
+          "type": "string",
+          "meaning": "Author of the announcement."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Company that issued the statement."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The company’s key in the organizations table."
+        },
+        {
+          "name": "section",
+          "type": "string",
+          "meaning": "Heading in the December account for the main point."
+        },
+        {
+          "name": "article_url",
+          "type": "url",
+          "meaning": "The December company account."
+        },
+        {
+          "name": "article_sha256",
+          "type": "string",
+          "meaning": "SHA-256 of the saved announcement used in both studies."
+        },
+        {
+          "name": "launch_url",
+          "type": "url",
+          "meaning": "Company launch page on the training changes."
+        },
+        {
+          "name": "study_launch_utc",
+          "type": "string",
+          "meaning": "UTC time for the launch copy in the published chronology."
+        },
+        {
+          "name": "study_launch_sha256",
+          "type": "string",
+          "meaning": "SHA-256 recorded for the launch page by the published study."
+        },
+        {
+          "name": "launch_recheck_utc",
+          "type": "string",
+          "meaning": "UTC time when the launch page was saved again for this table."
+        },
+        {
+          "name": "launch_recheck_sha256",
+          "type": "string",
+          "meaning": "SHA-256 of that separate launch copy. The cited passages were checked again."
+        },
+        {
+          "name": "step_url",
+          "type": "url",
+          "meaning": "Link to the published step or exception."
+        },
+        {
+          "name": "quote_ids",
+          "type": "list",
+          "meaning": "Space-separated quotation keys in the published chronology’s source record."
+        },
+        {
+          "name": "locators",
+          "type": "list",
+          "meaning": "Published source and character locations in quote order, separated by vertical bars. Offsets refer to the study’s text."
+        },
+        {
+          "name": "quote_urls",
+          "type": "list",
+          "meaning": "Links to those published quotations in order, separated by vertical bars."
+        },
+        {
+          "name": "related_ids",
+          "type": "list",
+          "meaning": "Space-separated quotation keys in the second reading of the same announcement."
+        },
+        {
+          "name": "related_urls",
+          "type": "list",
+          "meaning": "Links to the corresponding quotations in that reading, separated by vertical bars."
+        }
+      ],
+      "note": "The account is dated December 18, 2026. The December step describes a plan. The internal exception is a statement about the same measures. June is known to the month. Dates identify a launch, announcement or statement as specified."
     },
     {
       "name": "outside-committees",
@@ -16118,8 +19543,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 27641533,
-    "sha256": "aee08fed17da8326702fc8a7dcac0f5e5a7d0ae37e0a226b89675cf8963d2b2b",
+    "bytes": 28116656,
+    "sha256": "7d5a15c5e68cfdec60eec4e57e4202d8dd47693c0e77b3b5f09e7cd721aa523f",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

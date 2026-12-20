@@ -1,0 +1,504 @@
+{
+ "card": "biden-officials-destinations",
+ "files_read": {
+  "data/tables/biden-officials-destinations.csv": "9f1c7a9b5ff4d9a0901835fb7bc6b421afea8170f734e1c54c2c4883d558ecfd"
+ },
+ "texts": [
+  "AI policy · Dec. 19, 2026 list",
+  "Main roles listed for 27 former Biden officials",
+  "3 of 27",
+  "had Anthropic as their main destination",
+  "8",
+  "had no main destination listed",
+  "Each line follows one official. Dashed lines indicate an unresolved destination.",
+  "Anthropic",
+  "3",
+  "Other companies",
+  "5",
+  "Universities and think tanks",
+  "8",
+  "Nonprofits",
+  "3",
+  "Unresolved",
+  "8",
+  "The list places Tarun Chhabra, Elizabeth Kelly and Benjamin Della Rocca at Anthropic.",
+  "White House and Commerce records. Selected officials in the Dec. 19, 2026 list.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "snapshot": {
+   "value": "2026-12-19",
+   "format": "date",
+   "shown": "Dec. 19, 2026",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca",
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell",
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano",
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean",
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "the one value of snapshot"
+  },
+  "total": {
+   "value": 27,
+   "format": "int",
+   "shown": "27",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca",
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell",
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano",
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean",
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "president": {
+   "value": "Biden",
+   "format": "raw",
+   "shown": "Biden",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca",
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell",
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano",
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean",
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "the one value of administration"
+  },
+  "brand": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca"
+   ],
+   "arithmetic": "the one value of destination over rows where {\"category\": \"Anthropic\"}"
+  },
+  "chhabra": {
+   "value": "Tarun Chhabra",
+   "format": "raw",
+   "shown": "Tarun Chhabra",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra"
+   ],
+   "arithmetic": "the one value of official over rows where {\"person_id\": \"tarun-chhabra\"}"
+  },
+  "kelly": {
+   "value": "Elizabeth Kelly",
+   "format": "raw",
+   "shown": "Elizabeth Kelly",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "elizabeth-kelly"
+   ],
+   "arithmetic": "the one value of official over rows where {\"person_id\": \"elizabeth-kelly\"}"
+  },
+  "della_rocca": {
+   "value": "Benjamin Della Rocca",
+   "format": "raw",
+   "shown": "Benjamin Della Rocca",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "benjamin-della-rocca"
+   ],
+   "arithmetic": "the one value of official over rows where {\"person_id\": \"benjamin-della-rocca\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca",
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell",
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano",
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean",
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "count of distinct category"
+  },
+  "bar1.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca"
+   ],
+   "arithmetic": "value of category, place 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca"
+   ],
+   "arithmetic": "count of rows where category is Anthropic"
+  },
+  "bar1.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca"
+   ],
+   "arithmetic": "count of rows where category is Anthropic"
+  },
+  "anthropic": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "tarun-chhabra",
+    "elizabeth-kelly",
+    "benjamin-della-rocca"
+   ],
+   "arithmetic": "count of rows where category is Anthropic"
+  },
+  "bar2.label": {
+   "value": "Other companies",
+   "format": "raw",
+   "shown": "Other companies",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean"
+   ],
+   "arithmetic": "value of category, place 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean"
+   ],
+   "arithmetic": "count of rows where category is Other companies"
+  },
+  "bar2.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean"
+   ],
+   "arithmetic": "count of rows where category is Other companies"
+  },
+  "companies": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "neelesh-nerurkar",
+    "anne-neuberger",
+    "jack-groarke",
+    "jennifer-granholm",
+    "ted-dean"
+   ],
+   "arithmetic": "count of rows where category is Other companies"
+  },
+  "bar3.label": {
+   "value": "Universities and think tanks",
+   "format": "raw",
+   "shown": "Universities and think tanks",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell"
+   ],
+   "arithmetic": "value of category, place 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell"
+   ],
+   "arithmetic": "count of rows where category is Universities and think tanks"
+  },
+  "bar3.count": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell"
+   ],
+   "arithmetic": "count of rows where category is Universities and think tanks"
+  },
+  "schools": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "ben-buchanan",
+    "lael-brainard",
+    "jake-sullivan",
+    "john-podesta",
+    "ali-zaidi",
+    "elham-tabassi",
+    "rob-reich",
+    "adam-russell"
+   ],
+   "arithmetic": "count of rows where category is Universities and think tanks"
+  },
+  "bar4.label": {
+   "value": "Nonprofits",
+   "format": "raw",
+   "shown": "Nonprofits",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano"
+   ],
+   "arithmetic": "value of category, place 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano"
+   ],
+   "arithmetic": "count of rows where category is Nonprofits"
+  },
+  "bar4.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano"
+   ],
+   "arithmetic": "count of rows where category is Nonprofits"
+  },
+  "nonprofits": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "bruce-reed",
+    "gina-raimondo",
+    "paul-christiano"
+   ],
+   "arithmetic": "count of rows where category is Nonprofits"
+  },
+  "bar5.label": {
+   "value": "Unresolved",
+   "format": "raw",
+   "shown": "Unresolved",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "value of category, place 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "count of rows where category is Unresolved"
+  },
+  "bar5.count": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "count of rows where category is Unresolved"
+  },
+  "unresolved": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "biden-officials-destinations",
+   "rows": [
+    "carla-frisch",
+    "kristine-lucius",
+    "jeff-zients",
+    "navtej-dhillon",
+    "christopher-davis",
+    "mara-campbell",
+    "mark-latonero",
+    "wade-shen"
+   ],
+   "arithmetic": "count of rows where category is Unresolved"
+  }
+ }
+}

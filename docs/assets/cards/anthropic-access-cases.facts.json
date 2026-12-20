@@ -1,0 +1,265 @@
+{
+ "card": "anthropic-access-cases",
+ "files_read": {
+  "data/tables/anthropic-access-cases.csv": "770387fbf5206f090c52201f9f3d7e3ffc924ac180041a5b62a8a33c3f167726"
+ },
+ "texts": [
+  "Access to Claude · June 3, 2025 to Dec. 15, 2026",
+  "Who regained access to Claude?",
+  "3 of 7",
+  "Selected cases in which reporters described a return of access",
+  "Who",
+  "What returned",
+  "When",
+  "Reported by",
+  "Windsurf",
+  "Direct access for paid users",
+  "Weeks later",
+  "VentureBeat",
+  "Peter Steinberger",
+  "His Claude account",
+  "Hours later",
+  "TechCrunch",
+  "Belo",
+  "Company access",
+  "After 15 hours",
+  "Tom’s Hardware",
+  "In a separate case, Anthropic told WIRED it would keep API access open to OpenAI for benchmarking and safety tests.",
+  "Published case list and linked press coverage.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "product": {
+   "value": "Claude",
+   "format": "raw",
+   "shown": "Claude",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "arithmetic": "the one value of product"
+  },
+  "provider": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "arithmetic": "the one value of provider"
+  },
+  "first": {
+   "value": "2025-06-03",
+   "format": "date",
+   "shown": "June 3, 2025",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "arithmetic": "smallest of case_date"
+  },
+  "last": {
+   "value": "2026-12-15",
+   "format": "date",
+   "shown": "Dec. 15, 2026",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "arithmetic": "largest of case_date"
+  },
+  "restored": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1",
+    "C4",
+    "C5"
+   ],
+   "arithmetic": "count of rows over rows where {\"back\": \"yes\"}"
+  },
+  "cases": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "openai": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C2"
+   ],
+   "arithmetic": "the one value of subject over rows where {\"case_id\": \"C2\"}"
+  },
+  "wired": {
+   "value": "WIRED",
+   "format": "raw",
+   "shown": "WIRED",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C2"
+   ],
+   "arithmetic": "the one value of report over rows where {\"case_id\": \"C2\"}"
+  },
+  "r1.subject": {
+   "value": "Windsurf",
+   "format": "raw",
+   "shown": "Windsurf",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1"
+   ],
+   "arithmetic": "column subject of row 1 in the table's order"
+  },
+  "r1.restored_access": {
+   "value": "Direct access for paid users",
+   "format": "raw",
+   "shown": "Direct access for paid users",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1"
+   ],
+   "arithmetic": "column restored_access of row 1 in the table's order"
+  },
+  "r1.delay": {
+   "value": "Weeks later",
+   "format": "raw",
+   "shown": "Weeks later",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1"
+   ],
+   "arithmetic": "column delay of row 1 in the table's order"
+  },
+  "r1.outcome_source": {
+   "value": "VentureBeat",
+   "format": "raw",
+   "shown": "VentureBeat",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C1"
+   ],
+   "arithmetic": "column outcome_source of row 1 in the table's order"
+  },
+  "r2.subject": {
+   "value": "Peter Steinberger",
+   "format": "raw",
+   "shown": "Peter Steinberger",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C4"
+   ],
+   "arithmetic": "column subject of row 2 in the table's order"
+  },
+  "r2.restored_access": {
+   "value": "His Claude account",
+   "format": "raw",
+   "shown": "His Claude account",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C4"
+   ],
+   "arithmetic": "column restored_access of row 2 in the table's order"
+  },
+  "r2.delay": {
+   "value": "Hours later",
+   "format": "raw",
+   "shown": "Hours later",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C4"
+   ],
+   "arithmetic": "column delay of row 2 in the table's order"
+  },
+  "r2.outcome_source": {
+   "value": "TechCrunch",
+   "format": "raw",
+   "shown": "TechCrunch",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C4"
+   ],
+   "arithmetic": "column outcome_source of row 2 in the table's order"
+  },
+  "r3.subject": {
+   "value": "Belo",
+   "format": "raw",
+   "shown": "Belo",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C5"
+   ],
+   "arithmetic": "column subject of row 3 in the table's order"
+  },
+  "r3.restored_access": {
+   "value": "Company access",
+   "format": "raw",
+   "shown": "Company access",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C5"
+   ],
+   "arithmetic": "column restored_access of row 3 in the table's order"
+  },
+  "r3.delay": {
+   "value": "After 15 hours",
+   "format": "raw",
+   "shown": "After 15 hours",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C5"
+   ],
+   "arithmetic": "column delay of row 3 in the table's order"
+  },
+  "r3.outcome_source": {
+   "value": "Tom’s Hardware",
+   "format": "raw",
+   "shown": "Tom’s Hardware",
+   "source": "anthropic-access-cases",
+   "rows": [
+    "C5"
+   ],
+   "arithmetic": "column outcome_source of row 3 in the table's order"
+  }
+ }
+}

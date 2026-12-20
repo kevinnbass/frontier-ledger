@@ -4,42 +4,42 @@
 
 Roster as of 2026-11-26. Personal contributions by people listing Anthropic as their employer, AnthroPAC disbursements and contributions by lobbyists have separate totals and coverage periods. A contribution alone cannot establish why a member acted. Check the website methodology for coverage, dates and qualifications.
 
-This file is for programs and AI agents that read the site without a browser. Every link below is a plain file. Links name the public address https://kevinnbass.github.io/frontier-ledger/.
+Read the site without a browser. Relative links start at https://kevinnbass.github.io/frontier-ledger/
 
-This file names every table. [llms-full.txt](https://kevinnbass.github.io/frontier-ledger/llms-full.txt) adds a sentence on each table; [data/catalog.json](https://kevinnbass.github.io/frontier-ledger/data/catalog.json) gives every column.
+[Full guide](llms-full.txt) defines each row. [Catalog](data/catalog.json) lists the columns.
 
 ## If you can only fetch pages
 
-- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with links to 533 plain member pages. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html; the interactive address #/member/{member_key} has its plain version there. 8 long member pages continue on {member_key}-2.html and on.
-- One page per table: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.md. It gives what one row is, the note to read before summing, the row count, the key, each join with its matched and unmatched counts, what each column means, and the rows: all of them when the page stays under 90,000 characters, otherwise the first 20.
-- [How to read the tables](https://kevinnbass.github.io/frontier-ledger/data/README.md): joins and where the tables stop. Read it before summing or joining.
-- [Text directory](https://kevinnbass.github.io/frontier-ledger/directory.html): the site's pages as plain links. [Sitemap](https://kevinnbass.github.io/frontier-ledger/sitemap.xml): every plain page.
+- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 10 profiles continue at {member_key}-2.html and onward.
+- data/tables/{name}.md gives row definitions and counts, cautions, keys, join matches and misses, columns and rows. Pages over 90,000 characters show the first 20 rows.
+- Read the [guide to joins and limits](data/README.md) before summing or joining.
+- [Text directory](directory.html) and [sitemap](sitemap.xml).
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
-- [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one JSON file](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (27641533 bytes). Cells are strings in column order. [Python example](https://kevinnbass.github.io/frontier-ledger/data/README.md).
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 32690176 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 162 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 31 tables).
+- [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (28116656 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (33439744 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 175 tables.
+- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 35 tables).
 
 ## Start here
 
-Table links below are relative to https://kevinnbass.github.io/frontier-ledger/. Each names the table's page (.md) and its CSV.
+Each section below links to the table pages and CSV files.
 
-- [members](data/tables/members.md) ([CSV](data/tables/members.csv), 533 rows)
-- [contributions](data/tables/contributions.md) ([CSV](data/tables/contributions.csv), 2100 rows)
-- [donors](data/tables/donors.md) ([CSV](data/tables/donors.csv), 130 rows)
-- [recipients](data/tables/recipients.md) ([CSV](data/tables/recipients.csv), 752 rows)
-- [giving-by-category](data/tables/giving-by-category.md) ([CSV](data/tables/giving-by-category.csv), 10 rows)
-- [ai-bills](data/tables/ai-bills.md) ([CSV](data/tables/ai-bills.csv), 601 rows)
-- [bill-roles](data/tables/bill-roles.md) ([CSV](data/tables/bill-roles.csv), 506 rows)
-- [statements](data/tables/statements.md) ([CSV](data/tables/statements.csv), 158 rows)
-- [joint-letters](data/tables/joint-letters.md) ([CSV](data/tables/joint-letters.csv), 22 rows)
-- [former-officials](data/tables/former-officials.md) ([CSV](data/tables/former-officials.csv), 58 rows)
-- [ai-safety-grants](data/tables/ai-safety-grants.md) ([CSV](data/tables/ai-safety-grants.csv), 639 rows)
-- [network-index](data/tables/network-index.md) ([CSV](data/tables/network-index.csv), 1085 rows)
+- [members](data/tables/members.md)
+- [contributions](data/tables/contributions.md)
+- [donors](data/tables/donors.md)
+- [recipients](data/tables/recipients.md)
+- [giving-by-category](data/tables/giving-by-category.md)
+- [ai-bills](data/tables/ai-bills.md)
+- [bill-roles](data/tables/bill-roles.md)
+- [statements](data/tables/statements.md)
+- [joint-letters](data/tables/joint-letters.md)
+- [former-officials](data/tables/former-officials.md)
+- [ai-safety-grants](data/tables/ai-safety-grants.md)
+- [network-index](data/tables/network-index.md)
 
 ## Every table, by the section of the site that shows it
 
@@ -56,6 +56,8 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [hearings](data/tables/hearings.md) ([CSV](data/tables/hearings.csv), 37 rows)
 - [times-influence-claims](data/tables/times-influence-claims.md) ([CSV](data/tables/times-influence-claims.csv), 69 rows)
 - [times-headline-and-text](data/tables/times-headline-and-text.md) ([CSV](data/tables/times-headline-and-text.csv), 25 rows)
+- [anthropic-access-cases](data/tables/anthropic-access-cases.md) ([CSV](data/tables/anthropic-access-cases.csv), 7 rows)
+- [anthropic-account-reports](data/tables/anthropic-account-reports.md) ([CSV](data/tables/anthropic-account-reports.csv), 4 rows)
 - [safe-ai-draft-402](data/tables/safe-ai-draft-402.md) ([CSV](data/tables/safe-ai-draft-402.csv), 26 rows)
 - [safe-ai-draft-documents](data/tables/safe-ai-draft-documents.md) ([CSV](data/tables/safe-ai-draft-documents.csv), 2 rows)
 - [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md) ([CSV](data/tables/frontier-act-statement-groups.csv), 9 rows)
@@ -81,8 +83,19 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [pfa-ads](data/tables/pfa-ads.md) ([CSV](data/tables/pfa-ads.csv), 21 rows)
 - [tarbell-by-newsroom](data/tables/tarbell-by-newsroom.md) ([CSV](data/tables/tarbell-by-newsroom.csv), 19 rows)
 - [september-gift-revision](data/tables/september-gift-revision.md) ([CSV](data/tables/september-gift-revision.csv), 2 rows)
+- [blunt-rochester-campaign-lines](data/tables/blunt-rochester-campaign-lines.md) ([CSV](data/tables/blunt-rochester-campaign-lines.csv), 20 rows)
+- [cotton-bill-mentions](data/tables/cotton-bill-mentions.md) ([CSV](data/tables/cotton-bill-mentions.csv), 14 rows)
 - [claude-development-limits](data/tables/claude-development-limits.md) ([CSV](data/tables/claude-development-limits.csv), 4 rows)
 - [posting-by-gift-size](data/tables/posting-by-gift-size.md) ([CSV](data/tables/posting-by-gift-size.csv), 4 rows)
+- [chip-bill-versions](data/tables/chip-bill-versions.md) ([CSV](data/tables/chip-bill-versions.csv), 92 rows)
+- [slotkin-ai-committee](data/tables/slotkin-ai-committee.md) ([CSV](data/tables/slotkin-ai-committee.csv), 5 rows)
+- [employee-share-plan](data/tables/employee-share-plan.md) ([CSV](data/tables/employee-share-plan.csv), 11 rows)
+- [mcguire-checks](data/tables/mcguire-checks.md) ([CSV](data/tables/mcguire-checks.csv), 8 rows)
+- [biden-officials-destinations](data/tables/biden-officials-destinations.md) ([CSV](data/tables/biden-officials-destinations.csv), 27 rows)
+- [anthropic-trust-funding](data/tables/anthropic-trust-funding.md) ([CSV](data/tables/anthropic-trust-funding.csv), 6 rows)
+- [anthropic-own-rules](data/tables/anthropic-own-rules.md) ([CSV](data/tables/anthropic-own-rules.csv), 187 rows)
+- [anthropic-customer-terms](data/tables/anthropic-customer-terms.md) ([CSV](data/tables/anthropic-customer-terms.csv), 26 rows)
+- [anthropic-product-safeguards](data/tables/anthropic-product-safeguards.md) ([CSV](data/tables/anthropic-product-safeguards.csv), 4 rows)
 
 ### bills (`#/bills`)
 
@@ -297,7 +310,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 
 ## Short analyses
 
-Each makes one point from one table, with its limits, sources and how each figure was computed. [All of them](https://kevinnbass.github.io/frontier-ledger/analysis/index.html); the interactive address #/analysis/{slug} has its plain version at https://kevinnbass.github.io/frontier-ledger/analysis/{slug}.html. Every figure with its computation is also in [data/briefs.js](data/briefs.js).
+[Index](analysis/index.html) with sources and limits. Read #/analysis/{slug} at analysis/{slug}.html. See [calculations](data/briefs.js).
 
 - [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html)
 - [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html)
@@ -335,3 +348,16 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](analysis/house-china-huang-interview.html)
 - [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html)
 - [Anthropic said it limited Claude’s help with building advanced language models](analysis/claude-sabotage-documents.html)
+- [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](analysis/blunt-rochester-refunds.html)
+- [Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor](analysis/cotton-three-listed-bills.html)
+- [Anthropic was the main destination listed for three of 27 Biden officials](analysis/biden-officials-destinations.html)
+- [Anthropic paid the Trust $8,425,213 in nine months](analysis/anthropic-trust-funding.html)
+- [The House defense bill would allow alternatives to chip location checks](analysis/chip-bill-versions.html)
+- [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](analysis/slotkin-ai-committee.html)
+- [Who directs a donation of Anthropic shares?](analysis/employee-share-plan.html)
+- [How Kevin Bass checked Chris McGuire’s chip claims](analysis/mcguire-checks.html)
+- [Anthropic restricted model training in all 15 versions reviewed](analysis/anthropic-customer-terms.html)
+- [Anthropic planned to block work in five areas of AI research by default](analysis/anthropic-product-safeguards.html)
+- [Reports describe restored Claude access in three of seven selected cases](analysis/anthropic-access-cases.html)
+- [Anthropic reported 11.4 million banned accounts for January–June 2026](analysis/anthropic-account-reports.html)
+- [Anthropic’s promise to delay some AI releases depends on competitors](analysis/anthropic-own-rules.html)

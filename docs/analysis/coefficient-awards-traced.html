@@ -66,8 +66,8 @@
 <li><a href="../#/analysis/journalism">What a byline can tell us</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
-<dt>funder</dt><dd>Coefficient Giving: organization of the one row where organization_id is coefficient (organizations, 1 rows)</dd>
-<dt>funder_former</dt><dd>Open Philanthropy: context of the one row where organization_id is coefficient, the part /formerly ([A-Z][A-Za-z ]+?)[,.]/ (organizations, 1 rows)</dd>
+<dt>funder</dt><dd>Coefficient Giving: organization of the one row where organization_id is coefficient (organizations, 1 row)</dd>
+<dt>funder_former</dt><dd>Open Philanthropy: context of the one row where organization_id is coefficient, the part /formerly ([A-Z][A-Za-z ]+?)[,.]/ (organizations, 1 row)</dd>
 <dt>asof</dt><dd>Nov. 26, 2026: the one value of /Roster as of (\d{4}-\d\d-\d\d)/ in data/tables/policy-funding.md (data/tables/policy-funding.md)</dd>
 <dt>cg_ids</dt><dd>17: the distinct values of organization_id where from_id is coefficient and type is awarded (policy-funding, 17 rows)</dd>
 <dt>n</dt><dd>17: count of rows where from_id is coefficient and type is awarded (policy-funding, 17 rows)</dd>
@@ -99,10 +99,10 @@
 <dt>testing_ids</dt><dd>37: the distinct values of organization_id where area is Model evaluation (organizations, 37 rows)</dd>
 <dt>testing_n</dt><dd>four: count of rows where from_id is coefficient and type is awarded and organization_id is one of the figure testing_ids (policy-funding, 4 rows)</dd>
 <dt>testing_total</dt><dd>$239.5 million: sum of amount_usd where from_id is coefficient and type is awarded and organization_id is one of the figure testing_ids (policy-funding, 4 rows)</dd>
-<dt>tarbell_name</dt><dd>Tarbell Center for AI Journalism: organization of the one row where source_record is line.cg.tarbell (policy-funding, 1 rows)</dd>
-<dt>tarbell_amount</dt><dd>$22,101,930: amount_usd of the one row where source_record is line.cg.tarbell (policy-funding, 1 rows)</dd>
-<dt>chinatalk_name</dt><dd>ChinaTalk: organization of the one row where source_record is line.cg.chinatalk (policy-funding, 1 rows)</dd>
-<dt>chinatalk_amount</dt><dd>$3,000,000: amount_usd of the one row where source_record is line.cg.chinatalk (policy-funding, 1 rows)</dd>
+<dt>tarbell_name</dt><dd>Tarbell Center for AI Journalism: organization of the one row where source_record is line.cg.tarbell (policy-funding, 1 row)</dd>
+<dt>tarbell_amount</dt><dd>$22,101,930: amount_usd of the one row where source_record is line.cg.tarbell (policy-funding, 1 row)</dd>
+<dt>chinatalk_name</dt><dd>ChinaTalk: organization of the one row where source_record is line.cg.chinatalk (policy-funding, 1 row)</dd>
+<dt>chinatalk_amount</dt><dd>$3,000,000: amount_usd of the one row where source_record is line.cg.chinatalk (policy-funding, 1 row)</dd>
 <dt>cg_names</dt><dd>17: the distinct values of organization where organization_id is one of the figure cg_ids (organizations, 17 rows)</dd>
 <dt>testers_n</dt><dd>16: count of rows (testing-groups-paid, 16 rows)</dd>
 <dt>testers_outside_n</dt><dd>12: count of rows where group is none of the figure cg_names (testing-groups-paid, 12 rows)</dd>
@@ -111,12 +111,12 @@
 <dt>outside2_name</dt><dd>FAR.AI: group of the row at rank 2 by amount_usd, descending where group is none of the figure cg_names (testing-groups-paid, 12 rows)</dd>
 <dt>outside2_amount</dt><dd>$59.3 million: amount_usd of the row at rank 2 by amount_usd, descending where group is none of the figure cg_names (testing-groups-paid, 12 rows)</dd>
 <dt>paid_overlap_n</dt><dd>eight: count of rows where from_id is goodventures and type is paid and organization_id is one of the figure cg_ids (policy-funding, 8 rows)</dd>
-<dt>cset_paid</dt><dd>$105,250,000: amount_usd of the one row where source_record is line.gv.cset (policy-funding, 1 rows)</dd>
-<dt>rand_paid</dt><dd>$44,500,001: amount_usd of the one row where source_record is line.gv.rand (policy-funding, 1 rows)</dd>
-<dt>cfr_name</dt><dd>Council on Foreign Relations: organization of the one row where source_record is line.cg.cfr (policy-funding, 1 rows)</dd>
-<dt>cfr_amount</dt><dd>$500,000: amount_usd of the one row where source_record is line.cg.cfr (policy-funding, 1 rows)</dd>
-<dt>cfr_purpose</dt><dd>Global Health Series: purposes of the one row where source_record is line.cg.cfr (policy-funding, 1 rows)</dd>
-<dt>ifp_name</dt><dd>Institute for Progress: organization of the one row where source_record is line.cg.ifp (policy-funding, 1 rows)</dd>
+<dt>cset_paid</dt><dd>$105,250,000: amount_usd of the one row where source_record is line.gv.cset (policy-funding, 1 row)</dd>
+<dt>rand_paid</dt><dd>$44,500,001: amount_usd of the one row where source_record is line.gv.rand (policy-funding, 1 row)</dd>
+<dt>cfr_name</dt><dd>Council on Foreign Relations: organization of the one row where source_record is line.cg.cfr (policy-funding, 1 row)</dd>
+<dt>cfr_amount</dt><dd>$500,000: amount_usd of the one row where source_record is line.cg.cfr (policy-funding, 1 row)</dd>
+<dt>cfr_purpose</dt><dd>Global Health Series: purposes of the one row where source_record is line.cg.cfr (policy-funding, 1 row)</dd>
+<dt>ifp_name</dt><dd>Institute for Progress: organization of the one row where source_record is line.cg.ifp (policy-funding, 1 row)</dd>
 <dt>signatures</dt><dd>15: count of rows (signers, 15 rows)</dd>
 </dl></section>
 </body></html>

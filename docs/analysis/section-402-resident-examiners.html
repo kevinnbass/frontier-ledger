@@ -56,47 +56,47 @@
 <li><a href="../#/release">Who could stop a release?</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
-<dt>draft_name</dt><dd>SAFE AI Act: document of the one row where document_id is safe-ai-act-draft, the part /^([^,]+)/ (safe-ai-draft-documents, 1 rows)</dd>
-<dt>draft_date</dt><dd>Dec. 2, 2026: date of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 rows)</dd>
-<dt>draft_saved</dt><dd>Dec. 9, 2026: saved_utc of the one row where document_id is safe-ai-act-draft, the part /^([^T]+)/ (safe-ai-draft-documents, 1 rows)</dd>
+<dt>draft_name</dt><dd>SAFE AI Act: document of the one row where document_id is safe-ai-act-draft, the part /^([^,]+)/ (safe-ai-draft-documents, 1 row)</dd>
+<dt>draft_date</dt><dd>Dec. 2, 2026: date of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 row)</dd>
+<dt>draft_saved</dt><dd>Dec. 9, 2026: saved_utc of the one row where document_id is safe-ai-act-draft, the part /^([^T]+)/ (safe-ai-draft-documents, 1 row)</dd>
 <dt>agency</dt><dd>Center for AI Standards and Innovation: the one value of /&quot;section-402-resident-examiners&quot;:\{[^}]*&quot;agency&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
 <dt>hours_rule</dt><dd>403(f)(3): the one value of /&quot;section-402-resident-examiners&quot;:\{[^}]*&quot;hours_rule&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
-<dt>draft_address</dt><dd>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf: address of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 rows)</dd>
-<dt>release_address</dt><dd>https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation: address of the one row where document_id is jacobs-release-20261202 (safe-ai-draft-documents, 1 rows)</dd>
+<dt>draft_address</dt><dd>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf: address of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 row)</dd>
+<dt>release_address</dt><dd>https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation: address of the one row where document_id is jacobs-release-20261202 (safe-ai-draft-documents, 1 row)</dd>
 <dt>n_provisions_402</dt><dd>20: count of rows where part is section 402 (safe-ai-draft-402, 20 rows)</dd>
 <dt>n_subsections_402</dt><dd>7: the distinct values of subsection_heading where part is section 402 (safe-ai-draft-402, 20 rows)</dd>
 <dt>words_402</dt><dd>1,014: sum of words where part is section 402 (safe-ai-draft-402, 20 rows)</dd>
-<dt>section</dt><dd>section 402: part of the one row where provision is 402(d) (safe-ai-draft-402, 1 rows)</dd>
-<dt>section_number</dt><dd>402: part of the one row where provision is 402(d), the part /section (\d+)/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>d</dt><dd>402(d): provision of the one row where provision is 402(d) (safe-ai-draft-402, 1 rows)</dd>
-<dt>d_heading</dt><dd>Resident examination teams: heading of the one row where provision is 402(d) (safe-ai-draft-402, 1 rows)</dd>
+<dt>section</dt><dd>section 402: part of the one row where provision is 402(d) (safe-ai-draft-402, 1 row)</dd>
+<dt>section_number</dt><dd>402: part of the one row where provision is 402(d), the part /section (\d+)/ (safe-ai-draft-402, 1 row)</dd>
+<dt>d</dt><dd>402(d): provision of the one row where provision is 402(d) (safe-ai-draft-402, 1 row)</dd>
+<dt>d_heading</dt><dd>Resident examination teams: heading of the one row where provision is 402(d) (safe-ai-draft-402, 1 row)</dd>
 <dt>d_paragraphs</dt><dd>4: count of rows where provision matches ^402\(d\)\( (safe-ai-draft-402, 4 rows)</dd>
-<dt>d_page</dt><dd>51: pdf_page of the one row where provision is 402(d) (safe-ai-draft-402, 1 rows)</dd>
-<dt>d1</dt><dd>402(d)(1): provision of the one row where provision is 402(d)(1) (safe-ai-draft-402, 1 rows)</dd>
-<dt>d2</dt><dd>402(d)(2): provision of the one row where provision is 402(d)(2) (safe-ai-draft-402, 1 rows)</dd>
-<dt>d3</dt><dd>402(d)(3): provision of the one row where provision is 402(d)(3) (safe-ai-draft-402, 1 rows)</dd>
-<dt>d4</dt><dd>402(d)(4): provision of the one row where provision is 402(d)(4) (safe-ai-draft-402, 1 rows)</dd>
-<dt>c1</dt><dd>402(c)(1): provision of the one row where provision is 402(c)(1) (safe-ai-draft-402, 1 rows)</dd>
-<dt>c2</dt><dd>402(c)(2): provision of the one row where provision is 402(c)(2) (safe-ai-draft-402, 1 rows)</dd>
-<dt>p2</dt><dd>702(d)(2): provision of the one row where provision is 702(d)(2) (safe-ai-draft-402, 1 rows)</dd>
-<dt>p3</dt><dd>702(d)(3): provision of the one row where provision is 702(d)(3) (safe-ai-draft-402, 1 rows)</dd>
-<dt>access</dt><dd>406(1): provision of the one row where provision is 406(1) (safe-ai-draft-402, 1 rows)</dd>
-<dt>access_rule</dt><dd>403(m): text_opening of the one row where provision is 406(1), the part /enforcement in section (\d+\(m\))/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>notice</dt><dd>603(a): provision of the one row where provision is 603(a) (safe-ai-draft-402, 1 rows)</dd>
-<dt>quote_d1</dt><dd>The Director shall assign to each covered developer a dedicated examination team responsible for its continuous supervision.: text_opening of the one row where provision is 402(d)(1), the part /^([^.]+\.)/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>quote_d3</dt><dd>The Director shall station members of each team on the premises of the covered developer on a continuous basis: text_opening of the one row where provision is 402(d)(3), the part /^([^,]+)/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>quote_d4</dt><dd>A covered developer shall provide team members stationed on its premises with dedicated workspace, notice of and access to meetings: text_opening of the one row where provision is 402(d)(4), the part /^(.+? meetings)/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>rotation_years</dt><dd>3: numbers of the one row where provision is 402(d)(2), the part /(\d+) years/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>full_exams_per_year</dt><dd>2: numbers of the one row where provision is 402(c)(1), the part /(\d+) separate/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>exam_period_months</dt><dd>12: numbers of the one row where provision is 402(c)(1), the part /^(\d+)-month/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>transition_months</dt><dd>24: numbers of the one row where provision is 402(c)(2), the part /^(\d+)-month/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>transition_period</dt><dd>12: numbers of the one row where provision is 402(c)(2), the part /; (\d+)-month;/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>extension_months</dt><dd>12: numbers of the one row where provision is 402(c)(2), the part /; (\d+) months;/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>extension_exams</dt><dd>2: numbers of the one row where provision is 402(c)(2), the part /; (\d+)$/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>transition_exams</dt><dd>one: numbers of the one row where provision is 402(c)(2), the part /(\d+) full examination/ (safe-ai-draft-402, 1 rows)</dd>
-<dt>penalty_access_per_day</dt><dd>$1,000,000: numbers of the one row where provision is 702(d)(2) (safe-ai-draft-402, 1 rows)</dd>
-<dt>penalty_willful_per_day</dt><dd>$10,000,000: numbers of the one row where provision is 702(d)(3) (safe-ai-draft-402, 1 rows)</dd>
-<dt>notify_working_days</dt><dd>2: numbers of the one row where provision is 603(a), the part /(\d+) working days/ (safe-ai-draft-402, 1 rows)</dd>
+<dt>d_page</dt><dd>51: pdf_page of the one row where provision is 402(d) (safe-ai-draft-402, 1 row)</dd>
+<dt>d1</dt><dd>402(d)(1): provision of the one row where provision is 402(d)(1) (safe-ai-draft-402, 1 row)</dd>
+<dt>d2</dt><dd>402(d)(2): provision of the one row where provision is 402(d)(2) (safe-ai-draft-402, 1 row)</dd>
+<dt>d3</dt><dd>402(d)(3): provision of the one row where provision is 402(d)(3) (safe-ai-draft-402, 1 row)</dd>
+<dt>d4</dt><dd>402(d)(4): provision of the one row where provision is 402(d)(4) (safe-ai-draft-402, 1 row)</dd>
+<dt>c1</dt><dd>402(c)(1): provision of the one row where provision is 402(c)(1) (safe-ai-draft-402, 1 row)</dd>
+<dt>c2</dt><dd>402(c)(2): provision of the one row where provision is 402(c)(2) (safe-ai-draft-402, 1 row)</dd>
+<dt>p2</dt><dd>702(d)(2): provision of the one row where provision is 702(d)(2) (safe-ai-draft-402, 1 row)</dd>
+<dt>p3</dt><dd>702(d)(3): provision of the one row where provision is 702(d)(3) (safe-ai-draft-402, 1 row)</dd>
+<dt>access</dt><dd>406(1): provision of the one row where provision is 406(1) (safe-ai-draft-402, 1 row)</dd>
+<dt>access_rule</dt><dd>403(m): text_opening of the one row where provision is 406(1), the part /enforcement in section (\d+\(m\))/ (safe-ai-draft-402, 1 row)</dd>
+<dt>notice</dt><dd>603(a): provision of the one row where provision is 603(a) (safe-ai-draft-402, 1 row)</dd>
+<dt>quote_d1</dt><dd>The Director shall assign to each covered developer a dedicated examination team responsible for its continuous supervision.: text_opening of the one row where provision is 402(d)(1), the part /^([^.]+\.)/ (safe-ai-draft-402, 1 row)</dd>
+<dt>quote_d3</dt><dd>The Director shall station members of each team on the premises of the covered developer on a continuous basis: text_opening of the one row where provision is 402(d)(3), the part /^([^,]+)/ (safe-ai-draft-402, 1 row)</dd>
+<dt>quote_d4</dt><dd>A covered developer shall provide team members stationed on its premises with dedicated workspace, notice of and access to meetings: text_opening of the one row where provision is 402(d)(4), the part /^(.+? meetings)/ (safe-ai-draft-402, 1 row)</dd>
+<dt>rotation_years</dt><dd>3: numbers of the one row where provision is 402(d)(2), the part /(\d+) years/ (safe-ai-draft-402, 1 row)</dd>
+<dt>full_exams_per_year</dt><dd>2: numbers of the one row where provision is 402(c)(1), the part /(\d+) separate/ (safe-ai-draft-402, 1 row)</dd>
+<dt>exam_period_months</dt><dd>12: numbers of the one row where provision is 402(c)(1), the part /^(\d+)-month/ (safe-ai-draft-402, 1 row)</dd>
+<dt>transition_months</dt><dd>24: numbers of the one row where provision is 402(c)(2), the part /^(\d+)-month/ (safe-ai-draft-402, 1 row)</dd>
+<dt>transition_period</dt><dd>12: numbers of the one row where provision is 402(c)(2), the part /; (\d+)-month;/ (safe-ai-draft-402, 1 row)</dd>
+<dt>extension_months</dt><dd>12: numbers of the one row where provision is 402(c)(2), the part /; (\d+) months;/ (safe-ai-draft-402, 1 row)</dd>
+<dt>extension_exams</dt><dd>2: numbers of the one row where provision is 402(c)(2), the part /; (\d+)$/ (safe-ai-draft-402, 1 row)</dd>
+<dt>transition_exams</dt><dd>one: numbers of the one row where provision is 402(c)(2), the part /(\d+) full examination/ (safe-ai-draft-402, 1 row)</dd>
+<dt>penalty_access_per_day</dt><dd>$1,000,000: numbers of the one row where provision is 702(d)(2) (safe-ai-draft-402, 1 row)</dd>
+<dt>penalty_willful_per_day</dt><dd>$10,000,000: numbers of the one row where provision is 702(d)(3) (safe-ai-draft-402, 1 row)</dd>
+<dt>notify_working_days</dt><dd>2: numbers of the one row where provision is 603(a), the part /(\d+) working days/ (safe-ai-draft-402, 1 row)</dd>
 <dt>rc_documents</dt><dd>15: the distinct values of document (release-cells, 137 rows)</dd>
 <dt>rc_questions</dt><dd>10: the distinct values of question_number where question_number is not all (release-cells, 136 rows)</dd>
 <dt>rc_rows</dt><dd>137: count of rows (release-cells, 137 rows)</dd>
@@ -104,23 +104,23 @@
 <dt>rc_rows_premises</dt><dd>none: count of rows where answer,quote,second_quote contain a match in any field for premises|on-site|on site|\bresident\b|\bstationed\b|\bstation\b (release-cells)</dd>
 <dt>rc_rows_inspect_control</dt><dd>2: count of rows where answer,quote,second_quote contain a match in any field for \binspect (release-cells, 2 rows)</dd>
 <dt>rc_embedded_rows</dt><dd>4: count of rows where answer,quote,second_quote contain a match in any field for embedded evaluator (release-cells, 4 rows)</dd>
-<dt>rc_no_text</dt><dd>one: count of rows where status is No official text found (release-cells, 1 rows)</dd>
+<dt>rc_no_text</dt><dd>one: count of rows where status is No official text found (release-cells, 1 row)</dd>
 <dt>rc_embedded_docs</dt><dd>one: the distinct values of document where answer,quote,second_quote contain a match in any field for embedded evaluator (release-cells, 4 rows)</dd>
 <dt>rc_embedded_doc</dt><dd>AB 1 (2027-28 session), ASSURE Act: document of the 4 rows (all the same) where answer,quote,second_quote contain a match in any field for embedded evaluator (release-cells, 4 rows)</dd>
 <dt>rc_q5_question</dt><dd>Third-party test first; who picks and pays: question of the 13 rows (all the same) where question_number is 5 (release-cells, 13 rows)</dd>
 <dt>rc_q5_rows</dt><dd>13: count of rows where question_number is 5 (release-cells, 13 rows)</dd>
 <dt>rc_q5_yes</dt><dd>4: count of rows where question_number is 5 and answer matches ^Yes (release-cells, 4 rows)</dd>
 <dt>rc_q5_yes_docs</dt><dd>S. 5856, MONITOR Act, SB 21 (2027-28 session), AB 1 (2027-28 session), ASSURE Act and S. 10701 (2025-26 session), TERMINATOR Act: the distinct values of document where question_number is 5 and answer matches ^Yes (release-cells, 4 rows)</dd>
-<dt>ab1_q5_answer</dt><dd>Yes, for large developers: an assigned embedded evaluator, paid by the developer at a reasonable market rate: answer of the one row where question_number is 5 and document is the figure rc_embedded_doc, the part /^([^.]+)/ (release-cells, 1 rows)</dd>
-<dt>rc_no_text_docs</dt><dd>1: count of rows where question_number is all (release-cells, 1 rows)</dd>
+<dt>ab1_q5_answer</dt><dd>Yes, for large developers: an assigned embedded evaluator, paid by the developer at a reasonable market rate: answer of the one row where question_number is 5 and document is the figure rc_embedded_doc, the part /^([^.]+)/ (release-cells, 1 row)</dd>
+<dt>rc_no_text_docs</dt><dd>1: count of rows where question_number is all (release-cells, 1 row)</dd>
 <dt>rc_with_q5_or_unread</dt><dd>14: the distinct values of document where question_number is one of all, 5 (release-cells, 14 rows)</dd>
 <dt>rc_no_q5_docs</dt><dd>1: the distinct values of document where document is none of the figure rc_with_q5_or_unread (release-cells, 6 rows)</dd>
 <dt>rc_no_q5_doc</dt><dd>RAISE Act as first signed, S. 6953-B (chapter 699 of 2025): document of the 6 rows (all the same) where document is none of the figure rc_with_q5_or_unread (release-cells, 6 rows)</dd>
-<dt>member_key_1</dt><dd>jacobs: member_key_1 of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 rows)</dd>
-<dt>member_1</dt><dd>Sara Jacobs: member of the one row where member_key is the figure member_key_1 (members, 1 rows)</dd>
-<dt>member_key_2</dt><dd>maloy: member_key_2 of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 rows)</dd>
-<dt>member_2</dt><dd>Celeste Maloy: member of the one row where member_key is the figure member_key_2 (members, 1 rows)</dd>
-<dt>member_key_3</dt><dd>beyer: member_key_3 of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 rows)</dd>
-<dt>member_3</dt><dd>Donald S. Beyer, Jr.: member of the one row where member_key is the figure member_key_3 (members, 1 rows)</dd>
+<dt>member_key_1</dt><dd>jacobs: member_key_1 of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 row)</dd>
+<dt>member_1</dt><dd>Sara Jacobs: member of the one row where member_key is the figure member_key_1 (members, 1 row)</dd>
+<dt>member_key_2</dt><dd>maloy: member_key_2 of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 row)</dd>
+<dt>member_2</dt><dd>Celeste Maloy: member of the one row where member_key is the figure member_key_2 (members, 1 row)</dd>
+<dt>member_key_3</dt><dd>beyer: member_key_3 of the one row where document_id is safe-ai-act-draft (safe-ai-draft-documents, 1 row)</dd>
+<dt>member_3</dt><dd>Donald S. Beyer, Jr.: member of the one row where member_key is the figure member_key_3 (members, 1 row)</dd>
 </dl></section>
 </body></html>

@@ -66,6 +66,8 @@ const ANALYSES_SHEETS=[
   ['hearings','Hearings in the record','Each congressional hearing that this site’s tables touch, with its official page.'],
   ['times-influence-claims','Times claims about Nvidia','Each claim in an automated study of a Times report on Nvidia, with the study’s verdict and record links.'],
   ['times-headline-and-text','The Times headline and the article','Each statement a study tagged for an intelligence allegation, by its location, aspect and wording.'],
+  ["anthropic-access-cases", "Reported changes in access to Claude", "One selected case of a reported change in Claude access, with its stated outcome."],
+  ["anthropic-account-reports", "Anthropic’s account reports", "One half-year of banned accounts, appeals and appeal overturns as Anthropic reported them."],
   ['first-filed-then-amended','Lines first filed with Anthropic, amended','Each contribution line whose report as first filed gives Anthropic as the employer and whose amended report gives otherwise, from the gifts study’s entry BK1.'],
   // round 27 (tools/analyses_f27a.py)
   ['safe-ai-draft-402','Examinations in the SAFE AI Act discussion draft','A provision of section 402 of the discussion draft or another provision on access, notice or civil penalties.'],
@@ -100,7 +102,28 @@ ANALYSES_SHEETS.push(
   ["tarbell-by-newsroom", "Tarbell mentions by newsroom", "One newsroom in the published study of visible mentions on story pages by Tarbell fellows."],
   ["september-gift-revision", "Historical September tallies of direct contributions", "One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice."]
 );
+// Campaign receipts and refunds, then sponsored bills in lobbying activities.
+ANALYSES_SHEETS.push(
+  ["blunt-rochester-campaign-lines", "Lisa Blunt Rochester’s Senate campaign refunds", "One receipt or refund in the Senate campaign’s July–September 2026 report for a donor who listed Anthropic as employer."],
+  ["cotton-bill-mentions", "Tom Cotton’s bills in lobbying reports for Anthropic", "One reference to a Senate bill in one lobbying activity filed for Anthropic, where the bill record lists Tom Cotton as sponsor."]);
 ANALYSES_SHEETS.push(
   ['claude-development-limits','Claude and model development','The limits described in a system card and the company’s estimates of their reach.'],
   ['posting-by-gift-size','Criticism by gift size','The draft study’s first month, comparing all members with those who posted on the topic in each gift bracket.']);
+// Legislative comparisons from analyses_acts34.py.
+ANALYSES_SHEETS.push(
+  ["chip-bill-versions", "How chip bills changed", "One provision in one dated text in a comparison of chip export proposals."],
+  ["slotkin-ai-committee", "Proposals for AI committees", "One public document from Senator Elissa Slotkin’s office or the separate resolution Senator Ruben Gallego submitted."]
+);
+ANALYSES_SHEETS.push(
+  ["employee-share-plan", "Anthropic’s employee share plan", "One decision, disclosure limit or figure in the published account of Anthropic’s employee matching plan and voting proxies."],
+  ["mcguire-checks", "Chris McGuire’s chip claims", "One of Kevin Bass’s published checks of a statement by Chris McGuire."]
+);
+// Main roles of former officials and payments to the Long-Term Benefit Trust.
+ANALYSES_SHEETS.push(
+  ["biden-officials-destinations", "Main destinations of Biden officials", "One person on the Dec. 19, 2026 list of selected Biden administration officials."],
+  ["anthropic-trust-funding", "Payments to the Trust and annual rates", "One payment period for Anthropic’s Long-Term Benefit Trust or one annual cash rate for trustee service."]);
+ANALYSES_SHEETS.push(["anthropic-own-rules", "Anthropic’s rules for releasing models", "One selected provision in one effective version of Anthropic’s Responsible Scaling Policy."]);
+ANALYSES_SHEETS.push(
+  ["anthropic-customer-terms", "Anthropic’s customer terms", "One saved copy of a usage policy or set of console, business or consumer terms."],
+  ["anthropic-product-safeguards", "Anthropic’s product safeguards", "One step for released models or the separate exception for internal research models."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

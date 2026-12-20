@@ -1,0 +1,275 @@
+{
+ "card": "anthropic-account-reports",
+ "files_read": {
+  "data/tables/anthropic-account-reports.csv": "bb698b42f2a162d89ec68438f7c320859df9c080758c8cfec38624eb1c17d550"
+ },
+ "texts": [
+  "Anthropic · four half-year reports",
+  "How many accounts did Anthropic report banning in January–June 2026?",
+  "11.4 million",
+  "Banned Accounts in January–June 2026",
+  "42k",
+  "Appeal Overturns in January–June 2026",
+  "Reporting period",
+  "Banned Accounts",
+  "Appeals",
+  "Appeal Overturns",
+  "July–December 2024",
+  "1.1M",
+  "36k",
+  "1.5k",
+  "January–June 2025",
+  "690k",
+  "35k",
+  "1.0k",
+  "July–December 2025",
+  "1.45 million",
+  "52k",
+  "1.7k",
+  "January–June 2026",
+  "11.4 million",
+  "398k",
+  "42k",
+  "Starting with July–December 2025, the reports also named consumer and commercial terms and the Supported Region Policy. Overturns may concern earlier bans.",
+  "Anthropic’s Transparency Hub. The latest report here was updated July 23, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "publications": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2024H2",
+    "2025H1",
+    "2025H2",
+    "2026H1"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "publisher": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2024H2",
+    "2025H1",
+    "2025H2",
+    "2026H1"
+   ],
+   "arithmetic": "the one value of publisher"
+  },
+  "latest": {
+   "value": "January–June 2026",
+   "format": "raw",
+   "shown": "January–June 2026",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "the one value of period over rows where {\"half\": \"2026H1\"}"
+  },
+  "banned": {
+   "value": "11.4 million",
+   "format": "raw",
+   "shown": "11.4 million",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "the one value of banned_as_printed over rows where {\"half\": \"2026H1\"}"
+  },
+  "overturns": {
+   "value": "42k",
+   "format": "raw",
+   "shown": "42k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "the one value of overturns_as_printed over rows where {\"half\": \"2026H1\"}"
+  },
+  "previous": {
+   "value": "July–December 2025",
+   "format": "raw",
+   "shown": "July–December 2025",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H2"
+   ],
+   "arithmetic": "the one value of period over rows where {\"half\": \"2025H2\"}"
+  },
+  "update": {
+   "value": "2026-07-23",
+   "format": "date",
+   "shown": "July 23, 2026",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "the one value of updated_date over rows where {\"half\": \"2026H1\"}"
+  },
+  "r1.period": {
+   "value": "July–December 2024",
+   "format": "raw",
+   "shown": "July–December 2024",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2024H2"
+   ],
+   "arithmetic": "column period of row 1 in the table's order"
+  },
+  "r1.banned_as_printed": {
+   "value": "1.1M",
+   "format": "raw",
+   "shown": "1.1M",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2024H2"
+   ],
+   "arithmetic": "column banned_as_printed of row 1 in the table's order"
+  },
+  "r1.appeals_as_printed": {
+   "value": "36k",
+   "format": "raw",
+   "shown": "36k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2024H2"
+   ],
+   "arithmetic": "column appeals_as_printed of row 1 in the table's order"
+  },
+  "r1.overturns_as_printed": {
+   "value": "1.5k",
+   "format": "raw",
+   "shown": "1.5k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2024H2"
+   ],
+   "arithmetic": "column overturns_as_printed of row 1 in the table's order"
+  },
+  "r2.period": {
+   "value": "January–June 2025",
+   "format": "raw",
+   "shown": "January–June 2025",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H1"
+   ],
+   "arithmetic": "column period of row 2 in the table's order"
+  },
+  "r2.banned_as_printed": {
+   "value": "690k",
+   "format": "raw",
+   "shown": "690k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H1"
+   ],
+   "arithmetic": "column banned_as_printed of row 2 in the table's order"
+  },
+  "r2.appeals_as_printed": {
+   "value": "35k",
+   "format": "raw",
+   "shown": "35k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H1"
+   ],
+   "arithmetic": "column appeals_as_printed of row 2 in the table's order"
+  },
+  "r2.overturns_as_printed": {
+   "value": "1.0k",
+   "format": "raw",
+   "shown": "1.0k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H1"
+   ],
+   "arithmetic": "column overturns_as_printed of row 2 in the table's order"
+  },
+  "r3.period": {
+   "value": "July–December 2025",
+   "format": "raw",
+   "shown": "July–December 2025",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H2"
+   ],
+   "arithmetic": "column period of row 3 in the table's order"
+  },
+  "r3.banned_as_printed": {
+   "value": "1.45 million",
+   "format": "raw",
+   "shown": "1.45 million",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H2"
+   ],
+   "arithmetic": "column banned_as_printed of row 3 in the table's order"
+  },
+  "r3.appeals_as_printed": {
+   "value": "52k",
+   "format": "raw",
+   "shown": "52k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H2"
+   ],
+   "arithmetic": "column appeals_as_printed of row 3 in the table's order"
+  },
+  "r3.overturns_as_printed": {
+   "value": "1.7k",
+   "format": "raw",
+   "shown": "1.7k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2025H2"
+   ],
+   "arithmetic": "column overturns_as_printed of row 3 in the table's order"
+  },
+  "r4.period": {
+   "value": "January–June 2026",
+   "format": "raw",
+   "shown": "January–June 2026",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "column period of row 4 in the table's order"
+  },
+  "r4.banned_as_printed": {
+   "value": "11.4 million",
+   "format": "raw",
+   "shown": "11.4 million",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "column banned_as_printed of row 4 in the table's order"
+  },
+  "r4.appeals_as_printed": {
+   "value": "398k",
+   "format": "raw",
+   "shown": "398k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "column appeals_as_printed of row 4 in the table's order"
+  },
+  "r4.overturns_as_printed": {
+   "value": "42k",
+   "format": "raw",
+   "shown": "42k",
+   "source": "anthropic-account-reports",
+   "rows": [
+    "2026H1"
+   ],
+   "arithmetic": "column overturns_as_printed of row 4 in the table's order"
+  }
+ }
+}

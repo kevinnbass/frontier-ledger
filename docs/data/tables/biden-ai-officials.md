@@ -1,8 +1,8 @@
-# Biden’s AI officials
+# Biden officials
 
 Table `biden-ai-officials` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One of 27 AI officials under President Biden, with the post held and the main post found since.
+One row is: One of 27 selected Biden administration officials, with the post held and the main role listed afterward, when known.
 
 - Rows: 27
 - CSV: [biden-ai-officials.csv](biden-ai-officials.csv)

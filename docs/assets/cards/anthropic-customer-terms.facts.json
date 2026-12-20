@@ -1,0 +1,297 @@
+{
+ "card": "anthropic-customer-terms",
+ "files_read": {
+  "data/tables/anthropic-customer-terms.csv": "3a63879968ef5ade5d191ad58cefbce4720814f808b311ecfc146cebb26c8cb6"
+ },
+ "texts": [
+  "Customer terms",
+  "Anthropic restricted model training in all 15 versions reviewed",
+  "7",
+  "Usage policies, July 8, 2023 to Dec. 8, 2026",
+  "8",
+  "Console and business terms, June 9, 2023 capture to June 17, 2025",
+  "The earliest saved usage rule and each change",
+  "Effective",
+  "Training material",
+  "Rule",
+  "July 8, 2023",
+  "Prompts and results",
+  "Training barred",
+  "June 6, 2024",
+  "Prompts and completions",
+  "Authorization required",
+  "Sept. 15, 2025",
+  "Inputs and outputs",
+  "Prior approval required",
+  "Nov. 12, 2026",
+  "Outputs",
+  "Prior approval required",
+  "From Nov. 12, 2026, the policy also said a block alone did not indicate a violation.",
+  "Anthropic’s archived usage policies and business terms. Some early versions are missing.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "publisher": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08",
+    "usage-2023-07-08-second",
+    "usage-2023-09-15",
+    "usage-2024-06-06",
+    "usage-2024-06-26",
+    "usage-2025-09-15",
+    "usage-2026-11-12",
+    "usage-2026-12-08",
+    "usage-2026-12-08-live",
+    "business-2023-06-09",
+    "business-2023-09-06",
+    "business-2024-01-03",
+    "business-2024-03-04",
+    "business-2024-05-01",
+    "business-2024-05-14",
+    "business-2025-02-24",
+    "business-2025-06-17",
+    "business-2025-06-17-live",
+    "consumer-2024-02-03",
+    "consumer-2024-04-15",
+    "consumer-2024-05-01",
+    "consumer-2024-06-13",
+    "consumer-2025-02-19",
+    "consumer-2025-04-15",
+    "consumer-2025-05-01",
+    "consumer-2025-10-08"
+   ],
+   "arithmetic": "the one value of publisher"
+  },
+  "versions": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08",
+    "usage-2023-09-15",
+    "usage-2024-06-06",
+    "usage-2024-06-26",
+    "usage-2025-09-15",
+    "usage-2026-11-12",
+    "usage-2026-12-08",
+    "business-2023-06-09",
+    "business-2023-09-06",
+    "business-2024-01-03",
+    "business-2024-03-04",
+    "business-2024-05-01",
+    "business-2024-05-14",
+    "business-2025-02-24",
+    "business-2025-06-17"
+   ],
+   "arithmetic": "count of rows over rows where {\"treatment\": \"counted\"}"
+  },
+  "usage": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08",
+    "usage-2023-09-15",
+    "usage-2024-06-06",
+    "usage-2024-06-26",
+    "usage-2025-09-15",
+    "usage-2026-11-12",
+    "usage-2026-12-08"
+   ],
+   "arithmetic": "count of rows over rows where {\"series\": \"Usage Policy\", \"treatment\": \"counted\"}"
+  },
+  "business": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "business-2023-06-09",
+    "business-2023-09-06",
+    "business-2024-01-03",
+    "business-2024-03-04",
+    "business-2024-05-01",
+    "business-2024-05-14",
+    "business-2025-02-24",
+    "business-2025-06-17"
+   ],
+   "arithmetic": "count of rows over rows where {\"series\": \"Commercial Terms\", \"treatment\": \"counted\"}"
+  },
+  "first": {
+   "value": "2023-07-08",
+   "format": "date",
+   "shown": "July 8, 2023",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08"
+   ],
+   "arithmetic": "the one value of effective_date over rows where {\"record_id\": \"usage-2023-07-08\"}"
+  },
+  "last": {
+   "value": "2026-12-08",
+   "format": "date",
+   "shown": "Dec. 8, 2026",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2026-12-08"
+   ],
+   "arithmetic": "the one value of effective_date over rows where {\"record_id\": \"usage-2026-12-08\"}"
+  },
+  "capture": {
+   "value": "2023-06-09",
+   "format": "date",
+   "shown": "June 9, 2023",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "business-2023-06-09"
+   ],
+   "arithmetic": "the one value of observed_date over rows where {\"record_id\": \"business-2023-06-09\"}"
+  },
+  "last_business": {
+   "value": "2025-06-17",
+   "format": "date",
+   "shown": "June 17, 2025",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "business-2025-06-17"
+   ],
+   "arithmetic": "the one value of effective_date over rows where {\"record_id\": \"business-2025-06-17\"}"
+  },
+  "notice": {
+   "value": "2026-11-12",
+   "format": "date",
+   "shown": "Nov. 12, 2026",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2026-11-12"
+   ],
+   "arithmetic": "the one value of effective_date over rows where {\"record_id\": \"usage-2026-11-12\"}"
+  },
+  "r1.display_date": {
+   "value": "July 8, 2023",
+   "format": "raw",
+   "shown": "July 8, 2023",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08"
+   ],
+   "arithmetic": "column display_date of row 1 in the table's order"
+  },
+  "r1.material": {
+   "value": "Prompts and results",
+   "format": "raw",
+   "shown": "Prompts and results",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08"
+   ],
+   "arithmetic": "column material of row 1 in the table's order"
+  },
+  "r1.permission": {
+   "value": "Training barred",
+   "format": "raw",
+   "shown": "Training barred",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2023-07-08"
+   ],
+   "arithmetic": "column permission of row 1 in the table's order"
+  },
+  "r2.display_date": {
+   "value": "June 6, 2024",
+   "format": "raw",
+   "shown": "June 6, 2024",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2024-06-06"
+   ],
+   "arithmetic": "column display_date of row 2 in the table's order"
+  },
+  "r2.material": {
+   "value": "Prompts and completions",
+   "format": "raw",
+   "shown": "Prompts and completions",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2024-06-06"
+   ],
+   "arithmetic": "column material of row 2 in the table's order"
+  },
+  "r2.permission": {
+   "value": "Authorization required",
+   "format": "raw",
+   "shown": "Authorization required",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2024-06-06"
+   ],
+   "arithmetic": "column permission of row 2 in the table's order"
+  },
+  "r3.display_date": {
+   "value": "Sept. 15, 2025",
+   "format": "raw",
+   "shown": "Sept. 15, 2025",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2025-09-15"
+   ],
+   "arithmetic": "column display_date of row 3 in the table's order"
+  },
+  "r3.material": {
+   "value": "Inputs and outputs",
+   "format": "raw",
+   "shown": "Inputs and outputs",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2025-09-15"
+   ],
+   "arithmetic": "column material of row 3 in the table's order"
+  },
+  "r3.permission": {
+   "value": "Prior approval required",
+   "format": "raw",
+   "shown": "Prior approval required",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2025-09-15"
+   ],
+   "arithmetic": "column permission of row 3 in the table's order"
+  },
+  "r4.display_date": {
+   "value": "Nov. 12, 2026",
+   "format": "raw",
+   "shown": "Nov. 12, 2026",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2026-11-12"
+   ],
+   "arithmetic": "column display_date of row 4 in the table's order"
+  },
+  "r4.material": {
+   "value": "Outputs",
+   "format": "raw",
+   "shown": "Outputs",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2026-11-12"
+   ],
+   "arithmetic": "column material of row 4 in the table's order"
+  },
+  "r4.permission": {
+   "value": "Prior approval required",
+   "format": "raw",
+   "shown": "Prior approval required",
+   "source": "anthropic-customer-terms",
+   "rows": [
+    "usage-2026-11-12"
+   ],
+   "arithmetic": "column permission of row 4 in the table's order"
+  }
+ }
+}

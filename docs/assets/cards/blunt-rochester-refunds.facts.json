@@ -1,0 +1,327 @@
+{
+ "card": "blunt-rochester-refunds",
+ "files_read": {
+  "data/tables/blunt-rochester-campaign-lines.csv": "610b8b52b5e9e0520b859be0cfcbcac407792f6a6c48d29d6134eb15bb734c9b"
+ },
+ "texts": [
+  "Senate campaign refunds · September 2026",
+  "Lisa Blunt Rochester’s campaign refunded five donors in full",
+  "$35,000",
+  "returned to donors who listed “Anthropic, PBC” as their employer.",
+  "Receipt date → refund date",
+  "Sept. 11 → Sept. 22",
+  "$14,000",
+  "Sept. 13 → Sept. 22",
+  "$14,000",
+  "Sept. 24 → Sept. 24",
+  "$7,000",
+  "The report gives no reason for these 10 refunds.",
+  "Federal Election Commission · Lisa Blunt Rochester for Senate",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "member": {
+   "value": "Lisa Blunt Rochester",
+   "format": "raw",
+   "shown": "Lisa Blunt Rochester",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|20644654",
+    "2023503|20571852",
+    "2023503|20644655",
+    "2023503|20572521",
+    "2023503|20644656",
+    "2023503|20576367",
+    "2023503|20644657",
+    "2023503|20577342",
+    "2023503|20651004",
+    "2023503|20651003",
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "the one value of member"
+  },
+  "year": {
+   "value": "2026-09-30",
+   "format": "year",
+   "shown": "2026",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|20644654",
+    "2023503|20571852",
+    "2023503|20644655",
+    "2023503|20572521",
+    "2023503|20644656",
+    "2023503|20576367",
+    "2023503|20644657",
+    "2023503|20577342",
+    "2023503|20651004",
+    "2023503|20651003",
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "the one value of period_end"
+  },
+  "employer": {
+   "value": "Anthropic, PBC",
+   "format": "raw",
+   "shown": "Anthropic, PBC",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|20644654",
+    "2023503|20571852",
+    "2023503|20644655",
+    "2023503|20572521",
+    "2023503|20644656",
+    "2023503|20576367",
+    "2023503|20644657",
+    "2023503|20577342",
+    "2023503|20651004",
+    "2023503|20651003"
+   ],
+   "arithmetic": "the one value of employer over rows where {\"kind\": \"received\"}"
+  },
+  "donors": {
+   "value": 5,
+   "format": "words",
+   "shown": "five",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|20644654",
+    "2023503|20571852",
+    "2023503|20644655",
+    "2023503|20572521",
+    "2023503|20644656",
+    "2023503|20576367",
+    "2023503|20644657",
+    "2023503|20577342",
+    "2023503|20651004",
+    "2023503|20651003",
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "distinct giver"
+  },
+  "refunded": {
+   "value": 35000.0,
+   "format": "cash",
+   "shown": "$35,000",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "sum of amount over rows where {\"kind\": \"refunded\"}"
+  },
+  "refund_lines": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"refunded\"}"
+  },
+  "committee": {
+   "value": "Lisa Blunt Rochester for Senate",
+   "format": "raw",
+   "shown": "Lisa Blunt Rochester for Senate",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|20644654",
+    "2023503|20571852",
+    "2023503|20644655",
+    "2023503|20572521",
+    "2023503|20644656",
+    "2023503|20576367",
+    "2023503|20644657",
+    "2023503|20577342",
+    "2023503|20651004",
+    "2023503|20651003",
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "the one value of committee"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830",
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836",
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "count of distinct receipt_to_refund"
+  },
+  "bar1.label": {
+   "value": "Sept. 11 → Sept. 22",
+   "format": "raw",
+   "shown": "Sept. 11 → Sept. 22",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830"
+   ],
+   "arithmetic": "value of receipt_to_refund, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 14000.0,
+   "format": "cash",
+   "shown": "$14,000",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830"
+   ],
+   "arithmetic": "sum of amount where receipt_to_refund is Sept. 11 → Sept. 22"
+  },
+  "bar1.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496829",
+    "2023503|500496827",
+    "2023503|500496831",
+    "2023503|500496830"
+   ],
+   "arithmetic": "count of rows where receipt_to_refund is Sept. 11 → Sept. 22"
+  },
+  "bar2.label": {
+   "value": "Sept. 13 → Sept. 22",
+   "format": "raw",
+   "shown": "Sept. 13 → Sept. 22",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836"
+   ],
+   "arithmetic": "value of receipt_to_refund, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 14000.0,
+   "format": "cash",
+   "shown": "$14,000",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836"
+   ],
+   "arithmetic": "sum of amount where receipt_to_refund is Sept. 13 → Sept. 22"
+  },
+  "bar2.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500496835",
+    "2023503|500496834",
+    "2023503|500496838",
+    "2023503|500496836"
+   ],
+   "arithmetic": "count of rows where receipt_to_refund is Sept. 13 → Sept. 22"
+  },
+  "bar3.label": {
+   "value": "Sept. 24 → Sept. 24",
+   "format": "raw",
+   "shown": "Sept. 24 → Sept. 24",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "value of receipt_to_refund, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 7000.0,
+   "format": "cash",
+   "shown": "$7,000",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "sum of amount where receipt_to_refund is Sept. 24 → Sept. 24"
+  },
+  "bar3.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "blunt-rochester-campaign-lines",
+   "rows": [
+    "2023503|500497952",
+    "2023503|500497951"
+   ],
+   "arithmetic": "count of rows where receipt_to_refund is Sept. 24 → Sept. 24"
+  }
+ }
+}

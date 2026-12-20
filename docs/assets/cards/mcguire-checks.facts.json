@@ -1,0 +1,316 @@
+{
+ "card": "mcguire-checks",
+ "files_read": {
+  "data/tables/mcguire-checks.csv": "896bf97a8f1ffa06b5bc0fc86da68c879e7c663cd0570bb717773bc304e10055"
+ },
+ "texts": [
+  "Selected checks by Kevin Bass",
+  "How did Kevin Bass check Chris McGuire’s chip claims?",
+  "8",
+  "Statements selected for checks",
+  "7",
+  "Distinct posts linked to them",
+  "Post date",
+  "What the check covered",
+  "Dec. 15, 2025",
+  "An earlier estimate of 805,000 Ascend chips",
+  "Jan. 14, 2026",
+  "Two thresholds in the export rule",
+  "March 27, 2026",
+  "Huawei’s share of Nvidia compute under different assumptions",
+  "July 23, 2026",
+  "Reports on Ascend 910B and 910C components",
+  "Nov. 18, 2026",
+  "When licensing disputes reach a majority vote",
+  "Dec. 3, 2026",
+  "A published test on a single Ascend die",
+  "Dec. 8, 2026",
+  "A request for records and an on-site check",
+  "Dec. 8, 2026",
+  "What the indictment says about the expected May limits",
+  "For each selected statement, Kevin Bass wrote “Contradicted by the record.”",
+  "Kevin Bass’s published checks. Post dates run from Dec. 15, 2025 through Dec. 8, 2026, U.S. Central time.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "publisher": {
+   "value": "Kevin Bass",
+   "format": "raw",
+   "shown": "Kevin Bass",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "the one value of publisher"
+  },
+  "speaker": {
+   "value": "Chris McGuire",
+   "format": "raw",
+   "shown": "Chris McGuire",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "the one value of speaker"
+  },
+  "checks": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "posts": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "distinct post_url"
+  },
+  "first": {
+   "value": "2025-12-15",
+   "format": "date",
+   "shown": "Dec. 15, 2025",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "smallest of post_date"
+  },
+  "last": {
+   "value": "2026-12-08",
+   "format": "date",
+   "shown": "Dec. 8, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "largest of post_date"
+  },
+  "verdict": {
+   "value": "Contradicted by the record.",
+   "format": "raw",
+   "shown": "Contradicted by the record.",
+   "source": "mcguire-checks",
+   "rows": [
+    "05",
+    "08",
+    "09",
+    "04",
+    "06",
+    "01",
+    "02",
+    "11"
+   ],
+   "arithmetic": "the one value of verdict"
+  },
+  "r1.card_day": {
+   "value": "Dec. 15, 2025",
+   "format": "raw",
+   "shown": "Dec. 15, 2025",
+   "source": "mcguire-checks",
+   "rows": [
+    "05"
+   ],
+   "arithmetic": "column card_day of row 1 in the table's order"
+  },
+  "r1.card_line": {
+   "value": "An earlier estimate of 805,000 Ascend chips",
+   "format": "raw",
+   "shown": "An earlier estimate of 805,000 Ascend chips",
+   "source": "mcguire-checks",
+   "rows": [
+    "05"
+   ],
+   "arithmetic": "column card_line of row 1 in the table's order"
+  },
+  "r2.card_day": {
+   "value": "Jan. 14, 2026",
+   "format": "raw",
+   "shown": "Jan. 14, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "08"
+   ],
+   "arithmetic": "column card_day of row 2 in the table's order"
+  },
+  "r2.card_line": {
+   "value": "Two thresholds in the export rule",
+   "format": "raw",
+   "shown": "Two thresholds in the export rule",
+   "source": "mcguire-checks",
+   "rows": [
+    "08"
+   ],
+   "arithmetic": "column card_line of row 2 in the table's order"
+  },
+  "r3.card_day": {
+   "value": "March 27, 2026",
+   "format": "raw",
+   "shown": "March 27, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "09"
+   ],
+   "arithmetic": "column card_day of row 3 in the table's order"
+  },
+  "r3.card_line": {
+   "value": "Huawei’s share of Nvidia compute under different assumptions",
+   "format": "raw",
+   "shown": "Huawei’s share of Nvidia compute under different assumptions",
+   "source": "mcguire-checks",
+   "rows": [
+    "09"
+   ],
+   "arithmetic": "column card_line of row 3 in the table's order"
+  },
+  "r4.card_day": {
+   "value": "July 23, 2026",
+   "format": "raw",
+   "shown": "July 23, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "04"
+   ],
+   "arithmetic": "column card_day of row 4 in the table's order"
+  },
+  "r4.card_line": {
+   "value": "Reports on Ascend 910B and 910C components",
+   "format": "raw",
+   "shown": "Reports on Ascend 910B and 910C components",
+   "source": "mcguire-checks",
+   "rows": [
+    "04"
+   ],
+   "arithmetic": "column card_line of row 4 in the table's order"
+  },
+  "r5.card_day": {
+   "value": "Nov. 18, 2026",
+   "format": "raw",
+   "shown": "Nov. 18, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "06"
+   ],
+   "arithmetic": "column card_day of row 5 in the table's order"
+  },
+  "r5.card_line": {
+   "value": "When licensing disputes reach a majority vote",
+   "format": "raw",
+   "shown": "When licensing disputes reach a majority vote",
+   "source": "mcguire-checks",
+   "rows": [
+    "06"
+   ],
+   "arithmetic": "column card_line of row 5 in the table's order"
+  },
+  "r6.card_day": {
+   "value": "Dec. 3, 2026",
+   "format": "raw",
+   "shown": "Dec. 3, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "01"
+   ],
+   "arithmetic": "column card_day of row 6 in the table's order"
+  },
+  "r6.card_line": {
+   "value": "A published test on a single Ascend die",
+   "format": "raw",
+   "shown": "A published test on a single Ascend die",
+   "source": "mcguire-checks",
+   "rows": [
+    "01"
+   ],
+   "arithmetic": "column card_line of row 6 in the table's order"
+  },
+  "r7.card_day": {
+   "value": "Dec. 8, 2026",
+   "format": "raw",
+   "shown": "Dec. 8, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "02"
+   ],
+   "arithmetic": "column card_day of row 7 in the table's order"
+  },
+  "r7.card_line": {
+   "value": "A request for records and an on-site check",
+   "format": "raw",
+   "shown": "A request for records and an on-site check",
+   "source": "mcguire-checks",
+   "rows": [
+    "02"
+   ],
+   "arithmetic": "column card_line of row 7 in the table's order"
+  },
+  "r8.card_day": {
+   "value": "Dec. 8, 2026",
+   "format": "raw",
+   "shown": "Dec. 8, 2026",
+   "source": "mcguire-checks",
+   "rows": [
+    "11"
+   ],
+   "arithmetic": "column card_day of row 8 in the table's order"
+  },
+  "r8.card_line": {
+   "value": "What the indictment says about the expected May limits",
+   "format": "raw",
+   "shown": "What the indictment says about the expected May limits",
+   "source": "mcguire-checks",
+   "rows": [
+    "11"
+   ],
+   "arithmetic": "column card_line of row 8 in the table's order"
+  }
+ }
+}
