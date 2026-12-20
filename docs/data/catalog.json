@@ -17,11 +17,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "08d97ad49c83de2218e2f3edef882c74405ede252b7a08a67f51535500ad3434",
+  "data_sha256": "6ed5937b077c5e3fd4befb4d6d5dbf77283ade4b27881b29e495c101a5580eda",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1406048,
-    "sha256": "85c08d65f42a893e71e21ceb2d678cd512ee6a52bb4bdf633c8cfc7bbf680f43"
+    "bytes": 1428860,
+    "sha256": "6a9502b0f042318a51dd635734277569347140ec736012239fadf8d9dc865410"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -68,7 +68,13 @@
       "analysis/huang-spy-claim-stated.html",
       "analysis/lutnick-hearing.html",
       "analysis/hearings-in-the-record.html",
-      "analysis/anthropic-testimony.html"
+      "analysis/anthropic-testimony.html",
+      "analysis/rogue-ai-hearing.html",
+      "analysis/ai-american-dream-hearing.html",
+      "analysis/house-ai-arms-race-hearing.html",
+      "analysis/winning-ai-race-hearing.html",
+      "analysis/pause-bills-by-party.html",
+      "analysis/giving-by-employer.html"
     ],
     "cards": [
       "assets/cards/testing-group-grants.png",
@@ -93,6 +99,18 @@
       "assets/cards/hearings-in-the-record.facts.json",
       "assets/cards/anthropic-testimony.png",
       "assets/cards/anthropic-testimony.facts.json",
+      "assets/cards/rogue-ai-hearing.png",
+      "assets/cards/rogue-ai-hearing.facts.json",
+      "assets/cards/ai-american-dream-hearing.png",
+      "assets/cards/ai-american-dream-hearing.facts.json",
+      "assets/cards/house-ai-arms-race-hearing.png",
+      "assets/cards/house-ai-arms-race-hearing.facts.json",
+      "assets/cards/winning-ai-race-hearing.png",
+      "assets/cards/winning-ai-race-hearing.facts.json",
+      "assets/cards/pause-bills-by-party.png",
+      "assets/cards/pause-bills-by-party.facts.json",
+      "assets/cards/giving-by-employer.png",
+      "assets/cards/giving-by-employer.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -130,8 +148,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 16420864,
-    "sha256": "3df5a4b5241fc86564da30b769ca1bd10084e0f9e483b3a416876e17d985d4c9",
+    "bytes": 16654336,
+    "sha256": "97a0750cf87505c195f619ff3c4e27bdd06ffe45b84382179266cfb68aa5d877",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -143,7 +161,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 548
+    "urls": 554
   },
   "types": {
     "string": "Any text.",
@@ -5549,13 +5567,13 @@
     {
       "name": "hearings",
       "title": "Hearings in the record",
-      "one_row_is": "One congressional hearing this site's tables touch.",
+      "one_row_is": "One selected congressional hearing with an official record or calendar entry.",
       "page": "analysis/hearings-in-the-record",
       "path": "data/tables/hearings.csv",
       "about": "data/tables/hearings.md",
-      "rows": 27,
-      "bytes": 11172,
-      "sha256": "98695abca9403483ab69cbc207a7dba74bebf5821ab3ad4a85c7fb997510e3c5",
+      "rows": 32,
+      "bytes": 13598,
+      "sha256": "f5a82bf20d1a575e6e12f88879d66bd3157816a98adb2d24fa02851e04fa55a8",
       "key": [
         "key"
       ],
@@ -5579,7 +5597,7 @@
         {
           "name": "committee",
           "type": "string",
-          "meaning": "Full committee as the official page prints it."
+          "meaning": "Full committee name, with chamber in its own column."
         },
         {
           "name": "subcommittee",
@@ -5598,13 +5616,13 @@
         },
         {
           "name": "who_testified",
-          "type": "string",
-          "meaning": "Witness named by the site rows or the table anthropic-testimony; empty when those rows do not say. Not a full witness list."
+          "type": "list",
+          "meaning": "Witnesses named in this index, separated by \"; \". Some entries omit names that appear in the official record. A single name can be a partial list. HR28 through HR32 give the complete official lists, including the sole witness at HR31."
         },
         {
           "name": "witness_from",
-          "type": "string",
-          "meaning": "The employer printed beside that witness on the official page; blank when no witness is named."
+          "type": "list",
+          "meaning": "The employer printed beside that witness on the official page, or, for several witnesses, each organization printed, separated by \"; \" (a witness listed only by a former office has none); blank when no witness is named."
         },
         {
           "name": "site_holds",
@@ -5627,12 +5645,12 @@
           "meaning": "Address of the official page: GPO (govinfo), the House repository (docs.house.gov) or the committee site."
         }
       ],
-      "note": "Compiled for this site; not every hearing on AI. A blank witness means the site's rows name none, not that no one testified; a named witness is not the full list. The row HR27, the hearing of Dec. 17, 2026, takes its \"On this site\" text (site_holds) and its route from the site's adapter (tools/analyses.py), not from the compiled file."
+      "note": "This index covers selected hearings. A blank means this index gives no witness name. Official pages may give more names. A single name can be a partial list. Rows HR28 to HR32 list every witness the official page prints. The row HR27, the hearing of Dec. 17, 2026, takes its \"On this site\" text (site_holds) and its route from the site's adapter (tools/analyses.py), not from the compiled file."
     },
     {
       "name": "first-filed-then-amended",
       "title": "Lines first filed with Anthropic, amended",
-      "one_row_is": "One ledger line naming Anthropic as employer as first filed, not as amended.",
+      "one_row_is": "One contribution that named Anthropic as employer only in the first version of a report, from the study's BK1 entry.",
       "page": "member/banks",
       "path": "data/tables/first-filed-then-amended.csv",
       "about": "data/tables/first-filed-then-amended.md",
@@ -5670,7 +5688,7 @@
         {
           "name": "record_key",
           "type": "id",
-          "meaning": "Key of the line's row in contributions (joins contributions.record_key), found by committee, transaction id, date and amount, one row each. Key of the table."
+          "meaning": "Unique key linking the first-filed entry to contributions.record_key. The employer comparison omits it."
         },
         {
           "name": "bioguide",
@@ -5753,7 +5771,445 @@
           "meaning": "yes when every field of the line but the employer reads the same in both reports, else no."
         }
       ],
-      "note": "From the gifts study's entry BK1. The line stays in contributions and in every count. Neither amended report says why these lines changed: the table gives what each version reads."
+      "note": "The contributions ledger and the study's Anthropic-only category totals retain these 12 lines ($56,500) as first filed. The giving-by-employer comparison uses the amended reports and excludes these lines. Neither amendment explains the changes."
+    },
+    {
+      "name": "rogue-ai-witnesses",
+      "title": "Witnesses at the rogue AI hearing",
+      "one_row_is": "One witness at the Senate Homeland Security subcommittee hearing on rogue AI of Sept. 30, 2026, as the committee page lists them.",
+      "page": "analysis/rogue-ai-hearing",
+      "path": "data/tables/rogue-ai-witnesses.csv",
+      "about": "data/tables/rogue-ai-witnesses.md",
+      "rows": 5,
+      "bytes": 2920,
+      "sha256": "7049b83bbbf0316f10efd0dddaec101b48b1fe3304881096db8c29e8d54c3681",
+      "key": [
+        "key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_key"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "Blank when the site has no row on the organization."
+        },
+        {
+          "columns": [
+            "official_url"
+          ],
+          "table": "hearings",
+          "to": [
+            "official_url"
+          ],
+          "matched": 5,
+          "unmatched": 0,
+          "note": "The hearing is the one row of hearings with this address."
+        }
+      ],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Row key, RW1 to RW5 in the order the committee page lists the witnesses."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The hearing's date as the official page prints it, written YYYY-MM-DD."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "Senate or House."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "The full committee as the official page prints it."
+        },
+        {
+          "name": "subcommittee",
+          "type": "string",
+          "meaning": "The subcommittee as printed; empty for a full-committee hearing."
+        },
+        {
+          "name": "hearing_title",
+          "type": "string",
+          "meaning": "The hearing's title as the official page prints it."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "The witness's name as printed, without the honorific (Mr., Dr., The Honorable)."
+        },
+        {
+          "name": "witness_title",
+          "type": "string",
+          "meaning": "The witness's title as the official page prints it."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "The organization printed with the witness; empty when the page prints none beside a former office."
+        },
+        {
+          "name": "organization_key",
+          "type": "id",
+          "meaning": "The organization's organization_id in the site's table organizations; empty when the site has none."
+        },
+        {
+          "name": "testimony_url",
+          "type": "url",
+          "meaning": "Address of the written testimony as the official page links it; for the printed hearing, the printed hearing itself."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Address of the official hearing page the row was read from."
+        }
+      ],
+      "note": "Compiled for this site from the saved official page (sources/edition-hearings-20261219). A witness list shows who testified, not what was said; no official transcript with page numbers is saved, so no words are quoted."
+    },
+    {
+      "name": "ai-american-dream-witnesses",
+      "title": "Witnesses at “AI and the American Dream”",
+      "one_row_is": "One witness at the Senate Banking hearing \"AI and the American Dream\" of June 11, 2026, as the committee page lists them.",
+      "page": "analysis/ai-american-dream-hearing",
+      "path": "data/tables/ai-american-dream-witnesses.csv",
+      "about": "data/tables/ai-american-dream-witnesses.md",
+      "rows": 4,
+      "bytes": 1950,
+      "sha256": "28f5dcc52a6a6c90d6fb67cb5bfcea2248f9f0f7a62c8c0218184687072d28b3",
+      "key": [
+        "key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_key"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "Blank when the site has no row on the organization."
+        },
+        {
+          "columns": [
+            "official_url"
+          ],
+          "table": "hearings",
+          "to": [
+            "official_url"
+          ],
+          "matched": 4,
+          "unmatched": 0,
+          "note": "The hearing is the one row of hearings with this address."
+        }
+      ],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Row key, AD1 to AD4 in the order the committee page lists the witnesses."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The hearing's date as the official page prints it, written YYYY-MM-DD."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "Senate or House."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "The full committee as the official page prints it."
+        },
+        {
+          "name": "hearing_title",
+          "type": "string",
+          "meaning": "The hearing's title as the official page prints it."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "The witness's name as printed, without the honorific (Mr., Dr., The Honorable)."
+        },
+        {
+          "name": "witness_title",
+          "type": "string",
+          "meaning": "The witness's title as the official page prints it."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "The organization printed with the witness; empty when the page prints none beside a former office."
+        },
+        {
+          "name": "organization_key",
+          "type": "id",
+          "meaning": "The organization's organization_id in the site's table organizations; empty when the site has none."
+        },
+        {
+          "name": "testimony_url",
+          "type": "url",
+          "meaning": "Address of the written testimony as the official page links it; for the printed hearing, the printed hearing itself."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Address of the official hearing page the row was read from."
+        }
+      ],
+      "note": "Compiled for this site from the saved official page (sources/edition-hearings-20261219). A witness list shows who testified, not what was said; no official transcript with page numbers is saved, so no words are quoted."
+    },
+    {
+      "name": "house-ai-arms-race-witnesses",
+      "title": "Witnesses at the House AI arms race hearing",
+      "one_row_is": "One witness at the House Foreign Affairs hearing of Jan. 14, 2026, as the House committee repository page lists them.",
+      "page": "analysis/house-ai-arms-race-hearing",
+      "path": "data/tables/house-ai-arms-race-witnesses.csv",
+      "about": "data/tables/house-ai-arms-race-witnesses.md",
+      "rows": 3,
+      "bytes": 1228,
+      "sha256": "c1514953095c19ab42a25f06f7d35c737f31fb834d9151e090bd34babd6a1528",
+      "key": [
+        "key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "official_url"
+          ],
+          "table": "hearings",
+          "to": [
+            "official_url"
+          ],
+          "matched": 3,
+          "unmatched": 0,
+          "note": "The hearing is the one row of hearings with this address."
+        }
+      ],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Row key: the hearing date and the witness's last name in lower case."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The hearing's date as the official page prints it, written YYYY-MM-DD."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "The full committee as the official page prints it."
+        },
+        {
+          "name": "hearing_title",
+          "type": "string",
+          "meaning": "The hearing's title as the official page prints it."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "The witness's name as printed, without the honorific (Mr., Dr., The Honorable)."
+        },
+        {
+          "name": "witness_title",
+          "type": "string",
+          "meaning": "The witness's title as the official page prints it."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "The organization printed with the witness; empty when the page prints none beside a former office."
+        },
+        {
+          "name": "testimony_url",
+          "type": "url",
+          "meaning": "Address of the written testimony as the official page links it; for the printed hearing, the printed hearing itself."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Address of the official hearing page the row was read from."
+        }
+      ],
+      "note": "Compiled for this site from the saved official page (sources/edition-hearings-20261219). A witness list shows who testified, not what was said; no official transcript with page numbers is saved, so no words are quoted."
+    },
+    {
+      "name": "winning-ai-race-witnesses",
+      "title": "Witnesses at “Winning the AI Race”",
+      "one_row_is": "One witness at the Senate Commerce hearing of May 8, 2025, as the printed hearing (S. Hrg. 119-143) lists them.",
+      "page": "analysis/winning-ai-race-hearing",
+      "path": "data/tables/winning-ai-race-witnesses.csv",
+      "about": "data/tables/winning-ai-race-witnesses.md",
+      "rows": 4,
+      "bytes": 1880,
+      "sha256": "325173252c304101439247fee16f194f5be2158c77bc803321d8f1d2cafb5eca",
+      "key": [
+        "key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_key"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "Blank when the site has no row on the organization."
+        },
+        {
+          "columns": [
+            "official_url"
+          ],
+          "table": "hearings",
+          "to": [
+            "official_url"
+          ],
+          "matched": 4,
+          "unmatched": 0,
+          "note": "The hearing is the one row of hearings with this address."
+        }
+      ],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Row key: the hearing date and the witness's last name in lower case."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The hearing's date as the printed hearing gives it, written YYYY-MM-DD."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "The full committee as the official page prints it."
+        },
+        {
+          "name": "hearing_title",
+          "type": "string",
+          "meaning": "The hearing's title as the official page prints it."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "The witness's name as printed, without the honorific (Mr., Dr., The Honorable)."
+        },
+        {
+          "name": "witness_title",
+          "type": "string",
+          "meaning": "The witness's title and organization as the printed contents give them."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "The organization printed with the witness; empty when the page prints none beside a former office."
+        },
+        {
+          "name": "organization_key",
+          "type": "id",
+          "meaning": "The organization's organization_id in the site's table organizations; empty when the site has none."
+        },
+        {
+          "name": "testimony_url",
+          "type": "url",
+          "meaning": "Address of the written testimony as the official page links it; for the printed hearing, the printed hearing itself."
+        },
+        {
+          "name": "testimony_page",
+          "type": "integer",
+          "meaning": "Page of the printed hearing where the witness's prepared statement begins, as its contents give it."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Address of the official hearing page the row was read from."
+        }
+      ],
+      "note": "Compiled for this site from the saved official page (sources/edition-hearings-20261219). A witness list shows who testified, not what was said; no official transcript with page numbers is saved, so no words are quoted."
+    },
+    {
+      "name": "pause-bills-by-party",
+      "title": "Pause bills by party",
+      "one_row_is": "One party of the members table: its members serving, and how many sponsor or cosponsor a data center pause bill.",
+      "page": "analysis/pause-bills-by-party",
+      "path": "data/tables/pause-bills-by-party.csv",
+      "about": "data/tables/pause-bills-by-party.md",
+      "rows": 3,
+      "bytes": 309,
+      "sha256": "9bc9985f0c8cc182a6fde0d1088e3d77ea070ae51673b65c6b73abf450ba3ca7",
+      "key": [
+        "party"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "party",
+          "type": "id",
+          "meaning": "Party code as the site's members table gives it: D, R or I."
+        },
+        {
+          "name": "members",
+          "type": "integer",
+          "meaning": "Members of that party on the roster of the members table."
+        },
+        {
+          "name": "members_on_pause_bill",
+          "type": "integer",
+          "meaning": "Of them, members who sponsor or cosponsor a data center pause bill (data-centers rows of type Pause bill)."
+        },
+        {
+          "name": "house_members",
+          "type": "integer",
+          "meaning": "Members of that party in the House, on the roster."
+        },
+        {
+          "name": "house_on_pause_bill",
+          "type": "integer",
+          "meaning": "Of them, House members who sponsor or cosponsor a pause bill."
+        },
+        {
+          "name": "senate_members",
+          "type": "integer",
+          "meaning": "Members of that party in the Senate, on the roster."
+        },
+        {
+          "name": "senate_on_pause_bill",
+          "type": "integer",
+          "meaning": "Of them, senators who sponsor or cosponsor a pause bill."
+        },
+        {
+          "name": "bills",
+          "type": "list",
+          "meaning": "The pause bills that party's members sponsor or cosponsor, separated by \"; \"."
+        },
+        {
+          "name": "roster_date",
+          "type": "date",
+          "meaning": "Date of the members roster the counts use."
+        }
+      ],
+      "note": "Computed by the site from its own tables members, data-centers (rows of type Pause bill) and ai-bill-sponsors. Sponsorship as the bill records list it, not votes; members on the roster of the members table only."
     },
     {
       "name": "outside-committees",
@@ -6262,7 +6718,7 @@
     {
       "name": "inaugural-gifts",
       "title": "Company gifts to the 2025 inaugural committee",
-      "one_row_is": "One donation or refund line of a company this site follows, as the Trump Vance Inaugural Committee, Inc. reported it to the FEC on Form 13: the company's own money.",
+      "one_row_is": "One donation or refund line for a separate selection of 10 companies in the Trump Vance Inaugural Committee's Form 13.",
       "page": "industry",
       "path": "data/tables/inaugural-gifts.csv",
       "about": "data/tables/inaugural-gifts.md",
@@ -6278,7 +6734,7 @@
         {
           "name": "company",
           "type": "string",
-          "meaning": "The company as this site names it."
+          "meaning": "The company's display name in the inaugural selection. The employer comparison uses a separate roster."
         },
         {
           "name": "organization_id",
@@ -6351,7 +6807,236 @@
           "meaning": "Address of the report on the FEC site."
         }
       ],
-      "note": "Not a gift by the company's employees or its PAC. In-kind lines are goods or services, not cash. AI and chip companies the site does not follow are not in the table."
+      "note": "These are the companies' own donations. Employee and PAC gifts are separate. In-kind gifts are goods or services. The employer comparison uses a different list. The inaugural filing also names “APPLIED MATERIALS INC.”, “BROADCOM, INC”, “C3.AI, INC.”, “MICRON TECHNOLOGY INC.”, “PERPLEXITY AI, INC.” and “QUALCOMM INCORPORATED”, all outside this selection."
+    },
+    {
+      "name": "giving-by-employer",
+      "title": "Giving by employer",
+      "one_row_is": "One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total.",
+      "page": "industry",
+      "path": "data/tables/giving-by-employer.csv",
+      "about": "data/tables/giving-by-employer.md",
+      "rows": 231,
+      "bytes": 17266,
+      "sha256": "3af4e4304280658ad4912d0718413c1afe47c06ec932ef55c2aad39d5fa7f835",
+      "key": [
+        "employer_key",
+        "category"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "employer",
+          "type": "string",
+          "meaning": "Company label as printed in WG2. Some filings name the company only in the occupation field."
+        },
+        {
+          "name": "employer_key",
+          "type": "id",
+          "meaning": "The employer's key in the entry's table."
+        },
+        {
+          "name": "rank_by_all_giving",
+          "type": "integer",
+          "meaning": "Printed rank by the ALL row's personal federal giving after matched refunds. Rank 1 has the highest amount."
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "meaning": "WG2 uses committee type at counting. The keys are members, candidates, party, joint_other, company_pac, other_pacs, super_hybrid (super PACs and hybrid PACs), conduit_self, not_mapped, not_in_master and ALL. ALL already includes every category."
+        },
+        {
+          "name": "lines",
+          "type": "integer",
+          "meaning": "Counted filing lines for the category. A line count cannot establish a count of distinct gifts."
+        },
+        {
+          "name": "names",
+          "type": "integer",
+          "meaning": "Distinct first name, last name, ZIP code and state combinations as filed. A person can count twice. The Anthropic ALL row has 452 combinations and 349 names without location. Do not sum categories or substitute EM13 donor keys."
+        },
+        {
+          "name": "dollars_usd",
+          "type": "usd",
+          "meaning": "Personal gifts in the group after the study's matched refunds. Some gifts overlap across employers."
+        },
+        {
+          "name": "refund_lines",
+          "type": "integer",
+          "meaning": "Refund lines the study matched and deducted."
+        },
+        {
+          "name": "refund_dollars_usd",
+          "type": "usd",
+          "meaning": "Matched refunds already deducted from dollars_usd, shown as positive amounts."
+        }
+      ],
+      "note": "The study groups personal gifts dated Jan. 1, 2025 or later by the company named in each filing received through Dec. 9, 2026. Each group includes some filings that name the company only in the occupation field. One $500,000 line lists Walmart under occupation and CEO under employer. Walmart ranks 10th as printed and would rank 13th without that line. OpenAI leads only if the two equal receipts on 2025-09-12 count separately as filed. Amounts are net of matched refunds. Known duplicates remain. Some refunds went unmatched and some gifts count under two employers. The 0.14% upper bound for possible duplicates applies across the comparison. Individual shares can be higher. WG2 uses each committee's FEC classification when the study counted the gifts. The super PAC and hybrid PAC category includes $149,012.28 given to 7 committees while they were candidate committees, including $14,125 from donors in the Anthropic group. Using the committee type on the gift date would change categories only. Totals and ranks stay the same. Keep this comparison separate from giving-by-category, the member ledger and the earlier member comparisons. WG2 uses the latest reports and excludes first-filed lines that amendments no longer link to Anthropic. Its limits explain the remaining differences in filing lines, memo entries, refunds and duplicate reports. [WG2 limits](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/WG2-all-federal-giving-21-employers-compared/LIMITS.md). Study files at 4d38614a95f778aabb6dc822adfae0c09779f8a5 with SHA-256. figures/WG2-all-federal-giving-21-employers-compared/tables/by_employer_category.tsv (f42828bc0e2d8a881e8856dc32fec6c7f07cd286a59bea7a8d71846260f71b47). figures/WG2-all-federal-giving-21-employers-compared/elements.tsv (a5b8c678972f1efaedceb01a1daca1972250d4ac594c0128ccc997fd400e427e). figures/WG2-all-federal-giving-21-employers-compared/LIMITS.md (a886da787822ddb6c9e9b88481d069d1d541fefb1dc2b1ca5ac16c6bea3b307d)."
+    },
+    {
+      "name": "giving-by-employer-facts",
+      "title": "Sources for the employer figures",
+      "one_row_is": "One value from a study entry on selected employers, with its source and how the site obtained it.",
+      "page": "industry",
+      "path": "data/tables/giving-by-employer-facts.csv",
+      "about": "data/tables/giving-by-employer-facts.md",
+      "rows": 107,
+      "bytes": 21769,
+      "sha256": "21a837c21ac7c67020f40366d629b34ba85c44f86c5f0a8f53cfbeddaf420b53",
+      "key": [
+        "fact"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "fact",
+          "type": "id",
+          "meaning": "Unique key, taken from WG2's selected limit rows, prefixed with study_ for its study facts or assigned by the site for extracted and calculated values."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "meaning": "Value as text, including amounts, counts, dates, names and wording from the study."
+        },
+        {
+          "name": "entry",
+          "type": "string",
+          "meaning": "Source entry of the gifts study. WG2 covers selected employers, EM12 the monthly pictures and EM13 the donor comparison."
+        },
+        {
+          "name": "file",
+          "type": "string",
+          "meaning": "The entry's file the figure is read from, as its path in the entry."
+        },
+        {
+          "name": "how",
+          "type": "string",
+          "meaning": "Source location or calculation. The EM12 cutoff comes from r2.mark in the rests_on field. EM13 coverage comes from README.md line 16."
+        }
+      ],
+      "note": "The site copies selected rows from WG2's limits_facts.tsv and study_facts_for_the_card.tsv, including the latter's keys with study_ prefixes. Other values come from WG2's picture text, claim, limits and largest lines, the EM12 pictures' element files and EM13's README. Each build checks pinned file hashes. It compares selected figures across files. The copied facts retain the study's own source notes. The field em12_pac_end gives the last day of super PAC reports. For the donor comparison, em13_period_from gives the first eligible date, em13_roster the roster date, em13_members the roster size, em13_archive the archive date and em13_conduit the conduit cutoff."
+    },
+    {
+      "name": "money-by-month",
+      "title": "Money by month",
+      "one_row_is": "One monthly or quarterly bar or step for one series in the study's EM12 pictures.",
+      "page": "industry",
+      "path": "data/tables/money-by-month.csv",
+      "about": "data/tables/money-by-month.md",
+      "rows": 131,
+      "bytes": 36620,
+      "sha256": "465b2fa2d95f0fb761d6fe2704513772759cae676a02465429a94f72fb8c7aa9",
+      "key": [
+        "mark"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "mark",
+          "type": "id",
+          "meaning": "The entry's element id of the bar or step (elements.tsv, elements_b.tsv)."
+        },
+        {
+          "name": "picture",
+          "type": "string",
+          "meaning": "figure.png (rows 1 to 3) or figure_b.png (Public First)."
+        },
+        {
+          "name": "picture_row",
+          "type": "string",
+          "meaning": "r1 covers personal gifts to member-linked committees, r2 personal gifts to super PACs, r3 company lobbying and b Public First announcements and receipts."
+        },
+        {
+          "name": "row_title",
+          "type": "string",
+          "meaning": "Title printed on the picture. The two sides of r2 each have their own title. Picture b has no row title."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "Month (YYYY-MM) or quarter (YYYY Qn). The announcement month records the company's statement."
+        },
+        {
+          "name": "period_kind",
+          "type": "string",
+          "meaning": "month or quarter."
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "meaning": "Company key or the_four_together (Google, Microsoft, Goldman Sachs and Amazon). In picture b, announced refers to the company's statement about the nonprofit Public First Action. The filed series covers personal receipts at the super PAC Public First."
+        },
+        {
+          "name": "mark_kind",
+          "type": "string",
+          "meaning": "The entry's kind of mark (bar, step line, outlined or filled bar)."
+        },
+        {
+          "name": "dollars_usd",
+          "type": "usd",
+          "meaning": "Amount drawn. Keep picture rows and both sides of b separate. The filed receipts in b already count in r2."
+        },
+        {
+          "name": "record_file",
+          "type": "string",
+          "meaning": "The entry's record file the value is read from."
+        }
+      ],
+      "note": "Summary of the study from January 2025. Row r1 shows personal gifts to member-linked committees from EM11, the earlier comparison of 5 employers. It compares donors listing Anthropic with those listing Google, Microsoft, Goldman Sachs and Amazon. Oct. and Nov. 2026 are incomplete. This comparison and the contributions ledger use different selections. Row r2 covers personal gifts to super PACs through Nov. 23, 2026. It excludes hybrid PACs. Row r3 covers the companies' own lobbying expenses through September 2026. Microsoft uses Method C and the others use Method A. Company PAC gifts are separate. Keep the rows separate and never add the two sides of picture b. The 6 personal receipts for Public First, a super PAC, total $3,154,900 and already count in r2's $5,389,750 for the Anthropic group. The 2 announcements for Public First Action, a nonprofit, total $40,000,000 and use statement dates. Anthropic said the support was restricted to public education and policy. These records do not establish that the announced money was paid or reached a candidate or PAC. The study reports automated checks only. [EM12 limits](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/LIMITS.md). Study files at 4d38614a95f778aabb6dc822adfae0c09779f8a5 with SHA-256. figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/EM11/months.tsv (a4efbd652ed38deb739176f8af0c9d6dcebe95c485ef23e17d73da6ec02290fc). figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/row5_superpacs_by_month.tsv (e71129d3482ebe1c7031d3e2b415b87e54d18ebaaeda2e96a3b95e912a505dc0). figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/panel3_five_by_quarter.tsv (a0c7fb3a9beeeff2d9f9d1cff1499ae91466bc1430971c7e082276e71979c46a). figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/row4_public_first_by_month.tsv (7353d9d4967a3602beb0ad593037f139f350de024af9166e7be13bad17438386). figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/elements.tsv (ba5c6eefdf2c5ac10f03d7ba68a9b082c8143ccd51da8fcc830f5ead21ae471c). figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/elements_b.tsv (3dc192fa6eb2c7d71dcb539219b96e9d99d04d23109cbf6d09020933395da223). figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/LIMITS.md (42a5f3069b4a80e112fe4b34913229ff046de2e622da4d84da60f2104896d6af)."
+    },
+    {
+      "name": "average-per-donor",
+      "title": "Average per donor",
+      "one_row_is": "One employer or the pool of 12 others on one of EM13's two bases for personal gifts to member-linked committees.",
+      "page": "industry",
+      "path": "data/tables/average-per-donor.csv",
+      "about": "data/tables/average-per-donor.md",
+      "rows": 28,
+      "bytes": 2021,
+      "sha256": "14f6c7b3bbdcf211a5673d64d53d31b4d38b7147f321f14c545562e8a289e797",
+      "key": [
+        "basis",
+        "company"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "basis",
+          "type": "string",
+          "meaning": "Use second for the common filing correction across companies. The main basis uses mixed corrections. Keep the bases separate."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Employer or the pool of the other 12 employers excluding Anthropic. The pooled row already includes those employers."
+        },
+        {
+          "name": "net_dollars_usd",
+          "type": "usd",
+          "meaning": "Net dollars of itemized personal gifts in the study's selected records for this basis."
+        },
+        {
+          "name": "donors",
+          "type": "integer",
+          "meaning": "Positive-net donor name keys, one count per employer. The pool adds those counts. Different people can share a key and one person can have several keys."
+        },
+        {
+          "name": "average_usd",
+          "type": "usd",
+          "meaning": "Net dollars divided by donors, rounded to cents. The pooled mean uses combined net dollars and the sum of employer donor counts."
+        },
+        {
+          "name": "median_usd",
+          "type": "usd",
+          "meaning": "Median net amount per donor key. The pool uses all employer and donor combinations."
+        },
+        {
+          "name": "lines_used",
+          "type": "string",
+          "meaning": "The study labels each employer's records corrected or first count. The pooled row gives the number of employers using each."
+        }
+      ],
+      "note": "Summary of the study. Use the second basis for comparisons. It applies the same filing correction wherever it changes the records. The correction leaves OpenAI, Qualcomm and Micron unchanged. The main basis mixes corrected records for Anthropic, Google, Microsoft and Amazon with the first count for the rest. Use one basis at a time. The study includes itemized gifts dated Jan. 1, 2025 or later to campaigns, leadership PACs and joint fundraisers linked to the 533 members serving Nov. 26, 2026. The Dec. 3, 2026 archive includes conduit reports through Nov. 23. Individual committees have different end dates. Only members with positive net gifts for an employer enter its count. A positive-net donor name key counts once per employer. The same person may count under several employers. Employer matching and refund checks vary. The study retained possible duplicates and did not recheck amendments or voids for this calculation. [EM13 limits](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM13-average-given-per-donor-thirteen-companies/LIMITS.md). Study files at 4d38614a95f778aabb6dc822adfae0c09779f8a5 with SHA-256. figures/EM13-average-given-per-donor-thirteen-companies/record/averages.tsv (7fe8f3aae16e230885270cd88cbd82046af9333314418cbcc23b954b2e64ea84). figures/EM13-average-given-per-donor-thirteen-companies/elements.tsv (92ec0259fba65e2a40e5df58704dd058e37e0551a8336d59c969208b2cf80fdd). figures/EM13-average-given-per-donor-thirteen-companies/README.md (afee9e3ba23d5864dee4d454c4e0090d82a9fb3e1addcd4f78906ed7259e7a98). figures/EM13-average-given-per-donor-thirteen-companies/LIMITS.md (8d2c8bc7d970da5551fb79f2763db7dcdb3c68d26d89bc85e1f32071275b5fbe)."
     },
     {
       "name": "employer-comparison",

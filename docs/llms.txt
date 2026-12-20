@@ -6,6 +6,8 @@ Roster as of 2026-11-26. Personal contributions by people listing Anthropic as t
 
 This file is for programs and AI agents that read the site without a browser. Every link below is a plain file. Links name the public address https://kevinnbass.github.io/frontier-ledger/.
 
+This file names every table. [llms-full.txt](https://kevinnbass.github.io/frontier-ledger/llms-full.txt) adds a sentence on each table; [data/catalog.json](https://kevinnbass.github.io/frontier-ledger/data/catalog.json) gives every column.
+
 ## If you can only fetch pages
 
 - [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with links to 533 plain member pages. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html; the interactive address #/member/{member_key} has its plain version there. No member page is long enough to need a continuation page.
@@ -17,227 +19,242 @@ This file is for programs and AI agents that read the site without a browser. Ev
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16420864 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 111 tables.
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16654336 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 120 tables.
 - Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 23 tables).
 
 ## Start here
 
 Table links below are relative to https://kevinnbass.github.io/frontier-ledger/. Each names the table's page (.md) and its CSV.
 
-- [members](data/tables/members.md): One sitting member of the 119th Congress on the November 26, 2026 roster, with net amounts by source. ([CSV](data/tables/members.csv), 533 rows)
-- [contributions](data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](data/tables/contributions.csv), 2100 rows)
-- [donors](data/tables/donors.md): One donor group the study counts: an Anthropic employee, AnthroPAC, or a lobbyist named for Anthropic. ([CSV](data/tables/donors.csv), 130 rows)
-- [recipients](data/tables/recipients.md): One recipient of the ledger's entries: an FEC committee, or an LD-203 payee kept under its name on the disclosure. ([CSV](data/tables/recipients.csv), 752 rows)
-- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out. ([CSV](data/tables/giving-by-category.csv), 10 rows)
-- [ai-bills](data/tables/ai-bills.md): One bill since 2013 under the title rule on AI or chip exports, or named in lobbying reports for Anthropic. ([CSV](data/tables/ai-bills.csv), 601 rows)
-- [bill-roles](data/tables/bill-roles.md): One matched member's role as sponsor or cosponsor of one bill named in the lobbying reports. ([CSV](data/tables/bill-roles.csv), 506 rows)
-- [statements](data/tables/statements.md): One quotation by a member that names Anthropic, with date, place and link. ([CSV](data/tables/statements.csv), 158 rows)
-- [joint-letters](data/tables/joint-letters.md): One letter or statement by two or more members that names Anthropic. ([CSV](data/tables/joint-letters.csv), 22 rows)
-- [former-officials](data/tables/former-officials.md): One person around Anthropic who held a federal executive post, or who went from Anthropic to the government. ([CSV](data/tables/former-officials.csv), 58 rows)
-- [ai-safety-grants](data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](data/tables/ai-safety-grants.csv), 639 rows)
-- [network-index](data/tables/network-index.md): One member, former member or candidate in the wider network study, with each source type and outside spending direction. ([CSV](data/tables/network-index.csv), 1085 rows)
+- [members](data/tables/members.md) ([CSV](data/tables/members.csv), 533 rows)
+- [contributions](data/tables/contributions.md) ([CSV](data/tables/contributions.csv), 2100 rows)
+- [donors](data/tables/donors.md) ([CSV](data/tables/donors.csv), 130 rows)
+- [recipients](data/tables/recipients.md) ([CSV](data/tables/recipients.csv), 752 rows)
+- [giving-by-category](data/tables/giving-by-category.md) ([CSV](data/tables/giving-by-category.csv), 10 rows)
+- [ai-bills](data/tables/ai-bills.md) ([CSV](data/tables/ai-bills.csv), 601 rows)
+- [bill-roles](data/tables/bill-roles.md) ([CSV](data/tables/bill-roles.csv), 506 rows)
+- [statements](data/tables/statements.md) ([CSV](data/tables/statements.csv), 158 rows)
+- [joint-letters](data/tables/joint-letters.md) ([CSV](data/tables/joint-letters.csv), 22 rows)
+- [former-officials](data/tables/former-officials.md) ([CSV](data/tables/former-officials.csv), 58 rows)
+- [ai-safety-grants](data/tables/ai-safety-grants.md) ([CSV](data/tables/ai-safety-grants.csv), 639 rows)
+- [network-index](data/tables/network-index.md) ([CSV](data/tables/network-index.csv), 1085 rows)
 
 ## Every table, by the section of the site that shows it
 
 ### analysis (`#/analysis`)
 
-- [times-spy-claim-statements](data/tables/times-spy-claim-statements.md): One statement of the spy claim in a Times report, with its source. ([CSV](data/tables/times-spy-claim-statements.csv), 30 rows)
-- [times-attributions-by-kind](data/tables/times-attributions-by-kind.md): One Times report and kind of source: attributions in two readings. ([CSV](data/tables/times-attributions-by-kind.csv), 66 rows)
-- [h200-licence-applications](data/tables/h200-licence-applications.md): One licence application on the Commerce table of May 11, 2026. ([CSV](data/tables/h200-licence-applications.csv), 54 rows)
-- [huang-claims-by-day](data/tables/huang-claims-by-day.md): One day and coding of statements on two Alice Huang claims. ([CSV](data/tables/huang-claims-by-day.csv), 1028 rows)
-- [huang-claims-stance-check](data/tables/huang-claims-stance-check.md): One of 120 coded statements, read again. ([CSV](data/tables/huang-claims-stance-check.csv), 120 rows)
-- [lutnick-hearing](data/tables/lutnick-hearing.md): One senator who spoke at the Lutnick hearing, with three lines of gifts. ([CSV](data/tables/lutnick-hearing.csv), 24 rows)
-- [lutnick-comparison](data/tables/lutnick-comparison.md): One senator not on Senate Banking, with three lines of gifts. ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
-- [anthropic-testimony](data/tables/anthropic-testimony.md): One hearing with a witness from Anthropic. ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
-- [hearings](data/tables/hearings.md): One congressional hearing this site's tables touch. ([CSV](data/tables/hearings.csv), 27 rows)
+- [times-spy-claim-statements](data/tables/times-spy-claim-statements.md) ([CSV](data/tables/times-spy-claim-statements.csv), 30 rows)
+- [times-attributions-by-kind](data/tables/times-attributions-by-kind.md) ([CSV](data/tables/times-attributions-by-kind.csv), 66 rows)
+- [h200-licence-applications](data/tables/h200-licence-applications.md) ([CSV](data/tables/h200-licence-applications.csv), 54 rows)
+- [huang-claims-by-day](data/tables/huang-claims-by-day.md) ([CSV](data/tables/huang-claims-by-day.csv), 1028 rows)
+- [huang-claims-stance-check](data/tables/huang-claims-stance-check.md) ([CSV](data/tables/huang-claims-stance-check.csv), 120 rows)
+- [lutnick-hearing](data/tables/lutnick-hearing.md) ([CSV](data/tables/lutnick-hearing.csv), 24 rows)
+- [lutnick-comparison](data/tables/lutnick-comparison.md) ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
+- [anthropic-testimony](data/tables/anthropic-testimony.md) ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
+- [hearings](data/tables/hearings.md) ([CSV](data/tables/hearings.csv), 32 rows)
+- [rogue-ai-witnesses](data/tables/rogue-ai-witnesses.md) ([CSV](data/tables/rogue-ai-witnesses.csv), 5 rows)
+- [ai-american-dream-witnesses](data/tables/ai-american-dream-witnesses.md) ([CSV](data/tables/ai-american-dream-witnesses.csv), 4 rows)
+- [house-ai-arms-race-witnesses](data/tables/house-ai-arms-race-witnesses.md) ([CSV](data/tables/house-ai-arms-race-witnesses.csv), 3 rows)
+- [winning-ai-race-witnesses](data/tables/winning-ai-race-witnesses.md) ([CSV](data/tables/winning-ai-race-witnesses.csv), 4 rows)
+- [pause-bills-by-party](data/tables/pause-bills-by-party.md) ([CSV](data/tables/pause-bills-by-party.csv), 3 rows)
 
 ### bills (`#/bills`)
 
-- [bills](data/tables/bills.md): One numbered bill named in the study's lobbying reports for Anthropic. ([CSV](data/tables/bills.csv), 41 rows)
-- [bill-roles](data/tables/bill-roles.md): One matched member's role as sponsor or cosponsor of one bill named in the lobbying reports. ([CSV](data/tables/bill-roles.csv), 506 rows)
-- [reports-by-bill](data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](data/tables/reports-by-bill.csv), 83 rows)
-- [ai-bills](data/tables/ai-bills.md): One bill since 2013 under the title rule on AI or chip exports, or named in lobbying reports for Anthropic. ([CSV](data/tables/ai-bills.csv), 601 rows)
-- [ai-bill-sponsors](data/tables/ai-bill-sponsors.md): One sponsor or cosponsor of one bill in ai-bills, including people outside the November roster. ([CSV](data/tables/ai-bill-sponsors.csv), 3645 rows)
+- [bills](data/tables/bills.md) ([CSV](data/tables/bills.csv), 41 rows)
+- [bill-roles](data/tables/bill-roles.md) ([CSV](data/tables/bill-roles.csv), 506 rows)
+- [reports-by-bill](data/tables/reports-by-bill.md) ([CSV](data/tables/reports-by-bill.csv), 83 rows)
+- [ai-bills](data/tables/ai-bills.md) ([CSV](data/tables/ai-bills.csv), 601 rows)
+- [ai-bill-sponsors](data/tables/ai-bill-sponsors.md) ([CSV](data/tables/ai-bill-sponsors.csv), 3645 rows)
 
 ### chips (`#/chips`)
 
-- [chips-events](data/tables/chips-events.md): One dated event on exports of advanced AI chips to China, with its source, quote and the study that cites it. ([CSV](data/tables/chips-events.csv), 66 rows)
-- [chips-studies](data/tables/chips-studies.md): One published study on chip exports, with its page, repository and the number of events that name it. ([CSV](data/tables/chips-studies.csv), 12 rows)
+- [chips-events](data/tables/chips-events.md) ([CSV](data/tables/chips-events.csv), 66 rows)
+- [chips-studies](data/tables/chips-studies.md) ([CSV](data/tables/chips-studies.csv), 12 rows)
 
 ### committees (`#/committees`)
 
-- [panels](data/tables/panels.md): One committee, subcommittee or joint panel side, with its roster date and the summed net amounts of its matched members. ([CSV](data/tables/panels.csv), 279 rows)
-- [seats](data/tables/seats.md): One listed seat on one panel's roster, with its matched member and whether it is counted. ([CSV](data/tables/seats.csv), 5190 rows)
+- [panels](data/tables/panels.md) ([CSV](data/tables/panels.csv), 279 rows)
+- [seats](data/tables/seats.md) ([CSV](data/tables/seats.csv), 5190 rows)
 
 ### donors (`#/donors`)
 
-- [donors](data/tables/donors.md): One donor group the study counts: an Anthropic employee, AnthroPAC, or a lobbyist named for Anthropic. ([CSV](data/tables/donors.csv), 130 rows)
+- [donors](data/tables/donors.md) ([CSV](data/tables/donors.csv), 130 rows)
 
 ### funds (`#/funds`)
 
-- [outside-committees](data/tables/outside-committees.md): One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action. ([CSV](data/tables/outside-committees.csv), 13 rows)
+- [outside-committees](data/tables/outside-committees.md) ([CSV](data/tables/outside-committees.csv), 13 rows)
 
 ### government (`#/government`)
 
-- [former-officials](data/tables/former-officials.md): One person around Anthropic who held a federal executive post, or who went from Anthropic to the government. ([CSV](data/tables/former-officials.csv), 58 rows)
-- [advisory-council](data/tables/advisory-council.md): One member of Anthropic's advisory council, as announced in August 2025 or on the page in December 2026. ([CSV](data/tables/advisory-council.csv), 14 rows)
-- [biden-ai-officials](data/tables/biden-ai-officials.md): One of 27 AI officials under President Biden, with the post held and the main post found since. ([CSV](data/tables/biden-ai-officials.csv), 27 rows)
-- [lobbying-reports](data/tables/lobbying-reports.md): One quarterly lobbying report for Anthropic by one registrant, with the amount and the offices named. ([CSV](data/tables/lobbying-reports.csv), 68 rows)
-- [lobbyists-by-company](data/tables/lobbyists-by-company.md): One of six companies, with counts of the people named on its lobbying reports and the past posts they list. ([CSV](data/tables/lobbyists-by-company.csv), 6 rows)
-- [government-timeline](data/tables/government-timeline.md): One dated event between Anthropic and the government, July 2025 through December 2026. ([CSV](data/tables/government-timeline.csv), 47 rows)
+- [former-officials](data/tables/former-officials.md) ([CSV](data/tables/former-officials.csv), 58 rows)
+- [advisory-council](data/tables/advisory-council.md) ([CSV](data/tables/advisory-council.csv), 14 rows)
+- [biden-ai-officials](data/tables/biden-ai-officials.md) ([CSV](data/tables/biden-ai-officials.csv), 27 rows)
+- [lobbying-reports](data/tables/lobbying-reports.md) ([CSV](data/tables/lobbying-reports.csv), 68 rows)
+- [lobbyists-by-company](data/tables/lobbyists-by-company.md) ([CSV](data/tables/lobbyists-by-company.csv), 6 rows)
+- [government-timeline](data/tables/government-timeline.md) ([CSV](data/tables/government-timeline.csv), 47 rows)
 
 ### industry (`#/industry`)
 
-- [inaugural-gifts](data/tables/inaugural-gifts.md): One donation or refund line of a company this site follows, as the Trump Vance Inaugural Committee, Inc. reported it to the FEC on Form 13: the company's own money. ([CSV](data/tables/inaugural-gifts.csv), 12 rows)
+- [inaugural-gifts](data/tables/inaugural-gifts.md) ([CSV](data/tables/inaugural-gifts.csv), 12 rows)
+- [giving-by-employer](data/tables/giving-by-employer.md) ([CSV](data/tables/giving-by-employer.csv), 231 rows)
+- [giving-by-employer-facts](data/tables/giving-by-employer-facts.md) ([CSV](data/tables/giving-by-employer-facts.csv), 107 rows)
+- [money-by-month](data/tables/money-by-month.md) ([CSV](data/tables/money-by-month.csv), 131 rows)
+- [average-per-donor](data/tables/average-per-donor.md) ([CSV](data/tables/average-per-donor.csv), 28 rows)
 
 ### kinds (`#/kinds`)
 
-- [records-in-full](data/tables/records-in-full.md): One member and one kind of record, in one of the two views of the chamber of dots. ([CSV](data/tables/records-in-full.csv), 1888 rows)
+- [records-in-full](data/tables/records-in-full.md) ([CSV](data/tables/records-in-full.csv), 1888 rows)
 
 ### ledger (`#/ledger`)
 
-- [contributions](data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](data/tables/contributions.csv), 2100 rows)
+- [contributions](data/tables/contributions.md) ([CSV](data/tables/contributions.csv), 2100 rows)
 
 ### letters (`#/letters`)
 
-- [joint-letters](data/tables/joint-letters.md): One letter or statement by two or more members that names Anthropic. ([CSV](data/tables/joint-letters.csv), 22 rows)
-- [letter-signers](data/tables/letter-signers.md): One signer of one joint letter. ([CSV](data/tables/letter-signers.csv), 348 rows)
+- [joint-letters](data/tables/joint-letters.md) ([CSV](data/tables/joint-letters.csv), 22 rows)
+- [letter-signers](data/tables/letter-signers.md) ([CSV](data/tables/letter-signers.csv), 348 rows)
 
 ### member (`#/member`)
 
-- [first-filed-then-amended](data/tables/first-filed-then-amended.md): One ledger line naming Anthropic as employer as first filed, not as amended. ([CSV](data/tables/first-filed-then-amended.csv), 12 rows)
+- [first-filed-then-amended](data/tables/first-filed-then-amended.md) ([CSV](data/tables/first-filed-then-amended.csv), 12 rows)
 
 ### members (`#/members`)
 
-- [members](data/tables/members.md): One sitting member of the 119th Congress on the November 26, 2026 roster, with net amounts by source. ([CSV](data/tables/members.csv), 533 rows)
+- [members](data/tables/members.md) ([CSV](data/tables/members.csv), 533 rows)
 
 ### network (`#/network`)
 
-- [network-index](data/tables/network-index.md): One member, former member or candidate in the wider network study, with each source type and outside spending direction. ([CSV](data/tables/network-index.csv), 1085 rows)
-- [network-records](data/tables/network-records.md): One financial record counted in the wider study's member index. ([CSV](data/tables/network-records.csv), 10532 rows)
+- [network-index](data/tables/network-index.md) ([CSV](data/tables/network-index.csv), 1085 rows)
+- [network-records](data/tables/network-records.md) ([CSV](data/tables/network-records.csv), 10532 rows)
 
 ### organizations (`#/organizations`)
 
-- [organizations](data/tables/organizations.md): One organization in the site's directory, with its note and the study behind it. ([CSV](data/tables/organizations.csv), 140 rows)
+- [organizations](data/tables/organizations.md) ([CSV](data/tables/organizations.csv), 140 rows)
 
 ### outside (`#/outside`)
 
-- [super](data/tables/super.md): One receipt an independent-expenditure committee reported from an individual listing Anthropic as employer. ([CSV](data/tables/super.csv), 23 rows)
-- [pledge](data/tables/pledge.md): One company announcement of support for Public First Action. ([CSV](data/tables/pledge.csv), 2 rows)
-- [nonprofit](data/tables/nonprofit.md): One receipt a committee reported from Public First Action. ([CSV](data/tables/nonprofit.csv), 25 rows)
-- [expense](data/tables/expense.md): One quarter of Anthropic's in-house lobbying expenses, from the latest report in the study. ([CSV](data/tables/expense.csv), 7 rows)
+- [super](data/tables/super.md) ([CSV](data/tables/super.csv), 23 rows)
+- [pledge](data/tables/pledge.md) ([CSV](data/tables/pledge.csv), 2 rows)
+- [nonprofit](data/tables/nonprofit.md) ([CSV](data/tables/nonprofit.csv), 25 rows)
+- [expense](data/tables/expense.md) ([CSV](data/tables/expense.csv), 7 rows)
 
 ### patterns (`#/patterns`)
 
-- [money-and-actions](data/tables/money-and-actions.md): One member or candidate: each kind of record's figure, the largest 30 days of employee giving, and the ads in the race. ([CSV](data/tables/money-and-actions.csv), 535 rows)
-- [signals-chain](data/tables/signals-chain.md): One step of money from Anthropic to Public First Action (its statements) or from Public First Action to a committee (their filings). ([CSV](data/tables/signals-chain.csv), 9 rows)
-- [signals-races](data/tables/signals-races.md): One committee's ads for or against one candidate in one race, with the traced range. ([CSV](data/tables/signals-races.csv), 53 rows)
-- [signals-committees](data/tables/signals-committees.md): One committee Public First Action paid: what it raised, what Public First Action gave, the share, the first gift and its ads. ([CSV](data/tables/signals-committees.csv), 7 rows)
-- [signals-coverage](data/tables/signals-coverage.md): One kind of record, with how many members the record answers for. ([CSV](data/tables/signals-coverage.csv), 8 rows)
+- [money-and-actions](data/tables/money-and-actions.md) ([CSV](data/tables/money-and-actions.csv), 535 rows)
+- [signals-chain](data/tables/signals-chain.md) ([CSV](data/tables/signals-chain.csv), 9 rows)
+- [signals-races](data/tables/signals-races.md) ([CSV](data/tables/signals-races.csv), 53 rows)
+- [signals-committees](data/tables/signals-committees.md) ([CSV](data/tables/signals-committees.csv), 7 rows)
+- [signals-coverage](data/tables/signals-coverage.md) ([CSV](data/tables/signals-coverage.csv), 8 rows)
 
 ### people (`#/people`)
 
-- [people](data/tables/people.md): One person named in the site's tables on Anthropic, the government, the funder, the testing groups, lobbying, staff and the letter. ([CSV](data/tables/people.csv), 213 rows)
-- [people-roles](data/tables/people-roles.md): One role, office, lobbying entry or staff post of one person, as the source table prints it. ([CSV](data/tables/people-roles.csv), 465 rows)
+- [people](data/tables/people.md) ([CSV](data/tables/people.csv), 213 rows)
+- [people-roles](data/tables/people-roles.md) ([CSV](data/tables/people-roles.csv), 465 rows)
 
 ### recipients (`#/recipients`)
 
-- [recipients](data/tables/recipients.md): One recipient of the ledger's entries: an FEC committee, or an LD-203 payee kept under its name on the disclosure. ([CSV](data/tables/recipients.csv), 752 rows)
+- [recipients](data/tables/recipients.md) ([CSV](data/tables/recipients.csv), 752 rows)
 
 ### release (`#/release`)
 
-- [release-cells](data/tables/release-cells.md): One answer to one of ten questions on one bill, law or rule with an official text (or the search for one with none). ([CSV](data/tables/release-cells.csv), 137 rows)
-- [release-open](data/tables/release-open.md): One open point the texts do not settle, with what was read and searched. ([CSV](data/tables/release-open.csv), 6 rows)
-- [release-notread](data/tables/release-notread.md): One document whose official text could not be saved, with what was tried. ([CSV](data/tables/release-notread.csv), 1 rows)
+- [release-cells](data/tables/release-cells.md) ([CSV](data/tables/release-cells.csv), 137 rows)
+- [release-open](data/tables/release-open.md) ([CSV](data/tables/release-open.csv), 6 rows)
+- [release-notread](data/tables/release-notread.md) ([CSV](data/tables/release-notread.csv), 1 rows)
 
 ### safety (`#/safety`)
 
-- [ai-safety-grants](data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](data/tables/ai-safety-grants.csv), 639 rows)
-- [testing-groups-paid](data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](data/tables/testing-groups-paid.csv), 16 rows)
-- [funder-and-anthropic](data/tables/funder-and-anthropic.md): One person with a role at both Coefficient Giving and Anthropic. ([CSV](data/tables/funder-and-anthropic.csv), 9 rows)
-- [groups-led-by-trustees](data/tables/groups-led-by-trustees.md): One group led by a trustee of Anthropic's Long-Term Benefit Trust, with the funder's grants to it on any subject. ([CSV](data/tables/groups-led-by-trustees.csv), 8 rows)
-- [people-on-both-sides](data/tables/people-on-both-sides.md): One person and one testing group, where the person also held a role at Anthropic or the funder. ([CSV](data/tables/people-on-both-sides.csv), 90 rows)
-- [officials-at-funded-groups](data/tables/officials-at-funded-groups.md): One role that a person on the Government pages held at a group that has had one of the funder's AI grants; a person can have several rows. ([CSV](data/tables/officials-at-funded-groups.csv), 21 rows)
-- [metr-payments](data/tables/metr-payments.md): One line of money or support to METR or its former parent, as one source shows it: a payment or loan in a tax return, an announced grant or pledge, a supporter named without an amount, or work with an AI company. ([CSV](data/tables/metr-payments.csv), 71 rows)
-- [metr-companies](data/tables/metr-companies.md): One piece of work, model access or free credits METR reports with an AI company. ([CSV](data/tables/metr-companies.csv), 13 rows)
-- [metr-unknown](data/tables/metr-unknown.md): One open question about METR's money, with what was searched and who could answer. ([CSV](data/tables/metr-unknown.csv), 22 rows)
-- [metr-commitments](data/tables/metr-commitments.md): One commitment figure for METR: the announcement, a compatible listing, or an example outside the calculation. ([CSV](data/tables/metr-commitments.csv), 6 rows)
+- [ai-safety-grants](data/tables/ai-safety-grants.md) ([CSV](data/tables/ai-safety-grants.csv), 639 rows)
+- [testing-groups-paid](data/tables/testing-groups-paid.md) ([CSV](data/tables/testing-groups-paid.csv), 16 rows)
+- [funder-and-anthropic](data/tables/funder-and-anthropic.md) ([CSV](data/tables/funder-and-anthropic.csv), 9 rows)
+- [groups-led-by-trustees](data/tables/groups-led-by-trustees.md) ([CSV](data/tables/groups-led-by-trustees.csv), 8 rows)
+- [people-on-both-sides](data/tables/people-on-both-sides.md) ([CSV](data/tables/people-on-both-sides.csv), 90 rows)
+- [officials-at-funded-groups](data/tables/officials-at-funded-groups.md) ([CSV](data/tables/officials-at-funded-groups.csv), 21 rows)
+- [metr-payments](data/tables/metr-payments.md) ([CSV](data/tables/metr-payments.csv), 71 rows)
+- [metr-companies](data/tables/metr-companies.md) ([CSV](data/tables/metr-companies.csv), 13 rows)
+- [metr-unknown](data/tables/metr-unknown.md) ([CSV](data/tables/metr-unknown.csv), 22 rows)
+- [metr-commitments](data/tables/metr-commitments.md) ([CSV](data/tables/metr-commitments.csv), 6 rows)
 
 ### staff (`#/staff`)
 
-- [staff-moves](data/tables/staff-moves.md): One person tied to a member's office, with the group that ties them (Anthropic's lobbyists, its advisory council, Americans for Responsible Innovation, or a Horizon fellowship in that office) and the post in the source's words. ([CSV](data/tables/staff-moves.csv), 42 rows)
+- [staff-moves](data/tables/staff-moves.md) ([CSV](data/tables/staff-moves.csv), 42 rows)
 
 ### statements (`#/statements`)
 
-- [statements](data/tables/statements.md): One quotation by a member that names Anthropic, with date, place and link. ([CSV](data/tables/statements.csv), 158 rows)
+- [statements](data/tables/statements.md) ([CSV](data/tables/statements.csv), 158 rows)
 
 ### travel (`#/travel`)
 
-- [funded-travel](data/tables/funded-travel.md): One traveler on one of three privately sponsored programs, with the travel form. ([CSV](data/tables/funded-travel.csv), 35 rows)
+- [funded-travel](data/tables/funded-travel.md) ([CSV](data/tables/funded-travel.csv), 35 rows)
 
 ### Study tables shown inside analysis pages
 
-- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out. ([CSV](data/tables/giving-by-category.csv), 10 rows)
-- [giving-by-donor](data/tables/giving-by-donor.md): One giver's gifts in one part, period, category and basis, as the study gives them. ([CSV](data/tables/giving-by-donor.csv), 531 rows)
-- [giving-refunds](data/tables/giving-refunds.md): One case of refunded money taken out of the giving tables, with the filing lines that show it. ([CSV](data/tables/giving-refunds.csv), 45 rows)
-- [posted-cards](data/tables/posted-cards.md): One card of a set of cards posted on X, with its text and image. ([CSV](data/tables/posted-cards.csv), 45 rows)
-- [posted-compare](data/tables/posted-compare.md): One figure on a posted card beside the record's figure today. ([CSV](data/tables/posted-compare.csv), 603 rows)
-- [posted-gifts](data/tables/posted-gifts.md): One gift line with employer Anthropic for a set's person. ([CSV](data/tables/posted-gifts.csv), 228 rows)
-- [posted-timeline](data/tables/posted-timeline.md): One month of one set: employees' gifts, chain ads and dated events. ([CSV](data/tables/posted-timeline.csv), 91 rows)
-- [posted-range](data/tables/posted-range.md): One end of the range of employees' gifts or the company's money for a set, with what it assumes. ([CSV](data/tables/posted-range.csv), 36 rows)
-- [posted-reach](data/tables/posted-reach.md): One amount showing where a joint committee's money went, as the recipients report it. ([CSV](data/tables/posted-reach.csv), 17 rows)
-- [posted-channels](data/tables/posted-channels.md): One gift by AnthroPAC or by a lobbyist named for Anthropic in a set. ([CSV](data/tables/posted-channels.csv), 14 rows)
-- [posted-employers](data/tables/posted-employers.md): One employer, or one kind of employer, among the gifts to a set's committees, as the filings write it. ([CSV](data/tables/posted-employers.csv), 105 rows)
-- [posted-funders](data/tables/posted-funders.md): One outside committee in a set's race, with its ads or spending and its largest funders. ([CSV](data/tables/posted-funders.csv), 293 rows)
-- [posted-ads](data/tables/posted-ads.md): One counted outside ad line by committee and side, or (for Alaska) one spending line that names the campaign. ([CSV](data/tables/posted-ads.csv), 4645 rows)
-- [posted-california](data/tables/posted-california.md): One California filing or state gift: registration, quarterly report, payment to the lobbying firm or gift. ([CSV](data/tables/posted-california.csv), 15 rows)
-- [posted-public-first](data/tables/posted-public-first.md): One gift by Public First Action to a political committee, from the recipient's report. ([CSV](data/tables/posted-public-first.csv), 25 rows)
-- [employer-comparison](data/tables/employer-comparison.md): One member of the November roster, with the positive balance (or zero) of gifts by employees and by associated PACs of five employers from January 2025, under the comparison's own rules. ([CSV](data/tables/employer-comparison.csv), 533 rows)
-- [posting-comparison](data/tables/posting-comparison.md): One outcome in one window of the draft study of posts on X, with counts and the published confidence interval. ([CSV](data/tables/posting-comparison.csv), 9 rows)
-- [background](data/tables/background.md): One person's career notes, keyed to the congressional and wider indexes. ([CSV](data/tables/background.csv), 1085 rows)
-- [service](data/tables/service.md): One term of congressional service by one person. ([CSV](data/tables/service.csv), 3485 rows)
-- [registrations](data/tables/registrations.md): One FEC committee, with the latest committee master record found for it in the 2020 to 2026 files (its cycle in cycle). ([CSV](data/tables/registrations.csv), 759 rows)
-- [banking-hearing](data/tables/banking-hearing.md): One senator at the Senate Banking hearing, with caption label and amounts by source. ([CSV](data/tables/banking-hearing.csv), 24 rows)
-- [banking-comparison](data/tables/banking-comparison.md): One senator outside Banking, with a flag of 1 or 0 for a positive balance by source. ([CSV](data/tables/banking-comparison.csv), 76 rows)
-- [house-appearances](data/tables/house-appearances.md): One testimony or closed roundtable at one of three House committees. ([CSV](data/tables/house-appearances.csv), 3 rows)
-- [same-day](data/tables/same-day.md): One employer at one gift threshold, with observed same-day gifts and the shuffle results. ([CSV](data/tables/same-day.csv), 42 rows)
-- [committee-actions](data/tables/committee-actions.md): One committee action on one named bill in the 119th Congress. ([CSV](data/tables/committee-actions.csv), 59 rows)
-- [chip-bills](data/tables/chip-bills.md): One bill version matched to one chip proposal in the December 8 defense proposal. ([CSV](data/tables/chip-bills.csv), 9 rows)
-- [frontier-companies](data/tables/frontier-companies.md): One company in the FRONTIER Act comparison, with forum membership and Q3 disclosure counts. ([CSV](data/tables/frontier-companies.csv), 10 rows)
-- [frontier-filings](data/tables/frontier-filings.md): One lobbying report naming H.R. 9925. ([CSV](data/tables/frontier-filings.csv), 26 rows)
-- [energy-members](data/tables/energy-members.md): One House member in the Energy and Commerce comparison, with that study's net personal contributions linked to Anthropic by employer or occupation, January 1, 2025 to November 23, 2026. ([CSV](data/tables/energy-members.csv), 431 rows)
-- [ai-referrals](data/tables/ai-referrals.md): One committee with its count of AI measure referrals through November 23. ([CSV](data/tables/ai-referrals.csv), 31 rows)
-- [lobbyists](data/tables/lobbyists.md): One lobbyist on the lobbying roster, with positions as reported by the registrant. ([CSV](data/tables/lobbyists.csv), 49 rows)
-- [advisers](data/tables/advisers.md): One member of the advisory council in the August 2025 announcement, with the prior position the study selected. ([CSV](data/tables/advisers.csv), 11 rows)
-- [policy-overlap](data/tables/policy-overlap.md): One data center record of one of the nine members in both the chip group and the data center group. ([CSV](data/tables/policy-overlap.csv), 13 rows)
-- [data-centers](data/tables/data-centers.md): One qualifying data center pause record of one member. ([CSV](data/tables/data-centers.csv), 42 rows)
-- [chip-group](data/tables/chip-group.md): One member meeting the chip group's bill or public statement rule. ([CSV](data/tables/chip-group.csv), 124 rows)
-- [ai-clients](data/tables/ai-clients.md): One year with counts of AI lobbying clients and reports by two text rules. ([CSV](data/tables/ai-clients.csv), 10 rows)
-- [ai-measures](data/tables/ai-measures.md): One quarter with counts of AI bills and resolutions. ([CSV](data/tables/ai-measures.csv), 8 rows)
-- [state-gifts](data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](data/tables/state-gifts.csv), 545 rows)
-- [signers](data/tables/signers.md): One signer of the November 18 letter, with printed role and funding classification. ([CSV](data/tables/signers.csv), 15 rows)
-- [policy-funding](data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](data/tables/policy-funding.csv), 51 rows)
-- [advocacy](data/tables/advocacy.md): One entry by one organization in the chip policy publication count (its own publication, a signature, a repost or a staff signature), or one of four alternative arguments outside that count (included is false). ([CSV](data/tables/advocacy.csv), 75 rows)
-- [time-credits](data/tables/time-credits.md): One TIME100 AI profile page with its writers. ([CSV](data/tables/time-credits.csv), 95 rows)
-- [reporting](data/tables/reporting.md): One news outlet with its count of distinct pieces on Nvidia on saved pages, November 9 to 24. ([CSV](data/tables/reporting.csv), 9 rows)
-- [company-matrix](data/tables/company-matrix.md): One organization and one of the six signatory companies, with the study's result. ([CSV](data/tables/company-matrix.csv), 258 rows)
-- [search-results](data/tables/search-results.md): One organization, company and category of tie, with the search result. ([CSV](data/tables/search-results.csv), 860 rows)
-- [anthropic-routes](data/tables/anthropic-routes.md): One organization with the four broader routes of links to Anthropic marked. ([CSV](data/tables/anthropic-routes.csv), 43 rows)
-- [evaluation-records](data/tables/evaluation-records.md): One map entry of the evaluation study: a funding, lab work or government tie from one organization to another, with its source document. ([CSV](data/tables/evaluation-records.csv), 413 rows)
+- [giving-by-category](data/tables/giving-by-category.md) ([CSV](data/tables/giving-by-category.csv), 10 rows)
+- [giving-by-donor](data/tables/giving-by-donor.md) ([CSV](data/tables/giving-by-donor.csv), 531 rows)
+- [giving-refunds](data/tables/giving-refunds.md) ([CSV](data/tables/giving-refunds.csv), 45 rows)
+- [posted-cards](data/tables/posted-cards.md) ([CSV](data/tables/posted-cards.csv), 45 rows)
+- [posted-compare](data/tables/posted-compare.md) ([CSV](data/tables/posted-compare.csv), 603 rows)
+- [posted-gifts](data/tables/posted-gifts.md) ([CSV](data/tables/posted-gifts.csv), 228 rows)
+- [posted-timeline](data/tables/posted-timeline.md) ([CSV](data/tables/posted-timeline.csv), 91 rows)
+- [posted-range](data/tables/posted-range.md) ([CSV](data/tables/posted-range.csv), 36 rows)
+- [posted-reach](data/tables/posted-reach.md) ([CSV](data/tables/posted-reach.csv), 17 rows)
+- [posted-channels](data/tables/posted-channels.md) ([CSV](data/tables/posted-channels.csv), 14 rows)
+- [posted-employers](data/tables/posted-employers.md) ([CSV](data/tables/posted-employers.csv), 105 rows)
+- [posted-funders](data/tables/posted-funders.md) ([CSV](data/tables/posted-funders.csv), 293 rows)
+- [posted-ads](data/tables/posted-ads.md) ([CSV](data/tables/posted-ads.csv), 4645 rows)
+- [posted-california](data/tables/posted-california.md) ([CSV](data/tables/posted-california.csv), 15 rows)
+- [posted-public-first](data/tables/posted-public-first.md) ([CSV](data/tables/posted-public-first.csv), 25 rows)
+- [employer-comparison](data/tables/employer-comparison.md) ([CSV](data/tables/employer-comparison.csv), 533 rows)
+- [posting-comparison](data/tables/posting-comparison.md) ([CSV](data/tables/posting-comparison.csv), 9 rows)
+- [background](data/tables/background.md) ([CSV](data/tables/background.csv), 1085 rows)
+- [service](data/tables/service.md) ([CSV](data/tables/service.csv), 3485 rows)
+- [registrations](data/tables/registrations.md) ([CSV](data/tables/registrations.csv), 759 rows)
+- [banking-hearing](data/tables/banking-hearing.md) ([CSV](data/tables/banking-hearing.csv), 24 rows)
+- [banking-comparison](data/tables/banking-comparison.md) ([CSV](data/tables/banking-comparison.csv), 76 rows)
+- [house-appearances](data/tables/house-appearances.md) ([CSV](data/tables/house-appearances.csv), 3 rows)
+- [same-day](data/tables/same-day.md) ([CSV](data/tables/same-day.csv), 42 rows)
+- [committee-actions](data/tables/committee-actions.md) ([CSV](data/tables/committee-actions.csv), 59 rows)
+- [chip-bills](data/tables/chip-bills.md) ([CSV](data/tables/chip-bills.csv), 9 rows)
+- [frontier-companies](data/tables/frontier-companies.md) ([CSV](data/tables/frontier-companies.csv), 10 rows)
+- [frontier-filings](data/tables/frontier-filings.md) ([CSV](data/tables/frontier-filings.csv), 26 rows)
+- [energy-members](data/tables/energy-members.md) ([CSV](data/tables/energy-members.csv), 431 rows)
+- [ai-referrals](data/tables/ai-referrals.md) ([CSV](data/tables/ai-referrals.csv), 31 rows)
+- [lobbyists](data/tables/lobbyists.md) ([CSV](data/tables/lobbyists.csv), 49 rows)
+- [advisers](data/tables/advisers.md) ([CSV](data/tables/advisers.csv), 11 rows)
+- [policy-overlap](data/tables/policy-overlap.md) ([CSV](data/tables/policy-overlap.csv), 13 rows)
+- [data-centers](data/tables/data-centers.md) ([CSV](data/tables/data-centers.csv), 42 rows)
+- [chip-group](data/tables/chip-group.md) ([CSV](data/tables/chip-group.csv), 124 rows)
+- [ai-clients](data/tables/ai-clients.md) ([CSV](data/tables/ai-clients.csv), 10 rows)
+- [ai-measures](data/tables/ai-measures.md) ([CSV](data/tables/ai-measures.csv), 8 rows)
+- [state-gifts](data/tables/state-gifts.md) ([CSV](data/tables/state-gifts.csv), 545 rows)
+- [signers](data/tables/signers.md) ([CSV](data/tables/signers.csv), 15 rows)
+- [policy-funding](data/tables/policy-funding.md) ([CSV](data/tables/policy-funding.csv), 51 rows)
+- [advocacy](data/tables/advocacy.md) ([CSV](data/tables/advocacy.csv), 75 rows)
+- [time-credits](data/tables/time-credits.md) ([CSV](data/tables/time-credits.csv), 95 rows)
+- [reporting](data/tables/reporting.md) ([CSV](data/tables/reporting.csv), 9 rows)
+- [company-matrix](data/tables/company-matrix.md) ([CSV](data/tables/company-matrix.csv), 258 rows)
+- [search-results](data/tables/search-results.md) ([CSV](data/tables/search-results.csv), 860 rows)
+- [anthropic-routes](data/tables/anthropic-routes.md) ([CSV](data/tables/anthropic-routes.csv), 43 rows)
+- [evaluation-records](data/tables/evaluation-records.md) ([CSV](data/tables/evaluation-records.csv), 413 rows)
 
 ## Short analyses
 
 Each makes one point from one table, with its limits, sources and how each figure was computed. [All of them](https://kevinnbass.github.io/frontier-ledger/analysis/index.html); the interactive address #/analysis/{slug} has its plain version at https://kevinnbass.github.io/frontier-ledger/analysis/{slug}.html. Every figure with its computation is also in [data/briefs.js](data/briefs.js).
 
-- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html): AI safety funding. Table [testing-groups-paid](data/tables/testing-groups-paid.md).
-- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
-- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html): AI safety funding. Table [ai-safety-grants](data/tables/ai-safety-grants.md).
-- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
-- [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html): Campaign money. Table [contributions](data/tables/contributions.md).
-- [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html): Press sourcing. Table [times-spy-claim-statements](data/tables/times-spy-claim-statements.md).
-- [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html): Chip licences. Table [h200-licence-applications](data/tables/h200-licence-applications.md).
-- [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html): Who said what. Table [huang-claims-by-day](data/tables/huang-claims-by-day.md).
-- [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html): Lutnick hearing. Table [lutnick-hearing](data/tables/lutnick-hearing.md).
-- [This record holds 27 congressional hearings, from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html): Hearings index. Table [hearings](data/tables/hearings.md).
-- [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html): Before Congress. Table [anthropic-testimony](data/tables/anthropic-testimony.md).
+- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html)
+- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html)
+- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html)
+- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html)
+- [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html)
+- [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html)
+- [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html)
+- [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html)
+- [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html)
+- [The index covers 32 congressional hearings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html)
+- [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html)
+- [Two of five witnesses at a Senate hearing on rogue AI came from testing groups](analysis/rogue-ai-hearing.html)
+- [Senate Banking listed four witnesses for its hearing on AI and the American Dream](analysis/ai-american-dream-hearing.html)
+- [House Foreign Affairs listed three witnesses for a hearing the day before the H200 rule](analysis/house-ai-arms-race-hearing.html)
+- [Four company leaders testified at a Senate Commerce hearing on AI](analysis/winning-ai-race-hearing.html)
+- [21 of 259 Democrats and 1 of 271 Republicans sponsored or cosponsored a data center pause bill](analysis/pause-bills-by-party.html)
+- [Donors linked to OpenAI led in federal giving, followed by Anthropic](analysis/giving-by-employer.html)

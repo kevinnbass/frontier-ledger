@@ -222,12 +222,11 @@ const tiesSheets=sheet=>sheet('Records in full','One row per member per kind of 
 function industryPage(){
   setTitle('The AI industry');
   const story=id=>storyMap.get(id)?anchor(href('analysis/'+id),`<strong>${esc(storyMap.get(id).title)}</strong><small>${esc(storyMap.get(id).topic)}</small>`):'';
-  return container(headline('AI industry','The rules and the field','The pages here are about the industry as a whole, not one company.')+
-    prose('Today this scope holds the rules a first AI release would meet, the timeline of chip exports to China, the AI bills in Congress, and the stories that are not about one company.',
-      'Its only company-by-company money records are the companies’ own gifts to the 2025 inaugural committee, below. The other money records on this site are about Anthropic and its network.')+
+  return container(headline('AI industry','The rules and the field',
+      'Compare personal gifts linked to '+numberWord(empAll().length)+' employers and see what companies gave to the 2025 inaugural committee.')+
     `<nav class="deep-links front-sections" aria-label="AI industry pages">${[anchor(href('release'),'<strong>Rules</strong><small>Could a first release be stopped?</small>'),anchor(href('chips'),'<strong>Chips</strong><small>Exports to China</small>'),
       anchor(href('bills'),'<strong>Bills in Congress</strong><small>'+esc(wordCount(laws.length,'bill'))+'</small>'),story('frontier'),story('evaluators'),anchor(href('methodology'),'<strong>Methodology</strong><small>How it is counted</small>')].join('')}</nav>`+
-    inaugSection()+note('The scope switch at the top left returns to Anthropic and its network.'));
+    employersSection()+inaugSection()+note('The scope switch at the top left returns to Anthropic and its network.'));
 }
 // Company gifts to the 2025 inaugural committee: every line of the table, A to Z by company as tools/inaugural.py orders them; no total, ranking or bar.
 function inaugSection(){
@@ -240,10 +239,10 @@ function inaugSection(){
     <td data-label="Date" class="datecol">${date(r.date)}</td><td data-label="Gift">${r.entry==='refund'?'Refund':r.inKind?esc('In kind: '+r.desc.replace(/^IN-KIND:\s*/,'').toLowerCase()):'Cash'}</td>
     <td data-label="Amount" class="moneycol"><span data-usd="${r.amount}">${esc(inaugCash(r))}</span></td><td data-label="Filing">${external(r.url,'Line '+r.line)}</td></tr>`).join('');
   return `<section class="inaugural-gifts" id="inaugural-gifts">${band('Company gifts to the 2025 inaugural committee',caption(esc(wordCount(rows.length,'line')+' of '+wordCount(firms,'company','companies'))))}`+
-    prose(`Each line is the company’s own money, as the ${esc(inaugCommittee.replace(/,\s*Inc\.$/,''))} reported it to the FEC; none of it is a gift by the company’s employees or its PAC. The table lists the companies this site already follows, not every AI or chip company in the report. ${capital(numberWord(kind))} ${kind===1?'line is an in-kind gift':'lines are in-kind gifts'}, not cash. `+
+    prose(`The ${esc(inaugCommittee.replace(/,\s*Inc\.$/,''))} reported these gifts from the companies themselves. This table excludes personal and PAC contributions. This table covers a separate selection of ${esc(wordCount(firms,'company','companies'))} in the inaugural filing. ${capital(numberWord(kind))} ${kind===1?'line is an in-kind gift':'lines are in-kind gifts'}, not cash. `+
       (back?`${capital(numberWord(back))} ${back===1?'line is a refund':'lines are refunds'}, shown as filed.`:'The report shows no refund to these companies.'))+
     table(head,body,'directory inaugural-table')+
-    note(`The report also lists gifts from other AI and chip companies this site does not follow, among them ${esc(list(gap))}; they are not in this table. Source: ${external(rows[0].url,'the committee’s report to the FEC')}, file ${esc(rows[0].file)}, the amendment received ${longDate(inaugural.received)}.`)+'</section>';
+    note(`Other companies in the filing, including ${esc(list(gap))}, fall outside this selection. See ${external(rows[0].url,'the committee’s report to the FEC')}, file ${esc(rows[0].file)}, the amendment received ${longDate(inaugural.received)}.`)+'</section>';
 }
 // Methodology: what the chamber of dots and the records in full count.
 const sweepMethods=()=>[['sweep','The chamber of dots',prose(
@@ -251,3 +250,70 @@ const sweepMethods=()=>[['sweep','The chamber of dots',prose(
   'Anthropic and its network: the four groups of the story series’ opening slide, which overlap. They are read from the story’s own per-member data in its current build, pinned with the site’s sources, and the build stops unless they give the counts that build prints. The site then joins its own gift records of Anthropic’s employees, AnthroPAC and its lobbyists, by the rule of the story’s own table: a member with such a gift counts among the campaign gifts, and a gift of employees or AnthroPAC is a record of the network’s own people; a lobbyist’s own gift alone is not. The story counts '+count(storyData?storyData.printed.any:0)+'; the joined count is '+count(storyData?storyData.joinedCounts.any:0)+'. Records in full marks each row the join adds or changes. The figure posted on X in '+longDate(storyData?storyData.posted.when:'')+' came from an earlier build; its table is kept and printed beside the current figure. Outside spending is by committees that took network money, from all their donors.',
   'Anthropic alone: money to the member’s committees from Anthropic’s employees, AnthroPAC or its lobbyists (net, as on the member page); ads that name the member, for or against, by committees Public First Action paid, on or after its first gift to the committee; bills the member sponsored or cosponsored that Anthropic’s lobbying reports name, and former staff who lobby for Anthropic; statements naming Anthropic and joint letters. Each is computed from the same data as the Money and actions page.',
   'Records in full gives one row per member per kind of record. A row opens the records where this site holds them; where it does not, the row says so and names where the group comes from. A record is not an allegation.')+links([link('','The chamber of dots','textlink'),link('kinds','Records in full','textlink')])]];
+
+// Giving by employer (round 26, e26): three published entries of the gifts study (WG2, EM12, EM13), as tools/employers.py checks them.
+// Every number below is read from data.giving.employers; the study's pictures are its own files, byte for byte (assets/study/).
+const empData=()=>giving.employers;
+const empUsd=(v,whole)=>{const c=Math.round(Number(v)*100),d=Math.floor(Math.abs(c)/100),r=Math.abs(c)%100;return (c<0?'-':'')+'$'+String(d).replace(/\B(?=(\d{3})+(?!\d))/g,',')+(whole?'':'.'+String(r).padStart(2,'0'));};
+const empAll=()=>empData().byEmployer.filter(r=>r.category==='ALL');
+// a figure the entry prints (the table giving-by-employer-facts): never typed here
+const empFact=k=>{const r=empData().facts.find(f=>f.fact===k);if(!r)throw new Error('no fact '+k);return r.value;};
+const empBlob=p=>'https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/'+empData().source[p].commit+'/'+empData().source[p].path;
+const empPicture=(file,alt)=>{
+  const url=esc(localAsset('study/'+file));
+  return `<figure class="study-picture"><a href="${url}" target="_blank" rel="noopener"><img src="${url}" alt="${esc(alt)}" loading="lazy"></a><figcaption><a href="${url}" target="_blank" rel="noopener" class="textlink">Open full size</a> · ${external(empBlob('EM12/LIMITS.md'),'How to read the chart','textlink')}</figcaption></figure>`;
+};
+const empTable=(name,label)=>external(briefData().base+'data/tables/'+name+'.md',label,'textlink');
+function employersSection(){
+  const E=empData(),all=empAll(),first=all[0],second=all[1];
+  const m=E.byMonth,sum=(side)=>m.filter(r=>r.side===side).reduce((a,r)=>a+Math.round(Number(r.dollars_usd)*100),0)/100;
+  const lastQuarter=m.filter(r=>r.picture_row==='r3').map(r=>r.period).sort().at(-1);
+  const common=E.perDonor.filter(r=>r.basis==='second'),a=common.find(r=>r.company==='Anthropic'),pool=common.find(r=>r.company.startsWith('pooled'));
+  const largest=all.slice(0,3).map(r=>`<li><span>${esc(r.employer)}</span><b>${esc(empUsd(r.dollars_usd))}</b><span aria-hidden="true" class="em-track"><i style="width:${Number(r.dollars_usd)*100/Number(first.dollars_usd)}%"></i></span></li>`).join('');
+  const fact=k=>esc(empFact(k));
+  return `<section class="employers-giving" id="giving-by-employer">${band('Giving by employer',caption(esc(wordCount(all.length,'employer'))))}
+    <div class="em-pair">
+      <div><h3>Personal gifts in federal filings</h3>
+        <p>Donors linked to ${esc(first.employer)} gave the most, followed by those linked to ${esc(second.employer)}. The study matched company names in the employer or occupation field. It counted gifts dated ${fact('period_from')} or later in filings received through ${fact('filings_received_to')}.</p>
+        <p>${link('analysis/giving-by-employer','See all '+numberWord(all.length)+' employers and the original chart','textlink')}</p>
+      </div>
+      <div><ol class="em-bars" aria-label="Highest totals after matched refunds">${largest}</ol>
+        ${caption('Personal contributions after matched refunds. These amounts exclude corporate gifts.')}
+      </div>
+    </div>
+    <p class="em-detail">The order turns on ${esc(numberWord(Number(empFact('first_two_lines_count'))))} receipts for ${esc(empUsd(empFact('first_two_lines_amount')))} each from ${fact('first_two_lines_giver')}. The study counts both as filed. Counting one would put the ${esc(first.employer)} group below the ${esc(second.employer)} group. ${external(empBlob('WG2/tables/largest_lines.tsv'),'Largest gifts','textlink')}</p>
+    ${note('Names, refunds and duplicate records can affect the totals. The separate Anthropic ledger treats some amendments and refunds differently. '+external(empBlob('WG2/LIMITS.md')+'#L62-L71','How the study reconciled the counts','textlink')+' · '+empTable('giving-by-employer','Gifts by category and employer')+' · '+empTable('giving-by-employer-facts','Sources for the figures'))}
+    ${band('Average gift total per donor',caption(esc(wordCount(common.length-1,'employer'))))}
+    <div class="em-pair">
+      <div><h3>Gifts to committees tied to members of Congress</h3>
+        <p>For donors who listed Anthropic, the average was <strong>${esc(empUsd(a.average_usd))}</strong>. Across the other ${esc(numberWord(common.length-2))} employers combined it was <strong>${esc(empUsd(pool.average_usd))}</strong>. A few large gifts can raise the average.</p>
+      </div>
+      <div><dl class="em-values">
+        <div><dt>Anthropic</dt><dd>${esc(a.donors.toLocaleString('en-US'))} donor names</dd><dd>Median ${esc(empUsd(a.median_usd))}</dd></div>
+        <div><dt>Other employers combined</dt><dd>${esc(pool.donors.toLocaleString('en-US'))} donor names</dd><dd>Median ${esc(empUsd(pool.median_usd))}</dd></div>
+      </dl></div>
+    </div>
+    <p class="em-detail">The study counted gifts dated ${fact('em13_period_from')} or later that filers itemized. It included campaign committees, leadership PACs and joint fundraisers tied to the ${fact('em13_members')} members serving on ${fact('em13_roster')}. The ${fact('em13_archive')} archive includes conduit reports through ${fact('em13_conduit')}. Other committees’ cutoff dates vary.</p>
+    ${note('The comparison applies the same filing corrections across employers. Employer matching and refund checks varied. A name counts once per employer when its net total is positive. Shared names can merge people, and spelling differences can split them. '+empTable('average-per-donor','Download definitions and both published calculations')+' · '+external(empBlob('EM13/LIMITS.md'),'How the study counts donors','textlink'))}
+    ${band('Personal giving and company lobbying')}
+    <div class="em-pair em-figures">
+      ${empPicture('em12-money-by-month.png',empFact('em12_headline'))}
+      <div><h3>Where the money went</h3>
+      <p>The first chart compares people who listed Anthropic with those who listed Google, Microsoft, Goldman Sachs or Amazon. It uses the earlier ${link('analysis/employers','five-employer study','textlink')} for gifts to committees tied to members of Congress. ${fact('em12_last_months_note')}.</p>
+      <p>The next set of bars tracks personal gifts to super PACs through ${fact('em12_pac_end')}. It excludes hybrid PACs.</p>
+      <p>The bottom chart shows each company’s own quarterly lobbying expenses through ${esc(lastQuarter)}. Microsoft used a different reporting method. The charts exclude the companies’ own PAC gifts. Each measures a separate kind of spending.</p>
+      </div>
+    </div>
+    <div class="em-pair em-figures">
+      ${empPicture('em12-public-first.png',empFact('em12_headline_b'))}
+      <div><h3>Public First Action and Public First</h3>
+      <p>Anthropic announced ${esc(empUsd(sum('announced')))} for the nonprofit Public First Action. Anthropic said both gifts were restricted to public education and policy. The outlined bars mark announcements. The filings here do not establish the payment dates or trace those funds to a candidate or super PAC.</p>
+      <p>The solid bars show ${esc(empUsd(sum('filed')))} in personal gifts that the super PAC Public First reported from people listing Anthropic as their employer. Those receipts already appear in the super PAC total above.</p>
+      <p>${empTable('money-by-month','Chart data by month and quarter')}</p></div>
+    </div></section>`;
+}
+const employersSheets=sheet=>band('Giving by employer')+
+  sheet('Giving by employer','Personal federal giving grouped by company across '+empAll().length+' employers, after matched refunds.','giving-by-employer',empData().byEmployer)+
+  sheet('Sources for the employer figures','The figures the site uses from the published study and where each appears.','giving-by-employer-facts',empData().facts)+
+  sheet('Money by month','Separate series for gifts to committees tied to members, gifts to super PACs, lobbying, Public First and Public First Action. The personal gifts to Public First are included in the super PAC series.','money-by-month',empData().byMonth)+
+  sheet('Average per donor','Gifts, donor counts, means and medians by employer. The main series uses mixed filing corrections. The second applies the same correction rule to every employer.','average-per-donor',empData().perDonor);

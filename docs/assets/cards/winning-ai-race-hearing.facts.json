@@ -1,0 +1,184 @@
+{
+ "card": "winning-ai-race-hearing",
+ "files_read": {
+  "data/tables/winning-ai-race-witnesses.csv": "325173252c304101439247fee16f194f5be2158c77bc803321d8f1d2cafb5eca"
+ },
+ "texts": [
+  "Senate hearing",
+  "Four company leaders testified at a Senate Commerce hearing on AI",
+  "4",
+  "witnesses at the May 8, 2025 hearing of the Senate Commerce Committee",
+  "Witness",
+  "Title as printed",
+  "Sam Altman",
+  "Co-Founder and Chief Executive Officer, OpenAI",
+  "Lisa Su",
+  "Chief Executive Officer and Chair, Advanced Micro Devices (AMD)",
+  "Michael Intrator",
+  "Co-Founder and Chief Executive Officer, CoreWeave",
+  "Brad Smith",
+  "Vice Chair and President, Microsoft Corporation",
+  "Senate Commerce Committee hearing record, Government Publishing Office.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman",
+    "2025-05-08-su",
+    "2025-05-08-intrator",
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_words": {
+   "value": 4,
+   "format": "cwords",
+   "shown": "Four",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman",
+    "2025-05-08-su",
+    "2025-05-08-intrator",
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_low": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman",
+    "2025-05-08-su",
+    "2025-05-08-intrator",
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "date": {
+   "value": "2025-05-08",
+   "format": "date",
+   "shown": "May 8, 2025",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman",
+    "2025-05-08-su",
+    "2025-05-08-intrator",
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "the one value of date"
+  },
+  "title": {
+   "value": "Winning the AI Race: Strengthening U.S. Capabilities in Computing and Innovation",
+   "format": "raw",
+   "shown": "Winning the AI Race: Strengthening U.S. Capabilities in Computing and Innovation",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman",
+    "2025-05-08-su",
+    "2025-05-08-intrator",
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "the one value of hearing_title"
+  },
+  "committee": {
+   "value": "Committee on Commerce, Science, and Transportation",
+   "format": "raw",
+   "shown": "Committee on Commerce, Science, and Transportation",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman",
+    "2025-05-08-su",
+    "2025-05-08-intrator",
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "the one value of committee"
+  },
+  "r1.witness": {
+   "value": "Sam Altman",
+   "format": "raw",
+   "shown": "Sam Altman",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman"
+   ],
+   "arithmetic": "column witness of row 1 in the table's order"
+  },
+  "r1.witness_title": {
+   "value": "Co-Founder and Chief Executive Officer, OpenAI",
+   "format": "raw",
+   "shown": "Co-Founder and Chief Executive Officer, OpenAI",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-altman"
+   ],
+   "arithmetic": "column witness_title of row 1 in the table's order"
+  },
+  "r2.witness": {
+   "value": "Lisa Su",
+   "format": "raw",
+   "shown": "Lisa Su",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-su"
+   ],
+   "arithmetic": "column witness of row 2 in the table's order"
+  },
+  "r2.witness_title": {
+   "value": "Chief Executive Officer and Chair, Advanced Micro Devices (AMD)",
+   "format": "raw",
+   "shown": "Chief Executive Officer and Chair, Advanced Micro Devices (AMD)",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-su"
+   ],
+   "arithmetic": "column witness_title of row 2 in the table's order"
+  },
+  "r3.witness": {
+   "value": "Michael Intrator",
+   "format": "raw",
+   "shown": "Michael Intrator",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-intrator"
+   ],
+   "arithmetic": "column witness of row 3 in the table's order"
+  },
+  "r3.witness_title": {
+   "value": "Co-Founder and Chief Executive Officer, CoreWeave",
+   "format": "raw",
+   "shown": "Co-Founder and Chief Executive Officer, CoreWeave",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-intrator"
+   ],
+   "arithmetic": "column witness_title of row 3 in the table's order"
+  },
+  "r4.witness": {
+   "value": "Brad Smith",
+   "format": "raw",
+   "shown": "Brad Smith",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "column witness of row 4 in the table's order"
+  },
+  "r4.witness_title": {
+   "value": "Vice Chair and President, Microsoft Corporation",
+   "format": "raw",
+   "shown": "Vice Chair and President, Microsoft Corporation",
+   "source": "winning-ai-race-witnesses",
+   "rows": [
+    "2025-05-08-smith"
+   ],
+   "arithmetic": "column witness_title of row 4 in the table's order"
+  }
+ }
+}

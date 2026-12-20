@@ -1,0 +1,284 @@
+{
+ "card": "rogue-ai-hearing",
+ "files_read": {
+  "data/tables/rogue-ai-witnesses.csv": "7049b83bbbf0316f10efd0dddaec101b48b1fe3304881096db8c29e8d54c3681",
+  "data/tables/organizations.csv": "c2fb597e0221e236f7fadb3a57e18a351d4a39e8a217ecc133abc0205d718317"
+ },
+ "texts": [
+  "Rogue AI hearing",
+  "Two of five witnesses at the Senate rogue AI hearing came from testing groups",
+  "5",
+  "witnesses at the Senate Homeland Security subcommittee’s Sept. 30, 2026 hearing on rogue AI",
+  "Witness",
+  "Title as printed",
+  "Organization",
+  "Chris Painter",
+  "President",
+  "Model Evaluation and Threat Research (METR)",
+  "Marius Hobbhahn",
+  "Chief Executive Officer",
+  "Apollo Research",
+  "Paul Ohm",
+  "Professor of Law",
+  "Georgetown University Law Center",
+  "Kurt Gaudette",
+  "Senior Vice President",
+  "Dragos",
+  "Daniel Kokotajlo",
+  "Executive Director",
+  "AI Futures Project",
+  "The names in orange mark witnesses from groups that test AI models.",
+  "Senate committee witness list and Frontier Ledger’s organization directory.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_words": {
+   "value": 5,
+   "format": "cwords",
+   "shown": "Five",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_low": {
+   "value": 5,
+   "format": "words",
+   "shown": "five",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "date": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "the one value of date"
+  },
+  "title": {
+   "value": "Rogue AI: Securing the Homeland Against AI Agent Attacks",
+   "format": "raw",
+   "shown": "Rogue AI: Securing the Homeland Against AI Agent Attacks",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "the one value of hearing_title"
+  },
+  "committee": {
+   "value": "U.S. Senate Committee on Homeland Security & Governmental Affairs",
+   "format": "raw",
+   "shown": "U.S. Senate Committee on Homeland Security & Governmental Affairs",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "the one value of committee"
+  },
+  "r1.witness": {
+   "value": "Chris Painter",
+   "format": "raw",
+   "shown": "Chris Painter",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1"
+   ],
+   "arithmetic": "column witness of row 1 in the table's order"
+  },
+  "r1.witness_title": {
+   "value": "President",
+   "format": "raw",
+   "shown": "President",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1"
+   ],
+   "arithmetic": "column witness_title of row 1 in the table's order"
+  },
+  "r1.organization": {
+   "value": "Model Evaluation and Threat Research (METR)",
+   "format": "raw",
+   "shown": "Model Evaluation and Threat Research (METR)",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1"
+   ],
+   "arithmetic": "column organization of row 1 in the table's order"
+  },
+  "r2.witness": {
+   "value": "Marius Hobbhahn",
+   "format": "raw",
+   "shown": "Marius Hobbhahn",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW2"
+   ],
+   "arithmetic": "column witness of row 2 in the table's order"
+  },
+  "r2.witness_title": {
+   "value": "Chief Executive Officer",
+   "format": "raw",
+   "shown": "Chief Executive Officer",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW2"
+   ],
+   "arithmetic": "column witness_title of row 2 in the table's order"
+  },
+  "r2.organization": {
+   "value": "Apollo Research",
+   "format": "raw",
+   "shown": "Apollo Research",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW2"
+   ],
+   "arithmetic": "column organization of row 2 in the table's order"
+  },
+  "r3.witness": {
+   "value": "Paul Ohm",
+   "format": "raw",
+   "shown": "Paul Ohm",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW3"
+   ],
+   "arithmetic": "column witness of row 3 in the table's order"
+  },
+  "r3.witness_title": {
+   "value": "Professor of Law",
+   "format": "raw",
+   "shown": "Professor of Law",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW3"
+   ],
+   "arithmetic": "column witness_title of row 3 in the table's order"
+  },
+  "r3.organization": {
+   "value": "Georgetown University Law Center",
+   "format": "raw",
+   "shown": "Georgetown University Law Center",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW3"
+   ],
+   "arithmetic": "column organization of row 3 in the table's order"
+  },
+  "r4.witness": {
+   "value": "Kurt Gaudette",
+   "format": "raw",
+   "shown": "Kurt Gaudette",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW4"
+   ],
+   "arithmetic": "column witness of row 4 in the table's order"
+  },
+  "r4.witness_title": {
+   "value": "Senior Vice President",
+   "format": "raw",
+   "shown": "Senior Vice President",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW4"
+   ],
+   "arithmetic": "column witness_title of row 4 in the table's order"
+  },
+  "r4.organization": {
+   "value": "Dragos",
+   "format": "raw",
+   "shown": "Dragos",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW4"
+   ],
+   "arithmetic": "column organization of row 4 in the table's order"
+  },
+  "r5.witness": {
+   "value": "Daniel Kokotajlo",
+   "format": "raw",
+   "shown": "Daniel Kokotajlo",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW5"
+   ],
+   "arithmetic": "column witness of row 5 in the table's order"
+  },
+  "r5.witness_title": {
+   "value": "Executive Director",
+   "format": "raw",
+   "shown": "Executive Director",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW5"
+   ],
+   "arithmetic": "column witness_title of row 5 in the table's order"
+  },
+  "r5.organization": {
+   "value": "AI Futures Project",
+   "format": "raw",
+   "shown": "AI Futures Project",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW5"
+   ],
+   "arithmetic": "column organization of row 5 in the table's order"
+  },
+  "marked": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "rogue-ai-witnesses",
+   "rows": [
+    "RW1",
+    "RW2",
+    "RW3",
+    "RW4",
+    "RW5"
+   ],
+   "arithmetic": "count of rows whose organization_key is a organization_id of organizations where {\"area\": \"Model evaluation\"}"
+  }
+ }
+}

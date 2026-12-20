@@ -182,7 +182,7 @@ function methodsPage(){
     `<div class="method"><nav aria-label="On this page">${stamp('On this page')}${sections.map(([id,title])=>`<a href="${href('methodology',{section:id})}" data-section="${id}">${esc(title)}</a>`).join('')}</nav><div>${sections.map(s=>part(...s)).join('')}</div></div>`);
 }
 
-const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which lists every table, what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
+const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which names every table and where to fetch it; https://kevinnbass.github.io/frontier-ledger/llms-full.txt adds what one row of each table is, and data/catalog.json what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
 function agentBlock(){
   // sizes come from data/agentfiles.js, which tools/agentdata.cjs writes from the files it makes
   const pub='https://kevinnbass.github.io/frontier-ledger/',files=window.agentFiles||{},box='white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;margin:10px 0;padding:10px 12px;background:#f1efe8;border-radius:6px;font-size:14px;line-height:1.5';
@@ -227,6 +227,7 @@ function dataPage(){
     sheet('Outside committees','Super PAC receipts and transfers from Public First Action, tracked separately.','outside-committees',funds,fundCsv)+
     Object.entries(otherTypes).filter(([key])=>key!=='inaugural').map(([key,title])=>sheet(title,outsideNotes[key],key,outsideRows(key),otherCsv)).join('')+
     sheet('Company gifts to the 2025 inaugural committee','Each company’s own gift as the committee filed it, one row per line, for the companies this site follows.','inaugural-gifts',inaugural.rows,inaugCsv)+
+    employersSheets(sheet)+
     band('Separate comparisons')+
     sheet('Five employers by member','Second employee count and associated PACs from January 2025. Definitions differ from the main ledger.','employer-comparison',people,employerCsv)+
     sheet('Posting outcomes','Draft study counts and published confidence intervals for each window.','posting-comparison',postExport())+

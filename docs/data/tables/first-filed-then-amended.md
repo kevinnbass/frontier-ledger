@@ -2,9 +2,9 @@
 
 Table `first-filed-then-amended` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One ledger line naming Anthropic as employer as first filed, not as amended.
+One row is: One contribution that named Anthropic as employer only in the first version of a report, from the study's BK1 entry.
 
-Note: From the gifts study's entry BK1. The line stays in contributions and in every count. Neither amended report says why these lines changed: the table gives what each version reads.
+Note: The contributions ledger and the study's Anthropic-only category totals retain these 12 lines ($56,500) as first filed. The giving-by-employer comparison uses the amended reports and excludes these lines. Neither amendment explains the changes.
 
 - Rows: 12
 - CSV: [first-filed-then-amended.csv](first-filed-then-amended.csv)
@@ -25,7 +25,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 | name | type | meaning |
 | --- | --- | --- |
-| record_key | id | Key of the line's row in contributions (joins contributions.record_key), found by committee, transaction id, date and amount, one row each. Key of the table. |
+| record_key | id | Unique key linking the first-filed entry to contributions.record_key. The employer comparison omits it. |
 | bioguide | id | The member's Bioguide ID; joins members.bioguide. |
 | member | string | The member's name as the site shows it. |
 | contributor | string | The giver's name as the site shows it on the ledger row. |

@@ -9,6 +9,8 @@ const briefScope=slug=>{const b=briefOf(slug);return b?b.set:null;};
 // the briefs a scope's Analysis index lists: a brief of set "both" in both
 const briefsIn=scope=>briefList().filter(b=>b.set==='both'||b.set===scope);
 const briefImg=b=>esc(localAsset(b.card.src.replace(/^assets\//,'')));
+// round 26 (e26b): a published figure under the text, as published, its caption linking the entry at the pinned commit (tools/briefs.cjs figureOf)
+const briefFigure=b=>b.figure?`<figure class="brief-figure study-picture"><img src="${esc(localAsset(b.figure.src.replace(/^assets\//,'')))}" width="${b.figure.w}" height="${b.figure.h}" alt="${esc(b.figure.alt)}" loading="lazy" style="max-width:100%;height:auto"><figcaption class="muted"><a href="${esc(localAsset(b.figure.src.slice('assets/'.length)))}" target="_blank" rel="noopener" class="textlink">Open full size</a> · ${external(b.figure.url,b.figure.caption,'textlink')}</figcaption></figure>`:'';
 const briefCard=b=>b.card?`<figure class="brief-card"><img src="${briefImg(b)}" width="${b.card.w}" height="${b.card.h}" alt="${esc(b.card.alt)}"></figure>`:'';
 // a card on an existing page (data/briefs.js page_cards: tools/briefs/page-cards.tsv), drawn by the same component as a brief's card
 const pageCard=route=>{const c=(briefData().page_cards||[]).find(x=>x.route===route);return c?briefCard({card:c}):'';};
@@ -17,14 +19,14 @@ const pageCard=route=>{const c=(briefData().page_cards||[]).find(x=>x.route===ro
 function briefTable(b,t){
   const cols=t.columns;
   const head=cols.map(c=>th(c.heading,c.header?'namecol':c.numeric?'amount':'')).join('');
-  const cell=(x,c)=>{let inner=x.route?link(x.route,x.text,'textlink',x.query||{}):x.url?external(x.url,x.text,'textlink'):esc(x.text);
+  const cell=(x,c)=>{let inner=x.parts?x.parts.map(y=>y.route?link(y.route,y.text,'textlink',{}):esc(y.text)).join(esc(x.sep)):x.route?link(x.route,x.text,'textlink',x.query||{}):x.url?external(x.url,x.text,'textlink'):esc(x.text);
     if(x.extra)inner+=(x.text?'; ':'')+(x.extra.url?external(x.extra.url,x.extra.text,'textlink'):esc(x.extra.text));
     if(x.sub)inner+=`<small>${esc(x.sub)}</small>`;
     return c.header?`<th scope="row"${c.format==='date'?' class="brief-date"':''}>${inner}</th>`:`<td data-label="${esc(c.heading)}"${c.numeric?' class="amount"':c.format==='date'?' class="brief-date"':!x.sub&&!x.extra&&String(x.text??'').length<=14?' class="brief-short"':''}>${inner}</td>`;};
   const pag=t.per_page?pagination(t.rows.length,t.per_page):null,rows=pag?pag.take(t.rows):t.rows;
   const total=t.total?`<tr class="giving-total">${t.total.map((x,i)=>cols[i].header?`<th scope="row">${esc(x.text)}</th>`:`<td data-label="${esc(cols[i].heading)}"${cols[i].numeric?' class="amount"':''}>${esc(x.text)}</td>`).join('')}</tr>`:'';
   const csv=briefData().base+t.csv;
-  return `<section class="staff-group">${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' The table holds the repository’s codes; this page shows them in words.':''}`)}`+
+  return `<section class="staff-group">${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' '+esc(t.coded_note||'The table holds the repository’s codes; this page shows them in words.'):''}`)}`+
     table(head,rows.map(r=>`<tr>${r.map((x,i)=>cell(x,cols[i])).join('')}</tr>`).join('')+total,'directory brief-table')+(pag?pag.html:'')+
     // a table cut to its first rows links the whole table; each line under the table carries one link (tools/briefs.cjs more, lines)
     (t.more?note(`${esc(t.more.text)} ${external(csv,'CSV')}, ${external(briefData().base+t.about,t.name)}.`):'')+(t.lines||[]).map(l=>note(external(l.url,l.text,'textlink'))).join('')+'</section>';
@@ -36,7 +38,7 @@ function briefPage(b){
   return container(bread([['analysis','Analysis'],[null,b.kicker]])+
     `<article class="story brief"><header><div>${stamp(b.kicker)}<h1>${esc(b.headline)}</h1><p class="lead">${esc(b.dek)}</p>
     <div class="article-meta">${shared('Copy link')}</div></div></header>
-    <div class="article-body">${briefCard(b)}${prose(...b.body.map(esc))}${(b.tables||[b.table]).map(t=>briefTable(b,t)).join('')}`+
+    <div class="article-body">${briefCard(b)}${prose(...b.body.map(esc))}${briefFigure(b)}${(b.tables||[b.table]).map(t=>briefTable(b,t)).join('')}`+
     `<section class="staff-group">${band('What this record does not show')}${prose(...b.limits.map(esc))}</section>`+
     `<nav class="reading-list" aria-label="Sources">${stamp('Sources')+links(sources)}</nav>`+
     (b.post?`<p class="note brief-post">${external(b.post.url,'The post on X','textlink')}, ${esc(b.post.shown)}.</p>${(b.post.lines||[]).length?prose(...b.post.lines.map(esc)):''}`:'')+
@@ -62,5 +64,11 @@ const ANALYSES_SHEETS=[
   ['lutnick-comparison','The other 76 senators','The senators not on the Senate Banking Committee, with the same three lines of gifts.'],
   ['anthropic-testimony','Hearings with a witness from Anthropic','Each congressional hearing in this record at which a person from Anthropic testified, from the official pages.'],
   ['hearings','Hearings in the record','Each congressional hearing that this site’s tables touch, with its official page.'],
-  ['first-filed-then-amended','Lines first filed with Anthropic, amended','Each contribution line whose report as first filed gives Anthropic as the employer and whose amended report gives otherwise, from the gifts study’s entry BK1.']];
+  ['first-filed-then-amended','Lines first filed with Anthropic, amended','Each contribution line whose report as first filed gives Anthropic as the employer and whose amended report gives otherwise, from the gifts study’s entry BK1.'],
+  // round 26 (tools/hearings26.py): four hearings' witnesses from the saved official pages, and the pause bills by party from the site's own tables
+  ['rogue-ai-witnesses','Witnesses at the rogue AI hearing','The witnesses of the Senate Homeland Security subcommittee hearing on rogue AI, with the titles the committee page prints.'],
+  ['ai-american-dream-witnesses','Witnesses at “AI and the American Dream”','The witnesses of the Senate Banking hearing “AI and the American Dream”, with the titles the committee page prints.'],
+  ['house-ai-arms-race-witnesses','Witnesses at the House AI arms race hearing','The witnesses of the House Foreign Affairs hearing “Winning the AI Arms Race Against the Chinese Communist Party”, with the titles the committee repository prints.'],
+  ['winning-ai-race-witnesses','Witnesses at “Winning the AI Race”','The witnesses of the Senate Commerce hearing “Winning the AI Race”, with the titles and statement pages of the printed hearing.'],
+  ['pause-bills-by-party','Pause bills by party','Each party’s members serving and how many sponsor or cosponsor a data center pause bill, computed from the members and data-centers tables.']];
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

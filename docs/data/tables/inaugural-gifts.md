@@ -2,9 +2,9 @@
 
 Table `inaugural-gifts` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One donation or refund line of a company this site follows, as the Trump Vance Inaugural Committee, Inc. reported it to the FEC on Form 13: the company's own money.
+One row is: One donation or refund line for a separate selection of 10 companies in the Trump Vance Inaugural Committee's Form 13.
 
-Note: Not a gift by the company's employees or its PAC. In-kind lines are goods or services, not cash. AI and chip companies the site does not follow are not in the table.
+Note: These are the companies' own donations. Employee and PAC gifts are separate. In-kind gifts are goods or services. The employer comparison uses a different list. The inaugural filing also names “APPLIED MATERIALS INC.”, “BROADCOM, INC”, “C3.AI, INC.”, “MICRON TECHNOLOGY INC.”, “PERPLEXITY AI, INC.” and “QUALCOMM INCORPORATED”, all outside this selection.
 
 - Rows: 12
 - CSV: [inaugural-gifts.csv](inaugural-gifts.csv)
@@ -20,7 +20,7 @@ No joins are declared for this table.
 
 | name | type | meaning |
 | --- | --- | --- |
-| company | string | The company as this site names it. |
+| company | string | The company's display name in the inaugural selection. The employer comparison uses a separate roster. |
 | organization_id | id | The company's key in the organizations table; blank for a company listed only in the frontier-companies table. |
 | name_as_filed | string | The donor's name as the committee filed it. |
 | entry | string | donation (a Form 13 line F132) or refund (a line F133), as filed. |

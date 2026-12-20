@@ -1,0 +1,229 @@
+{
+ "card": "ai-american-dream-hearing",
+ "files_read": {
+  "data/tables/ai-american-dream-witnesses.csv": "cb303bc54473dbb9cb14d90138d95a51d5b22a69e298929b46f23248bcb9b4c4"
+ },
+ "texts": [
+  "Banking AI hearing",
+  "Senate Banking listed four witnesses for “AI and the American Dream”",
+  "4",
+  "witnesses at the June 11, 2026 hearing of the Senate Banking Committee",
+  "Witness",
+  "Title as printed",
+  "Organization",
+  "Mike Flynn",
+  "Senior Vice President and Counsel",
+  "The Information Technology Industry Council",
+  "David Feith",
+  "Senior Fellow",
+  "Hudson Institute",
+  "Will Rinehart",
+  "Senior Fellow",
+  "The American Enterprise Institute",
+  "Sarah Myers West",
+  "Co-Executive Director",
+  "AI Now",
+  "Senate Banking Committee witness list and written testimony.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1",
+    "AD2",
+    "AD3",
+    "AD4"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_words": {
+   "value": 4,
+   "format": "cwords",
+   "shown": "Four",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1",
+    "AD2",
+    "AD3",
+    "AD4"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_low": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1",
+    "AD2",
+    "AD3",
+    "AD4"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "date": {
+   "value": "2026-06-11",
+   "format": "date",
+   "shown": "June 11, 2026",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1",
+    "AD2",
+    "AD3",
+    "AD4"
+   ],
+   "arithmetic": "the one value of date"
+  },
+  "title": {
+   "value": "AI and the American Dream: Promoting Innovation, Affordability, and American Dominance",
+   "format": "raw",
+   "shown": "AI and the American Dream: Promoting Innovation, Affordability, and American Dominance",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1",
+    "AD2",
+    "AD3",
+    "AD4"
+   ],
+   "arithmetic": "the one value of hearing_title"
+  },
+  "committee": {
+   "value": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+   "format": "raw",
+   "shown": "United States Senate Committee on Banking, Housing, and Urban Affairs",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1",
+    "AD2",
+    "AD3",
+    "AD4"
+   ],
+   "arithmetic": "the one value of committee"
+  },
+  "r1.witness": {
+   "value": "Mike Flynn",
+   "format": "raw",
+   "shown": "Mike Flynn",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1"
+   ],
+   "arithmetic": "column witness of row 1 in the table's order"
+  },
+  "r1.witness_title": {
+   "value": "Senior Vice President and Counsel",
+   "format": "raw",
+   "shown": "Senior Vice President and Counsel",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1"
+   ],
+   "arithmetic": "column witness_title of row 1 in the table's order"
+  },
+  "r1.organization": {
+   "value": "The Information Technology Industry Council",
+   "format": "raw",
+   "shown": "The Information Technology Industry Council",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD1"
+   ],
+   "arithmetic": "column organization of row 1 in the table's order"
+  },
+  "r2.witness": {
+   "value": "David Feith",
+   "format": "raw",
+   "shown": "David Feith",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD2"
+   ],
+   "arithmetic": "column witness of row 2 in the table's order"
+  },
+  "r2.witness_title": {
+   "value": "Senior Fellow",
+   "format": "raw",
+   "shown": "Senior Fellow",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD2"
+   ],
+   "arithmetic": "column witness_title of row 2 in the table's order"
+  },
+  "r2.organization": {
+   "value": "Hudson Institute",
+   "format": "raw",
+   "shown": "Hudson Institute",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD2"
+   ],
+   "arithmetic": "column organization of row 2 in the table's order"
+  },
+  "r3.witness": {
+   "value": "Will Rinehart",
+   "format": "raw",
+   "shown": "Will Rinehart",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD3"
+   ],
+   "arithmetic": "column witness of row 3 in the table's order"
+  },
+  "r3.witness_title": {
+   "value": "Senior Fellow",
+   "format": "raw",
+   "shown": "Senior Fellow",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD3"
+   ],
+   "arithmetic": "column witness_title of row 3 in the table's order"
+  },
+  "r3.organization": {
+   "value": "The American Enterprise Institute",
+   "format": "raw",
+   "shown": "The American Enterprise Institute",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD3"
+   ],
+   "arithmetic": "column organization of row 3 in the table's order"
+  },
+  "r4.witness": {
+   "value": "Sarah Myers West",
+   "format": "raw",
+   "shown": "Sarah Myers West",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD4"
+   ],
+   "arithmetic": "column witness of row 4 in the table's order"
+  },
+  "r4.witness_title": {
+   "value": "Co-Executive Director",
+   "format": "raw",
+   "shown": "Co-Executive Director",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD4"
+   ],
+   "arithmetic": "column witness_title of row 4 in the table's order"
+  },
+  "r4.organization": {
+   "value": "AI Now",
+   "format": "raw",
+   "shown": "AI Now",
+   "source": "ai-american-dream-witnesses",
+   "rows": [
+    "AD4"
+   ],
+   "arithmetic": "column organization of row 4 in the table's order"
+  }
+ }
+}

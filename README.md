@@ -4,7 +4,7 @@
 
 Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source. The front page tells the story one point at a time, and each point opens its records. [Capitol Ledger](https://kevinnbass.github.io/frontier-ledger/#/congress) is the section on Congress.
 
-Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. Use the [28 analyses](https://kevinnbass.github.io/frontier-ledger/#/analysis) to explore questions about contributions, legislation, lobbying and AI research.
+Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. Use the topic filters in Anthropic and its network to browse [28 analyses](https://kevinnbass.github.io/frontier-ledger/#/analysis). Both sections also offer short studies below the gallery. The [industry overview](https://kevinnbass.github.io/frontier-ledger/#/industry) compares personal giving by employer and separates it from company donations. Browse [congressional hearings](https://kevinnbass.github.io/frontier-ledger/#/analysis/hearings-in-the-record) by date and committee, with links to the original records.
 
 | Explore | What you can do |
 | --- | --- |
@@ -21,7 +21,7 @@ Search for a member of Congress by name, state or district. Open a contribution 
 | [Committees](https://kevinnbass.github.io/frontier-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 111 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 120 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 ## Use it with an AI
 
