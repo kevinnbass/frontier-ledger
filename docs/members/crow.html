@@ -41,9 +41,9 @@
 <tr><td>2026-04-16</td><td>apr-HLIG01</td><td>Central Intelligence Agency</td><td></td><td>Jason Crow</td><td>C001121</td><td>C001121</td><td>true</td><td><a href="https://github.com/unitedstates/congress-legislators">https://github.com/unitedstates/congress-legislators</a></td></tr>
 <tr><td>2026-04-16</td><td>apr-HLIG11</td><td>Open Source Intelligence</td><td></td><td>Jason Crow</td><td>C001121</td><td>C001121</td><td>true</td><td><a href="https://github.com/unitedstates/congress-legislators">https://github.com/unitedstates/congress-legislators</a></td></tr>
 </tbody></table></section>
-<section><h2 id="letter-signers">Signers of those letters</h2><p>One signer of one joint letter.</p>
+<section><h2 id="letter-signers">Signers of letters and statements</h2><p>One signer of one joint letter or statement.</p>
 <p class="join" data-for="letter-signers">These are the rows whose <code>bioguide</code> column is this member&#x27;s Bioguide ID.</p>
-<p class="note">Match letter-signers to joint-letters on letter_id. Signers outside the November roster have a blank bioguide, so count signers by member, not by bioguide.</p>
+<p class="note">Match letter-signers to joint-letters on letter_id. Count distinct signers by bioguide. Join to members only where november_roster is true.</p>
 <p><a href="../data/tables/letter-signers.csv">The whole table as CSV</a> and <a href="../data/tables/letter-signers.md">what its columns mean</a></p>
 <table data-table="letter-signers"><thead><tr><th>letter_id</th><th>date</th><th>november_roster</th></tr></thead><tbody>
 <tr><td>liccardo-johnson-recess-20260915</td><td>2026-09-15</td><td>true</td></tr>

@@ -166,14 +166,18 @@
           "sha256": "2c6e22a7b306ff966d61e8a97e400da0d350cae25df5fa66fc904cbafb2cb895"
         }
       }
+    },
+    "federal_gifts": {
+      "revision": "0f689c336143c80369e2b74cca0f3b345b7da8db",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record"
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "04978c115000a62acc7a9867277ac5c948f6948fd66a175bd862f2e809768086",
+  "data_sha256": "b1216ebddcb4e88f25eb1e5b7c984488246e996000adde87ce97e3bf0cfce04b",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1507041,
-    "sha256": "e72f0c74fb322692deb0fe0e7d02a4d5586c44648776b69043fec1222d1658e1"
+    "bytes": 1840135,
+    "sha256": "7a6e9c8e9a736f70b0f50254ce9f3cd9a4efa3c45915e94bf4f32504c38d7c0a"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -193,6 +197,7 @@
       "energy-members",
       "first-filed-then-amended",
       "funded-travel",
+      "giving-lines",
       "house-appearances",
       "house-china-huang-interview",
       "house-intelligence-gifts",
@@ -400,20 +405,24 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 17387520,
-    "sha256": "4b58d23cfb42521ebc4a353e049593e8ba074fbf72e8eecb29cf4e29f9a7ebc1",
+    "bytes": 21987328,
+    "sha256": "8b821ec105bb49ecce2f2e4af9a4222ba0f2a0f77f3d9f997d4102160071514b",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
     "index": "members/index.html",
     "pattern": "members/{member_key}.html",
     "count": 533,
-    "continued": [],
+    "continued": [
+      "members/obernolte-2.html",
+      "members/rounds-2.html",
+      "members/warner-2.html"
+    ],
     "note": "One plain HTML page per member of the roster. A page address #/member/{member_key} of the interactive site has its plain version here. The columns archive_url, archive_bytes, archive_day, pack_references, source_table, sub_id are left out of these pages; they are in the member files (data/members/{bioguide}.json) and the CSVs. A page over 100,000 characters moves its largest tables to continuation pages {member_key}-2.html and on, listed in continued and linked both ways."
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 573
+    "urls": 576
   },
   "types": {
     "string": "Any text.",
@@ -1070,7 +1079,7 @@
         {
           "name": "category",
           "type": "string",
-          "meaning": "Name of the category of recipient, such as Members of Congress or party committees. A committee is placed by what it was on the date of the gift, not by what the FEC's committee list calls it now (section 20 of the study's ruling, Dec. 19, 2026)."
+          "meaning": "Name of the category of recipient, such as Members of Congress or party committees. The study specifies gift-date treatment (section 20, Dec. 19, 2026). See the exception for C00916437 in the table notes."
         },
         {
           "name": "record_donors_usd",
@@ -1100,7 +1109,7 @@
         {
           "name": "givers",
           "type": "integer",
-          "meaning": "Number of names as filed whose net gifts in this category, 2025 on, across all four parts (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026), are above zero. Names as filed, not people: an upper bound on the people, since one person filed two ways counts twice."
+          "meaning": "Number of study giver groups whose net gifts in this category, 2025 on, across all four parts (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026), are above zero. The same group can appear in several categories. Group keys, display names and people may differ."
         },
         {
           "name": "lines",
@@ -1128,7 +1137,7 @@
           "meaning": "Last date of filings received that the table counts."
         }
       ],
-      "note": "The givers column counts names as filed, an upper bound on people; a name can give in several categories, so the column must not be added across rows. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. A gift is placed by what the committee was on the date of the gift (section 20, Dec. 19, 2026): two committees that were candidates' campaign committees then and hybrid PACs later count in the row Candidates not in Congress (category_key candidates)."
+      "note": "The givers column counts study groups whose net is positive in each category. Do not add the counts across categories. See giving-givers for the keys and giving-lines for each original spelling. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. Section 20 of the study (Dec. 19, 2026) calls for the category on the gift date. It moved gifts to two campaign committees that later became hybrid PACs to Candidates not in Congress (category_key candidates). Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026."
     },
     {
       "name": "giving-by-donor",
@@ -1184,7 +1193,7 @@
         {
           "name": "category",
           "type": "string",
-          "meaning": "Name of the giving category as the study gives it; a committee is placed by what it was on the date of the gift (section 20 of the study's ruling, Dec. 19, 2026)."
+          "meaning": "Study category. The gift-date rule in section 20 has an exception for C00916437 in June 2026. Those lines remain in Other PACs."
         },
         {
           "name": "basis",
@@ -1280,6 +1289,657 @@
           "meaning": "FEC page of the committee in committee_id, whose receipt was refunded or reversed."
         }
       ]
+    },
+    {
+      "name": "giving-lines",
+      "title": "Gifts and signed adjustments",
+      "one_row_is": "One gift line or one signed adjustment in the count of federal giving by people who name Anthropic as employer.",
+      "page": "federal",
+      "path": "data/tables/giving-lines.csv",
+      "about": "data/tables/giving-lines.md",
+      "rows": 3398,
+      "bytes": 3588563,
+      "sha256": "9736477a1a6608c63a8341882c635a0d26cfd83ddd3570755ce330db185f9641",
+      "key": [
+        "line_no"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "category"
+          ],
+          "table": "giving-by-category",
+          "to": [
+            "category_key"
+          ],
+          "matched": 3398,
+          "unmatched": 0,
+          "note": "Study category as published. See giving-lines for the June 2026 exception."
+        },
+        {
+          "columns": [
+            "giver_id"
+          ],
+          "table": "giving-givers",
+          "to": [
+            "giver_id"
+          ],
+          "matched": 3398,
+          "unmatched": 0,
+          "note": "Groups by the exact study key."
+        },
+        {
+          "columns": [
+            "recipient_id"
+          ],
+          "table": "giving-recipients",
+          "to": [
+            "recipient_id"
+          ],
+          "matched": 3389,
+          "unmatched": 0,
+          "note": "Nine cents corrections have no unique committee."
+        },
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 1358,
+          "unmatched": 0,
+          "note": "Only rows in the study's Members category carry this key."
+        }
+      ],
+      "columns": [
+        {
+          "name": "line_no",
+          "type": "id",
+          "meaning": "Unique row number in this edition. The filing pointer is separate."
+        },
+        {
+          "name": "category",
+          "type": "id",
+          "meaning": "Study category key, matched to giving-by-category.category_key."
+        },
+        {
+          "name": "category_name",
+          "type": "string",
+          "meaning": "Original handoff label. Use site_category for the current category wording, including the five conduit lines for members' committees."
+        },
+        {
+          "name": "kind_of_row",
+          "type": "string",
+          "meaning": "Gift line, refund taken out, share held twice and taken out, or cents of a filed amount. Only gift lines count as gifts."
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "meaning": "Which source of the study count supplied this row."
+        },
+        {
+          "name": "giver_key",
+          "type": "id",
+          "meaning": "Name grouping used by the study. Some keys include the town and state as filed."
+        },
+        {
+          "name": "name_as_filed",
+          "type": "string",
+          "meaning": "Giver name carried by the source. Some adjustment sources provide only a key."
+        },
+        {
+          "name": "employer_as_filed",
+          "type": "string",
+          "meaning": "Employer as carried by the source, blank where unavailable."
+        },
+        {
+          "name": "occupation_as_filed",
+          "type": "string",
+          "meaning": "Occupation as carried by the source, blank where unavailable."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Gift date or, for a refund, the date of the refund."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year of the date column."
+        },
+        {
+          "name": "usd_counted",
+          "type": "usd",
+          "meaning": "Signed amount this row contributes to its category. Add this column once, including the adjustments."
+        },
+        {
+          "name": "usd_as_filed",
+          "type": "usd",
+          "meaning": "The study’s reference amount, where supplied. A share or adjusted balance can differ from the full transaction on the filing. Sum usd_counted only."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Study explanation of an adjustment, a partial amount or an assigned committee ID."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "Original committee field, including seven question marks and nine blanks. See recipient_id for the supported committee link."
+        },
+        {
+          "name": "committee_name",
+          "type": "string",
+          "meaning": "Original receipt committee label. Some rows have a blank or repeat the ID."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "Study member key on a Members row."
+        },
+        {
+          "name": "filing",
+          "type": "id",
+          "meaning": "FEC file number when supplied by the source."
+        },
+        {
+          "name": "filing_line_or_transaction",
+          "type": "string",
+          "meaning": "Within-report line or transaction reference, or the original filing pointer."
+        },
+        {
+          "name": "in_public_file",
+          "type": "string",
+          "meaning": "File-level index supplied by the study. The source_url column points to the matched public row."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Exact WG1 study table row at the pinned public revision, including the counted adjustment when applicable."
+        },
+        {
+          "name": "fec_url",
+          "type": "url",
+          "meaning": "Public FEC filing, image or API reference. Two API references may require an FEC key."
+        },
+        {
+          "name": "recipient_id",
+          "type": "id",
+          "meaning": "Committee ID used to group this line. Blank when the study leaves the committee uncertain."
+        },
+        {
+          "name": "recipient_status",
+          "type": "string",
+          "meaning": "Reported means a gift with an ID on the source. Study marks an assigned ID or an adjustment. Conduit marks seven gifts identified by the reporting committee and the study's ActBlue category. Unresolved marks the nine cents corrections without a unique committee."
+        },
+        {
+          "name": "giver_id",
+          "type": "id",
+          "meaning": "Stable site identifier for the exact giver_key grouping."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Biographical Directory ID reached through the roster and the study's member key."
+        },
+        {
+          "name": "site_category",
+          "type": "string",
+          "meaning": "Site wording for the published category. See the exception for C00916437 in the table notes."
+        },
+        {
+          "name": "recipient_name",
+          "type": "string",
+          "meaning": "Label from giving-recipients. Check name_basis for the label source."
+        },
+        {
+          "name": "fec_file_number",
+          "type": "id",
+          "meaning": "FEC file number for the specific version cited. Where filing is blank this comes from the original receipt reference. No replacement with a later amendment."
+        },
+        {
+          "name": "fec_filer_id",
+          "type": "id",
+          "meaning": "Committee that filed this report. This can be a conduit or a joint committee and may differ from the recipient."
+        },
+        {
+          "name": "fec_form",
+          "type": "id",
+          "meaning": "Submitted FEC form and status. F3 is Form 3, F3X is Form 3X, F6 is Form 6. The final N, A or T means new, amended or termination."
+        },
+        {
+          "name": "fec_report_code",
+          "type": "id",
+          "meaning": "Report code as submitted, including MYE for a year-end filing. Form 6 notices have no report code."
+        },
+        {
+          "name": "fec_report_type",
+          "type": "string",
+          "meaning": "Report type from the filed code or the 48-hour notice form. Monthly and quarterly names refer to the report, not the gift date."
+        },
+        {
+          "name": "fec_transaction_id",
+          "type": "id",
+          "meaning": "Transaction in this filing that supports the row. A receipt can support a split or a cents adjustment. Blank for two refunds identified only by filing and line."
+        },
+        {
+          "name": "fec_item_date",
+          "type": "date",
+          "meaning": "Date on the linked transaction. A committee may record a share later than the gift date used by the study. Blank without a transaction image."
+        },
+        {
+          "name": "fec_image_scope",
+          "type": "string",
+          "meaning": "Transaction opens the page for the cited entry. Report opens the cover of the whole filing. Unavailable means the saved sources did not supply either image for this version."
+        },
+        {
+          "name": "fec_image_number",
+          "type": "id",
+          "meaning": "Exact image of the transaction or first image of the report as indicated by fec_image_scope. Kept as text. Blank when unavailable."
+        },
+        {
+          "name": "fec_image_url",
+          "type": "url",
+          "meaning": "FEC transaction image or report PDF. The filing can show more than the amount counted. Use usd_counted for the signed adjustment or gift."
+        },
+        {
+          "name": "fec_report_url",
+          "type": "url",
+          "meaning": "Readable filing for this filer and file number. No API key is needed. Use the filing reference to locate the entry."
+        },
+        {
+          "name": "fec_index_url",
+          "type": "url",
+          "meaning": "Public FEC filing index for the reporting committee. Look for fec_file_number if a direct link does not open."
+        }
+      ],
+      "note": "Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026."
+    },
+    {
+      "name": "giving-recipients",
+      "title": "Receiving and holding committees",
+      "one_row_is": "One FEC committee ID with the lines and signed dollars assigned to it in giving-lines.",
+      "page": "federal",
+      "path": "data/tables/giving-recipients.csv",
+      "about": "data/tables/giving-recipients.md",
+      "rows": 550,
+      "bytes": 193225,
+      "sha256": "1c0686cc2bb404f8d792fc18e5e3cea56b218182270fed30264f5dc5536d4c8d",
+      "key": [
+        "recipient_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "payee_key"
+          ],
+          "table": "recipients",
+          "to": [
+            "recipient_key"
+          ],
+          "matched": 335,
+          "unmatched": 0,
+          "note": "Only a committee ID already present on a contribution links to this table."
+        }
+      ],
+      "columns": [
+        {
+          "name": "recipient_id",
+          "type": "id",
+          "meaning": "FEC ID of the committee carried by the count."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Committee label, with gift-date names for the two committees the study reclassified."
+        },
+        {
+          "name": "name_basis",
+          "type": "string",
+          "meaning": "Source of the display name. FEC committee master labels reflect its Nov. 26, 2026 snapshot."
+        },
+        {
+          "name": "name_url",
+          "type": "url",
+          "meaning": "Public source of this name, including the FEC archive for snapshot names. The payee link supplies a name when this field is blank."
+        },
+        {
+          "name": "categories",
+          "type": "list",
+          "meaning": "Study category keys separated by a vertical bar."
+        },
+        {
+          "name": "givers",
+          "type": "integer",
+          "meaning": "Distinct study keys among this committee's gift and adjustment rows."
+        },
+        {
+          "name": "payee_key",
+          "type": "id",
+          "meaning": "Existing recipient page key where the same FEC ID occurs in contributions."
+        },
+        {
+          "name": "committee_url",
+          "type": "url",
+          "meaning": "FEC committee page."
+        },
+        {
+          "name": "gift_lines",
+          "type": "integer",
+          "meaning": "Count of gift lines before counting any adjustment rows."
+        },
+        {
+          "name": "rows",
+          "type": "integer",
+          "meaning": "Number of gift and adjustment rows assigned to this committee."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Net counted amount assigned to this committee across categories."
+        }
+      ],
+      "note": "Committees can appear in more than one category. A conduit may hold money for someone else. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026."
+    },
+    {
+      "name": "giving-givers",
+      "title": "Federal giver groups",
+      "one_row_is": "One study giver key with its count of gift lines and its net amount in giving-lines.",
+      "page": "federal",
+      "path": "data/tables/giving-givers.csv",
+      "about": "data/tables/giving-givers.md",
+      "rows": 345,
+      "bytes": 39571,
+      "sha256": "7969e5d0f409f4bdb76dabaf17e151b40e886128747405738f839a7818be8e1f",
+      "key": [
+        "giver_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "donor_key"
+          ],
+          "table": "donors",
+          "to": [
+            "donor_key"
+          ],
+          "matched": 94,
+          "unmatched": 0,
+          "note": "Only study keys already used on employee contribution pages link to this table."
+        }
+      ],
+      "columns": [
+        {
+          "name": "giver_id",
+          "type": "id",
+          "meaning": "Stable site identifier for a study key."
+        },
+        {
+          "name": "giver_key",
+          "type": "id",
+          "meaning": "Exact key used by the study to group names and, where supplied, places."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Most frequent gift-line spelling for this key. Each original spelling is available in giving-lines."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "City and state when included in the study key."
+        },
+        {
+          "name": "donor_key",
+          "type": "id",
+          "meaning": "Existing employee donor page keyed to the same study group when available."
+        },
+        {
+          "name": "record",
+          "type": "boolean",
+          "meaning": "Whether this key occurs in the study's record-donor table."
+        },
+        {
+          "name": "gift_lines",
+          "type": "integer",
+          "meaning": "Count of gift lines for this study key."
+        },
+        {
+          "name": "rows",
+          "type": "integer",
+          "meaning": "Count of gift and adjustment rows for this study key."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in giving-lines for this study key."
+        }
+      ],
+      "note": "A name can refer to more than one person. One person may appear under more than one key. Use giver_id to count groups across all categories. Distinct display names and spellings on the original lines are different measures. Counted dollars already include adjustments. Do not combine these figures with the separate whole-person basis."
+    },
+    {
+      "name": "giving-giver-ranks",
+      "title": "Giver rankings",
+      "one_row_is": "One study giver group ranked by net federal personal gifts, with a link to the full profile.",
+      "page": "federal",
+      "path": "data/tables/giving-giver-ranks.csv",
+      "about": "data/tables/giving-giver-ranks.md",
+      "rows": 345,
+      "bytes": 127847,
+      "sha256": "5995fb058365731fc791466f59edd7b75bfe6a552ccf7900f4eaf5e3019148b9",
+      "key": [
+        "giver_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "giver_id"
+          ],
+          "table": "giving-givers",
+          "to": [
+            "giver_id"
+          ],
+          "matched": 345,
+          "unmatched": 0,
+          "note": "One row per exact study giver group."
+        },
+        {
+          "columns": [
+            "recipient_1_id"
+          ],
+          "table": "giving-recipients",
+          "to": [
+            "recipient_id"
+          ],
+          "matched": 345,
+          "unmatched": 0,
+          "note": "Leading committee number 1 by net amount, when present."
+        },
+        {
+          "columns": [
+            "recipient_2_id"
+          ],
+          "table": "giving-recipients",
+          "to": [
+            "recipient_id"
+          ],
+          "matched": 126,
+          "unmatched": 0,
+          "note": "Leading committee number 2 by net amount, when present."
+        },
+        {
+          "columns": [
+            "recipient_3_id"
+          ],
+          "table": "giving-recipients",
+          "to": [
+            "recipient_id"
+          ],
+          "matched": 94,
+          "unmatched": 0,
+          "note": "Leading committee number 3 by net amount, when present."
+        }
+      ],
+      "columns": [
+        {
+          "name": "rank",
+          "type": "integer",
+          "meaning": "One plus the number of giver groups with a larger signed net amount."
+        },
+        {
+          "name": "giver_id",
+          "type": "id",
+          "meaning": "Stable identifier of the study giver group."
+        },
+        {
+          "name": "giver_key",
+          "type": "id",
+          "meaning": "Exact name grouping key used by the study."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Most frequent name as filed on gift lines for this study group."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "Town and state when the study key supplies them."
+        },
+        {
+          "name": "profile_url",
+          "type": "url",
+          "meaning": "Public link to this giver group and all its signed lines."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Net dollars across all categories including adjustments."
+        },
+        {
+          "name": "gift_lines",
+          "type": "integer",
+          "meaning": "Number of gift lines, including zero-dollar lines."
+        },
+        {
+          "name": "rows",
+          "type": "integer",
+          "meaning": "Number of gift lines and adjustments combined."
+        },
+        {
+          "name": "last_gift",
+          "type": "date",
+          "meaning": "Latest date on a gift line for the group. Refund dates do not count."
+        },
+        {
+          "name": "committees",
+          "type": "integer",
+          "meaning": "Distinct FEC committee IDs on gift lines, including gifts later refunded."
+        },
+        {
+          "name": "identified_candidates",
+          "type": "integer",
+          "meaning": "Distinct members identified by the study on gift lines, by Bioguide ID. Blank where no such link is established. Other candidate identities are not inferred."
+        },
+        {
+          "name": "members_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Members of Congress”."
+        },
+        {
+          "name": "candidates_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Candidates not in Congress”."
+        },
+        {
+          "name": "party_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Party committees”."
+        },
+        {
+          "name": "joint_other_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Joint fundraising committees not tied to one member”."
+        },
+        {
+          "name": "company_pac_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “AnthroPAC”."
+        },
+        {
+          "name": "other_pacs_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Other PACs”."
+        },
+        {
+          "name": "super_hybrid_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Super PACs and hybrid PACs”."
+        },
+        {
+          "name": "members_other_lines_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Gifts sent through a conduit for members’ committees, not in the Members row”."
+        },
+        {
+          "name": "held_for_nominee_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Gifts earmarked for a party’s nominee and held by the conduit”."
+        },
+        {
+          "name": "other_usd",
+          "type": "usd",
+          "meaning": "Signed net dollars in the study category “Gifts to a conduit itself”."
+        },
+        {
+          "name": "recipient_1_id",
+          "type": "id",
+          "meaning": "Committee at position 1 by net dollars. FEC committee ID, with ties ordered by ID."
+        },
+        {
+          "name": "recipient_1_name",
+          "type": "string",
+          "meaning": "Committee at position 1 by net dollars. Committee name from giving-recipients."
+        },
+        {
+          "name": "recipient_1_usd",
+          "type": "usd",
+          "meaning": "Committee at position 1 by net dollars. Signed amount assigned to that committee."
+        },
+        {
+          "name": "recipient_2_id",
+          "type": "id",
+          "meaning": "Committee at position 2 by net dollars. FEC committee ID, with ties ordered by ID."
+        },
+        {
+          "name": "recipient_2_name",
+          "type": "string",
+          "meaning": "Committee at position 2 by net dollars. Committee name from giving-recipients."
+        },
+        {
+          "name": "recipient_2_usd",
+          "type": "usd",
+          "meaning": "Committee at position 2 by net dollars. Signed amount assigned to that committee."
+        },
+        {
+          "name": "recipient_3_id",
+          "type": "id",
+          "meaning": "Committee at position 3 by net dollars. FEC committee ID, with ties ordered by ID."
+        },
+        {
+          "name": "recipient_3_name",
+          "type": "string",
+          "meaning": "Committee at position 3 by net dollars. Committee name from giving-recipients."
+        },
+        {
+          "name": "recipient_3_usd",
+          "type": "usd",
+          "meaning": "Committee at position 3 by net dollars. Signed amount assigned to that committee."
+        }
+      ],
+      "note": "Amounts are dollars including signed adjustments. Category columns partition the net. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines."
     },
     {
       "name": "panels",
@@ -2107,8 +2767,8 @@
       "path": "data/tables/joint-letters.csv",
       "about": "data/tables/joint-letters.md",
       "rows": 22,
-      "bytes": 8035,
-      "sha256": "eafcdc6e94225eb92bccf7a68f445537982170131fc7822577ab58d43b0a29a7",
+      "bytes": 8037,
+      "sha256": "66a3935b1cd1c9df2d9f579399d11bfacc4358faba4ba4011e9d5a08ef66ab55",
       "key": [
         "letter_id"
       ],
@@ -2117,7 +2777,7 @@
         {
           "name": "letter_id",
           "type": "id",
-          "meaning": "The site's identifier for the letter; joins letter-signers.letter_id."
+          "meaning": "Identifier for the letter or statement. Match to letter-signers.letter_id."
         },
         {
           "name": "date",
@@ -2132,12 +2792,12 @@
         {
           "name": "addressed_to",
           "type": "string",
-          "meaning": "Whom the letter is addressed to."
+          "meaning": "Whom the letter addresses. Blank for a joint statement."
         },
         {
           "name": "about",
           "type": "string",
-          "meaning": "What the letter asks or says, in the site's words."
+          "meaning": "A summary of the letter or statement in the site’s words."
         },
         {
           "name": "sent_to_anthropic",
@@ -2147,34 +2807,34 @@
         {
           "name": "signers",
           "type": "integer",
-          "meaning": "Number of members who signed."
+          "meaning": "Number of members who signed the letter or issued the statement."
         },
         {
           "name": "signers_read_from",
           "type": "string",
-          "meaning": "Where the signers were read from: the signed letter or a press release."
+          "meaning": "Source of the names. A signed letter, a press release announcing a letter, or the joint statement itself."
         },
         {
           "name": "url",
           "type": "url",
-          "meaning": "Address of the letter or release."
+          "meaning": "Address of the letter, statement or release."
         }
       ],
       "note": "Match letter-signers to joint-letters on letter_id."
     },
     {
       "name": "letter-signers",
-      "title": "Signers of those letters",
-      "one_row_is": "One signer of one joint letter.",
+      "title": "Signers of letters and statements",
+      "one_row_is": "One signer of one joint letter or statement.",
       "page": "letters",
       "path": "data/tables/letter-signers.csv",
       "about": "data/tables/letter-signers.md",
       "rows": 348,
-      "bytes": 39419,
-      "sha256": "e58ea2e014c540dea045a0ffadb81f72ea2664a601620ba7c8d2921da1089992",
+      "bytes": 39454,
+      "sha256": "de0dbb3afe6ff8da28bf852ec1a44058d2b748f1c54a18b30c242d5f0d819042",
       "key": [
         "letter_id",
-        "member"
+        "bioguide"
       ],
       "joins": [
         {
@@ -2197,25 +2857,25 @@
             "bioguide"
           ],
           "matched": 343,
-          "unmatched": 0,
-          "note": "Partial by design: signers outside the November roster have blank member columns."
+          "unmatched": 5,
+          "note": "Partial by design. Only signatures with november_roster set to true link to the member roster."
         }
       ],
       "columns": [
         {
           "name": "letter_id",
           "type": "id",
-          "meaning": "Identifier of the letter; joins joint-letters.letter_id."
+          "meaning": "Identifier for the letter or statement. Match to joint-letters.letter_id."
         },
         {
           "name": "date",
           "type": "date",
-          "meaning": "Date of the letter."
+          "meaning": "Date of the letter or statement."
         },
         {
           "name": "bioguide",
           "type": "id",
-          "meaning": "The member's Bioguide ID, the identifier Congress assigns to each member."
+          "meaning": "The signer’s Bioguide ID, including signers outside the November roster."
         },
         {
           "name": "member_key",
@@ -2250,10 +2910,10 @@
         {
           "name": "november_roster",
           "type": "boolean",
-          "meaning": "Whether the signer is on the November 26, 2026 roster; the member columns are blank for those who are not."
+          "meaning": "Whether the signer is on the November 26, 2026 roster. Off that roster, the row retains the signer’s Bioguide ID and name and leaves member_key, state, seat, chamber and party blank."
         }
       ],
-      "note": "Match letter-signers to joint-letters on letter_id. Signers outside the November roster have a blank bioguide, so count signers by member, not by bioguide."
+      "note": "Match letter-signers to joint-letters on letter_id. Count distinct signers by bioguide. Join to members only where november_roster is true."
     },
     {
       "name": "staff-moves",

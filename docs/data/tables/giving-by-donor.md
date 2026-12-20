@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | part | string | Which part of the study the row comes from: record donors; gifts first filed in reports received Nov. 29 to Dec. 9, 2026; or found by the reconciliation with the one-method count of Dec. 18, 2026. |
 | period | string | Gift period: before 2025 or 2025 on. |
 | category_key | id | Short key of the giving category; joins giving-by-category.category_key. |
-| category | string | Name of the giving category as the study gives it; a committee is placed by what it was on the date of the gift (section 20 of the study's ruling, Dec. 19, 2026). |
+| category | string | Study category. The gift-date rule in section 20 has an exception for C00916437 in June 2026. Those lines remain in Other PACs. |
 | basis | string | The basis the amount is counted on, in the study's words (since Dec. 18, 2026 also: cents of the filed amount, where the tables held whole dollars); bases must not be added together. |
 | lines | integer | Number of filing lines in this row. |
 | amount_usd | usd | This person's gifts in this part, period, category and basis, as the study gives them. |

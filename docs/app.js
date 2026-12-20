@@ -207,6 +207,7 @@ function dataPage(){
     sheet('Donor groups','Employee groups, AnthroPAC and lobbyist identifiers.','donors',donors,donorCsv)+
     sheet('Recipient directory','FEC committees and separately reported LD-203 payees.','recipients',recipients,payeeCsv)+
     givingSheets(sheet)+
+    federal.sheets(sheet)+
     band('Congress and lobbying')+
     sheet('Panel directory','Committee totals, reach, snapshot dates and source links.','panels',panels,panelCsv)+
     sheet('Committee assignments','Listed seats with matching and exclusion reasons. Vacancies are outside this list.','seats',seats)+
@@ -265,6 +266,7 @@ function bundleGuide(){
     'A zero indicates no positive net amount in this series. A blank in an unavailable committee total means no usable matched roster.',
     '',
     'How to join the tables',
+    ...federal.guide,
     '• Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.',
     '• Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.',
     '• LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.',
@@ -337,6 +339,7 @@ const oldOverview=(page,query)=>page===''&&Boolean(query.by||query.map);
 // A donor page merged into the page of the key the study counts it under (data.main.moved): its old address opens the kept page.
 const keptDonor=(page,param)=>page==='donor'&&Object.hasOwn(data.main.moved||{},param)?data.main.moved[param]:null;
 const routes={
+  federal:federal.directory,giver:federal.giver,receiving:federal.committee,gift:federal.line,
   '':frontPage,congress:overviewPage,members:membersPage,member:()=>memberPage(byKey.get(param)),compare:comparePage,
   organizations:orgDirectory,organization:()=>orgPage(orgMap.get(param)),
   funds:fundsPage,fund:()=>fundPage(fundIndex.get(param)),
@@ -499,7 +502,7 @@ function searchResults(input){
   const q=tidy(input);
   const box=$('#results');
   if(!q){
-    box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['congress','Capitol Ledger','The Congress section: contributions, members, committees and bills','building'],['government','Government','Former officials around Anthropic, dated events and lobbying reports','file'],['people','People','Everyone named in the tables, one page each','users'],['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['safety','AI safety funding','One funder’s grants, the testing groups it has awarded grants to and its ties to Anthropic','bars'],['chips','Chips and Nvidia','Dated events on exports of AI chips to China','calendar'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
+    box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['congress','Capitol Ledger','The Congress section: contributions, members, committees and bills','building'],['government','Government','Former officials around Anthropic, dated events and lobbying reports','file'],['people','People','Everyone named in the tables, one page each','users'],['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['federal','Federal gifts','Givers, committees and signed lines','receipt'],['safety','AI safety funding','One funder’s grants, the testing groups it has awarded grants to and its ties to Anthropic','bars'],['chips','Chips and Nvidia','Dated events on exports of AI chips to China','calendar'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
     return;
   }
   const memberResults=searchRank(people,q,r=>r.name);
@@ -534,6 +537,7 @@ function searchResults(input){
     namedOrg?'':orgHeading,
     searchSection('Outside money & lobbying',outside,r=>found(href('outside',{by:r.source,record:r.id}),fmtReported(r.name)+' · '+cash(r.amount),(r.recipient?fmtReported(r.recipient):r.quarter)+' · '+otherTypes[r.source]+' · '+date(r.date),'receipt'),'',q,6),
     searchSection('Recipients',payeeResults,t=>found(rlink(t),t.name,payeeIntro(t),'receipt'),'recipients',q,3),
+    federal.search(q),
     searchSection('Analysis',articles,s=>found(href('analysis/'+s.id),s.title,s.topic,'bars'),'',q,9),
     namedFormer?'':networkHeading,
     searchSection('State recipients',stateResults,r=>found(href('analysis/states',{payer:r.payer,q:r.name,section:'entries'}),r.name,statePayers[r.payer]+' · '+wordCount(r.n,'entry','entries'),'receipt'),'',q,5),

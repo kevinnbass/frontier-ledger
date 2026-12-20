@@ -251,15 +251,15 @@ function recordUrl(r){return update({record:typeof r==='string'?r:r.id});}
 // each title, the phone menu and the footer. A section: its address, its name in the menu, its name above the title, the routes it holds
 // (its profile pages too) and its tabs. A tab: address, label, one line on what the page holds, the routes it stands for, and a second row.
 const sections=[
-  {path:'congress',label:'Congress',name:'Capitol Ledger',scope:['network'],owns:'congress members member compare patterns kinds committees committee bills bill ledger donors donor recipients recipient funds fund outside network statements letters staff travel',tabs:[
+  {path:'congress',label:'Congress',name:'Capitol Ledger',scope:['network'],owns:'congress members member compare patterns kinds committees committee bills bill ledger federal giver receiving gift donors donor recipients recipient funds fund outside network statements letters staff travel',tabs:[
     {path:'congress',label:'Overview',line:()=>'Money from Anthropic’s people, by source and by state'},
     {path:'members',label:'Members',line:()=>count(people.length)+' members',routes:['members','compare']},
     {path:'patterns',label:'Money and actions',line:()=>'Money and dated acts on record, member by member'},
     {path:'kinds',label:'Records in full',line:()=>'Every member’s records, kind by kind'},
     {path:'committees',label:'Committees',line:()=>'Panels and the money linked to their members'},
     {path:'bills',label:'Bills',line:()=>count(laws.length)+' bills'},
-    {path:'ledger',label:'Money',line:()=>'Who gave, who received, and through what',routes:['ledger','donors','recipients','funds','outside'],sub:[
-      {path:'ledger',label:'Contribution records'},{path:'donors',label:'Donors'},{path:'recipients',label:'Campaign recipients'},{path:'funds',label:'Outside committees'},{path:'outside',label:'Other money'}]},
+    {path:'ledger',label:'Money',line:()=>'Who gave, who received, and through what',routes:['ledger','federal','donors','recipients','funds','outside'],sub:[
+      {path:'ledger',label:'Contribution records'},{path:'federal',label:'Federal gifts'},{path:'donors',label:'Donors'},{path:'recipients',label:'Campaign recipients'},{path:'funds',label:'Outside committees'},{path:'outside',label:'Other money'}]},
     {path:'statements',label:'Statements and staff',line:()=>'What members said, letters, staff moves and travel',routes:['statements','letters','staff','travel'],sub:[
       {path:'statements',label:'Statements'},{path:'letters',label:'Joint letters'},{path:'staff',label:'Staff moves'},{path:'travel',label:'Funded travel'}]},
     {path:'network',label:'Wider network',line:()=>'A separate study of more giving and spending'}]},

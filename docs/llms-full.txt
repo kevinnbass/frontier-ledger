@@ -10,7 +10,7 @@ This is the full guide: everything in [llms.txt](https://kevinnbass.github.io/fr
 
 ## If you can only fetch pages
 
-- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with links to 533 plain member pages. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html; the interactive address #/member/{member_key} has its plain version there. No member page is long enough to need a continuation page.
+- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with links to 533 plain member pages. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html; the interactive address #/member/{member_key} has its plain version there. 3 long member pages continue on {member_key}-2.html and on.
 - One page per table: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.md. It gives what one row is, the note to read before summing, the row count, the key, each join with its matched and unmatched counts, what each column means, and the rows: all of them when the page stays under 90,000 characters, otherwise the first 20.
 - [How to read the tables](https://kevinnbass.github.io/frontier-ledger/data/README.md): joins and where the tables stop. Read it before summing or joining.
 - [Text directory](https://kevinnbass.github.io/frontier-ledger/directory.html): the site's pages as plain links. [Sitemap](https://kevinnbass.github.io/frontier-ledger/sitemap.xml): every plain page.
@@ -19,9 +19,9 @@ This is the full guide: everything in [llms.txt](https://kevinnbass.github.io/fr
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17387520 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 146 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 28 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 21987328 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 150 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 29 tables).
 
 ## Start here
 
@@ -105,6 +105,13 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 
 - [donors](data/tables/donors.md): One donor group the study counts: an Anthropic employee, AnthroPAC, or a lobbyist named for Anthropic. ([CSV](data/tables/donors.csv), 130 rows)
 
+### federal (`#/federal`)
+
+- [giving-lines](data/tables/giving-lines.md): One gift line or one signed adjustment in the count of federal giving by people who name Anthropic as employer. ([CSV](data/tables/giving-lines.csv), 3398 rows)
+- [giving-recipients](data/tables/giving-recipients.md): One FEC committee ID with the lines and signed dollars assigned to it in giving-lines. ([CSV](data/tables/giving-recipients.csv), 550 rows)
+- [giving-givers](data/tables/giving-givers.md): One study giver key with its count of gift lines and its net amount in giving-lines. ([CSV](data/tables/giving-givers.csv), 345 rows)
+- [giving-giver-ranks](data/tables/giving-giver-ranks.md): One study giver group ranked by net federal personal gifts, with a link to the full profile. ([CSV](data/tables/giving-giver-ranks.csv), 345 rows)
+
 ### funds (`#/funds`)
 
 - [outside-committees](data/tables/outside-committees.md): One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action. ([CSV](data/tables/outside-committees.csv), 13 rows)
@@ -138,7 +145,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 ### letters (`#/letters`)
 
 - [joint-letters](data/tables/joint-letters.md): One letter or statement by two or more members that names Anthropic. ([CSV](data/tables/joint-letters.csv), 22 rows)
-- [letter-signers](data/tables/letter-signers.md): One signer of one joint letter. ([CSV](data/tables/letter-signers.csv), 348 rows)
+- [letter-signers](data/tables/letter-signers.md): One signer of one joint letter or statement. ([CSV](data/tables/letter-signers.csv), 348 rows)
 
 ### member (`#/member`)
 

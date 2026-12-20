@@ -4,7 +4,7 @@ Table `giving-by-category` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once, refunded money out.
 
-Note: The givers column counts names as filed, an upper bound on people; a name can give in several categories, so the column must not be added across rows. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. A gift is placed by what the committee was on the date of the gift (section 20, Dec. 19, 2026): two committees that were candidates' campaign committees then and hybrid PACs later count in the row Candidates not in Congress (category_key candidates).
+Note: The givers column counts study groups whose net is positive in each category. Do not add the counts across categories. See giving-givers for the keys and giving-lines for each original spelling. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. Section 20 of the study (Dec. 19, 2026) calls for the category on the gift date. It moved gifts to two campaign committees that later became hybrid PACs to Candidates not in Congress (category_key candidates). Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026.
 
 - Rows: 10
 - CSV: [giving-by-category.csv](giving-by-category.csv)
@@ -21,13 +21,13 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | category_key | id | Short key of the giving category. |
-| category | string | Name of the category of recipient, such as Members of Congress or party committees. A committee is placed by what it was on the date of the gift, not by what the FEC's committee list calls it now (section 20 of the study's ruling, Dec. 19, 2026). |
+| category | string | Name of the category of recipient, such as Members of Congress or party committees. The study specifies gift-date treatment (section 20, Dec. 19, 2026). See the exception for C00916437 in the table notes. |
 | record_donors_usd | usd | Federal gifts in this category by the record's donors, people who name Anthropic as employer on the line, each gift once, refunded money out. |
 | outside_the_record_usd | usd | Federal gifts in this category by people outside the record who name Anthropic as employer, refunded money out; the reconciliation of Dec. 18, 2026 is in its own column. |
 | first_filed_nov29_to_dec9_2026_usd | usd | Gifts in this category first filed in reports received Nov. 29 to Dec. 9, 2026. |
 | found_by_reconciliation_dec18_2026_usd | usd | What the study's reconciliation of Dec. 18, 2026 with a count made by one method found in this category: lines naming Anthropic its tables did not hold, less refunds of those gifts, plus the cents of filed amounts its tables held in whole dollars. |
 | together_usd | usd | The four amounts above added together for this category (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026). |
-| givers | integer | Number of names as filed whose net gifts in this category, 2025 on, across all four parts (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026), are above zero. Names as filed, not people: an upper bound on the people, since one person filed two ways counts twice. |
+| givers | integer | Number of study giver groups whose net gifts in this category, 2025 on, across all four parts (record donors, outside the record, first filed Nov. 29 to Dec. 9, 2026, found by the reconciliation of Dec. 18, 2026), are above zero. The same group can appear in several categories. Group keys, display names and people may differ. |
 | lines | integer | Number of filing lines in this category, 2025 on, that name Anthropic as employer, across all four parts; refund lines and lines of cents are not counted. |
 | refunds_taken_out_usd | usd | Refunded money taken out of this category, as a negative amount. |
 | basis | string | The counting rule in words: names Anthropic as employer on the line, refunded money out. |

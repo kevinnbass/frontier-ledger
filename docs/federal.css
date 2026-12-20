@@ -1,0 +1,85 @@
+/* Federal gifts. Keep the records legible on a narrow screen without clipping a filing or an amount. */
+.fed .page-intro h1{font-size:clamp(38px,4.2vw,66px);overflow-wrap:anywhere}
+.fed .page-intro>div,.fed .fields dd{min-width:0;overflow-wrap:anywhere}
+.fed-nav,.fed-select,.fed-tally,.fed-partners li>div{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.fed-nav{gap:6px 18px;margin-block:24px 12px}
+.fed-nav a{font:520 24px/1.2 var(--serif);padding:4px 0;color:var(--muted);border-bottom:2px solid transparent}
+.fed-nav a[aria-current],.fed-nav a:hover{color:var(--ink);border-color:var(--orange)}
+.fed-filter{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:8px;margin:18px 0 9px}
+.fed .fed-select .select:first-child{flex:0 1 255px}
+.fed .fed-select .select:nth-child(3){flex:0 1 205px}
+.fed-select+.caption{margin-top:12px}
+.fed-tally{border-block:1px solid #acb3af;margin:22px 0 12px;padding:14px 0;color:var(--body);gap:4px 22px;font-size:15px;font-variant-numeric:tabular-nums}
+.fed-tally strong{font:520 clamp(25px,2.35vw,34px)/1.12 var(--serif);color:var(--ink);display:inline-block;vertical-align:middle;padding:4px 0 0 8px}
+.fed .resultbar{margin:12px 0}
+.fed-layout{gap:12px}
+.fed-layout a{font-size:14px;padding:8px 0}
+.fed-lines,.fed-ranks,.fed-partners{padding:0;list-style:none}
+.fed-line,.fed-rank{display:grid;align-items:center;gap:16px;line-height:1.45;font-size:15px;padding:17px 4px;border-bottom:1px solid var(--line)}
+.fed-line{grid-template-columns:1.06fr 1.42fr 2fr minmax(112px,1fr) minmax(90px,.65fr)}
+.fed-rank{grid-template-columns:1.3fr 1fr .95fr 1.35fr}
+.fed-rank:first-child,.fed-line:first-child,.fed-partners{border-top:1px solid var(--line)}
+.fed-rank>*,.fed-line>*,.fed-partners li>div>a{min-width:0;overflow-wrap:anywhere}
+.fed-line b,.fed-line>:nth-child(4){text-align:right}
+.fed-line b,.fed-rank b,.fed-partners b,.fed .line-list b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.fed-rank small,.fed-line small,.fed-partners small{display:block;font-size:13px;color:var(--muted);line-height:1.45}
+.fed-rank small:last-child,.fed-line small,.fed-partners small{margin-top:4px}
+.fed .fed-partners .textlink,.fed .fed-rank .textlink,.fed .fed-line .textlink{font-size:inherit;display:inline;line-height:inherit}
+.fed .fed-line .external:hover,.fed-name>a:hover,.fed-money a:hover{color:var(--accent)}
+.fed-name>a,.fed-rank b{font-weight:630;font-size:17px}
+.fed-name>a{display:inline-block;margin-top:3px}
+.fed-name>small:first-child,.fed-labels{font-weight:550;font-size:13px;color:var(--muted)}
+.fed-labels{padding-block:9px}
+.fed-adjustment{background:var(--alt)}
+.fed-adjustment>span:first-child small{color:var(--accent)}
+.fed .fed-leading .textlink{display:block;margin-top:4px;font-size:14px}
+.fed-cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,322px),1fr))}
+.fed-cards .fed-rank{border:1px solid var(--line);background:var(--soft);grid-template-columns:1fr;gap:12px;align-content:start;padding:18px;border-radius:8px}
+.fed-cards .fed-name>a{font:525 25px/1.12 var(--serif)}
+.fed-cards .fed-money{padding-top:12px;border-top:1px solid var(--line)}
+.fed-cards .fed-money b{font-size:21px;color:var(--teal)}
+.fed-partners li{border-bottom:1px solid var(--line);padding:14px 0}
+.fed-partners li>div{justify-content:space-between;align-items:start}
+.fed-partners li>div>a{flex:1 1 170px}
+.fed .line-list>a{gap:8px}
+.fed .stat dd:not(.stat-sub){font-size:clamp(25px,2.6vw,40px)}
+.fed .details{max-width:none}
+@media (max-width:970px){
+  .fed-line{grid-template-columns:1fr 1.2fr 1.7fr 114px}
+  .fed-line>:last-child{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .fed-line>:last-child small{margin-top:0}
+  .fed-labels>:last-child{display:none}
+  .fed-rank{gap:12px}
+}
+@media (max-width:785px){
+  .fed-line,.fed-ranks:not(.fed-cards) .fed-rank{grid-template-columns:minmax(0,1fr) auto;gap:10px 12px}
+  .fed-rank>div:nth-child(2){text-align:right;max-width:145px}
+  .fed-cards .fed-rank>div:nth-child(2){text-align:left;max-width:none}
+  .fed-rank>div:nth-child(3),.fed-leading,.fed-line>span:nth-child(2),.fed-line>span:nth-child(3){grid-column:1/-1}
+  .fed-rank>div:nth-child(3) small{display:inline-block;margin:0 0 0 12px}
+  .fed-line b{grid-row:1;grid-column:2}
+  .fed-labels{display:none}
+  .fed-line:nth-child(2){border-top:1px solid var(--line)}
+  .fed-line{padding:16px 10px}
+  .fed-line>span:nth-child(2)::before,.fed-line>span:nth-child(3)::before{display:block;font-size:12px;color:var(--muted)}
+  .fed-line>span:nth-child(2)::before{content:"Giver"}
+  .fed-line>span:nth-child(3)::before{content:"Committee"}
+  .fed .split.equal{grid-template-columns:1fr;gap:18px}
+  .fed .fed-select .select:first-child,.fed .fed-select .select:nth-child(3){flex:1 1 180px}
+}
+@media (max-width:580px){
+  .fed-select{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+  .fed-select .select:first-child{grid-column:1/-1}
+  .fed-tally span:first-child{width:100%}
+  .fed .stat dd:not(.stat-sub){font-size:23px}
+  .fed .stat .stat-sub{grid-column:1/-1}
+  .fed-nav a{font-size:20px}
+  .fed-nav{gap:10px}
+}
+@media (max-width:375px){
+  .fed .stat{grid-template-columns:1fr}
+  .fed-ranks:not(.fed-cards) .fed-rank{grid-template-columns:minmax(0,1fr)}
+  .fed-rank>div:nth-child(2){max-width:none;text-align:left}
+  .fed-rank>div:nth-child(3) small{display:block;margin:4px 0 0}
+  .fed .line-list>a{flex-wrap:wrap}
+}

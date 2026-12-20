@@ -12,6 +12,11 @@ Amounts in US dollars. Dates use year-month-day order. Preserve identifiers as t
 A zero indicates no positive net amount in this series. A blank in an unavailable committee total means no usable matched roster.
 
 How to join the tables
+• Federal gifts. Personal gifts by people who list Anthropic as employer. Gifts dated Jan. 1, 2025 onward, in reports received through Dec. 9, 2026. Only gift lines count as gifts. The net adds all signed rows once, including refunds on their refund dates, duplicate shares removed and the cents restored to rounded amounts.
+• Sum giving-lines.usd_counted once. Match giver_id to giving-givers and giving-giver-ranks, recipient_id to giving-recipients and category to giving-by-category.category_key. The summaries describe those same rows.
+• The study groups filed names, sometimes with a city and state. Two people may share a group, and one person may have several spellings. The study counts personal gifts. The campaign ledger and the whole-person donor tables overlap with this count and use different rules. Keep them separate. Committees can collect for others. These labels follow the published study. Its rule uses committee type on the gift date. A joint committee’s full receipt may go to several participants. A gift held for a nominee does not establish that the nominee received it. The study uses itemized federal reports. Some small direct gifts are unitemized. State gifts and later reports are outside this count. The study could not match 15 conduit refund lines to a gift.
+• The study puts three June 2026 gifts to Graham for Maine (C00916437) in Other PACs. It was still a Senate campaign committee when it received them. The committee changed its designation in October. The figures keep the study’s categories so readers can reproduce its totals. See FEC reports 1923347, 1923912, 1997298 and 2027026.
+• Federal gift source https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record
 • Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.
 • Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.
 • LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.
@@ -25,7 +30,7 @@ AI bills, statements and staff
 • Match ai-bill-sponsors to ai-bills on both congress and bill, and to members by bioguide where november_roster is true.
 • The bills table holds three groups that overlap. Use ai_words, chip_exports and named_in_anthropic_reports to separate them.
 • The statements come from searches and are not a full record. A missing member is not evidence of silence.
-• Match letter-signers to joint-letters on letter_id. A joint letter can also appear in statements, once for each signer the study holds.
+• Match letter-signers to joint-letters on letter_id. Each signer has a Bioguide ID. Join to members only where november_roster is true. A joint letter can also appear in statements, once for each signer the study holds.
 
 Government
 • Amounts in lobbying-reports must not be added across registrants. Anthropic’s own figure includes what it paid its firms.
@@ -70,6 +75,10 @@ capitol-ledger-recipients.csv  752 rows
 capitol-ledger-giving-by-category.csv  10 rows
 capitol-ledger-giving-by-donor.csv  531 rows
 capitol-ledger-giving-refunds.csv  45 rows
+capitol-ledger-giving-lines.csv  3,398 rows
+capitol-ledger-giving-recipients.csv  550 rows
+capitol-ledger-giving-givers.csv  345 rows
+capitol-ledger-giving-giver-ranks.csv  345 rows
 capitol-ledger-panels.csv  279 rows
 capitol-ledger-seats.csv  5,190 rows
 capitol-ledger-bills.csv  41 rows

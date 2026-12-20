@@ -144,7 +144,7 @@ function ledger(){
     (!valid?info('This filter no longer matches the directory. '+resetLink()):applied.length?info('Selected · '+esc(applied.join(' · '))+' '+resetLink()):'')+
     (query.type==='returns'?note('These are standalone negative entries. Two additional lobbyist amounts already reflect partial refunds. '+link('ledger','See the net amounts','textlink',{type:'partial'})+'.'):'')+
     (['matched','partial'].includes(query.type)?note('The ledger uses the amount attributed to each member. Open an entry to compare both disclosures. '+storyLink('identities','Read how the records match')+'.'):'')+
-    givingPointer()+giftTable(items,{global:true})+sourceNote());
+    givingPointer()+federal.campaign()+giftTable(items,{global:true})+sourceNote());
 }
 function evidenceNote(r){
   const x=r.evidence;
@@ -402,7 +402,7 @@ function fundPage(f){
   const rows=sorted(f.items,r=>r.date).map(r=>anchor(recordUrl(r),`<span><strong>${esc(fmtReported(r.name))}</strong><small>${date(r.date)} · ${r.source==='super'?'Individual contribution':'Nonprofit transfer'}</small></span><b>${cash(r.amount)}</b>`)).join('');
   return container(bread([['funds','Outside committees'],[null,f.id]])+
     headline('Outside committees  /  '+f.id,f.name,'Receipts in the study’s 2025–26 filings. This page covers the two sources below and excludes other fundraising by this committee.',[external(fecCommittee(f.id),'FEC profile','btn primary'),shared()])+
-    registration(f.id,f.items,true)+amounts+(f.nonprofit?info(outsideNotes.nonprofit):'')+
+    registration(f.id,f.items,true)+amounts+federal.fundLink(f.id)+(f.nonprofit?info(outsideNotes.nonprofit):'')+
     band('Filed receipts',exportButton('receipts-'+f.id,f.items,otherCsv))+
     `<div class="line-list">${rows}</div>`+
     sourceLinks([link('outside','Other money','textlink'),storyLink('public-first','Why the source matters'),link('methodology','Coverage and limits','textlink')]));

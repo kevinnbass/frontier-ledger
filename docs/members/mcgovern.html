@@ -86,9 +86,9 @@
 <table data-table="statements"><thead><tr><th>statement_id</th><th>date</th><th>where</th><th>quote</th><th>context</th><th>url</th></tr></thead><tbody>
 <tr><td>MS9422</td><td>2026-08-10</td><td>Letter</td><td>While Anthropic has disclosed some information about these incidents, you have yet to release the relevant logs, and significant questions remain unanswered.</td><td>Joint letter to Dario Amodei</td><td><a href="https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents-1.pdf">https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents-1.pdf</a></td></tr>
 </tbody></table></section>
-<section><h2 id="letter-signers">Signers of those letters</h2><p>One signer of one joint letter.</p>
+<section><h2 id="letter-signers">Signers of letters and statements</h2><p>One signer of one joint letter or statement.</p>
 <p class="join" data-for="letter-signers">These are the rows whose <code>bioguide</code> column is this member&#x27;s Bioguide ID.</p>
-<p class="note">Match letter-signers to joint-letters on letter_id. Signers outside the November roster have a blank bioguide, so count signers by member, not by bioguide.</p>
+<p class="note">Match letter-signers to joint-letters on letter_id. Count distinct signers by bioguide. Join to members only where november_roster is true.</p>
 <p><a href="../data/tables/letter-signers.csv">The whole table as CSV</a> and <a href="../data/tables/letter-signers.md">what its columns mean</a></p>
 <table data-table="letter-signers"><thead><tr><th>letter_id</th><th>date</th><th>november_roster</th></tr></thead><tbody>
 <tr><td>meeks-china-dialogue-20260918</td><td>2026-09-18</td><td>true</td></tr>

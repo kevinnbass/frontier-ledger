@@ -10,7 +10,7 @@ This file names every table. [llms-full.txt](https://kevinnbass.github.io/fronti
 
 ## If you can only fetch pages
 
-- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with links to 533 plain member pages. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html; the interactive address #/member/{member_key} has its plain version there. No member page is long enough to need a continuation page.
+- [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): every member of the roster in one table, with links to 533 plain member pages. A page is https://kevinnbass.github.io/frontier-ledger/members/{member_key}.html; the interactive address #/member/{member_key} has its plain version there. 3 long member pages continue on {member_key}-2.html and on.
 - One page per table: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.md. It gives what one row is, the note to read before summing, the row count, the key, each join with its matched and unmatched counts, what each column means, and the rows: all of them when the page stays under 90,000 characters, otherwise the first 20.
 - [How to read the tables](https://kevinnbass.github.io/frontier-ledger/data/README.md): joins and where the tables stop. Read it before summing or joining.
 - [Text directory](https://kevinnbass.github.io/frontier-ledger/directory.html): the site's pages as plain links. [Sitemap](https://kevinnbass.github.io/frontier-ledger/sitemap.xml): every plain page.
@@ -19,9 +19,9 @@ This file names every table. [llms-full.txt](https://kevinnbass.github.io/fronti
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17387520 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 146 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 28 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 21987328 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 150 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 29 tables).
 
 ## Start here
 
@@ -104,6 +104,13 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 ### donors (`#/donors`)
 
 - [donors](data/tables/donors.md) ([CSV](data/tables/donors.csv), 130 rows)
+
+### federal (`#/federal`)
+
+- [giving-lines](data/tables/giving-lines.md) ([CSV](data/tables/giving-lines.csv), 3398 rows)
+- [giving-recipients](data/tables/giving-recipients.md) ([CSV](data/tables/giving-recipients.csv), 550 rows)
+- [giving-givers](data/tables/giving-givers.md) ([CSV](data/tables/giving-givers.csv), 345 rows)
+- [giving-giver-ranks](data/tables/giving-giver-ranks.md) ([CSV](data/tables/giving-giver-ranks.csv), 345 rows)
 
 ### funds (`#/funds`)
 

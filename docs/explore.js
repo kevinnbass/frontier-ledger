@@ -177,7 +177,7 @@ function recipientPage(t){
   const buttons=[shared(),...(!ld?[external(fecCommittee(t.id),'FEC profile','btn primary')]:[])];
   return container(bread([['recipients','Campaign recipients'],[null,ld?'Reported name':t.id]])+
     headline(payeeIntro(t),t.name,ld?'This payee appears by name in lobbyist disclosures. The study keeps the exact spelling separate from similar names and FEC IDs.':'These amounts cover member-linked records with this FEC committee ID. They represent only the contributions attributed in this study.',buttons)+
-    registration(t.id,t.items)+channelTally(t.items,{to:k=>href('ledger',{payee:t.id,by:k})})+
+    registration(t.id,t.items)+channelTally(t.items,{to:k=>href('ledger',{payee:t.id,by:k})})+federal.payeeLink(t.id)+
     (t.items.some(r=>r.evidence)?info('The payee, honoree and ultimate recipient can differ. This profile groups the payee text as filed. The amount reflects the study’s member allocation after matching campaign reports. '+storyLink('identities','See the matching rules')+'.'):'')+
     (t.names.length>1?details('Names in the disclosures',`<ul>${t.names.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`):'')+
     band('Linked members')+peopleLinks(t.people)+
@@ -217,7 +217,7 @@ function donorPage(d){
   const summary=stats([entry('Net amount',cash(d.amount),wordCount(d.items.length,'record'),d.channel),entry('Members reached',d.recipients,'With a positive balance'),entry('Reported payees',unique(list.map(x=>x.payee)).length,'Across the member roster')]);
   const split=vals.length>8;
   const recipientPanel=`<div class="compact-ranks ${kind}">${vals.map(({m,value,n})=>anchor(mlink(m),byline(m,38)+`<span class="chartbar"><i style="width:${width(value,vals[0].value)}"></i></span><b>${cash(value)}</b>`)).join('')}</div>`;
-  return container(head+summary+donorContext(d)+namesBox+givingDonor(d)+band('Members in the records',caption(wordCount(vals.length,'member')))+
+  return container(head+summary+donorContext(d)+namesBox+federal.donorLink(d)+givingDonor(d)+band('Members in the records',caption(wordCount(vals.length,'member')))+
     (split?details('Show all members and amounts',recipientPanel):recipientPanel)+band('Contribution records')+giftTable(d.items,{path:'donor/'+d.id,file:d.id,channel:kind}));
 }
 function details(title,html,open=false){return `<details class="details" ${open?'open':''}><summary>${esc(title)}</summary><div>${html}</div></details>`;}
@@ -238,7 +238,7 @@ function memberPage(m){
     channelTally(m.items,{to:k=>mlink(m,{view:'records',by:k}),sub:(k,rows)=>{
       const pos=standing(m,people,k);
       return (pos?'Rank '+pos+' of '+people.length:'No net amount')+' · '+wordCount(rows.length,'record');
-    }})+memberNav(m,view);
+    }})+memberNav(m,view)+federal.memberLink(m);
   const extras={view:'records'};
   let html;
   if(view==='panels')html=memberPanels(m);
@@ -277,6 +277,8 @@ function memberSources(m){
   const cmts=(m.principal||'').split(';').filter(Boolean);
   return band('Member identifiers')+fieldList([
     ['Bioguide',external('https://bioguide.congress.gov/search/bio/'+m.id,m.id),true],
+    ['Congress.gov',external('https://www.congress.gov/member/_/'+m.id,'Member profile and legislation'),true],
+    ...(atlas.bios[m.id].openSecrets?[['OpenSecrets',external('https://www.opensecrets.org/members-of-congress/summary?cid='+atlas.bios[m.id].openSecrets,'Campaign finance · '+atlas.bios[m.id].openSecrets),true]]:[]),
     ['Office',external(m.url,'Member website in the study'),true],['Portrait',external(m.portrait,'Source image'),true],
     ['FEC candidates',links(ids.map(id=>external('https://www.fec.gov/data/candidate/'+id+'/',id))),true],
     ['Principal committees',links(cmts.map(id=>external(fecCommittee(id),id))),true],

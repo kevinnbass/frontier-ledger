@@ -1,14 +1,14 @@
-# Signers of those letters
+# Signers of letters and statements
 
 Table `letter-signers` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One signer of one joint letter.
+One row is: One signer of one joint letter or statement.
 
-Note: Match letter-signers to joint-letters on letter_id. Signers outside the November roster have a blank bioguide, so count signers by member, not by bioguide.
+Note: Match letter-signers to joint-letters on letter_id. Count distinct signers by bioguide. Join to members only where november_roster is true.
 
 - Rows: 348
 - CSV: [letter-signers.csv](letter-signers.csv)
-- Key: `letter_id`, `member`
+- Key: `letter_id`, `bioguide`
 - Shown on the site at: `#/letters`
 - All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
@@ -17,7 +17,7 @@ Note: Match letter-signers to joint-letters on letter_id. Signers outside the No
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
 | letter_id | joint-letters | letter_id | 348 | 0 |
-| bioguide | members | bioguide | 343 | 0 |
+| bioguide | members | bioguide | 343 | 5 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -25,16 +25,16 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 | name | type | meaning |
 | --- | --- | --- |
-| letter_id | id | Identifier of the letter; joins joint-letters.letter_id. |
-| date | date | Date of the letter. |
-| bioguide | id | The member's Bioguide ID, the identifier Congress assigns to each member. |
+| letter_id | id | Identifier for the letter or statement. Match to joint-letters.letter_id. |
+| date | date | Date of the letter or statement. |
+| bioguide | id | The signer’s Bioguide ID, including signers outside the November roster. |
 | member_key | id | The site's short key for the member, used in the address of the member's page (#/member/<key>). |
 | member | string | The signer's name. |
 | state | string | Two-letter postal code of the state the member represents. |
 | seat | string | The member's seat on the November 26, 2026 roster: state and district for representatives (AL-04), state and Senate class for senators (CA-S3). |
 | chamber | string | The chamber the member sits in: House or Senate. |
 | party | string | The member's party letter: D, R or I. |
-| november_roster | boolean | Whether the signer is on the November 26, 2026 roster; the member columns are blank for those who are not. |
+| november_roster | boolean | Whether the signer is on the November 26, 2026 roster. Off that roster, the row retains the signer’s Bioguide ID and name and leaves member_key, state, seat, chamber and party blank. |
 
 ## Rows
 
@@ -70,7 +70,7 @@ All 348 rows.
 | meeks-china-dialogue-20260918 | 2026-09-18 | S001221 | scholten | Hillary J. Scholten | MI | MI-03 | House | D | true |
 | meeks-china-dialogue-20260918 | 2026-09-18 | W000830 | whitesides | George Whitesides | CA | CA-27 | House | D | true |
 | meeks-china-dialogue-20260918 | 2026-09-18 | S001205 | scanlon | Mary Gay Scanlon | PA | PA-05 | House | D | true |
-| meeks-china-dialogue-20260918 | 2026-09-18 |  |  | Eleanor Holmes Norton |  |  |  |  | false |
+| meeks-china-dialogue-20260918 | 2026-09-18 | N000147 |  | Eleanor Holmes Norton |  |  |  |  | false |
 | liccardo-johnson-recess-20260915 | 2026-09-15 | L000607 | liccardo | Sam T. Liccardo | CA | CA-16 | House | D | true |
 | liccardo-johnson-recess-20260915 | 2026-09-15 | W000830 | whitesides | George Whitesides | CA | CA-27 | House | D | true |
 | liccardo-johnson-recess-20260915 | 2026-09-15 | T000482 | trahan | Lori Trahan | MA | MA-03 | House | D | true |
@@ -176,8 +176,8 @@ All 348 rows.
 | liccardo-johnson-recess-20260915 | 2026-09-15 | G000553 | green | Al Green | TX | TX-09 | House | D | true |
 | liccardo-johnson-recess-20260915 | 2026-09-15 | T000193 | thompson | Bennie G. Thompson | MS | MS-02 | House | D | true |
 | liccardo-johnson-recess-20260915 | 2026-09-15 | P000197 | pelosi | Nancy Pelosi | CA | CA-11 | House | D | true |
-| liccardo-johnson-recess-20260915 | 2026-09-15 |  |  | Eleanor Holmes Norton |  |  |  |  | false |
-| liccardo-johnson-recess-20260915 | 2026-09-15 |  |  | Pablo José Hernández |  |  |  |  | false |
+| liccardo-johnson-recess-20260915 | 2026-09-15 | N000147 |  | Eleanor Holmes Norton |  |  |  |  | false |
+| liccardo-johnson-recess-20260915 | 2026-09-15 | H001103 |  | Pablo José Hernández |  |  |  |  | false |
 | beyer-leadership-20260915 | 2026-09-15 | B001292 | beyer | Donald S. Beyer, Jr. | VA | VA-08 | House | D | true |
 | beyer-leadership-20260915 | 2026-09-15 | O000019 | obernolte | Jay Obernolte | CA | CA-23 | House | R | true |
 | beyer-leadership-20260915 | 2026-09-15 | T000482 | trahan | Lori Trahan | MA | MA-03 | House | D | true |
@@ -212,7 +212,7 @@ All 348 rows.
 | casar-johnson-hearings-20260810 | 2026-08-10 | L000602 | lee-pa | Summer L. Lee | PA | PA-12 | House | D | true |
 | casar-johnson-hearings-20260810 | 2026-08-10 | V000081 | velazquez | Nydia M. Velázquez | NY | NY-07 | House | D | true |
 | casar-johnson-hearings-20260810 | 2026-08-10 | L000562 | lynch | Stephen F. Lynch | MA | MA-08 | House | D | true |
-| casar-johnson-hearings-20260810 | 2026-08-10 |  |  | Eleanor Holmes Norton |  |  |  |  | false |
+| casar-johnson-hearings-20260810 | 2026-08-10 | N000147 |  | Eleanor Holmes Norton |  |  |  |  | false |
 | casar-anthropic-20260810 | 2026-08-10 | C001131 | casar | Greg Casar | TX | TX-35 | House | D | true |
 | casar-anthropic-20260810 | 2026-08-10 | M001163 | matsui | Doris O. Matsui | CA | CA-07 | House | D | true |
 | casar-anthropic-20260810 | 2026-08-10 | M001227 | mcclellan | Jennifer L. McClellan | VA | VA-04 | House | D | true |
@@ -381,7 +381,7 @@ All 348 rows.
 | matsui-ndaa-20251126 | 2025-11-26 | J000288 | johnson-ga | Henry C. "Hank" Johnson, Jr. | GA | GA-04 | House | D | true |
 | matsui-ndaa-20251126 | 2025-11-26 | M001188 | meng | Grace Meng | NY | NY-06 | House | D | true |
 | matsui-ndaa-20251126 | 2025-11-26 | S001221 | scholten | Hillary J. Scholten | MI | MI-03 | House | D | true |
-| matsui-ndaa-20251126 | 2025-11-26 |  |  | Eleanor Holmes Norton |  |  |  |  | false |
+| matsui-ndaa-20251126 | 2025-11-26 | N000147 |  | Eleanor Holmes Norton |  |  |  |  | false |
 | cassidy-hawley-anthropic-20250930 | 2025-09-30 | C001075 | cassidy | Bill Cassidy | LA | LA-S2 | Senate | R | true |
 | cassidy-hawley-anthropic-20250930 | 2025-09-30 | H001089 | hawley | Josh Hawley | MO | MO-S1 | Senate | R | true |
 | warren-wyden-microsoft-openai-20250407 | 2025-04-07 | W000817 | warren | Elizabeth Warren | MA | MA-S1 | Senate | D | true |

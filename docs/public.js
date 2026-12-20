@@ -131,11 +131,11 @@ const lettersBy=groupBy(letters.flatMap(r=>r.signers.map(b=>({b,r}))),'b');
 for(const r of letters)r.search=norm([letterFor(r),r.about,r.date,...letterSigners(r).map(m=>m.name?m.name+' '+m.state:m)].join(' '));
 const letterPeople=unique(letters.flatMap(r=>letterSigners(r).map(m=>m.name||m)));
 const letterRule='A letter is in when its own text, or the release that quotes it, names Anthropic, a Claude model or Dario Amodei. In some the company is only an example. A signature is not a view of the company.';
-const letterCsv=r=>({letter_id:r.id,date:r.date,kind:r.kind,addressed_to:r.to||'',about:r.about,sent_to_anthropic:!!r.direct,signers:letterCount(r),signers_read_from:r.release?'press release':'signed letter',url:r.url});
+const letterCsv=r=>({letter_id:r.id,date:r.date,kind:r.kind,addressed_to:r.to||'',about:r.about,sent_to_anthropic:!!r.direct,signers:letterCount(r),signers_read_from:r.kind==='statement'?'joint statement':r.release?'press release':'signed letter',url:r.url});
 const coSignerRows=(rows=letters)=>rows.flatMap(r=>[...r.signers.map(id=>({r,m:members.get(id)})),...(r.others||[]).map(name=>({r,name}))]);
-const coSignerCsv=({r,m,name})=>({letter_id:r.id,date:r.date,...(m?personCsv(m):{bioguide:'',member_key:'',member:name,state:'',seat:'',chamber:'',party:''}),november_roster:!!m});
-const coSignerLink=m=>m.name?`<li>${link('member/'+m.key,m.name,'table-link')} <small>${esc(partySeat(m))}</small></li>`:`<li>${esc(m)} <small>Non-voting</small></li>`;
-const letterList=rows=>`<div class="statements letters">${rows.map(r=>{const all=letterSigners(r),names=`<ul class="signers">${all.map(coSignerLink).join('')}</ul>`;return `<article><div><strong class="letter-to">${esc(letterFor(r))}</strong>${caption(date(r.date)+' · '+wordCount(all.length,'signer'))}</div>
+const coSignerCsv=({r,m,name})=>({letter_id:r.id,date:r.date,...(m?personCsv(m):{bioguide:r.outside[name],member_key:'',member:name,state:'',seat:'',chamber:'',party:''}),november_roster:!!m});
+const coSignerLink=(r,m)=>m.name?`<li>${link('member/'+m.key,m.name,'table-link')} <small>${esc(partySeat(m))}</small></li>`:`<li>${external('https://clerk.house.gov/members/'+r.outside[m],m,'table-link')} <small>Non-voting</small></li>`;
+const letterList=rows=>`<div class="statements letters">${rows.map(r=>{const all=letterSigners(r),names=`<ul class="signers">${all.map(m=>coSignerLink(r,m)).join('')}</ul>`;return `<article><div><strong class="letter-to">${esc(letterFor(r))}</strong>${caption(date(r.date)+' · '+wordCount(all.length,'signer'))}</div>
   <div><p>${esc(r.about)}</p>${all.length<=6?names:`<details class="details"><summary>All ${all.length} signers</summary><div>${names}</div></details>`}${external(r.url,r.release?'Open the release':r.kind==='statement'?'Open the statement':'Open the letter')}</div></article>`;}).join('')}</div>`;
 const letterKinds={'':'All letters',direct:'Sent to Anthropic',both:'Signed by both parties',one:'Signed by one party'};
 function lettersPage(){
@@ -244,14 +244,14 @@ const publicSheets=sheet=>band('AI bills, statements and staff')+
   sheet('Sponsors of those bills','One row per sponsor or cosponsor, including people outside the November roster.','ai-bill-sponsors',backerRows(),backerCsv)+
   sheet('Statements about Anthropic','Quotations by members with the date, the place and a link.','statements',statements,statementCsv)+
   sheet('Joint letters','Letters and statements by two or more members that name Anthropic.','joint-letters',letters,letterCsv)+
-  sheet('Signers of those letters','One row per signer and letter.','letter-signers',coSignerRows(),coSignerCsv)+
+  sheet('Signers of letters and statements','One row per signer for each joint letter or statement.','letter-signers',coSignerRows(),coSignerCsv)+
   sheet('Staff moves','Lobbyists, advisers, staff and fellows beside the member they worked for, in the source’s words.','staff-moves',staff,staffCsv)+
   sheet('Funded travel','Three privately sponsored programs and the travel form for each person.','funded-travel',tripKinds.flatMap(tripRows),tripCsv);
 const publicGuide=()=>['AI bills, statements and staff',
   '• Match ai-bill-sponsors to ai-bills on both congress and bill, and to members by bioguide where november_roster is true.',
   '• The bills table holds three groups that overlap. Use ai_words, chip_exports and named_in_anthropic_reports to separate them.',
   '• The statements come from searches and are not a full record. A missing member is not evidence of silence.',
-  '• Match letter-signers to joint-letters on letter_id. A joint letter can also appear in statements, once for each signer the study holds.',
+  '• Match letter-signers to joint-letters on letter_id. Each signer has a Bioguide ID. Join to members only where november_roster is true. A joint letter can also appear in statements, once for each signer the study holds.',
   ''];
 const publicMethods=()=>[['laws','AI and chip export bills',prose(
     `The list comes from the official status file of every bill and resolution introduced from January 2013 through ${longDate(billFile.newest)}, ${count(billFile.read)} in all. The Government Publishing Office publishes these files. They were read on ${longDate(billFile.fetched)}. ${lawTitleRule}`,
@@ -262,7 +262,7 @@ const publicMethods=()=>[['laws','AI and chip export bills',prose(
     links([link('bills','Browse the bills','textlink'),external('https://www.govinfo.gov/bulkdata/BILLSTATUS','Bill status files')])],
   ['statements','Statements, staff and travel',prose(
     `The ${statements.length} statements quote ${speakers} members or their offices. An entry is in when it names Anthropic, Claude or Dario Amodei, or is addressed to the company. Each quotation was compared with a saved copy of the original. Nobody is labelled for or against the company. ${statementLimit}`,
-    `The ${letters.length} joint letters and statements carry ${coSignerRows().length} signatures. ${letterRule} Every signer’s printed name was found again in the saved letter. For ${numberWord(letters.filter(r=>r.release).length)} letters no signed copy was found, and the names come from the members’ press release.`,
+    `The ${letters.length} joint letters and statements carry ${coSignerRows().length} signatures. ${letterRule} The source records each signer’s printed name. The Bioguide IDs for the District of Columbia delegate and Puerto Rico’s resident commissioner also match their House Clerk profiles. They fall outside this site’s November roster. For ${numberWord(letters.filter(r=>r.release).length)} letters no signed copy was found, and the names come from the members’ press release.`,
     `The ${staff.length} staff pairs come from three kinds of source: earlier jobs that lobbyists list on their own disclosures, biographies the organizations publish, and the fellowship’s list of placements. Only jobs with a member on the November roster are shown. Jobs with a committee alone are outside the table.`,
     'The travel forms were filed with the House and the Senate. Each was opened and read. The page shows three programs whose forms name the Center for Responsible Innovation, Good Ventures or the Institute for Progress. The House’s travel index for 2019 through September 2026 lists these groups on no other trip. The Senate’s index does not name sponsors, so every Senate staff form for the week of the 2023 trips was opened.')+
     links([link('statements','Statements','textlink'),link('letters','Joint letters','textlink'),link('staff','Staff moves','textlink'),link('travel','Funded travel','textlink')])]];

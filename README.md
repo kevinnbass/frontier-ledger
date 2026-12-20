@@ -6,6 +6,8 @@ Public records on the money, the people and the rules around frontier AI compani
 
 Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. Use the topic filters in Anthropic and its network to browse [28 analyses](https://kevinnbass.github.io/frontier-ledger/#/analysis). Both sections also offer short studies below the gallery. The [industry overview](https://kevinnbass.github.io/frontier-ledger/#/industry) compares personal giving by employer and separates it from company donations. Browse [congressional hearings](https://kevinnbass.github.io/frontier-ledger/#/analysis/hearings-in-the-record) by date and committee, with links to the original records.
 
+[Browse federal gifts](https://kevinnbass.github.io/frontier-ledger/#/federal) by giver, committee or line. This separate count covers personal gifts by people who list Anthropic as employer from Jan. 1, 2025, in reports received through Dec. 9, 2026. Each line links to the [gift study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record) and its FEC source. Keep it separate from the member ledger. Use the signed amounts in `giving-lines` once, including adjustments.
+
 | Explore | What you can do |
 | --- | --- |
 | [Capitol Ledger](https://kevinnbass.github.io/frontier-ledger/#/congress) | Start here for Congress: totals by source, top recipients and funding by state. |
@@ -21,7 +23,7 @@ Search for a member of Congress by name, state or district. Open a contribution 
 | [Committees](https://kevinnbass.github.io/frontier-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 146 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 150 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 ## Use it with an AI
 
