@@ -32,6 +32,22 @@
         "november_roster": "true"
       }
     ],
+    "committee-leaders-gifts": [
+      {
+        "bioguide": "H001047",
+        "member_key": "himes",
+        "member": "James A. Himes",
+        "party": "D",
+        "committee": "Permanent Select Committee on Intelligence",
+        "title": "Ranking Member",
+        "title_roster_date": "2026-04-16",
+        "employee_usd": "29000.00",
+        "employee_lines": "6",
+        "employee_usd_2025_11_30_to_2026_11_30": "22000.00",
+        "first_date": "2025-08-28",
+        "last_date": "2026-07-20"
+      }
+    ],
     "contributions": [
       {
         "date": "2025-08-28",
@@ -349,6 +365,21 @@
         "net_usd": "29000.00"
       }
     ],
+    "house-intelligence-gifts": [
+      {
+        "bioguide": "H001047",
+        "member": "James A. Himes",
+        "party": "D",
+        "state": "CT",
+        "side": "minority",
+        "seat_on_clerk_page": "1",
+        "title": "Ranking Member",
+        "employees_usd": "29000.00",
+        "pac_usd": "2000.00",
+        "lobbyists_usd": "0.00",
+        "any_of_three": "yes"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "liccardo-johnson-recess-20260915",
@@ -404,7 +435,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public; staff or fellows moved",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -561,6 +592,23 @@
         "quote": "February 23, 2022: Visit to Anthropic in San Francisco, California",
         "context": "Activity list in the final report of the House select committee on economic disparity",
         "url": "https://himes.house.gov/wp-content/uploads/2026/02/cache-5-a-5a60990d-1f35-4764-8877-37c58a7d9a20-07094705142d4ef70ad3f1a5d46a6879-scedfg-report.pdf"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "himes",
+        "bioguide": "H001047",
+        "member": "James A. Himes",
+        "chamber": "House",
+        "state": "CT",
+        "party": "D",
+        "anthropic_employee_usd": "29000.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/himes",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

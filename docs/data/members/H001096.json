@@ -280,7 +280,7 @@
         "filing_line": "271",
         "schedule": "SA11AI",
         "transaction": "SA11AI.180094809",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1338",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00799817/2057276/",
         "record_key": "n-2057276-SA11AI.180094809",
         "archive_day": "20261203",
@@ -320,7 +320,7 @@
         "filing_line": "320",
         "schedule": "SA11AI",
         "transaction": "SA11AI.180102710",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1339",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00799817/2057276/",
         "record_key": "n-2057276-SA11AI.180102710",
         "archive_day": "20261203",
@@ -360,7 +360,7 @@
         "filing_line": "333",
         "schedule": "SA11AI",
         "transaction": "SA11AI.180149246",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1340",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00799817/2057276/",
         "record_key": "n-2057276-SA11AI.180149246",
         "archive_day": "20261203",
@@ -608,6 +608,23 @@
         "member": "Harriet M. Hageman",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "hageman",
+        "bioguide": "H001096",
+        "member": "Harriet M. Hageman",
+        "chamber": "House",
+        "state": "WY",
+        "party": "R",
+        "anthropic_employee_usd": "39000.00",
+        "nvidia_employee_usd": "0.40",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/hageman",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

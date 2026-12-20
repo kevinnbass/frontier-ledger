@@ -21,7 +21,7 @@ Search for a member of Congress by name, state or district. Open a contribution 
 | [Committees](https://kevinnbass.github.io/frontier-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 120 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 134 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 ## Use it with an AI
 

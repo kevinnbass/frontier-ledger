@@ -140,7 +140,7 @@ const tieWhat={employee:'Employees’ gifts',pac:'AnthroPAC gifts',lobbyist:'Lob
   staff:'Former staff who lobby for Anthropic',statements:'Statements naming Anthropic',letters:'Joint letters'};
 const tieOpen={employee:m=>mlink(m,{view:'records',by:'employee'}),pac:m=>mlink(m,{view:'records',by:'pac'}),lobbyist:m=>mlink(m,{view:'records',by:'lobbyist'}),
   ads:m=>mlink(m),bills:m=>mlink(m,{view:'bills'}),staff:m=>mlink(m,{view:'public'}),statements:m=>mlink(m,{view:'public'}),letters:m=>mlink(m,{view:'public'})};
-const storySource='the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)';
+const storySource='the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data';
 // A gift of the member's in the site's own records that the story's table does not count (data/story.js `joined`): the row says so.
 const joinedChannels={employee:'employees’ gifts',pac:'AnthroPAC gifts',lobbyist:'lobbyists’ own gifts'};
 const joinedWords=chs=>chs.map(c=>joinedChannels[c]).join(', ');
@@ -226,7 +226,48 @@ function industryPage(){
       'Compare personal gifts linked to '+numberWord(empAll().length)+' employers and see what companies gave to the 2025 inaugural committee.')+
     `<nav class="deep-links front-sections" aria-label="AI industry pages">${[anchor(href('release'),'<strong>Rules</strong><small>Could a first release be stopped?</small>'),anchor(href('chips'),'<strong>Chips</strong><small>Exports to China</small>'),
       anchor(href('bills'),'<strong>Bills in Congress</strong><small>'+esc(wordCount(laws.length,'bill'))+'</small>'),story('frontier'),story('evaluators'),anchor(href('methodology'),'<strong>Methodology</strong><small>How it is counted</small>')].join('')}</nav>`+
-    employersSection()+inaugSection()+note('The scope switch at the top left returns to Anthropic and its network.'));
+    employersSection()+twoCompaniesSection()+inaugSection()+note('The scope switch at the top left returns to Anthropic and its network.'));
+}
+// The two published employee series have one rule and their own period.
+// Each row stores two independent amounts in integer cents, with no ranking.
+const twoCompaniesTable='two-companies-by-member';
+function twoCompaniesCsv(r){
+  const t=giving.twoCompanies,m=members.get(r.b);
+  return {member_key:m.key,bioguide:m.id,member:m.name,chamber:m.chamber,state:m.state,party:m.party,
+    anthropic_employee_usd:(r.anthropic/100).toFixed(2),nvidia_employee_usd:(r.nvidia/100).toFixed(2),
+    gifts_from:t.since,filings_through:t.through,roster_date:t.roster,
+    member_url:(briefData().base||'https://kevinnbass.github.io/frontier-ledger/')+mlink(m),source_url:t.links.study};
+}
+function twoCompaniesSection(){
+  const t=giving.twoCompanies;
+  const order={name:'Last name A–Z',anthropic:'Anthropic, high to low',nvidia:'Nvidia, high to low'};
+  const sort=pick(order,query.sort,'name');
+  const alpha=sorted(t.rows.filter(r=>personMatches(members.get(r.b),query.q)),r=>compareName(members.get(r.b)));
+  const rows=sort==='name'?alpha:descending(alpha,r=>r[sort]),pager=pagination(rows.length,6);
+  const head=sortable('Member','name','name','namecol')+th('Chamber','chambercol')+
+    sortable('Anthropic employees','anthropic','name')+sortable('Nvidia employees','nvidia','name');
+  const cell=(label,value)=>'<td class="moneycol" data-label="'+label+'" data-cents="'+value+'">'+cash(value)+'</td>';
+  const body=pager.take(rows).map(r=>{
+    const m=members.get(r.b);
+    return '<tr '+rowLink(mlink(m))+'><th scope="row">'+oneName(m,subline(m))+'</th><td class="chambercol">'+esc(m.chamber)+'</td>'+
+      cell('Anthropic employees',r.anthropic)+cell('Nvidia employees',r.nvidia)+'</tr>';
+  }).join('');
+  const clear=query.q?'<a class="textlink" data-stay href="'+esc(update({q:null,p:null}))+'">Clear search</a>':'';
+  const source=(k,text)=>external(t.links[k],text,'textlink');
+  return '<section id="'+twoCompaniesTable+'" class="employers-giving">'+
+    band('Personal gifts linked to members of Congress',caption('Roster of '+longDate(t.roster)))+
+    '<div class="em-pair"><p>People who listed Anthropic or Nvidia as their employer gave to campaigns, leadership PACs and joint fundraisers linked to these members.</p>'+
+    '<p>The study applies the same rule to both groups. It counts gifts dated '+longDate(t.since)+' or later in filings received through '+longDate(t.through)+'.</p></div>'+
+    note('Joint fundraisers can pass some of the money to other recipients. These figures count personal gifts to committees and exclude payments by companies and PACs. The figures alone cannot show where a member stands.')+
+    filterbar([filter('Find a member, state or district'),select('sort','Sort by',order,sort)])+
+    resultbar(rows.length,'of '+wordCount(t.rows.length,'member'),clear+exportButton(twoCompaniesTable,rows,twoCompaniesCsv))+
+    (rows.length?table(head,body,'directory donors-grid')+pager.html:empty('No matching members','Try a different name, state or district.'))+
+    note('A zero means the study counted no net amount for that employer. Member profiles cover a longer period. Keep these figures separate from the ledger and other employer comparisons.')+
+    '<details class="details"><summary>How the study counts joint gifts and amendments</summary><div>'+
+    note('The study keeps gifts as first filed, even when an amendment later changes the record. It includes a member’s reported share of gifts to a shared joint committee.')+
+    note('The Nvidia series can miss an employer withheld or misspelled in every filing. It omits '+esc(t.omitted)+' joint committees with no participants on file. For shared joint committees, the study publishes each member’s share without an itemized list of the gifts behind it.')+
+    links([source('roster','Member roster'),source('check','Study checks'),empTable(twoCompaniesTable,'Column definitions')])+'</div></details>'+
+    links([source('study','Methods and limits'),source('anthropic','Anthropic employee gifts'),source('nvidia','Nvidia employee gifts')])+'</section>';
 }
 // Company gifts to the 2025 inaugural committee: every line of the table, A to Z by company as tools/inaugural.py orders them; no total, ranking or bar.
 function inaugSection(){
@@ -316,4 +357,5 @@ const employersSheets=sheet=>band('Giving by employer')+
   sheet('Giving by employer','Personal federal giving grouped by company across '+empAll().length+' employers, after matched refunds.','giving-by-employer',empData().byEmployer)+
   sheet('Sources for the employer figures','The figures the site uses from the published study and where each appears.','giving-by-employer-facts',empData().facts)+
   sheet('Money by month','Separate series for gifts to committees tied to members, gifts to super PACs, lobbying, Public First and Public First Action. The personal gifts to Public First are included in the super PAC series.','money-by-month',empData().byMonth)+
-  sheet('Average per donor','Gifts, donor counts, means and medians by employer. The main series uses mixed filing corrections. The second applies the same correction rule to every employer.','average-per-donor',empData().perDonor);
+  sheet('Average per donor','Gifts, donor counts, means and medians by employer. The main series uses mixed filing corrections. The second applies the same correction rule to every employer.','average-per-donor',empData().perDonor)+
+  sheet('Gifts from Anthropic and Nvidia employees by member','Personal gifts to member-linked committees under one rule for both groups. Gifts from '+longDate(giving.twoCompanies.since)+' in filings received through '+longDate(giving.twoCompanies.through)+'. Keep separate from other comparisons.',twoCompaniesTable,giving.twoCompanies.rows,twoCompaniesCsv);

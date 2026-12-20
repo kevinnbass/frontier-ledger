@@ -1,0 +1,445 @@
+{
+ "card": "ricketts",
+ "files_read": {
+  "data/tables/posted-compare.csv": "ade977398a876af0dc276be0809c77a882c1ff057f9aff9e2ab4fb866cf8c690",
+  "data/tables/posted-gifts.csv": "cddf3b7282c3dbdd5156934f2517f81b48288ce9dd91a8374df8327bbc4fe18d"
+ },
+ "texts": [
+  "Personal gifts · Donors who listed Anthropic as employer",
+  "$234,500 in gifts linked to Pete Ricketts",
+  "$200,000",
+  "To Pete Ricketts Victory Fund and Ricketts Victory, both joint fundraisers",
+  "$34,500",
+  "In addition, his committees listed $34,000 in shares from One Team Senate Majority and $500 directly",
+  "16 gifts by month, 14 donors in the study, May 1, 2026 to Oct. 5, 2026",
+  "May",
+  "June",
+  "July",
+  "Aug.",
+  "Sept.",
+  "Oct.",
+  "2026",
+  "Oct. 2026",
+  "$100,500",
+  "Each gift is that person’s own money. A joint fundraiser can divide a gift among several recipients.",
+  "FEC reports for the posted series. The study counts Andrew Jones and Andrew Lawrence Jones separately. The records leave their identity unresolved.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "givers": {
+   "value": "14",
+   "format": "int",
+   "shown": "14",
+   "source": "posted-compare",
+   "rows": [
+    "ricketts|1|People who gave"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"ricketts\", \"card\": \"1\", \"figure\": \"People who gave\"}"
+  },
+  "gifts": {
+   "value": "16",
+   "format": "int",
+   "shown": "16",
+   "source": "posted-compare",
+   "rows": [
+    "ricketts|1|Gifts"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"ricketts\", \"card\": \"1\", \"figure\": \"Gifts\"}"
+  },
+  "gifts_total": {
+   "value": 234500.0,
+   "format": "cash",
+   "shown": "$234,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ricketts\", \"refunded\": \"\"}"
+  },
+  "first": {
+   "value": "2026-05-01",
+   "format": "date",
+   "shown": "May 1, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "smallest of counted_on over rows where {\"set\": \"ricketts\", \"refunded\": \"\"}"
+  },
+  "last": {
+   "value": "2026-10-05",
+   "format": "date",
+   "shown": "Oct. 5, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "largest of counted_on over rows where {\"set\": \"ricketts\", \"refunded\": \"\"}"
+  },
+  "joint_total": {
+   "value": 200000.0,
+   "format": "cash",
+   "shown": "$200,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ricketts\", \"refunded\": \"\", \"committee\": [\"PETE RICKETTS VICTORY FUND\", \"RICKETTS VICTORY\"]}"
+  },
+  "own_total": {
+   "value": 34500.0,
+   "format": "cash",
+   "shown": "$34,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ricketts\", \"refunded\": \"\", \"committee\": [\"PETE RICKETTS FOR SENATE\", \"AMERICAN EXCELLENCE PAC\"]}"
+  },
+  "allocated": {
+   "value": 34000.0,
+   "format": "cash",
+   "shown": "$34,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ricketts\", \"refunded\": \"\", \"committee\": [\"PETE RICKETTS FOR SENATE\", \"AMERICAN EXCELLENCE PAC\"], \"listed_by\": \"the committee, as its share of a gift to One Team Senate Majority\"}"
+  },
+  "direct": {
+   "value": 500.0,
+   "format": "cash",
+   "shown": "$500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ricketts\", \"refunded\": \"\", \"committee\": [\"PETE RICKETTS FOR SENATE\", \"AMERICAN EXCELLENCE PAC\"], \"listed_by\": \"the committee\"}"
+  },
+  "count": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 234500.0,
+   "format": "cash",
+   "shown": "$234,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92",
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "sum of amount_usd"
+  },
+  "first_month": {
+   "value": "2026-05",
+   "format": "monthyear",
+   "shown": "May 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5"
+   ],
+   "arithmetic": "month of the smallest counted_on"
+  },
+  "last_month": {
+   "value": "2026-10",
+   "format": "monthyear",
+   "shown": "Oct. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "month of the largest counted_on"
+  },
+  "m2026-05.value": {
+   "value": 21000.0,
+   "format": "cash",
+   "shown": "$21,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:5"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-05"
+  },
+  "m2026-05.month": {
+   "value": "2026-05",
+   "format": "month",
+   "shown": "May",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-05 to 2026-10"
+  },
+  "m2026-06.value": {
+   "value": 79000.0,
+   "format": "cash",
+   "shown": "$79,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:12"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-06"
+  },
+  "m2026-06.month": {
+   "value": "2026-06",
+   "format": "month",
+   "shown": "June",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-05 to 2026-10"
+  },
+  "m2026-07.value": {
+   "value": 25500.0,
+   "format": "cash",
+   "shown": "$25,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:87",
+    "research/money-trace-20261126/extra/extra_lines.tsv:88",
+    "research/money-trace-20261126/extra/extra_lines.tsv:89",
+    "research/money-trace-20261126/extra/extra_lines.tsv:90",
+    "research/money-trace-20261126/extra/extra_lines.tsv:91",
+    "research/money-trace-20261126/extra/extra_lines.tsv:92"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-07"
+  },
+  "m2026-07.month": {
+   "value": "2026-07",
+   "format": "month",
+   "shown": "July",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-05 to 2026-10"
+  },
+  "m2026-08.value": {
+   "value": 8500.0,
+   "format": "cash",
+   "shown": "$8,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:93",
+    "research/money-trace-20261126/extra/extra_lines.tsv:94"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-08"
+  },
+  "m2026-08.month": {
+   "value": "2026-08",
+   "format": "month",
+   "shown": "Aug.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-05 to 2026-10"
+  },
+  "m2026-09.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-09"
+  },
+  "m2026-09.month": {
+   "value": "2026-09",
+   "format": "month",
+   "shown": "Sept.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-05 to 2026-10"
+  },
+  "m2026-10.value": {
+   "value": 100500.0,
+   "format": "cash",
+   "shown": "$100,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-10"
+  },
+  "m2026-10.month": {
+   "value": "2026-10",
+   "format": "month",
+   "shown": "Oct.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-05 to 2026-10"
+  },
+  "y2026": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2026 to 2026"
+  },
+  "peak_month": {
+   "value": "2026-10",
+   "format": "monthyear",
+   "shown": "Oct. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "the month with the largest sum of amount_usd"
+  },
+  "peak_value": {
+   "value": 100500.0,
+   "format": "cash",
+   "shown": "$100,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "the largest monthly sum of amount_usd"
+  },
+  "peak_share": {
+   "value": 0.42857142857142855,
+   "format": "pct1",
+   "shown": "42.9%",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ricketts/anthropic_lines.csv:13"
+   ],
+   "arithmetic": "peak_value / total"
+  }
+ }
+}

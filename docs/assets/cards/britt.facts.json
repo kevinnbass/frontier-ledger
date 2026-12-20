@@ -1,0 +1,397 @@
+{
+ "card": "britt",
+ "files_read": {
+  "data/tables/posted-compare.csv": "ade977398a876af0dc276be0809c77a882c1ff057f9aff9e2ab4fb866cf8c690",
+  "data/tables/posted-gifts.csv": "cddf3b7282c3dbdd5156934f2517f81b48288ce9dd91a8374df8327bbc4fe18d"
+ },
+ "texts": [
+  "Personal gifts · Donors who listed Anthropic as employer",
+  "$72,000 in gifts linked to Katie Boyd Britt",
+  "$57,000",
+  "To Team Katie, a joint fundraiser",
+  "$15,000",
+  "Direct to her leadership PAC, Alabama First PAC",
+  "11 gifts by month, 10 donors in the study, March 2, 2026 to Oct. 2, 2026",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "Aug.",
+  "Sept.",
+  "Oct.",
+  "2026",
+  "Sept. 2026",
+  "$47,500",
+  "Each gift is that person’s own money. Joint fundraisers may pass money to other recipients.",
+  "FEC reports for the posted series. The page explains differences from the original cards. Later filings can change the figures.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "givers": {
+   "value": "10",
+   "format": "int",
+   "shown": "10",
+   "source": "posted-compare",
+   "rows": [
+    "britt|1|People who gave"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"britt\", \"card\": \"1\", \"figure\": \"People who gave\"}"
+  },
+  "gifts": {
+   "value": "11",
+   "format": "int",
+   "shown": "11",
+   "source": "posted-compare",
+   "rows": [
+    "britt|1|Gifts"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"britt\", \"card\": \"1\", \"figure\": \"Gifts\"}"
+  },
+  "gifts_total": {
+   "value": 72000.0,
+   "format": "cash",
+   "shown": "$72,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"britt\", \"refunded\": \"\"}"
+  },
+  "first": {
+   "value": "2026-03-02",
+   "format": "date",
+   "shown": "March 2, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "smallest of counted_on over rows where {\"set\": \"britt\", \"refunded\": \"\"}"
+  },
+  "last": {
+   "value": "2026-10-02",
+   "format": "date",
+   "shown": "Oct. 2, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "largest of counted_on over rows where {\"set\": \"britt\", \"refunded\": \"\"}"
+  },
+  "joint_total": {
+   "value": 57000.0,
+   "format": "cash",
+   "shown": "$57,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"britt\", \"refunded\": \"\", \"committee\": [\"TEAM KATIE\"]}"
+  },
+  "own_total": {
+   "value": 15000.0,
+   "format": "cash",
+   "shown": "$15,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"britt\", \"refunded\": \"\", \"committee\": [\"ALABAMA FIRST PAC\"]}"
+  },
+  "count": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 72000.0,
+   "format": "cash",
+   "shown": "$72,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "sum of amount_usd"
+  },
+  "first_month": {
+   "value": "2026-03",
+   "format": "monthyear",
+   "shown": "March 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2"
+   ],
+   "arithmetic": "month of the smallest counted_on"
+  },
+  "last_month": {
+   "value": "2026-10",
+   "format": "monthyear",
+   "shown": "Oct. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "month of the largest counted_on"
+  },
+  "m2026-03.value": {
+   "value": 7000.0,
+   "format": "cash",
+   "shown": "$7,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:2"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-03"
+  },
+  "m2026-03.month": {
+   "value": "2026-03",
+   "format": "month",
+   "shown": "March",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-04.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-04"
+  },
+  "m2026-04.month": {
+   "value": "2026-04",
+   "format": "month",
+   "shown": "April",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-05.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-05"
+  },
+  "m2026-05.month": {
+   "value": "2026-05",
+   "format": "month",
+   "shown": "May",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-06.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-06"
+  },
+  "m2026-06.month": {
+   "value": "2026-06",
+   "format": "month",
+   "shown": "June",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-07.value": {
+   "value": 15000.0,
+   "format": "cash",
+   "shown": "$15,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:12"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-07"
+  },
+  "m2026-07.month": {
+   "value": "2026-07",
+   "format": "month",
+   "shown": "July",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-08.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-08"
+  },
+  "m2026-08.month": {
+   "value": "2026-08",
+   "format": "month",
+   "shown": "Aug.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-09.value": {
+   "value": 47500.0,
+   "format": "cash",
+   "shown": "$47,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-09"
+  },
+  "m2026-09.month": {
+   "value": "2026-09",
+   "format": "month",
+   "shown": "Sept.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "m2026-10.value": {
+   "value": 2500.0,
+   "format": "cash",
+   "shown": "$2,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-10"
+  },
+  "m2026-10.month": {
+   "value": "2026-10",
+   "format": "month",
+   "shown": "Oct.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-03 to 2026-10"
+  },
+  "y2026": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2026 to 2026"
+  },
+  "peak_month": {
+   "value": "2026-09",
+   "format": "monthyear",
+   "shown": "Sept. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8"
+   ],
+   "arithmetic": "the month with the largest sum of amount_usd"
+  },
+  "peak_value": {
+   "value": 47500.0,
+   "format": "cash",
+   "shown": "$47,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8"
+   ],
+   "arithmetic": "the largest monthly sum of amount_usd"
+  },
+  "peak_share": {
+   "value": 0.6597222222222222,
+   "format": "pct1",
+   "shown": "66.0%",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-britt/anthropic_lines.csv:8"
+   ],
+   "arithmetic": "peak_value / total"
+  }
+ }
+}

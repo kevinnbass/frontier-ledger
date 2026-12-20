@@ -65,10 +65,24 @@ const ANALYSES_SHEETS=[
   ['anthropic-testimony','Hearings with a witness from Anthropic','Each congressional hearing in this record at which a person from Anthropic testified, from the official pages.'],
   ['hearings','Hearings in the record','Each congressional hearing that this site’s tables touch, with its official page.'],
   ['first-filed-then-amended','Lines first filed with Anthropic, amended','Each contribution line whose report as first filed gives Anthropic as the employer and whose amended report gives otherwise, from the gifts study’s entry BK1.'],
+  // round 27 (tools/analyses_f27a.py)
+  ['safe-ai-draft-402','Examinations in the SAFE AI Act discussion draft','A provision of section 402 of the discussion draft or another provision on access, notice or civil penalties.'],
+  ['safe-ai-draft-documents','The SAFE AI Act draft and its release','A document published by the House members who released the discussion draft.'],
+  ['frontier-act-statement-groups','Groups named in Rep. Trahan’s FRONTIER Act release','A group named in Rep. Trahan’s FRONTIER Act release as a speaker or a speaker’s affiliation.'],
+  ['beijing-chip-records','Beijing and chip buyers','A dated record in the published study’s figure on Beijing and its AI companies.'],
+  ['megaspeed-unshown','What the Megaspeed account leaves open','A point about chips, sales, ownership or official steps that a published account says the record leaves open.'],
   // round 26 (tools/hearings26.py): four hearings' witnesses from the saved official pages, and the pause bills by party from the site's own tables
   ['rogue-ai-witnesses','Witnesses at the rogue AI hearing','The witnesses of the Senate Homeland Security subcommittee hearing on rogue AI, with the titles the committee page prints.'],
   ['ai-american-dream-witnesses','Witnesses at “AI and the American Dream”','The witnesses of the Senate Banking hearing “AI and the American Dream”, with the titles the committee page prints.'],
   ['house-ai-arms-race-witnesses','Witnesses at the House AI arms race hearing','The witnesses of the House Foreign Affairs hearing “Winning the AI Arms Race Against the Chinese Communist Party”, with the titles the committee repository prints.'],
   ['winning-ai-race-witnesses','Witnesses at “Winning the AI Race”','The witnesses of the Senate Commerce hearing “Winning the AI Race”, with the titles and statement pages of the printed hearing.'],
-  ['pause-bills-by-party','Pause bills by party','Each party’s members serving and how many sponsor or cosponsor a data center pause bill, computed from the members and data-centers tables.']];
+  ['pause-bills-by-party','Pause bills by party','Each party’s members serving and how many sponsor or cosponsor a data center pause bill, computed from the members and data-centers tables.'],
+  ["members-reached-by-date","Members reached by date","One year end or the last gift date, with net personal gifts to committees linked to members."],
+  ["committee-leaders-gifts","Committee leaders and gifts","One chair or ranking member on the selected committees, with personal gifts to linked committees."],
+  ["tao-lin-by-category","Tao Lin’s federal gifts by category","One category in the gifts study’s whole-person count for Tao Lin."],
+  ["house-intelligence-gifts","House Intelligence and gifts","One representative on the House Intelligence roster in the published gifts study."],
+  ["house-intelligence-session-record","House Intelligence session records","One official House account of the closed hearing with Jensen Huang."],
+  ["pentagon-dispute-hearings","Senate examples on federal restrictions","One selected example of a senator discussing federal restrictions on Anthropic in a hearing record."],
+  ["political-money-parts","Parts of a published political money count","One component of the published political money figure, with its dates and type."],
+  ["published-money-facts","Figures in the published studies","One amount, count, date or label from a published study, with a link to its source."]];
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

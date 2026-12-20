@@ -1,0 +1,304 @@
+{
+ "card": "refunds",
+ "files_read": {
+  "data/tables/contributions.csv": "4489ad0ec4e3a88f7275734da094e45bc89acccb86818328c188076aeabe6470"
+ },
+ "texts": [
+  "Inside the filings",
+  "Four reversals reduced the employee total by $13,000",
+  "−$13,000",
+  "Reversals dated Sept. 20, 2026 to Nov. 17, 2026 on employee gifts in member profiles. They include one conduit reversal and three refunds by recipients.",
+  "Each reversal, by the member whose profile it changes, largest first",
+  "Lisa Blunt Rochester",
+  "Sept. 20, 2026",
+  "−$7,000",
+  "Ro Khanna",
+  "Oct. 16, 2026",
+  "−$3,500",
+  "Edward J. Markey",
+  "Nov. 17, 2026",
+  "−$1,500",
+  "Doris O. Matsui",
+  "Nov. 16, 2026",
+  "−$1,000",
+  "The conduit reversal undid an earmark on the same date, before the money could reach a campaign. Each gift is that person’s own money.",
+  "FEC reports on personal gifts from donors the study links to Anthropic by employer.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "d0": {
+   "value": "2026-09-20",
+   "format": "date",
+   "shown": "Sept. 20, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201",
+    "r-501376721",
+    "r-500203626",
+    "r-500691050"
+   ],
+   "arithmetic": "smallest of date over rows where {\"source\": \"Employees\", \"refund\": [\"conduit\", \"recipient\"]}"
+  },
+  "d1": {
+   "value": "2026-11-17",
+   "format": "date",
+   "shown": "Nov. 17, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201",
+    "r-501376721",
+    "r-500203626",
+    "r-500691050"
+   ],
+   "arithmetic": "largest of date over rows where {\"source\": \"Employees\", \"refund\": [\"conduit\", \"recipient\"]}"
+  },
+  "conduit_n": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201"
+   ],
+   "arithmetic": "count of rows over rows where {\"source\": \"Employees\", \"refund\": \"conduit\"}"
+  },
+  "recipient_n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "contributions",
+   "rows": [
+    "r-501376721",
+    "r-500203626",
+    "r-500691050"
+   ],
+   "arithmetic": "count of rows over rows where {\"source\": \"Employees\", \"refund\": \"recipient\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201",
+    "r-501376721",
+    "r-500691050",
+    "r-500203626"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": -13000.0,
+   "format": "neg",
+   "shown": "−$13,000",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201",
+    "r-501376721",
+    "r-500691050",
+    "r-500203626"
+   ],
+   "arithmetic": "sum of amount_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "Lisa Blunt Rochester",
+   "format": "raw",
+   "shown": "Lisa Blunt Rochester",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201"
+   ],
+   "arithmetic": "column member of rank 1 by the size of amount_usd, descending"
+  },
+  "bar1.value": {
+   "value": -7000.0,
+   "format": "neg",
+   "shown": "−$7,000",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar1.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar1.first": {
+   "value": "2026-09-20",
+   "format": "date",
+   "shown": "Sept. 20, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar1.last": {
+   "value": "2026-09-20",
+   "format": "date",
+   "shown": "Sept. 20, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-SB28A_837257201"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar2.label": {
+   "value": "Ro Khanna",
+   "format": "raw",
+   "shown": "Ro Khanna",
+   "source": "contributions",
+   "rows": [
+    "r-501376721"
+   ],
+   "arithmetic": "column member of rank 2 by the size of amount_usd, descending"
+  },
+  "bar2.value": {
+   "value": -3500.0,
+   "format": "neg",
+   "shown": "−$3,500",
+   "source": "contributions",
+   "rows": [
+    "r-501376721"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar2.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "contributions",
+   "rows": [
+    "r-501376721"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar2.first": {
+   "value": "2026-10-16",
+   "format": "date",
+   "shown": "Oct. 16, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-501376721"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar2.last": {
+   "value": "2026-10-16",
+   "format": "date",
+   "shown": "Oct. 16, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-501376721"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar3.label": {
+   "value": "Edward J. Markey",
+   "format": "raw",
+   "shown": "Edward J. Markey",
+   "source": "contributions",
+   "rows": [
+    "r-500691050"
+   ],
+   "arithmetic": "column member of rank 3 by the size of amount_usd, descending"
+  },
+  "bar3.value": {
+   "value": -1500.0,
+   "format": "neg",
+   "shown": "−$1,500",
+   "source": "contributions",
+   "rows": [
+    "r-500691050"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar3.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "contributions",
+   "rows": [
+    "r-500691050"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar3.first": {
+   "value": "2026-11-17",
+   "format": "date",
+   "shown": "Nov. 17, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-500691050"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar3.last": {
+   "value": "2026-11-17",
+   "format": "date",
+   "shown": "Nov. 17, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-500691050"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar4.label": {
+   "value": "Doris O. Matsui",
+   "format": "raw",
+   "shown": "Doris O. Matsui",
+   "source": "contributions",
+   "rows": [
+    "r-500203626"
+   ],
+   "arithmetic": "column member of rank 4 by the size of amount_usd, descending"
+  },
+  "bar4.value": {
+   "value": -1000.0,
+   "format": "neg",
+   "shown": "−$1,000",
+   "source": "contributions",
+   "rows": [
+    "r-500203626"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar4.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "contributions",
+   "rows": [
+    "r-500203626"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar4.first": {
+   "value": "2026-11-16",
+   "format": "date",
+   "shown": "Nov. 16, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-500203626"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar4.last": {
+   "value": "2026-11-16",
+   "format": "date",
+   "shown": "Nov. 16, 2026",
+   "source": "contributions",
+   "rows": [
+    "r-500203626"
+   ],
+   "arithmetic": "largest date"
+  }
+ }
+}

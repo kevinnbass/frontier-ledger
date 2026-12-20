@@ -613,6 +613,20 @@
         "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031239.pdf"
       }
     ],
+    "house-intelligence-gifts": [
+      {
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "party": "R",
+        "state": "IL",
+        "side": "majority",
+        "seat_on_clerk_page": "4",
+        "employees_usd": "30500.00",
+        "pac_usd": "1500.00",
+        "lobbyists_usd": "9500.00",
+        "any_of_three": "yes"
+      }
+    ],
     "network-index": [
       {
         "id": "L000585",
@@ -654,7 +668,7 @@
         "party": "R",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: trip or event with the network",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -848,6 +862,23 @@
         "member": "Darin LaHood",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "lahood",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "anthropic_employee_usd": "30500.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/lahood",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

@@ -653,7 +653,7 @@
         "filing_line": "13",
         "schedule": "SA11AI",
         "transaction": "SA11AI.7303",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1358",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00436998/2059882/",
         "record_key": "n-2059882-SA11AI.7303",
         "archive_day": "20261204",
@@ -693,7 +693,7 @@
         "filing_line": "7",
         "schedule": "SA11AI",
         "transaction": "SA11AI.7307",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1359",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00436998/2059882/",
         "record_key": "n-2059882-SA11AI.7307",
         "archive_day": "20261204",
@@ -801,7 +801,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -1102,6 +1102,23 @@
         "quote": "We write to request additional information about the terms of the partnership between Google and Anthropic to understand whether and how they violate our antitrust laws.",
         "context": "Joint letter with Elizabeth Warren to Google and Anthropic",
         "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_senators_warren_wyden_to_anthropic_and_google_on_anticompetitive_ai_partnerships.pdf"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "anthropic_employee_usd": "67000.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/wyden",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

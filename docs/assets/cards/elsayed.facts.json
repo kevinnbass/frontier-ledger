@@ -1,0 +1,664 @@
+{
+ "card": "elsayed",
+ "files_read": {
+  "data/tables/posted-compare.csv": "ade977398a876af0dc276be0809c77a882c1ff057f9aff9e2ab4fb866cf8c690",
+  "data/tables/posted-gifts.csv": "cddf3b7282c3dbdd5156934f2517f81b48288ce9dd91a8374df8327bbc4fe18d"
+ },
+ "texts": [
+  "Personal gifts · Donors who listed Anthropic as employer",
+  "$185,100 in gifts linked to Abdul El-Sayed",
+  "$144,800",
+  "To Abdul for Michigan Victory Fund, a joint fundraiser",
+  "$40,300",
+  "Direct to his Senate campaign",
+  "32 gifts by month, 19 donors in the study, Sept. 28, 2025 to Oct. 31, 2026",
+  "Sept.",
+  "Oct.",
+  "Nov.",
+  "Dec.",
+  "Jan.",
+  "Feb.",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "Aug.",
+  "Sept.",
+  "Oct.",
+  "2025",
+  "2026",
+  "Sept. 2026",
+  "$87,800",
+  "Each gift is that person’s own money. Joint fundraisers may pass money to other recipients. A short mark keeps small gifts visible.",
+  "FEC reports for the posted series. The page explains differences from the original cards. Later filings can change the figures.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "givers": {
+   "value": "19",
+   "format": "int",
+   "shown": "19",
+   "source": "posted-compare",
+   "rows": [
+    "elsayed|1|People who gave"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"elsayed\", \"card\": \"1\", \"figure\": \"People who gave\"}"
+  },
+  "gifts": {
+   "value": "32",
+   "format": "int",
+   "shown": "32",
+   "source": "posted-compare",
+   "rows": [
+    "elsayed|1|Gifts"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"elsayed\", \"card\": \"1\", \"figure\": \"Gifts\"}"
+  },
+  "gifts_total": {
+   "value": 185100.0,
+   "format": "cash",
+   "shown": "$185,100",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"elsayed\", \"refunded\": \"\"}"
+  },
+  "first": {
+   "value": "2025-09-28",
+   "format": "date",
+   "shown": "Sept. 28, 2025",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "smallest of counted_on over rows where {\"set\": \"elsayed\", \"refunded\": \"\"}"
+  },
+  "last": {
+   "value": "2026-10-31",
+   "format": "date",
+   "shown": "Oct. 31, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "largest of counted_on over rows where {\"set\": \"elsayed\", \"refunded\": \"\"}"
+  },
+  "joint_total": {
+   "value": 144800.0,
+   "format": "cash",
+   "shown": "$144,800",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"elsayed\", \"refunded\": \"\", \"committee\": [\"ABDUL FOR MICHIGAN VICTORY FUND\"]}"
+  },
+  "own_total": {
+   "value": 40300.0,
+   "format": "cash",
+   "shown": "$40,300",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"elsayed\", \"refunded\": \"\", \"committee\": [\"ABDUL FOR U.S. SENATE\"]}"
+  },
+  "count": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 185100.0,
+   "format": "cash",
+   "shown": "$185,100",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3",
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "sum of amount_usd"
+  },
+  "first_month": {
+   "value": "2025-09",
+   "format": "monthyear",
+   "shown": "Sept. 2025",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2"
+   ],
+   "arithmetic": "month of the smallest counted_on"
+  },
+  "last_month": {
+   "value": "2026-10",
+   "format": "monthyear",
+   "shown": "Oct. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "month of the largest counted_on"
+  },
+  "m2025-09.value": {
+   "value": 50.0,
+   "format": "cash",
+   "shown": "$50",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:2"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2025-09"
+  },
+  "m2025-09.month": {
+   "value": "2025-09",
+   "format": "month",
+   "shown": "Sept.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2025-10.value": {
+   "value": 50.0,
+   "format": "cash",
+   "shown": "$50",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:3"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2025-10"
+  },
+  "m2025-10.month": {
+   "value": "2025-10",
+   "format": "month",
+   "shown": "Oct.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2025-11.value": {
+   "value": 50.0,
+   "format": "cash",
+   "shown": "$50",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/candidates/extra_lines.tsv:4"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2025-11"
+  },
+  "m2025-11.month": {
+   "value": "2025-11",
+   "format": "month",
+   "shown": "Nov.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2025-12.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2025-12"
+  },
+  "m2025-12.month": {
+   "value": "2025-12",
+   "format": "month",
+   "shown": "Dec.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-01.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-01"
+  },
+  "m2026-01.month": {
+   "value": "2026-01",
+   "format": "month",
+   "shown": "Jan.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-02.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-02"
+  },
+  "m2026-02.month": {
+   "value": "2026-02",
+   "format": "month",
+   "shown": "Feb.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-03.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-03"
+  },
+  "m2026-03.month": {
+   "value": "2026-03",
+   "format": "month",
+   "shown": "March",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-04.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-04"
+  },
+  "m2026-04.month": {
+   "value": "2026-04",
+   "format": "month",
+   "shown": "April",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-05.value": {
+   "value": 250.0,
+   "format": "cash",
+   "shown": "$250",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:2"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-05"
+  },
+  "m2026-05.month": {
+   "value": "2026-05",
+   "format": "month",
+   "shown": "May",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-06.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-06"
+  },
+  "m2026-06.month": {
+   "value": "2026-06",
+   "format": "month",
+   "shown": "June",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-07.value": {
+   "value": 21250.0,
+   "format": "cash",
+   "shown": "$21,250",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-07"
+  },
+  "m2026-07.month": {
+   "value": "2026-07",
+   "format": "month",
+   "shown": "July",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-08.value": {
+   "value": 7100.0,
+   "format": "cash",
+   "shown": "$7,100",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:12"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-08"
+  },
+  "m2026-08.month": {
+   "value": "2026-08",
+   "format": "month",
+   "shown": "Aug.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-09.value": {
+   "value": 87800.0,
+   "format": "cash",
+   "shown": "$87,800",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-09"
+  },
+  "m2026-09.month": {
+   "value": "2026-09",
+   "format": "month",
+   "shown": "Sept.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "m2026-10.value": {
+   "value": 68550.0,
+   "format": "cash",
+   "shown": "$68,550",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:26",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:27",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:28",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:29",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:30",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:21",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:22"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-10"
+  },
+  "m2026-10.month": {
+   "value": "2026-10",
+   "format": "month",
+   "shown": "Oct.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-09 to 2026-10"
+  },
+  "y2025": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2025 to 2026"
+  },
+  "y2026": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2025 to 2026"
+  },
+  "peak_month": {
+   "value": "2026-09",
+   "format": "monthyear",
+   "shown": "Sept. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25"
+   ],
+   "arithmetic": "the month with the largest sum of amount_usd"
+  },
+  "peak_value": {
+   "value": 87800.0,
+   "format": "cash",
+   "shown": "$87,800",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25"
+   ],
+   "arithmetic": "the largest monthly sum of amount_usd"
+  },
+  "peak_share": {
+   "value": 0.4743381955699622,
+   "format": "pct1",
+   "shown": "47.4%",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:23",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:24",
+    "research/money-trace-20261126/dossier-elsayed/anthropic_lines.csv:25"
+   ],
+   "arithmetic": "peak_value / total"
+  }
+ }
+}

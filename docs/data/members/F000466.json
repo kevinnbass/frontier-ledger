@@ -655,6 +655,20 @@
         "net_usd": "3500.00"
       }
     ],
+    "house-intelligence-gifts": [
+      {
+        "bioguide": "F000466",
+        "member": "Brian K. Fitzpatrick",
+        "party": "R",
+        "state": "PA",
+        "side": "majority",
+        "seat_on_clerk_page": "5",
+        "employees_usd": "3500.00",
+        "pac_usd": "0.00",
+        "lobbyists_usd": "0.00",
+        "any_of_three": "yes"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "beyer-leadership-20260915",
@@ -725,7 +739,7 @@
         "party": "R",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -884,6 +898,23 @@
         "quote": "Anthropic and Meta have also disclosed examples of AI agents escaping their testing environment to hack other organizations.",
         "context": "Joint letter to House leaders, made public on September 16",
         "url": "https://beyer.house.gov/news/documentsingle.aspx?DocumentID=9218"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "fitzpatrick",
+        "bioguide": "F000466",
+        "member": "Brian K. Fitzpatrick",
+        "chamber": "House",
+        "state": "PA",
+        "party": "R",
+        "anthropic_employee_usd": "3500.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/fitzpatrick",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

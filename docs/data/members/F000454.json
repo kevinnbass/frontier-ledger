@@ -542,7 +542,7 @@
         "filing_line": "5",
         "schedule": "SA11AI",
         "transaction": "29497412",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1331",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00571943/2055914/",
         "record_key": "n-2055914-29497412",
         "archive_day": "20261203",
@@ -582,7 +582,7 @@
         "filing_line": "3",
         "schedule": "SA11AI",
         "transaction": "29497410",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1332",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00571943/2055914/",
         "record_key": "n-2055914-29497410",
         "archive_day": "20261203",
@@ -622,7 +622,7 @@
         "filing_line": "4",
         "schedule": "SA11AI",
         "transaction": "29497411",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1333",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00571943/2055914/",
         "record_key": "n-2055914-29497411",
         "archive_day": "20261203",
@@ -662,7 +662,7 @@
         "filing_line": "7",
         "schedule": "SA11AI",
         "transaction": "29497409",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1334",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00571943/2055914/",
         "record_key": "n-2055914-29497409",
         "archive_day": "20261203",
@@ -1023,7 +1023,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public; trip or event with the network",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -1225,6 +1225,23 @@
         "where": "Hearing",
         "quote": "You know, right now, there are multiple competing standards. There is the Model Context Protocol from Anthropic. There is an Agent-to-Agent (A2A) coming out of Google.",
         "url": "https://www.govinfo.gov/content/pkg/CHRG-119hhrg63576/html/CHRG-119hhrg63576.htm"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "foster",
+        "bioguide": "F000454",
+        "member": "Bill Foster",
+        "chamber": "House",
+        "state": "IL",
+        "party": "D",
+        "anthropic_employee_usd": "56500.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/foster",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

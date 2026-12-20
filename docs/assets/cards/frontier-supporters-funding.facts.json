@@ -1,0 +1,376 @@
+{
+ "card": "frontier-supporters-funding",
+ "files_read": {
+  "data/analyses.js": "79ae8766c44aee68234d0692933b092ec4b5089cd4aaa7bd79fb526f709e5240",
+  "data/tables/frontier-act-statement-groups.csv": "e23832594f9d3da46e1e9cfec7653c0d3503eb114b99c7c567bbc7557a9cf1e1",
+  "data/tables/policy-funding.csv": "bd38d5973ef938e54ba876d19ee3e428460326c8ac064cfb07477731b80d55a7"
+ },
+ "texts": [
+  "Rep. Trahan’s FRONTIER Act release • July 28, 2026",
+  "Coefficient Giving awarded grants to 4 of 9 groups named in the release",
+  "$29.4 million",
+  "in 18 awards on any subject, 2015 through 2026",
+  "Awards to groups named in the release",
+  "Institute for Law & AI",
+  "$12,312,054",
+  "Carnegie Endowment for International Peace",
+  "$8,366,504",
+  "AI Verification & Evaluation Research Institute (AVERI)",
+  "$5,000,000",
+  "Foundation for American Innovation",
+  "$3,690,000",
+  "A grant to a group does not show that it paid for the statement. Outside this total, Coefficient Giving awarded $3,446,500 to Americans for Responsible Innovation, which asked for changes.",
+  "Rep. Trahan’s office, Coefficient Giving grant records and Americans for Responsible Innovation’s statement.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "bill": {
+   "value": "FRONTIER Act",
+   "format": "raw",
+   "shown": "FRONTIER Act",
+   "source": "data/analyses.js",
+   "rows": [],
+   "arithmetic": "the one match of /\"frontier-supporters-funding\":\\{[^}]*\"bill_name\":\"([^\"]+)\"/ in data/analyses.js"
+  },
+  "official_last": {
+   "value": "Trahan",
+   "format": "raw",
+   "shown": "Trahan",
+   "source": "data/analyses.js",
+   "rows": [],
+   "arithmetic": "the one match of /\"frontier-supporters-funding\":\\{[^}]*\"official_last\":\"([^\"]+)\"/ in data/analyses.js"
+  },
+  "groups_in_release": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "cg_groups": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "averi",
+    "carnegie",
+    "fai"
+   ],
+   "arithmetic": "count of rows over rows where {\"coefficient_table\": [\"policy-funding\", \"ai-safety-grants\"]}"
+  },
+  "cg_sum": {
+   "value": 29368558,
+   "format": "m1",
+   "shown": "$29.4 million",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "sum of coefficient_usd"
+  },
+  "cg_grants": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "sum of coefficient_grants"
+  },
+  "release_date": {
+   "value": "2026-07-28",
+   "format": "date",
+   "shown": "July 28, 2026",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "the one value of statement_date"
+  },
+  "funder": {
+   "value": "Coefficient Giving",
+   "format": "raw",
+   "shown": "Coefficient Giving",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "the one value of funder"
+  },
+  "cg_first_year": {
+   "value": "2015-03-01",
+   "format": "year",
+   "shown": "2015",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "smallest of coefficient_first"
+  },
+  "cg_last_year": {
+   "value": "2026-04-28",
+   "format": "year",
+   "shown": "2026",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "fathom",
+    "abf",
+    "secureai",
+    "averi",
+    "encode",
+    "carnegie",
+    "fai",
+    "canary"
+   ],
+   "arithmetic": "largest of coefficient_last"
+  },
+  "ari_name": {
+   "value": "Americans for Responsible Innovation",
+   "format": "raw",
+   "shown": "Americans for Responsible Innovation",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ari"
+   ],
+   "arithmetic": "the one value of organization over rows where {\"from_id\": \"coefficient\", \"organization_id\": \"ari\", \"type\": \"awarded\"}"
+  },
+  "ari_cg": {
+   "value": 3446500.0,
+   "format": "cash",
+   "shown": "$3,446,500",
+   "source": "policy-funding",
+   "rows": [
+    "line.cg.ari"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"from_id\": \"coefficient\", \"organization_id\": \"ari\", \"type\": \"awarded\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai",
+    "averi",
+    "carnegie",
+    "fai"
+   ],
+   "arithmetic": "count of distinct group"
+  },
+  "bar1.label": {
+   "value": "Institute for Law & AI",
+   "format": "raw",
+   "shown": "Institute for Law & AI",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai"
+   ],
+   "arithmetic": "value of group, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 12312054,
+   "format": "cash",
+   "shown": "$12,312,054",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is Institute for Law & AI"
+  },
+  "bar1.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai"
+   ],
+   "arithmetic": "count of rows where group is Institute for Law & AI"
+  },
+  "cg_lawai": {
+   "value": 12312054,
+   "format": "cash",
+   "shown": "$12,312,054",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "lawai"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is Institute for Law & AI"
+  },
+  "bar2.label": {
+   "value": "Carnegie Endowment for International Peace",
+   "format": "raw",
+   "shown": "Carnegie Endowment for International Peace",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "carnegie"
+   ],
+   "arithmetic": "value of group, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 8366504,
+   "format": "cash",
+   "shown": "$8,366,504",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "carnegie"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is Carnegie Endowment for International Peace"
+  },
+  "bar2.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "carnegie"
+   ],
+   "arithmetic": "count of rows where group is Carnegie Endowment for International Peace"
+  },
+  "cg_carnegie": {
+   "value": 8366504,
+   "format": "cash",
+   "shown": "$8,366,504",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "carnegie"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is Carnegie Endowment for International Peace"
+  },
+  "bar3.label": {
+   "value": "AI Verification & Evaluation Research Institute (AVERI)",
+   "format": "raw",
+   "shown": "AI Verification & Evaluation Research Institute (AVERI)",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "averi"
+   ],
+   "arithmetic": "value of group, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 5000000,
+   "format": "cash",
+   "shown": "$5,000,000",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "averi"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is AI Verification & Evaluation Research Institute (AVERI)"
+  },
+  "bar3.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "averi"
+   ],
+   "arithmetic": "count of rows where group is AI Verification & Evaluation Research Institute (AVERI)"
+  },
+  "cg_averi": {
+   "value": 5000000,
+   "format": "cash",
+   "shown": "$5,000,000",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "averi"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is AI Verification & Evaluation Research Institute (AVERI)"
+  },
+  "bar4.label": {
+   "value": "Foundation for American Innovation",
+   "format": "raw",
+   "shown": "Foundation for American Innovation",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "fai"
+   ],
+   "arithmetic": "value of group, rank 4 by size"
+  },
+  "bar4.value": {
+   "value": 3690000,
+   "format": "cash",
+   "shown": "$3,690,000",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "fai"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is Foundation for American Innovation"
+  },
+  "bar4.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "fai"
+   ],
+   "arithmetic": "count of rows where group is Foundation for American Innovation"
+  },
+  "cg_fai": {
+   "value": 3690000,
+   "format": "cash",
+   "shown": "$3,690,000",
+   "source": "frontier-act-statement-groups",
+   "rows": [
+    "fai"
+   ],
+   "arithmetic": "sum of coefficient_usd where group is Foundation for American Innovation"
+  }
+ }
+}

@@ -19,9 +19,9 @@ This file names every table. [llms-full.txt](https://kevinnbass.github.io/fronti
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16654336 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 120 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 23 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17117184 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 134 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 26 tables).
 
 ## Start here
 
@@ -52,12 +52,24 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [lutnick-hearing](data/tables/lutnick-hearing.md) ([CSV](data/tables/lutnick-hearing.csv), 24 rows)
 - [lutnick-comparison](data/tables/lutnick-comparison.md) ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
 - [anthropic-testimony](data/tables/anthropic-testimony.md) ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
-- [hearings](data/tables/hearings.md) ([CSV](data/tables/hearings.csv), 32 rows)
+- [hearings](data/tables/hearings.md) ([CSV](data/tables/hearings.csv), 37 rows)
+- [safe-ai-draft-402](data/tables/safe-ai-draft-402.md) ([CSV](data/tables/safe-ai-draft-402.csv), 26 rows)
+- [safe-ai-draft-documents](data/tables/safe-ai-draft-documents.md) ([CSV](data/tables/safe-ai-draft-documents.csv), 2 rows)
+- [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md) ([CSV](data/tables/frontier-act-statement-groups.csv), 9 rows)
+- [beijing-chip-records](data/tables/beijing-chip-records.md) ([CSV](data/tables/beijing-chip-records.csv), 62 rows)
+- [megaspeed-unshown](data/tables/megaspeed-unshown.md) ([CSV](data/tables/megaspeed-unshown.csv), 7 rows)
 - [rogue-ai-witnesses](data/tables/rogue-ai-witnesses.md) ([CSV](data/tables/rogue-ai-witnesses.csv), 5 rows)
 - [ai-american-dream-witnesses](data/tables/ai-american-dream-witnesses.md) ([CSV](data/tables/ai-american-dream-witnesses.csv), 4 rows)
 - [house-ai-arms-race-witnesses](data/tables/house-ai-arms-race-witnesses.md) ([CSV](data/tables/house-ai-arms-race-witnesses.csv), 3 rows)
 - [winning-ai-race-witnesses](data/tables/winning-ai-race-witnesses.md) ([CSV](data/tables/winning-ai-race-witnesses.csv), 4 rows)
 - [pause-bills-by-party](data/tables/pause-bills-by-party.md) ([CSV](data/tables/pause-bills-by-party.csv), 3 rows)
+- [members-reached-by-date](data/tables/members-reached-by-date.md) ([CSV](data/tables/members-reached-by-date.csv), 5 rows)
+- [committee-leaders-gifts](data/tables/committee-leaders-gifts.md) ([CSV](data/tables/committee-leaders-gifts.csv), 8 rows)
+- [tao-lin-by-category](data/tables/tao-lin-by-category.md) ([CSV](data/tables/tao-lin-by-category.csv), 8 rows)
+- [house-intelligence-gifts](data/tables/house-intelligence-gifts.md) ([CSV](data/tables/house-intelligence-gifts.csv), 25 rows)
+- [house-intelligence-session-record](data/tables/house-intelligence-session-record.md) ([CSV](data/tables/house-intelligence-session-record.csv), 3 rows)
+- [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md) ([CSV](data/tables/pentagon-dispute-hearings.csv), 6 rows)
+- [political-money-parts](data/tables/political-money-parts.md) ([CSV](data/tables/political-money-parts.csv), 7 rows)
 
 ### bills (`#/bills`)
 
@@ -101,6 +113,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [giving-by-employer-facts](data/tables/giving-by-employer-facts.md) ([CSV](data/tables/giving-by-employer-facts.csv), 107 rows)
 - [money-by-month](data/tables/money-by-month.md) ([CSV](data/tables/money-by-month.csv), 131 rows)
 - [average-per-donor](data/tables/average-per-donor.md) ([CSV](data/tables/average-per-donor.csv), 28 rows)
+- [two-companies-by-member](data/tables/two-companies-by-member.md) ([CSV](data/tables/two-companies-by-member.csv), 533 rows)
 
 ### kinds (`#/kinds`)
 
@@ -204,6 +217,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [posted-ads](data/tables/posted-ads.md) ([CSV](data/tables/posted-ads.csv), 4645 rows)
 - [posted-california](data/tables/posted-california.md) ([CSV](data/tables/posted-california.csv), 15 rows)
 - [posted-public-first](data/tables/posted-public-first.md) ([CSV](data/tables/posted-public-first.csv), 25 rows)
+- [published-money-facts](data/tables/published-money-facts.md) ([CSV](data/tables/published-money-facts.csv), 35 rows)
 - [employer-comparison](data/tables/employer-comparison.md) ([CSV](data/tables/employer-comparison.csv), 533 rows)
 - [posting-comparison](data/tables/posting-comparison.md) ([CSV](data/tables/posting-comparison.csv), 9 rows)
 - [background](data/tables/background.md) ([CSV](data/tables/background.csv), 1085 rows)
@@ -250,7 +264,7 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html)
 - [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html)
 - [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html)
-- [The index covers 32 congressional hearings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html)
+- [The index covers 37 congressional hearings and meetings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html)
 - [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html)
 - [Two of five witnesses at a Senate hearing on rogue AI came from testing groups](analysis/rogue-ai-hearing.html)
 - [Senate Banking listed four witnesses for its hearing on AI and the American Dream](analysis/ai-american-dream-hearing.html)
@@ -258,3 +272,13 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Four company leaders testified at a Senate Commerce hearing on AI](analysis/winning-ai-race-hearing.html)
 - [21 of 259 Democrats and 1 of 271 Republicans sponsored or cosponsored a data center pause bill](analysis/pause-bills-by-party.html)
 - [Donors linked to OpenAI led in federal giving, followed by Anthropic](analysis/giving-by-employer.html)
+- [SAFE AI Act discussion draft would put “Resident examination teams” at each covered developer](analysis/section-402-resident-examiners.html)
+- [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](analysis/frontier-supporters-funding.html)
+- [The study classifies 25 of 62 dated records as “Beijing holds Nvidia back”](analysis/beijing-chip-policy.html)
+- [The account found no document showing that chips sold to Megaspeed reached mainland China](analysis/megaspeed-record.html)
+- [Donors listing Anthropic gave to committees linked to 217 members, up from 16](analysis/members-reached.html)
+- [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders](analysis/eight-leaders.html)
+- [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](analysis/tao-lin.html)
+- [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html)
+- [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html)
+- [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html)

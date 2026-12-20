@@ -1,0 +1,293 @@
+{
+ "card": "network-money-counted",
+ "files_read": {
+  "data/tables/published-money-facts.csv": "d41364dcfd82c66c18a05f158295e2e1b33b3a50523a9094c1952fc96239f277",
+  "data/tables/political-money-parts.csv": "84306b30d6b259e8ab37250b1b24df9572e2e0ce403c94d59d3f7008140008c5"
+ },
+ "texts": [
+  "A published count of political money",
+  "The study includes an announced $40 million commitment to Public First Action",
+  "$76,756,649",
+  "as published in the study (v12), combining seven different kinds of money",
+  "Parts of the published total, rounded to dollars",
+  "Public First Action commitment",
+  "$40,000,000",
+  "Personal gifts by donors listing Anthropic as employer",
+  "$18,307,793",
+  "Lobbying under the study’s definition",
+  "$9,690,000",
+  "Company gifts in state politics",
+  "$7,342,863",
+  "Lobbyists’ personal gifts",
+  "$640,993",
+  "Texas PAC outlays",
+  "$465,000",
+  "AnthroPAC net contributions",
+  "$310,000",
+  "In records reviewed through Dec. 6, 2026, the study found no filing showing payment of the commitment. For lobbying it uses company reports from 2024 and $200,000 reported by the prime firm for 2023.",
+  "Anthropic’s political money and its network in Congress. The last dated amount is Nov. 17, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "total_exact": {
+   "value": 76756649,
+   "format": "cash",
+   "shown": "$76,756,649",
+   "source": "published-money-facts",
+   "rows": [
+    "money_total"
+   ],
+   "arithmetic": "sum of value over rows where {\"fact\": \"money_total\"}"
+  },
+  "n_parts": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "political-money-parts",
+   "rows": [
+    "people",
+    "company",
+    "pfa",
+    "lobbying",
+    "anthropac",
+    "txpac",
+    "lobbyists"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "p_pfa": {
+   "value": 40000000.0,
+   "format": "m0",
+   "shown": "$40 million",
+   "source": "political-money-parts",
+   "rows": [
+    "pfa"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"pfa\"}"
+  },
+  "year_to": {
+   "value": "2026-11-17",
+   "format": "date",
+   "shown": "Nov. 17, 2026",
+   "source": "political-money-parts",
+   "rows": [
+    "people",
+    "company",
+    "pfa",
+    "lobbying",
+    "anthropac",
+    "txpac",
+    "lobbyists"
+   ],
+   "arithmetic": "the one value of year_to"
+  },
+  "lobby_prime_year": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "published-money-facts",
+   "rows": [
+    "lobby_prime_year"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"lobby_prime_year\"}"
+  },
+  "lobby_report_start": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "published-money-facts",
+   "rows": [
+    "lobby_report_start"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"lobby_report_start\"}"
+  },
+  "lobby_prime_usd": {
+   "value": 200000,
+   "format": "cash",
+   "shown": "$200,000",
+   "source": "published-money-facts",
+   "rows": [
+    "lobby_prime_usd"
+   ],
+   "arithmetic": "sum of value over rows where {\"fact\": \"lobby_prime_usd\"}"
+  },
+  "review_to": {
+   "value": "2026-12-06",
+   "format": "date",
+   "shown": "Dec. 6, 2026",
+   "source": "published-money-facts",
+   "rows": [
+    "money_selected_to"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"money_selected_to\"}"
+  },
+  "revision": {
+   "value": "v12",
+   "format": "raw",
+   "shown": "v12",
+   "source": "published-money-facts",
+   "rows": [
+    "money_revision"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"money_revision\"}"
+  },
+  "pfa": {
+   "value": "Public First Action",
+   "format": "raw",
+   "shown": "Public First Action",
+   "source": "published-money-facts",
+   "rows": [
+    "money_recipient"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"money_recipient\"}"
+  },
+  "bar1.label": {
+   "value": "Personal gifts by donors listing Anthropic as employer",
+   "format": "raw",
+   "shown": "Personal gifts by donors listing Anthropic as employer",
+   "source": "political-money-parts",
+   "rows": [
+    "people"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"people\"}"
+  },
+  "bar1.value": {
+   "value": 18307793.28,
+   "format": "dollars0",
+   "shown": "$18,307,793",
+   "source": "political-money-parts",
+   "rows": [
+    "people"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"people\"}"
+  },
+  "bar2.label": {
+   "value": "Company gifts in state politics",
+   "format": "raw",
+   "shown": "Company gifts in state politics",
+   "source": "political-money-parts",
+   "rows": [
+    "company"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"company\"}"
+  },
+  "bar2.value": {
+   "value": 7342862.77,
+   "format": "dollars0",
+   "shown": "$7,342,863",
+   "source": "political-money-parts",
+   "rows": [
+    "company"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"company\"}"
+  },
+  "bar3.label": {
+   "value": "Public First Action commitment",
+   "format": "raw",
+   "shown": "Public First Action commitment",
+   "source": "political-money-parts",
+   "rows": [
+    "pfa"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"pfa\"}"
+  },
+  "bar3.value": {
+   "value": 40000000.0,
+   "format": "dollars0",
+   "shown": "$40,000,000",
+   "source": "political-money-parts",
+   "rows": [
+    "pfa"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"pfa\"}"
+  },
+  "bar4.label": {
+   "value": "Lobbying under the study’s definition",
+   "format": "raw",
+   "shown": "Lobbying under the study’s definition",
+   "source": "political-money-parts",
+   "rows": [
+    "lobbying"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"lobbying\"}"
+  },
+  "bar4.value": {
+   "value": 9690000.0,
+   "format": "dollars0",
+   "shown": "$9,690,000",
+   "source": "political-money-parts",
+   "rows": [
+    "lobbying"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"lobbying\"}"
+  },
+  "bar5.label": {
+   "value": "AnthroPAC net contributions",
+   "format": "raw",
+   "shown": "AnthroPAC net contributions",
+   "source": "political-money-parts",
+   "rows": [
+    "anthropac"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"anthropac\"}"
+  },
+  "bar5.value": {
+   "value": 310000.0,
+   "format": "dollars0",
+   "shown": "$310,000",
+   "source": "political-money-parts",
+   "rows": [
+    "anthropac"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"anthropac\"}"
+  },
+  "bar6.label": {
+   "value": "Texas PAC outlays",
+   "format": "raw",
+   "shown": "Texas PAC outlays",
+   "source": "political-money-parts",
+   "rows": [
+    "txpac"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"txpac\"}"
+  },
+  "bar6.value": {
+   "value": 465000.0,
+   "format": "dollars0",
+   "shown": "$465,000",
+   "source": "political-money-parts",
+   "rows": [
+    "txpac"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"txpac\"}"
+  },
+  "bar7.label": {
+   "value": "Lobbyists’ personal gifts",
+   "format": "raw",
+   "shown": "Lobbyists’ personal gifts",
+   "source": "political-money-parts",
+   "rows": [
+    "lobbyists"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"part\": \"lobbyists\"}"
+  },
+  "bar7.value": {
+   "value": 640993.02,
+   "format": "dollars0",
+   "shown": "$640,993",
+   "source": "political-money-parts",
+   "rows": [
+    "lobbyists"
+   ],
+   "arithmetic": "sum of usd over rows where {\"part\": \"lobbyists\"}"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "political-money-parts",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

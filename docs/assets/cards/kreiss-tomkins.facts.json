@@ -1,0 +1,264 @@
+{
+ "card": "kreiss-tomkins",
+ "files_read": {
+  "data/tables/posted-compare.csv": "ade977398a876af0dc276be0809c77a882c1ff057f9aff9e2ab4fb866cf8c690",
+  "data/tables/posted-gifts.csv": "cddf3b7282c3dbdd5156934f2517f81b48288ce9dd91a8374df8327bbc4fe18d"
+ },
+ "texts": [
+  "Campaign money",
+  "6 people who list Anthropic as employer gave Jonathan Kreiss-Tomkins’s campaign for governor $372,000",
+  "$372,000",
+  "The filings show 6 gifts from 6 people who listed Anthropic as employer, from Feb. 3, 2026 to May 7, 2026.",
+  "Personal gifts by month",
+  "Feb.",
+  "March",
+  "April",
+  "May",
+  "2026",
+  "Feb. 2026",
+  "$202,000",
+  "Each gift is that person’s own money.",
+  "The campaign’s reports to the Alaska Public Offices Commission, as the site’s record gives them. A later or amended report can change a figure",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "givers": {
+   "value": "6",
+   "format": "int",
+   "shown": "6",
+   "source": "posted-compare",
+   "rows": [
+    "kreiss-tomkins|1|People who gave"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"kreiss-tomkins\", \"card\": \"1\", \"figure\": \"People who gave\"}"
+  },
+  "gifts": {
+   "value": "6",
+   "format": "int",
+   "shown": "6",
+   "source": "posted-compare",
+   "rows": [
+    "kreiss-tomkins|1|Gifts"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"kreiss-tomkins\", \"card\": \"1\", \"figure\": \"Gifts\"}"
+  },
+  "gifts_total": {
+   "value": 372000.0,
+   "format": "cash",
+   "shown": "$372,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2699 = CD_Transactions_2026_report_year.CSV:82571",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"kreiss-tomkins\", \"refunded\": \"\"}"
+  },
+  "first": {
+   "value": "2026-02-03",
+   "format": "date",
+   "shown": "Feb. 3, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2699 = CD_Transactions_2026_report_year.CSV:82571",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "smallest of counted_on over rows where {\"set\": \"kreiss-tomkins\", \"refunded\": \"\"}"
+  },
+  "last": {
+   "value": "2026-05-07",
+   "format": "date",
+   "shown": "May 7, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2699 = CD_Transactions_2026_report_year.CSV:82571",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "largest of counted_on over rows where {\"set\": \"kreiss-tomkins\", \"refunded\": \"\"}"
+  },
+  "count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2699 = CD_Transactions_2026_report_year.CSV:82571",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 372000.0,
+   "format": "cash",
+   "shown": "$372,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2699 = CD_Transactions_2026_report_year.CSV:82571",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "sum of amount_usd"
+  },
+  "first_month": {
+   "value": "2026-02",
+   "format": "monthyear",
+   "shown": "Feb. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557"
+   ],
+   "arithmetic": "month of the smallest counted_on"
+  },
+  "last_month": {
+   "value": "2026-05",
+   "format": "monthyear",
+   "shown": "May 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "month of the largest counted_on"
+  },
+  "m2026-02.value": {
+   "value": 202000.0,
+   "format": "cash",
+   "shown": "$202,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-02"
+  },
+  "m2026-02.month": {
+   "value": "2026-02",
+   "format": "month",
+   "shown": "Feb.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-02 to 2026-05"
+  },
+  "m2026-03.value": {
+   "value": 70000.0,
+   "format": "cash",
+   "shown": "$70,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2699 = CD_Transactions_2026_report_year.CSV:82571"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-03"
+  },
+  "m2026-03.month": {
+   "value": "2026-03",
+   "format": "month",
+   "shown": "March",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-02 to 2026-05"
+  },
+  "m2026-04.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-04"
+  },
+  "m2026-04.month": {
+   "value": "2026-04",
+   "format": "month",
+   "shown": "April",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-02 to 2026-05"
+  },
+  "m2026-05.value": {
+   "value": 100000.0,
+   "format": "cash",
+   "shown": "$100,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:3038 = CD_Transactions_2026_report_year.CSV:82910"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-05"
+  },
+  "m2026-05.month": {
+   "value": "2026-05",
+   "format": "month",
+   "shown": "May",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2026-02 to 2026-05"
+  },
+  "y2026": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2026 to 2026"
+  },
+  "peak_month": {
+   "value": "2026-02",
+   "format": "monthyear",
+   "shown": "Feb. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557"
+   ],
+   "arithmetic": "the month with the largest sum of amount_usd"
+  },
+  "peak_value": {
+   "value": 202000.0,
+   "format": "cash",
+   "shown": "$202,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557"
+   ],
+   "arithmetic": "the largest monthly sum of amount_usd"
+  },
+  "peak_share": {
+   "value": 0.543010752688172,
+   "format": "pct1",
+   "shown": "54.3%",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2679 = CD_Transactions_2026_report_year.CSV:82551",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2692 = CD_Transactions_2026_report_year.CSV:82564",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2693 = CD_Transactions_2026_report_year.CSV:82565",
+    "research/money-trace-20261126/special/kreiss-tomkins/tables/income_rows.tsv:2685 = CD_Transactions_2026_report_year.CSV:82557"
+   ],
+   "arithmetic": "peak_value / total"
+  }
+ }
+}

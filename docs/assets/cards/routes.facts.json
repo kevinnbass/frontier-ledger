@@ -1,0 +1,523 @@
+{
+ "card": "routes",
+ "files_read": {
+  "studies.js": "01e8c4088880bee115f3fff4fe8e2ea3648d1cf0561f68be5fdb37f369bde0f8",
+  "data/tables/anthropic-routes.csv": "4cc6c1e29d47e3c245b919f072028c7939b63f249b3d2abae917efc103617924"
+ },
+ "texts": [
+  "Research funding",
+  "21 of 43 organizations had three or four kinds of direct or indirect ties",
+  "21 of 43",
+  "The study traces connections to Anthropic through funding, shared investors, direct work and personnel at Anthropic or Coefficient Giving.",
+  "Organizations by number of different types of ties",
+  "Four kinds",
+  "2",
+  "Three kinds",
+  "19",
+  "Two kinds",
+  "9",
+  "One kind",
+  "8",
+  "None found",
+  "5",
+  "A shared funder does not establish a transfer from Anthropic. These ties alone cannot show whether an evaluation was independent.",
+  "Study of evaluators, service providers and public bodies, Oct 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "when": {
+   "value": "Oct 2026",
+   "format": "raw",
+   "shown": "Oct 2026",
+   "source": "studies.js",
+   "rows": [],
+   "arithmetic": "the one match of /ways to trace a link to Anthropic`,'[^']*','([A-Z][a-z]{2} \\d{4})'\\]/ in studies.js"
+  },
+  "hi": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "cip",
+    "farai",
+    "grayswan",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "apollo",
+    "faculty",
+    "govai",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood"
+   ],
+   "arithmetic": "count of rows over rows where {\"routes\": [\"3\", \"4\"]}"
+  },
+  "orgs": {
+   "value": 43,
+   "format": "int",
+   "shown": "43",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "mlcommons",
+    "princetonhal",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "caisi",
+    "accenture",
+    "cais",
+    "cip",
+    "deloitte",
+    "farai",
+    "grayswan",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "aiuc",
+    "apollo",
+    "euaio",
+    "faculty",
+    "govai",
+    "palisade",
+    "ukaisi",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood",
+    "saferai",
+    "cesia",
+    "meridianlabs",
+    "signaturescience",
+    "wik",
+    "wavestone",
+    "equistamp",
+    "lne",
+    "capgemini",
+    "nemesys",
+    "tno",
+    "technopolis"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "mlcommons",
+    "princetonhal",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "caisi",
+    "accenture",
+    "cais",
+    "cip",
+    "deloitte",
+    "farai",
+    "grayswan",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "aiuc",
+    "apollo",
+    "euaio",
+    "faculty",
+    "govai",
+    "palisade",
+    "ukaisi",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood",
+    "saferai",
+    "cesia",
+    "meridianlabs",
+    "signaturescience",
+    "wik",
+    "wavestone",
+    "equistamp",
+    "lne",
+    "capgemini",
+    "nemesys",
+    "tno",
+    "technopolis"
+   ],
+   "arithmetic": "count of distinct routes"
+  },
+  "bar1.label": {
+   "value": "4",
+   "format": "raw",
+   "shown": "4",
+   "source": "anthropic-routes",
+   "rows": [
+    "grayswan",
+    "apollo"
+   ],
+   "arithmetic": "value of routes, place 1 in the order the spec gives"
+  },
+  "bar1.words": {
+   "value": "Four kinds",
+   "format": "raw",
+   "shown": "Four kinds",
+   "source": "anthropic-routes",
+   "rows": [
+    "grayswan",
+    "apollo"
+   ],
+   "arithmetic": "the words the spec gives routes value 4"
+  },
+  "bar1.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "anthropic-routes",
+   "rows": [
+    "grayswan",
+    "apollo"
+   ],
+   "arithmetic": "count of rows where routes is 4"
+  },
+  "bar1.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "anthropic-routes",
+   "rows": [
+    "grayswan",
+    "apollo"
+   ],
+   "arithmetic": "count of rows where routes is 4"
+  },
+  "bar2.label": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "cip",
+    "farai",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "faculty",
+    "govai",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood"
+   ],
+   "arithmetic": "value of routes, place 2 in the order the spec gives"
+  },
+  "bar2.words": {
+   "value": "Three kinds",
+   "format": "raw",
+   "shown": "Three kinds",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "cip",
+    "farai",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "faculty",
+    "govai",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood"
+   ],
+   "arithmetic": "the words the spec gives routes value 3"
+  },
+  "bar2.value": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "cip",
+    "farai",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "faculty",
+    "govai",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood"
+   ],
+   "arithmetic": "count of rows where routes is 3"
+  },
+  "bar2.count": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "anthropic-routes",
+   "rows": [
+    "epoch",
+    "lmarena",
+    "rand",
+    "scale",
+    "stanfordnlp",
+    "cip",
+    "farai",
+    "haizelabs",
+    "huggingface",
+    "irregular",
+    "metr",
+    "securebio",
+    "transluce",
+    "faculty",
+    "govai",
+    "arc",
+    "averi",
+    "openmined",
+    "redwood"
+   ],
+   "arithmetic": "count of rows where routes is 3"
+  },
+  "bar3.label": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "anthropic-routes",
+   "rows": [
+    "princetonhal",
+    "caisi",
+    "accenture",
+    "cais",
+    "palisade",
+    "ukaisi",
+    "saferai",
+    "cesia",
+    "meridianlabs"
+   ],
+   "arithmetic": "value of routes, place 3 in the order the spec gives"
+  },
+  "bar3.words": {
+   "value": "Two kinds",
+   "format": "raw",
+   "shown": "Two kinds",
+   "source": "anthropic-routes",
+   "rows": [
+    "princetonhal",
+    "caisi",
+    "accenture",
+    "cais",
+    "palisade",
+    "ukaisi",
+    "saferai",
+    "cesia",
+    "meridianlabs"
+   ],
+   "arithmetic": "the words the spec gives routes value 2"
+  },
+  "bar3.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "anthropic-routes",
+   "rows": [
+    "princetonhal",
+    "caisi",
+    "accenture",
+    "cais",
+    "palisade",
+    "ukaisi",
+    "saferai",
+    "cesia",
+    "meridianlabs"
+   ],
+   "arithmetic": "count of rows where routes is 2"
+  },
+  "bar3.count": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "anthropic-routes",
+   "rows": [
+    "princetonhal",
+    "caisi",
+    "accenture",
+    "cais",
+    "palisade",
+    "ukaisi",
+    "saferai",
+    "cesia",
+    "meridianlabs"
+   ],
+   "arithmetic": "count of rows where routes is 2"
+  },
+  "bar4.label": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "anthropic-routes",
+   "rows": [
+    "mlcommons",
+    "deloitte",
+    "aiuc",
+    "euaio",
+    "signaturescience",
+    "wavestone",
+    "capgemini",
+    "nemesys"
+   ],
+   "arithmetic": "value of routes, place 4 in the order the spec gives"
+  },
+  "bar4.words": {
+   "value": "One kind",
+   "format": "raw",
+   "shown": "One kind",
+   "source": "anthropic-routes",
+   "rows": [
+    "mlcommons",
+    "deloitte",
+    "aiuc",
+    "euaio",
+    "signaturescience",
+    "wavestone",
+    "capgemini",
+    "nemesys"
+   ],
+   "arithmetic": "the words the spec gives routes value 1"
+  },
+  "bar4.value": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "anthropic-routes",
+   "rows": [
+    "mlcommons",
+    "deloitte",
+    "aiuc",
+    "euaio",
+    "signaturescience",
+    "wavestone",
+    "capgemini",
+    "nemesys"
+   ],
+   "arithmetic": "count of rows where routes is 1"
+  },
+  "bar4.count": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "anthropic-routes",
+   "rows": [
+    "mlcommons",
+    "deloitte",
+    "aiuc",
+    "euaio",
+    "signaturescience",
+    "wavestone",
+    "capgemini",
+    "nemesys"
+   ],
+   "arithmetic": "count of rows where routes is 1"
+  },
+  "bar5.label": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "anthropic-routes",
+   "rows": [
+    "wik",
+    "equistamp",
+    "lne",
+    "tno",
+    "technopolis"
+   ],
+   "arithmetic": "value of routes, place 5 in the order the spec gives"
+  },
+  "bar5.words": {
+   "value": "None found",
+   "format": "raw",
+   "shown": "None found",
+   "source": "anthropic-routes",
+   "rows": [
+    "wik",
+    "equistamp",
+    "lne",
+    "tno",
+    "technopolis"
+   ],
+   "arithmetic": "the words the spec gives routes value 0"
+  },
+  "bar5.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "anthropic-routes",
+   "rows": [
+    "wik",
+    "equistamp",
+    "lne",
+    "tno",
+    "technopolis"
+   ],
+   "arithmetic": "count of rows where routes is 0"
+  },
+  "bar5.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "anthropic-routes",
+   "rows": [
+    "wik",
+    "equistamp",
+    "lne",
+    "tno",
+    "technopolis"
+   ],
+   "arithmetic": "count of rows where routes is 0"
+  }
+ }
+}

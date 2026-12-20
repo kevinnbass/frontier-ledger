@@ -1,0 +1,181 @@
+{
+ "card": "same-day",
+ "files_read": {
+  "studies.js": "01e8c4088880bee115f3fff4fe8e2ea3648d1cf0561f68be5fdb37f369bde0f8",
+  "data/tables/same-day.csv": "894a6b4bbdad25334a5cec8470a044676b796da986a25c3ba1955094384c6677"
+ },
+ "texts": [
+  "Giving patterns",
+  "465 of 1,339 gifts coincided with another donor’s gift to the same member",
+  "1.97×",
+  "Observed count divided by the average after reshuffling. OpenAI’s ratio of 1.99× is the highest of 21 employers.",
+  "0 of 1,000",
+  "Reshuffles that reached the observed count for people who listed Anthropic as employer",
+  "Gifts on the same day to the same member from different donors who listed Anthropic as employer",
+  "Observed in the filings",
+  "465",
+  "Average of 1,000 reshuffles, about",
+  "236",
+  "The test reshuffles dates within each employer and month. Dates can cluster around fundraisers or reporting schedules. A high ratio cannot establish that an employer organized the gifts.",
+  "Positive employee entries in FEC filings from January 1, 2025, gifts marked fully refunded left out",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "start": {
+   "value": "January 1, 2025",
+   "format": "raw",
+   "shown": "January 1, 2025",
+   "source": "studies.js",
+   "rows": [],
+   "arithmetic": "the one match of /The comparison starts ([A-Z][a-z]+ \\d{1,2}, \\d{4})\\./ in studies.js"
+  },
+  "obs": {
+   "value": 465,
+   "format": "int",
+   "shown": "465",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of same_day over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "gifts": {
+   "value": 1339,
+   "format": "int",
+   "shown": "1,339",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of gifts over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "avg": {
+   "value": "235.511",
+   "format": "raw",
+   "shown": "235.511",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "the one value of shuffle_average over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "ratio_a": {
+   "value": 1.97,
+   "format": "p2",
+   "shown": "1.97",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of ratio over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "ratio_o": {
+   "value": 1.99,
+   "format": "p2",
+   "shown": "1.99",
+   "source": "same-day",
+   "rows": [
+    "Positive|OpenAI"
+   ],
+   "arithmetic": "sum of ratio over rows where {\"minimum\": \"Positive\", \"employer\": \"OpenAI\"}"
+  },
+  "reached": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of at_least_observed over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "runs": {
+   "value": 1000,
+   "format": "int",
+   "shown": "1,000",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of runs over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "n_emp": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "same-day",
+   "rows": [
+    "Positive|Amazon",
+    "Positive|AMD",
+    "Positive|Anthropic",
+    "Positive|Apple",
+    "Positive|AT&T",
+    "Positive|Boeing",
+    "Positive|Broadcom",
+    "Positive|Comcast",
+    "Positive|Goldman Sachs",
+    "Positive|Google",
+    "Positive|Intel",
+    "Positive|JPMorgan Chase",
+    "Positive|Lockheed Martin",
+    "Positive|Meta",
+    "Positive|Micron",
+    "Positive|Microsoft",
+    "Positive|Nvidia",
+    "Positive|OpenAI",
+    "Positive|Pfizer",
+    "Positive|Qualcomm",
+    "Positive|Walmart"
+   ],
+   "arithmetic": "distinct employer over rows where {\"minimum\": \"Positive\"}"
+  },
+  "bar1.label": {
+   "value": "Observed in the filings",
+   "format": "raw",
+   "shown": "Observed in the filings",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "bar1.value": {
+   "value": 465,
+   "format": "int",
+   "shown": "465",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of same_day over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "bar2.label": {
+   "value": "Average of 1,000 reshuffles, about",
+   "format": "raw",
+   "shown": "Average of 1,000 reshuffles, about",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "bar2.value": {
+   "value": 235.511,
+   "format": "rint",
+   "shown": "236",
+   "source": "same-day",
+   "rows": [
+    "Positive|Anthropic"
+   ],
+   "arithmetic": "sum of shuffle_average over rows where {\"minimum\": \"Positive\", \"employer\": \"Anthropic\"}"
+  },
+  "n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "same-day",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

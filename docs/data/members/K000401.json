@@ -196,7 +196,7 @@
         "party": "I",
         "kind": "Campaign gifts",
         "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic and its network",
@@ -208,7 +208,7 @@
         "party": "I",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -290,6 +290,23 @@
         "where": "Floor speech",
         "quote": "Dario Amodei, who is the CEO at another lab, Anthropic, says that it is his guess that powerful AI could accelerate the rate of scientific discoveries by a factor of 10, giving us the next 50 to 100 years of biological progress in just the next 5 to 10 years.",
         "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-06/html/CREC-2025-02-06-pt1-PgH547.htm"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "kiley",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "chamber": "House",
+        "state": "CA",
+        "party": "I",
+        "anthropic_employee_usd": "0.00",
+        "nvidia_employee_usd": "450.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/kiley",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

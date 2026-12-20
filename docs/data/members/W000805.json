@@ -1976,7 +1976,7 @@
         "filing_line": "7337768",
         "schedule": "SA11AI",
         "transaction": "SA11AI_854138447",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1355",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00401224/2058201/",
         "record_key": "n-2058201-SA11AI_854138447",
         "archive_day": "20261203",
@@ -2091,7 +2091,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: bill mentions; named the network in public; payments to Anthropic",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -2442,6 +2442,23 @@
         "quote": "It is also Twitter, TikTok, Anthropic, OpenAI-promising that they would have a commonality of watermarking, so you can indicate if something has been altered, this AI in elections, a commitment to try to take that content down and to educate voters.",
         "context": "On the 2024 Munich accord",
         "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg55722/html/CHRG-118shrg55722.htm"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "warner",
+        "bioguide": "W000805",
+        "member": "Mark R. Warner",
+        "chamber": "Senate",
+        "state": "VA",
+        "party": "D",
+        "anthropic_employee_usd": "133100.00",
+        "nvidia_employee_usd": "4285.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/warner",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

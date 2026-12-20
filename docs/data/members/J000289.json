@@ -526,7 +526,7 @@
         "filing_line": "639",
         "schedule": "SA11AI",
         "transaction": "A5A0C6A99B62A4A22957",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1341",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00416594/2057252/",
         "record_key": "n-2057252-A5A0C6A99B62A4A22957",
         "archive_day": "20261203",
@@ -605,7 +605,7 @@
         "party": "R",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -729,6 +729,23 @@
         "quote": "The Committee on the Judiciary is conducting oversight of how and to what extent the executive branch coerced or colluded with artificial intelligence (AI) companies and other intermediaries to censor lawful speech.",
         "context": "Letter to Dario Amodei",
         "url": "https://judiciary.house.gov/sites/evo-subsites/republicans-judiciary.house.gov/files/evo-media-document/2025-03-13-jdj-to-anthropic-amodei-re-ai-censorship.pdf"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "jordan",
+        "bioguide": "J000289",
+        "member": "Jim Jordan",
+        "chamber": "House",
+        "state": "OH",
+        "party": "R",
+        "anthropic_employee_usd": "15500.00",
+        "nvidia_employee_usd": "1.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/jordan",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

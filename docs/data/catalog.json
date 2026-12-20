@@ -14,14 +14,42 @@
       "linked": true,
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
       "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026, which the study's frozen table does not hold and the site adds."
+    },
+    "published-money": {
+      "repository": "https://github.com/kevinnbass/anthropic-political-money-and-network",
+      "commit": "d0b0a88362048bfe745facd6e3ddde09b616a275",
+      "path": "README.md",
+      "sha256": "ca03dca7ee2dc33582a1070500f213b78f1cd760b767c92c34cd38c290babf28",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/README.md"
+    },
+    "gifts-study-MW4": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commit": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "path": "figures/MW4-house-intelligence-tiles/record.tsv",
+      "sha256": "ce878b2459759b45186c4b040b10f408ca00ddeea9e4a878a81477e9c5067230",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/MW4-house-intelligence-tiles/record.tsv"
+    },
+    "gifts-study-MW2": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commit": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "path": "figures/MW2-house-intelligence/rows.tsv",
+      "sha256": "5715c3807a0c6d00f6150d326a8cad79771158f50f688ee34582d2400c4a227e",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/MW2-house-intelligence/rows.tsv"
+    },
+    "gifts-study-TL2": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commit": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "path": "figures/TL2-tao-lin-all-federal-giving-by-category/README.md",
+      "sha256": "afed42d084007ad5e2915e25708d9f95bed07748e360ecdfd8f3bb07680b25c7",
+      "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/TL2-tao-lin-all-federal-giving-by-category/README.md"
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "6ed5937b077c5e3fd4befb4d6d5dbf77283ade4b27881b29e495c101a5580eda",
+  "data_sha256": "339f9ff0218f87508182940dee7dfe5c5b9bff85dd252972df72810aab139ba6",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1428860,
-    "sha256": "6a9502b0f042318a51dd635734277569347140ec736012239fadf8d9dc865410"
+    "bytes": 1473421,
+    "sha256": "176ee6712e379c0666cbb5a3bd492d20c360f26be3c28986304349d44fdf0cbe"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -34,6 +62,7 @@
       "bill-roles",
       "chip-bills",
       "chip-group",
+      "committee-leaders-gifts",
       "contributions",
       "data-centers",
       "employer-comparison",
@@ -41,6 +70,7 @@
       "first-filed-then-amended",
       "funded-travel",
       "house-appearances",
+      "house-intelligence-gifts",
       "letter-signers",
       "lutnick-comparison",
       "lutnick-hearing",
@@ -49,7 +79,8 @@
       "records-in-full",
       "seats",
       "staff-moves",
-      "statements"
+      "statements",
+      "two-companies-by-member"
     ],
     "note": "Blank cells are left out of the member files: a column missing from a row object is blank in the CSV."
   },
@@ -74,7 +105,17 @@
       "analysis/house-ai-arms-race-hearing.html",
       "analysis/winning-ai-race-hearing.html",
       "analysis/pause-bills-by-party.html",
-      "analysis/giving-by-employer.html"
+      "analysis/giving-by-employer.html",
+      "analysis/section-402-resident-examiners.html",
+      "analysis/frontier-supporters-funding.html",
+      "analysis/beijing-chip-policy.html",
+      "analysis/megaspeed-record.html",
+      "analysis/members-reached.html",
+      "analysis/eight-leaders.html",
+      "analysis/tao-lin.html",
+      "analysis/house-intelligence-session.html",
+      "analysis/pentagon-dispute-hearings.html",
+      "analysis/network-money-counted.html"
     ],
     "cards": [
       "assets/cards/testing-group-grants.png",
@@ -111,6 +152,26 @@
       "assets/cards/pause-bills-by-party.facts.json",
       "assets/cards/giving-by-employer.png",
       "assets/cards/giving-by-employer.facts.json",
+      "assets/cards/section-402-resident-examiners.png",
+      "assets/cards/section-402-resident-examiners.facts.json",
+      "assets/cards/frontier-supporters-funding.png",
+      "assets/cards/frontier-supporters-funding.facts.json",
+      "assets/cards/beijing-chip-policy.png",
+      "assets/cards/beijing-chip-policy.facts.json",
+      "assets/cards/megaspeed-record.png",
+      "assets/cards/megaspeed-record.facts.json",
+      "assets/cards/members-reached.png",
+      "assets/cards/members-reached.facts.json",
+      "assets/cards/eight-leaders.png",
+      "assets/cards/eight-leaders.facts.json",
+      "assets/cards/tao-lin.png",
+      "assets/cards/tao-lin.facts.json",
+      "assets/cards/house-intelligence-session.png",
+      "assets/cards/house-intelligence-session.facts.json",
+      "assets/cards/pentagon-dispute-hearings.png",
+      "assets/cards/pentagon-dispute-hearings.facts.json",
+      "assets/cards/network-money-counted.png",
+      "assets/cards/network-money-counted.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -142,14 +203,52 @@
       "assets/cards/frontier.png",
       "assets/cards/frontier.facts.json",
       "assets/cards/advocacy.png",
-      "assets/cards/advocacy.facts.json"
+      "assets/cards/advocacy.facts.json",
+      "assets/cards/becerra.png",
+      "assets/cards/becerra.facts.json",
+      "assets/cards/britt.png",
+      "assets/cards/britt.facts.json",
+      "assets/cards/commerce.png",
+      "assets/cards/commerce.facts.json",
+      "assets/cards/concentration.png",
+      "assets/cards/concentration.facts.json",
+      "assets/cards/elsayed.png",
+      "assets/cards/elsayed.facts.json",
+      "assets/cards/joint.png",
+      "assets/cards/joint.facts.json",
+      "assets/cards/kreiss-tomkins.png",
+      "assets/cards/kreiss-tomkins.facts.json",
+      "assets/cards/lobbying.png",
+      "assets/cards/lobbying.facts.json",
+      "assets/cards/ossoff.png",
+      "assets/cards/ossoff.facts.json",
+      "assets/cards/overlap.png",
+      "assets/cards/overlap.facts.json",
+      "assets/cards/posts.png",
+      "assets/cards/posts.facts.json",
+      "assets/cards/public-first.png",
+      "assets/cards/public-first.facts.json",
+      "assets/cards/refunds.png",
+      "assets/cards/refunds.facts.json",
+      "assets/cards/ricketts.png",
+      "assets/cards/ricketts.facts.json",
+      "assets/cards/routes.png",
+      "assets/cards/routes.facts.json",
+      "assets/cards/same-day.png",
+      "assets/cards/same-day.facts.json",
+      "assets/cards/states.png",
+      "assets/cards/states.facts.json",
+      "assets/cards/timing.png",
+      "assets/cards/timing.facts.json",
+      "assets/cards/warner.png",
+      "assets/cards/warner.facts.json"
     ],
     "note": "Short analysis pages, one point each from the site's tables. data/briefs.js holds each page's filled text, every figure with how it was computed, and the table rows as shown."
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 16654336,
-    "sha256": "97a0750cf87505c195f619ff3c4e27bdd06ffe45b84382179266cfb68aa5d877",
+    "bytes": 17117184,
+    "sha256": "7254c99d3eb78d51fa594c4fdb258793b9ccb718856302cbb01bc2fb1971f716",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -161,7 +260,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 554
+    "urls": 564
   },
   "types": {
     "string": "Any text.",
@@ -283,8 +382,8 @@
       "path": "data/tables/contributions.csv",
       "about": "data/tables/contributions.md",
       "rows": 2100,
-      "bytes": 1887458,
-      "sha256": "c1c78041a74f02d517da80bc358dcf0115616eec4807748d90bafba8f09faf9f",
+      "bytes": 1889436,
+      "sha256": "4489ad0ec4e3a88f7275734da094e45bc89acccb86818328c188076aeabe6470",
       "key": [
         "record_key"
       ],
@@ -2711,8 +2810,8 @@
       "path": "data/tables/records-in-full.csv",
       "about": "data/tables/records-in-full.md",
       "rows": 1888,
-      "bytes": 453469,
-      "sha256": "9fe71d22fbda93734856e1547e11bbd3e2429db49ea15bde93ef599f20e05f1e",
+      "bytes": 439686,
+      "sha256": "a28d0586ca98f2e08c8d983b7776ce31b3d3eda4292a668f53ff6a8c895699ac",
       "key": [
         "view",
         "bioguide",
@@ -3218,8 +3317,8 @@
       "path": "data/tables/testing-groups-paid.csv",
       "about": "data/tables/testing-groups-paid.md",
       "rows": 16,
-      "bytes": 3753,
-      "sha256": "4aa8ce1bcf006978940ff86934695e63d6f004fdc388132847c355083530cb02",
+      "bytes": 3756,
+      "sha256": "efee494f6eaf44faf5ff1738b644e90da3bbafcc6c14defdca454ad56481d2cf",
       "key": [
         "group"
       ],
@@ -5567,13 +5666,13 @@
     {
       "name": "hearings",
       "title": "Hearings in the record",
-      "one_row_is": "One selected congressional hearing with an official record or calendar entry.",
+      "one_row_is": "One selected congressional hearing or meeting with an official record or calendar entry.",
       "page": "analysis/hearings-in-the-record",
       "path": "data/tables/hearings.csv",
       "about": "data/tables/hearings.md",
-      "rows": 32,
-      "bytes": 13598,
-      "sha256": "f5a82bf20d1a575e6e12f88879d66bd3157816a98adb2d24fa02851e04fa55a8",
+      "rows": 37,
+      "bytes": 15349,
+      "sha256": "0a7544cf4d32fe0c297ef62333101a9a5217accf83701532599740bbafc49c87",
       "key": [
         "key"
       ],
@@ -5627,7 +5726,7 @@
         {
           "name": "site_holds",
           "type": "string",
-          "meaning": "What the site holds on the hearing, in a few words: testimony, member statements, the senators who spoke."
+          "meaning": "A description of the record on this site, such as a calendar entry, a witness list, a member’s statement or a written question."
         },
         {
           "name": "route",
@@ -5637,7 +5736,7 @@
         {
           "name": "site_refs",
           "type": "string",
-          "meaning": "The site rows that bring the hearing into the record, as table:key; banking-hearing:* means the whole table."
+          "meaning": "Related rows by table and key. The reference banking-hearing:* covers that whole table. A calendar entry can have no related row."
         },
         {
           "name": "official_url",
@@ -5645,7 +5744,7 @@
           "meaning": "Address of the official page: GPO (govinfo), the House repository (docs.house.gov) or the committee site."
         }
       ],
-      "note": "This index covers selected hearings. A blank means this index gives no witness name. Official pages may give more names. A single name can be a partial list. Rows HR28 to HR32 list every witness the official page prints. The row HR27, the hearing of Dec. 17, 2026, takes its \"On this site\" text (site_holds) and its route from the site's adapter (tools/analyses.py), not from the compiled file."
+      "note": "This index covers selected hearings and meetings. A blank means this index gives no witness name. Official pages may give more names. A single name can be a partial list. Rows HR28 to HR32 list every witness the official page prints. Some entries link only to a committee calendar. The row HR27, the hearing of Dec. 17, 2026, takes its \"On this site\" text (site_holds) and its route from the site's adapter (tools/analyses.py), not from the compiled file."
     },
     {
       "name": "first-filed-then-amended",
@@ -5772,6 +5871,457 @@
         }
       ],
       "note": "The contributions ledger and the study's Anthropic-only category totals retain these 12 lines ($56,500) as first filed. The giving-by-employer comparison uses the amended reports and excludes these lines. Neither amendment explains the changes."
+    },
+    {
+      "name": "safe-ai-draft-402",
+      "title": "Examinations in the SAFE AI Act discussion draft",
+      "one_row_is": "A provision of section 402 of the discussion draft or another provision on access, notice or civil penalties.",
+      "page": "analysis/section-402-resident-examiners",
+      "path": "data/tables/safe-ai-draft-402.csv",
+      "about": "data/tables/safe-ai-draft-402.md",
+      "rows": 26,
+      "bytes": 6389,
+      "sha256": "e70cd48b5f187ba3be9cb604ae936af0b1c173330d7b7ae7c743d2ae7401bfd8",
+      "key": [
+        "provision"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "document_id"
+          ],
+          "table": "safe-ai-draft-documents",
+          "to": [
+            "document_id"
+          ],
+          "matched": 26,
+          "unmatched": 0,
+          "note": "The discussion draft containing the quoted provision."
+        }
+      ],
+      "columns": [
+        {
+          "name": "provision",
+          "type": "id",
+          "meaning": "Section, subsection and paragraph of the draft, as 402(d)(3); the key."
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "meaning": "\"section 402\", or \"cross-reference\" for a provision elsewhere in the draft that section 402's examiners depend on."
+        },
+        {
+          "name": "subsection_heading",
+          "type": "string",
+          "meaning": "Heading of the subsection of section 402 the row belongs to; blank for a cross-reference."
+        },
+        {
+          "name": "heading",
+          "type": "string",
+          "meaning": "The provision's own heading, where it has one."
+        },
+        {
+          "name": "words",
+          "type": "integer",
+          "meaning": "Number of words of the provision after its heading."
+        },
+        {
+          "name": "text_opening",
+          "type": "string",
+          "meaning": "The provision's first 25 words, quoted from the saved text; \"…\" marks a cut."
+        },
+        {
+          "name": "numbers",
+          "type": "string",
+          "meaning": "Every amount, count or period the provision prints, other than section and paragraph numbers."
+        },
+        {
+          "name": "pdf_page",
+          "type": "integer",
+          "meaning": "Page of the saved PDF on which the provision starts, as printed at the foot of the page."
+        },
+        {
+          "name": "document_id",
+          "type": "id",
+          "meaning": "The draft in safe-ai-draft-documents that contains the provision."
+        }
+      ],
+      "note": "The draft would assign an examination team to each covered developer. Its PDF is undated and has no bill number. The opening words are excerpts. Read each provision with its exceptions in the linked draft."
+    },
+    {
+      "name": "safe-ai-draft-documents",
+      "title": "The SAFE AI Act draft and its release",
+      "one_row_is": "A document published by the House members who released the discussion draft.",
+      "page": "analysis/section-402-resident-examiners",
+      "path": "data/tables/safe-ai-draft-documents.csv",
+      "about": "data/tables/safe-ai-draft-documents.md",
+      "rows": 2,
+      "bytes": 1009,
+      "sha256": "c20b7205bcdcd1c83a9bdb903c0a7dc29d42734f0b2c58743ec4a070c1fc064c",
+      "key": [
+        "document_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "member_key_1"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "The member the release names in this position."
+        },
+        {
+          "columns": [
+            "member_key_2"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "The member the release names in this position."
+        },
+        {
+          "columns": [
+            "member_key_3"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "The member the release names in this position."
+        }
+      ],
+      "columns": [
+        {
+          "name": "document_id",
+          "type": "id",
+          "meaning": "Short id of the saved document; the key."
+        },
+        {
+          "name": "document",
+          "type": "string",
+          "meaning": "What the document is."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date of the release that published the draft; the PDF itself prints no date."
+        },
+        {
+          "name": "date_basis",
+          "type": "string",
+          "meaning": "Where the date comes from."
+        },
+        {
+          "name": "released_by",
+          "type": "string",
+          "meaning": "Who released the text, as the release says; not who wrote it."
+        },
+        {
+          "name": "address",
+          "type": "url",
+          "meaning": "Public address of the document."
+        },
+        {
+          "name": "saved_utc",
+          "type": "string",
+          "meaning": "When the copy was saved, UTC."
+        },
+        {
+          "name": "saved_sha256",
+          "type": "string",
+          "meaning": "sha256 of the saved file."
+        },
+        {
+          "name": "member_key_1",
+          "type": "id",
+          "meaning": "The member_key in members for the first member named by the release."
+        },
+        {
+          "name": "member_key_2",
+          "type": "id",
+          "meaning": "The member_key in members for the second member named by the release."
+        },
+        {
+          "name": "member_key_3",
+          "type": "id",
+          "meaning": "The member_key in members for the third member named by the release."
+        }
+      ],
+      "note": "The date comes from the release. The PDF carries no date. The named members released the text. The release does not establish who wrote each provision."
+    },
+    {
+      "name": "frontier-act-statement-groups",
+      "title": "Groups named in Rep. Trahan’s FRONTIER Act release",
+      "one_row_is": "A group named in Rep. Trahan’s FRONTIER Act release as a speaker or a speaker’s affiliation.",
+      "page": "analysis/frontier-supporters-funding",
+      "path": "data/tables/frontier-act-statement-groups.csv",
+      "about": "data/tables/frontier-act-statement-groups.md",
+      "rows": 9,
+      "bytes": 3046,
+      "sha256": "e23832594f9d3da46e1e9cfec7653c0d3503eb114b99c7c567bbc7557a9cf1e1",
+      "key": [
+        "group_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 5,
+          "unmatched": 0,
+          "note": "Blank where no matching group has a page."
+        },
+        {
+          "columns": [
+            "funder_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 9,
+          "unmatched": 0,
+          "note": "The funder whose awards the row counts."
+        }
+      ],
+      "columns": [
+        {
+          "name": "group_id",
+          "type": "id",
+          "meaning": "Key for this group within this table only."
+        },
+        {
+          "name": "group",
+          "type": "string",
+          "meaning": "Name of the group in the release or in the site’s funding records."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Key in organizations for the same body. Blank if a match is missing, including the Canary Institute for AI Policy."
+        },
+        {
+          "name": "quotations_in_release",
+          "type": "integer",
+          "meaning": "Number of statements Rep. Trahan’s office attributed to the group or to people affiliated with it."
+        },
+        {
+          "name": "speakers",
+          "type": "string",
+          "meaning": "Speaker or group the release credits. Multiple names follow the excerpts in order, separated by a slash."
+        },
+        {
+          "name": "statement_words",
+          "type": "string",
+          "meaning": "Excerpts in release order, separated by a slash. At most 25 quoted words in the row."
+        },
+        {
+          "name": "statement_page",
+          "type": "url",
+          "meaning": "Address of Rep. Trahan’s FRONTIER Act release, the source of each quotation."
+        },
+        {
+          "name": "statement_date",
+          "type": "date",
+          "meaning": "Publication date printed on the release."
+        },
+        {
+          "name": "funder_id",
+          "type": "id",
+          "meaning": "Key in organizations for the grant maker whose awards the table counts."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "The grant maker as named in organizations."
+        },
+        {
+          "name": "coefficient_usd",
+          "type": "usd",
+          "meaning": "Total dollars awarded by Coefficient Giving on any subject in the named table. Zero where no award was found."
+        },
+        {
+          "name": "coefficient_grants",
+          "type": "integer",
+          "meaning": "Number of awards included in that total."
+        },
+        {
+          "name": "coefficient_first",
+          "type": "date",
+          "meaning": "Earliest award counted. Blank where no award was found."
+        },
+        {
+          "name": "coefficient_last",
+          "type": "date",
+          "meaning": "Latest award counted. Blank where no award was found."
+        },
+        {
+          "name": "coefficient_table",
+          "type": "string",
+          "meaning": "Source of the awards, policy-funding or ai-safety-grants. Blank where no award was found."
+        }
+      ],
+      "note": "Rep. Trahan’s office published these quotations. Each excerpt belongs to its named speaker. Awards cover any subject. The funding table treats two Institute for Law & AI listings with different IDs but the same amount, date and title as one award. A grant does not show who paid for a statement. Zero means no matching Coefficient Giving award in these records."
+    },
+    {
+      "name": "beijing-chip-records",
+      "title": "Beijing and chip buyers",
+      "one_row_is": "A dated record in the published study’s figure on Beijing and its AI companies.",
+      "page": "analysis/beijing-chip-policy",
+      "path": "data/tables/beijing-chip-records.csv",
+      "about": "data/tables/beijing-chip-records.md",
+      "rows": 62,
+      "bytes": 27409,
+      "sha256": "f3e959a9bc568317e27ea78530638dd2fa1e1eddfee5e6f76607ddd86317c741",
+      "key": [
+        "record_no"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "repository_name"
+          ],
+          "table": "chips-studies",
+          "to": [
+            "repository_name"
+          ],
+          "matched": 62,
+          "unmatched": 0,
+          "note": "The published study the row comes from."
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_no",
+          "type": "id",
+          "meaning": "The record number in the study’s figure."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date of the record as the repository gives it."
+        },
+        {
+          "name": "lane",
+          "type": "string",
+          "meaning": "Category the study assigns to this record in its figure."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "The source code the figure assigns, doc, rec or press."
+        },
+        {
+          "name": "kind_in_words",
+          "type": "string",
+          "meaning": "The repository's legend for that code, in words."
+        },
+        {
+          "name": "tier",
+          "type": "string",
+          "meaning": "The figure uses a filled mark for material on the record and an open mark for a press report citing unnamed people."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "meaning": "The source as the repository names it, at most 25 words."
+        },
+        {
+          "name": "line",
+          "type": "string",
+          "meaning": "The study’s summary in its own words, up to 25 words. An ellipsis marks a cut."
+        },
+        {
+          "name": "address",
+          "type": "url",
+          "meaning": "The public address of the source the repository links."
+        },
+        {
+          "name": "repository_name",
+          "type": "id",
+          "meaning": "The repository_name of the published study in chips-studies."
+        }
+      ],
+      "note": "The study assigns the categories and writes the summaries. Some entries provide context about other chips. Its figure separates reports citing unnamed people from material on the record."
+    },
+    {
+      "name": "megaspeed-unshown",
+      "title": "What the Megaspeed account leaves open",
+      "one_row_is": "A point about chips, sales, ownership or official steps that a published account says the record leaves open.",
+      "page": "analysis/megaspeed-record",
+      "path": "data/tables/megaspeed-unshown.csv",
+      "about": "data/tables/megaspeed-unshown.md",
+      "rows": 7,
+      "bytes": 1365,
+      "sha256": "ec0b16a3f2f93ff14b4651612a1b9dc89b7ef02d5d5b4e1c2bff1ff3c0f00831",
+      "key": [
+        "point"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "repository_name"
+          ],
+          "table": "chips-studies",
+          "to": [
+            "repository_name"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "The published study the row comes from."
+        }
+      ],
+      "columns": [
+        {
+          "name": "point",
+          "type": "integer",
+          "meaning": "Original point number in section 0.3 of the written account."
+        },
+        {
+          "name": "no_document_shows",
+          "type": "string",
+          "meaning": "The account’s opening words without final punctuation. Points 5 and 7 put the original words in quotation marks and add a summary of the account’s qualifications. Point 7 includes “if anything” from the next phrase."
+        },
+        {
+          "name": "fact_ids_cited",
+          "type": "string",
+          "meaning": "Fact numbers cited by the point, separated by spaces. Blank if the account cites none there."
+        },
+        {
+          "name": "section",
+          "type": "string",
+          "meaning": "The section of Part 0 the point stands in."
+        },
+        {
+          "name": "record_to",
+          "type": "date",
+          "meaning": "The last date the account covers, from its title."
+        },
+        {
+          "name": "source_file",
+          "type": "string",
+          "meaning": "The file of the repository the row is read from."
+        },
+        {
+          "name": "repository_name",
+          "type": "id",
+          "meaning": "The repository_name of the published account in chips-studies."
+        }
+      ],
+      "note": "The points retain their original numbers. Points 5 and 7 include the account’s qualifications about a possible vote and any examination by the Securities and Exchange Commission. The page omits a separate claim about a person. This is the account’s assessment of its own record."
     },
     {
       "name": "rogue-ai-witnesses",
@@ -6210,6 +6760,622 @@
         }
       ],
       "note": "Computed by the site from its own tables members, data-centers (rows of type Pause bill) and ai-bill-sponsors. Sponsorship as the bill records list it, not votes; members on the roster of the members table only."
+    },
+    {
+      "name": "members-reached-by-date",
+      "title": "Members reached by date",
+      "one_row_is": "One year end or the last gift date, with net personal gifts to committees linked to members.",
+      "page": "analysis/members-reached",
+      "path": "data/tables/members-reached-by-date.csv",
+      "about": "data/tables/members-reached-by-date.md",
+      "rows": 5,
+      "bytes": 438,
+      "sha256": "7017910b6c51aa49b1714e7a119465a409f6e11479a6fe20f64389f088e98edd",
+      "key": [
+        "as_of"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "as_of",
+          "type": "date",
+          "meaning": "Cut-off date: Dec. 31 of each year on file, and the last gift date in the ledger. Key."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "meaning": "What the cut-off is: end of a year, or the last gift date on file."
+        },
+        {
+          "name": "members_net_positive",
+          "type": "integer",
+          "meaning": "Members whose linked committees have positive net personal gifts on the Employees line through this date."
+        },
+        {
+          "name": "members_any_gift_line",
+          "type": "integer",
+          "meaning": "Members with at least one positive Employees entry at a linked committee through this date."
+        },
+        {
+          "name": "usd_to_date",
+          "type": "usd",
+          "meaning": "Net dollars on the Employees line at linked committees through this date."
+        },
+        {
+          "name": "usd_in_year",
+          "type": "usd",
+          "meaning": "Net dollars on the Employees line at linked committees since the start of the calendar year."
+        },
+        {
+          "name": "lines_to_date",
+          "type": "integer",
+          "meaning": "Number of entries, including adjustments, through this date. A payment may have multiple entries."
+        }
+      ],
+      "note": "The gifts study groups donors by employer. Individual lines can have a different or blank entry. The ledger keeps first reports for the gifts in first-filed-then-amended. Joint funds can route money to others. See owned_usd in contributions for amounts reported by members’ own committees. The roster is fixed and the last year partial."
+    },
+    {
+      "name": "committee-leaders-gifts",
+      "title": "Committee leaders and gifts",
+      "one_row_is": "One chair or ranking member on the selected committees, with personal gifts to linked committees.",
+      "page": "analysis/eight-leaders",
+      "path": "data/tables/committee-leaders-gifts.csv",
+      "about": "data/tables/committee-leaders-gifts.md",
+      "rows": 8,
+      "bytes": 1575,
+      "sha256": "dbe90e9af03f7c86c5c57e73b88a9ea5cbdbe45dec017000b4a7a07425ae3918",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 8,
+          "unmatched": 0
+        },
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 8,
+          "unmatched": 0
+        },
+        {
+          "columns": [
+            "bioguide",
+            "title",
+            "title_roster_date"
+          ],
+          "table": "seats",
+          "to": [
+            "member_id",
+            "title",
+            "date"
+          ],
+          "matched": 8,
+          "unmatched": 0,
+          "note": "A member may hold the same office on more than one panel. Match the committee as well."
+        },
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "contributions",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 7,
+          "unmatched": 1,
+          "note": "Only the Employees source enters these totals. A leader can have no employee gifts."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Member's Bioguide id. Key. Joins members.bioguide."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "Key for the leader in members.member_key."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Member's name as the members table gives it."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter from the members table."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee name from the later roster, with each leader’s title dated separately."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title on the committee as the seats roster lists it."
+        },
+        {
+          "name": "title_roster_date",
+          "type": "date",
+          "meaning": "Date of the seats roster naming this member in this office."
+        },
+        {
+          "name": "employee_usd",
+          "type": "usd",
+          "meaning": "Net personal gifts to linked committees on the Employees line of the contributions ledger."
+        },
+        {
+          "name": "employee_lines",
+          "type": "integer",
+          "meaning": "Number of filing entries used for the linked amount, including adjustments."
+        },
+        {
+          "name": "employee_usd_2025_11_30_to_2026_11_30",
+          "type": "usd",
+          "meaning": "Same linked amount, gift dates Nov. 30, 2025 to Nov. 30, 2026 only."
+        },
+        {
+          "name": "first_date",
+          "type": "date",
+          "meaning": "Earliest gift date of those lines. Empty when none."
+        },
+        {
+          "name": "last_date",
+          "type": "date",
+          "meaning": "Latest gift date of those lines. Empty when none."
+        }
+      ],
+      "note": "Titles come from the latest seats roster that lists the office. The year column uses Nov. 30, 2025 through Nov. 30, 2026, inclusive. The other amount uses all dates. Joint fundraising committees may route shares to other participants. See owned_usd in contributions for receipts of the leaders’ own committees."
+    },
+    {
+      "name": "tao-lin-by-category",
+      "title": "Tao Lin’s federal gifts by category",
+      "one_row_is": "One category in the gifts study’s whole-person count for Tao Lin.",
+      "page": "analysis/tao-lin",
+      "path": "data/tables/tao-lin-by-category.csv",
+      "about": "data/tables/tao-lin-by-category.md",
+      "rows": 8,
+      "bytes": 1232,
+      "sha256": "8f7b86ba1b644d6ae7138201e1ff6e1e70aa962d8bf6dfc95d626b3aba0e205c",
+      "key": [
+        "category_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "category_key",
+          "type": "id",
+          "meaning": "Key of the category, as the gifts study's TL2 entry writes it (members, party, candidates, ...)."
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "meaning": "The category's name on the TL2 card."
+        },
+        {
+          "name": "order",
+          "type": "integer",
+          "meaning": "Order of the category on the TL2 card."
+        },
+        {
+          "name": "usd",
+          "type": "usd",
+          "meaning": "All gifts in this category for the whole person, including the subset naming Anthropic."
+        },
+        {
+          "name": "usd_names_anthropic",
+          "type": "usd",
+          "meaning": "Dollars of the category on lines that name Anthropic as employer."
+        },
+        {
+          "name": "usd_matched_by_name_and_zip",
+          "type": "usd",
+          "meaning": "Dollars the study matched to this donor by name and ZIP code, separate from the lines naming Anthropic."
+        },
+        {
+          "name": "lines",
+          "type": "integer",
+          "meaning": "Filing lines counted in the category."
+        },
+        {
+          "name": "recipients",
+          "type": "integer",
+          "meaning": "Recipients in the category, in the unit of recipient_unit."
+        },
+        {
+          "name": "recipient_unit",
+          "type": "string",
+          "meaning": "What recipients counts: members, committees or candidates."
+        },
+        {
+          "name": "usd_in_posted_card",
+          "type": "usd",
+          "meaning": "Dollars from this category included in the earlier posted figure, at its original precision."
+        },
+        {
+          "name": "first_date",
+          "type": "date",
+          "meaning": "Earliest gift date in the category."
+        },
+        {
+          "name": "last_date",
+          "type": "date",
+          "meaning": "Latest gift date in the category."
+        }
+      ],
+      "note": "The whole-person amount includes the lines naming Anthropic as employer and inferred matches by name and ZIP code. The columns overlap. The member rows include linked joint fundraisers. Categories follow committee type on the gift date. AnthroPAC here received a personal gift. [Source at the cited revision](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/TL2-tao-lin-all-federal-giving-by-category/record/card_rows.tsv)."
+    },
+    {
+      "name": "house-intelligence-gifts",
+      "title": "House Intelligence and gifts",
+      "one_row_is": "One representative on the House Intelligence roster in the published gifts study.",
+      "page": "analysis/house-intelligence-session",
+      "path": "data/tables/house-intelligence-gifts.csv",
+      "about": "data/tables/house-intelligence-gifts.md",
+      "rows": 25,
+      "bytes": 2242,
+      "sha256": "cabe286884d0c17847d5bf90d395a2856ba91d83751597b0cd0c25b07755e43c",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 25,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congress's member id. The key. Joins the site's table members on bioguide."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The member's name as the gifts study's table prints it."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party as the study lists it. R stands for Republican and D for Democrat."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter state."
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "meaning": "majority or minority, as the Clerk of the House's committee page lists the member."
+        },
+        {
+          "name": "seat_on_clerk_page",
+          "type": "integer",
+          "meaning": "The member's place on its side of the Clerk's page, each side counted from 1."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Chairman or Ranking Member where the Clerk's page gives one. Otherwise empty."
+        },
+        {
+          "name": "employees_usd",
+          "type": "usd",
+          "meaning": "Net personal gifts to linked committees from donors who listed Anthropic as employer in the study."
+        },
+        {
+          "name": "pac_usd",
+          "type": "usd",
+          "meaning": "AnthroPAC contributions to linked committees in the study."
+        },
+        {
+          "name": "lobbyists_usd",
+          "type": "usd",
+          "meaning": "Personal gifts to linked committees by lobbyists named on Anthropic filings, from LD-203 reports in the study."
+        },
+        {
+          "name": "any_of_three",
+          "type": "string",
+          "meaning": "yes if any of the three amounts is above zero. No otherwise. The three are never added."
+        }
+      ],
+      "note": "These are the study’s amounts for linked committees, including joint fundraisers. Keep the three sources separate. The site’s panels table includes additional lobbyist gifts from federal campaign filings. See owned_usd in contributions for personal gifts reported by members’ own committees. [Source at the cited revision](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/MW4-house-intelligence-tiles/rows.tsv)."
+    },
+    {
+      "name": "house-intelligence-session-record",
+      "title": "House Intelligence session records",
+      "one_row_is": "One official House account of the closed hearing with Jensen Huang.",
+      "page": "analysis/house-intelligence-session",
+      "path": "data/tables/house-intelligence-session-record.csv",
+      "about": "data/tables/house-intelligence-session-record.md",
+      "rows": 3,
+      "bytes": 1278,
+      "sha256": "b36bc2097444070ead31f05b84929be6d2e28723b364f9bc77d15fd6dd880f76",
+      "key": [
+        "key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "The gifts study's source id for the page (S3, S4, S9). The key."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The date the page gives for what it records."
+        },
+        {
+          "name": "record",
+          "type": "string",
+          "meaning": "What the page is."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Who published the page."
+        },
+        {
+          "name": "states",
+          "type": "string",
+          "meaning": "Statement or calendar details from the cited official page."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "The page's address."
+        },
+        {
+          "name": "saved_utc",
+          "type": "string",
+          "meaning": "When the saved copy was fetched (UTC), as the study or the saved copy records it."
+        },
+        {
+          "name": "sha256",
+          "type": "id",
+          "meaning": "sha256 of the saved copy's bytes."
+        }
+      ],
+      "note": "The hearing calendar, the committee announcement and the chairman’s statement identify the session. The table gives no account of the proceedings. [Source at the cited revision](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/MW4-house-intelligence-tiles/record.tsv)."
+    },
+    {
+      "name": "pentagon-dispute-hearings",
+      "title": "Senate examples on federal restrictions",
+      "one_row_is": "One selected example of a senator discussing federal restrictions on Anthropic in a hearing record.",
+      "page": "analysis/pentagon-dispute-hearings",
+      "path": "data/tables/pentagon-dispute-hearings.csv",
+      "about": "data/tables/pentagon-dispute-hearings.md",
+      "rows": 6,
+      "bytes": 3510,
+      "sha256": "5c75e556d48218d8b5e7a6c6350de3c3ed175f60175d11a3d514773ff3122827",
+      "key": [
+        "hearing_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 6,
+          "unmatched": 0
+        },
+        {
+          "columns": [
+            "site_hearings_key"
+          ],
+          "table": "hearings",
+          "to": [
+            "key"
+          ],
+          "matched": 6,
+          "unmatched": 0,
+          "note": "One official hearing."
+        }
+      ],
+      "columns": [
+        {
+          "name": "hearing_key",
+          "type": "id",
+          "meaning": "Stable key assigned in date order. Gaps preserve the keys of the original selection."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "The hearing's date, as the official record gives it."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "Chamber of Congress that held the hearing."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "The full committee, as the official record names it."
+        },
+        {
+          "name": "subcommittee",
+          "type": "string",
+          "meaning": "The subcommittee where the record names one. Otherwise empty."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "The hearing's title as the official record prints it (Senate transcripts' capitals set in title case where the site's hearings table already holds the row)."
+        },
+        {
+          "name": "site_hearings_key",
+          "type": "id",
+          "meaning": "Foreign key in the hearing index, hearings.key."
+        },
+        {
+          "name": "official_record",
+          "type": "string",
+          "meaning": "Official source of the selected example and of the date, committee and hearing title."
+        },
+        {
+          "name": "record_url",
+          "type": "url",
+          "meaning": "That record's public address."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Senator whose words were selected."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "Key for the senator in members.member_key."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "An excerpt of up to 25 words from the selected remark or written question."
+        },
+        {
+          "name": "words_where",
+          "type": "string",
+          "meaning": "Form of this example. Hearing means spoken and Written question means submitted for the record."
+        },
+        {
+          "name": "words_source",
+          "type": "string",
+          "meaning": "statements:<statement_id>, or the official transcript's printed page."
+        }
+      ],
+      "note": "Each row identifies an example from a different hearing. Hearing means a spoken remark. Written question means a submission for the record. Other senators may also have raised the subject at that hearing."
+    },
+    {
+      "name": "political-money-parts",
+      "title": "Parts of a published political money count",
+      "one_row_is": "One component of the published political money figure, with its dates and type.",
+      "page": "analysis/network-money-counted",
+      "path": "data/tables/political-money-parts.csv",
+      "about": "data/tables/political-money-parts.md",
+      "rows": 7,
+      "bytes": 1166,
+      "sha256": "84306b30d6b259e8ab37250b1b24df9572e2e0ce403c94d59d3f7008140008c5",
+      "key": [
+        "part"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "part",
+          "type": "id",
+          "meaning": "The part's key in the source table grand_total_parts.tsv. The key."
+        },
+        {
+          "name": "part_label",
+          "type": "string",
+          "meaning": "The part as the source names it."
+        },
+        {
+          "name": "giver",
+          "type": "string",
+          "meaning": "Group under which the source classifies this part. The commitment uses the announcing organization."
+        },
+        {
+          "name": "usd",
+          "type": "usd",
+          "meaning": "Amount as counted in the published source. The Public First Action row is an announcement."
+        },
+        {
+          "name": "year_to_last_dollar_usd",
+          "type": "usd",
+          "meaning": "Amount assigned by the source to the reported year. The source spreads lobbying evenly over each quarter."
+        },
+        {
+          "name": "year_from",
+          "type": "date",
+          "meaning": "First day of the year the source uses."
+        },
+        {
+          "name": "year_to",
+          "type": "date",
+          "meaning": "End of the year used by the study for this column."
+        },
+        {
+          "name": "first_dated",
+          "type": "date",
+          "meaning": "Earliest date the source assigns to this part."
+        },
+        {
+          "name": "last_dated",
+          "type": "date",
+          "meaning": "Latest date the source assigns to this part."
+        }
+      ],
+      "note": "The published figure combines different kinds of money. The study found no filing showing payment of the announced commitment in records reviewed through Dec. 6, 2026. Its lobbying row uses company reports from 2024, including firm payments, and the prime firm’s income in 2023. Both PAC rows count outlays. [Source at the cited revision](https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/grand_total_parts.tsv)."
+    },
+    {
+      "name": "published-money-facts",
+      "title": "Figures in the published studies",
+      "one_row_is": "One amount, count, date or label from a published study, with a link to its source.",
+      "page": null,
+      "path": "data/tables/published-money-facts.csv",
+      "about": "data/tables/published-money-facts.md",
+      "rows": 35,
+      "bytes": 8573,
+      "sha256": "d41364dcfd82c66c18a05f158295e2e1b33b3a50523a9094c1952fc96239f277",
+      "key": [
+        "fact"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "fact",
+          "type": "id",
+          "meaning": "Unique key for the published value."
+        },
+        {
+          "name": "value",
+          "type": "string",
+          "meaning": "Value as text. See meaning for unit or date basis."
+        },
+        {
+          "name": "meaning",
+          "type": "string",
+          "meaning": "What the source counted, named or dated."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Published source file at the pinned revision."
+        }
+      ],
+      "note": "The political money total is quoted from the later study. The separate network grant estimate includes recommendations without payment records, a repeat award and possible repeats. Each filing date belongs to the study identified in the source link."
     },
     {
       "name": "outside-committees",
@@ -7037,6 +8203,114 @@
         }
       ],
       "note": "Summary of the study. Use the second basis for comparisons. It applies the same filing correction wherever it changes the records. The correction leaves OpenAI, Qualcomm and Micron unchanged. The main basis mixes corrected records for Anthropic, Google, Microsoft and Amazon with the first count for the rest. Use one basis at a time. The study includes itemized gifts dated Jan. 1, 2025 or later to campaigns, leadership PACs and joint fundraisers linked to the 533 members serving Nov. 26, 2026. The Dec. 3, 2026 archive includes conduit reports through Nov. 23. Individual committees have different end dates. Only members with positive net gifts for an employer enter its count. A positive-net donor name key counts once per employer. The same person may count under several employers. Employer matching and refund checks vary. The study retained possible duplicates and did not recheck amendments or voids for this calculation. [EM13 limits](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM13-average-given-per-donor-thirteen-companies/LIMITS.md). Study files at 4d38614a95f778aabb6dc822adfae0c09779f8a5 with SHA-256. figures/EM13-average-given-per-donor-thirteen-companies/record/averages.tsv (7fe8f3aae16e230885270cd88cbd82046af9333314418cbcc23b954b2e64ea84). figures/EM13-average-given-per-donor-thirteen-companies/elements.tsv (92ec0259fba65e2a40e5df58704dd058e37e0551a8336d59c969208b2cf80fdd). figures/EM13-average-given-per-donor-thirteen-companies/README.md (afee9e3ba23d5864dee4d454c4e0090d82a9fb3e1addcd4f78906ed7259e7a98). figures/EM13-average-given-per-donor-thirteen-companies/LIMITS.md (8d2c8bc7d970da5551fb79f2763db7dcdb3c68d26d89bc85e1f32071275b5fbe)."
+    },
+    {
+      "name": "two-companies-by-member",
+      "title": "Gifts from Anthropic and Nvidia employees by member",
+      "one_row_is": "One member on the November 26, 2026 roster. All 533 members appear, including those with zero in either or both employee gift columns.",
+      "page": "industry",
+      "path": "data/tables/two-companies-by-member.csv",
+      "about": "data/tables/two-companies-by-member.md",
+      "rows": 533,
+      "bytes": 180236,
+      "sha256": "3fd7beae9f552c6d123bc832630a09e7f337f63ea7e193b49a53d92252fcad2d",
+      "key": [
+        "member_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 533,
+          "unmatched": 0,
+          "note": "Same person on the membership roster. The periods for the gift amounts differ."
+        },
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 533,
+          "unmatched": 0,
+          "note": "Same member key in the published comparison and the site directory."
+        }
+      ],
+      "columns": [
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "Member key shared by the study roster, both employee series and the site directory."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide identifier on the published roster and the matching member profile."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name from the roster. The site displays a name suffix last."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "House or Senate on the roster date."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter postal code for the state represented on the roster date."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party on the roster date. D means Democrat, R Republican and I independent."
+        },
+        {
+          "name": "anthropic_employee_usd",
+          "type": "usd",
+          "meaning": "Personal gifts to linked committees from people listing Anthropic. Sum of usd by member_key from gifts_from onward in the corrected employee_gifts.tsv, including its refund adjustments."
+        },
+        {
+          "name": "nvidia_employee_usd",
+          "type": "usd",
+          "meaning": "Personal gifts to linked committees from people listing Nvidia. From nvidia_by_the_corrected_lines_rule in nvidia_by_corrected_rule.tsv for this member_key, including attributed joint shares."
+        },
+        {
+          "name": "gifts_from",
+          "type": "date",
+          "meaning": "Earliest eligible gift date, inclusive, for both employers."
+        },
+        {
+          "name": "filings_through",
+          "type": "date",
+          "meaning": "Last filing receipt date considered by this comparison. Individual reports can cover shorter periods."
+        },
+        {
+          "name": "roster_date",
+          "type": "date",
+          "meaning": "Date of the roster used to match members and their committees."
+        },
+        {
+          "name": "member_url",
+          "type": "url",
+          "meaning": "Interactive member profile. Its employee ledger covers a longer period."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Published study entry at the pinned commit, with definitions and limits for both employee series."
+        }
+      ],
+      "note": "Gifts dated Jan. 1, 2025 or later in filings received through Dec. 9, 2026. Both columns count individual gifts to campaigns, leadership PACs and joint fundraisers linked to a member. They exclude giving by companies and PACs. The amounts describe committee receipts and establish neither a payment to the member personally nor a position on an issue. The study keeps gifts as first filed, including some changed by amendments, and includes attributed shares of joint gifts. A joint committee can distribute funds to others. Zero means no net amount counted here. Member profiles cover a longer period. Never add these figures to the ledger, WG2 or other employer comparisons. The Nvidia series can miss an employer withheld or misspelled in every filing and omits four joint committees without participants on file. For shared joint committees it gives the share per member without an underlying line table by member. The roster supplies identity only. Ignore its older employee amounts. [Method and limits](https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md) (SHA-256 9e380272d00d33f90ec8bb3e6ac7400c0e7ee885b8d342c0a1fde7df731620b8). [Roster](https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/rows/tables/member_money_both_sides.tsv) (SHA-256 4cf4a955711c57d7be27b960ed999f906cfd84f3651ec2b6297c7c19dbb333b9). [Anthropic gift rows](https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/rows/study/employee_gifts.tsv) (SHA-256 51c04345f18d64855807933a39adf72dc45670139dd8ee45ab23f8b71a721ff8). [Nvidia member series](https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/rows/study/nvidia_by_corrected_rule.tsv) (SHA-256 9ea6a73634288e0af1de6efd657a2e1c968c1a0875a6fc65c5ff824e21eeadfa). [Published checks](https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/rows/CHECKED.json) (SHA-256 daaf707171719e081a83f23bece06a16c5f7859882411eb49caeb66d0d4742a7)."
     },
     {
       "name": "employer-comparison",

@@ -206,13 +206,13 @@ function jointStory(){
   const chart=`<div class="joint-leader">${face(leader,62)}<p><strong>${esc(leader.name)}</strong> leads on this measure at <b>${cash(value(leader))}</b>.</p></div>`+
     topList(ranked.slice(0,8),'employee',{value:m=>value(m)});
   const slices=[['Member’s committees',observed,'employee'],['Party or other recipients',toOther,'pac'],['Untraced',gap,'muted-bar']];
-  return prose(`Start with ${memberText(p)}. Of the ${cash(p.totals.employee)} linked to his profile, ${cash(value(p,'joint'))} came through joint fundraising. The study traces ${cash(value(p,'owned'))} of the overall figure to his own committees. The rest includes funds for other recipients and amounts the available reports don’t trace.`,
-    `The same distinction matters for ${memberText(os)}. His profile shows ${cash(os.totals.employee)}, including ${cash(value(os,'joint'))} in joint fundraising. Reports place ${cash(value(os,'owned'))} with his own committees.`)+
+  return prose(`Start with ${memberText(p)}. Of the ${cash(p.totals.employee)} linked to his profile, ${cash(value(p,'joint'))} came through joint fundraising. The study traces ${cash(value(p,'owned'))} of the overall figure to his own committees. The study assigns part of the balance to other recipients. This edition leaves the rest untraced.`,
+    `The same distinction matters for ${memberText(os)}. His profile shows ${cash(os.totals.employee)}, including ${cash(value(os,'joint'))} in joint fundraising. The study traces ${cash(value(os,'owned'))} to his own committees.`)+
     articleView('Change the definition',chart,'Eight largest balances among the November roster. “Direct” and “joint” describe the route of the contribution. The amount traced to a member’s committees can include both routes. Oct 2022 – Nov 2026.',select('measure','What is counted',options,measure))+
     subhead('The path of a dollar')+
-    prose(`A joint fundraiser can collect one check for several participants. Counting the entire check for each participant would multiply it. This study uses the shares in its allocation records, including amounts linked to a member’s fundraising effort that ultimately go elsewhere.`,
-      `Joint fundraising accounts for ${cash(jointNet)} or ${pct(jointNet,totalsAll.employee,1)} of employee contributions in the study. Looking across both routes, the table below shows what could be traced to final recipients.`)+
-    articleView('Where recipient records place the money',rankRows(slices.map(([name,n,cls])=>({name,n,cls,sub:pct(n,totalsAll.employee,1)+' of total'})),{max:totalsAll.employee}),
+    prose(`A joint fundraiser can collect one check for several participants. The study counts a gift to a single member’s joint committee in full and a shared gift by the member’s share. A party or another group can receive some of the money.`,
+      `Joint fundraising accounts for ${cash(jointNet)} or ${pct(jointNet,totalsAll.employee,1)} of employee contributions in the study. The table uses the allocation records in this edition for both routes. A later report can show where more of the money went.`)+
+    articleView('Where this edition traces the money',rankRows(slices.map(([name,n,cls])=>({name,n,cls,sub:pct(n,totalsAll.employee,1)+' of total'})),{max:totalsAll.employee}),
       'The three categories account for the full net employee total. Untraced amounts remain in the profile balance. No conclusion about their destination follows from a missing report.')+
     sourceLinks([link('ledger','Joint fundraising entries','textlink',{type:'joint'}),link('compare','Compare the three senators','textlink',{m0:p.key,m1:os.key,m2:'rounds'}),link('methodology','Attribution rules','textlink')]);
 }

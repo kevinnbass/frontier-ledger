@@ -1,0 +1,155 @@
+{
+ "card": "posts",
+ "files_read": {
+  "analysis.js": "38a04320d3754e3453b31d9bbf7aff2020c00f3dc383a81ec4596f09c8b4a42e",
+  "data/tables/posting-comparison.csv": "d85f88690999f636389ee346e0d7166ce4a7d53063ed0b60f2d843c1c700b378"
+ },
+ "texts": [
+  "Congress on X",
+  "A larger share of members with employee gifts posted about Nvidia or chips",
+  "104 of 210",
+  "Members with employee gifts who posted on the subject, 49.5%",
+  "84 of 318",
+  "Members without employee gifts who posted on the subject, 26.4%",
+  "Among members who posted on the topic, the rates draw closer for criticism of Nvidia or Jensen Huang",
+  "74 of 104",
+  "71.2%",
+  "Posted criticism, among members with employee gifts who posted on the topic",
+  "56 of 84",
+  "66.7%",
+  "Posted criticism, among members without employee gifts who posted on the topic",
+  "The study includes posts about Nvidia, Huang and advanced chip exports to China, including diversion and smuggling. These counts cannot show whether a gift changed a post.",
+  "Draft study of Congress on X, Oct 27 – Dec 4, 2026, both windows. The comparison uses the study’s original groups for gifts from Anthropic employees.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "window": {
+   "value": "Oct 27 – Dec 4, 2026",
+   "format": "raw",
+   "shown": "Oct 27 – Dec 4, 2026",
+   "source": "analysis.js",
+   "rows": [],
+   "arithmetic": "the one match of /both:'([A-Z][a-z]{2} \\d+ – [A-Z][a-z]{2} \\d+, \\d{4})'/ in analysis.js"
+  },
+  "crit_g.of": {
+   "value": 104,
+   "format": "int",
+   "shown": "104",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Criticism among subject posters"
+   ],
+   "arithmetic": "sum of columns gifts_with_outcome + gifts_without_outcome of the row where {\"window\": \"Both windows\", \"outcome\": \"Criticism among subject posters\"}"
+  },
+  "crit_g.n": {
+   "value": 74,
+   "format": "int",
+   "shown": "74",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Criticism among subject posters"
+   ],
+   "arithmetic": "sum of columns gifts_with_outcome of that row"
+  },
+  "crit_g.share": {
+   "value": 0.7115384615384616,
+   "format": "pct1",
+   "shown": "71.2%",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Criticism among subject posters"
+   ],
+   "arithmetic": "crit_g.n / crit_g.of"
+  },
+  "crit_n.of": {
+   "value": 84,
+   "format": "int",
+   "shown": "84",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Criticism among subject posters"
+   ],
+   "arithmetic": "sum of columns no_gifts_with_outcome + no_gifts_without_outcome of the row where {\"window\": \"Both windows\", \"outcome\": \"Criticism among subject posters\"}"
+  },
+  "crit_n.n": {
+   "value": 56,
+   "format": "int",
+   "shown": "56",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Criticism among subject posters"
+   ],
+   "arithmetic": "sum of columns no_gifts_with_outcome of that row"
+  },
+  "crit_n.share": {
+   "value": 0.6666666666666666,
+   "format": "pct1",
+   "shown": "66.7%",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Criticism among subject posters"
+   ],
+   "arithmetic": "crit_n.n / crit_n.of"
+  },
+  "post_g.of": {
+   "value": 210,
+   "format": "int",
+   "shown": "210",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Posted on the subject"
+   ],
+   "arithmetic": "sum of columns gifts_with_outcome + gifts_without_outcome of the row where {\"window\": \"Both windows\", \"outcome\": \"Posted on the subject\"}"
+  },
+  "post_g.n": {
+   "value": 104,
+   "format": "int",
+   "shown": "104",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Posted on the subject"
+   ],
+   "arithmetic": "sum of columns gifts_with_outcome of that row"
+  },
+  "post_g.share": {
+   "value": 0.49523809523809526,
+   "format": "pct1",
+   "shown": "49.5%",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Posted on the subject"
+   ],
+   "arithmetic": "post_g.n / post_g.of"
+  },
+  "post_n.of": {
+   "value": 318,
+   "format": "int",
+   "shown": "318",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Posted on the subject"
+   ],
+   "arithmetic": "sum of columns no_gifts_with_outcome + no_gifts_without_outcome of the row where {\"window\": \"Both windows\", \"outcome\": \"Posted on the subject\"}"
+  },
+  "post_n.n": {
+   "value": 84,
+   "format": "int",
+   "shown": "84",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Posted on the subject"
+   ],
+   "arithmetic": "sum of columns no_gifts_with_outcome of that row"
+  },
+  "post_n.share": {
+   "value": 0.2641509433962264,
+   "format": "pct1",
+   "shown": "26.4%",
+   "source": "posting-comparison",
+   "rows": [
+    "Both windows|Posted on the subject"
+   ],
+   "arithmetic": "post_n.n / post_n.of"
+  }
+ }
+}

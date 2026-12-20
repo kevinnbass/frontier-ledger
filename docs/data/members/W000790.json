@@ -488,7 +488,7 @@
         "filing_line": "3",
         "schedule": "SA11AI",
         "transaction": "10421143",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1356",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00767871/2058894/",
         "record_key": "n-2058894-10421143",
         "archive_day": "20261204",
@@ -528,7 +528,7 @@
         "filing_line": "13",
         "schedule": "SA11AI",
         "transaction": "10424626",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1357",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00767871/2058894/",
         "record_key": "n-2058894-10424626",
         "archive_day": "20261204",
@@ -660,7 +660,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -924,6 +924,23 @@
         "quote": "You replied that a task force member is an academic, yet this member (Professor Charles Jones) is currently on leave at Anthropic.",
         "context": "Joint letter with Elizabeth Warren to the Federal Reserve chair",
         "url": "https://www.warnock.senate.gov/wp-content/uploads/2026/08/Letter-to-Chair-Warsh-on-the-Task-Force-on-Productivity-and-Jobs.pdf"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "warnock",
+        "bioguide": "W000790",
+        "member": "Raphael G. Warnock",
+        "chamber": "Senate",
+        "state": "GA",
+        "party": "D",
+        "anthropic_employee_usd": "50000.00",
+        "nvidia_employee_usd": "2275.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/warnock",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

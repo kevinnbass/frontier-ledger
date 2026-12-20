@@ -457,6 +457,20 @@
         "also_data_centers": "true"
       }
     ],
+    "committee-leaders-gifts": [
+      {
+        "bioguide": "W000817",
+        "member_key": "warren",
+        "member": "Elizabeth Warren",
+        "party": "D",
+        "committee": "Committee on Banking, Housing, and Urban Affairs",
+        "title": "Ranking Member",
+        "title_roster_date": "2026-12-07",
+        "employee_usd": "0.00",
+        "employee_lines": "0",
+        "employee_usd_2025_11_30_to_2026_11_30": "0.00"
+      }
+    ],
     "data-centers": [
       {
         "bioguide": "W000817",
@@ -608,7 +622,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -965,6 +979,23 @@
         "quote": "For example, Anthropic used Google’s proprietary Tensor Processing Units (TPUs) to train its flagship model, and Microsoft is developing the Maia 100 AI chip that incorporates OpenAI’s open source programming language.",
         "context": "Joint letter with Ron Wyden to Microsoft and OpenAI",
         "url": "https://www.warren.senate.gov/wp-content/uploads/media/doc/letter_from_senators_warren_wyden_to_openai_and_microsoft_on_anticompetitive_ai_partnerships.pdf"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "warren",
+        "bioguide": "W000817",
+        "member": "Elizabeth Warren",
+        "chamber": "Senate",
+        "state": "MA",
+        "party": "D",
+        "anthropic_employee_usd": "0.00",
+        "nvidia_employee_usd": "1973.50",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/warren",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

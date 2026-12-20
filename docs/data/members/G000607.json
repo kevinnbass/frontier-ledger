@@ -143,7 +143,7 @@
         "party": "R",
         "kind": "Campaign gifts",
         "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -196,6 +196,23 @@
         "member": "James Gallagher",
         "counted": "true",
         "roster": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/committees/MA1-all-committees/seats.tsv#L765"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "gallagher",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "chamber": "House",
+        "state": "CA",
+        "party": "R",
+        "anthropic_employee_usd": "0.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/gallagher",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

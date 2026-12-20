@@ -38,7 +38,8 @@ const ldaView=url=>{
 };
 const billUrl=b=>{const [congress,type,number]=billParts(b.id);return 'https://www.congress.gov/bill/'+congress+'th-congress/'+billTypes[type][1]+'/'+number;};
 const fmtReported=str=>str&&str===str.toUpperCase()?titleName(str):str;
-const sourceTable=r=>sourcePaths[r.source]?studyFile(sourcePaths[r.source],r.row):fectable[r.channel]?networkFile(fectable[r.channel]):'';
+const sourceTable=r=>r.late?studyFile(sources.corrected.path+'/employee_gifts.tsv',r.correctedRow):
+  sourcePaths[r.source]?studyFile(sourcePaths[r.source],r.row):fectable[r.channel]?networkFile(fectable[r.channel]):'';
 const primaryFiling=r=>r.source==='expense'?ldaForm(r.uid):r.file&&(r.filer||r.cid)?fecPdf(r.filer||r.cid,r.file):ldaView(r.url)||'';
 const recipientLink=r=>r.payee?link('recipient/'+r.payee,r.recipient,'textlink'):r.source&&fundIndex.has(r.cid)?link('fund/'+r.cid,r.recipient,'textlink'):r.cid?.match(/^C\d{8}$/)?external(fecCommittee(r.cid),r.recipient||r.cid):esc(r.recipient);
 function filingLinks(r){
@@ -49,7 +50,7 @@ function filingLinks(r){
   const ref=r.payerId?.match(/^C\d{8}$/);
   const urlName=r.source==='pledge'?'Anthropic statement':r.source==='expense'?'LD-2 report':r.file?'FEC filing '+r.file:r.url?.includes('lda.')?'Lobbyist disclosure':fed?'OpenFEC query (key required)':'Original document';
   return links([
-    table?external(table,r.row?'Study row '+count(r.row):'Network table'):'',
+    table?external(table,r.correctedRow?'Corrected study row '+count(r.correctedRow):r.row?'Study row '+count(r.row):'Network table'):'',
     primary&&!fed?external(primary,urlName):'',
     doc&&primary!==r.url?external(r.url,'FEC image'):'',
     r.file?external(filingDirectory(r.filer||r.cid),'Filing index'):'',
@@ -196,7 +197,7 @@ function amendedHearing(roster){
 
 function noteFor(r){
   if(r.refund==='conduit'||r.reversed==='conduit')return 'The conduit reversed this earmark on the same day. The paired entries net to zero. The evidence does not show that the campaign received this money.';
-  if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026; added from the gifts study’s list of late lines, which its frozen table does not hold; '+correctedSay()+' adds them.'+(r.basis==='joint'?' The gift stands whole at the joint fundraising committee: its shares are not yet filed.':'');
+  if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026. The study’s frozen table omits these late gifts. The study includes them in '+correctedSay()+'.'+(r.basis==='joint'?' This edition counts the whole gift at the joint committee. Some of it may have gone to other participants.':'');
   if(r.added)return 'Refund added from the committee’s filing; the study’s table does not hold it yet. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='recipient')return 'The receiving committee filed a refund. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='void'||r.reversed==='void')return 'The PAC voided a payment. This ledger keeps the disbursement and the negative entry so that the void reduces the balance once.';

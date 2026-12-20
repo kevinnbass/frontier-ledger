@@ -1,0 +1,223 @@
+{
+ "card": "megaspeed-record",
+ "files_read": {
+  "data/tables/megaspeed-unshown.csv": "ec0b16a3f2f93ff14b4651612a1b9dc89b7ef02d5d5b4e1c2bff1ff3c0f00831",
+  "data/tables/chips-events.csv": "e36aa9df641c805dfefc0f301ee7eb8fbaca9726b446138b05bc95873144abbb",
+  "data/tables/chips-studies.csv": "4f16fdfc95bf92365970b31dd9964701091e52cbc5f306f3d97bf1e018b8bba9"
+ },
+ "texts": [
+  "The Megaspeed story • Through Nov. 26, 2026",
+  "The account found no document showing that chips sold to Megaspeed reached mainland China",
+  "7",
+  "open points on the page about chips, sales, ownership and official steps",
+  "Point",
+  "What the account says the record does not show",
+  "1",
+  "That chips sold to Megaspeed reached mainland China",
+  "2",
+  "Who ultimately controls Swiftdata",
+  "3",
+  "What Nvidia knew when it approved the sales",
+  "The card shows the first three points. Commerce and Justice issued a joint statement dated Nov. 17, 2026. The Entity List rule took effect Nov. 23, 2026.",
+  "The Megaspeed story, written account through Nov. 26, 2026, and the chips timeline.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "first_point": {
+   "value": "chips sold to Megaspeed reached mainland China",
+   "format": "raw",
+   "shown": "chips sold to Megaspeed reached mainland China",
+   "source": "data/tables/megaspeed-unshown.csv",
+   "rows": [],
+   "arithmetic": "the one match of /\"1\",\"That ([^\"]+? mainland \\w+)/ in data/tables/megaspeed-unshown.csv"
+  },
+  "commerce": {
+   "value": "Commerce",
+   "format": "raw",
+   "shown": "Commerce",
+   "source": "data/tables/chips-events.csv",
+   "rows": [],
+   "arithmetic": "the one match of /In a joint statement, (\\w+) and Justice said/ in data/tables/chips-events.csv"
+  },
+  "justice": {
+   "value": "Justice",
+   "format": "raw",
+   "shown": "Justice",
+   "source": "data/tables/chips-events.csv",
+   "rows": [],
+   "arithmetic": "the one match of /In a joint statement, Commerce and (\\w+) said/ in data/tables/chips-events.csv"
+  },
+  "entity_list": {
+   "value": "Entity List",
+   "format": "raw",
+   "shown": "Entity List",
+   "source": "data/tables/chips-events.csv",
+   "rows": [],
+   "arithmetic": "the one match of /with Megaspeed in their names, to the (Entity List),/ in data/tables/chips-events.csv"
+  },
+  "n_unshown": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "shown_points": {
+   "value": 3,
+   "format": "words",
+   "shown": "three",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "1",
+    "2",
+    "3"
+   ],
+   "arithmetic": "count of rows over rows where {\"point\": [\"1\", \"2\", \"3\"]}"
+  },
+  "record_to": {
+   "value": "2026-11-26",
+   "format": "date",
+   "shown": "Nov. 26, 2026",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "arithmetic": "the one value of record_to"
+  },
+  "study_name": {
+   "value": "The Megaspeed story",
+   "format": "raw",
+   "shown": "The Megaspeed story",
+   "source": "chips-studies",
+   "rows": [
+    "megaspeed-story"
+   ],
+   "arithmetic": "the one value of study over rows where {\"repository_name\": \"megaspeed-story\"}"
+  },
+  "unshown_1": {
+   "value": "That chips sold to Megaspeed reached mainland China",
+   "format": "raw",
+   "shown": "That chips sold to Megaspeed reached mainland China",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "1"
+   ],
+   "arithmetic": "the one value of no_document_shows over rows where {\"point\": \"1\"}"
+  },
+  "unshown_2": {
+   "value": "Who ultimately controls Swiftdata",
+   "format": "raw",
+   "shown": "Who ultimately controls Swiftdata",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "the one value of no_document_shows over rows where {\"point\": \"2\"}"
+  },
+  "unshown_3": {
+   "value": "What Nvidia knew when it approved the sales",
+   "format": "raw",
+   "shown": "What Nvidia knew when it approved the sales",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "the one value of no_document_shows over rows where {\"point\": \"3\"}"
+  },
+  "listing": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "chips-events",
+   "rows": [
+    "E49"
+   ],
+   "arithmetic": "the one value of date over rows where {\"id\": \"E49\"}"
+  },
+  "joint_statement": {
+   "value": "2026-11-17",
+   "format": "date",
+   "shown": "Nov. 17, 2026",
+   "source": "chips-events",
+   "rows": [
+    "E43"
+   ],
+   "arithmetic": "the one value of date over rows where {\"id\": \"E43\"}"
+  },
+  "r1.point": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "1"
+   ],
+   "arithmetic": "column point of row 1 in the table's order"
+  },
+  "r1.no_document_shows": {
+   "value": "That chips sold to Megaspeed reached mainland China",
+   "format": "raw",
+   "shown": "That chips sold to Megaspeed reached mainland China",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "1"
+   ],
+   "arithmetic": "column no_document_shows of row 1 in the table's order"
+  },
+  "r2.point": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "column point of row 2 in the table's order"
+  },
+  "r2.no_document_shows": {
+   "value": "Who ultimately controls Swiftdata",
+   "format": "raw",
+   "shown": "Who ultimately controls Swiftdata",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "column no_document_shows of row 2 in the table's order"
+  },
+  "r3.point": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "column point of row 3 in the table's order"
+  },
+  "r3.no_document_shows": {
+   "value": "What Nvidia knew when it approved the sales",
+   "format": "raw",
+   "shown": "What Nvidia knew when it approved the sales",
+   "source": "megaspeed-unshown",
+   "rows": [
+    "3"
+   ],
+   "arithmetic": "column no_document_shows of row 3 in the table's order"
+  }
+ }
+}

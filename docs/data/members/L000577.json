@@ -239,7 +239,7 @@
         "filing_line": "6",
         "schedule": "SA11AI",
         "transaction": "A105C4FC9C1C247B195C",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1344",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00767368/2050807/",
         "record_key": "n-2050807-A105C4FC9C1C247B195C",
         "archive_day": "20261130",
@@ -279,7 +279,7 @@
         "filing_line": "3",
         "schedule": "SA11AI",
         "transaction": "AB1ABF00A6A7C4CD294A",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1342",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00767368/2050807/",
         "record_key": "n-2050807-AB1ABF00A6A7C4CD294A",
         "archive_day": "20261130",
@@ -319,7 +319,7 @@
         "filing_line": "4",
         "schedule": "SA11AI",
         "transaction": "AD7C630E8A11E4DC890A",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1343",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00767368/2050807/",
         "record_key": "n-2050807-AD7C630E8A11E4DC890A",
         "archive_day": "20261130",
@@ -359,7 +359,7 @@
         "filing_line": "5",
         "schedule": "SA11AI",
         "transaction": "A43F60F2BF77D4B5083A",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1345",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00767368/2050807/",
         "record_key": "n-2050807-A43F60F2BF77D4B5083A",
         "archive_day": "20261130",
@@ -710,6 +710,23 @@
         "member": "Mike Lee",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "lee-ut",
+        "bioguide": "L000577",
+        "member": "Mike Lee",
+        "chamber": "Senate",
+        "state": "UT",
+        "party": "R",
+        "anthropic_employee_usd": "51500.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/lee-ut",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

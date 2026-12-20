@@ -423,6 +423,20 @@
         "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2023/500026833.pdf"
       }
     ],
+    "house-intelligence-gifts": [
+      {
+        "bioguide": "C001072",
+        "member": "André Carson",
+        "party": "D",
+        "state": "IN",
+        "side": "minority",
+        "seat_on_clerk_page": "2",
+        "employees_usd": "0.00",
+        "pac_usd": "0.00",
+        "lobbyists_usd": "0.00",
+        "any_of_three": "no"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "liccardo-johnson-recess-20260915",
@@ -473,7 +487,7 @@
         "party": "D",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: named the network in public; trip or event with the network",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -674,6 +688,23 @@
         "where": "Hearing",
         "quote": "Just last week, OpenAI, Anthropic, and Google all came together to form the Frontier Model Forum – a joint effort to stop China’s campaign to reverse engineer their AI models.",
         "url": "https://democrats-selectcommitteeontheccp.house.gov/media/press-releases/transcript-representative-andre-carsons-opening-statement-hearing-chinas"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "carson",
+        "bioguide": "C001072",
+        "member": "André Carson",
+        "chamber": "House",
+        "state": "IN",
+        "party": "D",
+        "anthropic_employee_usd": "0.00",
+        "nvidia_employee_usd": "3625.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/carson",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

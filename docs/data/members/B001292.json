@@ -957,7 +957,7 @@
         "filing_line": "4",
         "schedule": "SA11AI",
         "transaction": "12719944",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1324",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00566562/2054846/",
         "record_key": "n-2054846-12719944",
         "archive_day": "20261203",
@@ -1190,6 +1190,23 @@
         "member": "Donald S. Beyer, Jr.",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "beyer",
+        "bioguide": "B001292",
+        "member": "Donald S. Beyer, Jr.",
+        "chamber": "House",
+        "state": "VA",
+        "party": "D",
+        "anthropic_employee_usd": "45000.00",
+        "nvidia_employee_usd": "7.69",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/beyer",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

@@ -199,7 +199,7 @@
         "filing_line": "201",
         "schedule": "SA11AI",
         "transaction": "SA11A.494896",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1346",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00867010/2056716/",
         "record_key": "n-2056716-SA11A.494896",
         "archive_day": "20261203",
@@ -239,7 +239,7 @@
         "filing_line": "103",
         "schedule": "SA11AI",
         "transaction": "SA11A.495762",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1347",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00867010/2056716/",
         "record_key": "n-2056716-SA11A.495762",
         "archive_day": "20261203",
@@ -602,6 +602,23 @@
         "member": "Bernie Moreno",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "anthropic_employee_usd": "16000.00",
+        "nvidia_employee_usd": "31.25",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/moreno",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

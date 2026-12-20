@@ -1,0 +1,529 @@
+{
+ "card": "ossoff",
+ "files_read": {
+  "data/tables/posted-compare.csv": "ade977398a876af0dc276be0809c77a882c1ff057f9aff9e2ab4fb866cf8c690",
+  "data/tables/posted-gifts.csv": "cddf3b7282c3dbdd5156934f2517f81b48288ce9dd91a8374df8327bbc4fe18d"
+ },
+ "texts": [
+  "Personal gifts · Donors who listed Anthropic as employer",
+  "$218,639 in gifts linked to Jon Ossoff",
+  "$212,999",
+  "To Ossoff Victory Fund, a joint fundraiser",
+  "$5,640",
+  "Direct to his Senate campaign",
+  "23 gifts by month, 20 donors in the study, Dec. 28, 2025 to Sept. 25, 2026",
+  "Dec.",
+  "Jan.",
+  "Feb.",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "Aug.",
+  "Sept.",
+  "2025",
+  "2026",
+  "May 2026",
+  "$100,000",
+  "Each gift is that person’s own money. Joint fundraisers may pass money to other recipients. A short mark keeps small gifts visible.",
+  "FEC reports for the posted series. The page explains differences from the original cards. Later filings can change the figures.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "givers": {
+   "value": "20",
+   "format": "int",
+   "shown": "20",
+   "source": "posted-compare",
+   "rows": [
+    "ossoff|1|People who gave"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"ossoff\", \"card\": \"1\", \"figure\": \"People who gave\"}"
+  },
+  "gifts": {
+   "value": "23",
+   "format": "int",
+   "shown": "23",
+   "source": "posted-compare",
+   "rows": [
+    "ossoff|1|Gifts"
+   ],
+   "arithmetic": "the one value of record_today over rows where {\"set\": \"ossoff\", \"card\": \"1\", \"figure\": \"Gifts\"}"
+  },
+  "gifts_total": {
+   "value": 218639.0,
+   "format": "cash",
+   "shown": "$218,639",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78",
+    "research/money-trace-20261126/extra/extra_lines.tsv:79",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ossoff\", \"refunded\": \"\"}"
+  },
+  "first": {
+   "value": "2025-12-28",
+   "format": "date",
+   "shown": "Dec. 28, 2025",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78",
+    "research/money-trace-20261126/extra/extra_lines.tsv:79",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "smallest of counted_on over rows where {\"set\": \"ossoff\", \"refunded\": \"\"}"
+  },
+  "last": {
+   "value": "2026-09-25",
+   "format": "date",
+   "shown": "Sept. 25, 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78",
+    "research/money-trace-20261126/extra/extra_lines.tsv:79",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "largest of counted_on over rows where {\"set\": \"ossoff\", \"refunded\": \"\"}"
+  },
+  "joint_total": {
+   "value": 212999.0,
+   "format": "cash",
+   "shown": "$212,999",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ossoff\", \"refunded\": \"\", \"committee\": [\"OSSOFF VICTORY FUND\"]}"
+  },
+  "own_total": {
+   "value": 5640.0,
+   "format": "cash",
+   "shown": "$5,640",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78",
+    "research/money-trace-20261126/extra/extra_lines.tsv:79",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"set\": \"ossoff\", \"refunded\": \"\", \"committee\": [\"JON OSSOFF FOR SENATE\"]}"
+  },
+  "count": {
+   "value": 23,
+   "format": "int",
+   "shown": "23",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78",
+    "research/money-trace-20261126/extra/extra_lines.tsv:79",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 218639.0,
+   "format": "cash",
+   "shown": "$218,639",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78",
+    "research/money-trace-20261126/extra/extra_lines.tsv:79",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "sum of amount_usd"
+  },
+  "first_month": {
+   "value": "2025-12",
+   "format": "monthyear",
+   "shown": "Dec. 2025",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78"
+   ],
+   "arithmetic": "month of the smallest counted_on"
+  },
+  "last_month": {
+   "value": "2026-09",
+   "format": "monthyear",
+   "shown": "Sept. 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "month of the largest counted_on"
+  },
+  "m2025-12.value": {
+   "value": 25.0,
+   "format": "cash",
+   "shown": "$25",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:78"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2025-12"
+  },
+  "m2025-12.month": {
+   "value": "2025-12",
+   "format": "month",
+   "shown": "Dec.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-01.value": {
+   "value": 15.0,
+   "format": "cash",
+   "shown": "$15",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/extra/extra_lines.tsv:79"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-01"
+  },
+  "m2026-01.month": {
+   "value": "2026-01",
+   "format": "month",
+   "shown": "Jan.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-02.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-02"
+  },
+  "m2026-02.month": {
+   "value": "2026-02",
+   "format": "month",
+   "shown": "Feb.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-03.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-03"
+  },
+  "m2026-03.month": {
+   "value": "2026-03",
+   "format": "month",
+   "shown": "March",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-04.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "posted-gifts",
+   "rows": [],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-04"
+  },
+  "m2026-04.month": {
+   "value": "2026-04",
+   "format": "month",
+   "shown": "April",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-05.value": {
+   "value": 100000.0,
+   "format": "cash",
+   "shown": "$100,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-05"
+  },
+  "m2026-05.month": {
+   "value": "2026-05",
+   "format": "month",
+   "shown": "May",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-06.value": {
+   "value": 12099.0,
+   "format": "cash",
+   "shown": "$12,099",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:10",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:11",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:12",
+    "research/money-trace-20261126/extra/extra_lines.tsv:80"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-06"
+  },
+  "m2026-06.month": {
+   "value": "2026-06",
+   "format": "month",
+   "shown": "June",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-07.value": {
+   "value": 74000.0,
+   "format": "cash",
+   "shown": "$74,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:13",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:15",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:16",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:14",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:17",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:18",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:19"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-07"
+  },
+  "m2026-07.month": {
+   "value": "2026-07",
+   "format": "month",
+   "shown": "July",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-08.value": {
+   "value": 3500.0,
+   "format": "cash",
+   "shown": "$3,500",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:2"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-08"
+  },
+  "m2026-08.month": {
+   "value": "2026-08",
+   "format": "month",
+   "shown": "Aug.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "m2026-09.value": {
+   "value": 29000.0,
+   "format": "cash",
+   "shown": "$29,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:3",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:20",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:21"
+   ],
+   "arithmetic": "sum of amount_usd where counted_on is in 2026-09"
+  },
+  "m2026-09.month": {
+   "value": "2026-09",
+   "format": "month",
+   "shown": "Sept.",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each month from 2025-12 to 2026-09"
+  },
+  "y2025": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2025 to 2026"
+  },
+  "y2026": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "calendar",
+   "rows": [],
+   "arithmetic": "each year from 2025 to 2026"
+  },
+  "peak_month": {
+   "value": "2026-05",
+   "format": "monthyear",
+   "shown": "May 2026",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "the month with the largest sum of amount_usd"
+  },
+  "peak_value": {
+   "value": 100000.0,
+   "format": "cash",
+   "shown": "$100,000",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "the largest monthly sum of amount_usd"
+  },
+  "peak_share": {
+   "value": 0.45737494225641356,
+   "format": "pct1",
+   "shown": "45.7%",
+   "source": "posted-gifts",
+   "rows": [
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:4",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:6",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:5",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:7",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:8",
+    "research/money-trace-20261126/dossier-ossoff/anthropic_lines.csv:9"
+   ],
+   "arithmetic": "peak_value / total"
+  }
+ }
+}

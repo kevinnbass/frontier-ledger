@@ -1,0 +1,205 @@
+{
+ "card": "section-402-resident-examiners",
+ "files_read": {
+  "data/tables/safe-ai-draft-documents.csv": "c20b7205bcdcd1c83a9bdb903c0a7dc29d42734f0b2c58743ec4a070c1fc064c",
+  "data/tables/safe-ai-draft-402.csv": "e70cd48b5f187ba3be9cb604ae936af0b1c173330d7b7ae7c743d2ae7401bfd8"
+ },
+ "texts": [
+  "Discussion draft • 402(d)",
+  "SAFE AI Act discussion draft would put “Resident examination teams” at each covered developer",
+  "2",
+  "minimum independent full exams per covered risk domain every 12 months after the transition",
+  "3",
+  "years at most between rotations of team members",
+  "Provision",
+  "Heading in the draft",
+  "402(d)(1)",
+  "Assignment",
+  "402(d)(2)",
+  "Rotation",
+  "402(d)(3)",
+  "Residence",
+  "402(d)(4)",
+  "Developer duties",
+  "Under 402(d)(3), the director would station team members on the premises on a continuous basis. The approved access plan would specify hours. Under 402(d)(4), the developer would provide workspace, notice of relevant meetings and access to them.",
+  "SAFE AI Act discussion draft, released Dec. 2, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "draft_name": {
+   "value": "SAFE AI Act",
+   "format": "raw",
+   "shown": "SAFE AI Act",
+   "source": "data/tables/safe-ai-draft-documents.csv",
+   "rows": [],
+   "arithmetic": "the one match of /\"safe-ai-act-draft\",\"([^,]+), discussion draft/ in data/tables/safe-ai-draft-documents.csv"
+  },
+  "rotation_years": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "data/tables/safe-ai-draft-402.csv",
+   "rows": [],
+   "arithmetic": "the one match of /\"(\\d+) years\"/ in data/tables/safe-ai-draft-402.csv"
+  },
+  "full_exams_per_year": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "data/tables/safe-ai-draft-402.csv",
+   "rows": [],
+   "arithmetic": "the one match of /; (\\d+) separate full examinations/ in data/tables/safe-ai-draft-402.csv"
+  },
+  "exam_period_months": {
+   "value": "12",
+   "format": "raw",
+   "shown": "12",
+   "source": "data/tables/safe-ai-draft-402.csv",
+   "rows": [],
+   "arithmetic": "the one match of /\"(\\d+)-month; \\d+ separate full examinations/ in data/tables/safe-ai-draft-402.csv"
+  },
+  "draft_date": {
+   "value": "2026-12-02",
+   "format": "date",
+   "shown": "Dec. 2, 2026",
+   "source": "safe-ai-draft-documents",
+   "rows": [
+    "safe-ai-act-draft"
+   ],
+   "arithmetic": "the one value of date over rows where {\"document_id\": \"safe-ai-act-draft\"}"
+  },
+  "d_heading": {
+   "value": "Resident examination teams",
+   "format": "raw",
+   "shown": "Resident examination teams",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)"
+   ],
+   "arithmetic": "the one value of heading over rows where {\"provision\": \"402(d)\"}"
+  },
+  "d": {
+   "value": "402(d)",
+   "format": "raw",
+   "shown": "402(d)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)"
+   ],
+   "arithmetic": "the one value of provision over rows where {\"provision\": \"402(d)\"}"
+  },
+  "d_paragraphs": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(1)",
+    "402(d)(2)",
+    "402(d)(3)",
+    "402(d)(4)"
+   ],
+   "arithmetic": "count of rows over rows where {\"provision\": [\"402(d)(1)\", \"402(d)(2)\", \"402(d)(3)\", \"402(d)(4)\"]}"
+  },
+  "d3": {
+   "value": "402(d)(3)",
+   "format": "raw",
+   "shown": "402(d)(3)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(3)"
+   ],
+   "arithmetic": "the one value of provision over rows where {\"provision\": \"402(d)(3)\"}"
+  },
+  "d4": {
+   "value": "402(d)(4)",
+   "format": "raw",
+   "shown": "402(d)(4)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(4)"
+   ],
+   "arithmetic": "the one value of provision over rows where {\"provision\": \"402(d)(4)\"}"
+  },
+  "r1.provision": {
+   "value": "402(d)(1)",
+   "format": "raw",
+   "shown": "402(d)(1)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(1)"
+   ],
+   "arithmetic": "column provision of row 1 in the table's order"
+  },
+  "r1.heading": {
+   "value": "Assignment",
+   "format": "raw",
+   "shown": "Assignment",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(1)"
+   ],
+   "arithmetic": "column heading of row 1 in the table's order"
+  },
+  "r2.provision": {
+   "value": "402(d)(2)",
+   "format": "raw",
+   "shown": "402(d)(2)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(2)"
+   ],
+   "arithmetic": "column provision of row 2 in the table's order"
+  },
+  "r2.heading": {
+   "value": "Rotation",
+   "format": "raw",
+   "shown": "Rotation",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(2)"
+   ],
+   "arithmetic": "column heading of row 2 in the table's order"
+  },
+  "r3.provision": {
+   "value": "402(d)(3)",
+   "format": "raw",
+   "shown": "402(d)(3)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(3)"
+   ],
+   "arithmetic": "column provision of row 3 in the table's order"
+  },
+  "r3.heading": {
+   "value": "Residence",
+   "format": "raw",
+   "shown": "Residence",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(3)"
+   ],
+   "arithmetic": "column heading of row 3 in the table's order"
+  },
+  "r4.provision": {
+   "value": "402(d)(4)",
+   "format": "raw",
+   "shown": "402(d)(4)",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(4)"
+   ],
+   "arithmetic": "column provision of row 4 in the table's order"
+  },
+  "r4.heading": {
+   "value": "Developer duties",
+   "format": "raw",
+   "shown": "Developer duties",
+   "source": "safe-ai-draft-402",
+   "rows": [
+    "402(d)(4)"
+   ],
+   "arithmetic": "column heading of row 4 in the table's order"
+  }
+ }
+}

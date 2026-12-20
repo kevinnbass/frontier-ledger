@@ -177,6 +177,20 @@
         "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2023/500026716.pdf"
       }
     ],
+    "house-intelligence-gifts": [
+      {
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "party": "R",
+        "state": "TX",
+        "side": "majority",
+        "seat_on_clerk_page": "8",
+        "employees_usd": "3500.00",
+        "pac_usd": "0.00",
+        "lobbyists_usd": "500.00",
+        "any_of_three": "yes"
+      }
+    ],
     "network-index": [
       {
         "id": "C001120",
@@ -218,7 +232,7 @@
         "party": "R",
         "kind": "Other records, such as public statements and bill mentions",
         "records": "In the story: trip or event with the network",
-        "note": "This site does not hold these rows. The kinds come from the story series’ current cover, “Anthropic’s network and Congress” (its table is pinned with the site’s sources as edition-network459-20261218, before this site joins its own gift records to it)."
+        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
       },
       {
         "view": "Anthropic alone",
@@ -359,6 +373,23 @@
         "member": "Dan Crenshaw",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "crenshaw",
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "chamber": "House",
+        "state": "TX",
+        "party": "R",
+        "anthropic_employee_usd": "3500.00",
+        "nvidia_employee_usd": "0.00",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/crenshaw",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

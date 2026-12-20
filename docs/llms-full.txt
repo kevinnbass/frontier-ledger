@@ -19,9 +19,9 @@ This is the full guide: everything in [llms.txt](https://kevinnbass.github.io/fr
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 16654336 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 120 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 23 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17117184 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 134 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 26 tables).
 
 ## Start here
 
@@ -52,12 +52,24 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [lutnick-hearing](data/tables/lutnick-hearing.md): One senator who spoke at the Lutnick hearing, with three lines of gifts. ([CSV](data/tables/lutnick-hearing.csv), 24 rows)
 - [lutnick-comparison](data/tables/lutnick-comparison.md): One senator not on Senate Banking, with three lines of gifts. ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
 - [anthropic-testimony](data/tables/anthropic-testimony.md): One hearing with a witness from Anthropic. ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
-- [hearings](data/tables/hearings.md): One selected congressional hearing with an official record or calendar entry. ([CSV](data/tables/hearings.csv), 32 rows)
+- [hearings](data/tables/hearings.md): One selected congressional hearing or meeting with an official record or calendar entry. ([CSV](data/tables/hearings.csv), 37 rows)
+- [safe-ai-draft-402](data/tables/safe-ai-draft-402.md): A provision of section 402 of the discussion draft or another provision on access, notice or civil penalties. ([CSV](data/tables/safe-ai-draft-402.csv), 26 rows)
+- [safe-ai-draft-documents](data/tables/safe-ai-draft-documents.md): A document published by the House members who released the discussion draft. ([CSV](data/tables/safe-ai-draft-documents.csv), 2 rows)
+- [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md): A group named in Rep. Trahan’s FRONTIER Act release as a speaker or a speaker’s affiliation. ([CSV](data/tables/frontier-act-statement-groups.csv), 9 rows)
+- [beijing-chip-records](data/tables/beijing-chip-records.md): A dated record in the published study’s figure on Beijing and its AI companies. ([CSV](data/tables/beijing-chip-records.csv), 62 rows)
+- [megaspeed-unshown](data/tables/megaspeed-unshown.md): A point about chips, sales, ownership or official steps that a published account says the record leaves open. ([CSV](data/tables/megaspeed-unshown.csv), 7 rows)
 - [rogue-ai-witnesses](data/tables/rogue-ai-witnesses.md): One witness at the Senate Homeland Security subcommittee hearing on rogue AI of Sept. 30, 2026, as the committee page lists them. ([CSV](data/tables/rogue-ai-witnesses.csv), 5 rows)
 - [ai-american-dream-witnesses](data/tables/ai-american-dream-witnesses.md): One witness at the Senate Banking hearing "AI and the American Dream" of June 11, 2026, as the committee page lists them. ([CSV](data/tables/ai-american-dream-witnesses.csv), 4 rows)
 - [house-ai-arms-race-witnesses](data/tables/house-ai-arms-race-witnesses.md): One witness at the House Foreign Affairs hearing of Jan. 14, 2026, as the House committee repository page lists them. ([CSV](data/tables/house-ai-arms-race-witnesses.csv), 3 rows)
 - [winning-ai-race-witnesses](data/tables/winning-ai-race-witnesses.md): One witness at the Senate Commerce hearing of May 8, 2025, as the printed hearing (S. Hrg. 119-143) lists them. ([CSV](data/tables/winning-ai-race-witnesses.csv), 4 rows)
 - [pause-bills-by-party](data/tables/pause-bills-by-party.md): One party of the members table: its members serving, and how many sponsor or cosponsor a data center pause bill. ([CSV](data/tables/pause-bills-by-party.csv), 3 rows)
+- [members-reached-by-date](data/tables/members-reached-by-date.md): One year end or the last gift date, with net personal gifts to committees linked to members. ([CSV](data/tables/members-reached-by-date.csv), 5 rows)
+- [committee-leaders-gifts](data/tables/committee-leaders-gifts.md): One chair or ranking member on the selected committees, with personal gifts to linked committees. ([CSV](data/tables/committee-leaders-gifts.csv), 8 rows)
+- [tao-lin-by-category](data/tables/tao-lin-by-category.md): One category in the gifts study’s whole-person count for Tao Lin. ([CSV](data/tables/tao-lin-by-category.csv), 8 rows)
+- [house-intelligence-gifts](data/tables/house-intelligence-gifts.md): One representative on the House Intelligence roster in the published gifts study. ([CSV](data/tables/house-intelligence-gifts.csv), 25 rows)
+- [house-intelligence-session-record](data/tables/house-intelligence-session-record.md): One official House account of the closed hearing with Jensen Huang. ([CSV](data/tables/house-intelligence-session-record.csv), 3 rows)
+- [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md): One selected example of a senator discussing federal restrictions on Anthropic in a hearing record. ([CSV](data/tables/pentagon-dispute-hearings.csv), 6 rows)
+- [political-money-parts](data/tables/political-money-parts.md): One component of the published political money figure, with its dates and type. ([CSV](data/tables/political-money-parts.csv), 7 rows)
 
 ### bills (`#/bills`)
 
@@ -101,6 +113,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [giving-by-employer-facts](data/tables/giving-by-employer-facts.md): One value from a study entry on selected employers, with its source and how the site obtained it. ([CSV](data/tables/giving-by-employer-facts.csv), 107 rows)
 - [money-by-month](data/tables/money-by-month.md): One monthly or quarterly bar or step for one series in the study's EM12 pictures. ([CSV](data/tables/money-by-month.csv), 131 rows)
 - [average-per-donor](data/tables/average-per-donor.md): One employer or the pool of 12 others on one of EM13's two bases for personal gifts to member-linked committees. ([CSV](data/tables/average-per-donor.csv), 28 rows)
+- [two-companies-by-member](data/tables/two-companies-by-member.md): One member on the November 26, 2026 roster. All 533 members appear, including those with zero in either or both employee gift columns. ([CSV](data/tables/two-companies-by-member.csv), 533 rows)
 
 ### kinds (`#/kinds`)
 
@@ -204,6 +217,7 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [posted-ads](data/tables/posted-ads.md): One counted outside ad line by committee and side, or (for Alaska) one spending line that names the campaign. ([CSV](data/tables/posted-ads.csv), 4645 rows)
 - [posted-california](data/tables/posted-california.md): One California filing or state gift: registration, quarterly report, payment to the lobbying firm or gift. ([CSV](data/tables/posted-california.csv), 15 rows)
 - [posted-public-first](data/tables/posted-public-first.md): One gift by Public First Action to a political committee, from the recipient's report. ([CSV](data/tables/posted-public-first.csv), 25 rows)
+- [published-money-facts](data/tables/published-money-facts.md): One amount, count, date or label from a published study, with a link to its source. ([CSV](data/tables/published-money-facts.csv), 35 rows)
 - [employer-comparison](data/tables/employer-comparison.md): One member of the November roster, with the positive balance (or zero) of gifts by employees and by associated PACs of five employers from January 2025, under the comparison's own rules. ([CSV](data/tables/employer-comparison.csv), 533 rows)
 - [posting-comparison](data/tables/posting-comparison.md): One outcome in one window of the draft study of posts on X, with counts and the published confidence interval. ([CSV](data/tables/posting-comparison.csv), 9 rows)
 - [background](data/tables/background.md): One person's career notes, keyed to the congressional and wider indexes. ([CSV](data/tables/background.csv), 1085 rows)
@@ -250,7 +264,7 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html): Chip licences. Table [h200-licence-applications](data/tables/h200-licence-applications.md).
 - [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html): Who said what. Table [huang-claims-by-day](data/tables/huang-claims-by-day.md).
 - [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html): Lutnick hearing. Table [lutnick-hearing](data/tables/lutnick-hearing.md).
-- [The index covers 32 congressional hearings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html): Hearings index. Table [hearings](data/tables/hearings.md).
+- [The index covers 37 congressional hearings and meetings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html): Hearings and meetings. Table [hearings](data/tables/hearings.md).
 - [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html): Before Congress. Table [anthropic-testimony](data/tables/anthropic-testimony.md).
 - [Two of five witnesses at a Senate hearing on rogue AI came from testing groups](analysis/rogue-ai-hearing.html): Rogue AI hearing. Table [rogue-ai-witnesses](data/tables/rogue-ai-witnesses.md).
 - [Senate Banking listed four witnesses for its hearing on AI and the American Dream](analysis/ai-american-dream-hearing.html): Banking AI hearing. Table [ai-american-dream-witnesses](data/tables/ai-american-dream-witnesses.md).
@@ -258,3 +272,13 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Four company leaders testified at a Senate Commerce hearing on AI](analysis/winning-ai-race-hearing.html): Senate hearing. Table [winning-ai-race-witnesses](data/tables/winning-ai-race-witnesses.md).
 - [21 of 259 Democrats and 1 of 271 Republicans sponsored or cosponsored a data center pause bill](analysis/pause-bills-by-party.html): Data center moratorium bills. Table [pause-bills-by-party](data/tables/pause-bills-by-party.md).
 - [Donors linked to OpenAI led in federal giving, followed by Anthropic](analysis/giving-by-employer.html): Giving by employer. Table [giving-by-employer](data/tables/giving-by-employer.md).
+- [SAFE AI Act discussion draft would put “Resident examination teams” at each covered developer](analysis/section-402-resident-examiners.html): Discussion draft • Section 402. Table [safe-ai-draft-402](data/tables/safe-ai-draft-402.md).
+- [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](analysis/frontier-supporters-funding.html): H.R. 9925 • July 28, 2026. Table [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md).
+- [The study classifies 25 of 62 dated records as “Beijing holds Nvidia back”](analysis/beijing-chip-policy.html): Beijing and its AI labs. Table [beijing-chip-records](data/tables/beijing-chip-records.md).
+- [The account found no document showing that chips sold to Megaspeed reached mainland China](analysis/megaspeed-record.html): The Megaspeed story • Through Nov. 26, 2026. Table [megaspeed-unshown](data/tables/megaspeed-unshown.md).
+- [Donors listing Anthropic gave to committees linked to 217 members, up from 16](analysis/members-reached.html): Personal gifts over time. Table [members-reached-by-date](data/tables/members-reached-by-date.md).
+- [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders](analysis/eight-leaders.html): Committee leaders. Table [committee-leaders-gifts](data/tables/committee-leaders-gifts.md).
+- [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](analysis/tao-lin.html): Tao Lin’s federal gifts. Table [tao-lin-by-category](data/tables/tao-lin-by-category.md).
+- [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html): House Intelligence. Table [house-intelligence-gifts](data/tables/house-intelligence-gifts.md).
+- [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html): Senate hearings. Table [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md).
+- [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html): Political money. Table [political-money-parts](data/tables/political-money-parts.md).

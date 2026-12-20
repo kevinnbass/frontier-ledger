@@ -331,7 +331,7 @@
         "filing_line": "382",
         "schedule": "SA11AI",
         "transaction": "11752757",
-        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/frozen_employee_gifts.tsv",
+        "source_table": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18/employee_gifts.tsv#L1335",
         "filing_url": "https://docquery.fec.gov/cgi-bin/forms/C00801431/2058713/",
         "record_key": "n-2058713-11752757",
         "archive_day": "20261204",
@@ -540,6 +540,23 @@
         "member": "Adam Gray",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "two-companies-by-member": [
+      {
+        "member_key": "gray",
+        "bioguide": "G000605",
+        "member": "Adam Gray",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "anthropic_employee_usd": "7600.00",
+        "nvidia_employee_usd": "2400.92",
+        "gifts_from": "2025-01-01",
+        "filings_through": "2026-12-09",
+        "roster_date": "2026-11-26",
+        "member_url": "https://kevinnbass.github.io/frontier-ledger/#/member/gray",
+        "source_url": "https://github.com/kevinnbass/members-claims-checked/blob/f973b23b8d19b3a017485c87a9e054dabb16b6e5/khanna_pause_new_ai_model_development_post_dec19_2026/README.md"
       }
     ]
   }

@@ -1,0 +1,411 @@
+{
+ "card": "public-first",
+ "files_read": {
+  "data/tables/super.csv": "ecde3698067938ae8b713511fc187e7d380d7e77044dfacb2a7adc6af54ffba8"
+ },
+ "texts": [
+  "Super PAC receipts",
+  "Public First reported $3,154,900 in six receipts from people listing Anthropic as employer",
+  "$3,154,900",
+  "Personal gifts Public First (FEC committee C00930503) reported from people who listed Anthropic as employer, May 4, 2026 to June 22, 2026",
+  "Each receipt, giver’s name as filed",
+  "AMODEI, DARIO",
+  "Received May 4, 2026",
+  "$1,000,000",
+  "LOFGREN, PETER",
+  "Received June 8, 2026",
+  "$999,900",
+  "KRAVEC, SHAUNA",
+  "Received June 11, 2026",
+  "$500,000",
+  "LEIKE, JAN",
+  "Received June 8, 2026",
+  "$400,000",
+  "JOSEPH, NICHOLAS",
+  "Received June 10, 2026",
+  "$250,000",
+  "JERMYN, ADAM",
+  "Received June 22, 2026",
+  "$5,000",
+  "Public First Action, the nonprofit Anthropic named in its announcements, is a different organization. None of these amounts enters the member profiles.",
+  "FEC reports of the Public First super PAC, receipts dated May 4, 2026 to June 22, 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "cid": {
+   "value": "C00930503",
+   "format": "raw",
+   "shown": "C00930503",
+   "source": "super",
+   "rows": [
+    "s-10",
+    "s-13",
+    "s-14",
+    "s-15",
+    "s-16",
+    "s-17"
+   ],
+   "arithmetic": "the one value of committee_id over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "d0": {
+   "value": "2026-05-04",
+   "format": "date",
+   "shown": "May 4, 2026",
+   "source": "super",
+   "rows": [
+    "s-10",
+    "s-13",
+    "s-14",
+    "s-15",
+    "s-16",
+    "s-17"
+   ],
+   "arithmetic": "smallest of date over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "d1": {
+   "value": "2026-06-22",
+   "format": "date",
+   "shown": "June 22, 2026",
+   "source": "super",
+   "rows": [
+    "s-10",
+    "s-13",
+    "s-14",
+    "s-15",
+    "s-16",
+    "s-17"
+   ],
+   "arithmetic": "largest of date over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "super",
+   "rows": [
+    "s-10",
+    "s-14",
+    "s-16",
+    "s-13",
+    "s-15",
+    "s-17"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 3154900.0,
+   "format": "cash",
+   "shown": "$3,154,900",
+   "source": "super",
+   "rows": [
+    "s-10",
+    "s-14",
+    "s-16",
+    "s-13",
+    "s-15",
+    "s-17"
+   ],
+   "arithmetic": "sum of amount_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "AMODEI, DARIO",
+   "format": "raw",
+   "shown": "AMODEI, DARIO",
+   "source": "super",
+   "rows": [
+    "s-10"
+   ],
+   "arithmetic": "column payer of rank 1 by amount_usd, descending"
+  },
+  "bar1.value": {
+   "value": 1000000.0,
+   "format": "cash",
+   "shown": "$1,000,000",
+   "source": "super",
+   "rows": [
+    "s-10"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar1.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "super",
+   "rows": [
+    "s-10"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar1.first": {
+   "value": "2026-05-04",
+   "format": "date",
+   "shown": "May 4, 2026",
+   "source": "super",
+   "rows": [
+    "s-10"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar1.last": {
+   "value": "2026-05-04",
+   "format": "date",
+   "shown": "May 4, 2026",
+   "source": "super",
+   "rows": [
+    "s-10"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar2.label": {
+   "value": "LOFGREN, PETER",
+   "format": "raw",
+   "shown": "LOFGREN, PETER",
+   "source": "super",
+   "rows": [
+    "s-14"
+   ],
+   "arithmetic": "column payer of rank 2 by amount_usd, descending"
+  },
+  "bar2.value": {
+   "value": 999900.0,
+   "format": "cash",
+   "shown": "$999,900",
+   "source": "super",
+   "rows": [
+    "s-14"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar2.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "super",
+   "rows": [
+    "s-14"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar2.first": {
+   "value": "2026-06-08",
+   "format": "date",
+   "shown": "June 8, 2026",
+   "source": "super",
+   "rows": [
+    "s-14"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar2.last": {
+   "value": "2026-06-08",
+   "format": "date",
+   "shown": "June 8, 2026",
+   "source": "super",
+   "rows": [
+    "s-14"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar3.label": {
+   "value": "KRAVEC, SHAUNA",
+   "format": "raw",
+   "shown": "KRAVEC, SHAUNA",
+   "source": "super",
+   "rows": [
+    "s-16"
+   ],
+   "arithmetic": "column payer of rank 3 by amount_usd, descending"
+  },
+  "bar3.value": {
+   "value": 500000.0,
+   "format": "cash",
+   "shown": "$500,000",
+   "source": "super",
+   "rows": [
+    "s-16"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar3.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "super",
+   "rows": [
+    "s-16"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar3.first": {
+   "value": "2026-06-11",
+   "format": "date",
+   "shown": "June 11, 2026",
+   "source": "super",
+   "rows": [
+    "s-16"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar3.last": {
+   "value": "2026-06-11",
+   "format": "date",
+   "shown": "June 11, 2026",
+   "source": "super",
+   "rows": [
+    "s-16"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar4.label": {
+   "value": "LEIKE, JAN",
+   "format": "raw",
+   "shown": "LEIKE, JAN",
+   "source": "super",
+   "rows": [
+    "s-13"
+   ],
+   "arithmetic": "column payer of rank 4 by amount_usd, descending"
+  },
+  "bar4.value": {
+   "value": 400000.0,
+   "format": "cash",
+   "shown": "$400,000",
+   "source": "super",
+   "rows": [
+    "s-13"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar4.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "super",
+   "rows": [
+    "s-13"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar4.first": {
+   "value": "2026-06-08",
+   "format": "date",
+   "shown": "June 8, 2026",
+   "source": "super",
+   "rows": [
+    "s-13"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar4.last": {
+   "value": "2026-06-08",
+   "format": "date",
+   "shown": "June 8, 2026",
+   "source": "super",
+   "rows": [
+    "s-13"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar5.label": {
+   "value": "JOSEPH, NICHOLAS",
+   "format": "raw",
+   "shown": "JOSEPH, NICHOLAS",
+   "source": "super",
+   "rows": [
+    "s-15"
+   ],
+   "arithmetic": "column payer of rank 5 by amount_usd, descending"
+  },
+  "bar5.value": {
+   "value": 250000.0,
+   "format": "cash",
+   "shown": "$250,000",
+   "source": "super",
+   "rows": [
+    "s-15"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar5.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "super",
+   "rows": [
+    "s-15"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar5.first": {
+   "value": "2026-06-10",
+   "format": "date",
+   "shown": "June 10, 2026",
+   "source": "super",
+   "rows": [
+    "s-15"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar5.last": {
+   "value": "2026-06-10",
+   "format": "date",
+   "shown": "June 10, 2026",
+   "source": "super",
+   "rows": [
+    "s-15"
+   ],
+   "arithmetic": "largest date"
+  },
+  "bar6.label": {
+   "value": "JERMYN, ADAM",
+   "format": "raw",
+   "shown": "JERMYN, ADAM",
+   "source": "super",
+   "rows": [
+    "s-17"
+   ],
+   "arithmetic": "column payer of rank 6 by amount_usd, descending"
+  },
+  "bar6.value": {
+   "value": 5000.0,
+   "format": "cash",
+   "shown": "$5,000",
+   "source": "super",
+   "rows": [
+    "s-17"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar6.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "super",
+   "rows": [
+    "s-17"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar6.first": {
+   "value": "2026-06-22",
+   "format": "date",
+   "shown": "June 22, 2026",
+   "source": "super",
+   "rows": [
+    "s-17"
+   ],
+   "arithmetic": "smallest date"
+  },
+  "bar6.last": {
+   "value": "2026-06-22",
+   "format": "date",
+   "shown": "June 22, 2026",
+   "source": "super",
+   "rows": [
+    "s-17"
+   ],
+   "arithmetic": "largest date"
+  }
+ }
+}

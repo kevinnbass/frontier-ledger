@@ -1637,6 +1637,15 @@ html{scroll-padding-top:110px}
 @media(max-width:730px){.brief-table td.amount{display:block;line-height:inherit}}
 /* on a phone a row is three columns; a column takes at least its longest word, so no word breaks inside a cell */
 @media(max-width:730px){.directory.brief-table tbody tr{grid-template-columns:repeat(3,minmax(min-content,1fr))}.directory.brief-table :is(th,td){overflow-wrap:break-word;word-break:normal}}
+/* Give a description the full row on a phone. Short items keep a compact layout. */
+@media(max-width:730px){
+  .directory.brief-table tbody tr:has(>td:not(.amount,.brief-short,.brief-date)){
+    grid-template-columns:repeat(2,minmax(min-content,1fr));align-items:start
+  }
+  .directory.brief-table tbody td:not(.amount,.brief-short,.brief-date),
+  .directory.brief-table tbody td:only-of-type{grid-column:1/-1}
+  .directory.brief-table tbody td:not(.amount,.brief-short,.brief-date){max-width:none;text-align:left}
+}
 
 /* The industry overview places the filed amounts beside the definitions that determine each comparison. */
 .employers-giving{margin:36px 0 56px}

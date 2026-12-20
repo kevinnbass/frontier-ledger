@@ -1,0 +1,238 @@
+{
+ "card": "lobbying",
+ "files_read": {
+  "data/tables/expense.csv": "f97a102a5433cd3d0b730c29f84083b483f9bb9e6e7efff3e694a30beae60b44"
+ },
+ "texts": [
+  "Lobbying expenses",
+  "Anthropic reported $8.77 million in lobbying expenses over seven quarters",
+  "$8.77 million",
+  "Expenses on Anthropic’s quarterly reports, 2025 Q1 through 2026 Q3",
+  "$2,110,000",
+  "The latest quarter, 2026 Q3, against $360,000 in 2025 Q1",
+  "Lobbying expenses by quarter, as reported",
+  "2025 Q1",
+  "$360,000",
+  "2025 Q2",
+  "$920,000",
+  "2025 Q3",
+  "$1,010,000",
+  "2025 Q4",
+  "$840,000",
+  "2026 Q1",
+  "$1,560,000",
+  "2026 Q2",
+  "$1,970,000",
+  "2026 Q3",
+  "$2,110,000",
+  "Anthropic includes payments to outside firms in its own expenses. Each quarter uses the latest company report in the study. The total excludes separate reports by those firms.",
+  "Anthropic’s quarterly lobbying reports filed April 21, 2025 to Oct. 20, 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "filed0": {
+   "value": "2025-04-21",
+   "format": "date",
+   "shown": "April 21, 2025",
+   "source": "expense",
+   "rows": [
+    "q-10",
+    "q-12",
+    "q-13",
+    "q-14",
+    "q-15",
+    "q-16",
+    "q-17"
+   ],
+   "arithmetic": "smallest of date"
+  },
+  "filed1": {
+   "value": "2026-10-20",
+   "format": "date",
+   "shown": "Oct. 20, 2026",
+   "source": "expense",
+   "rows": [
+    "q-10",
+    "q-12",
+    "q-13",
+    "q-14",
+    "q-15",
+    "q-16",
+    "q-17"
+   ],
+   "arithmetic": "largest of date"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "expense",
+   "rows": [
+    "q-10",
+    "q-12",
+    "q-13",
+    "q-14",
+    "q-15",
+    "q-16",
+    "q-17"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 8770000.0,
+   "format": "m2",
+   "shown": "$8.77 million",
+   "source": "expense",
+   "rows": [
+    "q-10",
+    "q-12",
+    "q-13",
+    "q-14",
+    "q-15",
+    "q-16",
+    "q-17"
+   ],
+   "arithmetic": "sum of amount_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "2025 Q1",
+   "format": "raw",
+   "shown": "2025 Q1",
+   "source": "expense",
+   "rows": [
+    "q-10"
+   ],
+   "arithmetic": "column quarter of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 360000.0,
+   "format": "cash",
+   "shown": "$360,000",
+   "source": "expense",
+   "rows": [
+    "q-10"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar2.label": {
+   "value": "2025 Q2",
+   "format": "raw",
+   "shown": "2025 Q2",
+   "source": "expense",
+   "rows": [
+    "q-12"
+   ],
+   "arithmetic": "column quarter of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 920000.0,
+   "format": "cash",
+   "shown": "$920,000",
+   "source": "expense",
+   "rows": [
+    "q-12"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar3.label": {
+   "value": "2025 Q3",
+   "format": "raw",
+   "shown": "2025 Q3",
+   "source": "expense",
+   "rows": [
+    "q-13"
+   ],
+   "arithmetic": "column quarter of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 1010000.0,
+   "format": "cash",
+   "shown": "$1,010,000",
+   "source": "expense",
+   "rows": [
+    "q-13"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar4.label": {
+   "value": "2025 Q4",
+   "format": "raw",
+   "shown": "2025 Q4",
+   "source": "expense",
+   "rows": [
+    "q-14"
+   ],
+   "arithmetic": "column quarter of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 840000.0,
+   "format": "cash",
+   "shown": "$840,000",
+   "source": "expense",
+   "rows": [
+    "q-14"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar5.label": {
+   "value": "2026 Q1",
+   "format": "raw",
+   "shown": "2026 Q1",
+   "source": "expense",
+   "rows": [
+    "q-15"
+   ],
+   "arithmetic": "column quarter of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 1560000.0,
+   "format": "cash",
+   "shown": "$1,560,000",
+   "source": "expense",
+   "rows": [
+    "q-15"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar6.label": {
+   "value": "2026 Q2",
+   "format": "raw",
+   "shown": "2026 Q2",
+   "source": "expense",
+   "rows": [
+    "q-16"
+   ],
+   "arithmetic": "column quarter of rank 6 in the order the spec gives"
+  },
+  "bar6.value": {
+   "value": 1970000.0,
+   "format": "cash",
+   "shown": "$1,970,000",
+   "source": "expense",
+   "rows": [
+    "q-16"
+   ],
+   "arithmetic": "column amount_usd"
+  },
+  "bar7.label": {
+   "value": "2026 Q3",
+   "format": "raw",
+   "shown": "2026 Q3",
+   "source": "expense",
+   "rows": [
+    "q-17"
+   ],
+   "arithmetic": "column quarter of rank 7 in the order the spec gives"
+  },
+  "bar7.value": {
+   "value": 2110000.0,
+   "format": "cash",
+   "shown": "$2,110,000",
+   "source": "expense",
+   "rows": [
+    "q-17"
+   ],
+   "arithmetic": "column amount_usd"
+  }
+ }
+}
