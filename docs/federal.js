@@ -38,7 +38,7 @@ const federal = (() => {
   const sourceRoot = 'https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/'+summary.revision+
     '/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record';
   const home = 'federal';
-  const viewLabels = {givers:'Givers',committees:'Committees',lines:'All lines',candidates:'Candidates','pac-members':'PAC by member','pac-other':'Other PAC payees'};
+  const viewLabels = {givers:'Givers',committees:'Committees',lines:'All lines',candidates:'Candidates','pac-members':'PAC by member','pac-other':'Other PAC payees',periods:'Committee reports'};
   const dates = 'Gifts dated '+givDate(givQ.from)+' onward, in reports received through '+givDate(givQ.received)+'.';
   const whose = 'Personal gifts by people who list Anthropic as employer. ';
   const own = 'The study counts personal gifts. The campaign ledger and the whole-person donor tables overlap with this count and use different rules. Keep them separate.';
@@ -116,7 +116,7 @@ const federal = (() => {
   const committeeInfo = new Map(committees.map(c=>[c.recipient_id,
     norm([c.recipient_id,c.name,...uniqueText(byCommittee.get(c.recipient_id),'committee_name')].join(' '))]));
   const memberSearch = new Map(people.map(m=>[m.id,norm([m.name,m.key,m.id].join(' '))]));
-  const filterFields = ['q','occupation','place','recipient','category','year','kind','member','giver','committee','unassigned'];
+  const filterFields = ['q','occupation','place','recipient','category','year','kind','member','giver','committee','unassigned','filer'];
   const anyFilters = q=>filterFields.some(k=>q[k]);
   // Search occupation at the group level, so a blank adjustment field cannot hide a refund.
   // Committee, category, year and kind restrict rows. Preserve all unassigned cents by default.
@@ -128,6 +128,7 @@ const federal = (() => {
       return (!q.year||r.year===q.year)&&(!q.category||r.category===q.category)&&
         (!q.kind||(q.kind==='adjustments'?!isGift(r):q.kind===r.kind_of_row))&&
         (!q.member||q.member===r.member_key)&&(!q.giver||q.giver===r.giver_id)&&
+        (!q.filer||giving.reports.filings[giving.reports.lines[r.line_no].file].filer===q.filer)&&
         (!q.committee||q.committee===r.recipient_id)&&(!q.unassigned||!r.recipient_id)&&
         fields.q(person.name)&&fields.place(person.place)&&(!q.occupation||person.job.some(fields.occupation))&&
         (!q.recipient||fields.recipient((committeeInfo.get(r.recipient_id)||'')+' '+(memberSearch.get(r.bioguide)||'')));
@@ -255,8 +256,10 @@ const federal = (() => {
     const exact=[q.member&&'Study member · '+(byKey.get(q.member)?.name||q.member),
       q.committee&&'Committee · '+(committeesById.get(q.committee)?.name||q.committee),
       q.giver&&'Giver · '+(donorsById.get(q.giver)?.name||q.giver),
+      q.filer&&'Filed by '+q.filer+' · The receiver can differ',
       q.unassigned&&'No unique committee'].filter(Boolean);
     return (exact.length?note('<b>'+esc(exact.join(' / '))+'</b>'):'')+
+      (q.filer&&Object.hasOwn(giving.periodIndex.names,q.filer)?note(periodDirectory.to(q.filer,'Filer’s own reports')+'. The date and amounts below belong to the study.'): '')+
       '<div class="fed-filter">'+(omit?'':find('Giver name','q')+find('Reported occupation','occupation')+find('City or state','place'))+
       (recipient?'':find('Committee, FEC ID or member','recipient'))+'</div>'+
       '<div class="fed-select">'+select('category','Giving channel or recipient category',choices)+fyear(lines)+
@@ -266,7 +269,7 @@ const federal = (() => {
       (q.category?caption('Category · '+esc(labels[q.category]||q.category)):'');
   };
   const chooser = view=>'<nav class="fed-nav" aria-label="Federal gift directory">'+Object.entries(viewLabels).map(([v,name])=>{
-    const separate=k=>k==='candidates'||k==='pac-members'||k==='pac-other';
+    const separate=k=>k==='candidates'||k==='pac-members'||k==='pac-other'||k==='periods';
     const q=(separate(v)||separate(view))?{}:{...cleanParams(query),kind:v==='lines'?query.kind:null};
     return '<a href="'+esc(destination(v,q))+'"'+(v===view?' aria-current="page"':'')+'>'+name+'</a>';
   }).join('')+'</nav>';
@@ -322,7 +325,8 @@ const federal = (() => {
     return `<li class="fed-rank" data-federal-id="${esc(r.id)}">
       <div class="fed-name"><small>Net rank ${count(r.rank)}</small>
         <a href="${href(path)}">${esc(r.name)}</a>
-        <small>${esc([place,job].filter(Boolean).join(' · '))}</small></div>
+        <small>${esc([place,job].filter(Boolean).join(' · '))}</small>
+        ${giver?'':periodDirectory.shortcut(r.id)}</div>
       <div class="fed-money"><b>${cash(r.amount)}</b><small>${rowsAt(scope,wordCount(r.gift_lines,'gift line'))}${r.rows>r.gift_lines?' · '+wordCount(r.rows-r.gift_lines,'adjustment'):''}</small></div>
       <div>${giver?wordCount(r.reach,'committee'):wordCount(r.givers,'giver group')}
         <small>${r.last?'Last gift · ':''}${latest(r.last)}</small></div>
@@ -347,6 +351,7 @@ const federal = (() => {
   }
   function directory(){
     const view=pick(viewLabels,query.view,'givers');
+    if(view===periodDirectory.view)return periodDirectory.render(chooser(view));
     if(view==='candidates')return candidateDirectory.render(chooser(view));
     if(view==='pac-members'||view==='pac-other')return pacDirectory.render(chooser(view));
     const all=selectRows(lines,query),rows=view==='committees'?all.filter(r=>r.recipient_id):all;
@@ -407,6 +412,7 @@ const federal = (() => {
       (changed.length?note('The study uses the employer as first filed for '+wordCount(changed.length,'gift')+' totaling '+
         cash(sum(changed))+'. The amended employer entry reads '+replacements+'. '+profileLink(rowPath(changed[0]),'See '+(changed.length===1?'the':'a')+' line')+'.'):'')+
       note(giver?reach:attribution)+categoryNote(rows)+
+      (giver?'':periodDirectory.entryPoint(obj.recipient_id))+
       '<div class="split equal"><section>'+band('By category')+categoryList(rows,q)+
       (giver?missingRecipients(rows,q):'')+'</section><section>'+band(giver?'Leading committees':'Leading giver groups')+leadersList(rows,giver,q)+'</section></div>'+
       band('Gift lines and adjustments',rowsAt(q,'Open in directory'))+
@@ -445,6 +451,7 @@ const federal = (() => {
         ['Image reference',imageNote(r,d)],
         ['Original FEC link',r.fec_url===d.fec_image_url?'':external(r.fec_url,fec,'textlink'),true]])+
       note(status[r.recipient_status])+categoryNote([r])+
+      periodDirectory.giftLinks(r,d)+
       (r.category==='held_for_nominee'||r.category==='joint_other'?note(attribution):'')+
       note(signed+(r.usd_as_filed?' The study reference can be a share or an adjusted balance. It can differ from the transaction on the filing. Use only the counted amount when adding rows.':''))+
       note(rowsAt({giver:g.giver_id,...(c?{committee:c.recipient_id}:{unassigned:1})},'Other lines in this group')+' · '+pin())+

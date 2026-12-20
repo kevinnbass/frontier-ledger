@@ -20,6 +20,9 @@ Note: Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings receive
 | giver_id | giving-givers | giver_id | 3398 | 0 |
 | recipient_id | giving-recipients | recipient_id | 3389 | 0 |
 | bioguide | members | bioguide | 1358 | 0 |
+| recipient_id | committee-period-totals | committee_id | 3389 | 0 |
+| fec_filer_id | committee-period-totals | committee_id | 3398 | 0 |
+| fec_filer_id,fec_file_number | committee-period-totals | committee_id,file_number | 3230 | 168 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

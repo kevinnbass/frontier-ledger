@@ -183,13 +183,21 @@ function methodsPage(){
 }
 
 const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which names every table and where to fetch it; https://kevinnbass.github.io/frontier-ledger/llms-full.txt adds what one row of each table is, and data/catalog.json what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
+const recordsURL='https://kevinnbass.github.io/frontier-ledger/data/political-records.json';
+const downloadSize=f=>f&&f.bytes?' ('+(f.bytes/1e6).toFixed(1)+' MB)':'';
+function recordsLink(){
+  const label='all tables in one JSON file'+downloadSize(window.agentFiles?.political_records);
+  if(window.ledgerFiles)return external(recordsURL,label);
+  return '<a class="external" download="political-records.json" href="./data/political-records.json">'+label+icon('download',14)+'</a>';
+}
 function agentBlock(){
   // sizes come from data/agentfiles.js, which tools/agentdata.cjs writes from the files it makes
   const pub='https://kevinnbass.github.io/frontier-ledger/',files=window.agentFiles||{},box='white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;margin:10px 0;padding:10px 12px;background:#f1efe8;border-radius:6px;font-size:14px;line-height:1.5';
-  const size=f=>f&&f.bytes?' ('+(f.bytes/1e6).toFixed(1)+' MB)':'';
+  const size=downloadSize;
   return note('Copy this prompt into any chatbot, then add your question.')+`<pre class="agentprompt" style="${box}">${esc(AGENT_PROMPT)}</pre>`+
     `<p><button class="btn subtle small" data-action="copy-prompt">${icon('link',16)}Copy prompt</button></p>`+
     note('Or give an AI tool one file: '+external(pub+'data/frontier-ledger.sqlite','all tables in one SQLite file'+size(files.sqlite))+' or '+external(pub+'data/frontier-ledger-data.zip','all tables as CSV files in one ZIP'+size(files.archive))+'.')+
+    note('The JSON download keeps identifiers and dollar amounts as text. '+external(pub+'data/README.md','Read one amount in Python')+'.')+
     note('A coding agent can fetch the SQLite file with this command:')+`<pre class="agentprompt" style="${box}">${esc('curl -LO '+pub+'data/frontier-ledger.sqlite')}</pre>`;
 }
 function dataPage(){
@@ -200,7 +208,7 @@ function dataPage(){
   const sponsorships=bills.flatMap(b=>b.backers.map(r=>({...personCsv(members.get(r.b)),...billCsv(b),role:r.role,date:r.date})));
   const reportsRows=bills.flatMap(b=>b.filings.map(uid=>({congress:b.congress,bill:b.bill,report:uid,quarter:reports[uid].quarter,posted:reports[uid].posted,form:reports[uid].form,registrant:reports[uid].registrant,
     in_house:reports[uid].internal,url:ldaForm(uid)})));
-  return container(headline('Research library','Download data','Download the CSV tables together or choose one below. The ZIP includes a guide to matching records across tables. Use the directories to export a filtered selection.',['<button class="btn primary" data-action="all">'+icon('download',17)+'Download all · ZIP</button>',link('methodology','Methodology','btn subtle'),shared()])+
+  return container(headline('Research library','Download data','Choose a CSV table below, download the ZIP with its field guide, or get '+recordsLink()+'. Use the directories to export a filtered selection.',['<button class="btn primary" data-action="all">'+icon('download',17)+'Download all · ZIP</button>',link('methodology','Methodology','btn subtle'),shared()])+
     band('Contributions',external(directoryURL(),'Printable directory','textlink'))+
     sheet('Member directory','All November seats, net amounts by source and member identifiers.','members',people,membersCsv)+
     sheet('Contribution ledger','Individual entries, returns, reported recipients and links to filings.','contributions',gifts,giftCsv)+
@@ -210,6 +218,7 @@ function dataPage(){
     federal.sheets(sheet)+
     candidateDirectory.sheet(sheet)+
     pacDirectory.sheets(sheet)+
+    periodDirectory.sheet(sheet)+
     band('Congress and lobbying')+
     sheet('Panel directory','Committee totals, reach, snapshot dates and source links.','panels',panels,panelCsv)+
     sheet('Committee assignments','Listed seats with matching and exclusion reasons. Vacancies are outside this list.','seats',seats)+
@@ -263,14 +272,18 @@ function downloadCSV({rows,mapper,name}){
 function bundleGuide(){
   return [
     'FRONTIER LEDGER','',
+    'All tables in one JSON file are available separately at '+recordsURL,
+    'Each row is an array of strings in column order. A blank stays empty. Read dollar amounts as exact decimals. See the field guide and Python example at https://kevinnbass.github.io/frontier-ledger/data/README.md.','',
     'Research snapshot. Roster as of '+studyDate+'. Check the website methodology for coverage, dates and qualifications.',
-    'Amounts in US dollars. Dates use year-month-day order. Preserve identifiers as text when importing these UTF-8 files.',
-    'A zero indicates no positive net amount in this series. A blank in an unavailable committee total means no usable matched roster.',
+    'Campaign amounts are in US dollars. Other funding lists retain their stated units. Dates can be years, months or full dates in year-month-day order. Preserve identifiers as text when importing these UTF-8 files.',
+    'In the campaign summary a zero indicates no positive net amount. A blank congressional panel total means no usable matched roster. An unavailable filing period has blank amounts.',
     '',
     'How to join the tables',
     ...federal.guide,
     ...candidateDirectory.guide,
     ...pacDirectory.guide,
+    ...spending.guide,
+    ...periodDirectory.guide(),
     '• Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.',
     '• Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.',
     '• LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.',
@@ -428,6 +441,16 @@ async function render(options={}){
     // A panel just used to open this page stays closed until the pointer leaves its section.
     for(const el of $$('#topnav .nav-item:hover'))el.classList.add('shut');
   }
+  if((page==='data'||(page==='federal'&&query.view===periodDirectory.view))&&!periodDirectory.ready()){
+    main.innerHTML=container('<div class="loading" role="status">Opening committee reports…</div>');
+    try{await periodDirectory.load();}
+    catch(e){
+      if(token===navToken)main.innerHTML=container(empty('The committee file could not load','Retry to open this edition. The gift records remain available.',
+        '<button class="btn primary" data-action="retry">Try again</button> '+link('federal','Federal gifts','btn subtle'),'h1'));
+      return;
+    }
+    if(token!==navToken)return;
+  }
   if((page==='network'||page==='data'||page==='kinds')&&!wide){
     main.innerHTML=container('<div class="loading" role="status">Opening the wider network records…</div>');
     try{await loadWider();}
@@ -506,7 +529,7 @@ function searchResults(input){
   const q=tidy(input);
   const box=$('#results');
   if(!q){
-    box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['congress','Capitol Ledger','The Congress section: contributions, members, committees and bills','building'],['government','Government','Former officials around Anthropic, dated events and lobbying reports','file'],['people','People','Everyone named in the tables, one page each','users'],['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['federal','Federal gifts','Givers, committees and signed lines','receipt'],['safety','AI safety funding','One funder’s grants, the testing groups it has awarded grants to and its ties to Anthropic','bars'],['chips','Chips and Nvidia','Dated events on exports of AI chips to China','calendar'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
+    box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['congress','Capitol Ledger','The Congress section: contributions, members, committees and bills','building'],['government','Government','Former officials around Anthropic, dated events and lobbying reports','file'],['people','People','Everyone named in the tables, one page each','users'],['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['federal','Federal gifts','Givers, committees and signed lines','receipt'],['federal?view=periods','Committee reports','All receipts and disbursements for the same dates','file'],['safety','AI safety funding','One funder’s grants, the testing groups it has awarded grants to and its ties to Anthropic','bars'],['safety/funders','Other funders','Search recommendations and project records across causes','receipt'],['chips','Chips and Nvidia','Dated events on exports of AI chips to China','calendar'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
     return;
   }
   const memberResults=searchRank(people,q,r=>r.name);
@@ -544,6 +567,8 @@ function searchResults(input){
     federal.search(q),
     candidateDirectory.search(q),
     pacDirectory.search(q),
+    spending.search(q),
+    periodDirectory.search(q),
     searchSection('Analysis',articles,s=>found(href('analysis/'+s.id),s.title,s.topic,'bars'),'',q,9),
     namedFormer?'':networkHeading,
     searchSection('State recipients',stateResults,r=>found(href('analysis/states',{payer:r.payer,q:r.name,section:'entries'}),r.name,statePayers[r.payer]+' · '+wordCount(r.n,'entry','entries'),'receipt'),'',q,5),
@@ -552,6 +577,7 @@ function searchResults(input){
     chipsFound(q),
     releaseFound(q),
     searchSection('AI safety grants',grantsFound,r=>found(href('safety/grants',{q}),r.org+' · '+usd(r.usd),clip(r.title,90)+' · '+date(r.date),'receipt'),'safety/grants',q,3),
+    safetyFunders.search(q),
     searchSection('Contribution records',filings,r=>found(href('ledger',{record:r.id}),cash(r.amount)+' · '+members.get(r.b).name,donorMap.get(r.donor).name+' · '+date(r.date),'receipt'),'ledger',q,3)
   ];
   const more=link('network','Search the wider network','textlink',{q});

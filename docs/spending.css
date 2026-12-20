@@ -1,0 +1,107 @@
+/* Independent spending shares the site’s typography and mobile table conventions. */
+.ie-announcement ~ .resultbar .sorter{width:min(100%,20rem);max-width:100%}
+.ie-announcement ~ .resultbar .sorter select{width:100%}
+@media screen and (max-width:730px) {
+ .ie-announcement ~ .resultbar{grid-template-columns:minmax(0,1fr)}
+ .ie-announcement ~ .resultbar .actions{flex-wrap:wrap}
+ .ie-announcement ~ .resultbar .sorter{max-width:100%;width:100%}
+ .ie-announcement ~ .resultbar .sorter select{width:100%}
+ .patterns-grid .adscol{grid-column:1/-1;min-width:0}
+ .sig-seat-races tbody tr{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+}
+@media screen and (min-width:731px) and (max-width:1023px) {
+ :is(.patterns-grid,.sig-seat-races) :is(table,tbody){display:block}
+ :is(.patterns-grid,.sig-seat-races) thead{position:absolute;overflow:hidden;clip:rect(1px,1px,1px,1px);width:1px;height:1px;white-space:nowrap}
+ :is(.patterns-grid,.sig-seat-races) thead:focus-within{position:relative;clip:auto;width:100%;height:auto;display:block;overflow:auto}
+ :is(.patterns-grid,.sig-seat-races) tbody tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:17px 0;gap:14px;align-items:start}
+ .patterns-grid tbody tr{grid-template-columns:minmax(220px,1.7fr) repeat(3,minmax(0,1fr))}
+ :is(.patterns-grid,.sig-seat-races) tbody :is(td,th){padding:0;text-align:left;white-space:normal}
+ :is(.patterns-grid,.sig-seat-races) th[scope=row]{grid-column:1/-1}
+ .patterns-grid tbody .moneycol:not(.adscol){width:auto}
+ .patterns-grid .adscol{grid-column:1;grid-row:2/span 3}
+ :is(.patterns-grid,.sig-seat-races) td[data-label]:before{content:attr(data-label);display:block;color:var(--muted);font-size:13px;font-weight:460;margin-bottom:5px}
+}
+.ie-code{white-space:nowrap}
+.ie .page-intro .lead{max-width:47em}
+.ie .ie-nav,.ie-next,.ie-announcement{display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap}
+.ie .ie-nav{border-bottom:1px solid var(--line);margin:0 0 22px;padding:10px 0;font-size:15px;font-weight:560;line-height:1.5}
+.ie .ie-nav a{padding:5px 0}
+.ie .ie-nav a[aria-current],.ie .ie-nav a:hover{color:var(--accent);box-shadow:inset 0 -2px}
+.ie-next{border-top:1px solid var(--line);margin-top:34px;padding-block:18px;font-size:15px}
+.ie-announcement{margin:16px 0 26px;background:var(--alt);padding:18px 22px;border-left:3px solid var(--teal)}
+.ie-announcement .note{flex-basis:100%;margin:0}
+.ie-figures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid var(--line);
+  padding:20px 0;margin:24px 0 16px;color:var(--ink);font-variant-numeric:tabular-nums}
+.ie-nav+.ie-figures{border-top:0;padding-top:0}
+.ie-figures>div{display:grid;align-content:start;grid-template-rows:auto auto 1fr;gap:7px;padding-inline:clamp(12px,2vw,28px);min-width:0}
+.ie-figures>div:first-child{padding-left:0}
+.ie-figures>div:last-child{padding-right:0}
+.ie-figures>div+div{border-left:1px solid var(--line)}
+.ie-figures dt{font-size:14px;font-weight:580;color:var(--body)}
+.ie-figures dd:not(.ie-description){font:520 clamp(24px,2.8vw,37px)/1.14 var(--serif);letter-spacing:-.035em}
+.ie-description,.ie-table small,.ie-adjust{display:block;color:var(--muted);font-size:13px;font-weight:460;line-height:1.45;white-space:normal}
+.ie-table small{margin-top:3px}
+.ie-bar{display:block;max-width:165px;margin-top:6px;background:var(--faint);height:4px;border-radius:2px;overflow:hidden}
+.ie-bar i{display:block;height:100%;background:var(--teal)}
+.ie-table .ie-name{display:flex;gap:13px;align-items:baseline}
+.ie-table .ie-rank{color:var(--teal);font:560 22px/1.15 var(--serif);min-width:22px;text-align:right;font-variant-numeric:tabular-nums}
+.ie-table th strong a{font-size:16px;font-weight:590;color:var(--ink)}
+.ie-table th strong a:hover{color:var(--accent)}
+.ie-table thead th{white-space:normal}
+.ie-table tbody th{width:24%;min-width:145px}
+.ie-table.ie-candidates tbody th{width:30%}
+.ie-table .ie-unranked{text-align:right;color:var(--muted);font-size:14px}
+.ie-table .moneycol small{max-width:15em;margin-left:auto}
+.ie-table.ie-items td:nth-child(2){width:25%}
+.ie-table.ie-items td:nth-child(4){width:22%}
+.ie-table.ie-items td:last-child{min-width:118px}
+.ie-table.ie-groups td:nth-child(2){width:24%}
+.ie .ie-filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ie-filters .filter-search{grid-column:span 2}
+.ie .ie-filters label{width:100%;min-width:0;max-width:none}
+.ie .ie-filters select{min-width:0}
+.ie-selection{margin-top:12px}
+.ie .fields dt,.ie .fields dd{overflow-wrap:anywhere}
+.ie .details .btn{margin:8px 0 16px}
+.ie .caption+.ie-table{margin-top:15px}
+.ie .ie-table+.note,.ie .ie-table+.details{margin-top:18px}
+.ie .band>.textlink{flex-shrink:0}
+.sig-seat-races .ie-adjust,.adscol .ie-adjust{white-space:normal}
+@media(max-width:1100px){
+  .ie .ie-filters{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .ie-table td,.ie-table th{padding-inline:9px}
+}
+@media(max-width:930px){
+  .ie .ie-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ie-table tbody td,.ie-table tbody th{padding-inline:7px}
+  .ie-table tbody td{font-size:14px}
+  .ie-table .ie-name{gap:7px}
+  .ie-figures dt{font-size:13px}
+}
+@media(max-width:790px){
+  .ie .ie-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:730px){
+  .ie .page-intro>.actions{max-width:none}
+  .ie .ie-nav{gap:5px 17px;font-size:14px}
+  .ie .ie-table tbody tr{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;align-items:start}
+  .ie .ie-table tbody tr>th,.ie .ie-table tbody tr>td{width:auto;padding:0;min-width:0}
+  .ie .ie-table tbody td,.ie .ie-table .ie-unranked{text-align:left;overflow-wrap:anywhere}
+  .ie .ie-table .moneycol small{margin-left:0}
+  .ie .ie-table.ie-reasons td:nth-child(2){grid-column:1/-1}
+  .ie .ie-table tbody td.moneycol{font-size:15px;white-space:normal}
+  .ie .ie-table .ie-name{gap:12px}
+  .ie .ie-table .ie-rank{text-align:left}
+  .ie-figures{grid-template-columns:1fr;gap:13px;margin-block:18px;padding-block:13px}
+  .ie-figures>div{padding-inline:0;gap:2px}
+  .ie-figures>div+div{border:0;border-top:1px solid var(--faint);padding-top:10px}
+  .ie-figures dd:not(.ie-description){font-size:26px}
+  .ie .ie-next{gap:12px}
+  .ie-announcement{padding:14px}
+}
+@media(max-width:430px){
+  .ie .ie-filters{gap:7px}
+  .ie .ie-filters select{font-size:13px}
+  .ie .ie-table tbody td.moneycol{font-size:14px}
+  .ie .band{align-items:start;flex-wrap:wrap}
+}

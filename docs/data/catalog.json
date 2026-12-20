@@ -15,6 +15,72 @@
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
       "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026. The ledger uses this table for the late receipts and net member totals."
     },
+    "safety_funders": {
+      "sff": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "d0d077a929307cded2d92fd264e923fc51ae59cb081c7144baa724b5f5013b0e",
+        "adapter_sha256": "16922a1b325e3988ced249ac67dd9480d3bebc8c7bdaa8488f06791edcca8c05",
+        "rows_sha256": "d886067b18b4477d9f4da40e09b046073744e90df585bea0ef0a9618b2abedd8",
+        "url": "https://survivalandflourishing.fund/recommendations",
+        "records": 736
+      },
+      "ea-funds": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "23215a5c5de6bc796dfe8a802b209b32cd3a11ea5992b9244d6f3e870e6bd9c5",
+        "adapter_sha256": "4d421f6fc1f80aba3c87a22d823beee74d2a13979d34958292d838240a9dac92",
+        "rows_sha256": "8218c5d5f862199b1e0d78c4289b2eb27308bffbad4e383279ebc5cdb2f57aab",
+        "url": "https://funds.effectivealtruism.org/grants",
+        "records": 1694
+      },
+      "manifund": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "9cb8acd7d0c71fa89a537c771c0416c58fcd827e08b1ca9c75385020a7aa81aa",
+        "adapter_sha256": "860c8bb7c217bb39f154ad7790cb1da5153b50d4fcb9a9752efb2f5f413821d2",
+        "rows_sha256": "8c842d9de0e13a6a171a04fb79cd6f6b0af45444239f07beb0b67f778fefc999",
+        "url": "https://manifund.org/projects",
+        "records": 3660
+      },
+      "schmidt": {
+        "captured": "2026-11-25 (projects) and 2026-12-20 (fellows)",
+        "manifest_sha256": "d11b5df0035da04c263ea556b23663dee27e3c565a549d0d75b97f0c7f750e83",
+        "adapter_sha256": "d85ab4fc72c50bb44bf3fbec3997ea97ff7317efee21064fa4c18d3f75215ddc",
+        "rows_sha256": "27c060acb1b843e29162c45ebd9827a826a22de28b4543ad98c05b195e463130",
+        "url": "https://www.schmidtsciences.org/trustworthy-ai/",
+        "records": 175
+      },
+      "bluedot": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "d5c6ce7093104fbdd62ebb8c3309882c45378de1c9c729ed4fd4d501ca0685bd",
+        "adapter_sha256": "9c8f02542f4049846a4d0403e2087c1c564f20eb1058bb92b0e23bebd06103c0",
+        "rows_sha256": "f31491a04498f3b4a6640491a46e723f756a70094e56c3e53bf194096f5864b6",
+        "url": "https://bluedot.org/grants/rapid",
+        "records": 1069
+      },
+      "fli": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "5c1d700e25e3ca683cd9157d74c8b049a9159b58b48c45983cb7a1068e24fd76",
+        "adapter_sha256": "5e34c686657d1c2c6018078b4c239527d42799fc95a13ea1067c05bc062d5ed3",
+        "rows_sha256": "2ad52167d68cfbe37ad313674197aecb5d5f0d45376d2b3efb761c653aff3cec",
+        "url": "https://futureoflife.org/our-work/grantmaking-work/",
+        "records": 181
+      },
+      "foresight": {
+        "captured": "2026-11-25 and 2026-12-20",
+        "manifest_sha256": "8e7ba752f987c276fed6be1f5508c49125477a39c13027aaeca92e30624ff913",
+        "adapter_sha256": "7af44654fb72846a707948d81e9592cf4135f672f4e973cd58084d267899c7fe",
+        "rows_sha256": "68c4df72b31cb48c316039b92903b9afc5d61c44df9be79dbdabf325a7f6028f",
+        "url": "https://foresight.org/grants/ai-science-safety-nodes-rfp/",
+        "records": 299
+      },
+      "tallinn": {
+        "captured": "2026-12-09",
+        "manifest_sha256": "128b1d63e7c8aac960195b82f23a11c68fc60fb7f3537539eeb2eea0a09db939",
+        "adapter_sha256": "f71ac3cf2a5cb1d31172c94e00e80055eafc66a581ec8dc4f33d93dae9fc670e",
+        "rows_sha256": "33a38e7c67838645b7149f1370950717c081b00a083bcf72eddb5a725b2ca13f",
+        "url": "https://jaan.info/philanthropy/donations.html",
+        "records": 1134
+      }
+    },
     "published-money": {
       "repository": "https://github.com/kevinnbass/anthropic-political-money-and-network",
       "commit": "d0b0a88362048bfe745facd6e3ddde09b616a275",
@@ -398,14 +464,102 @@
       "manifest_sha256": "d59be35ec2cfc6596a090d0840a95ee5b5cd87c49d7bebb594e927fcea9f0278",
       "coverage_from": "2026-04-03",
       "coverage_through": "2026-11-23"
+    },
+    "independent_spending": {
+      "revision": "7db42297480d23accc16817a5a671d116977312b",
+      "benchmarks": {
+        "members.csv": {
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/7db42297480d23accc16817a5a671d116977312b/docs/data/tables/members.csv",
+          "sha256": "c06d971adfbe74cbea7ff3edd95911b4e80d4ec0caf8d3eea5a3a9c90def24dc"
+        },
+        "money-and-actions.csv": {
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/7db42297480d23accc16817a5a671d116977312b/docs/data/tables/money-and-actions.csv",
+          "sha256": "920ba4f9ae30ebc1a51404493e606fbab9186f60de5a3e416d5e8db8050fdbc8"
+        },
+        "signals-committees.csv": {
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/7db42297480d23accc16817a5a671d116977312b/docs/data/tables/signals-committees.csv",
+          "sha256": "c2fb4fb08debe3043406cbb72fb8c5aab43465694643c5f3b83eacf7c5106dbc"
+        },
+        "signals-races.csv": {
+          "url": "https://github.com/kevinnbass/frontier-ledger/blob/7db42297480d23accc16817a5a671d116977312b/docs/data/tables/signals-races.csv",
+          "sha256": "368cc57350eace99656f379e9045e8e7fade89e3e1841155586243aab8d361e0"
+        }
+      },
+      "archive": {
+        "first": "2025-01-01",
+        "last": "2026-12-09",
+        "days": 708
+      },
+      "masters": {
+        "cm": {
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
+          "accessed": "2026-12-17",
+          "sha256": "37a5e7dd94485f8c21f99356e76deae4fea9fe8d87d6515518752bb5595a0e01"
+        },
+        "cn": {
+          "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip",
+          "accessed": "2026-12-17",
+          "sha256": "5bc7262e828edf973d97a5f07fe3d8d3e601fdbdad5cc5936c829e365cd80d28"
+        }
+      },
+      "filings": 301,
+      "report_basis": "Periodic filings through November 23, 2026 or November 30 for Abundant Future. Notices and letters provide context and checks only."
+    },
+    "committee_periods": {
+      "manifest_sha256": "c35adbd4c4fa3ac32217a8a19209cce6c96b26b86187fadba4f7e5481adae9f9",
+      "evidence": {
+        "filings.json.gz": {
+          "bytes": 3731305,
+          "sha256": "f367cf0706f020c53baa6488a441988d979b06b9d0abcec9f264fafb6bb6b8e3"
+        },
+        "roster.json": {
+          "bytes": 212934,
+          "sha256": "bd67e61cc6094aee96cca0b038485d7f78e93b3cc49889f2c248ad8d0926d9b2"
+        }
+      },
+      "master": {
+        "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
+        "date": "2026-11-26",
+        "member": "cm.txt",
+        "rows": 21126,
+        "sha256": "e6873901adc51580d73cfec89af4d6bfe4d5c03e45a4dcb062bf818187497ee9"
+      },
+      "archive": {
+        "url": "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/{day}.zip",
+        "start": "2025-01-01",
+        "end": "2026-12-09",
+        "days": 708,
+        "source": "Federal Election Commission daily electronic filing ZIP archives"
+      },
+      "giving_study": "0f689c336143c80369e2b74cca0f3b345b7da8db",
+      "fields": {
+        "F3": {
+          "check": [
+            59,
+            61
+          ],
+          "disbursements": 57,
+          "receipts": 46
+        },
+        "F3X": {
+          "check": [
+            45,
+            66
+          ],
+          "disbursements": 26,
+          "receipts": 24
+        },
+        "source": "FEC Form 3 and Form 3X period fields, electronic layouts 8.4 and 8.5"
+      },
+      "limit": "FEC electronic archives from January 1, 2025 through December 9, 2026. Each pair covers the full dates shown, including earlier starts for periods ending in 2025. The two amounts cover the whole committee, including whatever transfers it reported. Never add them to each other, to individual gifts or ads, or across linked committees. Blank amounts are unavailable. A filing gap alone does not show that a report was due."
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "af0bff3b635625fd93fd3b82cb774f3422164fb92d56f6145f2401b9868a55c0",
+  "data_sha256": "2caf60f2a2b9201ff22b820ff97eb380ae3023191531ce25c8a9171ec433d859",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1899820,
-    "sha256": "fec75ee98c2250e5685b17ef526159f9767c55d2a88b27d6ecd489b8d944dea7"
+    "bytes": 2970814,
+    "sha256": "7fb0dfe53464187b7e6b5a952e571a691ff94a1e1819a1458fd809ca8e541ae2"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -635,8 +789,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 22347776,
-    "sha256": "4ea6c8c1e1b29d8fb28dc61224dc25182d7f7a14ad5aa1396c6643c35cae8895",
+    "bytes": 32690176,
+    "sha256": "52c6c2b134899dabe0a6ca3e1f429f3464abbaaf452b4ab55b3d7b51a26a61b3",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -1587,6 +1741,44 @@
           "matched": 1358,
           "unmatched": 0,
           "note": "Only rows in the study's Members category carry this key."
+        },
+        {
+          "columns": [
+            "recipient_id"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 3389,
+          "unmatched": 0,
+          "note": "Study receiver or holder. Never infer from the filing committee. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "fec_filer_id"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 3398,
+          "unmatched": 0,
+          "note": "Filer of the cited document. It may act as an intermediary. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "fec_filer_id",
+            "fec_file_number"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id",
+            "file_number"
+          ],
+          "matched": 3230,
+          "unmatched": 168,
+          "note": "Only selected versions match. Preserve links to notices and earlier filings."
         }
       ],
       "columns": [
@@ -2725,7 +2917,34 @@
       "key": [
         "record_key"
       ],
-      "joins": [],
+      "joins": [
+        {
+          "columns": [
+            "profile_id"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 11,
+          "unmatched": 0,
+          "note": "This ID may be from a receipt if the payment lacks a payee ID. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "filer_id",
+            "file_number"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id",
+            "file_number"
+          ],
+          "matched": 11,
+          "unmatched": 0,
+          "note": "The full report and the item share an ID and filing number. The item is a separate measure."
+        }
+      ],
       "columns": [
         {
           "name": "record_key",
@@ -2979,6 +3198,295 @@
         }
       ],
       "note": "Use #/federal?view=pac-other&payment={record_key}. AnthroPAC reports cover April 3 through Nov. 23, 2026. Count only the PAC payment. The party subtotals use payee IDs on payments marked PTY with FEC type Y and party DEM or REP. A blank party stays unassigned. When the payment lacks an ID, profile_id is a separate reference from a receipt with a different date and address. Keep evidence_note with the profile. Recipient reports and amendments supply context only. An unmatched ID leaves receipt unconfirmed."
+    },
+    {
+      "name": "committee-period-totals",
+      "title": "Whole receipts and disbursements by filing period",
+      "one_row_is": "One filer and the period on its latest report for those dates, or one row with blank amounts when the archive has no such period for that filer.",
+      "page": "federal?view=periods",
+      "path": "data/tables/committee-period-totals.csv",
+      "about": "data/tables/committee-period-totals.md",
+      "rows": 6267,
+      "bytes": 3944357,
+      "sha256": "3d687a61dedb01e9a256669f2f01e1e3df1099c23c1767ac61d5c4cf07b361eb",
+      "key": [
+        "period_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "giving-recipients",
+          "to": [
+            "recipient_id"
+          ],
+          "matched": 5146,
+          "unmatched": 1121,
+          "note": "Receiver or holder when present. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "recipients",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 4165,
+          "unmatched": 2102,
+          "note": "Exact ID only. Name-only payees stay separate. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "outside-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 127,
+          "unmatched": 6140,
+          "note": "Receipts in this study cover selected sources. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "signals-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 79,
+          "unmatched": 6188,
+          "note": "An existing series can combine several periods. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "giving-candidates",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 2849,
+          "unmatched": 3418,
+          "note": "Use the dated campaign assignment in the candidate table. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        }
+      ],
+      "columns": [
+        {
+          "name": "period_key",
+          "type": "id",
+          "meaning": "Filer ID with the exact period dates, or an unavailable suffix for a coverage note."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC filer ID. For Public First Action Inc. this identifies an electioneering filer."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name in the November 26, 2026 FEC committee master. See filed_name for the report."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "Committee, filing intermediary only, or electioneering filer. A filer may act for someone else."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Reported gives a full signed pair. Unavailable means the archive lacks a qualifying pair."
+        },
+        {
+          "name": "coverage_from",
+          "type": "date",
+          "meaning": "First date covered by this report. A full period may begin before 2025."
+        },
+        {
+          "name": "coverage_through",
+          "type": "date",
+          "meaning": "Last date covered by this report. It varies by committee."
+        },
+        {
+          "name": "receipts_usd",
+          "type": "usd",
+          "meaning": "Signed total receipts for these dates, including all sources the committee reports."
+        },
+        {
+          "name": "disbursements_usd",
+          "type": "usd",
+          "meaning": "Signed total disbursements for the same dates. Voids can result in a negative amount."
+        },
+        {
+          "name": "last_period",
+          "type": "integer",
+          "meaning": "1 for the latest covered dates of this filer, 0 for earlier dates, blank if unavailable."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Coverage, amendment, sign or filing qualification. Absence alone says nothing about a duty to file."
+        },
+        {
+          "name": "filed_name",
+          "type": "string",
+          "meaning": "Committee name in the selected form record."
+        },
+        {
+          "name": "form",
+          "type": "id",
+          "meaning": "Electronic form code. N indicates an original, A an amendment and T a termination."
+        },
+        {
+          "name": "report_code",
+          "type": "id",
+          "meaning": "Report code in the selected Form 3 or Form 3X."
+        },
+        {
+          "name": "report_type",
+          "type": "string",
+          "meaning": "Meaning of that report code. Year-end reports still use only the period fields."
+        },
+        {
+          "name": "file_number",
+          "type": "id",
+          "meaning": "FEC file number of the selected version for these dates."
+        },
+        {
+          "name": "archive_day",
+          "type": "date",
+          "meaning": "First daily archive containing this version. The exact receipt time may differ."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Original electronic filing. The form follows the HDR record on physical line 2."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "FEC browser view of this version of the report."
+        },
+        {
+          "name": "format_version",
+          "type": "id",
+          "meaning": "FEC electronic layout version on the header."
+        },
+        {
+          "name": "receipts_field",
+          "type": "integer",
+          "meaning": "Field number starting at 1 on line 2. Form 3 uses 46, Form 3X uses 24."
+        },
+        {
+          "name": "disbursements_field",
+          "type": "integer",
+          "meaning": "Field number starting at 1 on line 2. Form 3 uses 57, Form 3X uses 26."
+        },
+        {
+          "name": "original_file",
+          "type": "id",
+          "meaning": "Original FEC file number for this period. An amendment refers to it in its header."
+        },
+        {
+          "name": "amendment_number",
+          "type": "integer",
+          "meaning": "Selected amendment sequence number or 0 for an original."
+        },
+        {
+          "name": "version_files",
+          "type": "list",
+          "meaning": "All observed file numbers for these dates, in order. Only the last supplies the pair. A vertical bar separates values."
+        },
+        {
+          "name": "version_numbers",
+          "type": "list",
+          "meaning": "Amendment sequence corresponding to version_files. Zero denotes the original. A vertical bar separates values."
+        },
+        {
+          "name": "version_forms",
+          "type": "list",
+          "meaning": "Filed forms in version order, including any change from Form 3 to Form 3X. A vertical bar separates values."
+        },
+        {
+          "name": "version_codes",
+          "type": "list",
+          "meaning": "Filed report codes in version order. A vertical bar separates values."
+        },
+        {
+          "name": "version_days",
+          "type": "list",
+          "meaning": "First daily archive for each version in version order. A vertical bar separates values."
+        },
+        {
+          "name": "skipped_amendments",
+          "type": "list",
+          "meaning": "Intermediate sequence numbers absent from these archives. No version is imputed. A vertical bar separates values."
+        },
+        {
+          "name": "gap_from",
+          "type": "date",
+          "meaning": "First uncovered day between the preceding report and this report, where applicable."
+        },
+        {
+          "name": "gap_through",
+          "type": "date",
+          "meaning": "Last uncovered day immediately before this report, where applicable."
+        },
+        {
+          "name": "context_files",
+          "type": "list",
+          "meaning": "When period totals are unavailable, other submissions in the archive for this filer. A vertical bar separates values."
+        },
+        {
+          "name": "context_forms",
+          "type": "list",
+          "meaning": "Filed forms for context_files. These supply no period totals. A vertical bar separates values."
+        },
+        {
+          "name": "context_days",
+          "type": "list",
+          "meaning": "First daily archive for each context filing, in the same order. A vertical bar separates values."
+        },
+        {
+          "name": "context_urls",
+          "type": "list",
+          "meaning": "Direct FEC electronic filings for those context documents, in the same order. A vertical bar separates values."
+        },
+        {
+          "name": "committee_type",
+          "type": "id",
+          "meaning": "Filer type from the November 26, 2026 committee master. It may have changed across reports."
+        },
+        {
+          "name": "master_line",
+          "type": "integer",
+          "meaning": "One-based line in cm.txt from the November 26, 2026 FEC committee master."
+        },
+        {
+          "name": "appears_in",
+          "type": "list",
+          "meaning": "Site sources for this ID. Giving-lines means filer. Giving-recipients means receiver or holder. A vertical bar separates values."
+        },
+        {
+          "name": "archive_through",
+          "type": "date",
+          "meaning": "Last daily FEC electronic filing archive checked. Paper filings are outside this series."
+        },
+        {
+          "name": "committee_url",
+          "type": "url",
+          "meaning": "FEC profile for the filer ID in the 2026 cycle."
+        },
+        {
+          "name": "filings_url",
+          "type": "url",
+          "meaning": "FEC filing index for the filer. Live listings can change after this edition."
+        }
+      ],
+      "note": "FEC electronic archives from January 1, 2025 through December 9, 2026. Each pair covers the full dates shown, including earlier starts for periods ending in 2025. The two amounts cover the whole committee, including whatever transfers it reported. Never add them to each other, to individual gifts or ads, or across linked committees. Blank amounts are unavailable. A filing gap alone does not show that a report was due. Read only the period fields. Keep selected transactions and cumulative amounts separate. A date overlap identifies a period only. Use the original report citations for individual gifts."
     },
     {
       "name": "panels",
@@ -4189,13 +4697,13 @@
     {
       "name": "money-and-actions",
       "title": "Money and actions",
-      "one_row_is": "One member or candidate: each kind of record's figure, the largest 30 days of employee giving, and the ads in the race.",
+      "one_row_is": "One member or candidate with measures for items naming that person.",
       "page": "patterns",
       "path": "data/tables/money-and-actions.csv",
       "about": "data/tables/money-and-actions.md",
       "rows": 535,
-      "bytes": 93070,
-      "sha256": "920ba4f9ae30ebc1a51404493e606fbab9186f60de5a3e416d5e8db8050fdbc8",
+      "bytes": 105203,
+      "sha256": "0ba299c68629c856340a569d1de894984d6311bb312aefeab9b8bc618597a439",
       "key": [
         "member_key"
       ],
@@ -4211,6 +4719,18 @@
           "matched": 533,
           "unmatched": 2,
           "note": "Partial by design: the two candidate rows are not members."
+        },
+        {
+          "columns": [
+            "candidate_id"
+          ],
+          "table": "independent-spending-by-candidate",
+          "to": [
+            "candidate_id"
+          ],
+          "matched": 17,
+          "unmatched": 0,
+          "note": "Named subjects only. A seat link alone has no candidate ID."
         }
       ],
       "columns": [
@@ -4232,7 +4752,7 @@
         {
           "name": "chamber",
           "type": "string",
-          "meaning": "House or Senate."
+          "meaning": "House or Senate for the member or candidate."
         },
         {
           "name": "state",
@@ -4302,47 +4822,57 @@
         {
           "name": "ads_race",
           "type": "string",
-          "meaning": "Race code of the race on file for the person's seat with ads by committees Public First Action gave money to (such as H-AZ-3 or S-OK); none on file when no race is on file in the period; blank otherwise."
+          "meaning": "Linked race for the person or seat. Use the separate role and row keys to tell the two links apart."
+        },
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "Resolved FEC ID for the named subject. Blank for a seat link alone."
+        },
+        {
+          "name": "spending_role",
+          "type": "string",
+          "meaning": "Named only, named and others, or seat only. Blank if the person has no positive item or seat context."
+        },
+        {
+          "name": "named_spending_rows",
+          "type": "list",
+          "meaning": "Keys in independent-spending-joins for spending naming this person. A vertical bar separates values."
+        },
+        {
+          "name": "race_context_rows",
+          "type": "list",
+          "meaning": "Keys in independent-spending-joins for other candidates in the race. These amounts stay outside this subject’s totals. A vertical bar separates values."
         },
         {
           "name": "ads_for_member_usd",
-          "type": "string",
-          "meaning": "Dollars of independent ads for this person, as filed by the committees Public First Action gave money to, all dates (before and after its first gift); a committee's whole filed spending, not money of Anthropic or Public First Action; or not yet checked."
+          "type": "usd",
+          "meaning": "Original items for this member or candidate across all dates, before adjustments."
         },
         {
           "name": "ads_against_member_usd",
-          "type": "string",
-          "meaning": "Dollars of independent ads against this person, as filed by the committees Public First Action gave money to, all dates (before and after its first gift); a committee's whole filed spending, not money of Anthropic or Public First Action; or not yet checked."
+          "type": "usd",
+          "meaning": "Original items against this member or candidate across all dates, before adjustments."
         },
         {
           "name": "ads_naming_member_on_or_after_first_gift_usd",
-          "type": "string",
-          "meaning": "Dollars of ads for plus ads against this person, as filed by the committees Public First Action gave money to, dated on or after its first gift to each committee; the committees' own filed spending, not Anthropic's money; or not yet checked."
-        },
-        {
-          "name": "ads_for_other_candidates",
-          "type": "list",
-          "meaning": "Other candidates in the race on file for this seat with ads for them by committees Public First Action gave money to, each with the filed dollar amount of all dates, separated by semicolons; or not yet checked."
-        },
-        {
-          "name": "ads_against_other_candidates",
-          "type": "list",
-          "meaning": "Other candidates in the race on file for this seat with ads against them by committees Public First Action gave money to, each with the filed dollar amount of all dates, separated by semicolons; or not yet checked."
-        },
-        {
-          "name": "committees_and_public_first_action_share",
-          "type": "list",
-          "meaning": "Each committee with ads in the race on file, with Public First Action's gifts to it as a percent of all the committee raised in the period read (a dash where not known), separated by semicolons."
-        },
-        {
-          "name": "traced_documented_usd",
           "type": "usd",
-          "meaning": "What the filings alone show of the ads in the race on file for this person's seat as traced to money from Anthropic, directly or through Public First Action; 0 where the filings show none."
+          "meaning": "Items for and against this subject from each spender’s first Public First Action receipt date, before adjustments."
         },
         {
-          "name": "traced_up_to_usd",
+          "name": "named_after_refunds_usd",
           "type": "usd",
-          "meaning": "A computed ceiling, not a payment: the most of the ads in the race on file for this person's seat that the research could trace to money from Anthropic, directly or through Public First Action; the ads can name other candidates and not this person, and no filing shows that money paid for them."
+          "meaning": "Original items naming this person, less documented refunds across all dates."
+        },
+        {
+          "name": "named_undisputed_usd",
+          "type": "usd",
+          "meaning": "Original items naming this person, less documented refunds and disputed follow-ups only."
+        },
+        {
+          "name": "named_adjustment_keys",
+          "type": "list",
+          "meaning": "Filing and physical line references for adjustments to amounts naming this subject. A vertical bar separates values."
         },
         {
           "name": "count_of_kinds_present",
@@ -4360,7 +4890,7 @@
           "meaning": "Keys of the kinds not yet checked, separated by spaces."
         }
       ],
-      "note": "Ad amounts are the filed spending of committees Public First Action gave money to, not Anthropic's or Public First Action's money; \"not yet checked\" is not zero; candidate rows have no bill, statement, letter, staff or lobbyist figures. The ads_race and traced columns are about the race on file for the person's seat; its ads can name other candidates and not this person (ads_for_member_usd and ads_against_member_usd say what names this person)."
+      "note": "Ads use all original items for and against that person, with a separate total from each committee’s first Public First Action receipt. Only that last total determines whether the category counts. Race context is navigation only. An unchecked kind stays distinct from zero."
     },
     {
       "name": "signals-chain",
@@ -4374,6 +4904,18 @@
       "sha256": "b7ed505805fb3a760396975a3faba49ca29985e5c5a64046293535504909c76b",
       "key": null,
       "joins": [
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "Transfer recipient. The announcements lack a receiving committee ID. One committee has many periods. Use only one selected date range per comparison. Do not sum rows after joining."
+        },
         {
           "columns": [
             "committee_id"
@@ -4423,23 +4965,44 @@
     {
       "name": "signals-races",
       "title": "Ads in races",
-      "one_row_is": "One committee's ads for or against one candidate in one race, with the traced range.",
+      "one_row_is": "One spending committee, race, candidate and side.",
       "page": "patterns",
       "path": "data/tables/signals-races.csv",
       "about": "data/tables/signals-races.md",
       "rows": 53,
-      "bytes": 10181,
-      "sha256": "368cc57350eace99656f379e9045e8e7fade89e3e1841155586243aab8d361e0",
+      "bytes": 32720,
+      "sha256": "c2507b338c1461e0447cf913c2f693888e8703c3f1e3e56c8ee3aac94ab91139",
       "key": [
-        "race",
-        "committee_id",
-        "candidate",
-        "side"
+        "race_row_key"
       ],
       "joins": [
         {
           "columns": [
+            "race_row_key"
+          ],
+          "table": "independent-spending-joins",
+          "to": [
+            "race_row_key"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "One group per race, spender, candidate and side. Repeated amounts across tables must be counted once."
+        },
+        {
+          "columns": [
+            "named_member_key"
+          ],
+          "table": "members",
+          "to": [
             "member_key"
+          ],
+          "matched": 16,
+          "unmatched": 0,
+          "note": "The roster member named in the spending item. Blank outside the roster."
+        },
+        {
+          "columns": [
+            "seat_member_key"
           ],
           "table": "members",
           "to": [
@@ -4447,7 +5010,31 @@
           ],
           "matched": 53,
           "unmatched": 0,
-          "note": "A race is filed under the seat's member; its ads often name other candidates (see candidate), so a joined row is not ads about that member."
+          "note": "Navigation to the November 26, 2026 officeholder only. Do not assign the spending to that person."
+        },
+        {
+          "columns": [
+            "candidate_page_key"
+          ],
+          "table": "money-and-actions",
+          "to": [
+            "member_key"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "The named candidate’s separate page where present, outside the roster."
+        },
+        {
+          "columns": [
+            "candidate_id"
+          ],
+          "table": "independent-spending-by-candidate",
+          "to": [
+            "candidate_id"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "The resolved FEC ID of the person named in these reports."
         },
         {
           "columns": [
@@ -4463,87 +5050,142 @@
       ],
       "columns": [
         {
-          "name": "race",
-          "type": "string",
-          "meaning": "Race code: chamber, state and district, such as H-AZ-1."
+          "name": "race_row_key",
+          "type": "id",
+          "meaning": "Race, spending committee, resolved candidate and side code. Joins independent-spending-joins."
         },
         {
-          "name": "member_key",
+          "name": "race",
           "type": "id",
-          "meaning": "Site key of the member or candidate whose race the row belongs to; not always the candidate named in the ads."
+          "meaning": "Office, state and House district in signals-races."
+        },
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "FEC ID matched to the named candidate in this race. Joins independent-spending-by-candidate."
+        },
+        {
+          "name": "named_member_key",
+          "type": "id",
+          "meaning": "Members.member_key for the named candidate only, using the roster’s FEC IDs. Blank for nonmembers."
+        },
+        {
+          "name": "seat_member_key",
+          "type": "id",
+          "meaning": "Member holding the covered seat on November 26, 2026. Used for race navigation only."
+        },
+        {
+          "name": "candidate_page_key",
+          "type": "id",
+          "meaning": "Separate site candidate key in money-and-actions where a nonmember has a candidate page."
         },
         {
           "name": "committee_id",
           "type": "id",
-          "meaning": "FEC ID of the committee that paid for the ads."
+          "meaning": "Spending committee’s FEC ID. Joins signals-committees.committee_id."
         },
         {
           "name": "committee",
           "type": "string",
-          "meaning": "Name of the committee that paid for the ads."
+          "meaning": "Spending committee named in the filed report."
         },
         {
-          "name": "paid_by",
+          "name": "direct_receipt_source",
           "type": "string",
-          "meaning": "Which payer gave money to this committee directly: Public First Action or Anthropic; the source of money inside Public First Action is unknown."
+          "meaning": "Source of direct receipts to the spending committee. No item-level allocation to a donor is documented."
         },
         {
           "name": "candidate",
           "type": "string",
-          "meaning": "The candidate named in the ads, as filed."
+          "meaning": "Name as shown on the frozen signals-races row."
         },
         {
           "name": "side",
           "type": "string",
-          "meaning": "Whether the ads were for or against the candidate."
+          "meaning": "For or against the named candidate. No inference about another candidate."
         },
         {
           "name": "amount_usd",
           "type": "usd",
-          "meaning": "The committee's ads in this race for or against the candidate, as filed."
+          "meaning": "Signed item amount in the published series, including estimates and unpaid balances."
         },
         {
-          "name": "documented_usd",
+          "name": "refunded_usd",
           "type": "usd",
-          "meaning": "The part the filings document as paid from the chain's money."
+          "meaning": "Amount the filing explains as refunded. This value is positive and already inside amount_usd."
         },
         {
-          "name": "proportional_low_usd",
+          "name": "disputed_usd",
           "type": "usd",
-          "meaning": "A computed estimate, not a payment: two fifths of the committee's Public First Action share of its receipts, times its ads in this race dated on or after its first gift."
+          "meaning": "Two later payments that may overlap the original amounts. Included in amount_usd."
         },
         {
-          "name": "proportional_high_usd",
+          "name": "after_refunds_usd",
           "type": "usd",
-          "meaning": "A computed estimate, not a payment: one half of the committee's Public First Action share of its receipts, times its ads in this race dated on or after its first gift."
+          "meaning": "Published amount less the explained refund. Still includes the disputed follow-ups."
         },
         {
-          "name": "up_to_usd",
+          "name": "undisputed_usd",
           "type": "usd",
-          "meaning": "A computed ceiling, not a payment: the most of this committee's ads in this race (dated on or after its first gift) that the research could trace to money from Anthropic, directly or through Public First Action; no filing shows that money paid for these ads."
+          "meaning": "Published amount less the explained refund and two disputed follow-ups only. Still includes estimates and unpaid items."
+        },
+        {
+          "name": "adjustment_keys",
+          "type": "list",
+          "meaning": "Filing numbers and physical lines for the refund or disputed items affecting this sum. A vertical bar separates values."
+        },
+        {
+          "name": "adjustment_urls",
+          "type": "list",
+          "meaning": "Official electronic filing links for the adjustments, in adjustment_keys order. A vertical bar separates values."
         },
         {
           "name": "on_or_after_first_gift_usd",
           "type": "usd",
-          "meaning": "Ads dated on or after the committee's first gift from the chain."
+          "meaning": "Part of this amount disseminated on or after the spender’s first reported Public First Action receipt."
         },
         {
           "name": "first",
           "type": "date",
-          "meaning": "Date of the first ad line."
+          "meaning": "Earliest dissemination date among these items."
         },
         {
           "name": "last",
           "type": "date",
-          "meaning": "Date of the last ad line."
+          "meaning": "Latest dissemination date among these items."
         },
         {
           "name": "reports_through",
           "type": "date",
-          "meaning": "Date through which reports were read."
+          "meaning": "Last coverage date of the selected reports from this spending committee."
+        },
+        {
+          "name": "scenario_note",
+          "type": "string",
+          "meaning": "The direct route and limits of the funding scenario on the historical amounts."
+        },
+        {
+          "name": "documented_usd",
+          "type": "usd",
+          "meaning": "Amount in this race row that the filings document as coming from Anthropic. Zero in this edition."
+        },
+        {
+          "name": "proportional_low_usd",
+          "type": "usd",
+          "meaning": "Race-only model estimate using 40% of the reported Public First Action share of receipts."
+        },
+        {
+          "name": "proportional_high_usd",
+          "type": "usd",
+          "meaning": "Race-only model estimate using 50% of that share. Neither estimate is a payment."
+        },
+        {
+          "name": "up_to_usd",
+          "type": "usd",
+          "meaning": "Race-only model ceiling. Committees can appear in several races, so these ceilings cannot be added."
         }
       ],
-      "note": "A row belongs to the race on file for a seat: member_key is the seat's member, or a candidate the site follows. The person the ads name is in candidate and is often not that member. The traced columns are computed readings, not payments."
+      "note": "Named and seat roles differ. Match race_row_key to independent-spending-joins for original rows and line keys. The historical proportional calculation uses the displayed direct share of receipts. Never sum race ceilings."
     },
     {
       "name": "signals-committees",
@@ -4598,22 +5240,22 @@
         {
           "name": "ads_for_usd",
           "type": "usd",
-          "meaning": "The committee's ads for candidates, as filed."
+          "meaning": "Original items for candidates, before adjustments and ranking exclusions."
         },
         {
           "name": "ads_against_usd",
           "type": "usd",
-          "meaning": "The committee's ads against candidates, as filed."
+          "meaning": "Original items against candidates, before adjustments and ranking exclusions."
         },
         {
           "name": "ads_on_or_after_first_gift_usd",
           "type": "usd",
-          "meaning": "The committee's ads dated on or after the first gift."
+          "meaning": "Original items dated on or after the first Public First Action receipt."
         },
         {
           "name": "ads_before_first_gift_usd",
           "type": "usd",
-          "meaning": "The committee's ads dated before the first gift."
+          "meaning": "Original items dated before the first Public First Action receipt."
         }
       ]
     },
@@ -4653,6 +5295,1092 @@
           "meaning": "Number of members with no race on file for this kind."
         }
       ]
+    },
+    {
+      "name": "independent-spending-by-candidate",
+      "title": "Independent spending by candidate",
+      "one_row_is": "One candidate named in independent spending reports.",
+      "page": "patterns?view=spending",
+      "path": "data/tables/independent-spending-by-candidate.csv",
+      "about": "data/tables/independent-spending-by-candidate.md",
+      "rows": 49,
+      "bytes": 70841,
+      "sha256": "7fbf5f85950730ad04bfef0c9f1f9d55f68bcac89c8e2c51f194a4c4d4cdda3a",
+      "key": [
+        "candidate_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "candidate_id"
+          ],
+          "table": "giving-candidates",
+          "to": [
+            "candidate_id"
+          ],
+          "matched": 34,
+          "unmatched": 15,
+          "note": "Partial overlap by FEC ID. Direct campaign entries form a separate series."
+        },
+        {
+          "columns": [
+            "named_member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 16,
+          "unmatched": 0,
+          "note": "The roster member named in the spending item. Blank outside the roster."
+        },
+        {
+          "columns": [
+            "seat_member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 49,
+          "unmatched": 0,
+          "note": "Navigation to the November 26, 2026 officeholder only. Do not assign the spending to that person."
+        },
+        {
+          "columns": [
+            "candidate_page_key"
+          ],
+          "table": "money-and-actions",
+          "to": [
+            "member_key"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "The named candidate’s separate page where present, outside the roster."
+        }
+      ],
+      "columns": [
+        {
+          "name": "rank",
+          "type": "integer",
+          "meaning": "Descending competition rank on ranked_usd. Equal totals tie. Blank if no qualifying item."
+        },
+        {
+          "name": "rank_status",
+          "type": "string",
+          "meaning": "Shows whether this candidate has a qualifying amount in the ranking subset."
+        },
+        {
+          "name": "rank_scope",
+          "type": "string",
+          "meaning": "Number of candidates and items represented in the subset and dollars included and omitted."
+        },
+        {
+          "name": "rank_label",
+          "type": "string",
+          "meaning": "Ranking filter and limits."
+        },
+        {
+          "name": "ranked_usd",
+          "type": "usd",
+          "meaning": "Qualifying amounts for and against this candidate combined. Neither side offsets the other."
+        },
+        {
+          "name": "ranked_support_usd",
+          "type": "usd",
+          "meaning": "Qualifying amount for this candidate."
+        },
+        {
+          "name": "ranked_opposition_usd",
+          "type": "usd",
+          "meaning": "Qualifying amount against this candidate."
+        },
+        {
+          "name": "support_rank",
+          "type": "integer",
+          "meaning": "Descending competition rank for support in the same subset. Blank for zero."
+        },
+        {
+          "name": "opposition_rank",
+          "type": "integer",
+          "meaning": "Descending competition rank for opposition in the same subset. Blank for zero."
+        },
+        {
+          "name": "share_of_ranked_pct",
+          "type": "number",
+          "meaning": "Percent of all qualifying spending, rounded to four decimal places. Blank for zero."
+        },
+        {
+          "name": "total_label",
+          "type": "string",
+          "meaning": "Scope of the published item series, which is broader than the ranked subset."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Signed item amount in the published series, including estimates and unpaid balances."
+        },
+        {
+          "name": "refunded_usd",
+          "type": "usd",
+          "meaning": "Amount the filing explains as refunded. This value is positive and already inside amount_usd."
+        },
+        {
+          "name": "disputed_usd",
+          "type": "usd",
+          "meaning": "Two later payments that may overlap the original amounts. Included in amount_usd."
+        },
+        {
+          "name": "after_refunds_usd",
+          "type": "usd",
+          "meaning": "Published amount less the explained refund. Still includes the disputed follow-ups."
+        },
+        {
+          "name": "undisputed_usd",
+          "type": "usd",
+          "meaning": "Published amount less the explained refund and two disputed follow-ups only. Still includes estimates and unpaid items."
+        },
+        {
+          "name": "adjustment_keys",
+          "type": "list",
+          "meaning": "Filing numbers and physical lines for the refund or disputed items affecting this sum. A vertical bar separates values."
+        },
+        {
+          "name": "adjustment_urls",
+          "type": "list",
+          "meaning": "Official electronic filing links for the adjustments, in adjustment_keys order. A vertical bar separates values."
+        },
+        {
+          "name": "support_usd",
+          "type": "usd",
+          "meaning": "Published sum for this candidate including items omitted from ranks."
+        },
+        {
+          "name": "opposition_usd",
+          "type": "usd",
+          "meaning": "Published sum against this candidate including items omitted from ranks."
+        },
+        {
+          "name": "support_share_pct",
+          "type": "number",
+          "meaning": "Support as a percent of the published item sum for this candidate."
+        },
+        {
+          "name": "opposition_share_pct",
+          "type": "number",
+          "meaning": "Opposition as a percent of the published item sum for this candidate."
+        },
+        {
+          "name": "on_or_after_usd",
+          "type": "usd",
+          "meaning": "Part of this amount disseminated on or after the spender’s first reported Public First Action receipt."
+        },
+        {
+          "name": "omitted_usd",
+          "type": "usd",
+          "meaning": "Published amount less the qualifying amount. Each excluded item has one reason."
+        },
+        {
+          "name": "omit_refund_usd",
+          "type": "usd",
+          "meaning": "Digital buy fully refunded according to the committee, with a zero amended notice and Schedule A offset. Excluded from ranks."
+        },
+        {
+          "name": "omit_estimate_usd",
+          "type": "usd",
+          "meaning": "Estimate or description referring to an estimate without a stated actual cost or partial payment. Excluded from ranks."
+        },
+        {
+          "name": "omit_unpaid_usd",
+          "type": "usd",
+          "meaning": "Unpaid estimate on the final report. Excluded from ranks."
+        },
+        {
+          "name": "omit_owed_usd",
+          "type": "usd",
+          "meaning": "Balance on Schedule D in the last report reviewed. Excluded from ranks."
+        },
+        {
+          "name": "omit_disputed_usd",
+          "type": "usd",
+          "meaning": "Disputed later payment on BE48 or BE49. Excluded from ranks."
+        },
+        {
+          "name": "omit_other_year_usd",
+          "type": "usd",
+          "meaning": "Designation for another election year. Excluded from ranks."
+        },
+        {
+          "name": "omitted_reasons",
+          "type": "list",
+          "meaning": "Reasons that apply to this candidate’s omitted items. A vertical bar separates values."
+        },
+        {
+          "name": "omitted_keys",
+          "type": "list",
+          "meaning": "All omitted record_key values from independent-spending-lines. A vertical bar separates values."
+        },
+        {
+          "name": "line_count",
+          "type": "integer",
+          "meaning": "Number of included items in the published series."
+        },
+        {
+          "name": "ranked_lines",
+          "type": "integer",
+          "meaning": "Number of items in the ranking subset."
+        },
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "FEC ID matched to the named candidate in this race. Joins independent-spending-by-candidate."
+        },
+        {
+          "name": "candidate",
+          "type": "string",
+          "meaning": "Name in the December 17, 2026 FEC candidate master."
+        },
+        {
+          "name": "party",
+          "type": "id",
+          "meaning": "Candidate party code in the same FEC master."
+        },
+        {
+          "name": "office",
+          "type": "id",
+          "meaning": "H for House, S for Senate."
+        },
+        {
+          "name": "state",
+          "type": "id",
+          "meaning": "Office state. Two-letter postal code."
+        },
+        {
+          "name": "district",
+          "type": "id",
+          "meaning": "FEC master district for the named candidate, 00 for Senate."
+        },
+        {
+          "name": "race",
+          "type": "id",
+          "meaning": "Office, state and House district, using the signals-races format."
+        },
+        {
+          "name": "master_line",
+          "type": "integer",
+          "meaning": "Physical row in cn.txt from the December 17, 2026 cn26.zip."
+        },
+        {
+          "name": "candidate_url",
+          "type": "url",
+          "meaning": "FEC profile for the resolved ID in the 2026 cycle."
+        },
+        {
+          "name": "named_member_key",
+          "type": "id",
+          "meaning": "Members.member_key for the named candidate only, using the roster’s FEC IDs. Blank for nonmembers."
+        },
+        {
+          "name": "seat_member_key",
+          "type": "id",
+          "meaning": "Member holding the covered seat on November 26, 2026. Used for race navigation only."
+        },
+        {
+          "name": "candidate_page_key",
+          "type": "id",
+          "meaning": "Separate site candidate key in money-and-actions where a nonmember has a candidate page."
+        },
+        {
+          "name": "first",
+          "type": "date",
+          "meaning": "Earliest dissemination date among these items."
+        },
+        {
+          "name": "last",
+          "type": "date",
+          "meaning": "Latest dissemination date among these items."
+        },
+        {
+          "name": "committee_ids",
+          "type": "list",
+          "meaning": "Spending committees reporting items on this candidate. A vertical bar separates values."
+        },
+        {
+          "name": "filed_candidate_ids",
+          "type": "list",
+          "meaning": "Distinct nonblank Schedule E IDs on this candidate’s items before resolution. A vertical bar separates values."
+        },
+        {
+          "name": "missing_filed_ids",
+          "type": "integer",
+          "meaning": "Items with no candidate ID as filed. Check identity_basis in the item table."
+        },
+        {
+          "name": "election_codes",
+          "type": "list",
+          "meaning": "Distinct election designations on the candidate’s items. A vertical bar separates values."
+        },
+        {
+          "name": "master_url",
+          "type": "url",
+          "meaning": "FEC link for cn26.zip. Use the December 17, 2026 version for master_line."
+        },
+        {
+          "name": "identity_urls",
+          "type": "list",
+          "meaning": "Supporting registration records, notices or earlier reports for the named candidate. A vertical bar separates values."
+        },
+        {
+          "name": "filing_urls",
+          "type": "list",
+          "meaning": "Selected reports supplying this candidate’s items. A vertical bar separates values."
+        },
+        {
+          "name": "record_keys",
+          "type": "list",
+          "meaning": "Underlying record_key values from independent-spending-lines. Count each item once. A vertical bar separates values."
+        },
+        {
+          "name": "race_row_keys",
+          "type": "list",
+          "meaning": "Corresponding independent-spending-joins rows. A vertical bar separates values."
+        }
+      ],
+      "note": "Qualifying amounts for and against combine without offset. Ranking excludes refunds, disputed follow-ups, estimates, unpaid balances and other election years. Original and adjusted amounts stay separate. The series covers only the listed committees and races."
+    },
+    {
+      "name": "independent-spending-lines",
+      "title": "Independent spending lines",
+      "one_row_is": "One item in the original independent spending series, keyed by FEC filing and physical line.",
+      "page": "patterns?view=spending-lines",
+      "path": "data/tables/independent-spending-lines.csv",
+      "about": "data/tables/independent-spending-lines.md",
+      "rows": 411,
+      "bytes": 519177,
+      "sha256": "01c2937a3bbc195f2fd71a3616650a53c3bd7efa0ea6114483cd3ca365f92cb8",
+      "key": [
+        "record_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "committee_id",
+            "file_number"
+          ],
+          "table": "committee-period-totals",
+          "to": [
+            "committee_id",
+            "file_number"
+          ],
+          "matched": 411,
+          "unmatched": 0,
+          "note": "The full report and the item share an ID and filing number. The item is a separate measure."
+        },
+        {
+          "columns": [
+            "race_row_key"
+          ],
+          "table": "independent-spending-joins",
+          "to": [
+            "race_row_key"
+          ],
+          "matched": 411,
+          "unmatched": 0,
+          "note": "One group per race, spender, candidate and side. Repeated amounts across tables must be counted once."
+        },
+        {
+          "columns": [
+            "named_member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 68,
+          "unmatched": 0,
+          "note": "The roster member named in the spending item. Blank outside the roster."
+        },
+        {
+          "columns": [
+            "seat_member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 411,
+          "unmatched": 0,
+          "note": "Navigation to the November 26, 2026 officeholder only. Do not assign the spending to that person."
+        },
+        {
+          "columns": [
+            "candidate_page_key"
+          ],
+          "table": "money-and-actions",
+          "to": [
+            "member_key"
+          ],
+          "matched": 32,
+          "unmatched": 0,
+          "note": "The named candidate’s separate page where present, outside the roster."
+        },
+        {
+          "columns": [
+            "candidate_id"
+          ],
+          "table": "independent-spending-by-candidate",
+          "to": [
+            "candidate_id"
+          ],
+          "matched": 411,
+          "unmatched": 0,
+          "note": "The resolved FEC ID of the person named in these reports."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "signals-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 411,
+          "unmatched": 0,
+          "note": "The spending committee."
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_key",
+          "type": "id",
+          "meaning": "FEC file number and one-based physical line including the header. Transaction IDs alone can repeat."
+        },
+        {
+          "name": "race_row_key",
+          "type": "id",
+          "meaning": "Race, spending committee, resolved candidate and side code. Joins independent-spending-joins."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "Spending committee’s FEC ID. Joins signals-committees.committee_id."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name of the spending committee. The filings do not identify whose funds covered a particular item."
+        },
+        {
+          "name": "committee_url",
+          "type": "url",
+          "meaning": "FEC committee profile."
+        },
+        {
+          "name": "vendor",
+          "type": "string",
+          "meaning": "Vendor on Schedule E or creditor for the debt balance."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "Purpose as filed on the schedule that supplies the amount."
+        },
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "FEC ID matched to the named candidate in this race. Joins independent-spending-by-candidate."
+        },
+        {
+          "name": "candidate",
+          "type": "string",
+          "meaning": "Name in the December 17, 2026 FEC candidate master."
+        },
+        {
+          "name": "party",
+          "type": "id",
+          "meaning": "Candidate party code in the same FEC master."
+        },
+        {
+          "name": "office",
+          "type": "id",
+          "meaning": "H for House, S for Senate."
+        },
+        {
+          "name": "state",
+          "type": "id",
+          "meaning": "Office state. Two-letter postal code."
+        },
+        {
+          "name": "district",
+          "type": "id",
+          "meaning": "District on Schedule E. Senate entries may be blank or 00."
+        },
+        {
+          "name": "race",
+          "type": "id",
+          "meaning": "Office, state and House district, using the signals-races format."
+        },
+        {
+          "name": "master_line",
+          "type": "integer",
+          "meaning": "Physical row in cn.txt from the December 17, 2026 cn26.zip."
+        },
+        {
+          "name": "candidate_url",
+          "type": "url",
+          "meaning": "FEC profile for the resolved ID in the 2026 cycle."
+        },
+        {
+          "name": "named_member_key",
+          "type": "id",
+          "meaning": "Members.member_key for the named candidate only, using the roster’s FEC IDs. Blank for nonmembers."
+        },
+        {
+          "name": "seat_member_key",
+          "type": "id",
+          "meaning": "Member holding the covered seat on November 26, 2026. Used for race navigation only."
+        },
+        {
+          "name": "candidate_page_key",
+          "type": "id",
+          "meaning": "Separate site candidate key in money-and-actions where a nonmember has a candidate page."
+        },
+        {
+          "name": "candidate_as_filed",
+          "type": "string",
+          "meaning": "Last and first name on the cited Schedule E item, retaining filed capitalization."
+        },
+        {
+          "name": "candidate_id_as_filed",
+          "type": "id",
+          "meaning": "Candidate ID on that Schedule E item. Left blank where missing."
+        },
+        {
+          "name": "committee_field_as_filed",
+          "type": "id",
+          "meaning": "Schedule E field 26. Its meaning varies by filing. It is not a reliable candidate key by itself."
+        },
+        {
+          "name": "identity_basis",
+          "type": "string",
+          "meaning": "Basis for resolving the candidate ID. Also checked against the master name and race."
+        },
+        {
+          "name": "identity_notice",
+          "type": "id",
+          "meaning": "Filing and physical line of the matching notice supplying the candidate ID, if used."
+        },
+        {
+          "name": "identity_urls",
+          "type": "list",
+          "meaning": "Supporting registration records, notices or earlier reports for the named candidate. A vertical bar separates values."
+        },
+        {
+          "name": "candidate_source",
+          "type": "id",
+          "meaning": "Schedule E record supplying name, side and date. For the debt this is an earlier memo."
+        },
+        {
+          "name": "candidate_source_url",
+          "type": "url",
+          "meaning": "Original electronic filing that contains candidate_source."
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "meaning": "For or against the named candidate. No inference about another candidate."
+        },
+        {
+          "name": "side_code",
+          "type": "id",
+          "meaning": "Filed S for support or O for opposition."
+        },
+        {
+          "name": "election_code",
+          "type": "id",
+          "meaning": "Election designation as filed, including the year. Kept separately from the dissemination date."
+        },
+        {
+          "name": "election_detail",
+          "type": "string",
+          "meaning": "Other election text supplied on Schedule E."
+        },
+        {
+          "name": "dissemination_date",
+          "type": "date",
+          "meaning": "Date the communication ran, from the cited Schedule E."
+        },
+        {
+          "name": "expenditure_date",
+          "type": "date",
+          "meaning": "Expense date as filed. Blank for unpaid items, debt and in-kind production."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Signed item amount in the published series, including estimates and unpaid balances."
+        },
+        {
+          "name": "refunded_usd",
+          "type": "usd",
+          "meaning": "Amount the filing explains as refunded. This value is positive and already inside amount_usd."
+        },
+        {
+          "name": "disputed_usd",
+          "type": "usd",
+          "meaning": "Two later payments that may overlap the original amounts. Included in amount_usd."
+        },
+        {
+          "name": "after_refunds_usd",
+          "type": "usd",
+          "meaning": "Published amount less the explained refund. Still includes the disputed follow-ups."
+        },
+        {
+          "name": "undisputed_usd",
+          "type": "usd",
+          "meaning": "Published amount less the explained refund and two disputed follow-ups only. Still includes estimates and unpaid items."
+        },
+        {
+          "name": "basis",
+          "type": "string",
+          "meaning": "Nonmemo item, in-kind production, unpaid memo or final debt balance."
+        },
+        {
+          "name": "first_gift",
+          "type": "date",
+          "meaning": "First Public First Action receipt in the committee’s selected reports."
+        },
+        {
+          "name": "on_or_after_usd",
+          "type": "usd",
+          "meaning": "Part of this amount disseminated on or after the spender’s first reported Public First Action receipt."
+        },
+        {
+          "name": "reports_through",
+          "type": "date",
+          "meaning": "Last coverage date of the selected reports from this spending committee."
+        },
+        {
+          "name": "rank_class",
+          "type": "string",
+          "meaning": "Ranked or an omission for a refund, estimate, unpaid memo, debt, disputed follow-up or other year."
+        },
+        {
+          "name": "rank_note",
+          "type": "string",
+          "meaning": "Reason for including or omitting this item from the ranking subset."
+        },
+        {
+          "name": "ranked_amount_usd",
+          "type": "usd",
+          "meaning": "Item amount counted in the candidate ranking. Zero for omitted items."
+        },
+        {
+          "name": "file_number",
+          "type": "id",
+          "meaning": "FEC report number in the saved daily archive."
+        },
+        {
+          "name": "line_number",
+          "type": "integer",
+          "meaning": "Physical line in that report, starting with the header as line 1."
+        },
+        {
+          "name": "transaction_id",
+          "type": "id",
+          "meaning": "Filed transaction ID in this report. Use record_key to distinguish reuse across reports."
+        },
+        {
+          "name": "schedule",
+          "type": "id",
+          "meaning": "SE for a Schedule E item or SD10 for an outstanding Schedule D balance."
+        },
+        {
+          "name": "memo_code",
+          "type": "id",
+          "meaning": "Memo flag on the amount source. An X marks a memo."
+        },
+        {
+          "name": "memo_text",
+          "type": "string",
+          "meaning": "Memo text on that source, if present."
+        },
+        {
+          "name": "form",
+          "type": "id",
+          "meaning": "FEC form and version type. A denotes amendment, N original and T termination."
+        },
+        {
+          "name": "report_code",
+          "type": "id",
+          "meaning": "FEC periodic report code."
+        },
+        {
+          "name": "coverage_from",
+          "type": "date",
+          "meaning": "First day covered by the report supplying the amount."
+        },
+        {
+          "name": "coverage_to",
+          "type": "date",
+          "meaning": "Last day covered by this report. A prior communication can be paid during this period."
+        },
+        {
+          "name": "signed_date",
+          "type": "date",
+          "meaning": "Date on the report signature."
+        },
+        {
+          "name": "archive_day",
+          "type": "date",
+          "meaning": "Day of the saved FEC archive containing this report."
+        },
+        {
+          "name": "original_file",
+          "type": "id",
+          "meaning": "Original filing number for the report series."
+        },
+        {
+          "name": "amendment",
+          "type": "integer",
+          "meaning": "Version number on the filing header, with zero for the original."
+        },
+        {
+          "name": "earlier_files",
+          "type": "list",
+          "meaning": "Earlier saved filings for this report in filing order. A vertical bar separates values."
+        },
+        {
+          "name": "earlier_urls",
+          "type": "list",
+          "meaning": "Original electronic filings corresponding to earlier_files. A vertical bar separates values."
+        },
+        {
+          "name": "amendment_urls",
+          "type": "list",
+          "meaning": "All saved amendments in filing order, including the selected version if amended. A vertical bar separates values."
+        },
+        {
+          "name": "original_url",
+          "type": "url",
+          "meaning": "First electronic filing in this report series."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "FEC browser view of the selected filing."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Original electronic file for the selected version."
+        },
+        {
+          "name": "archive_url",
+          "type": "url",
+          "meaning": "Daily FEC ZIP containing that selected version."
+        },
+        {
+          "name": "source_sha256",
+          "type": "id",
+          "meaning": "SHA-256 of the exact electronic filing in the saved daily ZIP."
+        },
+        {
+          "name": "related_records",
+          "type": "list",
+          "meaning": "Additional filing and line references for a debt, in-kind item, reused ID or designation. A vertical bar separates values."
+        },
+        {
+          "name": "related_urls",
+          "type": "list",
+          "meaning": "Corresponding electronic files in related_records order. A vertical bar separates values."
+        }
+      ],
+      "note": "Read rank_class and rank_note before summing. Amounts include estimates and unpaid balances. Notices and earlier versions are context only. FEC archives through December 9, 2026. Committee coverage ends November 23 or November 30, 2026."
+    },
+    {
+      "name": "independent-spending-joins",
+      "title": "Candidate and seat links",
+      "one_row_is": "One independent spending group with the candidate named and the member holding the seat.",
+      "page": "patterns?view=spending-method",
+      "path": "data/tables/independent-spending-joins.csv",
+      "about": "data/tables/independent-spending-joins.md",
+      "rows": 53,
+      "bytes": 47052,
+      "sha256": "703a727270a0067e8fb8aa239e1f02913432a54e33c24f7f4552a59c4a4e0071",
+      "key": [
+        "race_row_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "race_row_key"
+          ],
+          "table": "signals-races",
+          "to": [
+            "race_row_key"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "One group per race, spender, candidate and side. Repeated amounts across tables must be counted once."
+        },
+        {
+          "columns": [
+            "named_member_key",
+            "named_bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "member_key",
+            "bioguide"
+          ],
+          "matched": 16,
+          "unmatched": 0,
+          "note": "The roster member named in the spending item. Blank outside the roster."
+        },
+        {
+          "columns": [
+            "seat_member_key",
+            "seat_bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "member_key",
+            "bioguide"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "Navigation to the November 26, 2026 officeholder only. Do not assign the spending to that person."
+        },
+        {
+          "columns": [
+            "named_member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 16,
+          "unmatched": 0,
+          "note": "The roster member named in the spending item. Blank outside the roster."
+        },
+        {
+          "columns": [
+            "seat_member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "Navigation to the November 26, 2026 officeholder only. Do not assign the spending to that person."
+        },
+        {
+          "columns": [
+            "candidate_page_key"
+          ],
+          "table": "money-and-actions",
+          "to": [
+            "member_key"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "The named candidate’s separate page where present, outside the roster."
+        },
+        {
+          "columns": [
+            "candidate_id"
+          ],
+          "table": "independent-spending-by-candidate",
+          "to": [
+            "candidate_id"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "The resolved FEC ID of the person named in these reports."
+        },
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "signals-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 53,
+          "unmatched": 0,
+          "note": "The spending committee."
+        }
+      ],
+      "columns": [
+        {
+          "name": "race_row_key",
+          "type": "id",
+          "meaning": "Race, spending committee, resolved candidate and side code. Joins independent-spending-joins."
+        },
+        {
+          "name": "race",
+          "type": "id",
+          "meaning": "Office, state and House district in signals-races."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "Spending committee’s FEC ID. Joins signals-committees.committee_id."
+        },
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "FEC ID matched to the named candidate in this race. Joins independent-spending-by-candidate."
+        },
+        {
+          "name": "candidate",
+          "type": "string",
+          "meaning": "Name as shown on the frozen signals-races row."
+        },
+        {
+          "name": "side",
+          "type": "string",
+          "meaning": "For or against the named candidate. No inference about another candidate."
+        },
+        {
+          "name": "named_member_key",
+          "type": "id",
+          "meaning": "Members.member_key for the named candidate only, using the roster’s FEC IDs. Blank for nonmembers."
+        },
+        {
+          "name": "seat_member_key",
+          "type": "id",
+          "meaning": "Member holding the covered seat on November 26, 2026. Used for race navigation only."
+        },
+        {
+          "name": "candidate_page_key",
+          "type": "id",
+          "meaning": "Separate site candidate key in money-and-actions where a nonmember has a candidate page."
+        },
+        {
+          "name": "seat",
+          "type": "id",
+          "meaning": "Seat used by the November 26 roster. May differ from the district of a named member’s own seat."
+        },
+        {
+          "name": "seat_bioguide",
+          "type": "id",
+          "meaning": "Bioguide ID of the roster member holding this seat. Context only."
+        },
+        {
+          "name": "named_bioguide",
+          "type": "id",
+          "meaning": "Bioguide ID of the named candidate if on the roster, otherwise blank."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Signed item amount in the published series, including estimates and unpaid balances."
+        },
+        {
+          "name": "refunded_usd",
+          "type": "usd",
+          "meaning": "Amount the filing explains as refunded. This value is positive and already inside amount_usd."
+        },
+        {
+          "name": "disputed_usd",
+          "type": "usd",
+          "meaning": "Two later payments that may overlap the original amounts. Included in amount_usd."
+        },
+        {
+          "name": "after_refunds_usd",
+          "type": "usd",
+          "meaning": "Published amount less the explained refund. Still includes the disputed follow-ups."
+        },
+        {
+          "name": "undisputed_usd",
+          "type": "usd",
+          "meaning": "Published amount less the explained refund and two disputed follow-ups only. Still includes estimates and unpaid items."
+        },
+        {
+          "name": "adjustment_keys",
+          "type": "list",
+          "meaning": "Filing numbers and physical lines for the refund or disputed items affecting this sum. A vertical bar separates values."
+        },
+        {
+          "name": "adjustment_urls",
+          "type": "list",
+          "meaning": "Official electronic filing links for the adjustments, in adjustment_keys order. A vertical bar separates values."
+        },
+        {
+          "name": "on_or_after_usd",
+          "type": "usd",
+          "meaning": "Part of this amount disseminated on or after the spender’s first reported Public First Action receipt."
+        },
+        {
+          "name": "first",
+          "type": "date",
+          "meaning": "Earliest dissemination date among these items."
+        },
+        {
+          "name": "last",
+          "type": "date",
+          "meaning": "Latest dissemination date among these items."
+        },
+        {
+          "name": "reports_through",
+          "type": "date",
+          "meaning": "Last coverage date of the selected reports from this spending committee."
+        },
+        {
+          "name": "scenario_note",
+          "type": "string",
+          "meaning": "The direct route and limits of the funding scenario on the historical amounts."
+        },
+        {
+          "name": "documented_usd",
+          "type": "usd",
+          "meaning": "Amount in this race row that the filings document as coming from Anthropic. Zero in this edition."
+        },
+        {
+          "name": "up_to_usd",
+          "type": "usd",
+          "meaning": "Race-only model ceiling. Committees can appear in several races, so these ceilings cannot be added."
+        },
+        {
+          "name": "proportional_low_usd",
+          "type": "usd",
+          "meaning": "Race-only model estimate using 40% of the reported Public First Action share of receipts."
+        },
+        {
+          "name": "proportional_high_usd",
+          "type": "usd",
+          "meaning": "Race-only model estimate using 50% of that share. Neither estimate is a payment."
+        },
+        {
+          "name": "record_keys",
+          "type": "list",
+          "meaning": "Underlying record_key values from independent-spending-lines. Count each item once. A vertical bar separates values."
+        },
+        {
+          "name": "master_line",
+          "type": "integer",
+          "meaning": "Physical row in cn.txt from the December 17, 2026 cn26.zip."
+        },
+        {
+          "name": "candidate_url",
+          "type": "url",
+          "meaning": "FEC profile for the resolved ID in the 2026 cycle."
+        },
+        {
+          "name": "source_row",
+          "type": "integer",
+          "meaning": "Row of the frozen signals-races CSV, including the header."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Published edition and row used for the comparison."
+        }
+      ],
+      "note": "Use race_row_key to join signals-races and independent-spending-lines. Count each physical line once. The seat is for navigation. The scenario applies to the original race amounts only and does not identify a donor for a particular item."
     },
     {
       "name": "records-in-full",
@@ -5160,6 +6888,566 @@
         }
       ],
       "note": "In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed."
+    },
+    {
+      "name": "sff-grants",
+      "title": "Survival and Flourishing Fund · printed amounts",
+      "one_row_is": "One printed amount on one line of the Survival and Flourishing Fund overview.",
+      "page": "safety/funders?source=sff",
+      "path": "data/tables/sff-grants.csv",
+      "about": "data/tables/sff-grants.md",
+      "rows": 736,
+      "bytes": 418463,
+      "sha256": "e3d8edf7532746bfae83517d0e2965cf0002284201550ce488f88e483e514e2f",
+      "key": [
+        "id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "id",
+          "type": "id",
+          "meaning": "Unique SFF overview identifier including occurrence and amount position."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "Funding source named for this component. An evaluator or person behind a vehicle cannot be inferred."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Round or committee label exactly as published."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Recommendation, conditional or disputed match, earlier grant in the overview or committee listing."
+        },
+        {
+          "name": "date",
+          "type": "year",
+          "meaning": "Year in the round label. The program retains any half or quarter."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Organization printed on the overview, which can differ from the receiving charity."
+        },
+        {
+          "name": "project",
+          "type": "string",
+          "meaning": "Purpose printed for the overview entry."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "One exact printed dollar amount as decimal text without formatting. See kind, status and discrepancy."
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "meaning": "The printed dollar sign. The overview does not specify an ISO code."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Reading cautions for this amount where applicable."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "Public address of the SFF All Recommendations overview."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "One-based overview data row and left-to-right amount position, excluding the header."
+        },
+        {
+          "name": "listing_id",
+          "type": "id",
+          "meaning": "Shared ID for amounts on one original line. Repeated lines retain distinct IDs."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Organization publishing the overview."
+        },
+        {
+          "name": "listed_sources",
+          "type": "string",
+          "meaning": "Entire printed Source cell, repeated for all amounts on the line."
+        },
+        {
+          "name": "listed_amount",
+          "type": "string",
+          "meaning": "Entire printed Amount cell including punctuation and any matching mark, repeated on the line."
+        },
+        {
+          "name": "receiving_charity",
+          "type": "string",
+          "meaning": "Receiving Charity cell with joint names, fractions and statuses as printed."
+        },
+        {
+          "name": "round_url",
+          "type": "url",
+          "meaning": "Companion round or committee report when available."
+        },
+        {
+          "name": "round_locator",
+          "type": "string",
+          "meaning": "Location of corresponding information in the report, blank without a match."
+        },
+        {
+          "name": "round_amount",
+          "type": "string",
+          "meaning": "Companion funding cell or labelled columns for comparison only. Includes issuer annotations for earlier grants."
+        },
+        {
+          "name": "prior_grant",
+          "type": "string",
+          "meaning": "Earlier grant for the entire listing, given once as dollar text. It can exceed a component. Never add it."
+        },
+        {
+          "name": "pledge_limit",
+          "type": "string",
+          "meaning": "Dollar cap as decimal text in the companion matching table. It can differ from the overview."
+        },
+        {
+          "name": "pledge_rate",
+          "type": "string",
+          "meaning": "Match ratio as printed in the matching terms."
+        },
+        {
+          "name": "pledge_deadline",
+          "type": "date",
+          "meaning": "Outside donation deadline in the matching terms. A deadline alone does not prove a release."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Comparison with the companion page, including differences, missing detail, separate routes and possible repeats."
+        },
+        {
+          "name": "discrepancy",
+          "type": "string",
+          "meaning": "Specific conflicting figures, labels or other qualifications to retain."
+        }
+      ],
+      "note": "Group by listing_id to see an original line. The overview spans causes and may omit recent recommendations. Companion-only lines are excluded. Preserve conflicting amounts and possible repeats. Keep recommendations, earlier grants, matching terms and committee listings separate. The dollar sign has no ISO code. No payment is inferred."
+    },
+    {
+      "name": "ea-funds-grants",
+      "title": "EA Funds · recommendations",
+      "one_row_is": "One public recommendation in the EA Funds download across all fund labels.",
+      "page": "safety/funders?source=ea-funds",
+      "path": "data/tables/ea-funds-grants.csv",
+      "about": "data/tables/ea-funds-grants.md",
+      "rows": 1694,
+      "bytes": 814687,
+      "sha256": "4c4f32e89c9e28a3129ca4ea7a94f3d86498ce01db4eecf1628d279758748ca7",
+      "key": [
+        "id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "id",
+          "type": "id",
+          "meaning": "Site key built from the issuer ID. Legacy bracketed values use addon-N in this key."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "EA Funds, the issuer of the recommendation list."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Fund label in the download. Both infrastructure names remain separate."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Grant recommendation as described by the issuer. Payment status is unreported."
+        },
+        {
+          "name": "date",
+          "type": "year",
+          "meaning": "Year of the recommendation round. No payment day is supplied."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Grantee as listed in the download, retaining joint and anonymous labels."
+        },
+        {
+          "name": "project",
+          "type": "string",
+          "meaning": "Full published description, including embedded line breaks and any conditions."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "Recommended amount as exact decimal text, in the currency shown by EA Funds."
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "meaning": "USD, the unit used in both layouts of the issuer’s database."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Published round and caution about payment status."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "Address of the public CSV containing this recommendation."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "One-based CSV record after the header and issuer ID. Embedded line breaks affect physical line numbers."
+        },
+        {
+          "name": "round",
+          "type": "string",
+          "meaning": "Original round label. The extra 2022 Q4 round retains its suffix."
+        },
+        {
+          "name": "source_id",
+          "type": "id",
+          "meaning": "Identifier as printed by the issuer, including legacy brackets."
+        },
+        {
+          "name": "highlighted",
+          "type": "string",
+          "meaning": "Issuer highlight marker, 1 when present and blank otherwise."
+        },
+        {
+          "name": "database_url",
+          "type": "url",
+          "meaning": "EA Funds public Grants Database page."
+        }
+      ],
+      "note": "The file spans 2017 Q1 through 2026 Q2 and multiple causes, including in the Long-Term Future Fund. Publication may lag. The issuer gives no individual payment date or payment status. Preserve both infrastructure names and the separate 2022 Q4 rounds."
+    },
+    {
+      "name": "manifund-grants",
+      "title": "Manifund · project records",
+      "one_row_is": "One Manifund grant project transaction or selected public notice.",
+      "page": "safety/funders?source=manifund",
+      "path": "data/tables/manifund-grants.csv",
+      "about": "data/tables/manifund-grants.md",
+      "rows": 3660,
+      "bytes": 2388018,
+      "sha256": "5d450d8371b627f3560f9851da390ca86c22d96e8172c2716d779bddead20dd3",
+      "key": [
+        "id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "id",
+          "type": "id",
+          "meaning": "Unique key based on the platform transaction or notice ID."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "Donation label or fund shown by the platform. The original donor may be unknown."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Manifund, the platform listing the project."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Interpretation of the entry, preserving investment terms, pledges and reported or proposed returns."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "UTC day of a recorded transaction or displayed day of a notice. See date_basis."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Listed project for donations. For withdrawals and notices this is the destination when supported."
+        },
+        {
+          "name": "project",
+          "type": "string",
+          "meaning": "Public project title with display spacing normalized. Legal payee can be unknown."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "Exact decimal text for this kind of entry. Blank if no amount is stated. An explicit zero stays zero."
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "meaning": "Project entries use USD. One notice specifies NZD. In three notices we infer USD from the project entries. Blank when the amount is missing."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Qualifications for this entry and the interpretation of the stated amount."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "Primary project section, index or public comment for this entry."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "Section with transaction ID, or author and date of the comment."
+        },
+        {
+          "name": "project_id",
+          "type": "id",
+          "meaning": "Platform identifier shared by entries for the same project."
+        },
+        {
+          "name": "round",
+          "type": "string",
+          "meaning": "Project round. The Regrants round differs from the regranting ledger."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Project page status at capture, including overdue reports."
+        },
+        {
+          "name": "source_type",
+          "type": "string",
+          "meaning": "Original transaction type or separate public project comment."
+        },
+        {
+          "name": "source_time",
+          "type": "string",
+          "meaning": "Exact recorded timestamp with UTC offset for transactions. Blank for notices."
+        },
+        {
+          "name": "date_basis",
+          "type": "string",
+          "meaning": "Whether the day comes from a platform entry or a notice."
+        },
+        {
+          "name": "regrantor",
+          "type": "string",
+          "meaning": "Regrantor on the matching ledger entry. Use all nonblank values to select the full ledger."
+        },
+        {
+          "name": "allocator",
+          "type": "string",
+          "meaning": "Person listed as directing a donation through the fund in the funder column."
+        },
+        {
+          "name": "project_goal_usd",
+          "type": "string",
+          "meaning": "Project target in USD as decimal text at capture. Repeated across related records."
+        },
+        {
+          "name": "project_minimum_usd",
+          "type": "string",
+          "meaning": "Project minimum in USD as decimal text at capture. Repeated across related records."
+        },
+        {
+          "name": "project_tags",
+          "type": "list",
+          "meaning": "Project cause labels separated by vertical bars."
+        },
+        {
+          "name": "project_note",
+          "type": "string",
+          "meaning": "Separate notice about the project that qualifies its original records."
+        },
+        {
+          "name": "qualification_url",
+          "type": "url",
+          "meaning": "Supporting notice, terms, statement about passing on funds or original offer."
+        }
+      ],
+      "note": "Covers USD entries on grant projects across causes and selected notices. Excludes certificate and dummy projects, offers from the bids list and transfers that lack amounts. Separate platform entries, investment terms, withdrawals, declined offers and returns. Keep USD and NZD apart. The notes flag three inferred currency codes. Project fields repeat. A listed name alone cannot prove personal giving or receipt."
+    },
+    {
+      "name": "schmidt-listings",
+      "title": "Schmidt Sciences · listings",
+      "one_row_is": "One featured project or one fellowship listing.",
+      "page": "safety/funders?source=schmidt",
+      "path": "data/tables/schmidt-listings.csv",
+      "about": "data/tables/schmidt-listings.md",
+      "rows": 175,
+      "bytes": 95626,
+      "sha256": "28543681658bb2ce156e1752993384f3e485a7c7e668001e6aa4abde33fd1675",
+      "key": [
+        "id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "id",
+          "type": "id",
+          "meaning": "Identifier based on the project card or the fellowship year and public profile."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "Publisher of the current directory. The original payer may differ."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Science of Trustworthy AI or AI2050."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Featured project or fellowship."
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "meaning": "Cohort year for fellows. Project dates are unstated."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Listed researchers in order or the name of the fellow. A vertical bar separates names on a team."
+        },
+        {
+          "name": "project",
+          "type": "string",
+          "meaning": "Title of the featured project. Blank for the fellowship directory."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "No amount appears for any individual listing. All cells are blank."
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "meaning": "Blank because no individual amount appears."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Qualifications about dates, people and individual amounts."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "Source of the group listing."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "Heading and project or profile identifier on the source page."
+        },
+        {
+          "name": "listing",
+          "type": "string",
+          "meaning": "Full directory or project group heading."
+        },
+        {
+          "name": "institution_or_role",
+          "type": "string",
+          "meaning": "Institutions in team order separated by vertical bars, or the fellow’s listed role and affiliation."
+        },
+        {
+          "name": "profile_url",
+          "type": "url",
+          "meaning": "Profile linked in the AI2050 directory. Blank for project cards."
+        }
+      ],
+      "note": "The two lists count different things. AI2050 includes work outside AI safety. Both lists omit individual amounts."
+    },
+    {
+      "name": "safety-funder-records",
+      "title": "Additional funders",
+      "one_row_is": "One public funding record in an additional source list.",
+      "page": "safety/funders?source=additional",
+      "path": "data/tables/safety-funder-records.csv",
+      "about": "data/tables/safety-funder-records.md",
+      "rows": 2683,
+      "bytes": 979354,
+      "sha256": "4d97bcc0a59ba64f2176f5a276cb41653b5b19579fdf24e9120857c3b34a2d4b",
+      "key": [
+        "id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "id",
+          "type": "id",
+          "meaning": "Unique record identifier including a source prefix."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "Funding source or publisher identified on the list."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Program or round label. For Tallinn, the channel used to disburse funds."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of record in the source, including its stated terms."
+        },
+        {
+          "name": "date",
+          "type": "string",
+          "meaning": "Date as provided, retaining partial dates and unknowns."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Listed recipient, destination or profile name. On a Tallinn return this is the party returning funds."
+        },
+        {
+          "name": "project",
+          "type": "string",
+          "meaning": "Published project or purpose where available."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "Exact decimal text in the original unit. Tallinn returns are negative. Missing amounts stay blank."
+        },
+        {
+          "name": "currency",
+          "type": "string",
+          "meaning": "Currency code, symbol or cryptocurrency unit as supplied. Keep units separate."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Source terms and qualifications for this record."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "Address of the record or its original list."
+        },
+        {
+          "name": "locator",
+          "type": "string",
+          "meaning": "Location or identifier within the public source."
+        }
+      ],
+      "note": "The page links to each contributing list. Use the named source and its coverage notes. Keep currencies, kinds, publication dates and payment statuses separate. A listed amount alone does not establish receipt."
     },
     {
       "name": "testing-groups-paid",
@@ -13825,5 +16113,13 @@
         }
       ]
     }
-  ]
+  ],
+  "political_records": {
+    "path": "data/political-records.json",
+    "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
+    "format": "frontier-ledger/political-records/v1",
+    "bytes": 27641533,
+    "sha256": "aee08fed17da8326702fc8a7dcac0f5e5a7d0ae37e0a226b89675cf8963d2b2b",
+    "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
+  }
 }

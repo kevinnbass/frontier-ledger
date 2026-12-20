@@ -14,7 +14,12 @@ Note: Use #/federal?view=pac-other&payment={record_key}. AnthroPAC reports cover
 
 ## Joins
 
-No joins are declared for this table.
+| columns | to table | to columns | matched | unmatched |
+| --- | --- | --- | --- | --- |
+| profile_id | committee-period-totals | committee_id | 11 | 0 |
+| filer_id,file_number | committee-period-totals | committee_id,file_number | 11 | 0 |
+
+matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
 ## Columns
 

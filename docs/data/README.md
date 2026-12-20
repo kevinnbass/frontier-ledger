@@ -2,14 +2,41 @@
 
 This folder holds the tables of the site's Data page as plain files. Each table is `tables/<name>.csv`: UTF-8, no byte-order mark, LF line ends, a header row, every cell quoted. The names drop the `capitol-ledger-` prefix the browser download uses.
 `catalog.json` lists every table with its columns, types, meanings, keys, joins, row counts and sha256. `members/<bioguide>.json` holds one member's rows. `frontier-ledger-data.zip` holds this guide, the catalog and the tables.
+
+## All tables in one JSON file
+
+Download [political-records.json](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) separately. The CSV archive contains the catalog and this guide. The catalog’s `political_records` entry gives the JSON file’s byte length and SHA-256. The file’s `data_sha256` identifies the CSV tables in the same edition.
+
+Look up a table by name under `tables`. Each array in `rows` follows the order of `columns`. Each cell is the exact text of the corresponding CSV field. An empty string means a blank. Keep identifiers as text. For money, use decimal arithmetic. The table’s `csv` entry describes the original CSV file.
+
+Read `guide_text`, `one_row_is` and the table’s `note` when present. The federal giving lines, member ledger and employer comparisons cover overlapping groups under different rules. Keep personal gifts, PAC payments and independent spending separate. The roster date applies to the roster. Check the coverage of each table.
+
+Save the file as `political-records.json`. This Python example reads one signed amount without rounding it.
+
+```python
+import json
+from decimal import Decimal
+from pathlib import Path
+
+data = json.loads(Path("political-records.json").read_bytes())
+table = data["tables"]["giving-lines"]
+names = [column["name"] for column in table["columns"]]
+line = dict(zip(names, table["rows"][0]))
+amount = Decimal(line["usd_counted"]) if line["usd_counted"] else None
+print(line["line_no"], amount)
+```
+
 The guide the Data page puts in its download follows as written.
 
 ```
 FRONTIER LEDGER
 
+All tables in one JSON file are available separately at https://kevinnbass.github.io/frontier-ledger/data/political-records.json
+Each row is an array of strings in column order. A blank stays empty. Read dollar amounts as exact decimals. See the field guide and Python example at https://kevinnbass.github.io/frontier-ledger/data/README.md.
+
 Research snapshot. Roster as of 2026-11-26. Check the website methodology for coverage, dates and qualifications.
-Amounts in US dollars. Dates use year-month-day order. Preserve identifiers as text when importing these UTF-8 files.
-A zero indicates no positive net amount in this series. A blank in an unavailable committee total means no usable matched roster.
+Campaign amounts are in US dollars. Other funding lists retain their stated units. Dates can be years, months or full dates in year-month-day order. Preserve identifiers as text when importing these UTF-8 files.
+In the campaign summary a zero indicates no positive net amount. A blank congressional panel total means no usable matched roster. An unavailable filing period has blank amounts.
 
 How to join the tables
 • Federal gifts. Personal gifts by people who list Anthropic as employer. Gifts dated Jan. 1, 2025 onward, in reports received through Dec. 9, 2026. Only gift lines count as gifts. The study net adds all its signed rows once, including recorded refunds on their refund dates, duplicate shares removed and the cents restored to rounded amounts.
@@ -32,6 +59,58 @@ How to join the tables
 • anthropac-other-payments. Reports cover April 3 through November 23, 2026. Only registered party committees count toward party subtotals. The committee’s name alone does not establish its affiliation. Only the payee ID on the payment establishes the link. When it is missing, the receipt supplies a separate reference only. Keep the evidence note with the profile. Count the payment once, even if the recipient also reports it.
 • https://kevinnbass.github.io/frontier-ledger/#/federal?view=pac-other&payment={record_key} opens the payee and both sides of the filing search. Archive through Dec. 9, 2026. Excludes operating costs. Later filings may change the record.
 • Member study at https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/panel2_pac_gifts_lines.tsv · FEC filer https://www.fec.gov/data/committee/C00946111/?cycle=2026 · Committee master (live ZIP) https://www.fec.gov/files/bulk-downloads/2026/cm26.zip
+• independent-spending-by-candidate. 32 of 49 candidates, 357 of 411 items. $36,165,431.43 ranked out of $36,638,718.62. $473,287.19 excluded. Rank by the sum for and against each candidate on 2026-designated Schedule E items. Includes in-kind production, explicit actual costs and partial payments. Excludes refunds, estimates, unpaid balances, disputed follow-ups and other election years. Covers these committees and races only. 6 of the 7 committees that reported receipts from Public First Action have items here. Reports through November 23, 2026, or November 30, 2026 for Abundant Future.
+• independent-spending-lines. Count each record_key once. It combines FEC file and one-based physical line, including the header. Use candidate_id to join the named candidate. The as-filed name and ID stay alongside the resolved ID. A vertical bar separates list values.
+• independent-spending-joins. Match race_row_key to independent-spending-lines and signals-races. This key groups all the items for one spender, race, candidate and side. Do not add the same amounts across tables. A seat_member_key locates the officeholder on November 26, 2026. Only named_member_key or candidate_page_key identifies a named subject on Money and actions.
+• Published item total for these committees and races. Includes a refunded ad buy, estimates, unpaid amounts, one in-kind item, two disputed follow-up entries and a 2028 designation. The filings identify the spending committee and named candidate. They do not identify which donor’s money went to a particular ad. Race scenario only. Multiply the historical amount from the first receipt date by the displayed share of receipts directly from Public First Action and then by 40% or 50%. No filing here traces specific Anthropic dollars to an ad. The ceilings share committee limits across races. Only receipts directly from Public First Action enter the share. Including later transfers between committees could count the same receipt again.
+• The original total, refund, two disputed payments, ranking rules and FEC filings are at https://kevinnbass.github.io/frontier-ledger/#/patterns?view=spending-method.
+• committee-period-totals. FEC electronic archives from January 1, 2025 through December 9, 2026. Each pair covers the full dates shown, including earlier starts for periods ending in 2025. The two amounts cover the whole committee, including whatever transfers it reported. Never add them to each other, to individual gifts or ads, or across linked committees. Blank amounts are unavailable. A filing gap alone does not show that a report was due. Use the period amounts only. Annual and election-cycle figures can cover much longer spans. Never add the two columns together or combine linked committees.
+• Use period_key once. The committee_id can match many reporting periods. Select one exact date range before joining. A displayed 0.00 is a filed zero.
+• giving-lines.recipient_id is the receiver or holder. fec_filer_id may be an intermediary. Date overlap alone cannot identify a transaction. Keep the study’s original citations even if a later amendment supplies the period totals.
+• Reports reflect the highest version observed for the same dates, including any skipped amendment numbers as noted. The archive date is the first daily file containing that version. The time the FEC received it can differ. A gap alone says nothing about whether a filing was due.
+• committee-period-totals columns
+  period_key (id) · Filer ID with the exact period dates, or an unavailable suffix for a coverage note.
+  committee_id (id) · FEC filer ID. For Public First Action Inc. this identifies an electioneering filer.
+  committee (string) · Name in the November 26, 2026 FEC committee master. See filed_name for the report.
+  role (string) · Committee, filing intermediary only, or electioneering filer. A filer may act for someone else.
+  status (string) · Reported gives a full signed pair. Unavailable means the archive lacks a qualifying pair.
+  coverage_from (date) · First date covered by this report. A full period may begin before 2025.
+  coverage_through (date) · Last date covered by this report. It varies by committee.
+  receipts_usd (usd) · Signed total receipts for these dates, including all sources the committee reports.
+  disbursements_usd (usd) · Signed total disbursements for the same dates. Voids can result in a negative amount.
+  last_period (integer) · 1 for the latest covered dates of this filer, 0 for earlier dates, blank if unavailable.
+  note (string) · Coverage, amendment, sign or filing qualification. Absence alone says nothing about a duty to file.
+  filed_name (string) · Committee name in the selected form record.
+  form (id) · Electronic form code. N indicates an original, A an amendment and T a termination.
+  report_code (id) · Report code in the selected Form 3 or Form 3X.
+  report_type (string) · Meaning of that report code. Year-end reports still use only the period fields.
+  file_number (id) · FEC file number of the selected version for these dates.
+  archive_day (date) · First daily archive containing this version. The exact receipt time may differ.
+  filing_url (url) · Original electronic filing. The form follows the HDR record on physical line 2.
+  report_url (url) · FEC browser view of this version of the report.
+  format_version (id) · FEC electronic layout version on the header.
+  receipts_field (integer) · Field number starting at 1 on line 2. Form 3 uses 46, Form 3X uses 24.
+  disbursements_field (integer) · Field number starting at 1 on line 2. Form 3 uses 57, Form 3X uses 26.
+  original_file (id) · Original FEC file number for this period. An amendment refers to it in its header.
+  amendment_number (integer) · Selected amendment sequence number or 0 for an original.
+  version_files (list) · All observed file numbers for these dates, in order. Only the last supplies the pair. A vertical bar separates values.
+  version_numbers (list) · Amendment sequence corresponding to version_files. Zero denotes the original. A vertical bar separates values.
+  version_forms (list) · Filed forms in version order, including any change from Form 3 to Form 3X. A vertical bar separates values.
+  version_codes (list) · Filed report codes in version order. A vertical bar separates values.
+  version_days (list) · First daily archive for each version in version order. A vertical bar separates values.
+  skipped_amendments (list) · Intermediate sequence numbers absent from these archives. No version is imputed. A vertical bar separates values.
+  gap_from (date) · First uncovered day between the preceding report and this report, where applicable.
+  gap_through (date) · Last uncovered day immediately before this report, where applicable.
+  context_files (list) · When period totals are unavailable, other submissions in the archive for this filer. A vertical bar separates values.
+  context_forms (list) · Filed forms for context_files. These supply no period totals. A vertical bar separates values.
+  context_days (list) · First daily archive for each context filing, in the same order. A vertical bar separates values.
+  context_urls (list) · Direct FEC electronic filings for those context documents, in the same order. A vertical bar separates values.
+  committee_type (id) · Filer type from the November 26, 2026 committee master. It may have changed across reports.
+  master_line (integer) · One-based line in cm.txt from the November 26, 2026 FEC committee master.
+  appears_in (list) · Site sources for this ID. Giving-lines means filer. Giving-recipients means receiver or holder. A vertical bar separates values.
+  archive_through (date) · Last daily FEC electronic filing archive checked. Paper filings are outside this series.
+  committee_url (url) · FEC profile for the filer ID in the 2026 cycle.
+  filings_url (url) · FEC filing index for the filer. Live listings can change after this edition.
 • Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.
 • Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.
 • LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.
@@ -54,6 +133,80 @@ Government
 AI safety
 • Amounts in testing-groups-paid and groups-led-by-trustees cover grants on any subject. Do not add them to each other or to ai-safety-grants. The same awards appear in more than one.
 • In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed.
+• Other funders cover multiple causes. Keep these lists separate from the advanced AI grants. Preserve decimal amounts as text. A blank means unknown or inapplicable.
+• sff-grants · Survival and Flourishing Fund · 2019 Q3 to 2026 · captured 2026-12-20 UTC.
+One line per amount. Open a listing to compare sources and matching terms. A recommendation alone cannot show what was paid.
+736 printed amounts on 586 listings. Group amounts by listing ID. Several amounts can appear on one line.
+SFF lists projects across causes. The overview includes Initiative Committee entries and may omit recent recommendations. Companion reports help interpret the list. Entries found only in those reports stay outside it.
+A named source is the one shown for that amount. It cannot establish who evaluated it, who paid or what the project received. The receiving charity may differ from the organization. SFF prints a dollar sign without a currency code.
+A pledge depends on matching donations. An earlier grant can cover part of a recommendation. Never add the earlier figure, cap or round breakdown. Some pages disagree and a committee line appears twice. Both copies and conflicting figures remain visible.
+All Recommendations · https://survivalandflourishing.fund/recommendations
+Initiative Committee · https://survivalandflourishing.fund/initiative-committee
+• ea-funds-grants · EA Funds · 2017 Q1 to 2026 Q2 · captured 2026-12-20 UTC.
+These are all the recommendations in the public file. Even the Long-Term Future Fund covers work outside AI safety. Payment status is unknown.
+1,694 recommendations across 5 fund labels and 39 round labels.
+EA Funds gives a year and round. Publication can lag decisions. This file says nothing about private grants or later rounds. A listing alone does not establish final approval, payment, receipt or who contributed to the fund.
+The download preserves separate fund labels, joint and anonymous grantees, and descriptions of pending or conditional terms. The database displays amounts in USD. Use the record number after the CSV header or the issuer ID to find a recommendation. Some descriptions span several lines.
+Grants Database · https://funds.effectivealtruism.org/grants
+Original CSV · https://funds.effectivealtruism.org/api/grants
+• manifund-grants · Manifund · July 2023 to December 2026 · captured 2026-12-20 UTC.
+Use Manifund’s project tags to find work in AI safety and other fields. Directing a budget need not involve personal giving. A platform entry alone cannot show cash received.
+The index lists 3,645 project donations. Of these, 368 also appear in the regranting ledger. There are 4 separate withdrawal entries and 11 selected notices.
+This covers the index’s USD entries on grant projects through December 19, 2026, plus selected public notices. Projects without such entries, certificate and dummy projects, bids and transfers with no stated amount are outside the list. Notices are selective and may report a return, a proposal or a declined offer. Three notices use a dollar sign. We infer USD from the related project entries. The New Zealand notice specifies NZD.
+The selected notices come from English wording about returns, refunds, unused funds, withdrawals, cancellations or offers. An unmentioned payment or return remains unknown. The Tarbell names also use its November 24, 2026 page.
+A matching regrantor identifies an entry in the public regranting ledger, including entries with investment or pledge terms. The project round called “Regrants” has different coverage. Each matching entry appears once.
+A project title alone cannot identify a legal payee. Status, targets and minimums describe the project at capture. Keep repeated project fields, different terms, offers, returns and currencies separate. A blank amount is unknown. Zero is explicit.
+Project index · https://manifund.org/projects
+Regranting ledger · https://manifund.org/about/regranting-data
+How regranting works · https://manifund.org/about/regranting
+• schmidt-listings · Schmidt Sciences · Undated projects and fellowships from 2022 to 2026 · captured 2026-11-25 (projects) and 2026-12-20 (fellows) UTC.
+One list names teams on featured projects in AI safety. The other names AI2050 fellows across several fields. Neither gives individual amounts.
+48 featured projects and 127 fellows.
+The project cards in November name the researchers together on each project. Dates on the AI2050 list are cohort years. A person may appear more than once.
+Schmidt Sciences publishes both lists. AI2050 predates Schmidt Sciences. Neither list establishes who paid each award, when anyone received money or the share of a program budget for any one listing.
+Science of Trustworthy AI · https://www.schmidtsciences.org/trustworthy-ai/
+AI2050 fellows · https://ai2050.schmidtsciences.org/fellows/
+• safety-funder-records · BlueDot Impact · April 2024 to December 2026 and undated profiles · captured 2026-12-20 UTC.
+Rapid Grants lists projects with months and amounts in USD. Career Transition Grants shows selected grantees and plans without individual amounts or dates.
+1,023 listed grants and 46 profiles.
+BlueDot funds work in AI safety, biosecurity and other areas. The totals at the top of its pages cover more grants than these public lists describe. A person can appear more than once.
+A month on the Rapid list has no stated payment meaning. We retain the exact USD values in BlueDot’s public list. Neither list establishes the date or amount of a disbursement.
+Rapid Grants · https://bluedot.org/grants/rapid
+Career Transition Grants · https://bluedot.org/grants/career-transition
+• safety-funder-records · Future of Life Institute · 2015 to 2026 and undated entries · captured 2026-12-20 UTC.
+FLI publishes recommended amounts and names fellowship winners. These lists cover several fields, including nuclear war research. Keep these entries separate from grants on tax returns.
+155 recommendations and 26 fellowship winners.
+The program pages list 151 recommended amounts. The original 2015 list supplies three more. A separate grant page names AI Narrative Project without a program. The annual lists highlight selected grants.
+The dollar sign appears without a currency code. A recommendation alone cannot establish payment or who received it. Researchers appear in the notes. The annual lists use recipient names as project titles.
+Dates indicate a program year, a fellowship class or the July 11, 2024 announcement. A blank means the source lacks a date for this purpose. The 26 fellowship listings give no individual amounts.
+Grant programs · https://futureoflife.org/our-work/grantmaking-work/
+2015 recommendations · https://futureoflife.org/ai/11m-ai-safety-research-program-launched/
+2024 grantees · https://futureoflife.org/press-release/fli-announces-16-grants-for-problem-solving-ai/
+AI Narrative Project · https://futureoflife.org/grant/ai-narrative-project/
+• safety-funder-records · Foresight Institute · 2023 to 2026 and undated entries · captured 2026-11-25 and 2026-12-20 UTC.
+Foresight lists 56 profiles with 51 project titles. Earlier lists and newsletters cover additional work, including biotechnology and nanotechnology. People and projects can appear in several places. The count measures listings. In this list, five pitch contest records have amounts.
+299 listings.
+The other listings include 94 different name and subtitle combinations from prior grantee lists, 34 name and project pairs on earlier AI Safety lists, 100 notices across 19 newsletters, 7 highlights and 8 pitch contest records. These sources overlap and may omit grants.
+Foresight gives amounts for 5 contest records. It uses a dollar sign without a currency code. A shared amount appears once. Keep the reported team receipt separate from the awards. An event may have an outside sponsor.
+Full dates indicate publication of a newsletter. Years come from profiles, grant descriptions or events. A blank date means the listing gives no applicable year.
+Names identify people or groups as listed. A project can have several profiles. A listed name or affiliation alone cannot identify a legal payee. Typical ranges and program commitments cannot establish payment or receipt.
+Grantee directory · https://foresight.org/grants/ai-science-safety-nodes-rfp/
+AI Safety Grant list · https://web.archive.org/web/20250321033349/https://foresight.org/ai-safety/
+Grantee highlights · https://foresight.org/partner-and-donate/
+December 2026 newsletter · https://foresightinstitute.substack.com/p/the-2026-feynman-prize-winners-plus
+Pitch awards · https://foresight.org/impact2026/
+Team receipt · https://events.foresight.org/newsletter/new-tech-tree-for-secure-ai-nobel-laureate-david-baker-interview-new-podcast/
+• safety-funder-records · Jaan Tallinn · June 6, 2007 to March 31, 2025 · captured 2026-12-09 UTC.
+Tallinn calls his list incomplete. It spans many causes. Dates come from the disbursed column. The program field shows who disbursed the funds, including Tallinn himself on direct entries.
+1,134 ledger entries.
+The December 9 table matches the dates, channels, units and amounts in the September 13 CSV snapshot. Names and purposes follow the CSV. A listed recipient may pass funds on to another project.
+The list includes 11 negative grant returns and 57 entries with a recipient marked as costs. Returns name the party that gave money back. Other labels identify test gifts, honorariums, a regranting program and undisclosed donations.
+Each amount keeps its original currency or cryptocurrency. The dollar value in the note is a separate figure from the same record. Three pairs of entries match in every field. Both copies remain, with no claim of separate payments.
+The Survival and Flourishing Fund appears here as a channel for earlier donations. Adding these rows to its recommendations or to earlier grants could count money twice. The list alone cannot confirm receipt by the final beneficiary.
+List of Donations · https://jaan.info/philanthropy/donations.html
+Original CSV · https://jaan.info/philanthropy/donations.csv
+Disbursing channels · https://jaan.info/philanthropy/donations.html#legend
+Coverage statement · https://jaan.online/philanthropy/#other-resources
 
 People
 • people-roles joins people on person_id. Roles are copied from the other tables. Do not count them as separate facts.
@@ -97,6 +250,7 @@ capitol-ledger-giving-giver-ranks.csv  345 rows
 capitol-ledger-giving-candidates.csv  331 rows
 capitol-ledger-anthropac-by-recipient-type.csv  533 rows
 capitol-ledger-anthropac-other-payments.csv  11 rows
+capitol-ledger-committee-period-totals.csv  6,267 rows
 capitol-ledger-panels.csv  279 rows
 capitol-ledger-seats.csv  5,190 rows
 capitol-ledger-bills.csv  41 rows
@@ -114,6 +268,9 @@ capitol-ledger-signals-chain.csv  9 rows
 capitol-ledger-signals-races.csv  53 rows
 capitol-ledger-signals-committees.csv  7 rows
 capitol-ledger-signals-coverage.csv  8 rows
+capitol-ledger-independent-spending-by-candidate.csv  49 rows
+capitol-ledger-independent-spending-lines.csv  411 rows
+capitol-ledger-independent-spending-joins.csv  53 rows
 capitol-ledger-records-in-full.csv  1,888 rows
 capitol-ledger-former-officials.csv  58 rows
 capitol-ledger-advisory-council.csv  14 rows
@@ -122,6 +279,11 @@ capitol-ledger-lobbying-reports.csv  68 rows
 capitol-ledger-lobbyists-by-company.csv  6 rows
 capitol-ledger-government-timeline.csv  47 rows
 capitol-ledger-ai-safety-grants.csv  639 rows
+capitol-ledger-sff-grants.csv  736 rows
+capitol-ledger-ea-funds-grants.csv  1,694 rows
+capitol-ledger-manifund-grants.csv  3,660 rows
+capitol-ledger-schmidt-listings.csv  175 rows
+capitol-ledger-safety-funder-records.csv  2,683 rows
 capitol-ledger-testing-groups-paid.csv  16 rows
 capitol-ledger-funder-and-anthropic.csv  9 rows
 capitol-ledger-groups-led-by-trustees.csv  8 rows

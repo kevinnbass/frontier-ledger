@@ -234,6 +234,7 @@ const pacDirectory = (()=>{
     const label=outside?'payment':'member';
     setTitle(title);
     return container(headline('Money  /  Federal gifts',title,intro+' '+coverage,[shared()])+nav+caption(limit)+
+      periodDirectory.entryPoint(s.filer_id)+
       controlsHTML(outside,sel)+totalsHTML(outside,rows)+(rows.length?caption(totalInfo):'')+
       resultbar(rows.length,label+(rows.length===1?'':'s'),
         tabs({table:'Table',cards:'Cards'},'layout',cards?'cards':'table','fed-layout')+download(outside,rows))+
@@ -358,6 +359,9 @@ const pacDirectory = (()=>{
     return container(headline('Money  /  AnthroPAC',r.payee,identity,[shared(),
       download(outside,[m||r],m?'Member CSV':'Payment CSV')])+nav+
       note([context,owner,profile].filter(Boolean).join(' · '))+assignment+
+      note(periodDirectory.to(s.filer_id,'AnthroPAC’s totals for this report',{file:r.file_number})+' · '+
+        periodDirectory.to(r.profile_id||r.payee_id,r.payee_id?'Payee’s own reports':'Receipt filer’s own reports')+
+        '. Compare the dates and IDs separately.')+
       (['joint','Joint fundraiser'].includes(r.candidate_status||r.kind)?note(jointRule):'')+
       linkedLine(r)+(outside?otherSide(r):returned(r))+
       band('AnthroPAC’s filing')+signedEvidence(r,h)+

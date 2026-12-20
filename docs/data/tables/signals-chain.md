@@ -16,6 +16,7 @@ Note: Separate payments, announcements, outside committee receipts and spending.
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
+| committee_id | committee-period-totals | committee_id | 7 | 0 |
 | committee_id | signals-committees | committee_id | 7 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.

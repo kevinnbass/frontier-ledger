@@ -64,6 +64,7 @@ function safeOverview(){
   const late=sum(safe.grants.filter(r=>r.date>='2025'),r=>r.usd);
   return prose(`${orgLink('coefficient')}, called Open Philanthropy until November 2025, has awarded ${safe.grants.length} grants for work on advanced AI since 2015. They add up to ${usd(safeTotal)}. More than half of that, ${usd(late)}, was awarded in 2025 and 2026.`,
       'People have moved between the funder and Anthropic, and some have held roles at both. Dario Amodei advised the funder while at OpenAI, before starting Anthropic. Holden Karnofsky, its co-founder, joined Anthropic in January 2025. Luke Muehlhauser, who leads its grants on AI governance, sat on Anthropic’s board until May 2024. And seven of the nine people who have sat on the trust that elects most of Anthropic’s directors have led groups the funder has awarded grants to.')+
+    links([link('safety/funders','Explore other funders’ lists','textlink')])+
     safeColumns()+safeTies()+safeTrustees()+safeTesters()+(safe.bridge.length?safeOfficials():'')+
     `<div class="gov-next">${[['safety/grants','All the grants',`${safe.grants.length} grants since 2015, with the recipient, the purpose and the amount.`],['safety/people','People on both sides',`${safePeople.length} people who have had a role at a testing group and at Anthropic or the funder.`],['analysis/evaluators','Who could evaluate the six companies?','Direct ties between 43 testing groups and the six companies that signed the September accord.']].map(([k,t,s])=>`<div>${link(k,t,'table-link')}${caption(esc(s))}</div>`).join('')}</div>`+
     sourceLinks([external(safeList,'The funder’s grant list'),external('https://coefficientgiving.org/governance/','Its boards'),storyLink('routes','Four ways to trace a link to Anthropic'),storyLink('metr','METR’s funding'),link('government/people','Former officials around Anthropic','textlink')]);
@@ -78,6 +79,7 @@ function safeGrantsPage(){
     resultbar(rows.length,`of ${safe.grants.length} grants · ${usd(sum(rows,r=>r.usd))}`+(only?' · '+only.org+' only':''),(clean?'':resetLink('safety/grants'))+exportButton('ai-safety-grants',rows,safeGrantCsv))+
     (rows.length?table(th('Recipient','namecol')+th('Purpose')+th('Award date')+th('Amount','amount'),pg.take(rows).map(r=>`<tr><th scope="row">${safePage(r)}${r.listed?`<small>Listed as ${esc(r.listed)}</small>`:''}</th><td data-label="Purpose">${esc(r.title)}</td><td data-label="Award date">${date(r.date)}</td><td data-label="Amount" class="amount">${cash(r.usd*100)}</td></tr>`).join(''),'directory staff-grid safe-grants')+pg.html:noResults('safety/grants'))+
     note('The list covers grants under one heading, “Navigating Transformative AI.” Others that touch AI sit under other headings. The largest of those went to MATS Research, about $41.9 million for training programs in AI safety. The 2017 grant to OpenAI came with a seat on its board for Holden Karnofsky, who then ran the funder. The funder has removed its page for each grant, so the source is its searchable list.')+
+    links([link('safety/funders','Explore other funders’ lists','textlink')])+
     sourceLinks([external(safeList,'The funder’s grant list'),external('https://web.archive.org/web/20250101012608/https://www.openphilanthropy.org/grants/openai-general-support/','Its page on the OpenAI grant, archived'),link('safety','Who pays for AI safety work','textlink')]);
 }
 function safePeoplePage(){
@@ -103,13 +105,15 @@ function safeOrg(id){
 }
 const safeSheets=sheet=>band('AI safety')+
   sheet('Grants for work on advanced AI','Coefficient Giving’s list since 2015, with the recipient, the purpose and the amount.','ai-safety-grants',safe.grants,safeGrantCsv)+
+  safetyFunders.sheets(sheet)+
   sheet('Testing groups it has awarded grants to','16 groups, their grants on any subject and what each did with Anthropic.','testing-groups-paid',safe.testers,safeTesterCsv)+
   sheet('The funder and Anthropic',capital(numberWord(safe.ties.length))+' people with a role at both.','funder-and-anthropic',safe.ties,safeTieCsv)+
   sheet('Groups led by Anthropic’s trustees','Their grants on any subject, with each trustee’s post.','groups-led-by-trustees',safe.trustees,safeTrusteeCsv)+
   sheet('People on both sides','One row per person and testing group.','people-on-both-sides',safe.both,safePersonCsv)+
   (safe.bridge.length?sheet('Officials at funded groups','People on the Government pages who held a role at a group with one of the grants.','officials-at-funded-groups',safe.bridge,safeBridgeCsv):'')+metrSheets(sheet);
-const safeGuide=()=>['AI safety','• Amounts in testing-groups-paid and groups-led-by-trustees cover grants on any subject. Do not add them to each other or to ai-safety-grants. The same awards appear in more than one.','• In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed.',''];
+const safeGuide=()=>['AI safety','• Amounts in testing-groups-paid and groups-led-by-trustees cover grants on any subject. Do not add them to each other or to ai-safety-grants. The same awards appear in more than one.','• In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed.',...safetyFunders.guide(),''];
 const safeMethods=()=>[['safety','AI safety',prose(
+    `${link('safety/funders','Other funders','textlink')} keeps each published list separate. The lists span causes and distinguish recommendations, allocations, withdrawals and notices. Each list gives its own sources, coverage and limits.`,
     `The grants come from Coefficient Giving’s own searchable list, copied on ${longDate(safe.read)}. The table holds every grant under its heading for advanced AI. Dates are award dates. The funder sometimes changes an amount after an award. The count leaves out grants on AI under its other headings and gifts by other funders.`,
     `The list of testing groups comes from a study of who could evaluate frontier AI models, as of October 2026. It covers ${safeGroups.length} groups outside government. For each group with a grant from the funder, the amount adds every grant on the list, on any subject. Stanford NLP counts only grants for four professors in the group. Princeton’s Holistic Agent Leaderboard counts two: one to Princeton for the work of Arvind Narayanan, an author of its paper, and one awarded to Rethink Priorities.`,
     'What a group did with Anthropic ranges from testing a model before release to receiving free use of one. The table gives one example for each group, with its source. “Nothing found” means the study’s searches found no work together. Using a test that a group helped write does not count as work together.',
@@ -119,8 +123,9 @@ function safetyPage(){
   const view=pick(safeViews,param||'',null);
   if(view===null)return missing();
   const titles={'':['Who pays for AI safety work',`One funder has awarded ${usd(safeTotal)} for work on advanced AI. ${capital(numberWord(safe.ties.length))} people have had roles at both it and Anthropic, and it has awarded grants to many of the groups that test AI models.`],
+    funders:['Other funders’ lists','Search public recommendations and project records across causes.'],
     grants:['Grants for work on advanced AI','Every grant Coefficient Giving lists under its heading for advanced AI since 2015.'],
     people:['People on both sides',`${safePeople.length} people who have worked with a testing group and with Anthropic or the funder.`],metr:metrTitle()};
   setTitle(titles[view][0]);
-  return container(headline(view?'AI safety  /  '+safeViews[view]:'AI safety',titles[view][0],titles[view][1],[shared()])+{'':safeOverview,grants:safeGrantsPage,people:safePeoplePage,metr:metrPage}[view]());
+  return container(headline(view?'AI safety  /  '+safeViews[view]:'AI safety',titles[view][0],titles[view][1],[shared()])+{'':safeOverview,grants:safeGrantsPage,funders:safetyFunders.page,people:safePeoplePage,metr:metrPage}[view]());
 }

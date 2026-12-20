@@ -288,6 +288,8 @@ function orgPage(o){
     docs.push(external(studyRoot+'/tree/'+sources.study,'Contribution study'));
   }
   body+=publicOrg(id)+safeOrg(id);
+  const reportingId={anthropac:'C00946111','public-first':'C00930503','public-first-action':'C30003586'}[id];
+  if(reportingId)body+=periodDirectory.entryPoint(reportingId);
   if(publicDocs[id])docs.push(...publicDocs[id]());
   if(id==='anthropac')body+=registration('C00946111')+links([link('donor/anthropac','All congressional disbursements','textlink')]);
   if(id==='public-first')body+=registration('C00930503')+links([link('fund/C00930503','Receipts in the study','textlink')]);

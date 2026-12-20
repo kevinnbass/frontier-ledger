@@ -46,7 +46,7 @@ function frontAdsRows(){
 }
 function frontAdsNote(){
   const all=frontAdsPeople(),out=all.filter(p=>!p.serving).slice(0,2);
-  return `Ads for or against each member, reported by the ${numberWord(sigChain().pfaN)} committees Public First Action paid, on or after its first gift to the committee. The filings do not show which donors’ money paid for which ad. The ads name ${count(all.length)} people in all; the two largest totals name candidates who were not serving members, ${out.map(p=>`${p.name} (${compact(p.n)})`).join(' and ')}.`;
+  return `Ads for or against each member, reported by the ${numberWord(sigChain().pfaN)} committees Public First Action paid, on or after its first gift to the committee. These are original item amounts. The separate candidate ranking excludes estimates, refunds and disputed follow-ups. The filings do not show which donors’ money paid for which ad. The ads name ${count(all.length)} people in all; the two largest totals name candidates who were not serving members, ${out.map(p=>`${p.name} (${compact(p.n)})`).join(' and ')}.`;
 }
 const frontScreens=()=>[
   {id:'network',label:'Anthropic and its network',open:'network',

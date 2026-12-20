@@ -259,7 +259,7 @@ const candidateDirectory = (() => {
     const payer=recordIndex.get(r.pac_record_keys[0]);
     const comm=committeeName(r)+' ('+r.committee_id+')';
     const official=external(r.committee_url,comm,'textlink');
-    const related=[receiver&&link(federal.committeePath(receiver),'All personal entries for this committee','textlink'),
+    const related=[spending.campaignLink(r),periodDirectory.reportLink(r.committee_id,'Full committee reports'),receiver&&link(federal.committeePath(receiver),'All personal entries for this committee','textlink'),
       payer?.payee&&link('recipient/'+payer.payee,'PAC payee in the member ledger','textlink')].filter(Boolean).join(' · ');
     const member=r.bioguide?link('member/'+r.member_key,members.get(r.bioguide).name+' · Member profile','textlink'):'Outside roster';
     const kinds={P:'Principal campaign committee',A:'Authorized committee',historical:'Campaign at the time of the assigned gifts'};

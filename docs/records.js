@@ -382,9 +382,10 @@ function fundsPage(){
   const filtered=funds.filter(f=>matches(f.search,query.q)&&(!query.type||f[query.type]));
   const arr=sortList(filtered,'super',{super:f=>f.super,nonprofit:f=>f.nonprofit});
   const head=sortable('Committee','name','super','namecol')+sortable('Employee receipts','super','super')+sortable('Public First Action','nonprofit','super');
-  const rows=arr.map(f=>`<tr ${rowLink(href('fund/'+f.id))}><th scope="row">${anchor(href('fund/'+f.id),`<strong>${esc(f.name)}</strong><small>${esc(f.id)}</small>`,'table-name')}</th>
+  const rows=arr.map(f=>`<tr ${rowLink(href('fund/'+f.id))}><th scope="row">${anchor(href('fund/'+f.id),`<strong>${esc(f.name)}</strong><small>${esc(f.id)}</small>`,'table-name')}${periodDirectory.shortcut(f.id)}</th>
     <td class="moneycol" data-label="Employee receipts">${cash(f.super||null)}</td><td class="moneycol" data-label="Public First Action">${cash(f.nonprofit||null)}</td></tr>`).join('');
   return container(headline('Money  /  2025–26','Outside committees','These organizations appear in two sets of filings. One covers super PAC receipts from people listing Anthropic as employer. The other covers receipts from the nonprofit Public First Action.',[shared()])+
+    note(periodDirectory.browse()+' · Open each filer’s full receipts and disbursements by period.')+
     note(fundsScope())+
     filterbar([filter('Find a committee, donor or FEC ID'),select('type','Receipt source',{'':'All committees',super:'Employee receipts',nonprofit:'Public First Action'})])+
     resultbar(arr.length,'committees',(hasFilters(['q','type'])?resetLink():'')+resultOrder(names,'super')+exportButton('outside-committees',arr,fundCsv))+
@@ -402,7 +403,7 @@ function fundPage(f){
   const rows=sorted(f.items,r=>r.date).map(r=>anchor(recordUrl(r),`<span><strong>${esc(fmtReported(r.name))}</strong><small>${date(r.date)} · ${r.source==='super'?'Individual contribution':'Nonprofit transfer'}</small></span><b>${cash(r.amount)}</b>`)).join('');
   return container(bread([['funds','Outside committees'],[null,f.id]])+
     headline('Outside committees  /  '+f.id,f.name,'Receipts in the study’s 2025–26 filings. This page covers the two sources below and excludes other fundraising by this committee.',[external(fecCommittee(f.id),'FEC profile','btn primary'),shared()])+
-    registration(f.id,f.items,true)+amounts+federal.fundLink(f.id)+(f.nonprofit?info(outsideNotes.nonprofit):'')+
+    registration(f.id,f.items,true)+amounts+federal.fundLink(f.id)+periodDirectory.entryPoint(f.id)+(f.nonprofit?info(outsideNotes.nonprofit):'')+
     band('Filed receipts',exportButton('receipts-'+f.id,f.items,otherCsv))+
     `<div class="line-list">${rows}</div>`+
     sourceLinks([link('outside','Other money','textlink'),storyLink('public-first','Why the source matters'),link('methodology','Coverage and limits','textlink')]));

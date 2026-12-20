@@ -161,10 +161,11 @@ function recipientsPage(){
   const arr=sortList(listed,basis);
   const max=totalsMax(arr),pag=pagination(arr.length);
   const head=sortable('Reported recipient','name',basis,'namecol')+channelOrder.map(c=>sortable(chan[c],c,basis)).join('');
-  const rows=pag.take(arr).map(t=>`<tr ${rowLink(rlink(t))}><th scope="row">${anchor(rlink(t),`<strong>${esc(t.name)}</strong><small>${esc(payeeIntro(t))}</small>`,'table-name')}</th>
+  const rows=pag.take(arr).map(t=>`<tr ${rowLink(rlink(t))}><th scope="row">${anchor(rlink(t),`<strong>${esc(t.name)}</strong><small>${esc(payeeIntro(t))}</small>`,'table-name')}${periodDirectory.shortcut(t.id)}</th>
       ${channelOrder.map(c=>`<td data-label="${chan[c]}" class="moneycol">${totalBar(t.totals[c],max[c],c)}</td>`).join('')}</tr>`).join('');
   return container(headline('Money','Campaign recipients','Follow the money to campaign committees, leadership PACs, joint fundraising committees and other payees named in lobbyist reports.',[shared()])+
     filterbar([filter('Find a recipient, member or FEC ID'),select('kind','Recipient type',kinds),fchannel()])+
+    note(periodDirectory.browse()+' · Full receipts and disbursements by filer and period.')+
     resultbar(arr.length,'recipients',(hasFilters(['q','kind','by'])?resetLink():'')+resultOrder(orderOptions,basis)+exportButton('recipients',arr,payeeCsv))+
     (arr.length?table(head,rows,'directory')+pag.html:noResults())+
     info('Where an FEC ID is available it defines the recipient. Lobbyist records without an ID stay under their exact payee spelling. Multiple spellings may identify the same committee.')+sourceNote());
@@ -177,7 +178,7 @@ function recipientPage(t){
   const buttons=[shared(),...(!ld?[external(fecCommittee(t.id),'FEC profile','btn primary')]:[])];
   return container(bread([['recipients','Campaign recipients'],[null,ld?'Reported name':t.id]])+
     headline(payeeIntro(t),t.name,ld?'This payee appears by name in lobbyist disclosures. The study keeps the exact spelling separate from similar names and FEC IDs.':'These amounts cover member-linked records with this FEC committee ID. They represent only the contributions attributed in this study.',buttons)+
-    registration(t.id,t.items)+channelTally(t.items,{to:k=>href('ledger',{payee:t.id,by:k})})+federal.payeeLink(t.id)+
+    registration(t.id,t.items)+channelTally(t.items,{to:k=>href('ledger',{payee:t.id,by:k})})+federal.payeeLink(t.id)+periodDirectory.entryPoint(t.id)+
     (t.items.some(r=>r.evidence)?info('The payee, honoree and ultimate recipient can differ. This profile groups the payee text as filed. The amount reflects the study’s member allocation after matching campaign reports. '+storyLink('identities','See the matching rules')+'.'):'')+
     (t.names.length>1?details('Names in the disclosures',`<ul>${t.names.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>`):'')+
     band('Linked members')+peopleLinks(t.people)+
@@ -217,7 +218,7 @@ function donorPage(d){
   const summary=stats([entry('Net amount',cash(d.amount),wordCount(d.items.length,'record'),d.channel),entry('Members reached',d.recipients,'With a positive balance'),entry('Reported payees',unique(list.map(x=>x.payee)).length,'Across the member roster')]);
   const split=vals.length>8;
   const recipientPanel=`<div class="compact-ranks ${kind}">${vals.map(({m,value,n})=>anchor(mlink(m),byline(m,38)+`<span class="chartbar"><i style="width:${width(value,vals[0].value)}"></i></span><b>${cash(value)}</b>`)).join('')}</div>`;
-  return container(head+summary+donorContext(d)+namesBox+federal.donorLink(d)+givingDonor(d)+band('Members in the records',caption(wordCount(vals.length,'member')))+
+  return container(head+summary+donorContext(d)+namesBox+federal.donorLink(d)+(d.id==='anthropac'?periodDirectory.entryPoint(giving.anthropac.summary.filer_id):'')+givingDonor(d)+band('Members in the records',caption(wordCount(vals.length,'member')))+
     (split?details('Show all members and amounts',recipientPanel):recipientPanel)+band('Contribution records')+giftTable(d.items,{path:'donor/'+d.id,file:d.id,channel:kind}));
 }
 function details(title,html,open=false){return `<details class="details" ${open?'open':''}><summary>${esc(title)}</summary><div>${html}</div></details>`;}

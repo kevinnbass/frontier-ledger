@@ -10,6 +10,10 @@ Search for a member of Congress by name, state or district. Open a contribution 
 
 [Look up AnthroPAC payments by member](https://kevinnbass.github.io/frontier-ledger/#/federal?view=pac-members) or [browse other payees](https://kevinnbass.github.io/frontier-ledger/#/federal?view=pac-other). The PAC’s reports cover April 3 through Nov. 23, 2026. The member view separates campaign committees, leadership PACs and joint fundraisers after voids. A joint fundraiser may split a payment among participants. Only registered party committees count in the other payees’ party subtotals. Personal gifts stay separate.
 
+[Compare independent spending by candidate](https://kevinnbass.github.io/frontier-ledger/#/patterns?view=spending) or [search the filing lines](https://kevinnbass.github.io/frontier-ledger/#/patterns?view=spending-lines). Each item links to the candidate named in the filing. Seat links identify the officeholder separately. [What counts](https://kevinnbass.github.io/frontier-ledger/#/patterns?view=spending-method) explains the original amounts, refunds, discrepancies and ranking exclusions.
+
+[Search committee reports](https://kevinnbass.github.io/frontier-ledger/#/federal?view=periods) by filer name, FEC ID or file number. Receipts and disbursements come from the same Form 3 or 3X for the dates shown. The electronic archives span Jan. 1, 2025 through Dec. 9, 2026. Open a committee to see earlier periods, amendments, gaps and links to the filings. Keep these totals separate from gift lines, selected payments and ads. [Field definitions](docs/data/tables/committee-period-totals.md) distinguish filed zeros from unavailable pairs.
+
 [Browse federal gifts](https://kevinnbass.github.io/frontier-ledger/#/federal) by giver, committee or line. This separate count covers personal gifts by people who list Anthropic as employer from Jan. 1, 2025, in reports received through Dec. 9, 2026. Each line links to the [gift study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record) and its FEC source. Keep it separate from the member ledger. Use the signed amounts in `giving-lines` once, including adjustments.
 
 | Explore | What you can do |
@@ -23,11 +27,12 @@ Search for a member of Congress by name, state or district. Open a contribution 
 | [Statements and staff](https://kevinnbass.github.io/frontier-ledger/#/statements) | Read what members have said about Anthropic. See staff moves and three privately funded trips. |
 | [Organizations](https://kevinnbass.github.io/frontier-ledger/#/organizations) | Follow the records for 140 companies, nonprofits, public agencies, research groups and other organizations. |
 | [AI safety funding](https://kevinnbass.github.io/frontier-ledger/#/safety) | Search the grants of one large funder and see its ties to Anthropic. |
+| [Other funders](https://kevinnbass.github.io/frontier-ledger/#/safety/funders) | Search SFF, EA Funds and Manifund across causes. Each list keeps its own terms and scope. |
 | [Chips and Nvidia](https://kevinnbass.github.io/frontier-ledger/#/chips) | Follow dated events on exports of advanced AI chips to China, each with its source, and the published studies they draw on. |
 | [Committees](https://kevinnbass.github.io/frontier-ledger/#/committees) | See who serves on a panel and inspect the records behind its totals. |
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 153 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 162 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 ## Use it with an AI
 
@@ -40,6 +45,7 @@ That file lists every table, what each column means, how the tables join and whe
 - [Members](https://kevinnbass.github.io/frontier-ledger/members/index.html): one plain page for each member of Congress on the roster, at `members/{member_key}.html`.
 - [The catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its address, row count, SHA-256, key and joins, and every column with its type and meaning.
 - Each table as CSV at `data/tables/{name}.csv`, with a page that explains it at `data/tables/{name}.md`.
+- [All tables in one JSON file](https://kevinnbass.github.io/frontier-ledger/data/political-records.json). The rows keep the exact CSV text in column order. [A Python example](https://kevinnbass.github.io/frontier-ledger/data/README.md) reads a signed amount. The catalog’s `political_records` entry gives the size and SHA-256.
 - [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite) and [in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip).
 - [How to read the tables](https://kevinnbass.github.io/frontier-ledger/data/README.md): the joins and the limits to read before adding anything up.
 

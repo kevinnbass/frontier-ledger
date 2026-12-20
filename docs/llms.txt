@@ -19,8 +19,9 @@ This file names every table. [llms-full.txt](https://kevinnbass.github.io/fronti
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 22347776 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 153 tables.
+- [All tables in one JSON file](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (27641533 bytes). Cells are strings in column order. [Python example](https://kevinnbass.github.io/frontier-ledger/data/README.md).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 32690176 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 162 tables.
 - Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 31 tables).
 
 ## Start here
@@ -115,6 +116,10 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [anthropac-by-recipient-type](data/tables/anthropac-by-recipient-type.md) ([CSV](data/tables/anthropac-by-recipient-type.csv), 533 rows)
 - [anthropac-other-payments](data/tables/anthropac-other-payments.md) ([CSV](data/tables/anthropac-other-payments.csv), 11 rows)
 
+### federal?view=periods (`#/federal?view=periods`)
+
+- [committee-period-totals](data/tables/committee-period-totals.md) ([CSV](data/tables/committee-period-totals.csv), 6267 rows)
+
 ### funds (`#/funds`)
 
 - [outside-committees](data/tables/outside-committees.md) ([CSV](data/tables/outside-committees.csv), 13 rows)
@@ -182,6 +187,18 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [signals-committees](data/tables/signals-committees.md) ([CSV](data/tables/signals-committees.csv), 7 rows)
 - [signals-coverage](data/tables/signals-coverage.md) ([CSV](data/tables/signals-coverage.csv), 8 rows)
 
+### patterns?view=spending (`#/patterns?view=spending`)
+
+- [independent-spending-by-candidate](data/tables/independent-spending-by-candidate.md) ([CSV](data/tables/independent-spending-by-candidate.csv), 49 rows)
+
+### patterns?view=spending-lines (`#/patterns?view=spending-lines`)
+
+- [independent-spending-lines](data/tables/independent-spending-lines.md) ([CSV](data/tables/independent-spending-lines.csv), 411 rows)
+
+### patterns?view=spending-method (`#/patterns?view=spending-method`)
+
+- [independent-spending-joins](data/tables/independent-spending-joins.md) ([CSV](data/tables/independent-spending-joins.csv), 53 rows)
+
 ### people (`#/people`)
 
 - [people](data/tables/people.md) ([CSV](data/tables/people.csv), 213 rows)
@@ -200,6 +217,11 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 ### safety (`#/safety`)
 
 - [ai-safety-grants](data/tables/ai-safety-grants.md) ([CSV](data/tables/ai-safety-grants.csv), 639 rows)
+- [sff-grants](data/tables/sff-grants.md) ([CSV](data/tables/sff-grants.csv), 736 rows)
+- [ea-funds-grants](data/tables/ea-funds-grants.md) ([CSV](data/tables/ea-funds-grants.csv), 1694 rows)
+- [manifund-grants](data/tables/manifund-grants.md) ([CSV](data/tables/manifund-grants.csv), 3660 rows)
+- [schmidt-listings](data/tables/schmidt-listings.md) ([CSV](data/tables/schmidt-listings.csv), 175 rows)
+- [safety-funder-records](data/tables/safety-funder-records.md) ([CSV](data/tables/safety-funder-records.csv), 2683 rows)
 - [testing-groups-paid](data/tables/testing-groups-paid.md) ([CSV](data/tables/testing-groups-paid.csv), 16 rows)
 - [funder-and-anthropic](data/tables/funder-and-anthropic.md) ([CSV](data/tables/funder-and-anthropic.csv), 9 rows)
 - [groups-led-by-trustees](data/tables/groups-led-by-trustees.md) ([CSV](data/tables/groups-led-by-trustees.csv), 8 rows)

@@ -25,10 +25,10 @@ No joins are declared for this table.
 | from_public_first_action_usd | usd | What Public First Action gave the committee, as the committee's filings report it. |
 | share_pct | number | Public First Action's share of the committee's receipts, in percent. |
 | first_gift | date | Date of Public First Action's first gift to the committee. |
-| ads_for_usd | usd | The committee's ads for candidates, as filed. |
-| ads_against_usd | usd | The committee's ads against candidates, as filed. |
-| ads_on_or_after_first_gift_usd | usd | The committee's ads dated on or after the first gift. |
-| ads_before_first_gift_usd | usd | The committee's ads dated before the first gift. |
+| ads_for_usd | usd | Original items for candidates, before adjustments and ranking exclusions. |
+| ads_against_usd | usd | Original items against candidates, before adjustments and ranking exclusions. |
+| ads_on_or_after_first_gift_usd | usd | Original items dated on or after the first Public First Action receipt. |
+| ads_before_first_gift_usd | usd | Original items dated before the first Public First Action receipt. |
 
 ## Rows
 

@@ -272,6 +272,7 @@ const sections=[
   {path:'safety',label:'AI safety',scope:['network'],owns:'safety',tabs:[
     {path:'safety',label:'Overview',line:()=>usd(safeTotal)+' from one funder'},
     {path:'safety/grants',label:'Grants',line:()=>count(safe.grants.length)+' grants'},
+    {path:'safety/funders',label:'Other funders',line:()=>'Recommendations and project records'},
     {path:'safety/people',label:'People on both sides',line:()=>count(safePeople.length)+' people'},
     {path:'safety/metr',label:'METR',line:()=>'Who pays for METR'}]},
   {path:'release',label:'Rules',scope:['industry'],alias:true,owns:'release'},
