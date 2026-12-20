@@ -1,0 +1,317 @@
+{
+ "card": "frontier-act-beside-framework",
+ "files_read": {
+  "data/tables/frontier-act-provisions.csv": "40d0989f5e75532f96b04888b3f78d92c23762711e184157373e32814fc13973"
+ },
+ "texts": [
+  "The FRONTIER Act and Anthropic’s framework",
+  "How long would covered developers have to report a critical AI safety incident?",
+  "15 days",
+  "General deadline in Anthropic’s June 2026 proposal",
+  "72 hours",
+  "General deadline in H.R. 9925, introduced on July 23, 2026",
+  "Rule",
+  "Anthropic",
+  "House bill",
+  "Clock starts",
+  "On discovering the incident or facts supporting a reasonable belief it occurred",
+  "On learning facts supporting a reasonable belief that an incident occurred",
+  "Report goes to",
+  "A designated government agency",
+  "Under Secretary of Commerce for AI Security",
+  "Loss of control",
+  "When it causes death or bodily injury",
+  "Loss of control itself",
+  "If an incident poses imminent risk of death or serious physical injury, the bill would require developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
+  "Anthropic’s Advanced AI Framework and the FRONTIER Act as introduced, including § 4(h)(2).",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "days": {
+   "value": "15 days",
+   "format": "raw",
+   "shown": "15 days",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "deadline"
+   ],
+   "arithmetic": "the one value of framework_summary over rows where {\"measure_id\": \"deadline\"}"
+  },
+  "hours": {
+   "value": "72 hours",
+   "format": "raw",
+   "shown": "72 hours",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "deadline"
+   ],
+   "arithmetic": "the one value of bill_summary over rows where {\"measure_id\": \"deadline\"}"
+  },
+  "danger": {
+   "value": "If an incident poses imminent risk of death or serious physical injury, the bill would require developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
+   "format": "raw",
+   "shown": "If an incident poses imminent risk of death or serious physical injury, the bill would require developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "danger"
+   ],
+   "arithmetic": "the one value of bill_summary over rows where {\"measure_id\": \"danger\"}"
+  },
+  "urgent_section": {
+   "value": "§ 4(h)(2)",
+   "format": "raw",
+   "shown": "§ 4(h)(2)",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "danger"
+   ],
+   "arithmetic": "the one value of bill_section over rows where {\"measure_id\": \"danger\"}"
+  },
+  "act": {
+   "value": "FRONTIER Act",
+   "format": "raw",
+   "shown": "FRONTIER Act",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "deadline",
+    "trigger",
+    "recipient",
+    "danger",
+    "control",
+    "weights",
+    "harm",
+    "deception",
+    "confidential",
+    "large",
+    "very_large",
+    "review",
+    "scope",
+    "revision",
+    "audit",
+    "internal",
+    "release",
+    "redactions",
+    "third_party",
+    "licence",
+    "independence",
+    "access",
+    "frequency",
+    "publish",
+    "weight_security",
+    "statements",
+    "penalties",
+    "restrictions",
+    "judicial",
+    "states"
+   ],
+   "arithmetic": "the one value of bill_title"
+  },
+  "bill": {
+   "value": "H.R. 9925",
+   "format": "raw",
+   "shown": "H.R. 9925",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "deadline",
+    "trigger",
+    "recipient",
+    "danger",
+    "control",
+    "weights",
+    "harm",
+    "deception",
+    "confidential",
+    "large",
+    "very_large",
+    "review",
+    "scope",
+    "revision",
+    "audit",
+    "internal",
+    "release",
+    "redactions",
+    "third_party",
+    "licence",
+    "independence",
+    "access",
+    "frequency",
+    "publish",
+    "weight_security",
+    "statements",
+    "penalties",
+    "restrictions",
+    "judicial",
+    "states"
+   ],
+   "arithmetic": "the one value of bill"
+  },
+  "framework_date": {
+   "value": "June 2026",
+   "format": "raw",
+   "shown": "June 2026",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "deadline",
+    "trigger",
+    "recipient",
+    "danger",
+    "control",
+    "weights",
+    "harm",
+    "deception",
+    "confidential",
+    "large",
+    "very_large",
+    "review",
+    "scope",
+    "revision",
+    "audit",
+    "internal",
+    "release",
+    "redactions",
+    "third_party",
+    "licence",
+    "independence",
+    "access",
+    "frequency",
+    "publish",
+    "weight_security",
+    "statements",
+    "penalties",
+    "restrictions",
+    "judicial",
+    "states"
+   ],
+   "arithmetic": "the one value of framework_edition"
+  },
+  "introduced": {
+   "value": "2026-07-23",
+   "format": "date",
+   "shown": "July 23, 2026",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "deadline",
+    "trigger",
+    "recipient",
+    "danger",
+    "control",
+    "weights",
+    "harm",
+    "deception",
+    "confidential",
+    "large",
+    "very_large",
+    "review",
+    "scope",
+    "revision",
+    "audit",
+    "internal",
+    "release",
+    "redactions",
+    "third_party",
+    "licence",
+    "independence",
+    "access",
+    "frequency",
+    "publish",
+    "weight_security",
+    "statements",
+    "penalties",
+    "restrictions",
+    "judicial",
+    "states"
+   ],
+   "arithmetic": "the one value of introduced"
+  },
+  "r1.topic": {
+   "value": "Clock starts",
+   "format": "raw",
+   "shown": "Clock starts",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "trigger"
+   ],
+   "arithmetic": "column topic of row 1 in the table's order"
+  },
+  "r1.framework_summary": {
+   "value": "On discovering the incident or facts supporting a reasonable belief it occurred",
+   "format": "raw",
+   "shown": "On discovering the incident or facts supporting a reasonable belief it occurred",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "trigger"
+   ],
+   "arithmetic": "column framework_summary of row 1 in the table's order"
+  },
+  "r1.bill_summary": {
+   "value": "On learning facts supporting a reasonable belief that an incident occurred",
+   "format": "raw",
+   "shown": "On learning facts supporting a reasonable belief that an incident occurred",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "trigger"
+   ],
+   "arithmetic": "column bill_summary of row 1 in the table's order"
+  },
+  "r2.topic": {
+   "value": "Report goes to",
+   "format": "raw",
+   "shown": "Report goes to",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "recipient"
+   ],
+   "arithmetic": "column topic of row 2 in the table's order"
+  },
+  "r2.framework_summary": {
+   "value": "A designated government agency",
+   "format": "raw",
+   "shown": "A designated government agency",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "recipient"
+   ],
+   "arithmetic": "column framework_summary of row 2 in the table's order"
+  },
+  "r2.bill_summary": {
+   "value": "Under Secretary of Commerce for AI Security",
+   "format": "raw",
+   "shown": "Under Secretary of Commerce for AI Security",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "recipient"
+   ],
+   "arithmetic": "column bill_summary of row 2 in the table's order"
+  },
+  "r3.topic": {
+   "value": "Loss of control",
+   "format": "raw",
+   "shown": "Loss of control",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "control"
+   ],
+   "arithmetic": "column topic of row 3 in the table's order"
+  },
+  "r3.framework_summary": {
+   "value": "When it causes death or bodily injury",
+   "format": "raw",
+   "shown": "When it causes death or bodily injury",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "control"
+   ],
+   "arithmetic": "column framework_summary of row 3 in the table's order"
+  },
+  "r3.bill_summary": {
+   "value": "Loss of control itself",
+   "format": "raw",
+   "shown": "Loss of control itself",
+   "source": "frontier-act-provisions",
+   "rows": [
+    "control"
+   ],
+   "arithmetic": "column bill_summary of row 3 in the table's order"
+  }
+ }
+}

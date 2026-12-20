@@ -13,7 +13,7 @@
       "holds": 43,
       "linked": true,
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
-      "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026, which the study's frozen table does not hold and the site adds."
+      "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026. The ledger uses this table for the late receipts and net member totals."
     },
     "published-money": {
       "repository": "https://github.com/kevinnbass/anthropic-political-money-and-network",
@@ -42,14 +42,138 @@
       "path": "figures/TL2-tao-lin-all-federal-giving-by-category/README.md",
       "sha256": "afed42d084007ad5e2915e25708d9f95bed07748e360ecdfd8f3bb07680b25c7",
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/TL2-tao-lin-all-federal-giving-by-category/README.md"
+    },
+    "anthropic-shares-and-votes": {
+      "repository": "https://github.com/kevinnbass/chip-rules-record",
+      "commits": [
+        "42f3f7aca3ee031466617e366dd01f42802458bf"
+      ],
+      "urls": [
+        "https://github.com/kevinnbass/chip-rules-record/tree/42f3f7aca3ee031466617e366dd01f42802458bf"
+      ],
+      "files": {
+        "figures/who_holds_the_votes_at_anthropic_beside_the_shares/record/facts.tsv": "e61087b3bc1559231829213636c3d6d9ce0e722692d199f5d837413c5d3bab97",
+        "figures/who_holds_the_votes_at_anthropic_beside_the_shares/record/blocks.tsv": "fdf0a135db9e818afc1d62c01059491485148747dd1cca8197ca6205ffb1e972",
+        "figures/who_holds_the_votes_at_anthropic_beside_the_shares/LIMITS.md": "bac1ef01ade317aa8f92bad3e868ed15b9b82cb1eb7648bb7b30135826a4f1cd",
+        "figures/anthropic_holders_votes_beside_shares/record/facts.tsv": "2d6b4e37734980f56e93cde61cd8b0b87f94d5bff57d536bb182f497d7a557c0",
+        "figures/anthropic_holders_votes_beside_shares/record/ownership_rows.tsv": "ae829beaafd0b8a58aca9fc255ba759c8715d09789cade757d9c1da67af694c9",
+        "figures/anthropic_holders_votes_beside_shares/record/ownership_notes.tsv": "408bd55da21196f258dd121db215795d693693936e71441300f264560b1c6390",
+        "figures/anthropic_holders_votes_beside_shares/LIMITS.md": "32cb2cd608d255aa7122bb259d8002d219bf5c86eedbb8d3558fd9189116c9dd"
+      },
+      "founders_excluding_llc": "11.0%",
+      "founders_including_llc": "61.1%",
+      "ownership_threshold": "5%",
+      "ownership_star": "1%",
+      "ownership_window": "60"
+    },
+    "public-first-action-ads": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commits": [
+        "0f689c336143c80369e2b74cca0f3b345b7da8db"
+      ],
+      "urls": [
+        "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db"
+      ],
+      "files": {
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/ads.tsv": "7b7e8273750f0a822bd08be2bda14a54381728f387a4081b4d7b21912f236a50",
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/members_named.tsv": "d90ca475ab3dc67887c55f74225d42804130b979674005cc60eaac2b39835676",
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/google_creatives_own_account.tsv": "fbfe4d0906ecb2c5ef6f4a5b6e88af60baacc3b9ec12ebda232b5d1a8650be78",
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/google_creatives_under_other_accounts.tsv": "a4cdae60a0e8890cc2d378f96a56002a14462b2e259fef8da18f5a06696d5ef5",
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/meta_ads.tsv": "d5dc96bba1e28c521d210555709efac441e83fb73a82ca8df4d2ac062cacfea2",
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/fec_notice.tsv": "7e1553a444cf74e88b02d06f06c0d92a86da59a3453a3360ef2fddba7f2c265b",
+        "figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/LIMITS.md": "1a092066934385b9635d35b19a961f6c8bc10be93a692d98d3cad89b6a825035"
+      }
+    },
+    "tarbell-by-newsroom": {
+      "repository": "https://github.com/kevinnbass/tarbell-fellowship-credit-by-outlet",
+      "commits": [
+        "71d68def8acaceaefca7b181d9b5ef1c8e20a7db"
+      ],
+      "urls": [
+        "https://github.com/kevinnbass/tarbell-fellowship-credit-by-outlet/tree/71d68def8acaceaefca7b181d9b5ef1c8e20a7db"
+      ],
+      "files": {
+        "TD1-tarbell-named-on-the-story-page-by-outlet/record/owner_disclosure_by_outlet.tsv": "799b3b6b7a4352186c5c7995046df88091d8bb0176854a1109e4cc6e6cafb4f0",
+        "TD1-tarbell-named-on-the-story-page-by-outlet/record/card_rows.tsv": "6500f012924a2c039bd334d9b71c3f63fbf8433cee48a10688bfacc3d1a68b02",
+        "TD1-tarbell-named-on-the-story-page-by-outlet/record/SOURCE.sha256": "dccf05a5b9cee6d3aab433b2c248007125bf6e926255ac5a588157c7ed5a1eb8",
+        "TD1-tarbell-named-on-the-story-page-by-outlet/record/owner_README.md": "4f792952fb58b858e2710ea5550e81bdd11dc869dd3b67f4c36e11275eb53dcb",
+        "TD1-tarbell-named-on-the-story-page-by-outlet/LIMITS.md": "2cfda00f26054bee224ae41579cdd9eaafec3e8d6d3635620f9635e3822ccfd5",
+        "TD1-tarbell-named-on-the-story-page-by-outlet/README.md": "d4012f7a4bec6ea62a87e8bb81e834d03967ec1f7cbfa64fe15e3912832a5907"
+      },
+      "placement_min_read": "25",
+      "placement_browser_date": "December 17, 2026",
+      "placement_browser_pages": "100",
+      "placement_time_earlier": "213",
+      "placement_time_class": "2023"
+    },
+    "september-gift-revision": {
+      "repository": "https://github.com/kevinnbass/anthropic-network-money-congress",
+      "commits": [
+        "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+        "17786073c38c70994a62b1aa3d2da050e6393bd5",
+        "dc633a19cca30d5df57f4498b2dacb4440c0b357",
+        "17ae5fe80fd2ca6af46ce1db03307fe443042a8e",
+        "1abad0ee86424e64b65364cd81906c026bd190f7"
+      ],
+      "urls": [
+        "https://github.com/kevinnbass/anthropic-network-money-congress/tree/80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+        "https://github.com/kevinnbass/anthropic-network-money-congress/tree/17786073c38c70994a62b1aa3d2da050e6393bd5",
+        "https://github.com/kevinnbass/anthropic-network-money-congress/tree/dc633a19cca30d5df57f4498b2dacb4440c0b357",
+        "https://github.com/kevinnbass/anthropic-network-money-congress/tree/17ae5fe80fd2ca6af46ce1db03307fe443042a8e",
+        "https://github.com/kevinnbass/anthropic-network-money-congress/tree/1abad0ee86424e64b65364cd81906c026bd190f7"
+      ],
+      "files": {
+        "80dc57f/data/member_totals_by_entity.csv": "45645ded15ca9ed384bc53fccf93f97c0ab4a500438b85ffb295cc7bec692b21",
+        "80dc57f/data/contributions.csv": "f46348ea3303e6a3ef731928e5cfb33968cc24f80e6af13aa35055a118c15990",
+        "80dc57f/README.md": "40fb6510d0bc3b2299a67a7af6016f68e3679de48313e3e294a2baf7d8a38fdf",
+        "1778607/data/member_totals_by_entity.csv": "8405cc66595db3e401025271333a8a1dd3140a2702d352e157b3842c7a979348",
+        "1778607/data/contributions.csv": "ca04f97609ab3d484ccfb2301f30fd99b1c64012f7736ab39c4fadc259d60f64",
+        "1778607/README.md": "61071847b0c25aaabb239f965e8b91de4bb54a74b68be36084e6d8cb6c129b3c",
+        "dc633a1/research/members_network.csv": "208c763ad35045603a348b932c5cd669cb5f2f247c398f486c8a515a74246e6a",
+        "17ae5fe/research/members_network.csv": "019f3b9b10b9c20be845907844cdfe15057ff465fabc5fa0bd1a524a4b877a2f",
+        "1abad0e/HISTORY.md": "e4933a4cb2413e61745d6ad33609e99c687c656b626097b635d613d4c8a5213d"
+      }
+    },
+    "claude-development-limits": {
+      "title": "Claude Fable 5 & Claude Mythos 5 System Card",
+      "date": "2026-06-09",
+      "page": 13,
+      "url": "https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf#page=13",
+      "sha256": "d23b49f41fa5f3c523089c75e6718f12b59674d74fa981fd81205daf80c9029a"
+    },
+    "posting-by-gift-size": {
+      "repository": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts",
+      "commit": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "files": {
+        "METHODS.md": {
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/METHODS.md",
+          "sha256": "a559eaee4d5e653b02a21f9b5934420e5fc84745d284eea6f6590a0032849704"
+        },
+        "data/coding/CODEBOOK.md": {
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/coding/CODEBOOK.md",
+          "sha256": "4d567c2c6bdb6231c0d159138d16519294aea57e2f6ef509c226f88cd39cdbb4"
+        },
+        "expected/analysis_report.md": {
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/expected/analysis_report.md",
+          "sha256": "3d71a513a4568274fb992066d9296ad095a016d6b6249cdbc527493d69a73e56"
+        },
+        "expected/analysis_w1/member_table.tsv": {
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/expected/analysis_w1/member_table.tsv",
+          "sha256": "8f65af63265d94959fffcbda854ae400dac70204af110811c6ab83b3aee53db6"
+        },
+        "expected/analysis_w1/results_dose.tsv": {
+          "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/expected/analysis_w1/results_dose.tsv",
+          "sha256": "2c6e22a7b306ff966d61e8a97e400da0d350cae25df5fa66fc904cbafb2cb895"
+        }
+      }
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "339f9ff0218f87508182940dee7dfe5c5b9bff85dd252972df72810aab139ba6",
+  "data_sha256": "04978c115000a62acc7a9867277ac5c948f6948fd66a175bd862f2e809768086",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 1473421,
-    "sha256": "176ee6712e379c0666cbb5a3bd492d20c360f26be3c28986304349d44fdf0cbe"
+    "bytes": 1507041,
+    "sha256": "e72f0c74fb322692deb0fe0e7d02a4d5586c44648776b69043fec1222d1658e1"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -70,11 +194,13 @@
       "first-filed-then-amended",
       "funded-travel",
       "house-appearances",
+      "house-china-huang-interview",
       "house-intelligence-gifts",
       "letter-signers",
       "lutnick-comparison",
       "lutnick-hearing",
       "network-index",
+      "pfa-ads",
       "policy-overlap",
       "records-in-full",
       "seats",
@@ -115,7 +241,16 @@
       "analysis/tao-lin.html",
       "analysis/house-intelligence-session.html",
       "analysis/pentagon-dispute-hearings.html",
-      "analysis/network-money-counted.html"
+      "analysis/network-money-counted.html",
+      "analysis/times-influence-claims-checked.html",
+      "analysis/times-headline-and-text.html",
+      "analysis/anthropic-shares-and-votes.html",
+      "analysis/public-first-action-ads.html",
+      "analysis/tarbell-by-newsroom.html",
+      "analysis/september-gift-revision.html",
+      "analysis/house-china-huang-interview.html",
+      "analysis/frontier-act-beside-framework.html",
+      "analysis/claude-sabotage-documents.html"
     ],
     "cards": [
       "assets/cards/testing-group-grants.png",
@@ -172,6 +307,24 @@
       "assets/cards/pentagon-dispute-hearings.facts.json",
       "assets/cards/network-money-counted.png",
       "assets/cards/network-money-counted.facts.json",
+      "assets/cards/times-influence-claims-checked.png",
+      "assets/cards/times-influence-claims-checked.facts.json",
+      "assets/cards/times-headline-and-text.png",
+      "assets/cards/times-headline-and-text.facts.json",
+      "assets/cards/anthropic-shares-and-votes.png",
+      "assets/cards/anthropic-shares-and-votes.facts.json",
+      "assets/cards/public-first-action-ads.png",
+      "assets/cards/public-first-action-ads.facts.json",
+      "assets/cards/tarbell-by-newsroom.png",
+      "assets/cards/tarbell-by-newsroom.facts.json",
+      "assets/cards/september-gift-revision.png",
+      "assets/cards/september-gift-revision.facts.json",
+      "assets/cards/house-china-huang-interview.png",
+      "assets/cards/house-china-huang-interview.facts.json",
+      "assets/cards/frontier-act-beside-framework.png",
+      "assets/cards/frontier-act-beside-framework.facts.json",
+      "assets/cards/claude-sabotage-documents.png",
+      "assets/cards/claude-sabotage-documents.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -247,8 +400,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 17117184,
-    "sha256": "7254c99d3eb78d51fa594c4fdb258793b9ccb718856302cbb01bc2fb1971f716",
+    "bytes": 17387520,
+    "sha256": "4b58d23cfb42521ebc4a353e049593e8ba074fbf72e8eecb29cf4e29f9a7ebc1",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -260,7 +413,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 564
+    "urls": 573
   },
   "types": {
     "string": "Any text.",
@@ -5747,6 +5900,175 @@
       "note": "This index covers selected hearings and meetings. A blank means this index gives no witness name. Official pages may give more names. A single name can be a partial list. Rows HR28 to HR32 list every witness the official page prints. Some entries link only to a committee calendar. The row HR27, the hearing of Dec. 17, 2026, takes its \"On this site\" text (site_holds) and its route from the site's adapter (tools/analyses.py), not from the compiled file."
     },
     {
+      "name": "times-influence-claims",
+      "title": "Times claims about Nvidia",
+      "one_row_is": "One claim in an automated study of a New York Times article on Nvidia.",
+      "page": "analysis/times-influence-claims-checked",
+      "path": "data/tables/times-influence-claims.csv",
+      "about": "data/tables/times-influence-claims.md",
+      "rows": 69,
+      "bytes": 31581,
+      "sha256": "c3ea74a0453dfca69613bef1f12c870e688488771cbf3d31885938f48e829313",
+      "key": [
+        "claim_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "claim_id",
+          "type": "id",
+          "meaning": "Identifier as published in claims_final.tsv. The numbering has a gap."
+        },
+        {
+          "name": "repo_order",
+          "type": "integer",
+          "meaning": "Place in the published study table, starting at 1 after the header."
+        },
+        {
+          "name": "article_date",
+          "type": "date",
+          "meaning": "Date of the article as given in the study’s introduction."
+        },
+        {
+          "name": "article_lines",
+          "type": "string",
+          "meaning": "Lines in the study’s saved copy of the Times article."
+        },
+        {
+          "name": "subject",
+          "type": "string",
+          "meaning": "Short index label written for this page. Open study_row for the precise claim and its qualifications."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Topic the study assigned to the claim."
+        },
+        {
+          "name": "verdict_key",
+          "type": "string",
+          "meaning": "Code assigned by the study. The verdict column gives its wording. The public-record and named-source categories use rec and named respectively."
+        },
+        {
+          "name": "verdict",
+          "type": "string",
+          "meaning": "The study’s assessment of the basis it found for this claim. This is not a truth rating."
+        },
+        {
+          "name": "counted",
+          "type": "string",
+          "meaning": "The study marks y when at least three of four AI readers classified this as an unhedged statement in the article’s own voice with no source named, about an act of Nvidia, its chief executive or staff. Otherwise n."
+        },
+        {
+          "name": "readers_in",
+          "type": "integer",
+          "meaning": "Number of the four readers who selected the claim for the narrower count."
+        },
+        {
+          "name": "record_address",
+          "type": "list",
+          "meaning": "Addresses from record_paths in the order given, separated by a space, semicolon and space. Blank if the row has no public address. One Times address appears incomplete."
+        },
+        {
+          "name": "record_labels",
+          "type": "list",
+          "meaning": "Short names for destinations in record_address, in order, separated by a space, semicolon and space. No link means the study gives no public address."
+        },
+        {
+          "name": "study_row",
+          "type": "url",
+          "meaning": "The row of the public study with the claim, its sourcing, the article’s caveats and the study’s reasoning."
+        }
+      ],
+      "note": "The verdict describes the support the study found. A draft with no human audit. Subjects are short index labels. The linked study rows give the exact claims, the sources the article cites and the qualifications. Record addresses come from the study and may be incomplete. The narrower count requires at least three of four readers to agree. [Public study](https://github.com/kevinnbass/times-nvidia-influence-claims-checked/tree/17749767eee6535e92f1a56b7abb0edc59569073). SHA-256 of tables/claims_final.tsv is 209e6995f03538650659ca3f024ef1f8d396670082cb1af832a2b678940d3a8d."
+    },
+    {
+      "name": "times-headline-and-text",
+      "title": "The Times headline and the article",
+      "one_row_is": "One statement tagged SPY in a Times report, with the study’s classification.",
+      "page": "analysis/times-headline-and-text",
+      "path": "data/tables/times-headline-and-text.csv",
+      "about": "data/tables/times-headline-and-text.md",
+      "rows": 25,
+      "bytes": 7728,
+      "sha256": "0dca2ce05b1b715549f24e02c5a97ea9d7dd541ee5f7975788ba522499dad716",
+      "key": [
+        "source_line"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "group_key"
+          ],
+          "table": "huang-claims-by-day",
+          "to": [
+            "key"
+          ],
+          "matched": 25,
+          "unmatched": 0,
+          "note": "Many statements on this page can fall in the same daily group. The daily total includes other articles. Do not sum it across these statements."
+        }
+      ],
+      "columns": [
+        {
+          "name": "source_line",
+          "type": "integer",
+          "meaning": "Line in the public claims_public.tsv file, counting the header as line 1."
+        },
+        {
+          "name": "article_date",
+          "type": "date",
+          "meaning": "Day assigned by the coding study. A saved article can include later edits."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "meaning": "Outlet in the study’s source column."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "The study uses paper:news for a news article in a newspaper it tracked."
+        },
+        {
+          "name": "claim",
+          "type": "string",
+          "meaning": "SPY is the study’s topic tag for an intelligence allegation, including discussion of evidence and assessments."
+        },
+        {
+          "name": "where_in_it",
+          "type": "string",
+          "meaning": "Position assigned by the study. The values are headline, top for near the beginning, and body."
+        },
+        {
+          "name": "aspect",
+          "type": "string",
+          "meaning": "Main topic of the statement. The codes is_spy, recruited, us_judgment, what_passed, huang_knew and evidence refer to the allegation itself, recruitment, a U.S. assessment, information at issue, prior knowledge or warning, and evidence."
+        },
+        {
+          "name": "how_stated",
+          "type": "string",
+          "meaning": "The study codes an unqualified statement as asserts, a qualified one as hedged and a mention without a judgment as context. Other codes are question, disputes, denial and declined for no comment or reply."
+        },
+        {
+          "name": "who_says_it",
+          "type": "string",
+          "meaning": "Attribution code. outlet_own_voice means the outlet in its own words. The other codes are unnamed_source, named_person and document."
+        },
+        {
+          "name": "group_key",
+          "type": "id",
+          "meaning": "The corresponding key in huang-claims-by-day. It combines date, intelligence, how_stated, who_says_it and kind with a vertical bar."
+        },
+        {
+          "name": "study_row",
+          "type": "url",
+          "meaning": "Link to this classification in the pinned public coding study."
+        }
+      ],
+      "note": "A statement can address different aspects of an allegation. The classification describes how the article reports each aspect. A speaker can recur. The study’s automated coding had no line-by-line human check. Its article date can differ from the date of a later revision or a post. [Public study](https://github.com/kevinnbass/huang-claims-who-said-what/tree/211321854e3633106bd0767efac2187c58f0b8bb). SHA-256 of claims_public.tsv is 631f95ecf799dc20873c5903d13fbca5e2b6ec754e7054ab801b72967cb9bd30."
+    },
+    {
       "name": "first-filed-then-amended",
       "title": "Lines first filed with Anthropic, amended",
       "one_row_is": "One contribution that named Anthropic as employer only in the first version of a report, from the study's BK1 entry.",
@@ -7376,6 +7698,1064 @@
         }
       ],
       "note": "The political money total is quoted from the later study. The separate network grant estimate includes recommendations without payment records, a repeat award and possible repeats. Each filing date belongs to the study identified in the source link."
+    },
+    {
+      "name": "house-china-huang-interview",
+      "title": "Gifts linked to House China panel members",
+      "one_row_is": "One member on the Dec. 7, 2026 House Select Committee on China roster, also on the Clerk roster saved Dec. 4.",
+      "page": "analysis/house-china-huang-interview",
+      "path": "data/tables/house-china-huang-interview.csv",
+      "about": "data/tables/house-china-huang-interview.md",
+      "rows": 24,
+      "bytes": 4927,
+      "sha256": "1e41117d8ce951f2dcbe7e36da760328ab3d54dff922783a372db50fe1864439",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 24,
+          "unmatched": 0,
+          "note": "The member directory uses the Nov. 26, 2026 House roster."
+        },
+        {
+          "columns": [
+            "panel_code"
+          ],
+          "table": "panels",
+          "to": [
+            "code"
+          ],
+          "matched": 24,
+          "unmatched": 0,
+          "note": "House Select Committee on China, Dec. 7, 2026."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "The member's Bioguide ID, the identifier Congress assigns to each member."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site's short key for the member, used in the address of the member's page (#/member/<key>)."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "The member's name as the site shows it."
+        },
+        {
+          "name": "seat",
+          "type": "string",
+          "meaning": "The member's seat on the November 26, 2026 roster: state and district for representatives (AL-04), state and Senate class for senators (CA-S3)."
+        },
+        {
+          "name": "panel_code",
+          "type": "id",
+          "meaning": "The House committee identifier on the Clerk’s roster."
+        },
+        {
+          "name": "roster_date",
+          "type": "date",
+          "meaning": "Date of the committee roster used to count members."
+        },
+        {
+          "name": "clerk_capture",
+          "type": "date",
+          "meaning": "Date of the saved House Clerk page whose member IDs match this roster."
+        },
+        {
+          "name": "ledger_edition",
+          "type": "date",
+          "meaning": "Publication date of the Frontier Ledger contribution table used for the amounts and their allocation."
+        },
+        {
+          "name": "correction_date",
+          "type": "date",
+          "meaning": "Date the gifts study gives for its employee table correction."
+        },
+        {
+          "name": "employee_reports_through",
+          "type": "date",
+          "meaning": "Latest report receipt date covered by the employee correction. This does not date the allocation of joint gifts."
+        },
+        {
+          "name": "employee_net_usd",
+          "type": "usd",
+          "meaning": "Gifts from people who listed Anthropic as employer, net of refunds and reversals. Includes joint fundraising amounts linked to the member."
+        },
+        {
+          "name": "pac_net_usd",
+          "type": "usd",
+          "meaning": "AnthroPAC disbursements linked to the member after voids."
+        },
+        {
+          "name": "lobbyist_net_usd",
+          "type": "usd",
+          "meaning": "Personal gifts by lobbyists named for Anthropic in the quarter of each gift, net of refunds."
+        },
+        {
+          "name": "campaign_net_usd",
+          "type": "usd",
+          "meaning": "Part of employee_net_usd given to campaign committees after refunds."
+        },
+        {
+          "name": "leadership_net_usd",
+          "type": "usd",
+          "meaning": "Part of employee_net_usd given to leadership PACs after refunds."
+        },
+        {
+          "name": "joint_net_usd",
+          "type": "usd",
+          "meaning": "Part of employee_net_usd routed through joint fundraising committees. Such gifts can be split among participants."
+        },
+        {
+          "name": "owned_usd",
+          "type": "usd",
+          "meaning": "Part of employee_net_usd the dated ledger traced to the member’s own committees."
+        },
+        {
+          "name": "other_usd",
+          "type": "usd",
+          "meaning": "Part of employee_net_usd that edition traced to other participants, such as party committees."
+        },
+        {
+          "name": "untraced_usd",
+          "type": "usd",
+          "meaning": "Part of employee_net_usd that edition left untraced. Together with owned_usd and other_usd this accounts for the employee total."
+        },
+        {
+          "name": "records",
+          "type": "integer",
+          "meaning": "Number of contribution ledger entries across the three separate sources, including adjustments."
+        }
+      ],
+      "note": "The Nov. 26 date is for the member directory. This table uses the panel roster dated Dec. 7. Amounts come from the Dec. 19, 2026 Frontier Ledger edition. Keep the three sources separate. The employee correction covers reports received through Dec. 9. The allocation is the one this site published and can change with later filings. Membership does not establish attendance or a connection to the interview."
+    },
+    {
+      "name": "house-china-huang-interview-record",
+      "title": "The House interview with Jensen Huang",
+      "one_row_is": "One public House record documenting the request, plans, calendar or confirmation of the Dec. 1, 2026 interview.",
+      "page": "analysis/house-china-huang-interview",
+      "path": "data/tables/house-china-huang-interview-record.csv",
+      "about": "data/tables/house-china-huang-interview-record.md",
+      "rows": 6,
+      "bytes": 1973,
+      "sha256": "47f155103fb1c403468015df05bc6874a327b234c33cfc4a053c23b05b08f3d6",
+      "key": [
+        "key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Short label distinguishing each House document."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date on the letter, date of the announcement or day covered by the calendar."
+        },
+        {
+          "name": "document",
+          "type": "string",
+          "meaning": "Kind of House record."
+        },
+        {
+          "name": "interviewee",
+          "type": "string",
+          "meaning": "Person named in the House confirmation. For the calendar row this identifies the interview being checked."
+        },
+        {
+          "name": "summary",
+          "type": "string",
+          "meaning": "Brief account of the record. Planned appearances and confirmed events are distinguished."
+        },
+        {
+          "name": "official_url",
+          "type": "url",
+          "meaning": "Official House letter, advisory, announcement or day calendar."
+        }
+      ],
+      "note": "The calendar entry describes only the agenda saved for that day. The committee separately confirmed the interview. The documents do not supply an attendance list or a transcript."
+    },
+    {
+      "name": "frontier-act-provisions",
+      "title": "The FRONTIER Act beside Anthropic’s framework",
+      "one_row_is": "One selected subject in Anthropic’s June 2026 Advanced AI Framework and the House text of the FRONTIER Act as introduced.",
+      "page": "analysis/frontier-act-beside-framework",
+      "path": "data/tables/frontier-act-provisions.csv",
+      "about": "data/tables/frontier-act-provisions.md",
+      "rows": 30,
+      "bytes": 14131,
+      "sha256": "40d0989f5e75532f96b04888b3f78d92c23762711e184157373e32814fc13973",
+      "key": [
+        "measure_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "congress",
+            "bill"
+          ],
+          "table": "bills",
+          "to": [
+            "congress",
+            "bill"
+          ],
+          "matched": 30,
+          "unmatched": 0,
+          "note": "The introduced House bill."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Short key for this pairing of passages."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Subject of the comparison."
+        },
+        {
+          "name": "framework_summary",
+          "type": "string",
+          "meaning": "Short paraphrase of the selected passage in Anthropic’s proposal."
+        },
+        {
+          "name": "framework_page",
+          "type": "string",
+          "meaning": "Printed page number in the framework PDF."
+        },
+        {
+          "name": "bill_summary",
+          "type": "string",
+          "meaning": "Short paraphrase of the selected provision as introduced in the House."
+        },
+        {
+          "name": "bill_section",
+          "type": "string",
+          "meaning": "Bill section and subdivisions, with multiple references separated by commas."
+        },
+        {
+          "name": "framework_edition",
+          "type": "string",
+          "meaning": "Month and year printed on the framework cover."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Number of the Congress shown by the Government Publishing Office."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "House bill number as printed in the official text."
+        },
+        {
+          "name": "bill_title",
+          "type": "string",
+          "meaning": "Short title in section 1 of the introduced bill."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "House introduction date printed on the bill."
+        },
+        {
+          "name": "framework_url",
+          "type": "url",
+          "meaning": "Anthropic PDF with a link to the cited page."
+        },
+        {
+          "name": "bill_url",
+          "type": "url",
+          "meaning": "Government Publishing Office copy of the full bill as introduced in the House."
+        }
+      ],
+      "note": "The summaries pair topics and give page and section references. They cover selected developer and oversight provisions only. The comparison makes no judgment about legal equivalence or the origin of a provision."
+    },
+    {
+      "name": "anthropic-holders",
+      "title": "Anthropic’s ownership table",
+      "one_row_is": "One row of the prospectus ownership table, including separate proxy, total and group rows.",
+      "page": "analysis/anthropic-shares-and-votes",
+      "path": "data/tables/anthropic-holders.csv",
+      "about": "data/tables/anthropic-holders.md",
+      "rows": 17,
+      "bytes": 8824,
+      "sha256": "fea8087826d50df2aafc2c41c9512a21fb6fc2e2520983e12705901745a8e240",
+      "key": [
+        "row_no"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "row_no",
+          "type": "id",
+          "meaning": "Row number in the source table, left padded to two digits."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name, group or total label as printed in the prospectus table."
+        },
+        {
+          "name": "row_kind",
+          "type": "string",
+          "meaning": "Holder, proxy shares, holder and proxies together, or the combined group of officers and directors. Only holder rows count as holders."
+        },
+        {
+          "name": "section",
+          "type": "string",
+          "meaning": "Section of the original table containing the row."
+        },
+        {
+          "name": "shares_by_class",
+          "type": "string",
+          "meaning": "Printed share counts after the offering followed by class letters. Multiple classes use a slash. A dash means no count printed."
+        },
+        {
+          "name": "class_a_shares_after",
+          "type": "integer",
+          "meaning": "Beneficial Class A shares after the offering. A blank means the prospectus printed a dash."
+        },
+        {
+          "name": "class_a_pct_after",
+          "type": "string",
+          "meaning": "Printed percent of Class A after the offering. An asterisk is less than 1%. A dash is a dash in the filing."
+        },
+        {
+          "name": "class_f_shares_after",
+          "type": "integer",
+          "meaning": "Class F share count after the offering. A blank means the prospectus printed a dash."
+        },
+        {
+          "name": "class_t_shares_after",
+          "type": "integer",
+          "meaning": "Class T share count after the offering. A blank means the prospectus printed a dash."
+        },
+        {
+          "name": "votes_pct_after",
+          "type": "string",
+          "meaning": "Printed share of general voting power after the offering, counting Class A and F. An asterisk is less than 1%. The Trust’s dash reflects exclusion of Class T."
+        },
+        {
+          "name": "class_a_offered",
+          "type": "integer",
+          "meaning": "Class A shares offered by the holder. A blank means a dash. Totals and groups repeat shares offered by holders."
+        },
+        {
+          "name": "class_a_shares_before",
+          "type": "integer",
+          "meaning": "Beneficial Class A shares before the offering. A blank means the prospectus printed a dash."
+        },
+        {
+          "name": "class_a_pct_before",
+          "type": "string",
+          "meaning": "Printed percent of Class A before the offering. An asterisk is less than 1%. A dash is as printed."
+        },
+        {
+          "name": "votes_pct_before",
+          "type": "string",
+          "meaning": "Printed percent of general voting power before the offering. An asterisk is less than 1%. A dash is as printed."
+        },
+        {
+          "name": "as_of",
+          "type": "date",
+          "meaning": "Beneficial ownership date used for the table adjusted for the offering."
+        },
+        {
+          "name": "note_marks",
+          "type": "string",
+          "meaning": "Footnote symbols as printed. A blank means no symbol on this row."
+        },
+        {
+          "name": "record",
+          "type": "url",
+          "meaning": "This row in the public transcription of the prospectus table at the cited revision."
+        },
+        {
+          "name": "notes",
+          "type": "url",
+          "meaning": "Published notes on beneficial ownership, proxies and voting rights, indexed by the original marks."
+        }
+      ],
+      "note": "Use row_kind = holder for individual holders. The other rows overlap. The voting column covers Class A and F only. A dash is as printed, an asterisk means less than 1%, and blank share counts reproduce dashes."
+    },
+    {
+      "name": "anthropic-share-classes",
+      "title": "Anthropic’s share classes",
+      "one_row_is": "One class of common stock after the offering and concurrent private placement without the underwriters’ option.",
+      "page": "analysis/anthropic-shares-and-votes",
+      "path": "data/tables/anthropic-share-classes.csv",
+      "about": "data/tables/anthropic-share-classes.md",
+      "rows": 5,
+      "bytes": 1459,
+      "sha256": "fad016d07d914a0da935d9792e35310b4805620274fd0edb0d55169ec6fd116c",
+      "key": [
+        "class"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "class",
+          "type": "id",
+          "meaning": "Class of common stock in the prospectus."
+        },
+        {
+          "name": "shares_after_offering",
+          "type": "integer",
+          "meaning": "Outstanding shares after the offering and private placement without the underwriters’ option."
+        },
+        {
+          "name": "shares_as_printed",
+          "type": "string",
+          "meaning": "Same share count with thousands separators retained for the display."
+        },
+        {
+          "name": "votes_pct",
+          "type": "number",
+          "meaning": "Percentage of general voting power. A is a maximum and F is fixed. N has zero except as required by law. T and E have no general percentage stated."
+        },
+        {
+          "name": "voting_terms",
+          "type": "string",
+          "meaning": "Brief rule for the class, including separate or conditional voting rights."
+        },
+        {
+          "name": "prospectus_date",
+          "type": "date",
+          "meaning": "Date of the prospectus cited in the published ownership study."
+        },
+        {
+          "name": "share_fact",
+          "type": "id",
+          "meaning": "Record identifier for the share count in the source facts table."
+        },
+        {
+          "name": "vote_fact",
+          "type": "id",
+          "meaning": "Record identifier for the class voting rule in the source facts table."
+        },
+        {
+          "name": "record",
+          "type": "url",
+          "meaning": "Published facts table containing the share and vote records for this class."
+        }
+      ],
+      "note": "Voting percentages refer to matters submitted to stockholders generally. Class A is a cap, Class F is fixed, Class N has a legal exception. Blank votes_pct for T and E means no general percentage is given."
+    },
+    {
+      "name": "pfa-ads",
+      "title": "Public First Action ads by member",
+      "one_row_is": "One ad record linked to a member in the published study of the nonprofit Public First Action.",
+      "page": "analysis/public-first-action-ads",
+      "path": "data/tables/pfa-ads.csv",
+      "about": "data/tables/pfa-ads.md",
+      "rows": 21,
+      "bytes": 10607,
+      "sha256": "c37477a798eeea76605fcfad46b9661c6e58a3a8bc012884456cf93b4985d70a",
+      "key": [
+        "ad_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 21,
+          "unmatched": 0,
+          "note": "The member an ad names. A member can appear in several ad rows."
+        }
+      ],
+      "columns": [
+        {
+          "name": "ad_id",
+          "type": "id",
+          "meaning": "Video identifier or station label prefixed by the kind of item in the study."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Video title or station label as recorded in the published study."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member the study matched to the ad."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the named member, joining members.bioguide."
+        },
+        {
+          "name": "seat",
+          "type": "string",
+          "meaning": "Seat assigned by the study. A station label may differ from the district."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Member’s party in the study. R denotes Republican and D denotes Democrat."
+        },
+        {
+          "name": "words_read",
+          "type": "string",
+          "meaning": "Yes if the study transcribed the saved video, no if the words were unavailable."
+        },
+        {
+          "name": "what_it_asks",
+          "type": "string",
+          "meaning": "Study classification of the closing message. Words not read means no transcript, with no inference about the message."
+        },
+        {
+          "name": "first_day_seen",
+          "type": "date",
+          "meaning": "First date on the study’s records, which can differ from the date an ad first ran."
+        },
+        {
+          "name": "saved",
+          "type": "string",
+          "meaning": "Material available for the study. Video means the recording, page only means the video page, station label only means no saved video or page."
+        },
+        {
+          "name": "google_accounts",
+          "type": "list",
+          "meaning": "Google account names for the matched video, separated by a vertical bar. Blank means no match in the study. Accounts and sponsor disclosures can differ."
+        },
+        {
+          "name": "member_meta_ids",
+          "type": "integer",
+          "meaning": "Count of Meta library IDs naming this member. Zero means no matching ID in the study. Do not sum across videos of the same member."
+        },
+        {
+          "name": "member_tv_label",
+          "type": "string",
+          "meaning": "Station label for a buy associated with this member. A blank means no label in the member table. A label does not identify a specific video."
+        },
+        {
+          "name": "member_fec_title",
+          "type": "string",
+          "meaning": "Ad title from the FEC notice linked to this member. A blank means no matching notice in the study."
+        },
+        {
+          "name": "sponsor_as_named",
+          "type": "string",
+          "meaning": "Payment disclaimer from the closing frame, excluding the website. A blank means no saved recording."
+        },
+        {
+          "name": "saved_file_sha256",
+          "type": "id",
+          "meaning": "Study checksum for the video or, where only a page was saved, that page. A station label alone has no file hash."
+        },
+        {
+          "name": "record",
+          "type": "url",
+          "meaning": "This ad item in the published study’s inventory at the cited revision."
+        }
+      ],
+      "note": "Count messages only where words_read is yes. Station labels and Meta records concern a member, so they can repeat across videos. The nonprofit is separate from the Public First super PAC. These rows are not spending amounts."
+    },
+    {
+      "name": "tarbell-by-newsroom",
+      "title": "Tarbell mentions by newsroom",
+      "one_row_is": "One newsroom in the published study of visible mentions on story pages by Tarbell fellows.",
+      "page": "analysis/tarbell-by-newsroom",
+      "path": "data/tables/tarbell-by-newsroom.csv",
+      "about": "data/tables/tarbell-by-newsroom.md",
+      "rows": 19,
+      "bytes": 8266,
+      "sha256": "f283236587220062bfe226a7a952cb95dd132ebe38873e1b70f2d07fc52fbdac",
+      "key": [
+        "outlet"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "outlet",
+          "type": "id",
+          "meaning": "Name of the newsroom in the study table."
+        },
+        {
+          "name": "placement",
+          "type": "string",
+          "meaning": "Yes for a fellowship placement and no for an outlet outside the fellow’s placement."
+        },
+        {
+          "name": "stories_read",
+          "type": "integer",
+          "meaning": "Stories read, counting one record per fellow who wrote a story. Partial pages can count for coverage. The study withholds the NBC News counts here."
+        },
+        {
+          "name": "names_tarbell_on_page",
+          "type": "integer",
+          "meaning": "Stories naming Tarbell in visible text without a click. A blank means the study withheld the comparison or could not see the complete page."
+        },
+        {
+          "name": "only_in_a_box_one_click_away",
+          "type": "integer",
+          "meaning": "Stories naming Tarbell only in a box opened from the byline. Excluded from the visible count. Blank means no finding here."
+        },
+        {
+          "name": "share_on_page",
+          "type": "number",
+          "meaning": "Visible count divided by stories read, as a fraction from zero to one rounded to six decimals. Blank for every outlet outside the published chart."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "Stories appeared during the fellowship. Pages reflect the later reading period shown."
+        },
+        {
+          "name": "in_entry_chart",
+          "type": "string",
+          "meaning": "Yes if drawn in the published comparison of placements with readable pages. No means excluded for the reason in note."
+        },
+        {
+          "name": "where_named",
+          "type": "string",
+          "meaning": "Where the study found or looked for a mention. A blank means no finding on this table."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Access, coverage and interpretation notes from the study. Blank means no additional note."
+        },
+        {
+          "name": "source_row",
+          "type": "url",
+          "meaning": "This newsroom in the study’s published source table at the cited revision."
+        }
+      ],
+      "note": "Use in_entry_chart = yes for the comparison. Each story counts once per fellow. A click or page code alone does not count. Blank results indicate an exclusion or unavailable finding. See note for the reason."
+    },
+    {
+      "name": "september-gift-revision",
+      "title": "Historical September tallies of direct contributions",
+      "one_row_is": "One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice.",
+      "page": "analysis/september-gift-revision",
+      "path": "data/tables/september-gift-revision.csv",
+      "about": "data/tables/september-gift-revision.md",
+      "rows": 2,
+      "bytes": 2625,
+      "sha256": "3b9c72f8ac5e357e0dffdf3476ddab5e8bbb9d801a9fb5f7bd09d9271eb3d555",
+      "key": [
+        "revision"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "edition",
+          "type": "string",
+          "meaning": "Morning edition or evening revision of the same historical tally."
+        },
+        {
+          "name": "revision_day",
+          "type": "date",
+          "meaning": "Date of the public revision in US Central time."
+        },
+        {
+          "name": "central_time",
+          "type": "string",
+          "meaning": "Central daylight time of the revision to the minute. The committed_at field includes seconds."
+        },
+        {
+          "name": "committed_at",
+          "type": "string",
+          "meaning": "Timestamp of the public commit with UTC offset, in ISO format."
+        },
+        {
+          "name": "first_cycle",
+          "type": "year",
+          "meaning": "Earlier election cycle in the contribution records."
+        },
+        {
+          "name": "last_cycle",
+          "type": "year",
+          "meaning": "Later election cycle, still open on the date of both editions."
+        },
+        {
+          "name": "roster_size",
+          "type": "integer",
+          "meaning": "Number of sitting members in the study’s stated roster, including those with no positive total."
+        },
+        {
+          "name": "line_count",
+          "type": "integer",
+          "meaning": "All signed records as counted in this historical edition, including negative entries and repeated gifts."
+        },
+        {
+          "name": "negative_lines",
+          "type": "integer",
+          "meaning": "Count of negative records already included in line_count and the dollar totals."
+        },
+        {
+          "name": "members",
+          "type": "integer",
+          "meaning": "Distinct members with a positive tally in this historical edition, the denominator for its ranks."
+        },
+        {
+          "name": "total_usd",
+          "type": "usd",
+          "meaning": "Original signed study total from people and PACs in Anthropic’s network. Both editions counted the same ARI PAC gift to Friends of Mark Warner twice."
+        },
+        {
+          "name": "warner_name",
+          "type": "string",
+          "meaning": "Member whose rank is compared, from the recipient name in both editions."
+        },
+        {
+          "name": "warner_usd",
+          "type": "usd",
+          "meaning": "Original study tally for Friends of Mark Warner. Both September editions counted the same ARI PAC gift twice."
+        },
+        {
+          "name": "warner_rank",
+          "type": "integer",
+          "meaning": "Original September rank, including the ARI PAC gift counted twice for Warner. Rank equals one plus the number of larger tallies."
+        },
+        {
+          "name": "tied_members",
+          "type": "integer",
+          "meaning": "Members with precisely Warner’s historical tally in this edition, including Warner himself."
+        },
+        {
+          "name": "revision",
+          "type": "id",
+          "meaning": "Full public repository commit identifying this edition."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Scope and method in the public README at the corresponding historical commit."
+        },
+        {
+          "name": "warner_committee",
+          "type": "string",
+          "meaning": "The sole recipient committee for Warner in both September editions."
+        },
+        {
+          "name": "warner_pac",
+          "type": "string",
+          "meaning": "PAC whose gift to Friends of Mark Warner both September editions counted twice."
+        },
+        {
+          "name": "warner_gift_day",
+          "type": "date",
+          "meaning": "Date on both election entries and on the lobbying disclosure for the same gift."
+        },
+        {
+          "name": "warner_duplicate_usd",
+          "type": "usd",
+          "meaning": "Value of the ARI PAC gift counted twice for Warner. This amount is already included twice in each historical tally."
+        },
+        {
+          "name": "correction_day",
+          "type": "date",
+          "meaning": "Date the study stopped counting the lobbying copy alongside the election entries."
+        },
+        {
+          "name": "correction_note",
+          "type": "string",
+          "meaning": "Why these original September study totals and ranks include a double count for Warner."
+        },
+        {
+          "name": "contributions_url",
+          "type": "url",
+          "meaning": "The election entries and the matching lobbying entry in this edition’s public contribution table."
+        },
+        {
+          "name": "correction_url",
+          "type": "url",
+          "meaning": "Published correction naming Warner and explaining why the lobbying disclosure repeats the gift."
+        },
+        {
+          "name": "before_url",
+          "type": "url",
+          "meaning": "Warner’s row in the wider study before the correction. The counted PAC records appear in t2_ids."
+        },
+        {
+          "name": "after_url",
+          "type": "url",
+          "meaning": "Warner’s row after the correction. The lobbying entry moved to t2_ctx_ids and the election entries stayed in t2_ids."
+        }
+      ],
+      "note": "The morning and evening totals cover the same period. Do not add them. Only positive tallies enter the ranks. Outside spending is excluded. The evening revision changed the roster. The later correction covers multiple members. See correction_url and the supporting table links. All totals and ranks remain as published in September."
+    },
+    {
+      "name": "claude-development-limits",
+      "title": "Claude and model development",
+      "one_row_is": "One description or estimate in the company’s system card on safeguards for advanced language model development.",
+      "page": "analysis/claude-sabotage-documents",
+      "path": "data/tables/claude-development-limits.csv",
+      "about": "data/tables/claude-development-limits.md",
+      "rows": 4,
+      "bytes": 1792,
+      "sha256": "d530b61c5fab7bb1f5135875de0867e8af7afad6d1319a5b5552e78f05366ffa",
+      "key": [
+        "key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "key",
+          "type": "id",
+          "meaning": "Stable name for one aspect of the disclosure."
+        },
+        {
+          "name": "category",
+          "type": "string",
+          "meaning": "Description of the safeguard or estimate of its reach."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "What this part of the disclosure covers."
+        },
+        {
+          "name": "statement",
+          "type": "string",
+          "meaning": "Plain-language summary of what the company said."
+        },
+        {
+          "name": "qualifier",
+          "type": "string",
+          "meaning": "Approximation or strict upper limit for the estimate. Blank for descriptions."
+        },
+        {
+          "name": "percent",
+          "type": "number",
+          "meaning": "Value in percentage points as printed, interpreted with qualifier and topic. Blank for descriptions."
+        },
+        {
+          "name": "excerpt",
+          "type": "string",
+          "meaning": "Short quotation from the system card on the requests covered. Blank elsewhere."
+        },
+        {
+          "name": "publisher",
+          "type": "string",
+          "meaning": "Company that issued the system card."
+        },
+        {
+          "name": "product",
+          "type": "string",
+          "meaning": "Name of the AI assistant discussed in the passage."
+        },
+        {
+          "name": "model",
+          "type": "string",
+          "meaning": "Model the company named when describing what users would see."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the system card."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Publication date on the title page."
+        },
+        {
+          "name": "page",
+          "type": "integer",
+          "meaning": "Page of the system card that describes these safeguards."
+        },
+        {
+          "name": "url",
+          "type": "url",
+          "meaning": "Address of the published document at the cited page."
+        },
+        {
+          "name": "sha256",
+          "type": "id",
+          "meaning": "SHA-256 of the saved system card PDF."
+        }
+      ],
+      "note": "The company estimated the shares. Read each percentage with its qualifier and population."
+    },
+    {
+      "name": "posting-by-gift-size",
+      "title": "Criticism by gift size",
+      "one_row_is": "One bracket of total personal gifts per member from people who named Anthropic as employer, in the draft study’s first month.",
+      "page": "analysis/posts",
+      "path": "data/tables/posting-by-gift-size.csv",
+      "about": "data/tables/posting-by-gift-size.md",
+      "rows": 4,
+      "bytes": 5829,
+      "sha256": "b128d8496ce56e8f53f3de682a04f4c314fb91fa85bab9607f932de0a01d6688",
+      "key": [
+        "tier"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "tier",
+          "type": "integer",
+          "meaning": "Ordered bracket score used in the trend test, starting at zero for no recorded gift."
+        },
+        {
+          "name": "gift_bracket",
+          "type": "string",
+          "meaning": "Total net employee gifts per member in US dollars, as grouped by the draft study."
+        },
+        {
+          "name": "members",
+          "type": "integer",
+          "meaning": "Serving members in this gift bracket, including members with no saved posts."
+        },
+        {
+          "name": "subject_posters",
+          "type": "integer",
+          "meaning": "Members with a post about Nvidia, Jensen Huang or advanced chips for China under the study’s consensus rule."
+        },
+        {
+          "name": "critical_posters",
+          "type": "integer",
+          "meaning": "Members with a post both primary classifications counted as critical or hostile toward Nvidia or Jensen Huang."
+        },
+        {
+          "name": "criticism_share",
+          "type": "number",
+          "meaning": "Fraction for criticism among all members, critical_posters divided by members."
+        },
+        {
+          "name": "criticism_ci_low",
+          "type": "number",
+          "meaning": "Lower bound of the Wilson 95% interval for criticism among all members, on the fraction scale."
+        },
+        {
+          "name": "criticism_ci_high",
+          "type": "number",
+          "meaning": "Upper bound of the Wilson 95% interval for criticism among all members, on the fraction scale."
+        },
+        {
+          "name": "criticism_trend_p",
+          "type": "number",
+          "meaning": "Two-sided Cochran–Armitage trend p-value for criticism among all members across all brackets, repeated on each row."
+        },
+        {
+          "name": "criticism_url",
+          "type": "url",
+          "meaning": "Published result for criticism among all members in this bracket, at the pinned study revision."
+        },
+        {
+          "name": "among_posters_share",
+          "type": "number",
+          "meaning": "Fraction for criticism among members who posted on the topic, critical_posters divided by subject_posters."
+        },
+        {
+          "name": "among_posters_ci_low",
+          "type": "number",
+          "meaning": "Lower bound of the Wilson 95% interval for criticism among members who posted on the topic, on the fraction scale."
+        },
+        {
+          "name": "among_posters_ci_high",
+          "type": "number",
+          "meaning": "Upper bound of the Wilson 95% interval for criticism among members who posted on the topic, on the fraction scale."
+        },
+        {
+          "name": "among_posters_trend_p",
+          "type": "number",
+          "meaning": "Two-sided Cochran–Armitage trend p-value for criticism among members who posted on the topic across all brackets, repeated on each row."
+        },
+        {
+          "name": "among_posters_url",
+          "type": "url",
+          "meaning": "Published result for criticism among members who posted on the topic in this bracket, at the pinned study revision."
+        },
+        {
+          "name": "subject_share",
+          "type": "number",
+          "meaning": "Fraction for posting on the topic among all members, subject_posters divided by members."
+        },
+        {
+          "name": "subject_ci_low",
+          "type": "number",
+          "meaning": "Lower bound of the Wilson 95% interval for posting on the topic among all members, on the fraction scale."
+        },
+        {
+          "name": "subject_ci_high",
+          "type": "number",
+          "meaning": "Upper bound of the Wilson 95% interval for posting on the topic among all members, on the fraction scale."
+        },
+        {
+          "name": "subject_trend_p",
+          "type": "number",
+          "meaning": "Two-sided Cochran–Armitage trend p-value for posting on the topic among all members across all brackets, repeated on each row."
+        },
+        {
+          "name": "subject_url",
+          "type": "url",
+          "meaning": "Published result for posting on the topic among all members in this bracket, at the pinned study revision."
+        },
+        {
+          "name": "post_start",
+          "type": "date",
+          "meaning": "First day of the study’s first posting window."
+        },
+        {
+          "name": "post_end",
+          "type": "date",
+          "meaning": "Last day of the first posting window, inclusive."
+        },
+        {
+          "name": "time_zone",
+          "type": "string",
+          "meaning": "Local time zone of the posting dates."
+        },
+        {
+          "name": "gift_start",
+          "type": "date",
+          "meaning": "Earliest receipt in the frozen employee gift extract."
+        },
+        {
+          "name": "gift_end",
+          "type": "date",
+          "meaning": "Latest receipt in the frozen employee gift extract."
+        },
+        {
+          "name": "members_url",
+          "type": "url",
+          "meaning": "First-window member table at the study revision used."
+        },
+        {
+          "name": "methods_url",
+          "type": "url",
+          "meaning": "Definitions of the study population, money and statistical methods."
+        },
+        {
+          "name": "codebook_url",
+          "type": "url",
+          "meaning": "Rules for identifying posts on the topic and posts with criticism."
+        },
+        {
+          "name": "limits_url",
+          "type": "url",
+          "meaning": "Limitations in the published analysis report."
+        }
+      ],
+      "note": "The study used frozen employee totals for committees linked to members. Reposts count. The comparison among posters was added after the initial results. These observations cannot establish causation."
     },
     {
       "name": "outside-committees",

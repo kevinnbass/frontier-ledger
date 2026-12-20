@@ -21,6 +21,30 @@ const studyDetails=[
   ['routes','Research funding',`${titleLead(Object.keys(broaderRoutes).length)} ways to trace a link to Anthropic`,'The direct relationship is only one question. Widen the definition to include shared funders, investors and personnel, and the pattern changes.','Oct 2026'],
   ['metr','Research funding',`Inside METR’s $${atlas.metr.total/100000000} million announcement`,'METR described new funding commitments over six months. Public grant records answer a different question. Here is how far they can take the reconstruction.','Aug 14, 2026 announcement']
 ];
+// This chart reproduces the original first month. The window tabs in analysis.js apply only to the preceding chart.
+function postingByGiftSize(){
+  const key='posting-by-gift-size', rows=data.analyses.tables[key];
+  const first=rows[0], last=rows[rows.length-1];
+  const share=(r,col)=>pct(r.critical_posters,r[col]);
+  const unit=(r,col)=>`<td><strong>${share(r,col)}</strong><span>${r.critical_posters} of ${r[col]}</span>
+    <i aria-hidden="true"><b style="width:${width(r.critical_posters,r[col])}"></b></i></td>`;
+  const chart=`<div class="post-brackets">
+    <p>Draft study · ${date(first.post_start)} to ${date(first.post_end)} (Central time) · ${count(sum(rows,r=>r.members))} members</p>
+    <p>Personal gifts from people who listed Anthropic as their employer, grouped by the study’s original net total for committees linked to each member.</p>
+    <table aria-label="Members with a post criticizing Nvidia or Jensen Huang, by total employee gifts">
+      <thead><tr><th scope="col">Total gifts</th><th scope="col">Among all members</th><th scope="col">Among those who posted on the topic</th></tr></thead>
+      <tbody>${rows.map(r=>`<tr><th scope="row">${esc(r.gift_bracket)}</th>${unit(r,'members')}${unit(r,'subject_posters')}</tr>`).join('')}</tbody>
+    </table></div>`;
+  const published=first.criticism_url.split('#')[0];
+  return articleView('Criticism by gift size in the first month',chart,
+    'Both columns count members with at least one post criticizing Nvidia or Jensen Huang. The right column leaves out members with no recorded post on the topic. Bars run from zero to one hundred percent.')+
+    prose(`From the lowest gift bracket to the highest, the share of members who posted criticism rose from ${share(first,'members')} to ${share(last,'members')}. The share posting on the topic rose from ${pct(first.subject_posters,first.members)} to ${pct(last.subject_posters,last.members)}. Among those who posted on the topic, the study found no clear trend in criticism (p = ${Number(first.among_posters_trend_p).toFixed(2)}).`,
+      `The study used its original gift totals, including gifts to joint fundraisers. The receipts ran from ${date(first.gift_start)} to ${date(first.gift_end)} and overlapped the posting window. Later corrections are outside this comparison.`,
+      'Reposts count. The collection could have missed accounts, media or reposts. Some groups are small. The researchers added the comparison among posters after seeing the first results. The figures cannot show that a gift caused a post.')+
+    sourceLinks([exportButton(key,rows,x=>x,'Gift brackets as CSV'),external(published,'Published bracket results'),
+      external(first.members_url,'First-month member table'),external(first.codebook_url,'Coding rules'),external(first.limits_url,'Study limits')],'Sources for the gift brackets');
+}
+
 const studyViews={hearing:hearingStudy,chairs:chairsStudy,'same-day':daysStudy,chips:chipsStudy,frontier:frontierStudy,commerce:commerceStudy,advisers:lobbyStudy,pauses:pausesStudy,activity:activityStudy,states:statesStudy,letter:letterStudy,advocacy:advocacyStudy,journalism:journalismStudy,evaluators:testingStudy,routes:routesStudy,metr:metrStudy};
 const topics={
   gifts:['same-day','timing','parties','concentration','employers','seats','identities','joint','overlap','refunds'],

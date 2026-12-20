@@ -17,7 +17,7 @@ const givFound='found by the reconciliation of Dec. 18, 2026';
 const givDate=s=>date(s).replace(/^(Sep|Jun|Jul) /,(_,m)=>({Sep:'Sept',Jun:'June',Jul:'July'})[m]+' ').replace(/^(Jan|Feb|Aug|Sept|Oct|Nov|Dec) /,'$1. ');
 const givReceived='in filings received to '+givDate(givQ.received), givLate='reports received Nov. 29 to Dec. 9, 2026';
 // This site's own figure for employees' gifts to members' committees after refunds equals the record's Members figure from 2025 on (refunded
-// money out), plus the lines before 2025, plus the late column's Members figure (the site adds those lines from edition-late-20261218), to
+// money out), plus the lines before 2025, plus the late column's Members figure (PN3, also checked against edition-late-20261218), to
 // the cent (tools/wide.py stops the build otherwise; this page stops too).
 function givReconcile(){
   const own=sum(gifts.filter(r=>r.channel==='employee')),m=givRow('members').record,late=givRow('members').late;
@@ -146,7 +146,7 @@ function givingDonor(d){
     ${note('The study’s table per donor, for the whole person: each column is one of its bases, kept apart and not added together. It covers the 2025–26 files, '+givReceived+', and the gifts dated before 2025 this study already counted; other gifts dated before 2025 are not in it. The other figures on this page count gifts to members’ committees only.')}
     ${givMerged(d).length?note('The filings give this name two ways, and the study counts both as one person: '+[d.group,...givMerged(d)].map(k=>esc(k)).join(' and ')+'. This page holds the gifts filed under both; the address of the other page leads here.'):''}
     ${pages.length>1?note('The filings give this name two ways, and the study counts both as one person. The figures here are for both pages together: '+pages.map(x=>link('donor/'+x.id,x.name,'textlink')+' ('+esc(x.group)+')').join(' and ')+'.'):''}
-    ${late?note(`The rows marked “first filed” are gifts first filed in ${givLate}.${rows.some(r=>r.p==='late'&&r.k==='members')?` Gifts to members’ committees also appear in this page’s contribution records. The study includes those gifts in ${correctedSay()}.`:''}`):''}
+    ${late?note(`The rows marked “first filed” are gifts first filed in ${givLate}.${rows.some(r=>r.p==='late'&&r.k==='members')?` For gifts to members’ committees, the contribution list on this page draws on ${correctedSay()}.`:''}`):''}
     ${found?note(`The rows marked “found by the reconciliation” are what the study found on ${givDate(givQ.ruled)} when it matched its table line by line against a count made by one method: lines naming Anthropic its tables lacked, refunds of those gifts, and the filed cents where its tables held whole dollars. They are not in this page’s contribution records.`):''}
     ${table(th('Category','namecol')+bases.map(([,label])=>th(label,'moneycol')).join(''),
       rows.map(r=>`<tr data-giving="${r.p==='now'?'':r.p+'-'}${r.k}"><th scope="row"><span class="table-name"><strong>${esc(r.name)}</strong>${r.k==='super_hybrid'?`<small>${givLimit}</small>`:''}</span></th>${cells(r)}</tr>`).join('')+

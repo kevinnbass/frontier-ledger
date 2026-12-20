@@ -5,9 +5,8 @@ const networkRoot='https://github.com/kevinnbass/anthropic-network-money-congres
 const studyFile=(path,row)=>studyRoot+'/blob/'+sources.study+'/'+path+(row?'#L'+row:'');
 const networkFile=path=>networkRoot+'/blob/'+sources.pack+'/research/'+path;
 const em12='figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/';
-// The study's corrected members table beside its frozen one (tools/build.py: pinned, holds every late line added here); linked through
-// studyFile once the study commit the site pins holds it.
-const correctedSay=()=>{const c=sources.corrected,t='its corrected table of '+longDate(c.date);return c.linked?external(studyFile(c.path+'/NOTE.md'),t):t;};
+// The corrected PN3 table supplies the late receipts and net amounts. The ledger retains both sides of each reversal.
+const correctedSay=()=>{const c=sources.corrected,t='the study’s corrected table of '+longDate(c.date);return c.linked?external(studyFile(c.path+'/NOTE.md'),t):t;};
 const sourcePaths={employee:'data/money/frozen_employee_gifts.tsv',conduit:'figures/BR1-blunt-rochester-campaign-refunds/record/conduit_lines.tsv',
   ld:'data/money/anthropic_lobbyist_gifts.tsv',pac:em12+'panel2_pac_gifts_lines.tsv',super:em12+'row5_superpacs_lines.tsv',pledge:em12+'row4_public_first.tsv',
   nonprofit:em12+'public_first_action_gave.tsv',expense:em12+'panel3_five_reports.tsv'};
@@ -197,7 +196,7 @@ function amendedHearing(roster){
 
 function noteFor(r){
   if(r.refund==='conduit'||r.reversed==='conduit')return 'The conduit reversed this earmark on the same day. The paired entries net to zero. The evidence does not show that the campaign received this money.';
-  if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026. The study’s frozen table omits these late gifts. The study includes them in '+correctedSay()+'.'+(r.basis==='joint'?' This edition counts the whole gift at the joint committee. Some of it may have gone to other participants.':'');
+  if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026. This entry comes from '+correctedSay()+'.'+(r.basis==='joint'?' This edition counts the whole gift at the joint committee. Some of it may have gone to other participants.':'');
   if(r.added)return 'Refund added from the committee’s filing; the study’s table does not hold it yet. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='recipient')return 'The receiving committee filed a refund. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='void'||r.reversed==='void')return 'The PAC voided a payment. This ledger keeps the disbursement and the negative entry so that the void reduces the balance once.';

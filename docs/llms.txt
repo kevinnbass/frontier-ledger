@@ -19,9 +19,9 @@ This file names every table. [llms-full.txt](https://kevinnbass.github.io/fronti
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17117184 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 134 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 26 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17387520 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 146 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 28 tables).
 
 ## Start here
 
@@ -53,6 +53,8 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [lutnick-comparison](data/tables/lutnick-comparison.md) ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
 - [anthropic-testimony](data/tables/anthropic-testimony.md) ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
 - [hearings](data/tables/hearings.md) ([CSV](data/tables/hearings.csv), 37 rows)
+- [times-influence-claims](data/tables/times-influence-claims.md) ([CSV](data/tables/times-influence-claims.csv), 69 rows)
+- [times-headline-and-text](data/tables/times-headline-and-text.md) ([CSV](data/tables/times-headline-and-text.csv), 25 rows)
 - [safe-ai-draft-402](data/tables/safe-ai-draft-402.md) ([CSV](data/tables/safe-ai-draft-402.csv), 26 rows)
 - [safe-ai-draft-documents](data/tables/safe-ai-draft-documents.md) ([CSV](data/tables/safe-ai-draft-documents.csv), 2 rows)
 - [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md) ([CSV](data/tables/frontier-act-statement-groups.csv), 9 rows)
@@ -70,6 +72,16 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [house-intelligence-session-record](data/tables/house-intelligence-session-record.md) ([CSV](data/tables/house-intelligence-session-record.csv), 3 rows)
 - [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md) ([CSV](data/tables/pentagon-dispute-hearings.csv), 6 rows)
 - [political-money-parts](data/tables/political-money-parts.md) ([CSV](data/tables/political-money-parts.csv), 7 rows)
+- [house-china-huang-interview](data/tables/house-china-huang-interview.md) ([CSV](data/tables/house-china-huang-interview.csv), 24 rows)
+- [house-china-huang-interview-record](data/tables/house-china-huang-interview-record.md) ([CSV](data/tables/house-china-huang-interview-record.csv), 6 rows)
+- [frontier-act-provisions](data/tables/frontier-act-provisions.md) ([CSV](data/tables/frontier-act-provisions.csv), 30 rows)
+- [anthropic-holders](data/tables/anthropic-holders.md) ([CSV](data/tables/anthropic-holders.csv), 17 rows)
+- [anthropic-share-classes](data/tables/anthropic-share-classes.md) ([CSV](data/tables/anthropic-share-classes.csv), 5 rows)
+- [pfa-ads](data/tables/pfa-ads.md) ([CSV](data/tables/pfa-ads.csv), 21 rows)
+- [tarbell-by-newsroom](data/tables/tarbell-by-newsroom.md) ([CSV](data/tables/tarbell-by-newsroom.csv), 19 rows)
+- [september-gift-revision](data/tables/september-gift-revision.md) ([CSV](data/tables/september-gift-revision.csv), 2 rows)
+- [claude-development-limits](data/tables/claude-development-limits.md) ([CSV](data/tables/claude-development-limits.csv), 4 rows)
+- [posting-by-gift-size](data/tables/posting-by-gift-size.md) ([CSV](data/tables/posting-by-gift-size.csv), 4 rows)
 
 ### bills (`#/bills`)
 
@@ -282,3 +294,12 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html)
 - [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html)
 - [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html)
+- [What supports 69 claims in a Times story on Nvidia?](analysis/times-influence-claims-checked.html)
+- [A study classifies a Times headline about Nvidia as a question](analysis/times-headline-and-text.html)
+- [A single share carries 50.1% of Anthropic’s general voting power](analysis/anthropic-shares-and-votes.html)
+- [A study puts 14 of 18 transcribed ads in its “keep going” category](analysis/public-first-action-ads.html)
+- [Tarbell appeared on every story page read at two newsrooms and none at four](analysis/tarbell-by-newsroom.html)
+- [A roster change moved Mark R. Warner from No. 4 to No. 3 in the September study](analysis/september-gift-revision.html)
+- [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](analysis/house-china-huang-interview.html)
+- [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html)
+- [Anthropic said it limited Claude’s help with building advanced language models](analysis/claude-sabotage-documents.html)

@@ -131,6 +131,8 @@ capitol-ledger-lutnick-hearing.csv  24 rows
 capitol-ledger-lutnick-comparison.csv  76 rows
 capitol-ledger-anthropic-testimony.csv  6 rows
 capitol-ledger-hearings.csv  37 rows
+capitol-ledger-times-influence-claims.csv  69 rows
+capitol-ledger-times-headline-and-text.csv  25 rows
 capitol-ledger-first-filed-then-amended.csv  12 rows
 capitol-ledger-safe-ai-draft-402.csv  26 rows
 capitol-ledger-safe-ai-draft-documents.csv  2 rows
@@ -150,6 +152,16 @@ capitol-ledger-house-intelligence-session-record.csv  3 rows
 capitol-ledger-pentagon-dispute-hearings.csv  6 rows
 capitol-ledger-political-money-parts.csv  7 rows
 capitol-ledger-published-money-facts.csv  35 rows
+capitol-ledger-house-china-huang-interview.csv  24 rows
+capitol-ledger-house-china-huang-interview-record.csv  6 rows
+capitol-ledger-frontier-act-provisions.csv  30 rows
+capitol-ledger-anthropic-holders.csv  17 rows
+capitol-ledger-anthropic-share-classes.csv  5 rows
+capitol-ledger-pfa-ads.csv  21 rows
+capitol-ledger-tarbell-by-newsroom.csv  19 rows
+capitol-ledger-september-gift-revision.csv  2 rows
+capitol-ledger-claude-development-limits.csv  4 rows
+capitol-ledger-posting-by-gift-size.csv  4 rows
 capitol-ledger-outside-committees.csv  13 rows
 capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows

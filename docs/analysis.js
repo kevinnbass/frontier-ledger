@@ -113,7 +113,7 @@ function analysisPage(){
 }
 const prose=(...para)=>`<div class="prose">${para.map(t=>`<p>${t}</p>`).join('')}</div>`;
 const subhead=title=>`<h2 class="story-heading">${esc(title)}</h2>`;
-const sourceLinks=items=>`<nav class="reading-list" aria-label="Explore the evidence">${stamp('Explore the evidence')+links(items)}</nav>`;
+const sourceLinks=(items,label='Explore the evidence')=>`<nav class="reading-list" aria-label="${esc(label)}">${stamp(label)+links(items)}</nav>`;
 const articleView=(title,graph,explain='',buttons='')=>`<figure class="article-figure">${band(title,buttons)}${graph}${explain?`<figcaption>${explain}</figcaption>`:''}</figure>`;
 const memberText=(m,query={})=>anchor(mlink(typeof m==='string'?byKey.get(m):m,query),esc(typeof m==='string'?byKey.get(m).name:m.name),'textlink');
 const storyLink=(id,label)=>link('analysis/'+id,label||storyMap.get(id).title,'textlink');
@@ -409,8 +409,9 @@ function postingStory(){
     subhead('Why the denominator matters')+
     prose(`In this view, ${h(first).sub} with gifts posted on the topic, as did ${h(first,1).sub} without gifts. That difference in participation changes the overall criticism rate. Among the posters, the 95% confidence interval for the odds ratio runs from ${last.lo.toFixed(2)} to ${last.hi.toFixed(2)}. It includes 1, the value for equal odds. It does not establish that the groups are identical.`,
       'The researchers added the participation comparison after seeing the first results. Members also differ in party, committee assignments and posting frequency. These comparisons cannot show that a gift changed a post. The study classified a post as critical or hostile only when both primary classifications agreed. The models received no donation data or separate author labels, though a post could identify its author.')+
+    postingByGiftSize()+
     subhead('What went into the study')+
     prose('The first window covers all 533 members. Five lacked complete account coverage for the later window, so the hearing-week and pooled results cover 528. Collection ended just before 6:44:10 p.m. Central on December 4, 2026. The analysis keeps the original study’s frozen employee-gift indicator. The website’s later refund changes do not enter this comparison.',
       'The author also posted on the topic. Two collected posts quoted him. The study reports that setting them aside left the main member counts unchanged. '+external(studyFile('expected/author_posts_sensitivity.tsv'),'See that comparison')+'.')+
-    sourceLinks([exportButton('posting-comparison',postExport()),external(studyFile(source+'member_table.tsv'),'Window member table'),external(studyFile(source+'results_or.tsv',second.row),'Published estimates'),external(studyFile('METHODS.md'),'Coding and coverage'),external(studyFile('expected/analysis_report.md'),'Full draft report')]);
+    sourceLinks([exportButton('posting-comparison',postExport()),external(studyFile(source+'member_table.tsv'),'Window member table'),external(studyFile(source+'results_or.tsv',second.row),'Published estimates'),external(studyFile('METHODS.md'),'Coding and coverage'),external(studyFile('expected/analysis_report.md'),'Full draft report')],'Sources for the time windows');
 }

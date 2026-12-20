@@ -19,9 +19,9 @@ This is the full guide: everything in [llms.txt](https://kevinnbass.github.io/fr
 ## If you can run code
 
 - [Catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json): every table with its columns, types, meanings, keys, joins, row counts and sha256.
-- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17117184 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
-- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 134 tables.
-- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 26 tables).
+- [All tables in one SQLite file](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger.sqlite): 17387520 bytes. The tables `_about`, `_tables`, `_columns` and `_joins` describe the others.
+- [All tables in one ZIP](https://kevinnbass.github.io/frontier-ledger/data/frontier-ledger-data.zip): the catalog, the guide and 146 tables.
+- Each table as CSV: https://kevinnbass.github.io/frontier-ledger/data/tables/{name}.csv. One file per member: https://kevinnbass.github.io/frontier-ledger/data/members/{bioguide}.json (533 files, rows from 28 tables).
 
 ## Start here
 
@@ -53,6 +53,8 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [lutnick-comparison](data/tables/lutnick-comparison.md): One senator not on Senate Banking, with three lines of gifts. ([CSV](data/tables/lutnick-comparison.csv), 76 rows)
 - [anthropic-testimony](data/tables/anthropic-testimony.md): One hearing with a witness from Anthropic. ([CSV](data/tables/anthropic-testimony.csv), 6 rows)
 - [hearings](data/tables/hearings.md): One selected congressional hearing or meeting with an official record or calendar entry. ([CSV](data/tables/hearings.csv), 37 rows)
+- [times-influence-claims](data/tables/times-influence-claims.md): One claim in an automated study of a New York Times article on Nvidia. ([CSV](data/tables/times-influence-claims.csv), 69 rows)
+- [times-headline-and-text](data/tables/times-headline-and-text.md): One statement tagged SPY in a Times report, with the study’s classification. ([CSV](data/tables/times-headline-and-text.csv), 25 rows)
 - [safe-ai-draft-402](data/tables/safe-ai-draft-402.md): A provision of section 402 of the discussion draft or another provision on access, notice or civil penalties. ([CSV](data/tables/safe-ai-draft-402.csv), 26 rows)
 - [safe-ai-draft-documents](data/tables/safe-ai-draft-documents.md): A document published by the House members who released the discussion draft. ([CSV](data/tables/safe-ai-draft-documents.csv), 2 rows)
 - [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md): A group named in Rep. Trahan’s FRONTIER Act release as a speaker or a speaker’s affiliation. ([CSV](data/tables/frontier-act-statement-groups.csv), 9 rows)
@@ -70,6 +72,16 @@ Table links below are relative to https://kevinnbass.github.io/frontier-ledger/.
 - [house-intelligence-session-record](data/tables/house-intelligence-session-record.md): One official House account of the closed hearing with Jensen Huang. ([CSV](data/tables/house-intelligence-session-record.csv), 3 rows)
 - [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md): One selected example of a senator discussing federal restrictions on Anthropic in a hearing record. ([CSV](data/tables/pentagon-dispute-hearings.csv), 6 rows)
 - [political-money-parts](data/tables/political-money-parts.md): One component of the published political money figure, with its dates and type. ([CSV](data/tables/political-money-parts.csv), 7 rows)
+- [house-china-huang-interview](data/tables/house-china-huang-interview.md): One member on the Dec. 7, 2026 House Select Committee on China roster, also on the Clerk roster saved Dec. 4. ([CSV](data/tables/house-china-huang-interview.csv), 24 rows)
+- [house-china-huang-interview-record](data/tables/house-china-huang-interview-record.md): One public House record documenting the request, plans, calendar or confirmation of the Dec. 1, 2026 interview. ([CSV](data/tables/house-china-huang-interview-record.csv), 6 rows)
+- [frontier-act-provisions](data/tables/frontier-act-provisions.md): One selected subject in Anthropic’s June 2026 Advanced AI Framework and the House text of the FRONTIER Act as introduced. ([CSV](data/tables/frontier-act-provisions.csv), 30 rows)
+- [anthropic-holders](data/tables/anthropic-holders.md): One row of the prospectus ownership table, including separate proxy, total and group rows. ([CSV](data/tables/anthropic-holders.csv), 17 rows)
+- [anthropic-share-classes](data/tables/anthropic-share-classes.md): One class of common stock after the offering and concurrent private placement without the underwriters’ option. ([CSV](data/tables/anthropic-share-classes.csv), 5 rows)
+- [pfa-ads](data/tables/pfa-ads.md): One ad record linked to a member in the published study of the nonprofit Public First Action. ([CSV](data/tables/pfa-ads.csv), 21 rows)
+- [tarbell-by-newsroom](data/tables/tarbell-by-newsroom.md): One newsroom in the published study of visible mentions on story pages by Tarbell fellows. ([CSV](data/tables/tarbell-by-newsroom.csv), 19 rows)
+- [september-gift-revision](data/tables/september-gift-revision.md): One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice. ([CSV](data/tables/september-gift-revision.csv), 2 rows)
+- [claude-development-limits](data/tables/claude-development-limits.md): One description or estimate in the company’s system card on safeguards for advanced language model development. ([CSV](data/tables/claude-development-limits.csv), 4 rows)
+- [posting-by-gift-size](data/tables/posting-by-gift-size.md): One bracket of total personal gifts per member from people who named Anthropic as employer, in the draft study’s first month. ([CSV](data/tables/posting-by-gift-size.csv), 4 rows)
 
 ### bills (`#/bills`)
 
@@ -282,3 +294,12 @@ Each makes one point from one table, with its limits, sources and how each figur
 - [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html): House Intelligence. Table [house-intelligence-gifts](data/tables/house-intelligence-gifts.md).
 - [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html): Senate hearings. Table [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md).
 - [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html): Political money. Table [political-money-parts](data/tables/political-money-parts.md).
+- [What supports 69 claims in a Times story on Nvidia?](analysis/times-influence-claims-checked.html): Press coverage. Table [times-influence-claims](data/tables/times-influence-claims.md).
+- [A study classifies a Times headline about Nvidia as a question](analysis/times-headline-and-text.html): Press coverage. Table [times-headline-and-text](data/tables/times-headline-and-text.md).
+- [A single share carries 50.1% of Anthropic’s general voting power](analysis/anthropic-shares-and-votes.html): Anthropic’s share classes. Table [anthropic-share-classes](data/tables/anthropic-share-classes.md).
+- [A study puts 14 of 18 transcribed ads in its “keep going” category](analysis/public-first-action-ads.html): Public First Action ads. Table [pfa-ads](data/tables/pfa-ads.md).
+- [Tarbell appeared on every story page read at two newsrooms and none at four](analysis/tarbell-by-newsroom.html): Tarbell journalism fellowships. Table [tarbell-by-newsroom](data/tables/tarbell-by-newsroom.md).
+- [A roster change moved Mark R. Warner from No. 4 to No. 3 in the September study](analysis/september-gift-revision.html): September archive. Table [september-gift-revision](data/tables/september-gift-revision.md).
+- [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](analysis/house-china-huang-interview.html): Jensen Huang’s House interview. Table [house-china-huang-interview](data/tables/house-china-huang-interview.md).
+- [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html): The FRONTIER Act and Anthropic’s framework. Table [frontier-act-provisions](data/tables/frontier-act-provisions.md).
+- [Anthropic said it limited Claude’s help with building advanced language models](analysis/claude-sabotage-documents.html): Model safeguards. Table [claude-development-limits](data/tables/claude-development-limits.md).

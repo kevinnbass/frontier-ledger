@@ -19,14 +19,14 @@ const pageCard=route=>{const c=(briefData().page_cards||[]).find(x=>x.route===ro
 function briefTable(b,t){
   const cols=t.columns;
   const head=cols.map(c=>th(c.heading,c.header?'namecol':c.numeric?'amount':'')).join('');
-  const cell=(x,c)=>{let inner=x.parts?x.parts.map(y=>y.route?link(y.route,y.text,'textlink',{}):esc(y.text)).join(esc(x.sep)):x.route?link(x.route,x.text,'textlink',x.query||{}):x.url?external(x.url,x.text,'textlink'):esc(x.text);
+  const cell=(x,c)=>{let inner=x.parts?x.parts.map(y=>y.route?link(y.route,y.text,'textlink',{}):y.url?external(y.url,y.text,'textlink'):esc(y.text)).join(esc(x.sep)):x.route?link(x.route,x.text,'textlink',x.query||{}):x.url?external(x.url,x.text,'textlink'):esc(x.text);
     if(x.extra)inner+=(x.text?'; ':'')+(x.extra.url?external(x.extra.url,x.extra.text,'textlink'):esc(x.extra.text));
     if(x.sub)inner+=`<small>${esc(x.sub)}</small>`;
     return c.header?`<th scope="row"${c.format==='date'?' class="brief-date"':''}>${inner}</th>`:`<td data-label="${esc(c.heading)}"${c.numeric?' class="amount"':c.format==='date'?' class="brief-date"':!x.sub&&!x.extra&&String(x.text??'').length<=14?' class="brief-short"':''}>${inner}</td>`;};
   const pag=t.per_page?pagination(t.rows.length,t.per_page):null,rows=pag?pag.take(t.rows):t.rows;
   const total=t.total?`<tr class="giving-total">${t.total.map((x,i)=>cols[i].header?`<th scope="row">${esc(x.text)}</th>`:`<td data-label="${esc(cols[i].heading)}"${cols[i].numeric?' class="amount"':''}>${esc(x.text)}</td>`).join('')}</tr>`:'';
   const csv=briefData().base+t.csv;
-  return `<section class="staff-group">${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' '+esc(t.coded_note||'The table holds the repository’s codes; this page shows them in words.'):''}`)}`+
+  return `<section class="staff-group"${pag&&pag.html?' data-results aria-label="'+esc(t.title)+'"':''}>${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' '+esc(t.coded_note||'The table holds the repository’s codes; this page shows them in words.'):''}`)}`+
     table(head,rows.map(r=>`<tr>${r.map((x,i)=>cell(x,cols[i])).join('')}</tr>`).join('')+total,'directory brief-table')+(pag?pag.html:'')+
     // a table cut to its first rows links the whole table; each line under the table carries one link (tools/briefs.cjs more, lines)
     (t.more?note(`${esc(t.more.text)} ${external(csv,'CSV')}, ${external(briefData().base+t.about,t.name)}.`):'')+(t.lines||[]).map(l=>note(external(l.url,l.text,'textlink'))).join('')+'</section>';
@@ -64,6 +64,8 @@ const ANALYSES_SHEETS=[
   ['lutnick-comparison','The other 76 senators','The senators not on the Senate Banking Committee, with the same three lines of gifts.'],
   ['anthropic-testimony','Hearings with a witness from Anthropic','Each congressional hearing in this record at which a person from Anthropic testified, from the official pages.'],
   ['hearings','Hearings in the record','Each congressional hearing that this site’s tables touch, with its official page.'],
+  ['times-influence-claims','Times claims about Nvidia','Each claim in an automated study of a Times report on Nvidia, with the study’s verdict and record links.'],
+  ['times-headline-and-text','The Times headline and the article','Each statement a study tagged for an intelligence allegation, by its location, aspect and wording.'],
   ['first-filed-then-amended','Lines first filed with Anthropic, amended','Each contribution line whose report as first filed gives Anthropic as the employer and whose amended report gives otherwise, from the gifts study’s entry BK1.'],
   // round 27 (tools/analyses_f27a.py)
   ['safe-ai-draft-402','Examinations in the SAFE AI Act discussion draft','A provision of section 402 of the discussion draft or another provision on access, notice or civil penalties.'],
@@ -85,4 +87,20 @@ const ANALYSES_SHEETS=[
   ["pentagon-dispute-hearings","Senate examples on federal restrictions","One selected example of a senator discussing federal restrictions on Anthropic in a hearing record."],
   ["political-money-parts","Parts of a published political money count","One component of the published political money figure, with its dates and type."],
   ["published-money-facts","Figures in the published studies","One amount, count, date or label from a published study, with a link to its source."]];
+// Short analyses from the House interview record and the two AI proposals.
+ANALYSES_SHEETS.push(
+  ["house-china-huang-interview", "Gifts linked to House China panel members", "One member on the Dec. 7, 2026 House Select Committee on China roster, also on the Clerk roster saved Dec. 4."],
+  ["house-china-huang-interview-record", "The House interview with Jensen Huang", "One public House record documenting the request, plans, calendar or confirmation of the Dec. 1, 2026 interview."],
+  ["frontier-act-provisions", "The FRONTIER Act beside Anthropic’s framework", "One selected subject in Anthropic’s June 2026 Advanced AI Framework and the House text of the FRONTIER Act as introduced."]);
+// Match the order in tools/analyses_f28money.py.
+ANALYSES_SHEETS.push(
+  ["anthropic-holders", "Anthropic’s ownership table", "One row of the prospectus ownership table, including separate proxy, total and group rows."],
+  ["anthropic-share-classes", "Anthropic’s share classes", "One class of common stock after the offering and concurrent private placement without the underwriters’ option."],
+  ["pfa-ads", "Public First Action ads by member", "One ad item naming a member in the published study of the nonprofit Public First Action."],
+  ["tarbell-by-newsroom", "Tarbell mentions by newsroom", "One newsroom in the published study of visible mentions on story pages by Tarbell fellows."],
+  ["september-gift-revision", "Historical September tallies of direct contributions", "One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice."]
+);
+ANALYSES_SHEETS.push(
+  ['claude-development-limits','Claude and model development','The limits described in a system card and the company’s estimates of their reach.'],
+  ['posting-by-gift-size','Criticism by gift size','The draft study’s first month, comparing all members with those who posted on the topic in each gift bracket.']);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

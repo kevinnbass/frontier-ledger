@@ -1,0 +1,209 @@
+{
+ "card": "september-gift-revision",
+ "files_read": {
+  "data/tables/september-gift-revision.csv": "3b9c72f8ac5e357e0dffdf3476ddab5e8bbb9d801a9fb5f7bd09d9271eb3d555"
+ },
+ "texts": [
+  "September archive · Sept. 25, 2026",
+  "Mark R. Warner moved from No. 4 to No. 3 in the September study",
+  "185",
+  "members with a positive tally in the morning edition",
+  "183",
+  "members with a positive tally in the evening edition",
+  "Original study totals for direct gifts from people and PACs in Anthropic’s network, 2024 and 2026 cycles",
+  "Morning",
+  "$2,184,513.23",
+  "Evening",
+  "$2,141,813.23",
+  "Both September editions put Friends of Mark Warner at $62,500. Each counted the same $2,500 gift from ARI PAC twice. The study corrected the double count on Nov. 30.",
+  "Network money to Congress. Both revisions were recorded on Sept. 25, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "day": {
+   "value": "2026-09-25",
+   "format": "date",
+   "shown": "Sept. 25, 2026",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of revision_day"
+  },
+  "warner": {
+   "value": "Mark R. Warner",
+   "format": "raw",
+   "shown": "Mark R. Warner",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of warner_name"
+  },
+  "first_cycle": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of first_cycle"
+  },
+  "last_cycle": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of last_cycle"
+  },
+  "morning_rank": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4"
+   ],
+   "arithmetic": "sum of warner_rank over rows where {\"edition\": \"Morning\"}"
+  },
+  "morning_members": {
+   "value": 185,
+   "format": "int",
+   "shown": "185",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4"
+   ],
+   "arithmetic": "sum of members over rows where {\"edition\": \"Morning\"}"
+  },
+  "evening_rank": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "september-gift-revision",
+   "rows": [
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "sum of warner_rank over rows where {\"edition\": \"Evening\"}"
+  },
+  "evening_members": {
+   "value": 183,
+   "format": "int",
+   "shown": "183",
+   "source": "september-gift-revision",
+   "rows": [
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "sum of members over rows where {\"edition\": \"Evening\"}"
+  },
+  "warner_amount": {
+   "value": 62500.0,
+   "format": "cash",
+   "shown": "$62,500",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4"
+   ],
+   "arithmetic": "sum of warner_usd over rows where {\"edition\": \"Morning\"}"
+  },
+  "warner_committee": {
+   "value": "Friends of Mark Warner",
+   "format": "raw",
+   "shown": "Friends of Mark Warner",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of warner_committee"
+  },
+  "warner_pac": {
+   "value": "ARI PAC",
+   "format": "raw",
+   "shown": "ARI PAC",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of warner_pac"
+  },
+  "correction_day": {
+   "value": "2026-11-30",
+   "format": "day",
+   "shown": "Nov. 30",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4",
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "the one value of correction_day"
+  },
+  "warner_duplicate": {
+   "value": 2500.0,
+   "format": "cash",
+   "shown": "$2,500",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4"
+   ],
+   "arithmetic": "sum of warner_duplicate_usd over rows where {\"edition\": \"Morning\"}"
+  },
+  "bar1.label": {
+   "value": "Morning",
+   "format": "raw",
+   "shown": "Morning",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4"
+   ],
+   "arithmetic": "column edition"
+  },
+  "bar1.value": {
+   "value": 2184513.23,
+   "format": "cash",
+   "shown": "$2,184,513.23",
+   "source": "september-gift-revision",
+   "rows": [
+    "80dc57f3ad35bb5ab77bc86496ca0d2c6814ccc4"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"edition\": \"Morning\"}"
+  },
+  "bar2.label": {
+   "value": "Evening",
+   "format": "raw",
+   "shown": "Evening",
+   "source": "september-gift-revision",
+   "rows": [
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "column edition"
+  },
+  "bar2.value": {
+   "value": 2141813.23,
+   "format": "cash",
+   "shown": "$2,141,813.23",
+   "source": "september-gift-revision",
+   "rows": [
+    "17786073c38c70994a62b1aa3d2da050e6393bd5"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"edition\": \"Evening\"}"
+  },
+  "n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "september-gift-revision",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

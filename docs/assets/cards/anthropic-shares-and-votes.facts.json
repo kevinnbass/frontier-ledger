@@ -1,0 +1,347 @@
+{
+ "card": "anthropic-shares-and-votes",
+ "files_read": {
+  "data/tables/anthropic-holders.csv": "fea8087826d50df2aafc2c41c9512a21fb6fc2e2520983e12705901745a8e240",
+  "data/tables/anthropic-share-classes.csv": "fad016d07d914a0da935d9792e35310b4805620274fd0edb0d55169ec6fd116c"
+ },
+ "texts": [
+  "Anthropic’s share classes",
+  "A single share carries 50.1% of general voting power",
+  "1",
+  "Class F share held by Founder LLC",
+  "7,583,103,996",
+  "Class A shares, capped together at 49.9% of voting power",
+  "13,219,642,276 shares after the offering and concurrent private placement",
+  "Class",
+  "Shares",
+  "Voting rights",
+  "Class A",
+  "7,583,103,996",
+  "Up to 49.9%",
+  "Class F",
+  "1",
+  "Fixed at 50.1%",
+  "Class N",
+  "5,636,538,278",
+  "No vote unless required by law",
+  "Class T",
+  "1",
+  "Separate vote on Class T directors",
+  "Class E",
+  "0",
+  "Limited matters only",
+  "The Trust generally elects the Class T directors, a majority of the authorized board. The figures assume the underwriters do not exercise their option.",
+  "Anthropic prospectus, Nov. 18, 2026. Ownership as of Sept. 30, 2026, adjusted for the offering.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "table_as_of": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "anthropic-holders",
+   "rows": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "arithmetic": "the one value of as_of"
+  },
+  "filing_date": {
+   "value": "2026-11-18",
+   "format": "date",
+   "shown": "Nov. 18, 2026",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A",
+    "Class F",
+    "Class N",
+    "Class T",
+    "Class E"
+   ],
+   "arithmetic": "the one value of prospectus_date"
+  },
+  "n_classes": {
+   "value": 5,
+   "format": "words",
+   "shown": "five",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A",
+    "Class F",
+    "Class N",
+    "Class T",
+    "Class E"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total_shares": {
+   "value": 13219642276,
+   "format": "int",
+   "shown": "13,219,642,276",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A",
+    "Class F",
+    "Class N",
+    "Class T",
+    "Class E"
+   ],
+   "arithmetic": "sum of shares_after_offering"
+  },
+  "founder_llc_votes_pct": {
+   "value": "50.1%",
+   "format": "raw",
+   "shown": "50.1%",
+   "source": "anthropic-holders",
+   "rows": [
+    "12"
+   ],
+   "arithmetic": "the one value of votes_pct_after over rows where {\"name\": \"Founder LLC\"}"
+  },
+  "llc": {
+   "value": "Founder LLC",
+   "format": "raw",
+   "shown": "Founder LLC",
+   "source": "anthropic-holders",
+   "rows": [
+    "12"
+   ],
+   "arithmetic": "the one value of name over rows where {\"name\": \"Founder LLC\"}"
+  },
+  "class_a_shares": {
+   "value": 7583103996,
+   "format": "int",
+   "shown": "7,583,103,996",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A"
+   ],
+   "arithmetic": "sum of shares_after_offering over rows where {\"share_fact\": \"P-count-A\"}"
+  },
+  "class_a_votes_pct": {
+   "value": "49.9",
+   "format": "raw",
+   "shown": "49.9",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A"
+   ],
+   "arithmetic": "the one value of votes_pct over rows where {\"share_fact\": \"P-count-A\"}"
+  },
+  "class_f_shares": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class F"
+   ],
+   "arithmetic": "sum of shares_after_offering over rows where {\"share_fact\": \"P-count-F\"}"
+  },
+  "class_f_votes_pct": {
+   "value": "50.1",
+   "format": "raw",
+   "shown": "50.1",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class F"
+   ],
+   "arithmetic": "the one value of votes_pct over rows where {\"share_fact\": \"P-count-F\"}"
+  },
+  "class_n_shares": {
+   "value": 5636538278,
+   "format": "int",
+   "shown": "5,636,538,278",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class N"
+   ],
+   "arithmetic": "sum of shares_after_offering over rows where {\"share_fact\": \"P-count-N\"}"
+  },
+  "class_t_shares": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class T"
+   ],
+   "arithmetic": "sum of shares_after_offering over rows where {\"share_fact\": \"P-count-T\"}"
+  },
+  "class_e_shares": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class E"
+   ],
+   "arithmetic": "sum of shares_after_offering over rows where {\"share_fact\": \"P-count-E\"}"
+  },
+  "r1.class": {
+   "value": "Class A",
+   "format": "raw",
+   "shown": "Class A",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A"
+   ],
+   "arithmetic": "column class of row 1 in the table's order"
+  },
+  "r1.shares_as_printed": {
+   "value": "7,583,103,996",
+   "format": "raw",
+   "shown": "7,583,103,996",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A"
+   ],
+   "arithmetic": "column shares_as_printed of row 1 in the table's order"
+  },
+  "r1.voting_terms": {
+   "value": "Up to 49.9%",
+   "format": "raw",
+   "shown": "Up to 49.9%",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class A"
+   ],
+   "arithmetic": "column voting_terms of row 1 in the table's order"
+  },
+  "r2.class": {
+   "value": "Class F",
+   "format": "raw",
+   "shown": "Class F",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class F"
+   ],
+   "arithmetic": "column class of row 2 in the table's order"
+  },
+  "r2.shares_as_printed": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class F"
+   ],
+   "arithmetic": "column shares_as_printed of row 2 in the table's order"
+  },
+  "r2.voting_terms": {
+   "value": "Fixed at 50.1%",
+   "format": "raw",
+   "shown": "Fixed at 50.1%",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class F"
+   ],
+   "arithmetic": "column voting_terms of row 2 in the table's order"
+  },
+  "r3.class": {
+   "value": "Class N",
+   "format": "raw",
+   "shown": "Class N",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class N"
+   ],
+   "arithmetic": "column class of row 3 in the table's order"
+  },
+  "r3.shares_as_printed": {
+   "value": "5,636,538,278",
+   "format": "raw",
+   "shown": "5,636,538,278",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class N"
+   ],
+   "arithmetic": "column shares_as_printed of row 3 in the table's order"
+  },
+  "r3.voting_terms": {
+   "value": "No vote unless required by law",
+   "format": "raw",
+   "shown": "No vote unless required by law",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class N"
+   ],
+   "arithmetic": "column voting_terms of row 3 in the table's order"
+  },
+  "r4.class": {
+   "value": "Class T",
+   "format": "raw",
+   "shown": "Class T",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class T"
+   ],
+   "arithmetic": "column class of row 4 in the table's order"
+  },
+  "r4.shares_as_printed": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class T"
+   ],
+   "arithmetic": "column shares_as_printed of row 4 in the table's order"
+  },
+  "r4.voting_terms": {
+   "value": "Separate vote on Class T directors",
+   "format": "raw",
+   "shown": "Separate vote on Class T directors",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class T"
+   ],
+   "arithmetic": "column voting_terms of row 4 in the table's order"
+  },
+  "r5.class": {
+   "value": "Class E",
+   "format": "raw",
+   "shown": "Class E",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class E"
+   ],
+   "arithmetic": "column class of row 5 in the table's order"
+  },
+  "r5.shares_as_printed": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class E"
+   ],
+   "arithmetic": "column shares_as_printed of row 5 in the table's order"
+  },
+  "r5.voting_terms": {
+   "value": "Limited matters only",
+   "format": "raw",
+   "shown": "Limited matters only",
+   "source": "anthropic-share-classes",
+   "rows": [
+    "Class E"
+   ],
+   "arithmetic": "column voting_terms of row 5 in the table's order"
+  }
+ }
+}

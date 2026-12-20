@@ -1,0 +1,665 @@
+{
+ "card": "times-headline-and-text",
+ "files_read": {
+  "data/analyses.js": "d6803de83cf0c8a643ab88a84ec88bbf0e8458d6a45abea456645a0363df8803",
+  "data/tables/times-headline-and-text.csv": "0dca2ce05b1b715549f24e02c5a97ea9d7dd541ee5f7975788ba522499dad716"
+ },
+ "texts": [
+  "Press coverage",
+  "A study classifies a Times headline about Nvidia as a question",
+  "3",
+  "statements about the allegation near the top marked as hedged",
+  "2",
+  "statements about it near the top marked as context",
+  "All 25 statements on the intelligence allegation, including the headline",
+  "Context",
+  "7",
+  "Hedged",
+  "7",
+  "Assertion",
+  "5",
+  "No reply or declined to comment",
+  "2",
+  "Dispute",
+  "2",
+  "Denial",
+  "1",
+  "Question",
+  "1",
+  "The New York Times, Nov. 13, 2026. The study’s automated readers classified the wording. An assertion can concern evidence, recruitment or a U.S. assessment.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "company": {
+   "value": "Nvidia",
+   "format": "raw",
+   "shown": "Nvidia",
+   "source": "data/analyses.js",
+   "rows": [],
+   "arithmetic": "the one match of /\"times-headline-and-text\":\\{[^}]*\"article_company\":\"([^\"]+)\"/ in data/analyses.js"
+  },
+  "n_total": {
+   "value": 25,
+   "format": "int",
+   "shown": "25",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716",
+    "11717",
+    "11718",
+    "11719",
+    "11720",
+    "11721",
+    "11722",
+    "11723",
+    "11724",
+    "11725",
+    "11726",
+    "11727",
+    "11728",
+    "11729",
+    "11730",
+    "11731",
+    "11732",
+    "11733",
+    "11734",
+    "11735",
+    "11736",
+    "11737",
+    "11738",
+    "11739",
+    "11740"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "article_day": {
+   "value": "2026-11-13",
+   "format": "date",
+   "shown": "Nov. 13, 2026",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716",
+    "11717",
+    "11718",
+    "11719",
+    "11720",
+    "11721",
+    "11722",
+    "11723",
+    "11724",
+    "11725",
+    "11726",
+    "11727",
+    "11728",
+    "11729",
+    "11730",
+    "11731",
+    "11732",
+    "11733",
+    "11734",
+    "11735",
+    "11736",
+    "11737",
+    "11738",
+    "11739",
+    "11740"
+   ],
+   "arithmetic": "smallest of article_date"
+  },
+  "outlet": {
+   "value": "The New York Times",
+   "format": "raw",
+   "shown": "The New York Times",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716",
+    "11717",
+    "11718",
+    "11719",
+    "11720",
+    "11721",
+    "11722",
+    "11723",
+    "11724",
+    "11725",
+    "11726",
+    "11727",
+    "11728",
+    "11729",
+    "11730",
+    "11731",
+    "11732",
+    "11733",
+    "11734",
+    "11735",
+    "11736",
+    "11737",
+    "11738",
+    "11739",
+    "11740"
+   ],
+   "arithmetic": "the one value of source"
+  },
+  "headline_code": {
+   "value": "question",
+   "format": "raw",
+   "shown": "question",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716"
+   ],
+   "arithmetic": "the one value of how_stated over rows where {\"where_in_it\": \"headline\"}"
+  },
+  "n_top": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11718",
+    "11719",
+    "11720",
+    "11721"
+   ],
+   "arithmetic": "count of rows over rows where {\"where_in_it\": \"top\"}"
+  },
+  "n_top_hedged": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11719",
+    "11721"
+   ],
+   "arithmetic": "count of rows over rows where {\"where_in_it\": \"top\", \"how_stated\": \"hedged\"}"
+  },
+  "n_top_context": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11718",
+    "11720"
+   ],
+   "arithmetic": "count of rows over rows where {\"where_in_it\": \"top\", \"how_stated\": \"context\"}"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716",
+    "11717",
+    "11718",
+    "11719",
+    "11720",
+    "11721",
+    "11722",
+    "11723",
+    "11724",
+    "11725",
+    "11726",
+    "11727",
+    "11728",
+    "11729",
+    "11730",
+    "11731",
+    "11732",
+    "11733",
+    "11734",
+    "11735",
+    "11736",
+    "11737",
+    "11738",
+    "11739",
+    "11740"
+   ],
+   "arithmetic": "count of distinct how_stated"
+  },
+  "bar1.label": {
+   "value": "context",
+   "format": "raw",
+   "shown": "context",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11718",
+    "11720",
+    "11722",
+    "11726",
+    "11727",
+    "11729",
+    "11740"
+   ],
+   "arithmetic": "value of how_stated, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "Context",
+   "format": "raw",
+   "shown": "Context",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11718",
+    "11720",
+    "11722",
+    "11726",
+    "11727",
+    "11729",
+    "11740"
+   ],
+   "arithmetic": "the words the spec gives how_stated value context"
+  },
+  "bar1.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11718",
+    "11720",
+    "11722",
+    "11726",
+    "11727",
+    "11729",
+    "11740"
+   ],
+   "arithmetic": "count of rows where how_stated is context"
+  },
+  "bar1.count": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11718",
+    "11720",
+    "11722",
+    "11726",
+    "11727",
+    "11729",
+    "11740"
+   ],
+   "arithmetic": "count of rows where how_stated is context"
+  },
+  "total_context": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11718",
+    "11720",
+    "11722",
+    "11726",
+    "11727",
+    "11729",
+    "11740"
+   ],
+   "arithmetic": "count of rows where how_stated is context"
+  },
+  "bar2.label": {
+   "value": "hedged",
+   "format": "raw",
+   "shown": "hedged",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11719",
+    "11721",
+    "11724",
+    "11728",
+    "11735",
+    "11739"
+   ],
+   "arithmetic": "value of how_stated, rank 2 by size"
+  },
+  "bar2.words": {
+   "value": "Hedged",
+   "format": "raw",
+   "shown": "Hedged",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11719",
+    "11721",
+    "11724",
+    "11728",
+    "11735",
+    "11739"
+   ],
+   "arithmetic": "the words the spec gives how_stated value hedged"
+  },
+  "bar2.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11719",
+    "11721",
+    "11724",
+    "11728",
+    "11735",
+    "11739"
+   ],
+   "arithmetic": "count of rows where how_stated is hedged"
+  },
+  "bar2.count": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11719",
+    "11721",
+    "11724",
+    "11728",
+    "11735",
+    "11739"
+   ],
+   "arithmetic": "count of rows where how_stated is hedged"
+  },
+  "total_hedged": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11717",
+    "11719",
+    "11721",
+    "11724",
+    "11728",
+    "11735",
+    "11739"
+   ],
+   "arithmetic": "count of rows where how_stated is hedged"
+  },
+  "bar3.label": {
+   "value": "asserts",
+   "format": "raw",
+   "shown": "asserts",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11730",
+    "11734",
+    "11736",
+    "11737",
+    "11738"
+   ],
+   "arithmetic": "value of how_stated, rank 3 by size"
+  },
+  "bar3.words": {
+   "value": "Assertion",
+   "format": "raw",
+   "shown": "Assertion",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11730",
+    "11734",
+    "11736",
+    "11737",
+    "11738"
+   ],
+   "arithmetic": "the words the spec gives how_stated value asserts"
+  },
+  "bar3.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11730",
+    "11734",
+    "11736",
+    "11737",
+    "11738"
+   ],
+   "arithmetic": "count of rows where how_stated is asserts"
+  },
+  "bar3.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11730",
+    "11734",
+    "11736",
+    "11737",
+    "11738"
+   ],
+   "arithmetic": "count of rows where how_stated is asserts"
+  },
+  "total_asserts": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11730",
+    "11734",
+    "11736",
+    "11737",
+    "11738"
+   ],
+   "arithmetic": "count of rows where how_stated is asserts"
+  },
+  "bar4.label": {
+   "value": "declined",
+   "format": "raw",
+   "shown": "declined",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11732",
+    "11733"
+   ],
+   "arithmetic": "value of how_stated, rank 4 by size"
+  },
+  "bar4.words": {
+   "value": "No reply or declined to comment",
+   "format": "raw",
+   "shown": "No reply or declined to comment",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11732",
+    "11733"
+   ],
+   "arithmetic": "the words the spec gives how_stated value declined"
+  },
+  "bar4.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11732",
+    "11733"
+   ],
+   "arithmetic": "count of rows where how_stated is declined"
+  },
+  "bar4.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11732",
+    "11733"
+   ],
+   "arithmetic": "count of rows where how_stated is declined"
+  },
+  "total_declined": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11732",
+    "11733"
+   ],
+   "arithmetic": "count of rows where how_stated is declined"
+  },
+  "bar5.label": {
+   "value": "disputes",
+   "format": "raw",
+   "shown": "disputes",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11723",
+    "11725"
+   ],
+   "arithmetic": "value of how_stated, rank 5 by size"
+  },
+  "bar5.words": {
+   "value": "Dispute",
+   "format": "raw",
+   "shown": "Dispute",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11723",
+    "11725"
+   ],
+   "arithmetic": "the words the spec gives how_stated value disputes"
+  },
+  "bar5.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11723",
+    "11725"
+   ],
+   "arithmetic": "count of rows where how_stated is disputes"
+  },
+  "bar5.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11723",
+    "11725"
+   ],
+   "arithmetic": "count of rows where how_stated is disputes"
+  },
+  "total_disputes": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11723",
+    "11725"
+   ],
+   "arithmetic": "count of rows where how_stated is disputes"
+  },
+  "bar6.label": {
+   "value": "denial",
+   "format": "raw",
+   "shown": "denial",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11731"
+   ],
+   "arithmetic": "value of how_stated, rank 6 by size"
+  },
+  "bar6.words": {
+   "value": "Denial",
+   "format": "raw",
+   "shown": "Denial",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11731"
+   ],
+   "arithmetic": "the words the spec gives how_stated value denial"
+  },
+  "bar6.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11731"
+   ],
+   "arithmetic": "count of rows where how_stated is denial"
+  },
+  "bar6.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11731"
+   ],
+   "arithmetic": "count of rows where how_stated is denial"
+  },
+  "total_denial": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11731"
+   ],
+   "arithmetic": "count of rows where how_stated is denial"
+  },
+  "bar7.label": {
+   "value": "question",
+   "format": "raw",
+   "shown": "question",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716"
+   ],
+   "arithmetic": "value of how_stated, rank 7 by size"
+  },
+  "bar7.words": {
+   "value": "Question",
+   "format": "raw",
+   "shown": "Question",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716"
+   ],
+   "arithmetic": "the words the spec gives how_stated value question"
+  },
+  "bar7.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716"
+   ],
+   "arithmetic": "count of rows where how_stated is question"
+  },
+  "bar7.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716"
+   ],
+   "arithmetic": "count of rows where how_stated is question"
+  },
+  "total_question": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "times-headline-and-text",
+   "rows": [
+    "11716"
+   ],
+   "arithmetic": "count of rows where how_stated is question"
+  }
+ }
+}

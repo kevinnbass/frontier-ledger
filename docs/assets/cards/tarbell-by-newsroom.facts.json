@@ -1,0 +1,810 @@
+{
+ "card": "tarbell-by-newsroom",
+ "files_read": {
+  "data/tables/tarbell-by-newsroom.csv": "f283236587220062bfe226a7a952cb95dd132ebe38873e1b70f2d07fc52fbdac"
+ },
+ "texts": [
+  "Tarbell journalism fellowships",
+  "Where readers saw Tarbell on fellows’ stories in late 2026",
+  "438 of 1,426",
+  "story pages named Tarbell without a click, counted once per fellow",
+  "Visible mentions as a share of stories read at each of 13 newsrooms",
+  "Scientific American",
+  "32 of 32",
+  "TechCrunch",
+  "32 of 32",
+  "Los Angeles Times",
+  "102 of 104",
+  "USA TODAY",
+  "43 of 57",
+  "The Dispatch",
+  "18 of 35",
+  "The Verge",
+  "207 of 410",
+  "Understanding AI",
+  "2 of 25",
+  "Platformer",
+  "1 of 69",
+  "MIT Technology Review",
+  "1 of 124",
+  "TIME",
+  "0 of 358",
+  "The Guardian",
+  "0 of 124",
+  "CNBC",
+  "0 of 29",
+  "Fortune",
+  "0 of 27",
+  "The Verge showed Tarbell on 101 more pages only after a click. Platformer’s mention thanked podcast funders.",
+  "Stories published during fellowships, pages as seen in late 2026. The study counted visible mentions, including credits unrelated to a fellowship.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "year": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "data/tables/tarbell-by-newsroom.csv",
+   "rows": [],
+   "arithmetic": "the one match of /^[\\s\\S]*?pages as seen in late (\\d{4})/ in data/tables/tarbell-by-newsroom.csv"
+  },
+  "stories_read_drawn": {
+   "value": 1426,
+   "format": "int",
+   "shown": "1,426",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "Los Angeles Times",
+    "USA TODAY",
+    "The Dispatch",
+    "The Verge",
+    "Understanding AI",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Fortune"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\"}"
+  },
+  "on_page_drawn": {
+   "value": 438,
+   "format": "int",
+   "shown": "438",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "Los Angeles Times",
+    "USA TODAY",
+    "The Dispatch",
+    "The Verge",
+    "Understanding AI",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Fortune"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\"}"
+  },
+  "n_drawn": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "Los Angeles Times",
+    "USA TODAY",
+    "The Dispatch",
+    "The Verge",
+    "Understanding AI",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Fortune"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_entry_chart\": \"yes\"}"
+  },
+  "n_full": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_entry_chart\": \"yes\", \"share_on_page\": \"1.000000\"}"
+  },
+  "n_zero": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Fortune"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_entry_chart\": \"yes\", \"names_tarbell_on_page\": \"0\"}"
+  },
+  "verge_one_click": {
+   "value": 101,
+   "format": "int",
+   "shown": "101",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Verge"
+   ],
+   "arithmetic": "sum of only_in_a_box_one_click_away over rows where {\"outlet\": \"The Verge\"}"
+  },
+  "bar1.n": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Scientific American\"}"
+  },
+  "bar1.of": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Scientific American\"}"
+  },
+  "bar1.share": {
+   "value": 1.0,
+   "format": "pct1",
+   "shown": "100.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Scientific American",
+   "format": "raw",
+   "shown": "Scientific American",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar1.value": {
+   "value": "32 of 32",
+   "format": "raw",
+   "shown": "32 of 32",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Scientific American"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TechCrunch"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"TechCrunch\"}"
+  },
+  "bar2.of": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TechCrunch"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"TechCrunch\"}"
+  },
+  "bar2.share": {
+   "value": 1.0,
+   "format": "pct1",
+   "shown": "100.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TechCrunch"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "TechCrunch",
+   "format": "raw",
+   "shown": "TechCrunch",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TechCrunch"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar2.value": {
+   "value": "32 of 32",
+   "format": "raw",
+   "shown": "32 of 32",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TechCrunch"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 102,
+   "format": "int",
+   "shown": "102",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Los Angeles Times"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Los Angeles Times\"}"
+  },
+  "bar3.of": {
+   "value": 104,
+   "format": "int",
+   "shown": "104",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Los Angeles Times"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Los Angeles Times\"}"
+  },
+  "bar3.share": {
+   "value": 0.9807692307692307,
+   "format": "pct1",
+   "shown": "98.1%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Los Angeles Times"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Los Angeles Times",
+   "format": "raw",
+   "shown": "Los Angeles Times",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Los Angeles Times"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar3.value": {
+   "value": "102 of 104",
+   "format": "raw",
+   "shown": "102 of 104",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Los Angeles Times"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 43,
+   "format": "int",
+   "shown": "43",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "USA TODAY"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"USA TODAY\"}"
+  },
+  "bar4.of": {
+   "value": 57,
+   "format": "int",
+   "shown": "57",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "USA TODAY"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"USA TODAY\"}"
+  },
+  "bar4.share": {
+   "value": 0.7543859649122807,
+   "format": "pct1",
+   "shown": "75.4%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "USA TODAY"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "USA TODAY",
+   "format": "raw",
+   "shown": "USA TODAY",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "USA TODAY"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar4.value": {
+   "value": "43 of 57",
+   "format": "raw",
+   "shown": "43 of 57",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "USA TODAY"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar5.n": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Dispatch"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"The Dispatch\"}"
+  },
+  "bar5.of": {
+   "value": 35,
+   "format": "int",
+   "shown": "35",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Dispatch"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"The Dispatch\"}"
+  },
+  "bar5.share": {
+   "value": 0.5142857142857142,
+   "format": "pct1",
+   "shown": "51.4%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Dispatch"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "The Dispatch",
+   "format": "raw",
+   "shown": "The Dispatch",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Dispatch"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar5.value": {
+   "value": "18 of 35",
+   "format": "raw",
+   "shown": "18 of 35",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Dispatch"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar6.n": {
+   "value": 207,
+   "format": "int",
+   "shown": "207",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Verge"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"The Verge\"}"
+  },
+  "bar6.of": {
+   "value": 410,
+   "format": "int",
+   "shown": "410",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Verge"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"The Verge\"}"
+  },
+  "bar6.share": {
+   "value": 0.5048780487804878,
+   "format": "pct1",
+   "shown": "50.5%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Verge"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "The Verge",
+   "format": "raw",
+   "shown": "The Verge",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Verge"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar6.value": {
+   "value": "207 of 410",
+   "format": "raw",
+   "shown": "207 of 410",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Verge"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "bar7.n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Understanding AI"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Understanding AI\"}"
+  },
+  "bar7.of": {
+   "value": 25,
+   "format": "int",
+   "shown": "25",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Understanding AI"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Understanding AI\"}"
+  },
+  "bar7.share": {
+   "value": 0.08,
+   "format": "pct1",
+   "shown": "8.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Understanding AI"
+   ],
+   "arithmetic": "bar7.n / bar7.of"
+  },
+  "bar7.label": {
+   "value": "Understanding AI",
+   "format": "raw",
+   "shown": "Understanding AI",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Understanding AI"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar7.value": {
+   "value": "2 of 25",
+   "format": "raw",
+   "shown": "2 of 25",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Understanding AI"
+   ],
+   "arithmetic": "bar7.n of bar7.of"
+  },
+  "bar8.n": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Platformer"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Platformer\"}"
+  },
+  "bar8.of": {
+   "value": 69,
+   "format": "int",
+   "shown": "69",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Platformer"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Platformer\"}"
+  },
+  "bar8.share": {
+   "value": 0.014492753623188406,
+   "format": "pct1",
+   "shown": "1.4%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Platformer"
+   ],
+   "arithmetic": "bar8.n / bar8.of"
+  },
+  "bar8.label": {
+   "value": "Platformer",
+   "format": "raw",
+   "shown": "Platformer",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Platformer"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar8.value": {
+   "value": "1 of 69",
+   "format": "raw",
+   "shown": "1 of 69",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Platformer"
+   ],
+   "arithmetic": "bar8.n of bar8.of"
+  },
+  "bar9.n": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "MIT Technology Review"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"MIT Technology Review\"}"
+  },
+  "bar9.of": {
+   "value": 124,
+   "format": "int",
+   "shown": "124",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "MIT Technology Review"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"MIT Technology Review\"}"
+  },
+  "bar9.share": {
+   "value": 0.008064516129032258,
+   "format": "pct1",
+   "shown": "0.8%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "MIT Technology Review"
+   ],
+   "arithmetic": "bar9.n / bar9.of"
+  },
+  "bar9.label": {
+   "value": "MIT Technology Review",
+   "format": "raw",
+   "shown": "MIT Technology Review",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "MIT Technology Review"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar9.value": {
+   "value": "1 of 124",
+   "format": "raw",
+   "shown": "1 of 124",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "MIT Technology Review"
+   ],
+   "arithmetic": "bar9.n of bar9.of"
+  },
+  "bar10.n": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TIME"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"TIME\"}"
+  },
+  "bar10.of": {
+   "value": 358,
+   "format": "int",
+   "shown": "358",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TIME"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"TIME\"}"
+  },
+  "bar10.share": {
+   "value": 0.0,
+   "format": "pct1",
+   "shown": "0.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TIME"
+   ],
+   "arithmetic": "bar10.n / bar10.of"
+  },
+  "bar10.label": {
+   "value": "TIME",
+   "format": "raw",
+   "shown": "TIME",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TIME"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar10.value": {
+   "value": "0 of 358",
+   "format": "raw",
+   "shown": "0 of 358",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "TIME"
+   ],
+   "arithmetic": "bar10.n of bar10.of"
+  },
+  "bar11.n": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Guardian"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"The Guardian\"}"
+  },
+  "bar11.of": {
+   "value": 124,
+   "format": "int",
+   "shown": "124",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Guardian"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"The Guardian\"}"
+  },
+  "bar11.share": {
+   "value": 0.0,
+   "format": "pct1",
+   "shown": "0.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Guardian"
+   ],
+   "arithmetic": "bar11.n / bar11.of"
+  },
+  "bar11.label": {
+   "value": "The Guardian",
+   "format": "raw",
+   "shown": "The Guardian",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Guardian"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar11.value": {
+   "value": "0 of 124",
+   "format": "raw",
+   "shown": "0 of 124",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "The Guardian"
+   ],
+   "arithmetic": "bar11.n of bar11.of"
+  },
+  "bar12.n": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "CNBC"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"CNBC\"}"
+  },
+  "bar12.of": {
+   "value": 29,
+   "format": "int",
+   "shown": "29",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "CNBC"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"CNBC\"}"
+  },
+  "bar12.share": {
+   "value": 0.0,
+   "format": "pct1",
+   "shown": "0.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "CNBC"
+   ],
+   "arithmetic": "bar12.n / bar12.of"
+  },
+  "bar12.label": {
+   "value": "CNBC",
+   "format": "raw",
+   "shown": "CNBC",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "CNBC"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar12.value": {
+   "value": "0 of 29",
+   "format": "raw",
+   "shown": "0 of 29",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "CNBC"
+   ],
+   "arithmetic": "bar12.n of bar12.of"
+  },
+  "bar13.n": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Fortune"
+   ],
+   "arithmetic": "sum of names_tarbell_on_page over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Fortune\"}"
+  },
+  "bar13.of": {
+   "value": 27,
+   "format": "int",
+   "shown": "27",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Fortune"
+   ],
+   "arithmetic": "sum of stories_read over rows where {\"in_entry_chart\": \"yes\", \"outlet\": \"Fortune\"}"
+  },
+  "bar13.share": {
+   "value": 0.0,
+   "format": "pct1",
+   "shown": "0.0%",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Fortune"
+   ],
+   "arithmetic": "bar13.n / bar13.of"
+  },
+  "bar13.label": {
+   "value": "Fortune",
+   "format": "raw",
+   "shown": "Fortune",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Fortune"
+   ],
+   "arithmetic": "column outlet"
+  },
+  "bar13.value": {
+   "value": "0 of 27",
+   "format": "raw",
+   "shown": "0 of 27",
+   "source": "tarbell-by-newsroom",
+   "rows": [
+    "Fortune"
+   ],
+   "arithmetic": "bar13.n of bar13.of"
+  },
+  "n": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "tarbell-by-newsroom",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

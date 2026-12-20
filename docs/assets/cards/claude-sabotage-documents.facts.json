@@ -1,0 +1,162 @@
+{
+ "card": "claude-sabotage-documents",
+ "files_read": {
+  "data/tables/claude-development-limits.csv": "d530b61c5fab7bb1f5135875de0867e8af7afad6d1319a5b5552e78f05366ffa"
+ },
+ "texts": [
+  "Model safeguards",
+  "Anthropic said it limited Claude’s help with building advanced language models",
+  "About 0.03%",
+  "of traffic would be affected, Anthropic estimated",
+  "Under 0.1%",
+  "of organizations would account for much of that traffic, it estimated",
+  "Topic",
+  "What the company described",
+  "Requests covered",
+  "Help with building advanced language models, including training them across many computers or designing chips for the work.",
+  "What users would see",
+  "Claude Fable 5 would keep answering without showing the safeguard or switching models.",
+  "Claude Fable 5 & Claude Mythos 5 System Card, June 9, 2026, page 13.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "publisher": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests",
+    "notice",
+    "traffic",
+    "organizations"
+   ],
+   "arithmetic": "the one value of publisher"
+  },
+  "product": {
+   "value": "Claude",
+   "format": "raw",
+   "shown": "Claude",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests",
+    "notice",
+    "traffic",
+    "organizations"
+   ],
+   "arithmetic": "the one value of product"
+  },
+  "model": {
+   "value": "Claude Fable 5",
+   "format": "raw",
+   "shown": "Claude Fable 5",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests",
+    "notice",
+    "traffic",
+    "organizations"
+   ],
+   "arithmetic": "the one value of model"
+  },
+  "date": {
+   "value": "2026-06-09",
+   "format": "date",
+   "shown": "June 9, 2026",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests",
+    "notice",
+    "traffic",
+    "organizations"
+   ],
+   "arithmetic": "the one value of date"
+  },
+  "page": {
+   "value": "13",
+   "format": "raw",
+   "shown": "13",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests",
+    "notice",
+    "traffic",
+    "organizations"
+   ],
+   "arithmetic": "the one value of page"
+  },
+  "document": {
+   "value": "Claude Fable 5 & Claude Mythos 5 System Card",
+   "format": "raw",
+   "shown": "Claude Fable 5 & Claude Mythos 5 System Card",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests",
+    "notice",
+    "traffic",
+    "organizations"
+   ],
+   "arithmetic": "the one value of title"
+  },
+  "traffic": {
+   "value": "0.03",
+   "format": "raw",
+   "shown": "0.03",
+   "source": "claude-development-limits",
+   "rows": [
+    "traffic"
+   ],
+   "arithmetic": "the one value of percent over rows where {\"key\": \"traffic\"}"
+  },
+  "organizations": {
+   "value": "0.1",
+   "format": "raw",
+   "shown": "0.1",
+   "source": "claude-development-limits",
+   "rows": [
+    "organizations"
+   ],
+   "arithmetic": "the one value of percent over rows where {\"key\": \"organizations\"}"
+  },
+  "r1.topic": {
+   "value": "Requests covered",
+   "format": "raw",
+   "shown": "Requests covered",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests"
+   ],
+   "arithmetic": "column topic of row 1 in the table's order"
+  },
+  "r1.statement": {
+   "value": "Help with building advanced language models, including training them across many computers or designing chips for the work.",
+   "format": "raw",
+   "shown": "Help with building advanced language models, including training them across many computers or designing chips for the work.",
+   "source": "claude-development-limits",
+   "rows": [
+    "requests"
+   ],
+   "arithmetic": "column statement of row 1 in the table's order"
+  },
+  "r2.topic": {
+   "value": "What users would see",
+   "format": "raw",
+   "shown": "What users would see",
+   "source": "claude-development-limits",
+   "rows": [
+    "notice"
+   ],
+   "arithmetic": "column topic of row 2 in the table's order"
+  },
+  "r2.statement": {
+   "value": "Claude Fable 5 would keep answering without showing the safeguard or switching models.",
+   "format": "raw",
+   "shown": "Claude Fable 5 would keep answering without showing the safeguard or switching models.",
+   "source": "claude-development-limits",
+   "rows": [
+    "notice"
+   ],
+   "arithmetic": "column statement of row 2 in the table's order"
+  }
+ }
+}

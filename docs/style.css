@@ -1082,6 +1082,23 @@ dialog::backdrop{background:rgb(13 26 34 / .46)}
 }
 
 
+.post-brackets p{margin-bottom:18px;color:var(--muted);font-size:14px}
+.post-brackets table{table-layout:fixed;font-variant-numeric:tabular-nums}
+.post-brackets th,.post-brackets td{padding:15px 12px;white-space:normal;overflow-wrap:normal}
+.post-brackets th:first-child{width:32%;padding-left:0}
+.post-brackets th:last-child,.post-brackets td:last-child{padding-right:0}
+.post-brackets tbody th{font-weight:570}
+.post-brackets strong{display:inline-block;font:515 31px/1 var(--serif);letter-spacing:-.035em}
+.post-brackets span{display:inline-block;color:var(--muted);font-size:14px;margin-left:9px;white-space:nowrap}
+.post-brackets i,.post-brackets b{display:block;height:7px;border-radius:1px}
+.post-brackets i{margin-top:7px;background:var(--faint)}
+.post-brackets b{background:var(--accent)}
+.post-brackets td:last-child b{background:var(--teal)}
+@media(max-width:730px){
+  .post-brackets th,.post-brackets td{padding:12px 6px;font-size:13px}
+  .post-brackets strong{font-size:27px}
+  .post-brackets span{display:block;margin-left:0;font-size:13px}
+}
 .posting-row{padding-block:16px 20px}
 .posting-row h3{font:610 17px var(--sans);margin-bottom:10px;letter-spacing:-.018em}
 .posting-row .rank-row{padding:10px 0}

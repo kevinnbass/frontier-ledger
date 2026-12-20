@@ -1,0 +1,437 @@
+{
+ "card": "public-first-action-ads",
+ "files_read": {
+  "data/tables/pfa-ads.csv": "c37477a798eeea76605fcfad46b9661c6e58a3a8bc012884456cf93b4985d70a"
+ },
+ "texts": [
+  "Public First Action ads",
+  "The study put 14 of 18 transcribed ads in its “keep going” category",
+  "21",
+  "ad records linked to 20 members of Congress",
+  "3",
+  "records without audio available to transcribe",
+  "The study’s labels for the 18 closing messages",
+  "Keep going",
+  "14",
+  "Thank the member",
+  "3",
+  "Stand strong",
+  "1",
+  "Each ad gets a single label, even if it makes more than one request. Across all 21 items, first dates on record range from Feb. 11, 2026 to Sept. 30, 2026.",
+  "Gifts study, Public First Action ads. An outside service transcribed the audio.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n_items": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU",
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video 52TSa714nAo",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4",
+    "video M4n8sDy9VQ4",
+    "video dyEMCQ0oduE",
+    "TV label IN-Banks"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n_read": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU",
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video 52TSa714nAo",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "count of rows over rows where {\"words_read\": \"yes\"}"
+  },
+  "n_not_read": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "pfa-ads",
+   "rows": [
+    "video M4n8sDy9VQ4",
+    "video dyEMCQ0oduE",
+    "TV label IN-Banks"
+   ],
+   "arithmetic": "count of rows over rows where {\"words_read\": \"no\"}"
+  },
+  "n_members": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU",
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video 52TSa714nAo",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4",
+    "video M4n8sDy9VQ4",
+    "video dyEMCQ0oduE",
+    "TV label IN-Banks"
+   ],
+   "arithmetic": "distinct bioguide"
+  },
+  "first_day_seen_earliest": {
+   "value": "2026-02-11",
+   "format": "date",
+   "shown": "Feb. 11, 2026",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU",
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video 52TSa714nAo",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4",
+    "video M4n8sDy9VQ4",
+    "video dyEMCQ0oduE",
+    "TV label IN-Banks"
+   ],
+   "arithmetic": "smallest of first_day_seen"
+  },
+  "first_day_seen_latest": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU",
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video 52TSa714nAo",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4",
+    "video M4n8sDy9VQ4",
+    "video dyEMCQ0oduE",
+    "TV label IN-Banks"
+   ],
+   "arithmetic": "largest of first_day_seen"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU",
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video 52TSa714nAo",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "count of distinct what_it_asks"
+  },
+  "bar1.label": {
+   "value": "asks viewers to tell the member to keep going",
+   "format": "raw",
+   "shown": "asks viewers to tell the member to keep going",
+   "source": "pfa-ads",
+   "rows": [
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "value of what_it_asks, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "Keep going",
+   "format": "raw",
+   "shown": "Keep going",
+   "source": "pfa-ads",
+   "rows": [
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "the words the spec gives what_it_asks value asks viewers to tell the member to keep going"
+  },
+  "bar1.value": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "pfa-ads",
+   "rows": [
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "count of rows where what_it_asks is asks viewers to tell the member to keep going"
+  },
+  "bar1.count": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "pfa-ads",
+   "rows": [
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "count of rows where what_it_asks is asks viewers to tell the member to keep going"
+  },
+  "n_keep_going": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "pfa-ads",
+   "rows": [
+    "video cDn6zeNX8L0",
+    "video twHM9DlQaDg",
+    "video s4Mh11lgQJ4",
+    "video 04IQfiDu76I",
+    "video 2xUbVNq2mGE",
+    "video UToAg458Mxs",
+    "video TVI2eMWUcQI",
+    "video YfvhX6SBvX4",
+    "video GSFrrsYiBvY",
+    "video B-dm0Ve7jMY",
+    "video zftaNoGe7lc",
+    "video eCai6TPGdw8",
+    "video 5WNebcd0MpI",
+    "video Azq70xMs6L4"
+   ],
+   "arithmetic": "count of rows where what_it_asks is asks viewers to tell the member to keep going"
+  },
+  "bar2.label": {
+   "value": "thanks the member",
+   "format": "raw",
+   "shown": "thanks the member",
+   "source": "pfa-ads",
+   "rows": [
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video 52TSa714nAo"
+   ],
+   "arithmetic": "value of what_it_asks, rank 2 by size"
+  },
+  "bar2.words": {
+   "value": "Thank the member",
+   "format": "raw",
+   "shown": "Thank the member",
+   "source": "pfa-ads",
+   "rows": [
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video 52TSa714nAo"
+   ],
+   "arithmetic": "the words the spec gives what_it_asks value thanks the member"
+  },
+  "bar2.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "pfa-ads",
+   "rows": [
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video 52TSa714nAo"
+   ],
+   "arithmetic": "count of rows where what_it_asks is thanks the member"
+  },
+  "bar2.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "pfa-ads",
+   "rows": [
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video 52TSa714nAo"
+   ],
+   "arithmetic": "count of rows where what_it_asks is thanks the member"
+  },
+  "n_thanks": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "pfa-ads",
+   "rows": [
+    "video FltEIR1mV9k",
+    "video YAvb748Gwes",
+    "video 52TSa714nAo"
+   ],
+   "arithmetic": "count of rows where what_it_asks is thanks the member"
+  },
+  "bar3.label": {
+   "value": "asks viewers to tell the member to stand strong",
+   "format": "raw",
+   "shown": "asks viewers to tell the member to stand strong",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU"
+   ],
+   "arithmetic": "value of what_it_asks, rank 3 by size"
+  },
+  "bar3.words": {
+   "value": "Stand strong",
+   "format": "raw",
+   "shown": "Stand strong",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU"
+   ],
+   "arithmetic": "the words the spec gives what_it_asks value asks viewers to tell the member to stand strong"
+  },
+  "bar3.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU"
+   ],
+   "arithmetic": "count of rows where what_it_asks is asks viewers to tell the member to stand strong"
+  },
+  "bar3.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU"
+   ],
+   "arithmetic": "count of rows where what_it_asks is asks viewers to tell the member to stand strong"
+  },
+  "n_stand_strong": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "pfa-ads",
+   "rows": [
+    "video w8TuJK0RxyU"
+   ],
+   "arithmetic": "count of rows where what_it_asks is asks viewers to tell the member to stand strong"
+  }
+ }
+}
