@@ -15,6 +15,40 @@
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/PN3-note-on-the-members-table-corrected-on-dec-18",
       "about": "The study's corrected members table of December 18, 2026. It holds the 43 gifts to members first filed in reports received Nov. 29 to Dec. 9, 2026. The ledger uses this table for the late receipts and net member totals."
     },
+    "grant_archives": {
+      "list": "https://coefficientgiving.org/funds/navigating-transformative-ai/#featured-grants",
+      "list_read": "2026-12-17",
+      "awards_sha256": "35733cec17f2bb037a491da3519a61ed565b37abcca19f3dce3ffe8dbe74e19a",
+      "proof_sha256": "65cbb28330aa87de8df87b19fa12b64ad5f6ddf046db608397f11ffb161b1033",
+      "earlier_citations_sha256": "bd8f2142bbaaf34ff4db3afb2dd9b49bb52cff6d1f9cb0bbd3168079e9eb492c",
+      "indexes": [
+        {
+          "host": "www.openphilanthropy.org",
+          "portion": "first",
+          "accessed_utc_date": "2026-12-17",
+          "sha256": "b4f42d293a14c26e0e5e5a9dc17e3026d1cb7b91ca23159a39370aaf24d1611d",
+          "result_limit": 20000,
+          "entries": 20000
+        },
+        {
+          "host": "coefficientgiving.org",
+          "portion": "first",
+          "accessed_utc_date": "2026-12-17",
+          "sha256": "51a09503b0a39b3c9dc5c2b47a5d9e3dc4e1d0cf77436e55d296f0f95886fcad",
+          "result_limit": 20000,
+          "entries": 2
+        },
+        {
+          "host": "www.openphilanthropy.org",
+          "portion": "p-z",
+          "accessed_utc_date": "2026-12-20",
+          "sha256": "44806b37107571247ec0baef8da2206205a0a2e1fcb9c28b3ace399b6a3e0dc0",
+          "result_limit": 20000,
+          "entries": 19948
+        }
+      ],
+      "about": "Award amounts come from Coefficient Giving. The saved indexes sought one successful HTML capture per normalized address, subject to a result limit. Indexed links identify grant addresses. The page may show a different figure."
+    },
     "safety_funders": {
       "sff": {
         "captured": "2026-12-20",
@@ -79,6 +113,94 @@
         "rows_sha256": "33a38e7c67838645b7149f1370950717c081b00a083bcf72eddb5a725b2ca13f",
         "url": "https://jaan.info/philanthropy/donations.html",
         "records": 1134
+      },
+      "ftx": {
+        "captured": "2026-11-24 (archived September 29, October 25 and December 11, 2022) and 2026-11-25 (team statement)",
+        "manifest_sha256": "f4be1627ea2b2dff9a3e36fd20ec78acd442f07410d9f9f09a7a03d11b1e3ed1",
+        "adapter_sha256": "9413629bc5d486c38a05857be93491e0ac888fdd5040d721a096085e27bbec77",
+        "rows_sha256": "123b986f4f989f2f935db3234698dcab786062dff3c66076796c2563014a87f4",
+        "url": "https://web.archive.org/web/20221211230625/https://ftxfuturefund.org/our-grants/",
+        "records": 194
+      },
+      "uk-aisi": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "7fa29dad6ff5a8269f9dab3a8b32036ad0d665924845fd32541e0e05e2e966e6",
+        "adapter_sha256": "a0041f3639140966633111e7ddcaaf2b0a9108b3f10436b476aa77ade7f40dcb",
+        "rows_sha256": "6cf47855122070621342071f08d3bd41e6ec8a05ff8bf917afe1279816feec01",
+        "url": "https://www.aisi.gov.uk/blog/strengthening-ai-resilience",
+        "records": 76
+      },
+      "clr": {
+        "captured": "2026-11-24",
+        "manifest_sha256": "ee2e5b76f76efec2200c9c963ff8a36e7037097c58e26d62586a7bce91d8346f",
+        "adapter_sha256": "cf3cd9f0fd3c2ab5a08006f65cd20d52d3c405c5e502d57d1c5dbfe97e2d18a8",
+        "rows_sha256": "0d5d5f723752f831a88dce5c1940669f644995873ddf3aa24446e5cb0ae41f59",
+        "url": "https://longtermrisk.org/grantmaking/",
+        "records": 46
+      },
+      "returns": {
+        "captured": "2026-11-24, 2026-11-25 and 2026-12-20",
+        "manifest_sha256": "add7d293ba63c59301b893c5597a8fba71e7b151bb1023df79a72a7eb9134b20",
+        "adapter_sha256": "17899d15bcf66b27f097918aac556aa9f06975bc85581c025d5b637e6306dbad",
+        "rows_sha256": "6bb407bd6b5a41e70da799b4fa9595b116da06c5be0fd670494c1f8872b05439",
+        "url": "https://projects.propublica.org/nonprofits/organizations/276364101/202631319349100533/full",
+        "records": 150
+      },
+      "longview": {
+        "captured": "November 24–26, 2026 (reports) and December 20, 2026 (fund page)",
+        "manifest_sha256": "5ac1732f4ae865ca3f34deee39a092754285f0cccc5d6ab90d2afd16cb468f8c",
+        "adapter_sha256": "6423da2f115bec5e0f07a40c72dbe5c49ebc94496b14ea04bde808f6c9d13aaf",
+        "rows_sha256": "2fb38cc781407945780626d0c4249082e009234913f8ae7f171897a2e7828230",
+        "url": "https://www.longview.org/fund/emerging-challenges-fund/",
+        "records": 28
+      },
+      "sentinel": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "4a930987e97b84b8ba9c66f5ebb543cba24f4eff375359abaee4d610c64a064b",
+        "adapter_sha256": "45d741a532dac8aa9f3faf754afc5e8b2b7091c2cd58e5407ed201300e4559eb",
+        "rows_sha256": "ab7623d462a67db7257c03cda830f23ea81bf332faff88736dc82096992a739e",
+        "url": "https://sentinelbio.org/research-and-projects/",
+        "records": 59
+      },
+      "macroscopic": {
+        "captured": "2026-12-20",
+        "manifest_sha256": "48d732b6433c8d8aa7f59a31a6b632c0778417e9d1848cf0a890d0761e82f225",
+        "adapter_sha256": "1fa176a0b21d4d68ad47df73bbdfc0a0fa61cac32d54ba407a9286e82527ffc9",
+        "rows_sha256": "72851a40e7422c8b50dcfbd9c1a20fa15fabe584d080468981cdb1f0f558cd0a",
+        "url": "https://macroscopic.org/grants",
+        "records": 19
+      },
+      "aria": {
+        "captured": "2026-11-25 to 2026-11-26 and 2026-12-20",
+        "manifest_sha256": "94bbc7fb8b50e79c1e66894e928c8dc15e8eec0d4faee3482e89b3a1eab483f5",
+        "adapter_sha256": "860cbbe81929f4de5124b0cb80582abfb50113a1487e65a3d18646403f39bec6",
+        "rows_sha256": "6462a0f624e5844b4e0733df6ca4fbb53fc23d0fc8e76124ff4b9da1a7e0dec2",
+        "url": "https://aria.org.uk/about-aria/reporting-and-policies",
+        "records": 117
+      },
+      "acx": {
+        "captured": "2026-11-24 and 2026-11-25",
+        "manifest_sha256": "93bc2ba25b2dfcbc0457d77ce5796d7d2b580767e4a6b803d4382cfbafad254d",
+        "adapter_sha256": "996faef22db6d8245d4aa969939c18b7aa56a96d6ff1f8aee8354bbbf1cc51f1",
+        "rows_sha256": "8016aa556a6bf9455f5efd6f75646bf968b344077dea2334b335950b905fba8a",
+        "url": "https://www.astralcodexten.com/p/acx-grants-results",
+        "records": 115
+      },
+      "coefficient": {
+        "captured": "2026-12-17",
+        "manifest_sha256": "6b35c91e157b2210bd2cb254b6475843da9294003e1e9bce0f8f4ed24de2ca0e",
+        "adapter_sha256": "2507bd719bb24a8b4c2f02962375a4393393d0a957484ba390ac27e271cfbd6b",
+        "rows_sha256": "3a414df03f72a3b83bd8f1801cbf334e53093eaa25edd87496aac064bc1c500c",
+        "url": "https://coefficientgiving.org/funds/global-catastrophic-risks-opportunities/#featured-grants",
+        "records": 37
+      },
+      "wise-kaufman": {
+        "captured": "2026-12-20 (donations) and 2026-11-24 (resources)",
+        "manifest_sha256": "4c39927426c41a89671f6971b0381d4f4cc6568ec1de5293c25ac808b0a1967d",
+        "adapter_sha256": "9066b49861086645979b600884f85b2561bf2473cb0e80bd24863970c4188f24",
+        "rows_sha256": "d189e4155db57fe3a0abe913b7649fcfb3343e4c6fff7814c9e89b2a08d67eba",
+        "url": "https://www.jefftk.com/donations",
+        "records": 14
       }
     },
     "anthropic-access-cases": {
@@ -1450,14 +1572,45 @@
         "source": "FEC Form 3 and Form 3X period fields, electronic layouts 8.4 and 8.5"
       },
       "limit": "FEC electronic archives from January 1, 2025 through December 9, 2026. Each pair covers the full dates shown, including earlier starts for periods ending in 2025. The two amounts cover the whole committee, including whatever transfers it reported. Never add them to each other, to individual gifts or ads, or across linked committees. Blank amounts are unavailable. A filing gap alone does not show that a report was due."
+    },
+    "licence_terms": {
+      "chips-events": {
+        "url": "https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3",
+        "sha256": "c0e486b4134154d2653733767c3fe9aa19247cc9d2cb86f28170fc0b411068e6",
+        "accessed_utc_date": "2026-12-20",
+        "january": {
+          "event": "E23",
+          "text": "Commerce allowed case-by-case review for qualifying exports from the United States to end users in China or Macau. The rule kept the presumption of denial for certain other transactions, including reexports.",
+          "url": "https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt",
+          "source": "Federal Register 2026-00789"
+        },
+        "events": [
+          "E23",
+          "E49"
+        ],
+        "text": "The U.S.–China Economic and Security Review Commission explained “presumption of denial” in its October 7, 2020 discussion of SMIC. Commerce would start by assuming the export posed a risk to U.S. national security. Approval would require compelling evidence to the contrary. The phrase does not say how Commerce decided any individual application.",
+        "label": "Commission bulletin, page 3",
+        "short_label": "Commission explanation (2020)",
+        "note": "Events E23 and E49. The U.S.–China Economic and Security Review Commission explained “presumption of denial” in its October 7, 2020 discussion of SMIC. Commerce would start by assuming the export posed a risk to U.S. national security. Approval would require compelling evidence to the contrary. The phrase does not say how Commerce decided any individual application. Commission bulletin, page 3 <https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3> E23. Commerce allowed case-by-case review for qualifying exports from the United States to end users in China or Macau. The rule kept the presumption of denial for certain other transactions, including reexports. Federal Register 2026-00789 <https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt>"
+      },
+      "h200-licence-applications": {
+        "url": "https://www.bis.gov/regulations/ear/748",
+        "sha256": "3642adebe8a06dc5de8e686b60de1341cb4d2bf7a893b88c48188990788804a5",
+        "accessed_utc_date": "2026-11-23",
+        "part": "Part 748",
+        "block": "Block 10",
+        "record": "https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md",
+        "source_list": "https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/sources.csv",
+        "note": "The Bureau of Industry and Security spells out RWA as “returned without action” in its resubmission instructions for Block 10 (Part 748). <https://www.bis.gov/regulations/ear/748> Study record <https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md>"
+      }
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "921a9fc481c0d28dcac16b940a678fd4a99115fd0b028e5f4d781c0a9997fca4",
+  "data_sha256": "e52a2eea0485cf60e1e75370e4f092747a7db3241ca43e5a930326761475e3de",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 3044657,
-    "sha256": "81713ca61b7a79716709a229ff1cb3ba3e3e6828623ae16624a9a388c1180eaf"
+    "bytes": 3121693,
+    "sha256": "9853de94d2d89a3f5f9c758f960709c2b3471de2c83e98aca4cf6b5ac5065aa2"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -1730,8 +1883,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 33439744,
-    "sha256": "a9037914e0d375758aeb69b7ff37c17fc3b0f695848e48e13e6c2d804f38e246",
+    "bytes": 33988608,
+    "sha256": "f69eb9386660a0f9f8911c663e460fdcaf9d47d1370d58b25ba92a12bbaad5ca",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -7797,8 +7950,8 @@
       "path": "data/tables/ai-safety-grants.csv",
       "about": "data/tables/ai-safety-grants.md",
       "rows": 639,
-      "bytes": 135136,
-      "sha256": "d9dc1a7e444adecd2ebe86d38238753a5caffc97d5ac8461375923f58998319f",
+      "bytes": 243652,
+      "sha256": "a614c5b30ee39f56139cd7d5b0632133c23304a82188fbefde2446444964e1b9",
       "key": [
         "grant_id"
       ],
@@ -7817,12 +7970,12 @@
         {
           "name": "recipient",
           "type": "string",
-          "meaning": "The recipient, with two spellings of one organization joined."
+          "meaning": "Display name used to group entries. The as_listed field preserves differences in the original names."
         },
         {
           "name": "as_listed",
           "type": "string",
-          "meaning": "The recipient's name as written on the funder's list."
+          "meaning": "Name on the funder’s list. “Contest winners” is the site’s label for the grant with no organization named."
         },
         {
           "name": "title",
@@ -7838,9 +7991,29 @@
           "name": "list",
           "type": "url",
           "meaning": "Address of the funder's list the grant was read from."
+        },
+        {
+          "name": "grant_link",
+          "type": "url",
+          "meaning": "The dated Internet Archive link for this grant address, or the funder’s list when a capture could not be matched."
+        },
+        {
+          "name": "capture_date",
+          "type": "date",
+          "meaning": "UTC day of the archive capture. Blank for a list link. The award date stays in award_date."
+        },
+        {
+          "name": "archive_label",
+          "type": "string",
+          "meaning": "The label and capture date printed beside a dated link. Blank for a list link."
+        },
+        {
+          "name": "link_basis",
+          "type": "string",
+          "meaning": "The link comes from an Internet Archive index, an earlier study citation, a saved page checked against the grant ID or the funder’s list. A former address requires the same grant ID on an earlier list. Award amounts always come from the list."
         }
       ],
-      "note": "In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed."
+      "note": "In ai-safety-grants, recipient uses the site’s display name. The as_listed field preserves the original name except for “Contest winners”, the site’s label where the funder gives no organization."
     },
     {
       "name": "sff-grants",
@@ -8331,9 +8504,9 @@
       "page": "safety/funders?source=additional",
       "path": "data/tables/safety-funder-records.csv",
       "about": "data/tables/safety-funder-records.md",
-      "rows": 2683,
-      "bytes": 979354,
-      "sha256": "4d97bcc0a59ba64f2176f5a276cb41653b5b19579fdf24e9120857c3b34a2d4b",
+      "rows": 3538,
+      "bytes": 1368182,
+      "sha256": "4b23e30b721fb1a6089c170fa5b8800b8615463e50a8819c326e5dbcba2ab3e2",
       "key": [
         "id"
       ],
@@ -8362,27 +8535,27 @@
         {
           "name": "date",
           "type": "string",
-          "meaning": "Date as provided, retaining partial dates and unknowns."
+          "meaning": "Date as provided, retaining partial dates and unknowns. For the CLR Fund, use the date of the first payment. A grant can cover payments in more than one year."
         },
         {
           "name": "recipient",
           "type": "string",
-          "meaning": "Listed recipient, destination or profile name. On a Tallinn return this is the party returning funds."
+          "meaning": "Listed recipient, destination or profile name. On a Tallinn return this is the party returning funds. A CLR Fund listing can name a student whose university received the grant."
         },
         {
           "name": "project",
           "type": "string",
-          "meaning": "Published project or purpose where available."
+          "meaning": "Project or purpose where available. The FTX and ACX entries summarize the original descriptions."
         },
         {
           "name": "amount",
           "type": "string",
-          "meaning": "Exact decimal text in the original unit. Tallinn returns are negative. Missing amounts stay blank."
+          "meaning": "Exact decimal text in the original unit. Tallinn returns are negative. Missing amounts and unresolved conflicts stay blank. Read the note for conflicting figures."
         },
         {
           "name": "currency",
           "type": "string",
-          "meaning": "Currency code, symbol or cryptocurrency unit as supplied. Keep units separate."
+          "meaning": "Currency code, symbol or cryptocurrency unit. The ARIA entries use GBP for £. ACX retains the dollar sign as printed. Keep units separate."
         },
         {
           "name": "note",
@@ -9306,7 +9479,8 @@
           "type": "string",
           "meaning": "Time the source was opened and saved, in UTC (ISO 8601)."
         }
-      ]
+      ],
+      "note": "Events E23 and E49. The U.S.–China Economic and Security Review Commission explained “presumption of denial” in its October 7, 2020 discussion of SMIC. Commerce would start by assuming the export posed a risk to U.S. national security. Approval would require compelling evidence to the contrary. The phrase does not say how Commerce decided any individual application. Commission bulletin, page 3 <https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3> E23. Commerce allowed case-by-case review for qualifying exports from the United States to end users in China or Macau. The rule kept the presumption of denial for certain other transactions, including reexports. Federal Register 2026-00789 <https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt>"
     },
     {
       "name": "chips-studies",
@@ -10382,7 +10556,7 @@
           "meaning": "Location column as printed: China, Malaysia, Indonesia or Thailand."
         }
       ],
-      "note": "A status as of May 11, 2026, not later. The table gives no reasons. Its Value column is blacked out in every row and is not carried. RWA is not expanded on the table."
+      "note": "A status as of May 11, 2026, not later. The table gives no reasons. Its Value column is blacked out in every row and is not carried. RWA is not expanded on the table. The Bureau of Industry and Security spells out RWA as “returned without action” in its resubmission instructions for Block 10 (Part 748). <https://www.bis.gov/regulations/ear/748> Study record <https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md>"
     },
     {
       "name": "huang-claims-by-day",
@@ -19543,8 +19717,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 28116656,
-    "sha256": "7d5a15c5e68cfdec60eec4e57e4202d8dd47693c0e77b3b5f09e7cd721aa523f",
+    "bytes": 28645146,
+    "sha256": "7c5eb9fd409460edaeae0a0f4d56f316a7120b3b7381916c78ab73f05e0dc465",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

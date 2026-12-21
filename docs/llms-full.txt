@@ -19,8 +19,8 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (28116656 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (33439744 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (28645146 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (33988608 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
 - [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 175 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 35 tables).
 
@@ -234,7 +234,7 @@ Each section below links to the table pages and CSV files.
 - [ea-funds-grants](data/tables/ea-funds-grants.md): One public recommendation in the EA Funds download across all fund labels. ([CSV](data/tables/ea-funds-grants.csv), 1694 rows)
 - [manifund-grants](data/tables/manifund-grants.md): One Manifund grant project transaction or selected public notice. ([CSV](data/tables/manifund-grants.csv), 3660 rows)
 - [schmidt-listings](data/tables/schmidt-listings.md): One featured project or one fellowship listing. ([CSV](data/tables/schmidt-listings.csv), 175 rows)
-- [safety-funder-records](data/tables/safety-funder-records.md): One public funding record in an additional source list. ([CSV](data/tables/safety-funder-records.csv), 2683 rows)
+- [safety-funder-records](data/tables/safety-funder-records.md): One public funding record in an additional source list. ([CSV](data/tables/safety-funder-records.csv), 3538 rows)
 - [testing-groups-paid](data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](data/tables/testing-groups-paid.csv), 16 rows)
 - [funder-and-anthropic](data/tables/funder-and-anthropic.md): One person with a role at both Coefficient Giving and Anthropic. ([CSV](data/tables/funder-and-anthropic.csv), 9 rows)
 - [groups-led-by-trustees](data/tables/groups-led-by-trustees.md): One group led by a trustee of Anthropic's Long-Term Benefit Trust, with the funder's grants to it on any subject. ([CSV](data/tables/groups-led-by-trustees.csv), 8 rows)

@@ -34,6 +34,10 @@ Search for a member of Congress by name, state or district. Open a contribution 
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
 | [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 175 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
+The U.S.–China Economic and Security Review Commission’s [bulletin of October 7, 2020, page 3](https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3) explains “presumption of denial” in its discussion of SMIC. The [chip timeline](https://kevinnbass.github.io/frontier-ledger/#/chips) uses that account for context at E23 and E49. The phrase does not say how Commerce decided any individual application.
+
+The [Commerce application sheet](https://kevinnbass.github.io/frontier-ledger/#/analysis/approved-not-shipped) uses RWA without expanding it. The [Bureau of Industry and Security’s instructions for Block 10, Part 748](https://www.bis.gov/regulations/ear/748) spell it out as “returned without action”. The [study record](https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md) quotes the same instructions.
+
 ## Use it with an AI
 
 Every table is also published as plain files that a chatbot or an AI agent can read without a browser. Give the tool this address and ask your question:

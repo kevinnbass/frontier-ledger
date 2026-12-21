@@ -1,1 +1,1 @@
-window.agentFiles={"archive":{"path":"data/frontier-ledger-data.zip","bytes":3044657},"sqlite":{"path":"data/frontier-ledger.sqlite","bytes":33439744},"political_records":{"path":"data/political-records.json","bytes":28116656}};
+window.agentFiles={"archive":{"path":"data/frontier-ledger-data.zip","bytes":3121693},"sqlite":{"path":"data/frontier-ledger.sqlite","bytes":33988608},"political_records":{"path":"data/political-records.json","bytes":28645146}};

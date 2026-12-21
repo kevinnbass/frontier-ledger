@@ -26,7 +26,7 @@
 <p><img src="../assets/cards/approved-not-shipped.png" width="2400" height="2400" alt="Chip licences. Commerce table: 879,868 chips approved for China, none marked shipped. 879,868 chips in approved applications, May 11, 2026. 0 of 21 approved applications marked shipped. Chips in the 54 applications, by status as the table prints it. RWA (9 applications), 1,888,950. Approved, not shipped (21 applications), 879,868. Submitted (23 applications), 600,342. Rejected (1 application), 75,000. Commerce Department status table as of May 11, 2026, released by the House Foreign Affairs Committee, Nov. 19, 2026." style="max-width:100%;height:auto"></p>
 <p>The Commerce Department&#39;s Bureau of Industry and Security keeps the status of export licence applications. On Nov. 19, 2026 the House Foreign Affairs Committee made public the bureau&#39;s table &quot;H200 License and Equivalent Application Status as of May 11, 2026&quot;. It lists 54 applications, filed from Dec. 9, 2025 to April 16, 2026, to sell 3,444,160 of Nvidia&#39;s H200 or AMD&#39;s MI325X chips.</p>
 <p>The table gives each application one of four statuses. 21 applications, for 879,868 chips, read &quot;Approved, not shipped&quot;. No row is marked shipped. Every approved application names China as the chips&#39; location. No approved application is for more than 75,000 chips; nine are at that size.</p>
-<p>The other statuses hold more chips. 9 applications for 1,888,950 chips are marked &quot;RWA&quot;, which the table does not expand; a page of the bureau spells it out as &quot;returned without action&quot;. They include all five applications for Malaysia, Indonesia and Thailand. 23 applications for 600,342 chips are &quot;Submitted&quot;. One, AMD&#39;s for UCloud, for 75,000 chips, is &quot;Rejected&quot;.</p>
+<p>The other statuses hold more chips. 9 applications for 1,888,950 chips are marked &quot;RWA&quot;, including all five applications for Malaysia, Indonesia and Thailand. The table leaves the initials unexplained. The bureau’s resubmission instructions for Block 10 spell out RWA as &quot;returned without action&quot;. 23 applications for 600,342 chips are &quot;Submitted&quot;. One, AMD&#39;s for UCloud, for 75,000 chips, is &quot;Rejected&quot;.</p>
 <p>Nvidia is the exporter on 17 of the approved applications, for 579,868 chips, and AMD on four, for 300,000. The committee&#39;s summary of the same day counts 879,868 approved chips in 21 applications, the same as the table&#39;s rows. The site&#39;s chips timeline holds the release (event E47) and Nvidia&#39;s quarterly report of Aug. 26, 2026 (event E33).</p>
 <section><h2>The 54 applications on the Commerce table</h2>
 <p class="note">From the table <a href="../data/tables/h200-licence-applications.md">h200-licence-applications</a> (<a href="../data/tables/h200-licence-applications.csv">CSV</a>).</p>
@@ -93,6 +93,7 @@
 <section><h2>Sources</h2><ul>
 <li><a href="https://kevinnbass.github.io/frontier-ledger/data/tables/h200-licence-applications.md">The table of the applications and what its columns mean</a></li>
 <li><a href="https://github.com/kevinnbass/beijing-vs-its-labs/tree/ac48c44b3ee9593a116ec395c68bed8ff9a27301">The repository beijing-vs-its-labs, at the commit this site pins (its table of the Commerce sheet)</a></li>
+<li><a href="https://www.bis.gov/regulations/ear/748">Bureau of Industry and Security, Part 748, Block 10 of the application instructions</a></li>
 <li><a href="https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md">The repository&#39;s record, which quotes the bureau&#39;s page on RWA</a></li>
 <li><a href="https://kevinnbass.github.io/frontier-ledger/data/tables/chips-events.md">The chips timeline, events E47 and E33</a></li>
 </ul></section>
@@ -133,5 +134,8 @@
 <dt>mi325x</dt><dd>MI325X: the one match of /AMD (MI\d+X)/ in the dictionary&#39;s meaning of h200-licence-applications.chip_count (h200-licence-applications)</dd>
 <dt>repo</dt><dd>https://github.com/kevinnbass/beijing-vs-its-labs/tree/ac48c44b3ee9593a116ec395c68bed8ff9a27301: the one value of /&quot;beijing-vs-its-labs&quot;:\{[^}]*&quot;tree&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
 <dt>record</dt><dd>https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md: the one value of /&quot;beijing-vs-its-labs&quot;:\{[^}]*&quot;record&quot;:&quot;([^&quot;]+)&quot;/ in data/analyses.js (data/analyses.js)</dd>
+<dt>bis_block</dt><dd>Block 10: the one value of /&quot;h200-licence-applications&quot;:\{[^}]*&quot;block&quot;:&quot;([^&quot;]+)&quot;/ in data/chips.js (data/chips.js)</dd>
+<dt>bis_part</dt><dd>Part 748: the one value of /&quot;h200-licence-applications&quot;:\{[^}]*&quot;part&quot;:&quot;([^&quot;]+)&quot;/ in data/chips.js (data/chips.js)</dd>
+<dt>bis_page</dt><dd>https://www.bis.gov/regulations/ear/748: the one value of /&quot;h200-licence-applications&quot;:\{[^}]*&quot;url&quot;:&quot;([^&quot;]+)&quot;/ in data/chips.js (data/chips.js)</dd>
 </dl></section>
 </body></html>

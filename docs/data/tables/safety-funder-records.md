@@ -6,7 +6,7 @@ One row is: One public funding record in an additional source list.
 
 Note: The page links to each contributing list. Use the named source and its coverage notes. Keep currencies, kinds, publication dates and payment statuses separate. A listed amount alone does not establish receipt.
 
-- Rows: 2683
+- Rows: 3538
 - CSV: [safety-funder-records.csv](safety-funder-records.csv)
 - Key: `id`
 - Shown on the site at: `#/safety/funders?source=additional`
@@ -24,18 +24,18 @@ No joins are declared for this table.
 | funder | string | Funding source or publisher identified on the list. |
 | program | string | Program or round label. For Tallinn, the channel used to disburse funds. |
 | kind | string | Kind of record in the source, including its stated terms. |
-| date | string | Date as provided, retaining partial dates and unknowns. |
-| recipient | string | Listed recipient, destination or profile name. On a Tallinn return this is the party returning funds. |
-| project | string | Published project or purpose where available. |
-| amount | string | Exact decimal text in the original unit. Tallinn returns are negative. Missing amounts stay blank. |
-| currency | string | Currency code, symbol or cryptocurrency unit as supplied. Keep units separate. |
+| date | string | Date as provided, retaining partial dates and unknowns. For the CLR Fund, use the date of the first payment. A grant can cover payments in more than one year. |
+| recipient | string | Listed recipient, destination or profile name. On a Tallinn return this is the party returning funds. A CLR Fund listing can name a student whose university received the grant. |
+| project | string | Project or purpose where available. The FTX and ACX entries summarize the original descriptions. |
+| amount | string | Exact decimal text in the original unit. Tallinn returns are negative. Missing amounts and unresolved conflicts stay blank. Read the note for conflicting figures. |
+| currency | string | Currency code, symbol or cryptocurrency unit. The ARIA entries use GBP for £. ACX retains the dollar sign as printed. Keep units separate. |
 | note | string | Source terms and qualifications for this record. |
 | url | url | Address of the record or its original list. |
 | locator | string | Location or identifier within the public source. |
 
 ## Rows
 
-First 20 of 2683 rows. The whole table is the CSV.
+First 20 of 3538 rows. The whole table is the CSV.
 
 | id | funder | program | kind | date | recipient | project | amount | currency | note | url | locator |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

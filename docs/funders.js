@@ -16,16 +16,24 @@ const safetyFunders=(()=>{
     const prefix=currency==='$'?'$':currency?currency+' ':'';
     return prefix+integer.replace(/\B(?=(\d{3})+(?!\d))/g,',')+(fraction===undefined?'':'.'+fraction);
   }
-  const amount=r=>money(r.amount,r.currency);
+  const amount=r=>['Reported grant with conflicting amounts','Gift with conflicting amounts'].includes(r.kind)&&!r.amount?'Conflicting amounts':
+    r.id==='aria-fy25-26-p033-02'&&!r.amount?'Amount unclear':money(r.amount,r.currency);
   const position=(s,r)=>href(path,{source:s.key,item:r.id});
   const brief=(s,r)=>s.key==='manifund'?
     [r.funder||(r.source_type==='project donation'?'Name unstated':''),r.allocator&&'Directed by '+r.allocator,r.regrantor&&'Regrantor '+r.regrantor,r.round,r.status]:
     [r.funder,s.key!=='sff'?r.program:'',r.receiving_charity&&r.receiving_charity!==r.recipient?'Receiving charity · '+r.receiving_charity:''];
-  const warning=r=>[r.discrepancy,r.project_note,r.listing_id&&r.note,r.project_id&&r.kind!=='Project allocation'&&r.kind!=='Regrant allocation'&&r.note].filter(Boolean);
+  const warning=r=>[['Reported grant with conflicting amounts','Gift with conflicting amounts','Offer awaiting confirmation','Confirmation request'].includes(r.kind)&&r.note,
+    r.id.startsWith('wise-kaufman-')&&(r.kind==='Joint amount via donor-advised fund'||r.locator.includes('footnote 3'))&&r.note,
+    ['aria-fy24-25-p017-02','aria-fy24-25-p017-03','aria-fy25-26-p033-02','aria-fy24-25-p045-03'].includes(r.id)&&r.note,
+    r.discrepancy,r.project_note,r.listing_id&&r.note,r.project_id&&r.kind!=='Project allocation'&&r.kind!=='Regrant allocation'&&r.note].filter(Boolean);
   const fold=s=>s.normalize('NFD').toLowerCase().replace(/[\p{M}'’"“”]/gu,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   const index=new WeakMap();
-  const topics=r=>(r.project_tags||'').split('|').map(x=>x.trim()).filter(Boolean);
+  const topics=r=>(r.id.startsWith('sentinel-')?r.program.split(';'):(r.project_tags||'').split('|')).map(x=>x.trim()).filter(Boolean);
+  const recordIDs=new WeakMap();
   function matching(s,filters){
+    const queryID=(filters.q||'').trim();
+    if(queryID&&!recordIDs.has(s))recordIDs.set(s,new Set(s.rows.map(row=>row.id)));
+    const exact=queryID&&recordIDs.get(s).has(queryID);
     const terms=fold(filters.q||'').split(' ').filter(Boolean);
     return s.rows.filter(r=>{
       if(filters.year&&!r.date.startsWith(filters.year))return false;
@@ -34,6 +42,7 @@ const safetyFunders=(()=>{
       }
       if(filters.topic&&!topics(r).includes(filters.topic))return false;
       if(filters.ledger&&!r.regrantor)return false;
+      if(exact)return r.id===queryID;
       if(!terms.length)return true;
       if(!index.has(r))index.set(r,fold([s.title,s.label,...Object.keys(r).filter(k=>!k.endsWith('url')).map(k=>r[k])].join(' ')));
       return terms.every(term=>index.get(r).includes(term));
@@ -50,6 +59,7 @@ const safetyFunders=(()=>{
     if(s.key==='schmidt')return count(s.rows.filter(r=>r.kind==='featured project').length)+' featured projects and '+count(s.rows.filter(r=>r.kind==='fellowship').length)+' fellows';
     if(s.key==='bluedot')return count(s.rows.filter(r=>r.kind==='Listed grant').length)+' listed grants and '+count(s.rows.filter(r=>r.kind==='Grantee profile').length)+' profiles';
     if(s.key==='fli')return count(s.rows.filter(r=>r.kind==='Grant recommendation').length)+' recommendations and '+count(s.rows.filter(r=>r.kind==='Fellowship winner').length)+' fellowship winners';
+    if(s.key==='longview')return count(s.rows.filter(r=>r.kind==='Grant recommendation').length)+' recommendations and '+count(s.rows.filter(r=>r.kind.startsWith('Reported grant')).length)+' reported grants';
     if(s.key==='sff')return lines+' on '+n('listing_id')+' listings';
     if(s.key==='manifund')return lines+' on '+n('project_id')+' projects';
     return lines;
@@ -83,16 +93,20 @@ const safetyFunders=(()=>{
   function controls(s){
     const choose=(k,label,all)=>{
       const options=unique(k==='topic'?s.rows.flatMap(topics):s.rows.map(r=>r[k]).filter(Boolean)).sort();
+      if(!options.length)return '';
       if(k==='round'&&s.key==='ea-funds')options.reverse();
       return select(k,label,{'':all,...Object.fromEntries(options.map(x=>[x,x]))});
     };
-    const entries=[filter('Search names, terms or IDs'),fyear(s.rows)];
+    const entries=[filter('Search names, terms or IDs')];
+    if(s.rows.some(r=>r.date))entries.push(fyear(s.rows));
     if(s.key==='sff')entries.push(choose('program','SFF round','All rounds'),choose('kind','Amount type','All types'),
       choose('status','Comparison with round report','All findings'),choose('funder','Funding source','All sources'));
     else if(s.key==='ea-funds')entries.push(choose('program','Fund','All funds'),choose('round','EA Funds round','All rounds'));
     else if(s.key==='manifund')entries.push(choose('topic','Manifund project tag','All project tags'),choose('kind','Record type','All types'),choose('status','Project status','All statuses'),
       choose('round','Project round','All rounds'),choose('source_type','Original entry type','All entries'));
     else if(s.key==='tallinn')entries.push(choose('kind','Record type','All types'),choose('program','Disbursed via','All channels'));
+    else if(s.key==='returns')entries.push(choose('funder','Filer as listed','All filer names'),choose('kind','Amount type','All types'),choose('program','Form and schedule','All forms and schedules'));
+    else if(s.key==='sentinel')entries.push(choose('kind','Record type','All types'),choose('topic','Project topic','All topics'));
     else entries.push(choose('kind','Record type','All types'),choose('program','Program','All programs'));
     const shortcuts={
       sff:[['Conditional pledges',{kind:'Conditional matching pledge'}],['Disputed matches',{kind:'Disputed matching amount'}],
@@ -100,6 +114,12 @@ const safetyFunders=(()=>{
       'ea-funds':[['Long-Term Future Fund',{program:'Long-Term Future Fund'}]],
       bluedot:[['Rapid Grants',{program:'Rapid Grants'}],['Career Transition Grants',{program:'Career Transition Grants'}]],
       tallinn:[['Disbursements',{kind:'Disbursement'}],['Returns',{kind:'Grant return'}],['Listed costs',{kind:'Listed cost'}]],
+      'wise-kaufman':[['Shared amounts',{kind:'Joint amount via donor-advised fund'}],['One recipient',{kind:'Reported donation'}]],
+      coefficient:[['Contract listings',{kind:'Contract in grant list'}],['MATS Research',{q:'MATS Research'}]],
+      macroscopic:[['Commitments',{kind:'Grant commitment'}]],
+      sentinel:[['Biosecurity and AI',{topic:'Biosecurity and AI'}],['Conflicting amounts',{kind:'Gift with conflicting amounts'}]],
+      aria:[['Grants',{kind:'Grant'}],['Contracts',{kind:'Contract'}],['Active projects',{kind:'Project (Active)'}]],
+      acx:[['Joint announcements',{kind:'Joint award announcement'}],['Offer awaiting confirmation',{kind:'Offer awaiting confirmation'}]],
       fli:[['Grant recommendations',{kind:'Grant recommendation'}],['Fellowship winners',{kind:'Fellowship winner'}]],
       schmidt:[['Trustworthy AI projects',{kind:'featured project'}],['AI2050 fellows',{kind:'fellowship'}]],
       manifund:[['Technical AI safety',{topic:'Technical AI safety'}],['AI governance',{topic:'AI governance'}],['Regranting ledger',{ledger:'1'}],['Withdrawals',{source_type:'withdraw'}],['Selected notices',{source_type:'Project comment'}]]
@@ -111,20 +131,27 @@ const safetyFunders=(()=>{
       jumps.unshift(`<strong>Project · ${value(project?.project,'Unknown project')}</strong>`);
     }
     const tags=['year','kind','program','round','status','source_type','funder','ledger','topic'].filter(k=>query[k]).map(k=>{
-      const label=k==='ledger'?'Regranting ledger':k==='topic'?'Project tag · '+query[k]:query[k];
+      const label=k==='ledger'?'Regranting ledger':k==='topic'?(s.key==='sentinel'?'Topic · ':'Project tag · ')+query[k]:query[k];
       return clickable(update({[k]:null,p:null}),esc(label)+' '+icon('close',12),'funder-tag','Remove filter '+label);
     });
-    return filterbar(entries,'funder-filters')+(jumps.length?`<div class="funder-jumps">${jumps.join('')}</div>`:'')+
+    return filterbar(entries.filter(Boolean),'funder-filters')+(jumps.length?`<div class="funder-jumps">${jumps.join('')}</div>`:'')+
       (tags.length?`<div class="funder-tags">${tags.join('')}</div>`:'');
   }
   const sourceName=r=>r.source_id?'Original CSV':r.listing_id?'SFF overview':r.source_type==='Project comment'?'Public notice':r.project_id?'Project record':'Source record';
   const rowLinks=r=>[external(r.url,sourceName(r)),r.round_url&&external(r.round_url,'Round report'),
+    r.id==='aria-fy25-26-p033-02'&&external('https://aria.org.uk/media/0usfmzui/aria-end-of-q2-fy25-26.pdf#page=9','Second-quarter report, page 9'),
+    r.id.startsWith('aria-fy24-25-p013-')&&r.recipient==='Individual Creator*'&&external(r.url.split('#')[0]+'#page=18','Note on names, page 18'),
     r.qualification_url&&external(r.qualification_url,'Supporting record'),r.profile_url&&external(r.profile_url,'Fellow profile')];
   function card(s,r){
-    const context=brief(s,r).filter(Boolean);
+    const context=s.key==='clr'
+      ?['Published by '+r.funder,r.note.match(/Disbursed by [^.]+/)[0]]
+      :brief(s,r).filter(Boolean);
     const url=update({item:r.id});
     const description=r.project&&r.project!==name(r)?`<p>${esc(r.project)}</p>`:'';
     const flagged=unique(warning(r));
+    if(r.id==='clr-2020-06-29-johannes-treutlein'){
+      flagged.push('The initial grant names the University of Toronto as recipient. The amount covers the full listing.');
+    }
     const type=r.listing_id&&r.status!=='Listed'?r.kind+' · '+r.status:r.kind;
     return `<article class="funder-row">
       <div class="funder-date">${value(when(r),'Undated')}${r.date_basis?`<small>${esc(r.date_basis)}</small>`:''}</div>
@@ -162,11 +189,22 @@ const safetyFunders=(()=>{
           [x.profile_url?'Fellow':'Team',x.recipient],[x.profile_url?'Role and affiliation':'Affiliations',x.institution_or_role],x.project&&['Project',x.project]]:
         s.key==='tallinn'?[['Ledger',x.funder],['Disbursed via',x.program],['Date',x.date],
           [x.kind==='Grant return'?'Returned by':'Listed recipient',x.recipient],['Purpose',x.project]]:
-        s.key==='foresight'?[['Publisher',x.funder],['Program',x.program],['Date',x.date],['Listed name',x.recipient],['Project',x.project]]:
+        s.key==='clr'?[['Publisher',x.funder],['Program',x.program],['First payment',x.date],['Listed recipient',x.recipient],['Project',x.project]]:
+        s.key==='longview'?[['Manager',x.funder],['Fund',x.program],['Report date',x.date],['Listed name',x.recipient],['Project',x.project]]:
+        s.key==='returns'?[['Filer',x.funder],['Form and schedule',x.program],['Tax year',x.date],['Listed recipient',x.recipient||'No recipient named on this line'],['Purpose',x.project]]:
+        s.key==='wise-kaufman'?[['Reported by',x.funder],['Date in the table',x.date],[x.kind==='Joint amount via donor-advised fund'?'Recipients and stated shares':'Listed recipient',x.recipient]]:
+        s.key==='coefficient'?[['Funder',x.funder],['Program',x.program],['Award date',x.date],['Listed name',x.recipient],['Award title',x.project]]:
+        s.key==='sentinel'?[['Publisher',s.title],x.funder!==s.title&&['Funding source',x.funder],['Topic',x.program],['Project month',x.date],['Listed name',x.recipient],['Project',x.project]]:
+        s.key==='macroscopic'?[['Publisher',x.funder],['Program',x.program],['Profiled organization',x.recipient],['Project',x.project]]:
+        s.key==='aria'?(x.date?[['Publisher',x.funder],['Program',x.program],['Award date',x.date],['Supplier',x.recipient]]:
+          [['Publisher',x.funder],['Program',x.program],['Portfolio project',x.project]]):
+        s.key==='acx'?[['Published list',s.title],x.funder!==s.title&&['Funding source',x.funder],['Round',x.program],['Announcement date',x.date],['Listed name',x.recipient],['Description',x.project]]:
+        ['foresight','ftx','uk-aisi'].includes(s.key)?[[s.key==='uk-aisi'?'Funding source':'Publisher',x.funder],['Program',x.program],['Date',x.date],['Listed name',x.recipient],['Project',x.project]]:
         [['Funder',x.funder],['Program',x.program],['Date',x.date],['Recipient',x.recipient],['Project',x.project]];
       return `<section class="funder-part" data-funder-id="${esc(x.id)}">
         <h3>${esc(x.kind)} <strong>${esc(amount(x))}</strong></h3>
         ${x.note?`<p>${esc(x.note)}</p>`:''}
+        ${x.id==='longview-2025-metr'?link('safety/metr','METR funding and tax returns','textlink'):''}
         ${fields([...data,['Source location',x.locator],['Record ID',x.id]])}
         ${links([...rowLinks(x),x.database_url&&external(x.database_url,'Grants Database')])}
       </section>`;
@@ -214,7 +252,7 @@ const safetyFunders=(()=>{
       (extra.length?sheet('Additional funders',lists().filter(s=>s.table===combined).map(s=>s.title).join(' · ')+'. One source record per row. Read each list’s coverage and terms separately.',combined,extra):'');
   }
   function guide(){
-    return ['• Other funders cover multiple causes. Keep these lists separate from the advanced AI grants. Preserve decimal amounts as text. A blank means unknown or inapplicable.',
+    return ['• Other funders cover multiple causes. Keep these lists separate from the advanced AI grants. Preserve decimal amounts as text. A blank means unknown or inapplicable. Where reported amounts conflict, see the record’s note.',
       ...lists().flatMap(s=>['• '+s.table+' · '+s.title+' · '+s.span+' · captured '+s.captured+' UTC.',s.scope,coverage(s),...s.limits,
         ...s.links.map(([label,url])=>label+' · '+url)])];
   }

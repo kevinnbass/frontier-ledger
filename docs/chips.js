@@ -31,11 +31,22 @@ const chipDate=r=>r.month?date(r.date.slice(0,7)):r.week?'Week of '+date(r.date)
 const chipStudyName=id=>chipStudy.get(id).name;
 // A study that sets acts beside money or ties: the limit its own README states, with a link to it.
 const chipLimit=s=>s.limit?`The study says: “${esc(s.limit)}” ${external(s.repo,'README')}`:'';
+function januaryScope(r){
+  const record=chipData.licenceTerms['chips-events'].january;
+  return r.id===record.event?'<p class="caption">'+esc(record.text)+'</p>':'';
+}
+// Dated background on the wording of two rules. Each rule retains its own text and source.
+function chipTerm(r,short=false){
+  const term=chipData.licenceTerms['chips-events'];
+  if(!term.events.includes(r.id))return '';
+  if(short)return external(term.url,term.short_label);
+  return '<p class="caption">'+esc(term.text)+' '+external(term.url,term.label)+'</p>';
+}
 function chipEvent(r){
   const s=chipSentence(r);
-  return `<li><div><time datetime="${r.date}">${chipDate(r)}</time>${stamp(chipKinds[r.kind])}</div><div><p>${s.html}</p>`+
+  return `<li><div><time datetime="${r.date}">${chipDate(r)}</time>${stamp(chipKinds[r.kind])}</div><div><p>${s.html}</p>${januaryScope(r)}`+
     (s.rest.length?`<p class="caption">On this site: ${s.rest.map(l=>chipSiteLink(l)).join(', ')}</p>`:'')+
-    `<div class="event-links">${external(r.url,r.source)}${r.study?`<span>In the study: ${external(chipStudy.get(r.study).page,chipStudyName(r.study))}</span>`:''}</div>${r.study&&chipStudy.get(r.study).limit?`<p class="caption">${chipLimit(chipStudy.get(r.study))}</p>`:''}</div></li>`;
+    `<div class="event-links">${external(r.url,r.source)}${r.study?`<span>In the study: ${external(chipStudy.get(r.study).page,chipStudyName(r.study))}</span>`:''}</div>${chipTerm(r)}${r.study&&chipStudy.get(r.study).limit?`<p class="caption">${chipLimit(chipStudy.get(r.study))}</p>`:''}</div></li>`;
 }
 const chipEventCsv=r=>({id:r.id,date:r.date,date_precision:r.month?'month':r.week?'week':'day',kind:chipKinds[r.kind],in_the_short_version:r.short?'yes':'',event:r.text,people_and_organizations:r.who,
   source:r.source,url:r.url,quote:r.quote,study:r.study?chipStudyName(r.study):'',study_page:r.study?chipStudy.get(r.study).page:'',study_file:r.file||'',
@@ -49,7 +60,7 @@ function chipIntro(){
 }
 function chipShortList(){
   return `<section class="staff-group">${band('The short version')}${prose(`The short version holds ${numberWord(chipShort.length)} of the ${count(chipEvents.length)} events, oldest first: the ones a newcomer needs to follow the rest.`)}`+
-    table(th('Date','chips-date')+th('Event','namecol')+th('Source'),chipShort.map(r=>`<tr><td data-label="Date" class="chips-date">${chipDate(r)}</td><th scope="row" class="chips-what"><span class="table-name">${esc(r.text)}</span></th><td data-label="Source" class="gov-links">${external(r.url,r.source)}</td></tr>`).join(''),'directory staff-grid chips-short')+'</section>';
+    table(th('Date','chips-date')+th('Event','namecol')+th('Source'),chipShort.map(r=>`<tr><td data-label="Date" class="chips-date">${chipDate(r)}</td><th scope="row" class="chips-what"><span class="table-name">${esc(r.text)}</span>${januaryScope(r)}</th><td data-label="Source" class="gov-links">${external(r.url,r.source)}${chipTerm(r,true)}</td></tr>`).join(''),'directory staff-grid chips-short')+'</section>';
 }
 function chipTimeline(){
   const kind=pick(chipKinds,query.kind,''), rows=chipEvents.filter(r=>(!kind||r.kind===kind)&&matches(r.search,query.q));

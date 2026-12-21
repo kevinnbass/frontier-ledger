@@ -4,7 +4,7 @@ Table `h200-licence-applications` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One licence application on the Commerce table of May 11, 2026.
 
-Note: A status as of May 11, 2026, not later. The table gives no reasons. Its Value column is blacked out in every row and is not carried. RWA is not expanded on the table.
+Note: A status as of May 11, 2026, not later. The table gives no reasons. Its Value column is blacked out in every row and is not carried. RWA is not expanded on the table. The Bureau of Industry and Security spells out RWA as “returned without action” in its resubmission instructions for Block 10 (Part 748). <https://www.bis.gov/regulations/ear/748> Study record <https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md>
 
 - Rows: 54
 - CSV: [h200-licence-applications.csv](h200-licence-applications.csv)

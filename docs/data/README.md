@@ -132,8 +132,8 @@ Government
 
 AI safety
 • Amounts in testing-groups-paid and groups-led-by-trustees cover grants on any subject. Do not add them to each other or to ai-safety-grants. The same awards appear in more than one.
-• In ai-safety-grants, recipient joins two spellings of one organization. The name on the funder’s list is in as_listed.
-• Other funders cover multiple causes. Keep these lists separate from the advanced AI grants. Preserve decimal amounts as text. A blank means unknown or inapplicable.
+• In ai-safety-grants, recipient uses the site’s display name. The as_listed field preserves the original name except for “Contest winners”, the site’s label where the funder gives no organization.
+• Other funders cover multiple causes. Keep these lists separate from the advanced AI grants. Preserve decimal amounts as text. A blank means unknown or inapplicable. Where reported amounts conflict, see the record’s note.
 • sff-grants · Survival and Flourishing Fund · 2019 Q3 to 2026 · captured 2026-12-20 UTC.
 One line per amount. Open a listing to compare sources and matching terms. A recommendation alone cannot show what was paid.
 736 printed amounts on 586 listings. Group amounts by listing ID. Several amounts can appear on one line.
@@ -207,6 +207,121 @@ List of Donations · https://jaan.info/philanthropy/donations.html
 Original CSV · https://jaan.info/philanthropy/donations.csv
 Disbursing channels · https://jaan.info/philanthropy/donations.html#legend
 Coverage statement · https://jaan.online/philanthropy/#other-resources
+• safety-funder-records · FTX Future Fund · June 2021, January to August 2022 and undated entries · captured 2026-11-24 (archived September 29, October 25 and December 11, 2022) and 2026-11-25 (team statement) UTC.
+The fund published selected grants and investments across several fields. Both lists show September 1, 2022 as their last update. We summarize each project from the published description. That November the departing team warned that the fund would likely be unable to honor many grant commitments.
+194 grant and investment listings.
+The first list has 75 entries and the regrants list has 119. The combined page repeats them. Its funding filter counts 120 under regranting. We use the page each entry appears on.
+The fund left some grants off its lists and described 172 smaller regrants only as a group. It set a cutoff above $25,000 but included 7 at exactly that amount. A recommendation by a regrantor need not mean the fund endorsed the project.
+Names can identify people, teams or projects. Some descriptions report past support. The listed figures alone cannot establish what anyone received or returned. The fund prints a dollar sign without a currency code. Months are as printed, including June 2021. Two entries lack dates.
+The joint recommendation with Longview Philanthropy has no stated split. The Institute for Progress recommendation also appears in the policy funding table. Count it only once.
+Grants and investments · https://web.archive.org/web/20221211230625/https://ftxfuturefund.org/our-grants/
+Regrants · https://web.archive.org/web/20220929170837/https://ftxfuturefund.org/our-regrants/
+Combined list · https://web.archive.org/web/20221025231054/https://ftxfuturefund.org/all-grants/
+Team statement · https://forum.effectivealtruism.org/posts/xafpj3on76uRDoBja/the-ftx-future-fund-team-has-resigned-1
+• safety-funder-records · UK AI Security Institute and the Alignment Project · April 2025 and February 2026 · captured 2026-12-20 UTC.
+AISI lists 20 Systemic Safety projects and 56 Alignment Project entries. The tables name project leads and organizations without giving individual grant amounts.
+76 listed projects.
+AISI announced 60 Alignment Project awards. The coalition overview says over 60. The linked PDF lists 56 projects. We include each printed row once and cannot account for the gap.
+Dates mark AISI’s announcements. The recipient field follows the organization column, including one entry that says Independent Researcher. Joint listings stay together. The lists cannot establish the legal payee, the funding partner for each project or any payment.
+AISI reported £27 million available for alignment research, including £5.6 million from OpenAI. AISI advertised up to £1 million per Alignment project and announced up to £200,000 per Systemic Safety project. Both lists leave individual amounts unstated.
+Systemic Safety awards · https://www.aisi.gov.uk/blog/strengthening-ai-resilience
+Alignment Project announcement · https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research
+Alignment projects (PDF) · https://cdn.prod.website-files.com/68752402cd25ead7e36d7373/699c54b61461caad7130683c_f3052ca4341dfc41646ed7155aaee5fd_The%20Alignment%20Project%202026%20-%20Grants%20%281%29.pdf
+Coalition overview · https://alignmentproject.aisi.gov.uk/
+Grant programmes · https://www.aisi.gov.uk/grants
+UK government announcement · https://www.gov.uk/government/news/openai-and-microsoft-join-uks-international-coalition-to-safeguard-ai-development
+• safety-funder-records · Center on Long-Term Risk · September 2018 to March 2026 · captured 2026-11-24 UTC.
+The CLR Fund lists grants for research, study, career support and teaching buy-outs. The work ranges from advanced AI to animal welfare. Each entry names the charity that disbursed the grant. Dates and year filters follow the first payment. The amount covers the whole grant, including any later installments.
+46 grants listed as paid.
+The Center publishes the list. It names the Effective Altruism Foundation, EAF Switzerland or the Center as disburser. A listed recipient can be a student whose university received the grant. The list does not identify the individual donors behind each grant.
+The date is the first payment date the listing gives. Five grants show multiple dates. One gives only months. Each amount covers the whole listing. A joint grant stays together.
+Amounts follow the public table in USD, GBP or EUR. Some accounts describe original amounts in other currencies. Keep those amounts, conversions and installments separate from the table figure.
+CLR Fund past grants · https://longtermrisk.org/grantmaking/
+Joint grant with two payments · https://longtermrisk.org/grantmaking/#grant-2019-12-miles-tidmarsh-vasily-kuznetsov-paolo-bo
+Scholarship through the University of Toronto · https://longtermrisk.org/grantmaking/#grant-2020-06-29-johannes-treutlein
+• safety-funder-records · Grants and assistance on ten U.S. tax returns · Tax years 2017, 2019 and 2021 to 2025 · captured 2026-11-24, 2026-11-25 and 2026-12-20 UTC.
+Four filers report grants and other assistance across causes. Casey lists grants paid during the year. The other filers report cash and noncash amounts in separate columns. Dates give the tax year.
+150 reported amounts.
+These ten returns cover different years. They do not show all giving or an AI safety total. The funder column names the filer. A payment to an intermediary cannot identify the original donor or the ultimate recipient.
+One domestic line already appears elsewhere on this site. Lightcone’s 2024 record covers only Schedule I. The saved pages for that filing and Casey’s 2025 filing leave amendment status unresolved. Later changes and other filings may exist.
+A single grant can have separate cash and noncash entries. Some lines cover groups of people. Blank recipients reflect unnamed lines. The 2024 Future of Life Institute return repeats some foreign descriptions and amounts. Each printed line retains its own position.
+Several returns use accrual accounting. A tax year cannot establish when a recipient received money. Future of Life Institute details differ from parts of its 2021 and 2022 expense summaries. Keep these amounts separate from recommendations, commitments and later transfers.
+Casey & Family Foundation, 2025 · https://projects.propublica.org/nonprofits/organizations/276364101/202631319349100533/full
+Future of Life Institute, 2024 · https://projects.propublica.org/nonprofits/organizations/471052538/202523119349303667/full
+Lightcone Foundation, 2024 · https://projects.propublica.org/nonprofits/organizations/920636259/202631259349302628/full
+Longview Philanthropy USA, 2025 · https://projects.propublica.org/nonprofits/organizations/932664730/202632619349300938/full
+• safety-funder-records · Longview Philanthropy’s Emerging Challenges Fund · December 2022 to 2025 · captured November 24–26, 2026 (reports) and December 20, 2026 (fund page) UTC.
+Five fund reports describe 12 recommendations and 16 grants across AI, biological and nuclear risks. Longview manages the fund, originally called the Longtermism Fund. The fund page says a final report is planned.
+12 recommendations and 16 reported grants.
+Dates refer to reports. The 2024 and 2025 reports each label the fourth quarter on the cover. The first two name USD. Later reports use a dollar sign alone. A listed project may differ from the legal payee. The reports cannot establish an individual cash receipt or identify the original donor.
+The 2024 report prints six amounts for work on the EU AI Act. Its $733,000 subtotal and updates on older grants stay out of the count. The NTI update gives conflicting amounts. The 2023 recommendation remains as printed.
+The 2025 Horizon grant has a blank amount. The cover gives $350,000 and page 7 gives $150,000. Both appear in the record’s note.
+The ARC Evals recommendation also appears on the METR page. The Panoplia grant may overlap an entry on a tax return. Keep fund reports separate from tax entries and other funding lists.
+Fund and reports · https://www.longview.org/fund/emerging-challenges-fund/
+December 2022 · https://www.givingwhatwecan.org/charities/emerging-challenges-fund/longermism-fund-december-2022-grants-report
+August 2023 · https://www.givingwhatwecan.org/charities/emerging-challenges-fund/longtermism-fund-august-2023-grants-report
+December 2023 · https://www.longview.org/fund/emerging-challenges-fund-december-2023-grants-report/
+2024 annual report · https://drive.google.com/file/d/1HIds8PdJsjdMSyW2yQtozqEG87jIOzv9/view
+2025 annual report · https://drive.google.com/file/d/1KQWTkWdR6NJ0owpAWeVYwDyKlIPLIuvf/view
+• safety-funder-records · Sentinel Bio · June 2024 to October 2026 · captured 2026-12-20 UTC.
+Sentinel Bio lists 59 projects across pandemic prevention. It tags 24 with “Biosecurity and AI”, sometimes alongside another topic. The list and project page give different figures for one gift to RAND. The amount field stays blank and the note gives both figures. Two other projects list no amount.
+59 project listings.
+These months label projects. A listing gives no independent proof of payment or receipt. The dollar sign appears without a currency code. A heading can name an event or project without identifying a payee.
+Four figures are ceilings. Two starred entries describe outside funding on Sentinel Bio’s recommendation. Two July 2025 pages mention the same matching terms. The rows exclude this additional match because the pages leave the number of offers unclear.
+For RAND in November 2025, the list and the project page disagree. The note preserves both figures. Exclude that gift from sums. Keep different kinds of support separate.
+Research & Projects · https://sentinelbio.org/research-and-projects/
+RAND, November 2025 · https://sentinelbio.org/grant/rand/
+BioTrust ceiling · https://sentinelbio.org/grant/biotrust/
+Outside donors · https://sentinelbio.org/grant/asia-centre-for-health-security/
+• safety-funder-records · Macroscopic Ventures · Undated profiles · captured 2026-12-20 UTC.
+Macroscopic Ventures gives amounts for two commitments in its selection of grant profiles. One helped start the Cooperative AI Foundation. The other supported the creation of a lab at Carnegie Mellon University.
+19 grant profiles.
+The page gives no award dates. It uses a dollar sign without a currency code. A commitment alone cannot establish how much anyone paid or received.
+Recipient names follow the profiles and may differ from legal payees. Three profiles describe programs or a call for proposals without naming a recipient. Each commitment appears once, with no split among years or projects.
+The selection spans several fields. A profile may describe work beyond the funded project. The annual giving plan and the separate impact investments stay outside these records.
+Grants · https://macroscopic.org/grants
+• safety-funder-records · Advanced Research and Invention Agency · August 2024 to September 2026 and undated projects · captured 2026-11-25 to 2026-11-26 and 2026-12-20 UTC.
+ARIA lists 61 lines for Safeguarded AI in its signed agreements and 56 projects in its portfolio. The reports name suppliers and the portfolio names teams. The lists have no shared award IDs.
+117 signed lines and project listings.
+The signed tables cover values above £25,000 through the second quarter of 2026–27. Each date is an award date and each recipient is the listed supplier. The amounts are the initial signed values. Later amendments may change them. The values exclude VAT through September 2024 and include it where applicable afterward. These reports do not establish cash received.
+ARIA labels 39 lines as grants and 20 as contracts. One line records a letter of intent and one says “Geant”. Two identical £89,484 Oxford lines appear in the report. The Topos Institute line prints “£1,140529”, so its amount stays blank. Avoid adding the lines.
+The portfolio includes archived work. Labels describe the projects at capture. The notes identify leads and teams. Their names do not establish payees, and the project cards give no individual award dates or amounts.
+Reporting and policies · https://aria.org.uk/about-aria/reporting-and-policies
+Safeguarded AI · https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai
+Funded projects · https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funded-projects
+Funding calls · https://aria.org.uk/opportunity-spaces/trust-everything-everywhere/safeguarded-ai/funding
+Second-quarter report · Topos, page 9 · https://aria.org.uk/media/0usfmzui/aria-end-of-q2-fy25-26.pdf#page=9
+• safety-funder-records · ACX Grants · December 2021, February 2024 and October 2025 · captured 2026-11-24 and 2026-11-25 UTC.
+The three ACX announcements list 110 project entries with amounts across many fields. Some projects recur in later rounds. Five other records describe round funding or a request for confirmation. Dates mark announcements. The lists alone cannot show what anyone paid or received.
+115 round records.
+ACX said the 38 amounts in 2021 could change. The spending plan and outside funding cover the round as a whole. Keep them separate from the project amounts.
+ACX says friends of the organizer funded one of the 33 projects in 2024. In 2025 ACX says two awards involved an outside funder. The lists give no individual shares. The funder credits describe the whole round.
+ACX reports funding 42 applications in 2025 and lists 39 amounts. It says some projects were private and it was awaiting replies from Lewis Wall and Nishank B. Only Wall appears in the award list.
+ACX prints a dollar sign without a currency code. K means thousands. Project labels summarize the descriptions. Names can include initials and pseudonyms. The 2024 and 2025 posts name Manifund as an administrator. Records may overlap.
+2021 results · https://www.astralcodexten.com/p/acx-grants-results
+2024 results · https://www.astralcodexten.com/p/acx-grants-results-2024
+2025 results · https://www.astralcodexten.com/p/acx-grants-results-2025
+• safety-funder-records · Coefficient Giving · AI in other programs · July 2019 to September 2026 · captured 2026-12-17 UTC.
+These titles mention AI, artificial intelligence or machine learning. Coefficient Giving lists them outside its Navigating Transformative AI program, which has a separate table.
+37 grant and contract listings.
+This title search includes work in health and animal welfare. It can miss relevant projects with other titles. The list cannot measure all AI safety funding.
+The index classifies every entry here under Grants. Four titles say Contract. Dates are award dates. The funder displays a dollar sign without a currency code. The list does not establish who paid or how much anyone received.
+One award can appear under several headings. Keep it once. Totals for organizations elsewhere can include these entries. Open Featured Grants on the linked fund page and search by recipient.
+Global Catastrophic Risks Opportunities · https://coefficientgiving.org/funds/global-catastrophic-risks-opportunities/#featured-grants
+Forecasting · https://coefficientgiving.org/funds/forecasting/#featured-grants
+Biosecurity & Pandemic Preparedness · https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/#featured-grants
+Farm Animal Welfare · https://coefficientgiving.org/funds/farm-animal-welfare/#featured-grants
+Science and Global Health R&D · https://coefficientgiving.org/funds/science-and-global-health-rd/#featured-grants
+Effective Giving & Careers · https://coefficientgiving.org/funds/effective-giving-and-careers/#featured-grants
+Abundance & Growth · https://coefficientgiving.org/funds/abundance-and-growth/#featured-grants
+• safety-funder-records · Julia Wise and Jeff Kaufman · November 2012 to February 2026 · captured 2026-12-20 (donations) and 2026-11-24 (resources) UTC.
+Wise and Kaufman report these donations together. Some predate the AI work described on this site by years. The donors give no dollar amount per recipient for the two shared entries.
+14 selected donation entries.
+The selection includes organizations with AI in their names, American Security Fund, Horizon Institute for Public Service, 80,000 Hours and the Centre for Effective Altruism. The donors list American Security Fund and Secure AI Project separately at the same amount on the same day. The fund’s resources page covers AI policy. The donors give no specific purpose for either entry.
+The selection excludes the grey entries the donors leave out of their totals. A donation to a general fund and an award the fund recommends are separate records. The two shared amounts include GiveWell. Each appears once with all the listed percentages. Neither gives dollar amounts per recipient. The page prints a dollar sign without a currency code.
+Dates follow the Details table. The donors sometimes count January gifts in the prior year. Their footnote on the December 2023 Horizon entry gives a different day and says they resent it in January 2024. A listing alone cannot establish the legal payee, proof of payment or date of receipt.
+Donations · https://www.jefftk.com/donations
+American Security Fund resources · https://www.americansecurityfund.com/resources
 
 People
 • people-roles joins people on person_id. Roles are copied from the other tables. Do not count them as separate facts.
@@ -229,6 +344,10 @@ https://github.com/kevinnbass/ai-evaluator-ties/tree/78fa9c86b5c0ae9c0e9e086e02b
 https://github.com/kevinnbass/metr-deep/tree/6ece4ef9a0d82185edbbb38892eab92e7e8e3cc0
 https://github.com/unitedstates/congress-legislators/tree/c02ec2a4974f7c965b4cd2e3142fe384b000648f
 https://www.fec.gov/campaign-finance-data/committee-master-file-description/
+
+Chip licence terms
+• chips-events — Events E23 and E49. The U.S.–China Economic and Security Review Commission explained “presumption of denial” in its October 7, 2020 discussion of SMIC. Commerce would start by assuming the export posed a risk to U.S. national security. Approval would require compelling evidence to the contrary. The phrase does not say how Commerce decided any individual application. Commission bulletin, page 3 <https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3> E23. Commerce allowed case-by-case review for qualifying exports from the United States to end users in China or Macau. The rule kept the presumption of denial for certain other transactions, including reexports. Federal Register 2026-00789 <https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt>
+• h200-licence-applications — The Bureau of Industry and Security spells out RWA as “returned without action” in its resubmission instructions for Block 10 (Part 748). <https://www.bis.gov/regulations/ear/748> Study record <https://github.com/kevinnbass/beijing-vs-its-labs/blob/ac48c44b3ee9593a116ec395c68bed8ff9a27301/OFFICIAL_RECORD.md>
 
 Research releases
 https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5
@@ -283,7 +402,7 @@ capitol-ledger-sff-grants.csv  736 rows
 capitol-ledger-ea-funds-grants.csv  1,694 rows
 capitol-ledger-manifund-grants.csv  3,660 rows
 capitol-ledger-schmidt-listings.csv  175 rows
-capitol-ledger-safety-funder-records.csv  2,683 rows
+capitol-ledger-safety-funder-records.csv  3,538 rows
 capitol-ledger-testing-groups-paid.csv  16 rows
 capitol-ledger-funder-and-anthropic.csv  9 rows
 capitol-ledger-groups-led-by-trustees.csv  8 rows

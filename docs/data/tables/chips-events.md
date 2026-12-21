@@ -4,6 +4,8 @@ Table `chips-events` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One dated event on exports of advanced AI chips to China, with its source, quote and the study that cites it.
 
+Note: Events E23 and E49. The U.S.–China Economic and Security Review Commission explained “presumption of denial” in its October 7, 2020 discussion of SMIC. Commerce would start by assuming the export posed a risk to U.S. national security. Approval would require compelling evidence to the contrary. The phrase does not say how Commerce decided any individual application. Commission bulletin, page 3 <https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3> E23. Commerce allowed case-by-case review for qualifying exports from the United States to end users in China or Macau. The rule kept the presumption of denial for certain other transactions, including reexports. Federal Register 2026-00789 <https://www.federalregister.gov/documents/full_text/text/2026/01/15/2026-00789.txt>
+
 - Rows: 66
 - CSV: [chips-events.csv](chips-events.csv)
 - Key: `id`

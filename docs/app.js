@@ -298,6 +298,8 @@ function bundleGuide(){
     ...safeGuide(),
     ...prsGuide(),
     ...atlasGuide(),
+    'Chip licence terms',
+    ...Object.entries(chipData.licenceTerms).map(([name,source])=>'• '+name+' — '+source.note),'',
     'Research releases',studyRoot+'/tree/'+sources.study,networkRoot+'/tree/'+sources.pack,
     'The site also incorporates supplementary committee, lobbying, filing and bill records described in Methodology.',
     '','Included tables',...exportData.map(t=>csvName(t.name)+'  '+wordCount(t.rows.length,'row')),''
