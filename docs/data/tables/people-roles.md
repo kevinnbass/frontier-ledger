@@ -6,7 +6,7 @@ One row is: One role, office, lobbying entry or staff post of one person, as the
 
 Note: people-roles joins people on person_id. Roles are copied from the other tables. Do not count them as separate facts.
 
-- Rows: 465
+- Rows: 469
 - CSV: [people-roles.csv](people-roles.csv)
 - Key: `person_id`, `where`, `role_as_printed`
 - Shown on the site at: `#/people`
@@ -16,8 +16,8 @@ Note: people-roles joins people on person_id. Roles are copied from the other ta
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| person_id | people | person_id | 465 | 0 |
-| organization_id | organizations | organization_id | 334 | 0 |
+| person_id | people | person_id | 469 | 0 |
+| organization_id | organizations | organization_id | 338 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -35,7 +35,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 465 rows. The whole table is the CSV.
+First 20 of 469 rows. The whole table is the CSV.
 
 | person_id | person | where | organization_id | kind | role_as_printed | sources |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -46,11 +46,11 @@ First 20 of 465 rows. The whole table is the CSV.
 | adam-russell | Adam Russell | University of Southern California |  | role | Distinguished Principal Scientist | https://www.isi.edu/directory/adam-russell/ |
 | adam-russell | Adam Russell | National Science Foundation |  | role | On assignment, to lead X-Labs | https://www.isi.edu/directory/adam-russell/ |
 | adrian-smith-jewett | Adrian Smith Jewett | Thorn Run Partners | firm-thorn-run-partners | lobbyist | Lobbyist for Anthropic, 2025 Q4, 2026 Q1, 2026 Q2, 2026 Q3 | https://lda.gov/filings/public/filing/d27fb382-5dd0-4b1c-9039-3a3b2c7ab9f7/print/ |
-| ajeya-cotra | Ajeya Cotra | Coefficient Giving | coefficient | role | Research analyst by 2017. Led its technical AI safety program in 2024 | https://epoch.ai/about/team; https://web.archive.org/web/20170615161811/http://www.openphilanthropy.org/about/team |
+| ajeya-cotra | Ajeya Cotra | Coefficient Giving | coefficient | role | Open Philanthropy listed her as a research analyst by June 2017. She led its technical AI safety program in 2024 | https://web.archive.org/web/20170615161811/http://www.openphilanthropy.org/about/team; https://metr.org/team/ajeya-cotra/ |
 | ajeya-cotra | Ajeya Cotra | Epoch AI | epoch | role | Board of directors | https://epoch.ai/about/team |
 | ajeya-cotra | Ajeya Cotra | GovAI | govai | role | Advisory board, on a 2023 page | https://web.archive.org/web/20230225063243/https://www.governance.ai/people |
 | ajeya-cotra | Ajeya Cotra | METR | metr | role | Technical staff | https://metr.org/team/ajeya-cotra/ |
-| ajeya-cotra | Ajeya Cotra | Redwood Research | redwood | role | Adviser, on a 2022 page | https://web.archive.org/web/20220301173344/https://www.redwoodresearch.org/ |
+| ajeya-cotra | Ajeya Cotra | Redwood Research | redwood | role | Adviser on Redwood’s March 2022 page. Director on the 2023 return and through August 2024 on the 2024 return | https://web.archive.org/web/20220301173344/https://www.redwoodresearch.org/; https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413209349327491_public.xml; https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202503199349302920_public.xml |
 | alberto-enrique-martinez | Alberto Enrique Martinez | Continental Strategy, LLC | firm-continental-strategy-llc | lobbyist | Lobbyist for Anthropic, 2025 Q2, 2025 Q3, 2025 Q4, 2026 Q1, 2026 Q2, 2026 Q3 | https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/ |
 | alex-tamkin | Alex Tamkin | Anthropic | anthropic | role | Research scientist | https://www.far.ai/author/alex-tamkin; https://web.archive.org/web/20230129162342/https://far.ai/ |
 | alex-tamkin | Alex Tamkin | FAR.AI | farai | role | Research adviser, on a 2023 page | https://www.far.ai/author/alex-tamkin; https://web.archive.org/web/20230129162342/https://far.ai/ |

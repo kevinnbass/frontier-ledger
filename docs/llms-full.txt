@@ -2,7 +2,7 @@
 
 > Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source.
 
-Roster as of 2026-11-26. Personal contributions by people listing Anthropic as their employer, AnthroPAC disbursements and contributions by lobbyists have separate totals and coverage periods. A contribution alone cannot establish why a member acted. Check the website methodology for coverage, dates and qualifications.
+Roster as of 2026-11-26. Personal contributions by people in the study’s Anthropic employee series, AnthroPAC disbursements and lobbyists’ gifts have separate totals and coverage periods. A contribution alone cannot establish why a member acted. Check the website methodology for coverage, dates and qualifications.
 
 Read the site without a browser. Relative links start at https://kevinnbass.github.io/frontier-ledger/
 
@@ -10,19 +10,21 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 
 ## If you can only fetch pages
 
-- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 10 profiles continue at {member_key}-2.html and onward.
+- [Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
+- Read the [methods](https://kevinnbass.github.io/frontier-ledger/methodology.html), browse [candidates by FEC ID](https://kevinnbass.github.io/frontier-ledger/candidates/index.html) or find [independent spending by race](https://kevinnbass.github.io/frontier-ledger/races/index.html). A seat and a named candidate can have different spending records.
+- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 12 profiles continue at {member_key}-2.html and onward.
 - data/tables/{name}.md gives row definitions and counts, cautions, keys, join matches and misses, columns and rows. Pages over 90,000 characters show the first 20 rows.
 - Read the [guide to joins and limits](data/README.md) before summing or joining.
-- [Text directory](directory.html) and [sitemap](sitemap.xml).
+- [Text directory](directory.html) by topic and state. [All tables](directory-tables.html) links to the field notes and CSV for each table. [Sitemap](sitemap.xml).
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (28645146 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (33988608 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 175 tables.
-- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 35 tables).
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (29397546 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (34951168 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 182 tables.
+- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 38 tables).
 
 ## Start here
 
@@ -32,7 +34,7 @@ Each section below links to the table pages and CSV files.
 - [contributions](data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](data/tables/contributions.csv), 2100 rows)
 - [donors](data/tables/donors.md): One donor group the study counts: an Anthropic employee, AnthroPAC, or a lobbyist named for Anthropic. ([CSV](data/tables/donors.csv), 130 rows)
 - [recipients](data/tables/recipients.md): One recipient of the ledger's entries: an FEC committee, or an LD-203 payee kept under its name on the disclosure. ([CSV](data/tables/recipients.csv), 752 rows)
-- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once with the study’s recorded adjustments. ([CSV](data/tables/giving-by-category.csv), 10 rows)
+- [giving-by-category](data/tables/giving-by-category.md): One recipient category for personal gifts the study links to Anthropic through donors’ reported work. Each federal gift from 2025 onward counts once with the study’s recorded adjustments. ([CSV](data/tables/giving-by-category.csv), 10 rows)
 - [ai-bills](data/tables/ai-bills.md): One bill since 2013 under the title rule on AI or chip exports, or named in lobbying reports for Anthropic. ([CSV](data/tables/ai-bills.csv), 601 rows)
 - [bill-roles](data/tables/bill-roles.md): One matched member's role as sponsor or cosponsor of one bill named in the lobbying reports. ([CSV](data/tables/bill-roles.csv), 506 rows)
 - [statements](data/tables/statements.md): One quotation by a member that names Anthropic, with date, place and link. ([CSV](data/tables/statements.csv), 158 rows)
@@ -121,7 +123,7 @@ Each section below links to the table pages and CSV files.
 
 ### federal (`#/federal`)
 
-- [giving-lines](data/tables/giving-lines.md): One gift line or one signed adjustment in the count of federal giving by people who name Anthropic as employer. ([CSV](data/tables/giving-lines.csv), 3398 rows)
+- [giving-lines](data/tables/giving-lines.md): One gift line or signed adjustment in the study’s count of federal gifts linked to Anthropic through donors’ reported work. ([CSV](data/tables/giving-lines.csv), 3398 rows)
 - [giving-recipients](data/tables/giving-recipients.md): One FEC committee ID with the lines and signed dollars assigned to it in giving-lines. ([CSV](data/tables/giving-recipients.csv), 550 rows)
 - [giving-givers](data/tables/giving-givers.md): One study giver key with its count of gift lines and its net amount in giving-lines. ([CSV](data/tables/giving-givers.csv), 345 rows)
 - [giving-giver-ranks](data/tables/giving-giver-ranks.md): One study giver group ranked by net federal personal gifts, with a link to the full profile. ([CSV](data/tables/giving-giver-ranks.csv), 345 rows)
@@ -176,6 +178,16 @@ Each section below links to the table pages and CSV files.
 
 - [members](data/tables/members.md): One sitting member of the 119th Congress on the November 26, 2026 roster, with net amounts by source. ([CSV](data/tables/members.csv), 533 rows)
 
+### methodology (`#/methodology`)
+
+- [ld-checks](data/tables/ld-checks.md): One member allocation from a personal LD-203 item without an earlier receipt match to an FEC committee ID. ([CSV](data/tables/ld-checks.csv), 135 rows)
+- [ld-evidence](data/tables/ld-evidence.md): One FEC entry compared with one disclosure allocation, including other donors, memos and earlier versions. ([CSV](data/tables/ld-evidence.csv), 433 rows)
+- [refund-checks](data/tables/refund-checks.md): One committee return compared with other receipts for the same donor and committee. ([CSV](data/tables/refund-checks.csv), 19 rows)
+- [refund-pools](data/tables/refund-pools.md): One donor and one committee across the receipts and returns examined for a balance. ([CSV](data/tables/refund-pools.csv), 18 rows)
+- [refund-lines](data/tables/refund-lines.md): One filing entry used to check a donor and committee balance or explain a separate transaction. ([CSV](data/tables/refund-lines.csv), 70 rows)
+- [actblue-checks](data/tables/actblue-checks.md): One ActBlue receipt ID cited by the study of federal gifts, with any member allocations using that receipt ID. ([CSV](data/tables/actblue-checks.csv), 298 rows)
+- [conduit-periods](data/tables/conduit-periods.md): One intermediary filing and its coverage dates, type of check and counts where available. ([CSV](data/tables/conduit-periods.csv), 42 rows)
+
 ### network (`#/network`)
 
 - [network-index](data/tables/network-index.md): One member, former member or candidate in the wider network study, with each source type and outside spending direction. ([CSV](data/tables/network-index.csv), 1085 rows)
@@ -214,8 +226,8 @@ Each section below links to the table pages and CSV files.
 
 ### people (`#/people`)
 
-- [people](data/tables/people.md): One person named in the site's tables on Anthropic, the government, the funder, the testing groups, lobbying, staff and the letter. ([CSV](data/tables/people.csv), 213 rows)
-- [people-roles](data/tables/people-roles.md): One role, office, lobbying entry or staff post of one person, as the source table prints it. ([CSV](data/tables/people-roles.csv), 465 rows)
+- [people](data/tables/people.md): One person named in the site's tables on Anthropic, the government, the funder, the testing groups, lobbying, staff and the letter. ([CSV](data/tables/people.csv), 215 rows)
+- [people-roles](data/tables/people-roles.md): One role, office, lobbying entry or staff post of one person, as the source table prints it. ([CSV](data/tables/people-roles.csv), 469 rows)
 
 ### recipients (`#/recipients`)
 
@@ -238,7 +250,7 @@ Each section below links to the table pages and CSV files.
 - [testing-groups-paid](data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](data/tables/testing-groups-paid.csv), 16 rows)
 - [funder-and-anthropic](data/tables/funder-and-anthropic.md): One person with a role at both Coefficient Giving and Anthropic. ([CSV](data/tables/funder-and-anthropic.csv), 9 rows)
 - [groups-led-by-trustees](data/tables/groups-led-by-trustees.md): One group led by a trustee of Anthropic's Long-Term Benefit Trust, with the funder's grants to it on any subject. ([CSV](data/tables/groups-led-by-trustees.csv), 8 rows)
-- [people-on-both-sides](data/tables/people-on-both-sides.md): One person and one testing group, where the person also held a role at Anthropic or the funder. ([CSV](data/tables/people-on-both-sides.csv), 90 rows)
+- [people-on-both-sides](data/tables/people-on-both-sides.md): One person and one testing group, where the person also held a role at Anthropic or the funder. ([CSV](data/tables/people-on-both-sides.csv), 92 rows)
 - [officials-at-funded-groups](data/tables/officials-at-funded-groups.md): One role that a person on the Government pages held at a group that has had one of the funder's AI grants; a person can have several rows. ([CSV](data/tables/officials-at-funded-groups.csv), 21 rows)
 - [metr-payments](data/tables/metr-payments.md): One line of money or support to METR or its former parent, as one source shows it: a payment or loan in a tax return, an announced grant or pledge, a supporter named without an amount, or work with an AI company. ([CSV](data/tables/metr-payments.csv), 71 rows)
 - [metr-companies](data/tables/metr-companies.md): One piece of work, model access or free credits METR reports with an AI company. ([CSV](data/tables/metr-companies.csv), 13 rows)
@@ -259,7 +271,7 @@ Each section below links to the table pages and CSV files.
 
 ### Study tables shown inside analysis pages
 
-- [giving-by-category](data/tables/giving-by-category.md): One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once with the study’s recorded adjustments. ([CSV](data/tables/giving-by-category.csv), 10 rows)
+- [giving-by-category](data/tables/giving-by-category.md): One recipient category for personal gifts the study links to Anthropic through donors’ reported work. Each federal gift from 2025 onward counts once with the study’s recorded adjustments. ([CSV](data/tables/giving-by-category.csv), 10 rows)
 - [giving-by-donor](data/tables/giving-by-donor.md): One giver's gifts in one part, period, category and basis, as the study gives them. ([CSV](data/tables/giving-by-donor.csv), 531 rows)
 - [giving-refunds](data/tables/giving-refunds.md): One case of refunded money taken out of the giving tables, with the filing lines that show it. ([CSV](data/tables/giving-refunds.csv), 45 rows)
 - [posted-cards](data/tables/posted-cards.md): One card of a set of cards posted on X, with its text and image. ([CSV](data/tables/posted-cards.csv), 45 rows)
@@ -314,7 +326,7 @@ Each section below links to the table pages and CSV files.
 
 - [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html): AI safety funding. Table [testing-groups-paid](data/tables/testing-groups-paid.md).
 - [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
-- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html): AI safety funding. Table [ai-safety-grants](data/tables/ai-safety-grants.md).
+- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html): AI safety funding. Table [ai-safety-grants](data/tables/ai-safety-grants.md). [Part 2](analysis/ai-grants-by-year-part-2.html) [Part 3](analysis/ai-grants-by-year-part-3.html)
 - [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
 - [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html): Campaign money. Table [contributions](data/tables/contributions.md).
 - [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html): Press sourcing. Table [times-spy-claim-statements](data/tables/times-spy-claim-statements.md).

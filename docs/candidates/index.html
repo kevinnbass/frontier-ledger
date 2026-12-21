@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Candidate index · Frontier Ledger</title>
+<link rel="canonical" href="https://kevinnbass.github.io/frontier-ledger/candidates/index.html">
+<meta name="description" content="Candidate index in the public records of Frontier Ledger.">
+<style>@font-face{font-family:Inter;src:url(../assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Newsreader;src:url(../assets/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--ink:#192d37;--blue:#304e5e;--rust:#953e26;--fine:#d6d6cc;--wash:#eeeee7;--muted:#445961;background:#faf9f5;color:var(--ink);scroll-padding-top:1rem}
+*{box-sizing:border-box}
+body{font:1rem/1.58 Inter,Arial,sans-serif;width:min(66rem,92%);margin:auto;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+a{color:var(--rust);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover,a:focus-visible{text-decoration-thickness:.13em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:.2rem}
+a[href*="index.html#/"]::after{content:" ↗";font-size:.78em}
+section:target,article:target,nav:target,.jump:target,header:target{border-top:3px solid var(--rust)}
+.alphabet{column-gap:.55rem;row-gap:.38rem}
+.alphabet a{display:inline-block;min-width:1.85rem;text-align:center;font-weight:600}
+header,nav,.nav,.linkset,.jump,footer,.band{display:flex;flex-wrap:wrap;gap:.55rem 1.25rem;align-items:baseline}
+header,footer{justify-content:space-between;padding:1.05rem 0;border-block-end:2px solid}
+footer{margin-top:3rem;border-block:1px solid var(--fine);padding-block:1.6rem}
+header a,nav a,footer a,.nav a,.jump a{padding-block:.25rem}
+.brand,h1,h2,h3,caption{font:550 2.1rem/1.09 Newsreader,Georgia,serif;letter-spacing:-.025em}
+.brand{font-size:1.78rem;color:inherit;text-decoration:none;font-weight:650}
+h1{font-size:clamp(2.2rem,5.3vw,4.1rem);margin:.4rem 0 1rem;text-wrap:balance}
+h2{margin:1.8rem 0 .7rem;text-wrap:balance}
+h3{font-size:1.58rem;margin:1.3rem 0 .6rem}
+h4{font-size:1.05rem;margin:1.15rem 0 .5rem}
+p{max-width:76ch;margin:.8rem 0}
+.eyebrow{display:block;margin-top:1.6rem;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.095em;color:var(--muted)}
+.lead{font-size:1.105rem;line-height:1.55;max-width:70ch}
+small,.caption,.stat-sub,.ie-description,.muted{font-size:.91rem;color:var(--muted)}
+small{display:block;font-weight:400}
+nav,.jump{border-block:1px solid var(--fine);padding:.7rem 0;margin:1rem 0}
+nav .eyebrow{flex-basis:100%;margin:0}
+section,article{margin:2rem 0;border-top:1px solid var(--fine)}
+section.series,article{border-top:2px solid var(--blue)}
+aside{border-left:.25rem solid var(--rust);padding:.35rem 1rem;margin:1.25rem 0;background:var(--wash)}
+aside p:first-child{margin-top:.4rem}
+dl,dd{margin:0}
+dl{margin-block:1.1rem 1.5rem}
+dt{font-weight:600}
+.fields>div{display:grid;grid-template-columns:minmax(9rem,24%) minmax(0,1fr);border-block-end:1px solid var(--fine);gap:.35rem 1.15rem;padding:.62rem 0}
+dl:not(.fields){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));border-block:1px solid var(--fine);background:var(--wash)}
+dl:not(.fields)>div{padding:.95rem;min-width:0}
+dl:not(.fields) dt{font-size:.89rem;color:var(--muted)}
+dl:not(.fields) dd:first-of-type{font-size:clamp(1.15rem,2.8vw,1.58rem);margin:.25rem 0;line-height:1.2;font-weight:600}
+dl.ie-scenario dd:first-of-type{font-size:1.07rem}
+summary{font-weight:600;cursor:pointer}
+details{border-top:1px solid var(--fine);padding:.85rem 0;margin-top:1.2rem}
+summary+div{padding-left:.85rem}
+ul,ol{padding-inline-start:1.35rem}
+li{margin:.55rem 0}
+.cand-items,.names,.sources{list-style:none;padding:0;margin:1rem 0}
+.cand-items li{display:grid;grid-template-columns:9rem minmax(0,1fr) auto;gap:.4rem 1rem;padding:.72rem 0;border-top:1px solid var(--fine);margin:0}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:0 2rem}
+.names li,.sources li{border-top:1px solid var(--fine);padding:.7rem 0;margin:0;break-inside:avoid}
+.names a{font-weight:600}
+.line-list a{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.48;margin:1rem 0 2rem}
+caption{text-align:left;font-size:1.6rem;padding:.6rem 0}
+th,td{padding:.7rem .58rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--fine)}
+thead{background:var(--wash)}
+thead th{font-size:.85rem}
+td.moneycol{font-variant-numeric:tabular-nums}
+td,th{overflow-wrap:normal;word-break:normal}
+code,.fields dd,.ie-items td,.ie-groups td,.ie-reasons td{overflow-wrap:anywhere}
+:where(.fields,.line-list,.cand-items) *{min-width:0}
+@media(max-width:54rem){
+  table,caption,tbody,tr,th,td{display:block;width:100%;overflow-wrap:anywhere}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{border-top:1px solid var(--ink);padding-bottom:1rem}
+  tbody th{background:var(--wash)}
+  td{display:grid;grid-template-columns:minmax(6rem,34%) minmax(0,1fr);gap:.6rem}
+  td::before{content:attr(data-label);font-size:.84rem;font-weight:600;color:var(--muted)}
+  td>*{min-width:0}
+}
+@media(max-width:39rem){
+  body{width:90%}
+  header{display:block;padding-bottom:.6rem}
+  .brand{display:block}
+  header .nav{gap:.2rem 1rem;font-size:.93rem}
+  .fields>div{display:block}
+  dt{margin-bottom:.2rem}
+  .cand-items li{grid-template-columns:1fr auto}
+  .cand-items li span:nth-child(2){grid-column:1/-1;grid-row:2}
+  dl:not(.fields)>div{padding:.7rem}
+  .line-list a{display:block}
+  summary+div{padding-left:.2rem}
+  .jump{gap:.25rem 1rem}
+}
+@media(max-width:24rem){
+  header .nav{display:grid;grid-template-columns:1fr 1fr;gap:.1rem 1rem}
+}
+@media print{header,footer,.jump{display:none}body{width:100%}section,article{break-inside:auto}a{color:inherit}}</style></head>
+<body><header id="top"><a class="brand" href="../directory.html">Frontier Ledger</a>
+<div class="nav"><a href="index.html">Candidates</a> <a href="../races/index.html">Races</a> <a href="../methodology.html">Methodology</a> <a href="../directory.html">Directory</a></div></header>
+<main>
+<span class="eyebrow">Congress · 346 FEC candidate IDs</span><h1>Candidates</h1><p class="lead">Find a candidacy by name or FEC ID. The campaign directory covers 331 IDs. Independent spending names 49 candidates. The two lists share 34 IDs.</p><div class="jump"><a href="#names">Names A–Z</a> <a href="method.html">Campaign coverage</a> <a href="../races/index.html#ranking">Spending ranking</a> <a href="../index.html#/federal?view=candidates">Filter campaigns</a> <a href="../index.html#/patterns?view=spending">Filter spending</a></div><p>The study counts personal gifts from people it links to Anthropic through their reported work. An individual line can list Anthropic under occupation or leave the employer blank. Gifts date from Jan. 1, 2025 onward and appear in reports received through Dec. 9, 2026. The member records cover AnthroPAC payments through Nov. 23, 2026. A dash in the PAC column means the source does not cover that candidate. A zero can mean no payment assigned or a payment canceled in full.</p><p>6 of the 7 committees that reported receipts from Public First Action have items here. Reports through November 23, 2026, or November 30, 2026 for Abundant Future. The filings identify the spending committee and named candidate. They do not identify which donor’s money went to a particular ad.</p><p>Campaign entries include fully offset amounts. Named spending includes candidates with no qualifying items. An absent section means the corresponding list has no entry for that ID. It makes no claim about giving or spending elsewhere.</p><nav id="names" class="alphabet" aria-label="Candidate names"><a href="#letter-A">A</a> <a href="#letter-B">B</a> <a href="#letter-C">C</a> <a href="#letter-D">D</a> <a href="#letter-E">E</a> <a href="#letter-F">F</a> <a href="#letter-G">G</a> <a href="#letter-H">H</a> <a href="#letter-I">I</a> <a href="#letter-J">J</a> <a href="#letter-K">K</a> <a href="#letter-L">L</a> <a href="#letter-M">M</a> <a href="#letter-N">N</a> <a href="#letter-O">O</a> <a href="#letter-P">P</a> <a href="#letter-R">R</a> <a href="#letter-S">S</a> <a href="#letter-T">T</a> <a href="#letter-V">V</a> <a href="#letter-W">W</a> <a href="#letter-Y">Y</a></nav><section id="letter-A"><h2>A</h2><ul class="names"><li><a href="H6IL09178.html">ABUGHAZALEH, KATHERINE M.</a><small>H6IL09178 · House · IL-09 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6MI10300.html">ADAMS, GEORGE</a><small>H6MI10300 · House · MI-10 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6NC11248.html">AGER, JAMIE</a><small>H6NC11248 · House · NC-11 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H2CA31125.html">AGUILAR, PETE</a><small>H2CA31125 · House · CA-33 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2NC06098.html">ALLAM, NIDA</a><small>H2NC06098 · House · NC-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8TX32098.html">ALLRED, COLIN</a><small>H8TX32098 · House · TX-33 · DEM · Outside roster</small><small>Campaign · Named spending · Also filed as H6TX33082 in independent spending reports</small></li>
+<li><a href="H4RI01265.html">AMO, GABRIEL F</a><small>H4RI01265 · House · RI-01 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MA06145.html">ANDRES-BECK, BETH</a><small>H6MA06145 · House · MA-06 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6SC04239.html">ANDREWS, ANNIE</a><small>S6SC04239 · Senate · SC · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4AZ03109.html">ANSARI, YASSAMIN</a><small>H4AZ03109 · House · AZ-03 · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="S6IA00314.html">ARENHOLZ, ASHLEY HINSON</a><small>S6IA00314 · Senate · IA · REP · Member · roster seat IA-02</small><small>Campaign</small></li>
+<li><a href="H0MA04192.html">AUCHINCLOSS, JAKE</a><small>H0MA04192 · House · MA-04 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NY13279.html">AVILA CHEVALIER, DARIALIZA</a><small>H6NY13279 · House · NY-13 · DEM · Outside roster</small><small>Campaign · Named spending</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-B"><h2>B</h2><ul class="names"><li><a href="H6CA22208.html">BAINS, JASMEET</a><small>H6CA22208 · House · CA-22 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8OH12180.html">BALDERSON, WILLIAM TROY</a><small>H8OH12180 · House · OH-12 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S2WI00219.html">BALDWIN, TAMMY</a><small>S2WI00219 · Senate · WI · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2VT01076.html">BALINT, REBECCA &#39;BECCA&#39;</a><small>H2VT01076 · House · VT-00 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4IN00196.html">BANKS, JAMES E. HON.</a><small>S4IN00196 · Senate · IN · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2MI07123.html">BARRETT, THOMAS MORE</a><small>H2MI07123 · House · MI-07 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6NC13228.html">BARRINGER, PAUL</a><small>H6NC13228 · House · NC-13 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4WA05234.html">BAUMGARTNER, MICHAEL JAMES</a><small>H4WA05234 · House · WA-05 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6IL08329.html">BEAN, MELISSA LUBURICH</a><small>H6IL08329 · House · IL-08 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6NV02362.html">BENITEZ-THOMPSON, TERESA</a><small>H6NV02362 · House · NV-02 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6NJ07201.html">BENNETT, REBECCA</a><small>H6NJ07201 · House · NJ-07 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H0CA03078.html">BERA, AMERISH</a><small>H0CA03078 · House · CA-03 · DEM · Member · roster seat CA-06</small><small>Campaign</small></li>
+<li><a href="H6WI01283.html">BERMAN, MITCHELL</a><small>H6WI01283 · House · WI-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4VA08224.html">BEYER, DONALD STERNOFF JR.</a><small>H4VA08224 · House · VA-08 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6FL09070.html">BILIRAKIS, GUS M</a><small>H6FL09070 · House · FL-12 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6CO08047.html">BIRD, SHANNON KATHLEEN</a><small>H6CO08047 · H-CO-8 · DEM · Outside roster</small><small>Named spending</small></li>
+<li><a href="H6IL09228.html">BISS, DANIEL</a><small>H6IL09228 · House · IL-09 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S0CT00177.html">BLUMENTHAL, RICHARD</a><small>S0CT00177 · Senate · CT · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4DE00060.html">BLUNT ROCHESTER, LISA</a><small>S4DE00060 · Senate · DE · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MD05321.html">BOAFO, ADRIAN</a><small>H6MD05321 · House · MD-05 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2IA02111.html">BOHANNAN, CHRISTINA</a><small>H2IA02111 · House · IA-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S4NJ00185.html">BOOKER, CORY A.</a><small>S4NJ00185 · Senate · NJ · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H6NY12214.html">BORES, ALEXANDER</a><small>H6NY12214 · House · NY-12 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H4PA13199.html">BOYLE, BRENDAN F</a><small>H4PA13199 · H-PA-2 · DEM · Member</small><small>Named spending</small></li>
+<li><a href="H4TN04270.html">BRODERICK, VICTORIA</a><small>H4TN04270 · House · TN-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CT01206.html">BRONIN, LUKE</a><small>H6CT01206 · House · CT-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6PA07188.html">BROOKS, BOB</a><small>H6PA07188 · House · PA-07 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="S6OH00163.html">BROWN, SHERROD</a><small>S6OH00163 · Senate · OH · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S2NC00505.html">BUDD, THEODORE P</a><small>S2NC00505 · Senate · NC · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4OR05304.html">BYNUM, JANELLE</a><small>H4OR05304 · House · OR-05 · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-C"><h2>C</h2><ul class="names"><li><a href="H6TX09124.html">CAIN, BRISCOE ROWELL III</a><small>H6TX09124 · H-TX-9 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="H4CO04280.html">CALVARESE, TRISHA</a><small>H4CO04280 · House · CO-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S8WA00194.html">CANTWELL, MARIA</a><small>S8WA00194 · Senate · WA · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4WV00159.html">CAPITO, SHELLEY MOORE</a><small>S4WV00159 · Senate · WV · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2LA02149.html">CARTER, TROY A. SR.</a><small>H2LA02149 · House · LA-02 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2TX35144.html">CASAR, GREG</a><small>H2TX35144 · House · TX-37 · DEM · Member · roster seat TX-35</small><small>Campaign</small></li>
+<li><a href="S4LA00107.html">CASSIDY, WILLIAM M.</a><small>S4LA00107 · Senate · LA · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6FL11126.html">CASTOR, KATHY</a><small>H6FL11126 · House · FL-14 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CA11219.html">CHAKRABARTI, SAIKAT</a><small>H6CA11219 · H-CA-11 · DEM · Outside roster</small><small>Named spending</small></li>
+<li><a href="H6CA11268.html">CHAN, CONNIE</a><small>H6CA11268 · H-CA-11 · DEM · Outside roster</small><small>Named spending</small></li>
+<li><a href="H6MI10292.html">CHUNG, ERIC</a><small>H6MI10292 · House · MI-10 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6GA13070.html">CLARK, JASMINE</a><small>H6GA13070 · House · GA-13 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4MA05084.html">CLARK, KATHERINE</a><small>H4MA05084 · House · MA-05 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4NY11138.html">CLARKE, YVETTE D</a><small>H4NY11138 · House · NY-09 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4MO05234.html">CLEAVER II, EMANUEL</a><small>H4MO05234 · House · MO-05 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8VA06104.html">CLINE, BENJAMIN LEE</a><small>H8VA06104 · House · VA-06 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2SC02042.html">CLYBURN, JAMES E</a><small>H2SC02042 · House · SC-06 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6PA08293.html">COGNETTI, PAIGE</a><small>H6PA08293 · House · PA-08 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="S6MS00133.html">COLOM, SCOTT</a><small>S6MS00133 · Senate · MS · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4NJ03080.html">CONAWAY, HERB MD</a><small>H4NJ03080 · House · NJ-03 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NY17171.html">CONLEY, CAIT</a><small>H6NY17171 · House · NY-17 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6VA00028.html">COONEY, JOSEPH PATRICK</a><small>H6VA00028 · House · VA-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S0DE00092.html">COONS, CHRISTOPHER A.</a><small>S0DE00092 · Senate · DE · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6NC00407.html">COOPER, ROY</a><small>S6NC00407 · Senate · NC · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H6TN07286.html">COPELAND, DARDEN HUNTER</a><small>H6TN07286 · House · TN-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S2TX00106.html">CORNYN, JOHN SEN</a><small>S2TX00106 · Senate · TX · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6CA46116.html">CORREA, LOU</a><small>H6CA46116 · House · CA-46 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6NV00200.html">CORTEZ MASTO, CATHERINE</a><small>S6NV00200 · Senate · NV · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4AR00103.html">COTTON, THOMAS</a><small>S4AR00103 · Senate · AR · REP · Member</small><small>Campaign</small></li>
+<li><a href="H0GA14048.html">COWAN, JOHN</a><small>H0GA14048 · H-GA-11 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="S6MN00499.html">CRAIG, ANGIE</a><small>S6MN00499 · Senate · MN · DEM · Member · roster seat MN-02</small><small>Campaign</small></li>
+<li><a href="S8ND00120.html">CRAMER, KEVIN MR.</a><small>S8ND00120 · Senate · ND · REP · Member</small><small>Campaign</small></li>
+<li><a href="H0AR01083.html">CRAWFORD, ERIC ALAN RICK</a><small>H0AR01083 · House · AR-01 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H8TX02166.html">CRENSHAW, DANIEL</a><small>H8TX02166 · House · TX-02 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2TX30178.html">CROCKETT, JASMINE</a><small>H2TX30178 · House · TX-30 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NJ11203.html">CROFT, CAMMIE L</a><small>H6NJ11203 · House · NJ-11 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S2TX00312.html">CRUZ, RAFAEL EDWARD  TED</a><small>S2TX00312 · Senate · TX · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2TX23082.html">CUELLAR, HENRY R.</a><small>H2TX23082 · House · TX-28 · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-D"><h2>D</h2><ul class="names"><li><a href="H6FL07215.html">DALTON, BALE</a><small>H6FL07215 · House · FL-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6FL21059.html">DANDIYA, PIA</a><small>H6FL21059 · House · FL-22 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NC02287.html">DAVIS, DON</a><small>H2NC02287 · House · NC-01 · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H6TX35087.html">DE LA CRUZ, CARLOS JR.</a><small>H6TX35087 · H-TX-35 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="H8PA04116.html">DEAN, MADELEINE</a><small>H8PA04116 · House · PA-04 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CO01141.html">DEGETTE, DIANA L</a><small>H6CO01141 · House · CO-01 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4MD06340.html">DELANEY, APRIL MCCLAIN</a><small>H4MD06340 · House · MD-06 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H0WA08046.html">DELBENE, SUZAN K</a><small>H0WA08046 · House · WA-01 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6KY06184.html">DEMBO, ZACH</a><small>H6KY06184 · House · KY-06 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6ME02171.html">DUNLAP, MATT</a><small>H6ME02171 · House · ME-02 · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-E"><h2>E</h2><ul class="names"><li><a href="S6MI00418.html">EL-SAYED, ABDUL</a><small>S6MI00418 · Senate · MI · DEM · Outside roster</small><small>Campaign · Context</small></li>
+<li><a href="H4MN06087.html">EMMER, THOMAS EARL JR.</a><small>H4MN06087 · House · MN-06 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2NY13096.html">ESPAILLAT, ADRIANO</a><small>H2NY13096 · H-NY-13 · DEM · Member</small><small>Named spending</small></li>
+<li><a href="H4CO08034.html">EVANS, TIMOTHY GABRIEL JOSEPH</a><small>H4CO08034 · H-CO-8 · REP · Member</small><small>Named spending</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-F"><h2>F</h2><ul class="names"><li><a href="H0TX04219.html">FALLON, PATRICK</a><small>H0TX04219 · House · TX-04 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4AL02170.html">FIGURES, SHOMARI C.</a><small>H4AL02170 · House · AL-02 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6MN00440.html">FLANAGAN, MARGARET</a><small>S6MN00440 · Senate · MN · DFL · Outside roster</small><small>Campaign</small></li>
+<li><a href="H0TN03254.html">FLEISCHMANN, CHARLES J</a><small>H0TN03254 · House · TN-03 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6NY12222.html">FLOYD, JAMI</a><small>H6NY12222 · House · NY-12 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4CA20181.html">FONG, VINCE</a><small>H4CA20181 · House · CA-20 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6IN05307.html">FORD, JAMES (J.D.) DAVID</a><small>H6IN05307 · House · IN-05 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6IL07354.html">FORD, LA SHAWN K</a><small>H6IL07354 · House · IL-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6MT01137.html">FORSTAG, SAMUEL KELLEY</a><small>H6MT01137 · House · MT-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8IL14067.html">FOSTER, G. WILLIAM (BILL)</a><small>H8IL14067 · House · IL-11 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2NC06114.html">FOUSHEE, VALERIE</a><small>H2NC06114 · House · NC-04 · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H0FL15104.html">FRANKLIN, SCOTT MR.</a><small>H0FL15104 · House · FL-18 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2FL21108.html">FRANZESE, DANIEL JOHN</a><small>H2FL21108 · H-FL-25 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="H2FL10259.html">FROST, MAXWELL ALEJANDRO</a><small>H2FL10259 · House · FL-10 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2SC07280.html">FRY, RUSSELL</a><small>H2SC07280 · House · SC-07 · REP · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-G"><h2>G</h2><ul class="names"><li><a href="H0NY02234.html">GARBARINO, ANDREW</a><small>H0NY02234 · House · NY-02 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6TX35095.html">GARCIA, JOHNNY</a><small>H6TX35095 · House · TX-35 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6IL04153.html">GARCIA, PATTY</a><small>H6IL04153 · House · IL-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8TX29052.html">GARCIA, SYLVIA R</a><small>H8TX29052 · H-TX-29 · DEM · Member</small><small>Named spending</small></li>
+<li><a href="H6NY21199.html">GENDEBIEN, BLAKE</a><small>H6NY21199 · House · NY-21 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6FL24095.html">GILBERT, OLIVER G. III</a><small>H6FL24095 · House · FL-24 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NY04244.html">GILLEN, LAURA</a><small>H2NY04244 · House · NY-04 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S0NY00410.html">GILLIBRAND, KIRSTEN</a><small>S0NY00410 · Senate · NY · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2WA03217.html">GLUESENKAMP PEREZ, MARIE</a><small>H2WA03217 · House · WA-03 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2NY10308.html">GOLDMAN, DANIEL</a><small>H2NY10308 · House · NY-10 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CA34286.html">GONZALES-TORRES, ANGELA</a><small>H6CA34286 · House · CA-34 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H0TX35015.html">GONZALES, ERNEST ANTHONY TONY II</a><small>H0TX35015 · House · TX-23 · REP · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6TX15162.html">GONZALEZ, VICENTE</a><small>H6TX15162 · House · TX-34 · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H8TX05144.html">GOODEN, LANCE</a><small>H8TX05144 · House · TX-05 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4NH02399.html">GOODLANDER, MAGGIE</a><small>H4NH02399 · House · NH-02 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NJ05171.html">GOTTHEIMER, JOSH</a><small>H6NJ05171 · House · NJ-05 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2CA13115.html">GRAY, ADAM C.</a><small>H2CA13115 · House · CA-13 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6FL13312.html">GRAY, LEELA J</a><small>H6FL13312 · House · FL-13 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H0VA09055.html">GRIFFITH, H MORGAN</a><small>H0VA09055 · House · VA-09 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6AZ07121.html">GRIJALVA, ADELITA</a><small>H6AZ07121 · House · AZ-07 · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H6MN08195.html">GULBRANSON, LUKE</a><small>H6MN08195 · House · MN-08 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8KY02031.html">GUTHRIE, S. BRETT BRETT HON.</a><small>H8KY02031 · House · KY-02 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6TX09231.html">GUTIERREZ, LETICIA</a><small>H6TX09231 · House · TX-09 · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-H"><h2>H</h2><ul class="names"><li><a href="S0TN00169.html">HAGERTY, BILL</a><small>S0TN00169 · Senate · TN · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6NY02140.html">HALPIN, PATRICK</a><small>H6NY02140 · House · NY-02 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6NJ12417.html">HAMAWY, ADAM</a><small>H6NJ12417 · House · NJ-12 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6KS00312.html">HAMILTON, ADAM</a><small>S6KS00312 · Senate · KS · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8CA10126.html">HARDER, JOSH</a><small>H8CA10126 · House · CA-09 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NC07196.html">HARDY, KIMBERLY DR.</a><small>H6NC07196 · House · NC-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NC13243.html">HARRIGAN, PAT</a><small>H2NC13243 · House · NC-10 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H8MD01094.html">HARRIS, ANDREW P</a><small>H8MD01094 · House · MD-01 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6PA01181.html">HARVIE, ROBERT J</a><small>H6PA01181 · House · PA-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6NH00091.html">HASSAN, MARGARET WOOD</a><small>S6NH00091 · Senate · NH · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8CT05245.html">HAYES, JAHANA</a><small>H8CT05245 · House · CT-05 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6TX30245.html">HAYNES, FREDERICK III</a><small>H6TX30245 · House · TX-30 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S2NM00088.html">HEINRICH, MARTIN</a><small>S2NM00088 · Senate · NM · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6OK04247.html">HERN, KEVIN</a><small>S6OK04247 · Senate · OK · REP · Member · roster seat OK-01</small><small>Campaign · Named spending</small></li>
+<li><a href="H6CA14163.html">HERNANDEZ, MELISSA</a><small>H6CA14163 · House · CA-14 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S0CO00575.html">HICKENLOOPER, JOHN W.</a><small>S0CO00575 · Senate · CO · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6AK01092.html">HILL, BILL</a><small>H6AK01092 · House · AK-00 · IND · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8CT04172.html">HIMES, JIM</a><small>H8CT04172 · House · CT-04 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MI10276.html">HINES, CHRISTINA</a><small>H6MI10276 · House · MI-10 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NV04011.html">HORSFORD, STEVEN ALEXZANDER</a><small>H2NV04011 · House · NV-04 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6IN09143.html">HOUCHIN, ERIN</a><small>H6IN09143 · House · IN-09 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4NC05294.html">HUBBARD, CHUCK</a><small>H4NC05294 · House · NC-05 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NC08185.html">HUDSON, RICHARD L. JR.</a><small>H2NC08185 · House · NC-09 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H0MI02094.html">HUIZENGA, WILLIAM P</a><small>H0MI02094 · House · MI-04 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S6OH00304.html">HUSTED, JON</a><small>S6OH00304 · Senate · OH · REP · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-I"><h2>I</h2><ul class="names"><li><a href="H6CA26266.html">IRWIN, JACQUI V</a><small>H6CA26266 · House · CA-26 · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-J"><h2>J</h2><ul class="names"><li><a href="S6ME00464.html">JACKSON, TROY DALE</a><small>S6ME00464 · Senate · ME · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6IA02211.html">JAMES, LINDSAY</a><small>H6IA02211 · House · IA-02 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6WA07458.html">JAYAPAL, PRAMILA</a><small>H6WA07458 · House · WA-07 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NC06164.html">JEFFERSON, CYRIL</a><small>H6NC06164 · House · NC-06 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NY10092.html">JEFFRIES, HAKEEM</a><small>H2NY10092 · House · NY-08 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MN01190.html">JOHNSON, JACOB</a><small>H6MN01190 · House · MN-01 · DFL · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6LA04138.html">JOHNSON, JAMES MICHAEL</a><small>H6LA04138 · House · LA-04 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6AR02286.html">JONES, CHRIS</a><small>H6AR02286 · House · AR-02 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CA04222.html">JONES, ERIC</a><small>H6CA04222 · House · CA-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6OH04082.html">JORDAN, JAMES D.</a><small>H6OH04082 · House · OH-04 · REP · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-K"><h2>K</h2><ul class="names"><li><a href="H2OH09031.html">KAPTUR, MARCY HON. M.C.</a><small>H2OH09031 · House · OH-09 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H0NJ07261.html">KEAN, THOMAS H. JR.</a><small>H0NJ07261 · House · NJ-07 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S0AZ00350.html">KELLY, MARK</a><small>S0AZ00350 · Senate · AZ · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4UT03260.html">KENNEDY, MIKE</a><small>H4UT03260 · House · UT-04 · REP · Member · roster seat UT-03</small><small>Campaign</small></li>
+<li><a href="H4CA12055.html">KHANNA, ROHIT</a><small>H4CA12055 · House · CA-17 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CO05324.html">KILLIN, JESSICA WILLOW</a><small>H6CO05324 · House · CO-05 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8CA39240.html">KIM, YOUNG</a><small>H8CA39240 · House · CA-40 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6CO01273.html">KIROS, MELAT</a><small>H6CO01273 · House · CO-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6FL16158.html">KIRSCHNER, KELLY</a><small>H6FL16158 · House · FL-16 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H6OH10121.html">KNICKERBOCKER, KRISTINA</a><small>H6OH10121 · House · OH-10 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4NC13116.html">KNOTT, BRAD</a><small>H4NC13116 · House · NC-13 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H8MA03072.html">KOH, DANIEL ARRIGG</a><small>H8MA03072 · House · MA-06 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6IL00482.html">KRISHNAMOORTHI, S</a><small>S6IL00482 · Senate · IL · DEM · Member · roster seat IL-08</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-L"><h2>L</h2><ul class="names"><li><a href="H6SC01359.html">LACORE, NANCY</a><small>H6SC01359 · House · SC-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6IL18088.html">LAHOOD, DARIN MCKAY</a><small>H6IL18088 · House · IL-16 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6NY10176.html">LANDER, BRAD MR.</a><small>H6NY10176 · House · NY-10 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2OH01194.html">LANDSMAN, GREG</a><small>H2OH01194 · House · OH-01 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NY12172.html">LASHER, MICAH CHARLES</a><small>H6NY12172 · House · NY-12 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CO04202.html">LAUBACHER, EILEEN</a><small>H6CO04202 · House · CO-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NY17162.html">LAWLER, MICHAEL VINCENT</a><small>H2NY17162 · House · NY-17 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6MI07298.html">LAWRENCE, WILLIAM</a><small>H6MI07298 · House · MI-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2FL15241.html">LEE, LAUREL</a><small>H2FL15241 · House · FL-15 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2PA18200.html">LEE, SUMMER</a><small>H2PA18200 · House · PA-12 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NV04020.html">LEE, SUSIE</a><small>H6NV04020 · House · NV-03 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6OH15112.html">LEONARD, DON RALPH</a><small>H6OH15112 · House · OH-15 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2LA05126.html">LETLOW, JULIA</a><small>H2LA05126 · House · LA-05 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4CA16197.html">LICCARDO, SAM T.</a><small>H4CA16197 · House · CA-16 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4CA33119.html">LIEU, TED</a><small>H4CA33119 · House · CA-36 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6GU01032.html">LIMTIACO, ALICIA ANNE GARRIDO</a><small>H6GU01032 · House · GU-00 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6MN02230.html">LITTLE, MATT</a><small>H6MN02230 · House · MN-02 · DFL · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4CA16049.html">LOFGREN, ZOE</a><small>H4CA16049 · House · CA-18 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S0NM00058.html">LUJAN, BEN RAY</a><small>S0NM00058 · Senate · NM · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6VA02198.html">LURIA, ELAINE</a><small>H6VA02198 · House · VA-02 · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-M"><h2>M</h2><ul class="names"><li><a href="H8PA15195.html">MACKENZIE, RYAN EDWARD</a><small>H8PA15195 · House · PA-07 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2RI02184.html">MAGAZINER, SETH</a><small>H2RI02184 · House · RI-02 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4UT02296.html">MALOY, CELESTE</a><small>H4UT02296 · House · UT-03 · REP · Member · roster seat UT-02</small><small>Campaign · Named spending</small></li>
+<li><a href="H6FL20077.html">MANLEY, ELIJAH</a><small>H6FL20077 · House · FL-20 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S4MA00028.html">MARKEY, EDWARD SEN.</a><small>S4MA00028 · Senate · MA · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6AL01086.html">MARQUES, RHETT</a><small>H6AL01086 · H-AL-2 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="S0KS00315.html">MARSHALL, ROGER W</a><small>S0KS00315 · Senate · KS · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2KY04121.html">MASSIE, THOMAS H.</a><small>H2KY04121 · House · KY-04 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6FL18097.html">MAST, BRIAN</a><small>H6FL18097 · House · FL-21 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6CA05195.html">MATSUI, DORIS</a><small>H6CA05195 · House · CA-07 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8UT04053.html">MCADAMS, BEN</a><small>H8UT04053 · House · UT-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4DE00045.html">MCBRIDE, SARAH ELIZABETH</a><small>H4DE00045 · House · DE-00 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MI04204.html">MCCANN, SEAN</a><small>H6MI04204 · House · MI-04 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H0MI10287.html">MCCLAIN, LISA</a><small>H0MI10287 · House · MI-09 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4VA04066.html">MCCLELLAN, JENNIFER</a><small>H4VA04066 · House · VA-04 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S2PA00661.html">MCCORMICK, DAVE</a><small>S2PA00661 · Senate · PA · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4MI08218.html">MCDONALD RIVET, KRISTEN</a><small>H4MI08218 · House · MI-08 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CA01269.html">MCGUIRE, MIKE</a><small>H6CA01269 · House · CA-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6MI13254.html">MCKINNEY, DONAVAN</a><small>H6MI13254 · House · MI-13 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6MI00392.html">MCMORROW, MALLORY</a><small>S6MI00392 · Senate · MI · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6TX09140.html">MEALER, ALEXANDRA</a><small>H6TX09140 · H-TX-9 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="H8NY06048.html">MEEKS, GREGORY W.</a><small>H8NY06048 · House · NY-05 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6AZ06099.html">MENDOZA, JOANNA</a><small>H6AZ06099 · House · AZ-06 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H2NY06116.html">MENG, GRACE</a><small>H2NY06116 · House · NY-06 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8IA02043.html">MILLER-MEEKS, MARIANNETTE JANE</a><small>H8IA02043 · House · IA-01 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6IL02355.html">MILLER, DONNA</a><small>H6IL02355 · House · IL-02 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6TN05397.html">MOLDER, CHAZ</a><small>H6TN05397 · House · TN-05 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6FL00640.html">MOODY, ASHLEY</a><small>S6FL00640 · Senate · FL · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4MI04126.html">MOOLENAAR, JOHN MR.</a><small>H4MI04126 · House · MI-02 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2TX01112.html">MORAN, NATHANIEL QUENTIN</a><small>H2TX01112 · House · TX-01 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S4OH00192.html">MORENO, BERNIE</a><small>S4OH00192 · Senate · OH · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2FL22171.html">MOSKOWITZ, JARED</a><small>H2FL22171 · House · FL-25 · DEM · Member · roster seat FL-23</small><small>Campaign</small></li>
+<li><a href="H6MI11191.html">MOSS, JEREMY</a><small>H6MI11191 · House · MI-11 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6MA00296.html">MOULTON, SETH</a><small>S6MA00296 · Senate · MA · DEM · Member · roster seat MA-06</small><small>Campaign · Named spending</small></li>
+<li><a href="H0IN01150.html">MRVAN, FRANK J.</a><small>H0IN01150 · House · IN-01 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2CA14162.html">MULLIN, KEVIN</a><small>H2CA14162 · House · CA-15 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S2OK00186.html">MULLIN, MARKWAYNE</a><small>S2OK00186 · Senate · OK · REP · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6NJ02251.html">MULLOCK, ZACK</a><small>H6NJ02251 · House · NJ-02 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="S2WA00189.html">MURRAY, PATTY</a><small>S2WA00189 · Senate · WA · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-N"><h2>N</h2><ul class="names"><li><a href="H4AZ02184.html">NEZ, JONATHAN MICHAEL</a><small>H4AZ02184 · House · AZ-02 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H2NY01190.html">NICK, LALOTA</a><small>H2NY01190 · House · NY-01 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S6FL00830.html">NIXON, ANGELA</a><small>S6FL00830 · Senate · FL · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H2IA03119.html">NUNN, ZACH</a><small>H2IA03119 · House · IA-03 · REP · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-O"><h2>O</h2><ul class="names"><li><a href="H0CA08135.html">OBERNOLTE, JAY</a><small>H0CA08135 · House · CA-23 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H8NY15148.html">OCASIO-CORTEZ, ALEXANDRIA</a><small>H8NY15148 · House · NY-14 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NC09218.html">OJEDA, RICHARD N.</a><small>H6NC09218 · House · NC-09 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8MN05239.html">OMAR, ILHAN</a><small>H8MN05239 · House · MN-05 · DFL · Member</small><small>Campaign</small></li>
+<li><a href="S4NE00207.html">OSBORN, DAN</a><small>S4NE00207 · Senate · NE · IND · Outside roster</small><small>Campaign</small></li>
+<li><a href="S8GA00180.html">OSSOFF, T. JONATHAN</a><small>S8GA00180 · Senate · GA · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-P"><h2>P</h2><ul class="names"><li><a href="S2CA00955.html">PADILLA, ALEX</a><small>S2CA00955 · Senate · CA · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8NJ03073.html">PALLONE, FRANK JR</a><small>H8NJ03073 · House · NJ-06 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CA03158.html">PAN, RICHARD DR.</a><small>H6CA03158 · House · CA-06 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CA20152.html">PANETTA, JIMMY</a><small>H6CA20152 · House · CA-19 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6NH00141.html">PAPPAS, CHRIS</a><small>S6NH00141 · Senate · NH · DEM · Member · roster seat NH-01</small><small>Campaign</small></li>
+<li><a href="H0FL13158.html">PAULINA LUNA, ANNA</a><small>H0FL13158 · House · FL-13 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S6AK00276.html">PELTOLA, MARY</a><small>S6AK00276 · Senate · AK · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2PA04135.html">PERRY, SCOTT</a><small>H2PA04135 · House · PA-10 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H0TX11230.html">PFLUGER, AUGUST LEE II</a><small>H0TX11230 · House · TX-11 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S6ME00373.html">PLATNER, GRAHAM</a><small>S6ME00373 · Senate · ME · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6OH07168.html">POINDEXTER, BRIAN</a><small>H6OH07168 · House · OH-07 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H4NJ09194.html">POU, NELIDA</a><small>H4NJ09194 · House · NJ-09 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NE02174.html">POWELL, DENISE</a><small>H6NE02174 · House · NE-02 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H8MA07032.html">PRESSLEY, AYANNA</a><small>H8MA07032 · House · MA-07 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6TX15246.html">PULIDO, BOBBY</a><small>H6TX15246 · House · TX-15 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H6IL09319.html">PYATI, NICK</a><small>H6IL09319 · House · IL-09 · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-R"><h2>R</h2><ul class="names"><li><a href="H6PA03203.html">RABB, CHRISTOPHER M.</a><small>H6PA03203 · House · PA-03 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CA32173.html">RAKOV, JAKE</a><small>H6CA32173 · House · CA-32 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2IL03162.html">RAMIREZ, DELIA</a><small>H2IL03162 · House · IL-03 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6RI00163.html">REED, JOHN F.</a><small>S6RI00163 · Senate · RI · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8PA18199.html">RESCHENTHALER, GUY MR.</a><small>H8PA18199 · House · PA-14 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S6NE00129.html">RICKETTS, PETE</a><small>S6NE00129 · Senate · NE · REP · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H8NY22177.html">RILEY, JOSH</a><small>H8NY22177 · House · NY-19 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S8ID00092.html">RISCH, JAMES E MR.</a><small>S8ID00092 · Senate · ID · UNK · Member</small><small>Campaign</small></li>
+<li><a href="H6MA08307.html">ROATH, PATRICK THOMAS</a><small>H6MA08307 · House · MA-08 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6FL27098.html">RODRIGUEZ, ELIOTT</a><small>H6FL27098 · House · FL-27 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H2AL03032.html">ROGERS, MICHAEL</a><small>H2AL03032 · House · AL-03 · REP · Member</small><small>Campaign</small></li>
+<li><a href="S4MI00595.html">ROGERS, MICHAEL J</a><small>S4MI00595 · Senate · MI · REP · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CO03253.html">ROMERO, DWAYNE</a><small>H6CO03253 · House · CO-03 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S8NV00156.html">ROSEN, JACKY</a><small>S8NV00156 · Senate · NV · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NJ07235.html">ROTH, MICHAEL</a><small>H6NJ07235 · House · NJ-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S4SD00049.html">ROUNDS, MIKE</a><small>S4SD00049 · Senate · SD · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2CA36439.html">RUIZ, RAUL DR.</a><small>H2CA36439 · House · CA-25 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CO08013.html">RUTINEL, MANNY</a><small>H6CO08013 · House · CO-08 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H8NY19223.html">RYAN, PATRICK</a><small>H8NY19223 · House · NY-18 · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-S"><h2>S</h2><ul class="names"><li><a href="S6NH00224.html">SAAL, MAXWELL LEAVY</a><small>S6NH00224 · Senate · NH · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6NY17189.html">SACKS, MIKE</a><small>H6NY17189 · House · NY-17 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8FL27185.html">SALAZAR, MARIA ELVIRA</a><small>H8FL27185 · House · FL-27 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H2OR06066.html">SALINAS, ANDREA</a><small>H2OR06066 · House · OR-06 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4VT00033.html">SANDERS, BERNARD</a><small>S4VT00033 · Senate · VT · IND · Member</small><small>Campaign</small></li>
+<li><a href="H6VI01065.html">SARAUW, JANELLE KAREN</a><small>H6VI01065 · House · VI-00 · IND · Outside roster</small><small>Campaign</small></li>
+<li><a href="S4HI00136.html">SCHATZ, BRIAN</a><small>S4HI00136 · Senate · HI · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4CA00555.html">SCHIFF, ADAM</a><small>S4CA00555 · Senate · CA · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8WA08189.html">SCHRIER, KIM DR.</a><small>H8WA08189 · House · WA-08 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S8NY00082.html">SCHUMER, CHARLES E.</a><small>S8NY00082 · Senate · NY · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MD01320.html">SCHWARTZ, DANIEL</a><small>H6MD01320 · House · MD-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S8FL00273.html">SCOTT, RICK SEN</a><small>S8FL00273 · Senate · FL · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4AZ01194.html">SHAH, AMISH DR.</a><small>H4AZ01194 · House · AZ-01 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H6NH01321.html">SHAHEEN, STEFANY</a><small>H6NH01321 · House · NH-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S4MT00183.html">SHEEHY, TIM</a><small>S4MT00183 · Senate · MT · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4IN06185.html">SHREVE, JEFFERSON</a><small>H4IN06185 · House · IN-06 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H4CA12154.html">SIMON, LATEEFAH</a><small>H4CA12154 · House · CA-12 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6FL23188.html">SINGER, SCOTT M.</a><small>H6FL23188 · H-FL-25 · REP · Outside roster</small><small>Named spending</small></li>
+<li><a href="H6WA09025.html">SMITH, D. ADAM</a><small>H6WA09025 · House · WA-09 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6NC03229.html">SMITH, RAYMOND EDWARD DR. JR.</a><small>H6NC03229 · House · NC-03 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6CA38139.html">SOLIS, HILDA</a><small>H6CA38139 · House · CA-38 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6FL09179.html">SOTO, DARREN</a><small>H6FL09179 · House · FL-09 · DEM · Member</small><small>Campaign · Named spending</small></li>
+<li><a href="H8AZ09040.html">STANTON, GREG</a><small>H8AZ09040 · H-AZ-4 · DEM · Member</small><small>Named spending</small></li>
+<li><a href="H4PA10104.html">STELSON, JANELLE</a><small>H4PA10104 · House · PA-10 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H8FL17053.html">STEUBE, GREG</a><small>H8FL17053 · House · FL-17 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6TX23273.html">STOUT, KATY PADILLA</a><small>H6TX23273 · House · TX-23 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H0WA10034.html">STRICKLAND, MARILYN</a><small>H0WA10034 · House · WA-10 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S4AK00214.html">SULLIVAN, DAN</a><small>S4AK00214 · Senate · AK · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6NY03247.html">SUOZZI, THOMAS</a><small>H6NY03247 · House · NY-03 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2OH13264.html">SYKES, EMILIA</a><small>H2OH13264 · House · OH-13 · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-T"><h2>T</h2><ul class="names"><li><a href="S6TX00479.html">TALARICO, JAMES</a><small>S6TX00479 · Senate · TX · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H6FL21034.html">TAYLOR, BERNARD</a><small>H6FL21034 · House · FL-21 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6VA01299.html">TAYLOR, SHANNON LEIGH</a><small>H6VA01299 · House · VA-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H8MI13250.html">TLAIB, RASHIDA</a><small>H8MI13250 · House · MI-12 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H2HI02581.html">TOKUDA, JILL NAOMI</a><small>H2HI02581 · House · HI-02 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H8MA03106.html">TRAHAN, LORI</a><small>H8MA03106 · House · MA-03 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H4CA45170.html">TRAN, DEREK</a><small>H4CA45170 · House · CA-45 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6IA03268.html">TRONE GARRIOTT, SARAH</a><small>H6IA03268 · House · IA-03 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6IA00298.html">TUREK, JOSHUA</a><small>S6IA00298 · Senate · IA · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-V"><h2>V</h2><ul class="names"><li><a href="H6NY07214.html">VALDEZ, CLAIRE</a><small>H6NY07214 · House · NY-07 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H2NM02191.html">VASQUEZ, GABRIEL</a><small>H2NM02191 · House · NM-02 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CA22190.html">VILLEGAS, RANDY</a><small>H6CA22190 · House · CA-22 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="S6FL00855.html">VINDMAN, ALEXANDER</a><small>S6FL00855 · Senate · FL · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4VA07234.html">VINDMAN, YEVGENY &#39;EUGENE&#39;</a><small>H4VA07234 · House · VA-07 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6CA48310.html">VON WILPERT, MARNI</a><small>H6CA48310 · House · CA-48 · DEM · Outside roster</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-W"><h2>W</h2><ul class="names"><li><a href="H0CA15213.html">WAHAB, AISHA</a><small>H0CA15213 · House · CA-14 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S6IA00272.html">WAHLS, ZACH P</a><small>S6IA00272 · Senate · IA · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6PA09127.html">WALLACE, RACHEL</a><small>H6PA09127 · House · PA-09 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6VA00093.html">WARNER, MARK ROBERT</a><small>S6VA00093 · Senate · VA · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S0GA00559.html">WARNOCK, RAPHAEL</a><small>S0GA00559 · Senate · GA · DEM · Member</small><small>Campaign</small></li>
+<li><a href="H6MO02343.html">WELLMAN, FREDERICK PAUL</a><small>H6MO02343 · House · MO-02 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6IA01197.html">WETTACH, TAYLOR</a><small>H6IA01197 · House · IA-01 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H6DC01079.html">WHITE, ROBERT C. JR.</a><small>H6DC01079 · House · DC-00 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="H4CA27111.html">WHITESIDES, GEORGE</a><small>H4CA27111 · House · CA-27 · DEM · Member</small><small>Campaign</small></li>
+<li><a href="S8MS00196.html">WICKER, ROGER SEN.</a><small>S8MS00196 · Senate · MS · REP · Member</small><small>Campaign</small></li>
+<li><a href="H8CA11116.html">WIENER, SCOTT</a><small>H8CA11116 · House · CA-11 · DEM · Outside roster</small><small>Campaign · Named spending</small></li>
+<li><a href="H8VA01147.html">WITTMAN, ROBERT J. MR.</a><small>H8VA01147 · House · VA-01 · REP · Member</small><small>Campaign</small></li>
+<li><a href="H6NC14069.html">WOMACK, LAKESHA</a><small>H6NC14069 · House · NC-14 · DEM · Outside roster</small><small>Campaign</small></li>
+<li><a href="S6OR00110.html">WYDEN, RONALD L.</a><small>S6OR00110 · Senate · OR · DEM · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section>
+<section id="letter-Y"><h2>Y</h2><ul class="names"><li><a href="H2IN02295.html">YAKYM, RUDY C. III</a><small>H2IN02295 · House · IN-02 · REP · Member</small><small>Campaign</small></li></ul><a href="#top">Top</a></section><details open><summary>Full tables and column definitions</summary><ul><li><a href="../data/tables/giving-candidates.csv">Direct campaign entries (CSV)</a> · <a href="../data/tables/giving-candidates.md">Fields for giving-candidates</a></li><li><a href="../data/tables/independent-spending-by-candidate.csv">Named candidates (CSV)</a> · <a href="../data/tables/independent-spending-by-candidate.md">Fields for independent-spending-by-candidate</a></li></ul></details>
+</main>
+<footer><div class="nav"><a href="../data/catalog.json">Data catalog</a> <a href="../data/README.md">Field guide</a> <a href="../data/frontier-ledger-data.zip">All CSVs (ZIP)</a> <a href="../llms.txt">Agent guide</a> <a href="#top">Top</a></div>
+<small>Links marked ↗ open the interactive site and require JavaScript. All records on this page are readable without it.</small></footer></body></html>

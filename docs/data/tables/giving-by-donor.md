@@ -4,7 +4,7 @@ Table `giving-by-donor` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One giver's gifts in one part, period, category and basis, as the study gives them.
 
-Note: Keep this table and its bases separate. The donor label for members_other_lines means outside the Members row. For Matt Gallivan, the −$512 whole-dollar line with a blank employer records the same refund as the $512.83 return. This line sits outside the count. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published.
+Note: Keep this table and its bases separate. The study uses “names Anthropic on the line” for some entries with Anthropic under occupation, a variant spelling or both employer and occupation blank in the study table. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. The donor label for members_other_lines means outside the Members row. For Matt Gallivan, the −$512 whole-dollar line with a blank employer records the same refund as the $512.83 return. This line sits outside the count. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published.
 
 - Rows: 531
 - CSV: [giving-by-donor.csv](giving-by-donor.csv)
@@ -29,7 +29,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | period | string | Gift period: before 2025 or 2025 on. |
 | category_key | id | Short key of the giving category; joins giving-by-category.category_key. |
 | category | string | Study category. The gift-date rule in section 20 has an exception for C00916437 in June 2026. Those lines remain in Other PACs. |
-| basis | string | The basis the amount is counted on, in the study's words (since Dec. 18, 2026 also: cents of the filed amount, where the tables held whole dollars); bases must not be added together. |
+| basis | string | The study’s label for how it counted the amount. The study uses “names Anthropic on the line” for some entries with Anthropic under occupation, a variant spelling or both employer and occupation blank in the study table. Since Dec. 18, 2026 the study also lists cents where it held whole dollars. Keep the bases separate. |
 | lines | integer | Number of filing lines in this row. |
 | amount_usd | usd | This person's gifts in this part, period, category and basis, as the study gives them. |
 

@@ -116,7 +116,221 @@ function overviewPage(){
 
 const licenseLinks=()=>links([external('https://github.com/unitedstates/images','Images of Congress'),external('https://github.com/unitedstates/congress-legislators','Congress Legislators'),external(localAsset('inter-license.txt'),'Inter license'),external(localAsset('newsreader-license.txt'),'Newsreader license')]);
 const sourceRepositories=()=>links([external(studyRoot+'/tree/'+sources.study,'Congress contribution study'),external(networkRoot+'/tree/'+sources.pack,'Wider network study')]);
+const returnChecks=(()=>{
+  const facts=data.main.returnChecks;
+  const {tables,disclosure:ld,returns:refunds,actblue:ab,nominee,bills,source}=facts;
+  const table=name=>tables.find(t=>t.name===name);
+  const rowId=(t,r)=>t.keys.map(k=>r[k]).join('|');
+  const cache=new Map();
+  const all=t=>{
+    if(!cache.has(t))cache.set(t,t.cells.map(v=>{
+      const r=Object.fromEntries(v.map((value,i)=>[t.columns[i][0],value]));
+      r.methodology_url=source.methodology_url;
+      r.entry_url=source.methodology_url.split('#')[0]+href('methodology',{check:t.name,entry:rowId(t,r)});
+      return r;
+    }));
+    return cache.get(t);
+  };
+  const parts=s=>s?s.split('|'):[];
+  const money=s=>s?cash(Math.round(Number(s)*100)):'';
+  const when=d=>d?date(d):'';
+  const filing=(id,caption)=>external('https://docquery.fec.gov/dcdev/posted/'+id+'.fec',caption||'FEC '+id);
+  const gift=(number,label)=>link('gift/'+number,label||'Gift '+number,'textlink');
+  const record=(k,label='Member entry')=>k?link('ledger',label,'textlink',{record:k}):'';
+  const back=(label='How returns were checked')=>link('methodology',label,'textlink',{section:'returns'});
+  const view=(name,label,ref='',extra={})=>link('methodology',label||table(name).title,'textlink',{check:name,ref,...extra});
+  const explain=(label,html)=>'<details class="return-notes"><summary>'+esc(label)+'</summary>'+html+'</details>';
+  const sequence=(...rows)=>rows.filter(Boolean).map(x=>'<div>'+x+'</div>').join('');
+  const labeled=(s,v)=>v?'<span class="return-label">'+esc(s)+'</span> '+v:'';
+  const strong=s=>'<strong>'+esc(s)+'</strong>';
+  const scope=()=>'The filing archive runs through '+longDate(source.archive_through)+'. Coverage ends with each report period. Later filings, unitemized payments and different identifiers can escape the comparison.';
+  function section(){
+    const hit=all(table('actblue-checks')).find(x=>x.gift_lines===nominee.number);
+    return prose(
+      'The records checked support no further deduction from member totals. The initial receipt search left '+view('ld-checks',count(ld.allocations)+' lobbyist allocations')+' from '+count(ld.items)+' LD-203 items without a confirmed committee ID. A disclosure can honor a member while naming a different payee. A memo or pooled transfer can describe money already counted.',
+      'For '+view('refund-checks',count(refunds.questions)+' committee returns')+', receipts less returns agree with the ledger in all '+view('refund-pools',count(refunds.accounts)+' donor and committee balances')+'. The exact receipt remains open for '+count(refunds.open_count)+' returns. For Pappas and Magaziner the choice affects dates. Both Carter receipts have the same date.',
+      'Of '+view('actblue-checks',count(ab.receipts)+' ActBlue receipt IDs')+' checked from '+longDate(ab.first)+' through '+longDate(ab.last)+', '+count(ab.matched)+' matched a return by suffix. The federal study already subtracts '+count(ab.offsets)+' of them. It still includes '+gift(nominee.number,'Matt Gallivan’s '+cash(nominee.cents)+' Alaska nominee gift')+'. '+external(hit.return_url,'ActBlue reported the return')+' on '+longDate(nominee.date)+'. The gift falls outside member totals.',
+      'An ID search alone can miss a return. '+gift(bills.number,'New Democrat Coalition Action Fund')+' reported '+cash(bills.kept)+' from Steven Bills on both '+longDate(bills.first.date)+' and '+longDate(bills.second.date)+'. The federal study prints the June date. The June return points to the June gift, leaving April as the better-supported date for the one gift retained.'
+    )+links([view('ld-evidence'),view('refund-lines'),view('conduit-periods')])+
+      explain('Scope, amendments and existing credits',prose(scope(),coverage(),credits(),supplements()))+
+      explain('How the ActBlue comparison works',prose(actblueRule(),actblueMatches(),paired(),billsRule()));
+  }
+  function coverage(){
+    return 'The '+count(ld.early)+' allocations from 2023 and 2024 cover '+count(ld.subjects)+' committees. Their selected reports cover the relevant dates through December 31, 2024. Later coverage varies by committee. '+Object.entries(ld.coverage).map(([k,v])=>count(v)+' through '+longDate(k)).join(', ')+'. For the earlier intermediary reports, '+count(ab.name_only)+' of '+count(ab.prior_reports)+' checks used names alone. '+view('conduit-periods','See the exact reporting periods')+'.';
+  }
+  function supplements(){
+    const files=facts.supplement, get=(c,tag)=>files.filter(v=>v.committee===c&&v.form===tag);
+    const refs=group=>group.map(v=>external(v.url,date(v.received)+' · '+v.url.split('/').pop().split('.')[0])).join(', ');
+    return 'Targeted checks also include Hurd’s 2026 amendments ('+refs(get('C00848333','F3'))+'), a request and reply for Pappas ('+refs(files.filter(v=>v.committee==='C00660464'))+') and requests for Rutherford ('+refs(get('C00615294','FRQ'))+'). Those documents do not extend coverage for other committees.';
+  }
+  function credits(){
+    const existing=facts.existing.map(v=>record(v.key,fmtReported(v.person)+' for '+v.member)+' ('+external(v.url,cash(v.amount)+' returned, filing '+v.filing+' line '+v.line)+')');
+    return 'The ledger already nets the partial returns for '+existing.slice(0,2).join(' and ')+'. A separate negative entry covers '+existing[2]+'. These three examples fall outside the selected LD-203 allocations.';
+  }
+  function actblueRule(){
+    return 'The federal gift study cites '+count(ab.receipts)+' ActBlue receipt IDs on '+count(ab.gifts)+' lines. The member series cites '+count(ab.member_receipts)+' of those IDs on '+count(ab.member_references)+' positive entries. The sets overlap. '+count(ab.earlier_member_files)+' member references cite earlier reports. The same receipts appear on amendments. Across '+count(ab.report_count)+' ActBlue reports from '+longDate(ab.first)+' through '+longDate(ab.last)+', the comparison used '+count(ab.refunds)+' individual refund entries on Schedule B lines 20 or 28 and '+count(ab.negatives)+' negative individual entries on Schedule A. It excludes memo lines. A shared suffix, giver and amount support a link. A different identifier can prevent a match.';
+  }
+  function actblueMatches(){
+    return all(table('actblue-checks')).filter(x=>x.return_transaction).map(x=>{
+      const who=gift(x.gift_lines,fmtReported(x.filed_name)), amount=external(x.return_url,money(x.returned_usd)+' returned');
+      const treated=x.gift_offset?'The study deducts it at '+gift(x.gift_offset,'line '+x.gift_offset)+(x.member_offset?' and the '+record(x.member_offset,'member ledger')+' does too':'')+'.':'The nominee receipt remains in the federal study and outside the member ledger.';
+      return who+' had '+amount+' on '+longDate(x.return_date)+'. '+treated;
+    }).join(' ');
+  }
+  function paired(){
+    return facts.cases.map(x=>filing(x.filing,x.committee)+' had two ActBlue receipts of '+money(x.amount)+' each. The return '+esc(x.returned)+' matches one. The other, '+esc(x.receipt)+', agrees with the '+filing(x.recipient_file,'committee’s receipt on line '+x.recipient_line)+'.').join(' ');
+  }
+  function billsRule(){
+    return 'For '+gift(bills.number,'Bills’s separate PAC gift')+', the study cites a PAC receipt. The '+external(bills.first.url,'April 30 receipt')+' and the '+external(bills.second.url,'June 15 receipt')+' have different IDs. The '+external(bills.conduit.url,'June 26 ActBlue return')+' shares the June receipt’s ActBlue suffix. The '+external(bills.adjustment.url,'June 29 PAC return')+' refers to June 22, the date of the PAC’s ActBlue memo. The PAC gives no original receipt ID. Two receipts and one return leave '+cash(bills.kept)+' in this account. The study displays June 15.';
+  }
+  const laterNote=()=>'Of the '+count(ld.later)+' later allocations, '+count(ld.qualified)+' have support from an intermediary despite conflicting details on the recipient report. '+count(ld.later_open)+' still lack a clear link to a specific receipt. The disclosure dates and amounts remain as filed.';
+  const returnNote=()=>'For '+count(refunds.decisions['Election match'])+' returns the election, name, ZIP and amount point to a receipt already left out. One return covers two general-election receipts. One committee marked a receipt as refunded. Another reported a later, separate receipt. The remaining cases show both possible assignments.';
+  const groupNote=name=>{
+    if(name.startsWith('ld-')){
+      const er=ld.earlier_results;
+      return 'The '+count(ld.allocations)+' allocations total '+cash(ld.allocated)+' on disclosures dated '+longDate(ld.first)+' through '+longDate(ld.last)+'. The original items did not supply an FEC committee ID for this comparison. Use the payee as filed. The credited member can be an honoree. Only the assigned share enters the member ledger. '+
+        'For the '+count(ld.early)+' earlier allocations, '+count(er['Receipt date and amount agree'])+' receipts agree on date and amount. In '+count(er['Earmark date and amount agree'])+' more, the earmark agrees while the receipt date differs. '+count(er['Date unresolved'])+' dates and '+count(er['Amounts differ'])+' amounts remain unresolved. Individual receipts remain unidentified for Alabama First PAC and one Kaine disclosure.';
+    }
+    if(name.startsWith('refund-'))return 'The '+count(refunds.questions)+' returns dated '+longDate(refunds.first)+' through '+longDate(refunds.last)+' include '+count(refunds.employees)+' in the employee comparison and one in the lobbyist comparison. None gives a direct receipt reference. Election codes, amounts, dates, donor details and memos help distinguish the entries. The ledger keeps only receipts left after returns. For '+count(refunds.open_count)+' open assignments, the other possible choice gives the same balance. It changes the dates for '+count(refunds.date_sensitive)+'.';
+    return actblueRule();
+  };
+  const intros={
+    'ld-checks':'Compare each lobbyist’s disclosure with the receipts and intermediary records. A member named as honoree may have received no direct payment.',
+    'ld-evidence':'A filing can help check several disclosures. Each row links to the study allocation it helps check. The same payment may appear more than once.',
+    'refund-checks':'Compare each return with the receipts that could explain it. Two different receipts can leave the same balance.',
+    'refund-pools':'Add receipts and subtract returns once per donor and committee. The final column shows what the member ledger counts.',
+    'refund-lines':'Only receipts and returns affect the balance. The other entries help distinguish separate transactions.',
+    'actblue-checks':'Compare the ActBlue receipt IDs in the federal study with the returns on file. The member ledger overlaps with this set.',
+    'conduit-periods':'See the dates and scope of each report checked. A blank count means the check did not measure that field.'
+  };
+  const checks={
+    'ld-checks':['Disclosure','Compared filing','What the records support'],
+    'ld-evidence':['Filing entry','Amount and date','Purpose and context'],
+    'refund-checks':['Committee return','Receipt comparison','What the records support'],
+    'refund-pools':['Donor and committee','Filing balance','Member ledger'],
+    'refund-lines':['Filing entry','Amount and date','Role in the balance'],
+    'actblue-checks':['ActBlue receipt','Study entries','Return comparison'],
+    'conduit-periods':['Report','Period covered','Individual lines checked']
+  };
+  function period(r){
+    return labeled('Coverage',date(r.period_start)+' – '+date(r.period_end));
+  }
+  function files(r){
+    return explain('Reports and coverage',sequence(period(r),esc(r.period_note||''),splitFiles(r.report_numbers)));
+  }
+  const splitFiles=s=>parts(s).map(f=>filing(f,f)).join(' · ');
+  const lines=(pk,s)=>parts(s).map(k=>view('refund-lines',k.split('/').pop(),pk,{q:k.split('/').pop()})).join(', ');
+  const ledgerKeys=s=>parts(s).map((k,i)=>record(k,'Member entry'+(parts(s).length>1?' '+(i+1):''))).join(' · ');
+  function entry(r){
+    const label='FEC '+r.filing+(r.line?' · line '+r.line:'');
+    return sequence(external(r.filing_url,label),esc(r.transaction),[r.schedule,r.election].filter(Boolean).map(esc).join(' · '),
+      esc(r.committee_id),r.image_url?external(r.image_url,'Filing image'):'');
+  }
+  function filed(r){
+    return sequence(strong(money(r.amount_usd)),when(r.date),esc(r.filed_name),r.employer?labeled('Employer',esc(r.employer)):'',
+      r.occupation?labeled('Occupation',esc(r.occupation)):'');
+  }
+  const context=r=>sequence(labeled('Purpose',esc(r.purpose)),labeled('Memo',esc(r.memo)),labeled('Reference',esc(r.reference)));
+  const comparisonLink=key=>{
+    const x=all(table('ld-checks')).find(v=>v.record_key===key);
+    return view('ld-checks','Compare with study entry · '+x.member+' · '+date(x.disclosure_date)+' · Item '+x.item_position,key);
+  };
+  function cells(name,r){
+    switch(name){
+      case 'ld-checks':
+        return [
+          sequence(strong(r.lobbyist),labeled('Firm',esc(r.registrant)),labeled('Payee',esc(r.payee)),labeled('Honoree',esc(r.honoree)||'None printed'),
+            external(ldaView(r.disclosure_url),'LD-203 item '+r.item_position)+' · '+when(r.disclosure_date),labeled('Disclosed',money(r.disclosed_usd)),
+            labeled('Study allocation',record(r.record_key,r.member)+' · '+money(r.allocated_usd)),external(r.study_url,'Study entry')),
+          sequence(strong(r.receipt_result),labeled('Receipt',r.receipt_date?when(r.receipt_date)+' · '+money(r.receipt_usd):'Unidentified'),
+            labeled('Earmark',when(r.earmark_date)),labeled('In description',when(r.description_date)),
+            labeled('Intermediary memo',when(r.memo_date)),labeled('Attribution',parts(r.attribution_dates).map(v=>date(v)).join(', ')),
+            labeled('Examined',parts(r.examined_ids).map(id=>external(fecCommittee(id),id)).join(', ')),external(r.primary_url,'FEC report'),
+            view('ld-evidence','Compare '+wordCount(+r.comparison_count,'entry','entries'),r.record_key)),
+          sequence(esc(r.receipt_note),esc(r.identity_note),esc(r.return_note),files(r))];
+      case 'ld-evidence':
+        return [entry(r),filed(r),sequence(strong(r.role),context(r),esc(r.detail),
+          r.filing!==r.selected_filing?filing(r.selected_filing,'Selected report '+r.selected_filing):'',
+          comparisonLink(r.record_key))];
+      case 'refund-checks':
+        return [sequence(strong(r.member),esc(r.source)+' · '+esc(r.filed_name),money(r.returned_usd)+' · '+when(r.return_date),entry(r)),
+          sequence(strong(r.finding),labeled('Compared receipts',lines(r.pool_key,r.candidate_lines)),
+            labeled('Study keeps',parts(r.study_dates).map(d=>date(d)).join(' and ')),
+            labeled('Alternative keeps',parts(r.alternative_dates).map(d=>date(d)).join(' and ')),
+            view('refund-lines','Inspect the entries',r.pool_key)),
+          sequence(esc(r.explanation),period(r),view('refund-pools','Check the balance',r.pool_key))];
+      case 'refund-pools':
+        return [sequence(strong(r.contributor),esc(r.source)+' · '+esc(r.member),esc(r.committee_id),files(r)),
+          sequence(labeled('Receipts',money(r.receipts_usd)+' on '+wordCount(+r.receipt_count,'line')),
+            labeled('Less returns',money(r.returns_usd)+' on '+wordCount(+r.return_count,'line')),
+            strong(money(r.kept_usd)+' retained'),view('refund-lines','Inspect the entries',r.pool_key)),
+          sequence(strong(money(r.ledger_usd)),labeled('Difference',money(r.difference_usd)),ledgerKeys(r.record_keys),
+            view('refund-checks','Review '+wordCount(+r.return_count,'return'),r.pool_key))];
+      case 'refund-lines':
+        return [entry(r),filed(r),sequence(strong(r.role),context(r),labeled('Ledger date',when(r.ledger_date)),
+          r.disclosure_url?external(ldaView(r.disclosure_url),'LD-203 disclosure'):'',r.study_url?external(r.study_url,'Study entry'):'',
+          record(r.record_key),view('refund-pools','Check the balance',r.pool_key))];
+      case 'actblue-checks':
+        return [sequence(strong(r.filed_name),money(r.receipt_usd)+' · '+when(r.receipt_date),esc(r.receipt_transaction),
+            external(r.receipt_url,'FEC '+r.receipt_filing+' · line '+r.receipt_line),esc(r.earmark)),
+          sequence(labeled('Federal study',money(r.study_gift_usd)),parts(r.gift_lines).map(k=>gift(k)).join(' · '),
+            r.other_gift_line?gift(r.other_gift_line,'Other part of the gift'):'',ledgerKeys(r.record_keys),
+            r.study_filing!==r.receipt_filing?filing(r.study_filing,'Earlier filing '+r.study_filing):''),
+          sequence(r.return_date?strong(money(r.returned_usd)+' · '+when(r.return_date)):'',esc(r.return_transaction),
+            r.return_url?external(r.return_url,'FEC '+r.return_filing+' · line '+r.return_line):'',
+            esc(r.return_memo),esc(r.result),r.gift_offset?gift(r.gift_offset,'Federal offset'):'',record(r.member_offset,'Member offset'))];
+      case 'conduit-periods':
+        return [sequence(strong(r.conduit),esc(r.committee_id),external(r.filing_url,'FEC '+r.filing),
+            r.amends?filing(r.amends,'Amends '+r.amends):''),
+          sequence(when(r.period_start)+' – '+when(r.period_end)),sequence(strong(r.check_type),
+            r.refund_lines?labeled('Refunds',count(+r.refund_lines)):'',r.negative_lines?labeled('Negative entries',count(+r.negative_lines)):'')];
+    }
+  }
+  function read(){
+    const t=table(query.check);
+    if(!t)return '';
+    setTitle(t.title);
+    const name=t.name, headings=checks[name], rows=all(t);
+    const exact=r=>(!query.entry||query.entry===rowId(t,r))&&(!query.ref||[r.record_key,r.pool_key,r.return_key,r.receipt_transaction,r.filing].includes(query.ref));
+    const group=r=>r.receipt_result||r.role||r.finding||r.source||r.conduit||(r.return_transaction?'Matched return':'No matching ID');
+    const filtered=rows.filter(r=>exact(r)&&(!query.status||group(r)===query.status)&&
+      matches(norm(Object.entries(r).filter(([k])=>!k.endsWith('_url')).map(([,v])=>v).join(' ')),query.q));
+    const pager=pagination(filtered.length,10);
+    const selected=!!(query.entry||query.ref||query.status||query.q);
+    const nav=links(tables.map(v=>v===t?'<strong aria-current="page">'+esc(v.title)+'</strong>':view(v.name)),'linkset return-menu');
+    const fields=explain('Column guide',fieldList(t.columns.map(([key,type,label])=>[key,type+' · '+label])));
+    const options=Object.fromEntries(sorted(unique(rows.map(group))).map(v=>[v,v]));
+    const tools=filterbar([filter('Search names, dates or IDs'),select('status','Type of comparison',{'':'All comparisons',...options}),
+      selected?view(name,'Clear filters'):'']);
+    const controls=resultbar(filtered.length,filtered.length===1?'entry':'entries',exportButton(name,filtered,x=>x,selected?'Download selection':'Download CSV'));
+    const body=pager.take(filtered).map(r=>{
+      const [title,...rest]=cells(name,r);
+      const jump=query.entry?'':'<div class="return-jump">'+view(name,'Link to this row','',{entry:rowId(t,r)})+'</div>';
+      return '<tr><th scope="row">'+title+jump+'</th>'+rest.map((v,i)=>'<td data-label="'+esc(headings[i+1])+'">'+v+'</td>').join('')+'</tr>';
+    }).join('');
+    const grid=body?'<div class="table-wrap return-grid"><table><caption class="sr-only">'+esc(t.title)+'</caption><thead><tr>'+
+      headings.map(h=>'<th scope="col">'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+body+'</tbody></table></div>'+pager.html:
+      empty('No entries match','Try another search or clear the filters.',view(name,'Clear filters'));
+    const notes=name.startsWith('ld-')?[laterNote(),coverage(),credits(),supplements()]:name.startsWith('refund-')?[returnNote(),supplements()]:
+      [actblueMatches(),paired(),billsRule()];
+    return container(headline('Methodology',t.title,esc(intros[name]),[back('Back to methodology'),shared()])+nav+
+      explain('What the comparison covers',prose(esc(t.note),groupNote(name),scope(),...notes))+fields+tools+controls+grid,'return-reader');
+  }
+  function sheets(make){
+    return band('Receipt and return checks',back())+tables.map(t=>make(t.title,t.unit,t.name,all(t))).join('');
+  }
+  function guide(){
+    return ['• Receipt and return checks. '+source.methodology_url,
+      '• '+scope(),
+      '• The ActBlue comparison uses transaction suffixes. The PAC filing on federal gift '+bills.number+' shows why a different identifier needs a separate check. A return can already be reflected in the balance.',
+      '• Split list fields on |. Use contributions.record_key for member entries and giving-lines.line_no for the federal study. Use each table on its own terms.',
+      ...tables.flatMap(t=>['• '+t.name+'. '+t.unit+' '+t.note,...t.columns.map(([k,type,m])=>'  '+k+' ('+type+') · '+m)])];
+  }
+  return {section,read,sheets,guide};
+})();
+
 function methodsPage(){
+  if(query.check){const view=returnChecks.read();if(view)return view;}
   setTitle('Methodology');
   const l1=lobbyRows.filter(r=>r.source==='ld'),l2=lobbyRows.filter(r=>r.source==='fecLobby');
   const part=(id,title,body)=>`<section id="read-${id}">${band(title)}${body}</section>`;
@@ -135,7 +349,7 @@ function methodsPage(){
     ...govMethods(),
     ...safeMethods(),
     ['employee','Employee contributions',prose(
-      `The study starts with individual contributions for which a donor listed Anthropic as employer. The frozen table used for the earlier comparisons contains ${count(preReturns.length)} entries, from October 30, 2022 to October 29, 2026. It includes founders, executives and other employees. A donor’s reported affiliation may vary across filings. The employee classification reflects what donors reported when they gave.`,
+      `The study links donors in its employee series to Anthropic through their reported work. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. The frozen table used for the earlier comparisons contains ${count(preReturns.length)} entries, from October 30, 2022 to October 29, 2026. It includes founders, executives and other employees. A donor’s reported affiliation can vary across filings.`,
       `The original employee amount of ${cash(sum(preReturns))} falls by ${cash(-sum(returned))} after a same-day conduit reversal and three committee refunds. These four negative entries reduce the balance of the corresponding member and donor. The latest return is dated November 17, 2026. The donation amount and the reversal remain visible separately. ${storyLink('refunds','Read the reconciliation')}.`,
       '“Direct” and “joint” describe how a contribution was routed. The study counts a gift to a joint committee tied to one member in full for that member. For a shared committee, it counts the share assigned to the member. Participants can include parties and other groups. The member’s total can therefore exceed what the study traces to the member’s own committees. '+storyLink('joint','Compare definitions')+'.',
       'Each ledger row is an entry. The same original gift can have several shares, so row counts can exceed the number of checks. Donor profiles follow the research grouping key, including separate entries for unresolved names. Open a row for the filed name, employer, occupation and available transaction identifiers.',
@@ -153,6 +367,7 @@ function methodsPage(){
       `Of the additional FEC entries, ${l2.filter(r=>r.coverage==='due').length} fell in a period for which the lobbyist report was still pending at the study cutoff. For another ${l2.filter(r=>r.coverage==='absent').length}, the corresponding public report did not list the item. The committee filings establish the receipts. The employer match links each contribution to the named lobbyist.`,
       `Where a receiving committee’s own report lists a refund of a counted gift that the study’s tables do not hold yet, the refund is added from that filed line as a negative entry. ${wordCount(gifts.filter(r=>r.added).length,'refund','refunds')} totaling ${cash(-sum(gifts.filter(r=>r.added)))} came in this way; refunds of gifts the ledger does not count, such as the general-election half of a gift whose primary half it counts, change nothing.`
     )+links([external(studyFile(sourcePaths.ld),'LD-203 table'),link('ledger','Additional FEC rows','textlink',{type:'fecLobby'})])],
+    ['returns','How returns were checked',returnChecks.section()],
     ['panels','Committees and rosters',prose(
       `The December 7, 2026 study covers ${fullPanels.length} committee pages and ranks ${mainPanels.length} full committees. It keeps a select subcommittee and both sides of joint panels separate. The House roster for three joint panels was unavailable. The House side of the Joint Economic Committee has names but lacks reliable member matches. Missing rosters and unmatched panels have no estimated amount.`,
       `Panel totals use matched members, excluding vacancies, ex officio seats, delegates, the resident commissioner and unmatched names. They sum the same net balances as the member pages. A member can serve on several committees. The membership snapshot cannot show that someone held a particular seat on the date of a gift. The panels themselves are not campaign recipients.`,
@@ -219,6 +434,7 @@ function dataPage(){
     candidateDirectory.sheet(sheet)+
     pacDirectory.sheets(sheet)+
     periodDirectory.sheet(sheet)+
+    returnChecks.sheets(sheet)+
     band('Congress and lobbying')+
     sheet('Panel directory','Committee totals, reach, snapshot dates and source links.','panels',panels,panelCsv)+
     sheet('Committee assignments','Listed seats with matching and exclusion reasons. Vacancies are outside this list.','seats',seats)+
@@ -284,6 +500,7 @@ function bundleGuide(){
     ...pacDirectory.guide,
     ...spending.guide,
     ...periodDirectory.guide(),
+    ...returnChecks.guide(),
     '• Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.',
     '• Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.',
     '• LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.',
@@ -426,6 +643,12 @@ function showRecord(){
 }
 async function render(options={}){
   const token=++navToken;
+  // A previous download count belongs to the view that produced it.
+  clearTimeout(toastTimer);
+  for(const el of $$('#notice.visible, .drawer-note.visible')){
+    el.classList.remove('visible');
+    el.textContent='';
+  }
   parseHash();
   if(searchBox.open)searchBox.close();
   hideNavigation();
@@ -696,6 +919,8 @@ drawer.addEventListener('cancel',e=>{e.preventDefault();closeDialog();});
 searchBox.addEventListener('cancel',e=>{e.preventDefault();closeDialog();});
 document.addEventListener('click',doClick);
 document.addEventListener('focusin',event=>{
+  const link=event.target.closest('.method nav a');
+  if(link&&getComputedStyle(link.closest('nav')).position==='sticky')link.scrollIntoView({block:'nearest'});
   // In the phone menu an open list stays open: closing it would move the item under the finger.
   if(!$('#header.is-open'))closeLists(event.target.closest('.nav-item'));
   if(!event.target.closest('#header')&&$('#header.is-open'))hideNavigation();

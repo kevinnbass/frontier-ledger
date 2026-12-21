@@ -203,7 +203,7 @@ function noteFor(r){
   if(r.source==='pac')return 'This amount comes from AnthroPAC’s own disbursement report. Recipient filings can use a different date or show a second entry for the same payment.';
   if(r.source==='ld')return 'The lobbyist listed this payee and honoree on an LD-203 disclosure. The study links the lobbyist to Anthropic in the quarter of the gift. These are personal funds.';
   if(r.source==='fecLobby')return 'This additional personal contribution comes from a receiving committee’s FEC report. The study matched the giver to a lobbyist working for Anthropic that quarter. '+ldCoverage[r.coverage]+(r.memo?' The committee marked this as a memo entry.':'');
-  if(r.source==='employee')return r.basis==='joint'?'The employee gave through a joint fundraising arrangement. The amount is the portion counted in this member’s profile. It can include money allocated to a party or other participants.':'The study classifies this as a direct contribution from a person who listed Anthropic as employer. A conduit can appear as the filer.';
+  if(r.source==='employee')return r.basis==='joint'?'The donor gave through a joint fundraising arrangement. The amount is the portion counted in this member’s profile. It can include money allocated to a party or other participants.':'The study counts this direct personal gift in its employee series. A conduit can appear as the filer.';
   if(networkTypes[r.channel])return r.channel==='t3b'?wideWarning:networkText;
   return outsideNotes[r.source]||'';
 }

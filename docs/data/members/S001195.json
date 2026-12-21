@@ -290,6 +290,56 @@
         "open": "#/member/smith-mo?view=public"
       }
     ],
+    "refund-checks": [
+      {
+        "return_key": "1977345/72/B-14058",
+        "pool_key": "C00563726/BURKE,SARAH",
+        "bioguide": "S001195",
+        "member": "Jason Smith",
+        "source": "Lobbyists",
+        "committee_id": "C00563726",
+        "filed_name": "Burke, Sarah",
+        "return_date": "2026-04-29",
+        "returned_usd": "4500.00",
+        "filing": "1977345",
+        "line": "72",
+        "transaction": "B-14058",
+        "schedule": "SB28A",
+        "candidate_lines": "1977345/5/A-14038",
+        "finding": "Separate receipt",
+        "explanation": "The PAC reports an April 29 receipt and return. The disclosure uses April 29. The member ledger cites the separate May 12 receipt for that amount. The earlier August 2025 gift is also separate.",
+        "exact_receipt_open": "false",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1977345.fec",
+        "additional_deduction_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-checks&entry=1977345%2F72%2FB-14058"
+      }
+    ],
+    "refund-pools": [
+      {
+        "pool_key": "C00563726/BURKE,SARAH",
+        "bioguide": "S001195",
+        "member": "Jason Smith",
+        "committee_id": "C00563726",
+        "source": "Lobbyists",
+        "contributor": "SARAH ROGERS BURKE",
+        "record_keys": "l-1c8070d6-9324-4f13-9415-24bcc0ab90fe-001-S001195|l-73b7b8bc-868a-48b2-9d06-8eb75bc2940c-001-S001195",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "report_numbers": "1878033|1881681|1889244|1893512|1896660|1904752|1912517|1915996|1922749|1926211|1928985|1938581|1948803|1955144|1969417|1977345|1984477|1999830|2008151|2013110|2031811|2036658|2054856",
+        "receipt_count": "3",
+        "return_count": "1",
+        "receipts_usd": "11500.00",
+        "returns_usd": "4500.00",
+        "kept_usd": "7000.00",
+        "ledger_usd": "7000.00",
+        "difference_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-pools&entry=C00563726%2FBURKE%2CSARAH"
+      }
+    ],
     "seats": [
       {
         "date": "2026-12-07",

@@ -20,16 +20,24 @@ const candidateDirectory = (() => {
   const office = {H:'House',S:'Senate'};
   const places = {...stateNames,GU:'Guam',VI:'Virgin Islands'};
   const seat = r=>office[r.office]+' · '+r.state+(r.office==='H'?'-'+r.district:'');
-  const roster = r=>r.bioguide?'Member':'Outside roster';
+  const seatHeld = m=>m.chamber==='Senate'?'Senate · '+m.state:m.seat;
+  const roster = r=>{
+    if(!r.bioguide)return 'Outside roster';
+    const m=members.get(r.bioguide);
+    const same=r.office==='S'?m.chamber==='Senate'&&r.state===m.state:m.seat===r.state+'-'+r.district;
+    return same?'Member':'Member · roster seat '+seatHeld(m);
+  };
   const partyNames = {DEM:'Democratic', REP:'Republican', IND:'Independent', DFL:'Democratic-Farmer-Labor', UNK:'Unknown'};
   const seatInfo = r=>[seat(r),r.party,roster(r)].join(' · ');
   const snap = givDate(summary.registration_snapshot);
   const giftStart = givDate(givQ.from);
   const giftEnd = givDate(summary.personal_reports_through);
   const pacEnd = givDate(summary.pac_reports_through);
-  const period = 'People who listed Anthropic as their employer gave the personal gifts. They date from '+giftStart+
-    ' onward and appear in reports received through '+giftEnd+'. The member records cover AnthroPAC payments through '+pacEnd+
-    '.'+(GIVING_HOLD?' Results are provisional.':'');
+  const peopleScope = givPeopleScope;
+  const dates = 'Gifts date from '+giftStart+' onward and appear in reports received through '+giftEnd+
+    '. The member records cover AnthroPAC payments through '+pacEnd+'.'+(GIVING_HOLD?' Results are provisional.':'');
+  const period = peopleScope+' '+dates;
+  const exportPeriod = period;
   const snapshot = 'Each campaign here links to one FEC candidate ID in the '+summary.cycle+' filing cycle. Office, district, party and roster reflect '+snap+'. Districts come from the dated FEC candidate file. The linked statements cover selected registration changes. Individual statements or payment reports can list another district.';
   const limitation = 'A dash in the PAC column means the source does not cover that candidate. A zero can mean no payment assigned or a payment canceled in full.';
   const reportRule = 'Last report covers only the entries counted here. We check when each filing first appeared in the daily FEC archive and show the latest of those dates. Registration statements and excluded gifts do not set this date. A conduit report, notice or adjustment can set it.';
@@ -43,9 +51,9 @@ const candidateDirectory = (() => {
   const giftNote = r=>r.line_nos.length?wordCount(r.gift_lines,'gift line')+(r.personal_net===0?' · fully offset':''):'No gift assigned';
   const csvName = 'giving-candidates';
   const download = rs=>exportButton(csvName,rs,exportRow,'Download CSV');
-  const sheet = make=>make('Federal candidates','Direct campaign entries by FEC candidate ID. '+period+' '+limitation,csvName,rows,exportRow);
+  const sheet = make=>make('Federal candidates','Direct campaign entries by FEC candidate ID. '+exportPeriod+' '+limitation,csvName,rows,exportRow);
   const guide = [
-    '• giving-candidates. '+period+' '+snapshot+' '+netRule+' '+limitation,
+    '• giving-candidates. '+exportPeriod+' '+snapshot+' '+netRule+' '+limitation,
     '• Use line_nos with giving-lines.line_no and pac_record_keys with contributions.record_key. A vertical bar separates keys. Use only the listed keys. '+basis+' '+groupRule,
     '• '+reportRule+' '+pacRule+' See the campaign directory at https://kevinnbass.github.io/frontier-ledger/'+href('federal',{view})+'.',
     '• AnthroPAC source '+candidateSources.pac_url,
@@ -163,7 +171,9 @@ const candidateDirectory = (() => {
   const flagged = r=>r.committee_id==='C00916437';
   const firstFiling=r=>r.line_nos.some(n=>String(n)===giving.memberNote.number);
   const amendment=r=>firstFiling(r)?federal.memberNote(r.line_nos.map(n=>byLine.get(String(n)))):'';
-  const alertLink = r=>firstFiling(r)?'<small class="cand-alert">'+anchor(path(r),'See amended filing','textlink')+'</small>':flagged(r)?'<small class="cand-alert">'+anchor(path(r),'See category exception','textlink')+'</small>':'';
+  const alertLink = r=>federal.marcusCampaign(r)?
+    '<small class="cand-alert">'+anchor(path(r),'Marcus · two payments, one gift','textlink')+'</small>':
+    firstFiling(r)?'<small class="cand-alert">'+anchor(path(r),'See amended filing','textlink')+'</small>':flagged(r)?'<small class="cand-alert">'+anchor(path(r),'See category exception','textlink')+'</small>':'';
   const positive = r=>esc(twoSources[r.source_overlap])+(r.source_rows!==r.source_overlap?'<small>Both have entries</small>':'');
   const lastFiled = r=>r.last_report_files.length===1?external(r.last_report_urls[0],date(r.last_report_archive_day),'textlink'):
     date(r.last_report_archive_day)+'<small>'+anchor(path(r),wordCount(r.last_report_files.length,'filing')+' on this day','textlink')+'</small>';
@@ -192,7 +202,7 @@ const candidateDirectory = (() => {
       <small>${giftNote(r)} · through ${giftEnd}</small>
       <dl><div><dt>AnthroPAC · net</dt><dd>${cash(r.pac_net)}</dd></div></dl>
       <small>${scopeNote(r)} · through ${pacEnd}</small>
-      <p>Sources · ${positive(r)}</p>${amendment(r)}${flagged(r)?categoryException():''}
+      <p>Sources · ${positive(r)}</p>${federal.marcusCampaign(r)?federal.marcusNote():''}${amendment(r)}${flagged(r)?categoryException():''}
       <p>Last report · ${date(r.last_report_archive_day)}</p><small>${latestReports(r)}</small>
       <div class="cand-open">${anchor(path(r),'Open records','textlink')}${external(r.candidate_url,'FEC candidate','textlink')}</div>
       </li>`;
@@ -246,6 +256,7 @@ const candidateDirectory = (() => {
       note(period+' '+basis)+note(netRule+' '+pacRule+' '+limitation)+note(groupRule)+
       note('The personal source uses itemized records. Some small direct gifts go unitemized. The study could not match '+
         count(givQ.unmatched)+' conduit refund lines to a gift. State gifts and later reports are outside its count.')+
+      (data.main.returnChecks?.tables?.length?note(link('methodology','How the study counts receipts and returns','textlink',{section:'returns'})):'')+
       note(reportRule)+note(external(federal.sourceRoot,'Personal gift study','textlink')+' · '+
         external(candidateSources.pac_url,'AnthroPAC payment lines','textlink')+' · '+
         link('ledger','Personal giving by category','textlink',{section:'giving'}))+
@@ -261,7 +272,8 @@ const candidateDirectory = (() => {
     const official=external(r.committee_url,comm,'textlink');
     const related=[spending.campaignLink(r),periodDirectory.reportLink(r.committee_id,'Full committee reports'),receiver&&link(federal.committeePath(receiver),'All personal entries for this committee','textlink'),
       payer?.payee&&link('recipient/'+payer.payee,'PAC payee in the member ledger','textlink')].filter(Boolean).join(' · ');
-    const member=r.bioguide?link('member/'+r.member_key,members.get(r.bioguide).name+' · Member profile','textlink'):'Outside roster';
+    const holder=members.get(r.bioguide);
+    const member=r.bioguide?'Seat held · '+esc(seatHeld(holder))+' · '+link('member/'+r.member_key,holder.name+' · Member profile','textlink'):'Outside roster';
     const kinds={P:'Principal campaign committee',A:'Authorized committee',historical:'Campaign at the time of the assigned gifts'};
     return fieldList([['Candidate',external(r.candidate_url,r.candidate_id,'textlink')+' · '+esc(place),true],
       ['Congress · '+snap,member,true],['Committee',official,true],['Designation',kinds[r.designation]],['Other records',related,true],
@@ -276,19 +288,102 @@ const candidateDirectory = (() => {
           '. Linkage IDs in order · '+esc(r.linkage_ids.join(', '))+'. Live files can change after the snapshot.')+
         (r.registration_files.length?note('Dated FEC statements · '+r.registration_files.map(id=>reportLink(id)).join(' · ')):''));
   }
+  // Show the signed campaign assignment and the actual filing side by side.
+  // Names are display fields only. The crosswalk and the FEC item key fix identity.
+  const rowNote=(key,html)=>html?'<small data-line-'+key+'="">'+html+'</small>':'';
+  const transaction=id=>'Transaction '+esc(id);
+  const linksTo=links=>links.filter(Boolean).join(' · ');
+  const mediaLink=(url,title)=>url&&external(url,title,'textlink');
+  function committeeContext(x,d){
+    const id=x.recipient_id, committee=receivers.get(id),filer=d.fec_filer_id;
+    const assigned=x.recipient_status==='study';
+    const source=assigned?'Study-assigned committee ID · '+id:
+      (filer===id?'Source committee and filer · ':'Source committee · ')+id;
+    const labels=[source];
+    if(assigned||filer!==id)labels.push('Filer · '+filer);
+    const caution=filer!==id?'This filing alone cannot establish what the campaign received or kept.':'';
+    const different=x.committee_name!==committee.name;
+    const when=committee.name_basis==='gift date';
+    const other=different?linksTo([
+      x.committee_name?(when?'Study line and Nov. 26, 2026 FEC file · ':'Study line · ')+esc(x.committee_name):'Committee name absent from study line',
+      (when?'Name at the gift date · ':'Directory name · ')+
+        (committee.name_url?mediaLink(committee.name_url,committee.name):esc(committee.name))
+    ]):'';
+    return rowNote('committee',linksTo(labels))+rowNote('alias',other)+rowNote('caution',caution);
+  }
+  function studyFields(x,d){
+    if(x.kind_of_row!=='gift line')return '';
+    const employer=x.employer_as_filed,occupation=x.occupation_as_filed;
+    const fields=linksTo([employer?'Employer · '+esc(employer):'The study line supplies no employer.',
+      occupation&&'Occupation · '+esc(occupation)]);
+    const a=federal.amendmentFor(x);
+    const original=a?'The study uses the original employer entry in FEC '+a.first_filed_report+
+      ', received '+longDate(a.first_filed_received)+'. '+reportLink(a.amended_report,'Amendment '+a.amended_report)+
+      ', received '+longDate(a.amended_received)+', lists '+esc(a.employer_amended)+' as employer.':'';
+    const later=d.fec_item_date&&d.fec_item_date!==x.date;
+    const share=later?'The committee recorded its share on '+date(d.fec_item_date)+'.':
+      x.filing_line_or_transaction.includes('share re-dated')?
+        'The committee recorded its share later. The source here gives no separate date.':'';
+    return rowNote('fields',fields)+rowNote('amendment',original)+
+      rowNote('share',share&&'The study uses the original gift date. '+share);
+  }
+  function receiptContext(p){
+    const negative=p.offset_schedule==='SA11AI';
+    const detail=(key,label,cents)=>linksTo([label+' '+cash(cents)+' on '+date(p[key+'_date']),
+      reportLink(p[key+'_file'],'FEC '+p[key+'_file']),esc(p[key+'_schedule']),
+      'Line '+esc(p[key+'_line']),transaction(p[key+'_transaction'])]);
+    return rowNote('receipt',detail('receipt','Receipt',p.receipt_cents))+
+      rowNote('offset',detail('offset',negative?'Negative receipt':'Refund',p.offset_cents))+
+      rowNote('net','The counted net already reflects this '+(negative?'negative entry.':'refund.')+
+        (p.amendment?' '+reportLink(p.amendment,'Amendment '+p.amendment)+' retains both entries.':''));
+  }
+  function signedContext(x){
+    if(x.kind_of_row==='refund taken out')return rowNote('refund','The study deducts this refund once, on the refund date.');
+    if(!x.usd_as_filed)return '';
+    const full=Math.round(Number(x.usd_as_filed)*100);
+    return rowNote('reference',x.kind_of_row==='cents of a filed amount'?
+      'For reference, the filing lists '+cash(full)+'. The study already counted '+cash(full-x.amount)+'. This adjustment restores only the cents.':
+      'The study counts part of the '+cash(full)+' earmark here. The campaign line accounts for the other part.');
+  }
+  function filingReference(x,d){
+    const source=x.filing_line_or_transaction;
+    const tag=source.match(/^line (?:\d+ )?([FS]\w+)(?: |;)/)?.[1];
+    const line=source.match(/(?:^(?:conduit refund )?line |;line_no )(\d+)\b/)?.[1]||
+      (x.kind_of_row==='cents of a filed amount'?source:'');
+    const bulk=source.match(/;bulk;indiv26-(\d+) line (\d+) sub_id (\d+)/);
+    const study=source.match(/(?:^|;)tran ([^ ;]+#[12])(?:;|$)/)?.[1];
+    return rowNote('filing',linksTo([tag&&esc(tag),line&&'Line '+esc(line),
+      d.fec_transaction_id?transaction(d.fec_transaction_id):'Conduit refund',
+      study&&'Study reference '+esc(study),
+      bulk&&'Bulk file '+bulk[1]+', line '+bulk[2]+', submission '+bulk[3]]));
+  }
+  function sourceLinks(x,d){
+    const original=x.fec_url;
+    const other=original!==d.fec_image_url&&original!==reportUrl(d.fec_file_number);
+    return rowNote('media',linksTo([mediaLink(d.fec_report_url,'Report'),
+      d.fec_image_url?mediaLink(d.fec_image_url,d.fec_image_scope==='transaction'?'Transaction image':'PDF from cover'):'Image unavailable',
+      other&&mediaLink(original,original.includes('api.open.fec.gov')?'FEC lookup · key may be needed':'FEC lookup'),
+      mediaLink(d.fec_index_url,'Filer index')]));
+  }
   function item(x,personal){
     const ref=personal?assignments.personal[x.line_no]:assignments.pac[x.id];
     const type=personal?x.kind_of_row:x.amount<0?'void':'payment';
-    const filedName=personal?x.name_as_filed||x.giver_key:x.recipient;
-    const donor=personal?link('giver/'+x.giver_id,filedName,'textlink'):esc(filedName);
+    const name=personal?(x.name_as_filed?'Filed name · ':'Study name group · ')+
+      link('giver/'+x.giver_id,x.name_as_filed||x.giver_key,'textlink'):esc(x.recipient);
     const dest=personal?personalLine(x,'Open line '+x.line_no):pacLine(x,'Open payment record');
     const original=personal?studyLink(x):external(sourceTable(x),'Study row','textlink');
-    const report=reportLink(ref.file_number,'FEC '+ref.file_number);
-    const more=(ref.supporting_files||[]).map(n=>' · '+reportLink(n,'Supporting file '+n)).join('');
-    return `<li data-candidate-item="${esc(personal?x.line_no:x.id)}">
-        <span>${date(x.date)}<small>${esc(type)}</small></span>
-        <span>${donor}<small>${dest} · ${original} · ${report}${more}</small></span>
-        <b>${cash(x.amount)}</b></li>`;
+    const d=personal&&federal.reportFields(x);
+    const pair=ref.receipt_pair;
+    const report=pair?'':reportLink(ref.file_number,'FEC '+ref.file_number);
+    const context=personal?studyFields(x,d)+committeeContext(x,d)+signedContext(x)+
+      (pair?receiptContext(pair):filingReference(x,d)):
+      rowNote('filing',linksTo(['Payee · '+esc(x.cid),'Filer · '+esc(x.filer),esc(x.schedule),'Line '+esc(x.line),transaction(x.tran)]));
+    const media=personal?sourceLinks(x,d):rowNote('media',linksTo([
+      mediaLink(fecPdf(x.filer,x.file),'Report'),mediaLink(archiveURL(x.file),'Daily archive (ZIP)')]));
+    return '<li data-candidate-item="'+esc(personal?x.line_no:x.id)+'">'+
+      '<span>'+date(x.date)+'<small>'+esc(type)+'</small></span>'+
+      '<span>'+name+context+rowNote('source',linksTo([dest,original,report]))+media+'</span>'+
+      '<b>'+cash(x.amount)+'</b></li>';
   }
   function itemList(rs,personal){
     const items=rs.slice().sort((a,b)=>sortText(b.date,a.date));
@@ -299,12 +394,12 @@ const candidateDirectory = (() => {
     '<div><dt>'+esc(label)+'</dt><dd>'+cash(amount)+'</dd></div>').join('')+'</dl>';
   function directGifts(r){
     const rs=r.line_nos.map(key=>byLine.get(key));
-    return band('Personal gifts')+caption('People who list Anthropic as employer. From '+giftStart+' in reports through '+giftEnd+'.')+
+    return band('Personal gifts')+caption(peopleScope+' From '+giftStart+' in reports through '+giftEnd+'. The bold amount is the signed amount counted.')+
       (rs.length?
         lineBreakdown([['Gift lines as counted',r.personal_gift_amount],['Separate refunds',r.personal_refunds],
           ['Duplicate shares removed',r.personal_shares],['Filed cents restored',r.personal_cents],['Personal net',r.personal_net]])+
         note(wordCount(r.gift_lines,'gift line')+' · '+wordCount(r.giver_count,'giver group')+' with a positive net. Some gifts already reflect refunds. Each separate adjustment appears once.')+
-        federal.splitNote(rs)+itemList(rs,true):note('No personal gift line was assigned to this campaign.'));
+        itemList(rs,true):note('No personal gift line was assigned to this campaign.'));
   }
   function directPAC(r){
     const rs=r.pac_record_keys.map(key=>recordIndex.get(key));
@@ -324,18 +419,20 @@ const candidateDirectory = (() => {
     }
     setTitle(r.name+' · Federal gifts');
     const identity=esc(seatInfo(r))+' · '+esc(r.candidate_id)+' · '+snap+' snapshot';
+    const filingNotes=federal.categoryNote(r.line_nos.map(k=>byLine.get(k)));
     return container(headline('Money  /  Federal gifts',r.name,identity,[shared(),download([r])])+nav+
       home('All candidates')+stats([
         entry('Personal gifts · net',cash(r.personal_net),giftNote(r)+' · through '+giftEnd),
         entry('AnthroPAC · net',cash(r.pac_net),scopeNote(r)+' · through '+pacEnd),
         entry('Giver groups',count(r.giver_count),'Positive personal net · through '+giftEnd)])+
-      note('People who list Anthropic as employer gave the personal gifts, dated '+giftStart+' onward. '+basis+' '+pacRule)+
-      amendment(r)+(flagged(r)?categoryException():'')+
+      note(peopleScope+' Gifts date from '+giftStart+' onward. '+basis+' '+pacRule)+
+      (filingNotes?'<div id="campaign-filings">'+filingNotes+'</div>':'')+
+      (flagged(r)?categoryException():'')+
       note('<b>Last report · '+date(r.last_report_archive_day)+'</b> · '+latestReports(r)+' · '+
         external(candidateSources.archive_url.replace('{yyyymmdd}',r.last_report_archive_day.replaceAll('-','')),'Daily archive (ZIP)','textlink')+
         '. Last transaction or adjustment · '+date(r.last_item_date)+'. '+reportRule)+
       authorizations(r)+directGifts(r)+directPAC(r)+method(!flagged(r)),'fed cand');
   }
   const render = nav=>query.candidate?detail(byID.get(query.candidate),nav):listing(nav);
-  return {render,search,sheet,guide,path,seatInfo,period,snapshot,limitation};
+  return {render,search,sheet,guide,path,seatInfo,peopleScope,period,snapshot,limitation};
 })();

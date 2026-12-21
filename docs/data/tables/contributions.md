@@ -4,7 +4,7 @@ Table `contributions` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member.
 
-Note: Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate.
+Note: Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. The study links donors in its employee series to Anthropic through their reported work. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table.
 
 - Rows: 2100
 - CSV: [contributions.csv](contributions.csv)

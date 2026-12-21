@@ -27,7 +27,7 @@ No joins are declared for this table.
 | seat | string | The member's seat on the November 26, 2026 roster: state and district for representatives (AL-04), state and Senate class for senators (CA-S3). |
 | chamber | string | The chamber the member sits in: House or Senate. |
 | party | string | The member's party letter: D, R or I. |
-| employee_net_usd | usd | Net total of gifts from people who listed Anthropic as employer to this member's committees, refunds and reversals subtracted; zero means no positive net amount. |
+| employee_net_usd | usd | Net personal gifts to this member’s committees in the study’s Anthropic employee series after refunds and reversals. Zero means no positive net amount. |
 | pac_net_usd | usd | Net total of AnthroPAC's own disbursements to this member's committees, its void entries subtracted; zero means no positive net amount. |
 | lobbyist_net_usd | usd | Net total of personal gifts by lobbyists named for Anthropic in the quarter of the gift, to this member's committees, partial refunds subtracted; each lobbyist's gift is that lobbyist's own. |
 | records | integer | Number of rows of the contributions table that belong to this member. |

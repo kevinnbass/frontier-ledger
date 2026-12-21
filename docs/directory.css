@@ -71,3 +71,68 @@ tfoot{font-weight:620;background:#f1efe8}
 .index-note blockquote{margin:.35em 0;font:1.12rem/1.5 Newsreader,Georgia,serif;max-width:70ch}
 @media screen and (min-width:676px),print{.text-cells th:first-child{width:52%}}
 .text-cells td,.text-cells thead th:not(:first-child){text-align:left;white-space:normal;overflow-wrap:anywhere}
+
+/* Text edition. The same links and records work with CSS disabled. */
+body{overflow-wrap:anywhere}
+h1{margin:1.25rem 0 .6rem;font-size:clamp(2.5rem,6.4vw,4.8rem);text-wrap:balance}
+h2{margin:0 0 .8rem;font-size:clamp(1.7rem,4vw,2.15rem)}
+h3{margin:.25rem 0;font-size:1rem;font-weight:650;line-height:1.4}
+section,footer{margin:2.25rem 0 0;padding:1.2rem 0 0}
+.part{margin:0;padding:0;border:0}
+footer{margin-bottom:2rem;border-top:2px solid}
+footer p,.sources,.rules p,.range{color:#465760;font-size:.92rem}
+footer nav,nav.jump,.parts{border:none;padding:0;margin:.7rem 0;font-size:.96rem;line-height:1.4}
+.jump a,.parts a,.parts span,.states a,footer a{display:inline-block;padding-block:.3rem}
+.jump{gap:.25rem 1.1rem}
+main>.jump:first-child{margin:1rem 0}
+.parts{gap:.4rem}
+.parts a,.parts [aria-current]{text-align:center;min-width:2.1rem;border:1px solid #c6c9c5}
+.parts [aria-current]{background:#17252d;color:#faf9f5;border-color:#17252d}
+.range{margin:.25rem 0 .75rem;font-weight:580}
+.eyebrow{margin:1.4rem 0 0;color:#7c301f;font-weight:650;text-transform:uppercase;font-size:.8rem;letter-spacing:.14em}
+.eyebrow+h1{margin-top:.35rem}
+.intro{max-width:66ch;font-size:clamp(1rem,2.6vw,1.15rem)}
+.chapters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));align-items:start;gap:1.15rem 1.5rem}
+.chapters>div{border-top:1px solid #d8d7d1;padding-top:.55rem;break-inside:avoid}
+.chapter{display:block;line-height:1.45;padding:.32rem 0}
+.chapter:first-child{font-weight:580}
+.chapters h3~a{font-size:.91rem}
+[id]:target{background:#f0ece0}
+a:focus-visible{outline:2px solid #973817;outline-offset:4px}
+.entries .explore{display:inline-block;font:500 .77rem/1.35 Inter,Arial,sans-serif;color:#883418;letter-spacing:0;text-decoration-color:currentColor}
+.script-note{margin:.6rem 0;color:#465760;font-size:.92rem}
+.part a[href^="./index.html#/"]:not(.compact)::after,
+a[href^="?explore=1#/"]:not(.compact)::after{content:' ↗'}
+.entries .compact{min-width:1.35em;text-align:center;font-size:.92rem;line-height:1.6;text-decoration:none}
+.entries .index-note h2,.file h2{margin:0;font:600 1.04rem/1.5 Inter,Arial,sans-serif;letter-spacing:-.01em}
+.entries .index-note p{margin:.25rem 0 0}
+.index-note blockquote{font-size:1.25rem}
+.rules{margin-top:2rem;padding-top:1.15rem;border-top:1px solid #d8d7d1}
+.rules h2{font-size:1.65rem}
+.roster>div,.file{padding:.65rem 0;border-bottom:1px solid #d8d7d1;break-inside:avoid}
+.roster p{margin:0;line-height:1.9}
+.roster p a,.file h2 a{color:#17252d;text-decoration-color:#929997}
+.file{display:grid;gap:.2rem 1rem;grid-template-columns:3fr 2fr;align-items:baseline}
+.csv{font-size:.88rem}
+#studies h3{margin-top:1.4rem}
+#studies ul{margin:.5rem 0;padding-left:1.3rem}
+#studies li{max-width:68ch;margin:.5rem 0}
+@media screen and (max-width:675px){
+  header{padding:.9rem 0;gap:.4rem;font-size:.86rem}
+  .brand{font-size:1.45rem}
+  .file{display:block}
+  .chapters{gap:.5rem}
+  tr th:not(:first-child),tr td{flex:1 1 0;min-width:0}
+  td{white-space:normal;overflow-wrap:anywhere}
+}
+@media screen and (max-width:365px){
+  .jump{font-size:.91rem;gap:.2rem .95rem}
+  .brand{font-size:1.3rem}
+}
+@media print{
+  .explore,footer,nav.jump,.parts,.states{display:none!important}
+  .part{break-before:page}
+  .part h1{font-size:22pt}
+  .roster>div{break-inside:auto}
+  .chapters{display:block}
+}

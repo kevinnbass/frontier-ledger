@@ -2,6 +2,12 @@
   "name": "Frontier Ledger",
   "base": "https://kevinnbass.github.io/frontier-ledger/",
   "guide": "data/README.md",
+  "key_figures": {
+    "path": "key-figures.html",
+    "bytes": 41169,
+    "sha256": "17339d02563cbb329a040b142dd04371811b30b5f238b59ea997b9568f4e9e48",
+    "note": "Published study totals and rankings, with source links, periods and separate counting rules. Federal gifts and the contribution ledger overlap."
+  },
   "sources": {
     "study": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
     "study_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/4d38614a95f778aabb6dc822adfae0c09779f8a5",
@@ -48,6 +54,274 @@
         }
       ],
       "about": "Award amounts come from Coefficient Giving. The saved indexes sought one successful HTML capture per normalized address, subject to a result limit. Indexed links identify grant addresses. The page may show a different figure."
+    },
+    "staff_biographies": {
+      "edition": "2026-12-20",
+      "sha256": "07d5d097be41b7ed39bb99e0dc6b394b7f64bad339267f376454cf24828d5792",
+      "fields_sha256": "a3c3abd042f7d4ff9404c292f2804e3e7e4a1334fa14a7721ffd9cea5cf68c37",
+      "about": "Biographies at Apollo Research, Redwood Research and the UK and US institutes. A saved page dates the record. Roles can have ended or been held at different times.",
+      "documents": {
+        "AP": {
+          "url": "https://www.apolloresearch.ai/team",
+          "sha256": "139a917c3e32be72e74be78df0c2fa49540dd847c70e3a7a62a8695c58f1afda",
+          "date": "Undated"
+        },
+        "BENTON": {
+          "url": "https://metr.org/team/joe-benton/",
+          "sha256": "7079cebd6d481d7e3f5036eb82706996bf293b3ab04473e3a3f0f132e634f3c8",
+          "date": "Undated"
+        },
+        "BURNS": {
+          "url": "https://www.pcmag.com/news/trump-admin-axes-former-anthropic-researcher-leading-ai-safety-body",
+          "sha256": "6f9c1358da928fcaa06b569c0b2d69784027ad504a9627bf5f5fd108ed33b172",
+          "date": "2026-04-27 update"
+        },
+        "BURNSAPR": {
+          "url": "https://www.dailysignal.com/2026/04/23/trump-anthropic-researcher/",
+          "sha256": "9784296f808c45ccab1e2cd9eaf4eb5face8fed39121c6c408a81d52bd26f8eb",
+          "date": "2026-04-23"
+        },
+        "BURNSBIO": {
+          "url": "https://collinpburns.com/",
+          "sha256": "c4cf23d89158707102a4c2575830e1a3c8a2189008471d3bc8d74a5e96dec8a0",
+          "date": "Undated"
+        },
+        "CAMBRIDGE": {
+          "url": "https://mlatcl.github.io/people/nitarshan-rajkumar.html",
+          "sha256": "8dcee6960951df57685d01a17a91f98ac9257ce4bdfad9b27908b9028dc34123",
+          "date": "Undated"
+        },
+        "CHANDRA": {
+          "url": "https://rolemodel.beehiiv.com/",
+          "sha256": "3fce3bc1a8a211eb7bd03c756be457cf5cbb4723ae290d36668812fdd8493a6d",
+          "date": "Undated"
+        },
+        "CLIFFORD": {
+          "url": "https://www.matthewclifford.com/",
+          "sha256": "1d38bf08eaed38edc20b5d1a9f71fe9e9479ce15e2062e743693c1550d3096a1",
+          "date": "Undated"
+        },
+        "CONMY": {
+          "url": "https://arthurconmy.github.io/about/",
+          "sha256": "4d2fed5508dc28c81e61a7a8f6925617946709776ec2566e8a66570217d91bf8",
+          "date": "Undated"
+        },
+        "CONMYM": {
+          "url": "https://www.matsprogram.org/mentor/conmy",
+          "sha256": "f286651a36e1ea30ef58f9d741780ab9cdca05b75b8ac3d3fce2575bc48feda5",
+          "date": "Undated"
+        },
+        "COTRA": {
+          "url": "https://metr.org/team/ajeya-cotra/",
+          "sha256": "c5c9d127199faeca4fc71309a129c02c848543daa371d7d39057248c67592235",
+          "date": "Undated"
+        },
+        "COTRA17": {
+          "url": "https://web.archive.org/web/20170615161811/http://www.openphilanthropy.org/about/team",
+          "sha256": "12ef2209a237f5f4a2071fc62e1698db60c9c3abfd0c7b64a232aa8a77ff3827",
+          "date": "Wayback capture 2017-06-15 UTC"
+        },
+        "DAVIDSON": {
+          "url": "https://www.forethought.org/people/tom-davidson",
+          "sha256": "be5fdad58f487ad70a60f9889b436a51a69c36a85beb6d727ff3f798e640bd9f",
+          "date": "Undated"
+        },
+        "DUV": {
+          "url": "https://www.cs.toronto.edu/~duvenaud/resume.pdf",
+          "sha256": "6609bf04ce070c4d8737f44661ce2941b966c2251c217ef9cd672b26931c778e",
+          "date": "2026-12-02 CV update"
+        },
+        "EVANS": {
+          "url": "https://owainevans.github.io/",
+          "sha256": "fd81671a057841ebd1f166451b2e4906e1db01cee1b1e2837752073479e4b12c",
+          "date": "Undated"
+        },
+        "FINN": {
+          "url": "https://www.forethought.org/people/lukas-finnveden",
+          "sha256": "612780f0d0b07173f705188eb473e97ec759de102004bad25736a94201842cb7",
+          "date": "Undated"
+        },
+        "FINNTEAM": {
+          "url": "https://www.redwoodresearch.org/team/lukas-finnveden",
+          "sha256": "5d0941d9e7b77cebfd4f90e3e90fa5fa390e476f089c989abe4ece9fb244705f",
+          "date": "Undated"
+        },
+        "HU17": {
+          "url": "https://nathanhu0.github.io/files/cv.pdf",
+          "sha256": "9a4715ce8e00b21e85247531dc13ce2b78d1514b9f9d938c80a324434e512547",
+          "date": "Undated"
+        },
+        "HUANG": {
+          "url": "https://saffronhuang.com/",
+          "sha256": "c7d6a4a3d35d13401b1c7dde4ad75d87a75fc1e95f6e85506fcbf32e42ca24f8",
+          "date": "Undated"
+        },
+        "HUOCT": {
+          "url": "https://nathanhu0.github.io/files/cv.pdf",
+          "sha256": "e2616015b4312f12fda49f63d72c8b47c432de9cdaa9f1efb492cbd5a989f880",
+          "date": "No printed CV date, events 2022–2025"
+        },
+        "KARNOFSKY": {
+          "url": "https://cyber.harvard.edu/people/holden-karnofsky",
+          "sha256": "a4c196a030453896936163f3a893098ce3e3ad96be4de42bc5debd8955fe1c3e",
+          "date": "Undated"
+        },
+        "KAUFMANN": {
+          "url": "https://maxkaufmann.com/",
+          "sha256": "59b0238f502ddc6f76279697299095dae1dbb24b6309c6bb6338bc5e5df450e5",
+          "date": "Undated"
+        },
+        "KELLY": {
+          "url": "https://concordia.net/community/elizabeth-kelly/",
+          "sha256": "fb68e40272e35a07c9d8327f9a79595f81e81e8507b95dabdec0b426aedc58bb",
+          "date": "Undated"
+        },
+        "KELLYMAY": {
+          "url": "https://www.fastcompany.com/91328039/anthropic-hires-a-top-biden-official-to-lead-its-new-ai-for-social-good-team-exclusive",
+          "sha256": "ba19d0ce090ba52cd25cd2ae46c4d16a8366de62684577a1d8478d5e96d129e7",
+          "date": "2025-05-05"
+        },
+        "KHANNA": {
+          "url": "https://democrats-selectcommitteeontheccp.house.gov/sites/evo-subsites/democrats-selectcommitteeontheccp.house.gov/files/evo-media-document/8.13.26-khanna-letter-to-commerce-on-caisi.pdf",
+          "sha256": "0146c66da26ada89cb9ac04a57b77e77fcf7073d05c32460bb5d5d243b727b19",
+          "date": "2026-08-13"
+        },
+        "KORBAK": {
+          "url": "https://tomekkorbak.com/",
+          "sha256": "60b8df85ad6acde4f82e22449d962157f85b30734da841591c7c93bc7c72265b",
+          "date": "Undated"
+        },
+        "MENDEL": {
+          "url": "https://coefficientgiving.org/team/jake-mendel/",
+          "sha256": "e917875a7d7c9efd5d2126829dbe0b8558760f77c38f9b84ada52b746ab2202a",
+          "date": "Undated"
+        },
+        "NISTAPR": {
+          "url": "https://www.nist.gov/news-events/news/2024/04/us-commerce-secretary-gina-raimondo-announces-expansion-us-ai-safety",
+          "sha256": "4d0458c415e8388e38002aaa75ef2c1e52b0f5012585ac9e30542b4d94375266",
+          "date": "2024-04-16"
+        },
+        "NISTFEB": {
+          "url": "https://www.nist.gov/news-events/news/2024/02/us-commerce-secretary-gina-raimondo-announces-key-executive-leadership-us",
+          "sha256": "2bead40a5d7a7e18fa2ae438191806b07a938d46b2e63f99526d15cce59c9aed",
+          "date": "2024-02-07"
+        },
+        "OXFORD": {
+          "url": "https://aigi.ox.ac.uk/people/nitarshan-rajkumar/",
+          "sha256": "fd45f37b1dc4c948277ec7b7643c3f4211150d11ea22868b894d4456af039ac1",
+          "date": "Undated"
+        },
+        "R21": {
+          "url": "https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202203149349303980_public.xml",
+          "sha256": "562b58d0b38d6cbc604ef2e35da44ae16306fb8722355cc314c924430f611415",
+          "date": "Tax year 2021"
+        },
+        "R22": {
+          "url": "https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202323199349304867_public.xml",
+          "sha256": "7bbc503fd3c4c56b10968a62fd7c9bdd54dd6a152b42c026a5803bec74fb6981",
+          "date": "Tax year 2022"
+        },
+        "R22ARCH": {
+          "url": "https://web.archive.org/web/20220301173344/https://www.redwoodresearch.org/",
+          "sha256": "2c3bd00fb5df8c97465f09392331f5ee5905acb2e93de233d4af024401a1994f",
+          "date": "Wayback capture 2022-03-01 UTC"
+        },
+        "R23": {
+          "url": "https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202413209349327491_public.xml",
+          "sha256": "65e81bd527772e9cb68b20167bc4a5c71299272273c485ece58385c28360d49e",
+          "date": "Tax year 2023"
+        },
+        "R24": {
+          "url": "https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202503199349302920_public.xml",
+          "sha256": "ab71b7113874c9da8fd610db1ab63414e6029c0ca4b3ec3560aefc2d36fb70d4",
+          "date": "Tax year 2024"
+        },
+        "RAJKUMAR": {
+          "url": "https://x.com/Nitarshan",
+          "sha256": "092851c665fed73c5f4299d05744d2887598c85309ec3b31ec8f5fc6de0a6385",
+          "date": "2026-10-08 capture"
+        },
+        "REDTEAM": {
+          "url": "https://redteaming-gen-ai.github.io/",
+          "sha256": "8729212142e7c3f4ec5485b0983aa768a423288498b2aa5271113eb078013689",
+          "date": "NeurIPS workshop 2024"
+        },
+        "ROGERM": {
+          "url": "https://www.matsprogram.org/mentor/roger",
+          "sha256": "da66bff0bdf58c47d6149bfadb7d7c23f41c2803168f6ed7d0e2ac20331c6e31",
+          "date": "Undated"
+        },
+        "ROGERSEP": {
+          "url": "https://www.safer-ai.org/about",
+          "sha256": "30592d5a4765ff4c4bb0647016b3f686d345651022cc701dceb7a0e70264d295",
+          "date": "Undated"
+        },
+        "SACHAN": {
+          "url": "https://kshitijsachan.com/",
+          "sha256": "ebc97baec3fe7e7ef76ea8fb64d2c498be215a3fc3538ce711fdbd8b03da2fbe",
+          "date": "Undated"
+        },
+        "TOM23": {
+          "url": "https://web.archive.org/web/20231010192349/https://epochai.org/team",
+          "sha256": "9765678365c3a599d74abe7ae12fd96d0b1c35dc986b9f23a9563ef96c10df88",
+          "date": "Wayback capture 2023-10-10 UTC"
+        },
+        "TRUST": {
+          "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+          "sha256": "9e624da3f516ea426c546159cc20926d91d55ae92c5f17412a91cdd62b391cae",
+          "date": "2023-09-19 announcement with subsequent departures"
+        },
+        "TRUSTOCT": {
+          "url": "https://www.anthropic.com/news/the-long-term-benefit-trust",
+          "sha256": "e36ef882ba0220007920fa89733830518f799e9eac50524fb93f19c4343e915a",
+          "date": "2023-09-19 announcement, Oct 8 copy explicitly links the April 2024 change"
+        },
+        "TRUTH": {
+          "url": "https://truthful.ai/team/",
+          "sha256": "82902e99ce72ee851f25fb832d69879653b908d45cfce27ed660d01da4a5adf2",
+          "date": "Undated"
+        },
+        "UKSTART": {
+          "url": "https://www.gov.uk/government/news/prime-minister-launches-new-ai-safety-institute",
+          "sha256": "00f605fd25092114d5a6f537dc3613861b6f4a86bfc851d2e0800d954f1f56e1",
+          "date": "2023-11-02"
+        },
+        "UKTASK": {
+          "url": "https://www.gov.uk/government/publications/frontier-ai-taskforce-first-progress-report/frontier-ai-taskforce-first-progress-report",
+          "sha256": "7eb7400c07775adc7872c2508cf07645dbdb833de6de4ef3400a2381c8962671",
+          "date": "2023-09-07"
+        },
+        "WICHERS": {
+          "url": "https://scholar.google.com/citations?user=h99lYosAAAAJ&hl=en&cstart=0&pagesize=100",
+          "sha256": "29b7c0fb1ee134d42731a2edae21e643582602d494f6ee4b1012930c5c4e66a9",
+          "date": "Undated"
+        },
+        "WICHERSPDF": {
+          "url": "https://arxiv.org/pdf/2510.05024v1",
+          "sha256": "6884d7357e6df5a3c074918c4c854e7c81a60d5cea9f42595bd185fe8d7ebb17",
+          "date": "2025-10-06 version 1"
+        },
+        "YAHOO": {
+          "url": "https://www.yahoo.com/news/articles/trump-admin-axes-former-anthropic-142614250.html",
+          "sha256": "9df4fade701b665413859548044ec35c29b58c221252acc2a4c942dea41097ca",
+          "date": "2026-04-27"
+        },
+        "ZABEL": {
+          "url": "https://coefficientgiving.org/team/claire-zabel/",
+          "sha256": "5a2bcc6f66964d80f8751c0f949c96d9d7f261fc6544ac71303dee97fc2d2988",
+          "date": "Undated"
+        },
+        "ZIEGLER": {
+          "url": "https://aiwi.org/case-studies/right-to-warn-and-daniel-kokotajlo/",
+          "sha256": "a5b6a1831a9390febec922a9e96c34483509c60199806748466740cd4bc35736",
+          "date": "2026-03-24"
+        },
+        "ZIEGLER24": {
+          "url": "https://arxiv.org/html/2401.05566v3",
+          "sha256": "b8968152dd0acc4f32ce5145f2dfbbf1e5fb18b32b0ed80ab78446767d9696ac",
+          "date": "2024-01-17 version 3"
+        }
+      }
     },
     "safety_funders": {
       "sff": {
@@ -1253,6 +1527,15 @@
         }
       }
     },
+    "return_checks": {
+      "as_of": "2026-12-20",
+      "archive_through": "2026-12-09",
+      "study": "4d38614a95f778aabb6dc822adfae0c09779f8a5",
+      "federal": "0f689c336143c80369e2b74cca0f3b345b7da8db",
+      "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+      "edition_sha256": "7ac0bede1c1312bf317e80c307911dfa481ae396e9a23addfc24ec42e61eabbf",
+      "limits": "Selected committee reports, individual intermediary lines and dated supplements. Each table gives its coverage."
+    },
     "federal_gifts": {
       "revision": "0f689c336143c80369e2b74cca0f3b345b7da8db",
       "url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record"
@@ -1606,11 +1889,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "e52a2eea0485cf60e1e75370e4f092747a7db3241ca43e5a930326761475e3de",
+  "data_sha256": "ee33b8108fcc1e896ae9d5c81e59480ba2140348009a6222c7b81e25229fc6cc",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 3121693,
-    "sha256": "9853de94d2d89a3f5f9c758f960709c2b3471de2c83e98aca4cf6b5ac5065aa2"
+    "bytes": 3221162,
+    "sha256": "ac15da1436c4818ac3b5f45a2c02613ab66d13308b33f2bc8c2488949e22c546"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -1639,6 +1922,7 @@
       "house-appearances",
       "house-china-huang-interview",
       "house-intelligence-gifts",
+      "ld-checks",
       "letter-signers",
       "lutnick-comparison",
       "lutnick-hearing",
@@ -1646,6 +1930,8 @@
       "pfa-ads",
       "policy-overlap",
       "records-in-full",
+      "refund-checks",
+      "refund-pools",
       "seats",
       "slotkin-ai-committee",
       "staff-moves",
@@ -1662,6 +1948,8 @@
       "analysis/testing-group-grants.html",
       "analysis/coefficient-awards-traced.html",
       "analysis/ai-grants-by-year.html",
+      "analysis/ai-grants-by-year-part-2.html",
+      "analysis/ai-grants-by-year-part-3.html",
       "analysis/cset-three-records.html",
       "analysis/tim-scott-victory-fund.html",
       "analysis/times-spy-claim-sourcing.html",
@@ -1709,6 +1997,34 @@
       "analysis/anthropic-account-reports.html",
       "analysis/anthropic-own-rules.html"
     ],
+    "parts": {
+      "ai-grants-by-year": [
+        {
+          "page": "analysis/ai-grants-by-year.html",
+          "first_row": 1,
+          "last_row": 225,
+          "interactive_page": 1,
+          "bytes": 72378,
+          "sha256": "b10b1bcdae241ed93fd783a9d99327db93d2ba9085cfb6bf08c266a727df2cf8"
+        },
+        {
+          "page": "analysis/ai-grants-by-year-part-2.html",
+          "first_row": 226,
+          "last_row": 425,
+          "interactive_page": 10,
+          "bytes": 81927,
+          "sha256": "49f37354162ad4f2bf03be5facf6292f695e8362d8f8c32e8c70f5050a2fc4d1"
+        },
+        {
+          "page": "analysis/ai-grants-by-year-part-3.html",
+          "first_row": 426,
+          "last_row": 639,
+          "interactive_page": 18,
+          "bytes": 89940,
+          "sha256": "0ed45b5c57ad0cb376fdb021ca99adce60422787628d195bb400be227a4102fb"
+        }
+      ]
+    },
     "cards": [
       "assets/cards/testing-group-grants.png",
       "assets/cards/testing-group-grants.facts.json",
@@ -1879,12 +2195,12 @@
       "assets/cards/warner.png",
       "assets/cards/warner.facts.json"
     ],
-    "note": "Short analysis pages, one point each from the site's tables. data/briefs.js holds each page's filled text, every figure with how it was computed, and the table rows as shown."
+    "note": "The pages array lists every plain study file in reading order. For a divided table, the parts entry lists the addresses, inclusive row ranges and matching interactive pages by slug. Short analysis pages, one point each from the site's tables. data/briefs.js holds each page's filled text, every figure with how it was computed, and the table rows as shown."
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 33988608,
-    "sha256": "f69eb9386660a0f9f8911c663e460fdcaf9d47d1370d58b25ba92a12bbaad5ca",
+    "bytes": 34951168,
+    "sha256": "4daf96c0c6210ef7eb2c6421ce175dcccad4e173a28ec8fea35a113822e0186b",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -1894,11 +2210,13 @@
     "continued": [
       "members/banks-2.html",
       "members/cotton-2.html",
+      "members/guthrie-2.html",
       "members/husted-2.html",
       "members/lieu-2.html",
       "members/lujan-2.html",
       "members/moody-2.html",
       "members/obernolte-2.html",
+      "members/pappas-2.html",
       "members/ricketts-2.html",
       "members/rounds-2.html",
       "members/warner-2.html"
@@ -1907,7 +2225,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 596
+    "urls": 1114
   },
   "types": {
     "string": "Any text.",
@@ -1976,7 +2294,7 @@
         {
           "name": "employee_net_usd",
           "type": "usd",
-          "meaning": "Net total of gifts from people who listed Anthropic as employer to this member's committees, refunds and reversals subtracted; zero means no positive net amount."
+          "meaning": "Net personal gifts to this member’s committees in the study’s Anthropic employee series after refunds and reversals. Zero means no positive net amount."
         },
         {
           "name": "pac_net_usd",
@@ -2408,7 +2726,7 @@
           "meaning": "Address of the FEC bulk archive file holding the supporting report."
         }
       ],
-      "note": "Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate."
+      "note": "Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. The study links donors in its employee series to Anthropic through their reported work. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table."
     },
     {
       "name": "donors",
@@ -2544,13 +2862,13 @@
     {
       "name": "giving-by-category",
       "title": "Giving by category",
-      "one_row_is": "One category of recipient, with federal gifts from people who name Anthropic as employer from 2025 on, each gift once with the study’s recorded adjustments.",
+      "one_row_is": "One recipient category for personal gifts the study links to Anthropic through donors’ reported work. Each federal gift from 2025 onward counts once with the study’s recorded adjustments.",
       "page": null,
       "path": "data/tables/giving-by-category.csv",
       "about": "data/tables/giving-by-category.md",
       "rows": 10,
-      "bytes": 2594,
-      "sha256": "e02966498f0e3c8505556f53b4b8a70af1ee97c26c0a899481f2162d1bb7f17e",
+      "bytes": 2854,
+      "sha256": "6dcb9d4331b3a61722011e0667328e4ebe94db3ec2f85d867587f6c01c420100",
       "key": [
         "category_key"
       ],
@@ -2569,12 +2887,12 @@
         {
           "name": "record_donors_usd",
           "type": "usd",
-          "meaning": "Gifts by the record’s donors naming Anthropic as employer on the line, each counted once with the study’s recorded adjustments."
+          "meaning": "Personal gifts from the record’s donors in this category, each counted once with the study’s recorded adjustments."
         },
         {
           "name": "outside_the_record_usd",
           "type": "usd",
-          "meaning": "Gifts by people outside the record who name Anthropic as employer, after the study’s recorded adjustments. The reconciliation has a separate column."
+          "meaning": "Gifts from people outside the record, after the study’s recorded adjustments. The reconciliation has a separate column."
         },
         {
           "name": "first_filed_nov29_to_dec9_2026_usd",
@@ -2599,7 +2917,7 @@
         {
           "name": "lines",
           "type": "integer",
-          "meaning": "Number of filing lines in this category, 2025 on, that name Anthropic as employer, across all four parts; refund lines and lines of cents are not counted."
+          "meaning": "Number of gift lines in this category across all four parts from 2025 onward. Excludes signed adjustments for refunds, duplicate shares and cents."
         },
         {
           "name": "refunds_taken_out_usd",
@@ -2609,7 +2927,7 @@
         {
           "name": "basis",
           "type": "string",
-          "meaning": "The line names Anthropic as employer. Only adjustments recorded by the study enter the amount."
+          "meaning": "The study counts personal gifts from people it links to Anthropic through their reported work. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. Only adjustments recorded by the study enter the amount."
         },
         {
           "name": "dated_from",
@@ -2622,7 +2940,7 @@
           "meaning": "Last date of filings received that the table counts."
         }
       ],
-      "note": "The givers column counts study groups whose net is positive in each category. Do not add the counts across categories. See giving-givers for the keys and giving-lines for each original spelling. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. Section 20 of the study (Dec. 19, 2026) calls for the category on the gift date. It moved gifts to two campaign committees that later became hybrid PACs to Candidates not in Congress (category_key candidates). Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+      "note": "The givers column counts study groups whose net is positive in each category. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. Do not add the counts across categories. See giving-givers for the keys and giving-lines for each original spelling. The Members of Congress row is not the contribution ledger's employee series: the two have different dates and rules. Section 20 of the study (Dec. 19, 2026) calls for the category on the gift date. It moved gifts to two campaign committees that later became hybrid PACs to Candidates not in Congress (category_key candidates). Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-by-donor",
@@ -2683,7 +3001,7 @@
         {
           "name": "basis",
           "type": "string",
-          "meaning": "The basis the amount is counted on, in the study's words (since Dec. 18, 2026 also: cents of the filed amount, where the tables held whole dollars); bases must not be added together."
+          "meaning": "The study’s label for how it counted the amount. The study uses “names Anthropic on the line” for some entries with Anthropic under occupation, a variant spelling or both employer and occupation blank in the study table. Since Dec. 18, 2026 the study also lists cents where it held whole dollars. Keep the bases separate."
         },
         {
           "name": "lines",
@@ -2696,7 +3014,7 @@
           "meaning": "This person's gifts in this part, period, category and basis, as the study gives them."
         }
       ],
-      "note": "Keep this table and its bases separate. The donor label for members_other_lines means outside the Members row. For Matt Gallivan, the −$512 whole-dollar line with a blank employer records the same refund as the $512.83 return. This line sits outside the count. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+      "note": "Keep this table and its bases separate. The study uses “names Anthropic on the line” for some entries with Anthropic under occupation, a variant spelling or both employer and occupation blank in the study table. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. The donor label for members_other_lines means outside the Members row. For Matt Gallivan, the −$512 whole-dollar line with a blank employer records the same refund as the $512.83 return. This line sits outside the count. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-refunds",
@@ -2789,7 +3107,7 @@
     {
       "name": "giving-lines",
       "title": "Gifts and signed adjustments",
-      "one_row_is": "One gift line or one signed adjustment in the count of federal giving by people who name Anthropic as employer.",
+      "one_row_is": "One gift line or signed adjustment in the study’s count of federal gifts linked to Anthropic through donors’ reported work.",
       "page": "federal",
       "path": "data/tables/giving-lines.csv",
       "about": "data/tables/giving-lines.md",
@@ -3089,7 +3407,7 @@
           "meaning": "Public FEC filing index for the reporting committee. Look for fec_file_number if a direct link does not open."
         }
       ],
-      "note": "Gifts are personal funds. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published. See also line 1361 for another nominee earmark under members_other_lines."
+      "note": "Gifts are personal funds. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published. See also line 1361 for another nominee earmark under members_other_lines."
     },
     {
       "name": "giving-recipients",
@@ -3175,7 +3493,7 @@
           "meaning": "Net counted amount assigned to this committee across categories."
         }
       ],
-      "note": "Committees can appear in more than one category. A conduit may hold money for someone else. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+      "note": "Committees can appear in more than one category. A conduit may hold money for someone else. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. The nine cents corrections without a unique committee add $4.54 to the gift lines and giver totals. The FEC committee master supplies 37 labels from its Nov. 26, 2026 snapshot. Labels follow the published study. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-givers",
@@ -3251,7 +3569,7 @@
           "meaning": "Signed net dollars in giving-lines for this study key."
         }
       ],
-      "note": "A name can refer to more than one person. One person may appear under more than one key. Use giver_id to count groups across all categories. Distinct display names and spellings on the original lines are different measures. Counted dollars already include adjustments. Do not combine these figures with the separate whole-person basis. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+      "note": "A name can refer to more than one person. One person may appear under more than one key. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. Use giver_id to count groups across all categories. Distinct display names and spellings on the original lines are different measures. Counted dollars already include adjustments. Do not combine these figures with the separate whole-person basis. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-giver-ranks",
@@ -3473,7 +3791,7 @@
           "meaning": "Committee at position 3 by net dollars. Signed amount assigned to that committee."
         }
       ],
-      "note": "Amounts are dollars including signed adjustments. Category columns partition the net. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+      "note": "Amounts are dollars including signed adjustments. Category columns partition the net. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. The three leading committees are ranked by net, ties by FEC ID. Committees without a unique ID do not enter the leaders. Candidate counts cover only study-identified members. Equal net amounts tie, with the next position skipped. These rows summarize giving-lines. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "giving-candidates",
@@ -3765,7 +4083,7 @@
           "meaning": "FEC committee page. Names and types can change after the gift."
         }
       ],
-      "note": "Office, district, party and roster as of Nov. 26, 2026. The master election year can differ from the cycle and the gift designation. Personal gifts by people who list Anthropic as employer, from Jan. 1, 2025 in reports received through Dec. 9, 2026. AnthroPAC payment reports through Nov. 23, 2026 cover the member series only. Blank PAC fields mean outside that source. Zero may mean no assigned payment or full cancellation. source_overlap uses positive net amounts, source_rows uses presence before offsets. Keep the two sources separate. Split line_nos and pac_record_keys on | to match giving-lines.line_no and contributions.record_key. Only those keys count. Rows 587 and 1359 each count part of one Craig earmark. Joint, leadership, shared and conflicting registrations stay outside the direct totals. The published Other PACs category retains three June gifts to C00916437, then a Senate campaign committee. Last report covers only the entries counted here. We check when each filing first appeared in the daily FEC archive and show the latest of those dates. Registration statements and excluded gifts do not set this date. A conduit report or notice can set it. Districts come from the dated FEC candidate file. The linked statements cover selected registration changes. Individual statements or payment reports can list another district. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
+      "note": "Office, district, party and roster as of Nov. 26, 2026. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. The master election year can differ from the cycle and the gift designation. The study counts personal gifts from people it links to Anthropic through their reported work. Gifts date from Jan. 1, 2025 in reports received through Dec. 9, 2026. AnthroPAC payment reports through Nov. 23, 2026 cover the member series only. Blank PAC fields mean outside that source. Zero may mean no assigned payment or full cancellation. source_overlap uses positive net amounts, source_rows uses presence before offsets. Keep the two sources separate. Split line_nos and pac_record_keys on | to match giving-lines.line_no and contributions.record_key. Only those keys count. The study counts rows 587 and 1359 as parts of one Craig earmark. ActBlue names Evans for the full amount. The campaign receipt in his name shows half and does not cite ActBlue’s transaction ID. The election field reads P2025 on ActBlue’s payment and P2026 on Craig’s receipt. ActBlue’s receipt leaves that field blank. Craig’s campaign reports examined here cover transactions through September 30, 2026. Joint, leadership, shared and conflicting registrations stay outside the direct totals. The published Other PACs category retains three June gifts to C00916437, then a Senate campaign committee. Last report covers only the entries counted here. We check when each filing first appeared in the daily FEC archive and show the latest of those dates. Registration statements and excluded gifts do not set this date. A conduit report or notice can set it. Districts come from the dated FEC candidate file. The linked statements cover selected registration changes. Individual statements or payment reports can list another district. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published."
     },
     {
       "name": "anthropac-by-recipient-type",
@@ -4595,6 +4913,1138 @@
       "note": "FEC electronic archives from January 1, 2025 through December 9, 2026. Each pair covers the full dates shown, including earlier starts for periods ending in 2025. The two amounts cover the whole committee, including whatever transfers it reported. Never add them to each other, to individual gifts or ads, or across linked committees. Blank amounts are unavailable. A filing gap alone does not show that a report was due. Read only the period fields. Keep selected transactions and cumulative amounts separate. A date overlap identifies a period only. Use the original report citations for individual gifts."
     },
     {
+      "name": "ld-checks",
+      "title": "Disclosure allocations",
+      "one_row_is": "One member allocation from a personal LD-203 item without an earlier receipt match to an FEC committee ID.",
+      "page": "methodology",
+      "path": "data/tables/ld-checks.csv",
+      "about": "data/tables/ld-checks.md",
+      "rows": 135,
+      "bytes": 182271,
+      "sha256": "3ddf11a955299281ebbbbb6989356a2fe022d50af545b20cb061a675fb94d3a7",
+      "key": [
+        "record_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 135,
+          "unmatched": 0,
+          "note": "Existing member credit. This does not identify the payee."
+        },
+        {
+          "columns": [
+            "record_key"
+          ],
+          "table": "contributions",
+          "to": [
+            "record_key"
+          ],
+          "matched": 135,
+          "unmatched": 0,
+          "note": "One allocation in the ordinary member ledger."
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_key",
+          "type": "id",
+          "meaning": "Member ledger entry key. Blank on related lines outside the retained member amount."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide ID of the member credited under the study rules."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Member credited under the study rules. A committee may have several beneficiaries."
+        },
+        {
+          "name": "lobbyist",
+          "type": "string",
+          "meaning": "Lobbyist name on the personal contribution disclosure."
+        },
+        {
+          "name": "registrant",
+          "type": "string",
+          "meaning": "Registered firm attached to the disclosure. A committee can report another employer."
+        },
+        {
+          "name": "item",
+          "type": "id",
+          "meaning": "LD-203 filing identifier and item position. Two member allocations share one joint item."
+        },
+        {
+          "name": "item_position",
+          "type": "integer",
+          "meaning": "Position starting at one in the contribution items on the disclosure."
+        },
+        {
+          "name": "payee",
+          "type": "string",
+          "meaning": "Payee printed on the LD-203 item, retained even when identification remains open."
+        },
+        {
+          "name": "honoree",
+          "type": "string",
+          "meaning": "Honoree printed on the LD-203 item. This does not establish who received the money."
+        },
+        {
+          "name": "disclosure_date",
+          "type": "date",
+          "meaning": "Date on the LD-203 contribution item. Other records can give a different date."
+        },
+        {
+          "name": "disclosed_usd",
+          "type": "usd",
+          "meaning": "Full amount of the LD-203 item, repeated for the two shares of one joint gift."
+        },
+        {
+          "name": "allocated_usd",
+          "type": "usd",
+          "meaning": "Amount of this item credited to this member in contributions."
+        },
+        {
+          "name": "disclosure_url",
+          "type": "url",
+          "meaning": "Public LD-203 disclosure. Locate the contribution by its item position."
+        },
+        {
+          "name": "study_url",
+          "type": "url",
+          "meaning": "Public study record for the member entry at the revision used here."
+        },
+        {
+          "name": "receipt_result",
+          "type": "string",
+          "meaning": "How the identified records compare. An agreement on date and amount alone is insufficient."
+        },
+        {
+          "name": "receipt_note",
+          "type": "string",
+          "meaning": "Reason and limits of the receipt comparison, including other payees and transfers."
+        },
+        {
+          "name": "identity_note",
+          "type": "string",
+          "meaning": "Name, firm or other identity evidence and qualifications."
+        },
+        {
+          "name": "return_note",
+          "type": "string",
+          "meaning": "Whether the checked records establish another return for the disclosed gift."
+        },
+        {
+          "name": "receipt_date",
+          "type": "date",
+          "meaning": "Individual receipt date in the compared filing. It can differ from a memo or disclosure."
+        },
+        {
+          "name": "receipt_usd",
+          "type": "usd",
+          "meaning": "Compared receipt amount, combining its split lines before comparison where applicable."
+        },
+        {
+          "name": "earmark_date",
+          "type": "date",
+          "meaning": "Date on the intermediary’s earmark entry where cited."
+        },
+        {
+          "name": "description_date",
+          "type": "date",
+          "meaning": "Date printed within a purpose or memo on the compared individual receipt."
+        },
+        {
+          "name": "memo_date",
+          "type": "date",
+          "meaning": "Date field of a linked intermediary memo on the recipient report. May describe an aggregate."
+        },
+        {
+          "name": "examined_ids",
+          "type": "list",
+          "meaning": "FEC committee IDs examined. Inclusion need not establish the payee. A vertical bar separates values."
+        },
+        {
+          "name": "period_start",
+          "type": "date",
+          "meaning": "Start of the recipient comparison. For the earlier cohort this is the earliest relevant date in the linked records."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last covered date of the comparison interval or reporting period. Later filings can exist."
+        },
+        {
+          "name": "period_note",
+          "type": "string",
+          "meaning": "Coverage qualifications for the named committee or related identifications."
+        },
+        {
+          "name": "report_numbers",
+          "type": "list",
+          "meaning": "Selected recipient report numbers for the interval, grouped by committee in examined order. A vertical bar separates values."
+        },
+        {
+          "name": "primary_url",
+          "type": "url",
+          "meaning": "FEC report for the comparison, which may show only a related transaction."
+        },
+        {
+          "name": "attribution_dates",
+          "type": "list",
+          "meaning": "Dates of any downstream attribution memos on a pooled transfer. A vertical bar separates values."
+        },
+        {
+          "name": "comparison_count",
+          "type": "integer",
+          "meaning": "Number of ld-evidence records for this allocation, including other-party comparisons."
+        },
+        {
+          "name": "additional_deduction_usd",
+          "type": "usd",
+          "meaning": "Additional member deduction established by this comparison. Zero leaves prior entries intact."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "Keep payee and honoree separate. A joint item has two allocations. Use allocated_usd once per record_key. A comparison does not change the disclosure. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
+      "name": "ld-evidence",
+      "title": "Filing comparisons",
+      "one_row_is": "One FEC entry compared with one disclosure allocation, including other donors, memos and earlier versions.",
+      "page": "methodology",
+      "path": "data/tables/ld-evidence.csv",
+      "about": "data/tables/ld-evidence.md",
+      "rows": 433,
+      "bytes": 260701,
+      "sha256": "6e10e1393d6aa6f71a4cd8cbdef249919ac7057f1522b02bd39306c764cc68aa",
+      "key": [
+        "record_key",
+        "filing",
+        "transaction"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "record_key"
+          ],
+          "table": "ld-checks",
+          "to": [
+            "record_key"
+          ],
+          "matched": 433,
+          "unmatched": 0,
+          "note": "Several comparisons can apply to one allocation."
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_key",
+          "type": "id",
+          "meaning": "Member ledger entry key. Blank on related lines outside the retained member amount."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "How this filing entry is used. Individual receipts, memos and transfers can overlap."
+        },
+        {
+          "name": "filing",
+          "type": "id",
+          "meaning": "FEC electronic filing number for this record."
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "meaning": "Physical line counting the electronic filing header as one, where located."
+        },
+        {
+          "name": "transaction",
+          "type": "id",
+          "meaning": "Transaction ID as reported within the indicated filing."
+        },
+        {
+          "name": "schedule",
+          "type": "id",
+          "meaning": "FEC schedule and line code, when recorded."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the filer of this entry or the account being compared."
+        },
+        {
+          "name": "filed_name",
+          "type": "string",
+          "meaning": "Name from the filed contributor or payee fields. A comparison may identify another party."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Transaction date from the filing entry."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount on this filing entry. Memos and related records are separate from the gift."
+        },
+        {
+          "name": "election",
+          "type": "id",
+          "meaning": "Election designation where filed. P and G refer to primary and general elections."
+        },
+        {
+          "name": "employer",
+          "type": "string",
+          "meaning": "Employer field on the compared filing when present."
+        },
+        {
+          "name": "occupation",
+          "type": "string",
+          "meaning": "Occupation field on the compared filing when present."
+        },
+        {
+          "name": "reference",
+          "type": "id",
+          "meaning": "Related transaction ID where given, including references to memos or pooled transfers."
+        },
+        {
+          "name": "memo",
+          "type": "string",
+          "meaning": "Memo text from the filing entry where recorded."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "Reported purpose text from the entry where recorded."
+        },
+        {
+          "name": "selected_filing",
+          "type": "id",
+          "meaning": "Filing used for this period. Earlier versions appear for comparison only."
+        },
+        {
+          "name": "detail",
+          "type": "string",
+          "meaning": "Reason for including a record or a qualification about the link."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "FEC electronic report containing this record."
+        },
+        {
+          "name": "image_url",
+          "type": "url",
+          "meaning": "FEC filing image for the cited entry where located."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "Join by record_key. The same transaction can appear for more than one allocation. Do not sum these comparisons. Blank line numbers leave a filing and transaction ID. These comparisons show selected fields. A blank here can have a value in the original filing. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
+      "name": "refund-checks",
+      "title": "Return questions",
+      "one_row_is": "One committee return compared with other receipts for the same donor and committee.",
+      "page": "methodology",
+      "path": "data/tables/refund-checks.csv",
+      "about": "data/tables/refund-checks.md",
+      "rows": 19,
+      "bytes": 13766,
+      "sha256": "7cd36c1f02bde6d1f0d6e6fbddfdab2074e9b70bcb828f753af738a11cfe514f",
+      "key": [
+        "return_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 19,
+          "unmatched": 0,
+          "note": "Member whose series is under comparison."
+        },
+        {
+          "columns": [
+            "return_key"
+          ],
+          "table": "refund-lines",
+          "to": [
+            "line_key"
+          ],
+          "matched": 19,
+          "unmatched": 0,
+          "note": "The filed Return entry."
+        },
+        {
+          "columns": [
+            "pool_key"
+          ],
+          "table": "refund-pools",
+          "to": [
+            "pool_key"
+          ],
+          "matched": 19,
+          "unmatched": 0,
+          "note": "A pool can cover more than one return."
+        }
+      ],
+      "columns": [
+        {
+          "name": "return_key",
+          "type": "id",
+          "meaning": "Committee return identified by filing, physical line and transaction ID."
+        },
+        {
+          "name": "pool_key",
+          "type": "id",
+          "meaning": "Key combining committee ID and donor for one set of receipts and returns."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide ID of the member credited under the study rules."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Member credited under the study rules. A committee may have several beneficiaries."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "meaning": "Member series under comparison, employees or lobbyists. Keep the two separate."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the filer of this entry or the account being compared."
+        },
+        {
+          "name": "filed_name",
+          "type": "string",
+          "meaning": "Name from the filed contributor or payee fields. A comparison may identify another party."
+        },
+        {
+          "name": "return_date",
+          "type": "date",
+          "meaning": "Return date on the cited committee or intermediary entry."
+        },
+        {
+          "name": "returned_usd",
+          "type": "usd",
+          "meaning": "Full amount on the return, shown as a positive number."
+        },
+        {
+          "name": "election",
+          "type": "id",
+          "meaning": "Election designation where filed. P and G refer to primary and general elections."
+        },
+        {
+          "name": "filing",
+          "type": "id",
+          "meaning": "FEC electronic filing number for this record."
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "meaning": "Physical line counting the electronic filing header as one, where located."
+        },
+        {
+          "name": "transaction",
+          "type": "id",
+          "meaning": "Transaction ID as reported within the indicated filing."
+        },
+        {
+          "name": "schedule",
+          "type": "id",
+          "meaning": "FEC schedule and line code, when recorded."
+        },
+        {
+          "name": "candidate_lines",
+          "type": "list",
+          "meaning": "Receipt keys in refund-lines for this return. Alternatives apply when exact_receipt_open is true. A vertical bar separates values."
+        },
+        {
+          "name": "finding",
+          "type": "string",
+          "meaning": "How the committee return relates to the receipts in this group."
+        },
+        {
+          "name": "explanation",
+          "type": "string",
+          "meaning": "Reasons for the result and any competing reading of the dates or references."
+        },
+        {
+          "name": "exact_receipt_open",
+          "type": "boolean",
+          "meaning": "True if the compared evidence leaves two possible receipt assignments."
+        },
+        {
+          "name": "study_dates",
+          "type": "list",
+          "meaning": "Retained receipt dates under the published treatment in an open case. Repeated dates are distinct entries. A vertical bar separates values."
+        },
+        {
+          "name": "alternative_dates",
+          "type": "list",
+          "meaning": "Retained receipt dates under the other assignment in an open case. A vertical bar separates values."
+        },
+        {
+          "name": "period_start",
+          "type": "date",
+          "meaning": "First day of the comparison interval or reporting period for this row."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last covered date of the comparison interval or reporting period. Later filings can exist."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "FEC electronic report containing this record."
+        },
+        {
+          "name": "study_returned_lines",
+          "type": "list",
+          "meaning": "Receipt keys treated as returned in the published balance for an open case, including any separate return. A vertical bar separates values."
+        },
+        {
+          "name": "study_retained_lines",
+          "type": "list",
+          "meaning": "Receipt keys retained in the published balance for an open case. A vertical bar separates values."
+        },
+        {
+          "name": "alternative_returned_lines",
+          "type": "list",
+          "meaning": "Receipt keys treated as returned under the other possible assignment in this group. A vertical bar separates values."
+        },
+        {
+          "name": "alternative_retained_lines",
+          "type": "list",
+          "meaning": "Receipt keys retained under the other possible assignment in this group. A vertical bar separates values."
+        },
+        {
+          "name": "additional_deduction_usd",
+          "type": "usd",
+          "meaning": "Additional member deduction established by this comparison. Zero leaves prior entries intact."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "See refund-pools for the balance. Two returns can share a balance. Alternative dates describe the same dollars. The exact receipt can remain open. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
+      "name": "refund-pools",
+      "title": "Donor and committee balances",
+      "one_row_is": "One donor and one committee across the receipts and returns examined for a balance.",
+      "page": "methodology",
+      "path": "data/tables/refund-pools.csv",
+      "about": "data/tables/refund-pools.md",
+      "rows": 18,
+      "bytes": 8497,
+      "sha256": "e0f4d1955790b093ff6cfc9039ea38f1f5ae51243e543fd0dc318cfdefcf408f",
+      "key": [
+        "pool_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 18,
+          "unmatched": 0,
+          "note": "Member linked to the committee balance."
+        }
+      ],
+      "columns": [
+        {
+          "name": "pool_key",
+          "type": "id",
+          "meaning": "Key combining committee ID and donor for one set of receipts and returns."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide ID of the member credited under the study rules."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Member credited under the study rules. A committee may have several beneficiaries."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the filer of this entry or the account being compared."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "meaning": "Member series under comparison, employees or lobbyists. Keep the two separate."
+        },
+        {
+          "name": "contributor",
+          "type": "string",
+          "meaning": "Contributor name on the corresponding ledger entry."
+        },
+        {
+          "name": "record_keys",
+          "type": "list",
+          "meaning": "Matching positive record_key values in contributions. Shares can use the same filing. A vertical bar separates values."
+        },
+        {
+          "name": "period_start",
+          "type": "date",
+          "meaning": "First day of the comparison interval or reporting period for this row."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last covered date of the comparison interval or reporting period. Later filings can exist."
+        },
+        {
+          "name": "report_numbers",
+          "type": "list",
+          "meaning": "Selected recipient report numbers for the interval, grouped by committee in examined order. A vertical bar separates values."
+        },
+        {
+          "name": "receipt_count",
+          "type": "integer",
+          "meaning": "Count of Receipt lines included in this balance."
+        },
+        {
+          "name": "return_count",
+          "type": "integer",
+          "meaning": "Count of Return lines included in this balance."
+        },
+        {
+          "name": "receipts_usd",
+          "type": "usd",
+          "meaning": "Sum of Receipt amounts in refund-lines for this group."
+        },
+        {
+          "name": "returns_usd",
+          "type": "usd",
+          "meaning": "Sum of Return amounts in refund-lines before subtraction."
+        },
+        {
+          "name": "kept_usd",
+          "type": "usd",
+          "meaning": "Receipts minus returns within this group. This balance can agree even if the exact receipt remains open."
+        },
+        {
+          "name": "ledger_usd",
+          "type": "usd",
+          "meaning": "Sum of the linked member entries in contributions."
+        },
+        {
+          "name": "difference_usd",
+          "type": "usd",
+          "meaning": "Receipts less returns, minus the amount in the linked ledger entries."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "Sum Receipt lines and subtract Return lines in refund-lines once per pool_key. Compare kept_usd with ledger_usd. Keep employees and lobbyists separate. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
+      "name": "refund-lines",
+      "title": "Receipts, returns and related entries",
+      "one_row_is": "One filing entry used to check a donor and committee balance or explain a separate transaction.",
+      "page": "methodology",
+      "path": "data/tables/refund-lines.csv",
+      "about": "data/tables/refund-lines.md",
+      "rows": 70,
+      "bytes": 36035,
+      "sha256": "227bdd536da000874d307bb9845d251ebbeffb229aa728c0545e45e03afa11a0",
+      "key": [
+        "line_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "pool_key"
+          ],
+          "table": "refund-pools",
+          "to": [
+            "pool_key"
+          ],
+          "matched": 70,
+          "unmatched": 0,
+          "note": "Use only Receipt and Return for arithmetic."
+        },
+        {
+          "columns": [
+            "record_key"
+          ],
+          "table": "contributions",
+          "to": [
+            "record_key"
+          ],
+          "matched": 21,
+          "unmatched": 0,
+          "note": "Filled for a receipt supporting the retained member entry."
+        }
+      ],
+      "columns": [
+        {
+          "name": "pool_key",
+          "type": "id",
+          "meaning": "Key combining committee ID and donor for one set of receipts and returns."
+        },
+        {
+          "name": "line_key",
+          "type": "id",
+          "meaning": "Filing number, physical line and transaction ID of the evidence record."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "Receipt adds to the balance and Return subtracts from it. All other roles supply context only."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the filer of this entry or the account being compared."
+        },
+        {
+          "name": "filing",
+          "type": "id",
+          "meaning": "FEC electronic filing number for this record."
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "meaning": "Physical line counting the electronic filing header as one, where located."
+        },
+        {
+          "name": "transaction",
+          "type": "id",
+          "meaning": "Transaction ID as reported within the indicated filing."
+        },
+        {
+          "name": "schedule",
+          "type": "id",
+          "meaning": "FEC schedule and line code, when recorded."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Transaction date from the filing entry."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount on this filing entry. Memos and related records are separate from the gift."
+        },
+        {
+          "name": "election",
+          "type": "id",
+          "meaning": "Election designation where filed. P and G refer to primary and general elections."
+        },
+        {
+          "name": "filed_name",
+          "type": "string",
+          "meaning": "Name from the filed contributor or payee fields. A comparison may identify another party."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "Reported purpose text from the entry where recorded."
+        },
+        {
+          "name": "memo",
+          "type": "string",
+          "meaning": "Memo text from the filing entry where recorded."
+        },
+        {
+          "name": "reference",
+          "type": "id",
+          "meaning": "Related transaction ID where given, including references to memos or pooled transfers."
+        },
+        {
+          "name": "record_key",
+          "type": "id",
+          "meaning": "Member ledger entry key. Blank on related lines outside the retained member amount."
+        },
+        {
+          "name": "ledger_date",
+          "type": "date",
+          "meaning": "Date on the linked member entry. For an LD-203 allocation this is the disclosure date."
+        },
+        {
+          "name": "disclosure_item",
+          "type": "id",
+          "meaning": "LD-203 filing and item position corresponding to a retained lobbyist entry."
+        },
+        {
+          "name": "disclosure_url",
+          "type": "url",
+          "meaning": "Public LD-203 disclosure. Locate the contribution by its item position."
+        },
+        {
+          "name": "study_url",
+          "type": "url",
+          "meaning": "Public study record for the member entry at the revision used here."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "FEC electronic report containing this record."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "Only the Receipt and Return roles enter the balance. A service expense, a memo or a related payment does not count again. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
+      "name": "actblue-checks",
+      "title": "ActBlue receipt comparisons",
+      "one_row_is": "One ActBlue receipt ID cited by the study of federal gifts, with any member allocations using that receipt ID.",
+      "page": "methodology",
+      "path": "data/tables/actblue-checks.csv",
+      "about": "data/tables/actblue-checks.md",
+      "rows": 298,
+      "bytes": 155174,
+      "sha256": "70edf6aaf42193ce93167c3aa7844b8812f47fdc226a6de8a95cbfee2678da69",
+      "key": [
+        "receipt_transaction"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "receipt_filing"
+          ],
+          "table": "conduit-periods",
+          "to": [
+            "filing"
+          ],
+          "matched": 298,
+          "unmatched": 0,
+          "note": "ActBlue report used for the receipt."
+        },
+        {
+          "columns": [
+            "return_filing"
+          ],
+          "table": "conduit-periods",
+          "to": [
+            "filing"
+          ],
+          "matched": 3,
+          "unmatched": 0,
+          "note": "ActBlue report for a matched return, if any."
+        },
+        {
+          "columns": [
+            "gift_offset"
+          ],
+          "table": "giving-lines",
+          "to": [
+            "line_no"
+          ],
+          "matched": 2,
+          "unmatched": 0,
+          "note": "Negative line in the federal study where already counted."
+        },
+        {
+          "columns": [
+            "other_gift_line"
+          ],
+          "table": "giving-lines",
+          "to": [
+            "line_no"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "Separate campaign line for the other part of a gift."
+        },
+        {
+          "columns": [
+            "member_offset"
+          ],
+          "table": "contributions",
+          "to": [
+            "record_key"
+          ],
+          "matched": 1,
+          "unmatched": 0,
+          "note": "Negative entry already in the member ledger, where applicable."
+        }
+      ],
+      "columns": [
+        {
+          "name": "receipt_transaction",
+          "type": "id",
+          "meaning": "ActBlue receipt transaction ID from a federal study gift."
+        },
+        {
+          "name": "receipt_date",
+          "type": "date",
+          "meaning": "Individual receipt date in the compared filing. It can differ from a memo or disclosure."
+        },
+        {
+          "name": "filed_name",
+          "type": "string",
+          "meaning": "Name from the filed contributor or payee fields. A comparison may identify another party."
+        },
+        {
+          "name": "receipt_usd",
+          "type": "usd",
+          "meaning": "ActBlue amount before allocation to any shares or subtraction of returns."
+        },
+        {
+          "name": "earmark",
+          "type": "string",
+          "meaning": "Designation printed by ActBlue on the individual receipt."
+        },
+        {
+          "name": "study_filing",
+          "type": "id",
+          "meaning": "ActBlue filing number cited by the federal study, including earlier versions."
+        },
+        {
+          "name": "receipt_filing",
+          "type": "id",
+          "meaning": "ActBlue filing containing the receipt in the selected report series."
+        },
+        {
+          "name": "receipt_line",
+          "type": "integer",
+          "meaning": "Physical receipt line in the selected ActBlue report, starting at one."
+        },
+        {
+          "name": "gift_lines",
+          "type": "list",
+          "meaning": "Numbers in giving-lines citing this ActBlue receipt. Multiple entries can split one payment. A vertical bar separates values."
+        },
+        {
+          "name": "study_gift_usd",
+          "type": "usd",
+          "meaning": "Amount on the indicated study gift lines before offsets. A committee line can hold the other part."
+        },
+        {
+          "name": "record_keys",
+          "type": "list",
+          "meaning": "Matching positive record_key values in contributions. Shares can use the same filing. A vertical bar separates values."
+        },
+        {
+          "name": "member_filings",
+          "type": "list",
+          "meaning": "Original ActBlue filing pointers in contributions, in record_keys order. A vertical bar separates values."
+        },
+        {
+          "name": "other_gift_line",
+          "type": "id",
+          "meaning": "Committee line in giving-lines carrying the other part of a divided receipt."
+        },
+        {
+          "name": "return_transaction",
+          "type": "id",
+          "meaning": "ActBlue return ID with the same suffix as the receipt, if located."
+        },
+        {
+          "name": "return_filing",
+          "type": "id",
+          "meaning": "Selected ActBlue filing containing the matching return."
+        },
+        {
+          "name": "return_line",
+          "type": "integer",
+          "meaning": "Physical return line in that ActBlue report, starting at one."
+        },
+        {
+          "name": "return_date",
+          "type": "date",
+          "meaning": "Return date on the cited committee or intermediary entry."
+        },
+        {
+          "name": "returned_usd",
+          "type": "usd",
+          "meaning": "Full amount on the return, shown as a positive number."
+        },
+        {
+          "name": "return_memo",
+          "type": "string",
+          "meaning": "Memo on the ActBlue return entry, where available."
+        },
+        {
+          "name": "gift_offset",
+          "type": "id",
+          "meaning": "Federal study line number already subtracting the return, if any."
+        },
+        {
+          "name": "member_offset",
+          "type": "id",
+          "meaning": "Member ledger key already subtracting the return, if any."
+        },
+        {
+          "name": "receipt_url",
+          "type": "url",
+          "meaning": "FEC report containing the selected ActBlue receipt."
+        },
+        {
+          "name": "return_url",
+          "type": "url",
+          "meaning": "FEC report containing the ActBlue return with a corresponding transaction suffix."
+        },
+        {
+          "name": "result",
+          "type": "string",
+          "meaning": "What the matching identifier establishes and how the two studies treat the return."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "A matching return uses the same transaction suffix. Blank return fields leave other identifiers open. The two studies overlap. Do not add them. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
+      "name": "conduit-periods",
+      "title": "ActBlue and WinRed reports",
+      "one_row_is": "One intermediary filing and its coverage dates, type of check and counts where available.",
+      "page": "methodology",
+      "path": "data/tables/conduit-periods.csv",
+      "about": "data/tables/conduit-periods.md",
+      "rows": 42,
+      "bytes": 13918,
+      "sha256": "1fe6ee2273c89293667908a2ad043ea72942c3bb6c60e935db2b077481a27c96",
+      "key": [
+        "filing"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "conduit",
+          "type": "string",
+          "meaning": "Intermediary named on the report, ActBlue or WinRed."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the filer of this entry or the account being compared."
+        },
+        {
+          "name": "filing",
+          "type": "id",
+          "meaning": "FEC electronic filing number for this record."
+        },
+        {
+          "name": "period_start",
+          "type": "date",
+          "meaning": "First day of the comparison interval or reporting period for this row."
+        },
+        {
+          "name": "period_end",
+          "type": "date",
+          "meaning": "Last covered date of the comparison interval or reporting period. Later filings can exist."
+        },
+        {
+          "name": "amends",
+          "type": "id",
+          "meaning": "Earlier FEC report referenced for this amendment where applicable."
+        },
+        {
+          "name": "check_type",
+          "type": "string",
+          "meaning": "Scope of the comparison. Earlier name searches have more limited coverage."
+        },
+        {
+          "name": "refund_lines",
+          "type": "integer",
+          "meaning": "Individual nonmemo SB20 and SB28 lines screened across donors, where available."
+        },
+        {
+          "name": "negative_lines",
+          "type": "integer",
+          "meaning": "Individual nonmemo negative Schedule A lines screened across donors, where available."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "FEC electronic report containing this record."
+        },
+        {
+          "name": "methodology_url",
+          "type": "url",
+          "meaning": "Public methodology with the comparison rules, limits and links to the related tables."
+        },
+        {
+          "name": "entry_url",
+          "type": "url",
+          "meaning": "Link to this comparison row in the public evidence table."
+        }
+      ],
+      "note": "Name searches and transaction searches differ. Counts cover the individual lines screened in a report across donors. A blank count is unavailable. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns."
+    },
+    {
       "name": "panels",
       "title": "Panel directory",
       "one_row_is": "One committee, subcommittee or joint panel side, with its roster date and the summed net amounts of its matched members.",
@@ -4804,8 +6254,8 @@
       "path": "data/tables/bills.csv",
       "about": "data/tables/bills.md",
       "rows": 41,
-      "bytes": 13349,
-      "sha256": "5935195199e51025982a3973ee17515694cfbbeabdd49a8aa1fe861b7504b403",
+      "bytes": 13306,
+      "sha256": "811ffd07118b2df02dcb0527864fcc3ccc892fc75d58c1bb442dc731a3acfeea",
       "key": [
         "congress",
         "bill"
@@ -4873,8 +6323,8 @@
       "path": "data/tables/bill-roles.csv",
       "about": "data/tables/bill-roles.md",
       "rows": 506,
-      "bytes": 239060,
-      "sha256": "f6ed6951ad43b2c81969b329f822a40fef98fa159cb8813414e2b8f4a9d9fb79",
+      "bytes": 238974,
+      "sha256": "e4f483db94203f4f827a125ac95156d6a1a2a71247aee86e8c191b503316e1c6",
       "key": [
         "congress",
         "bill",
@@ -5092,8 +6542,8 @@
       "path": "data/tables/ai-bills.csv",
       "about": "data/tables/ai-bills.md",
       "rows": 601,
-      "bytes": 358410,
-      "sha256": "793c99df2496df782813a61f3d63df36fea253926a5e1d6d1539d52cabda76a0",
+      "bytes": 358359,
+      "sha256": "e89bd6e84e9d9de34450683aac694f31828dfbb6ba3682716270750fd6cfad84",
       "key": [
         "congress",
         "bill"
@@ -5224,7 +6674,7 @@
           "meaning": "Address of the bill on congress.gov."
         }
       ],
-      "note": "The bills table holds three groups that overlap. Use ai_words, chip_exports and named_in_anthropic_reports to separate them."
+      "note": "The measures fall into three overlapping groups. Use ai_words, chip_exports and named_in_anthropic_reports to separate them. H.R. 7757 in the 119th Congress is the KIDS Act. Safeguarding Adolescents From Exploitative BOTs Act names one part. The measure is included because reports name it."
     },
     {
       "name": "ai-bill-sponsors",
@@ -5873,12 +7323,12 @@
         {
           "name": "employees_gifts_usd",
           "type": "string",
-          "meaning": "Net total, in dollars, of gifts to the member's committees by people whose filing line names Anthropic as employer, refunds taken out; each gift is that person's own money; or the words not yet checked."
+          "meaning": "Net personal gifts in dollars to the member’s or candidate’s committees in the study’s employee series after refunds, or the words “not yet checked”. The study links donors in its employee series to Anthropic through their reported work."
         },
         {
           "name": "employees_giving",
           "type": "integer",
-          "meaning": "Number of different people whose filing names Anthropic as employer and who have a gift above zero to the member's committees; blank where employees' gifts are not yet checked."
+          "meaning": "For a member, the number of donor groups in the employee series with at least one positive gift to that member’s committees. For a candidate, the study’s reported donor count. Blank when employee gifts are not yet checked."
         },
         {
           "name": "largest_30_days_usd",
@@ -7599,8 +9049,8 @@
       "path": "data/tables/former-officials.csv",
       "about": "data/tables/former-officials.md",
       "rows": 58,
-      "bytes": 23679,
-      "sha256": "4c6b223117a9b7b9c95d98f8a468ca17961134008389705c2aa754fe6ba359cf",
+      "bytes": 23975,
+      "sha256": "19cefb4e1eb3ea704c7c0c5ecc8b3cbc5dbfae72d91046729186528a6afc1bbb",
       "key": [
         "person"
       ],
@@ -7902,8 +9352,8 @@
       "path": "data/tables/government-timeline.csv",
       "about": "data/tables/government-timeline.md",
       "rows": 47,
-      "bytes": 14762,
-      "sha256": "e08191348dcd0e65cde8a50e5f07b87e344a048145c4dfe7a49fc3b0a552999f",
+      "bytes": 15162,
+      "sha256": "71626e263b293f253a36b88613b901d506cc7b651b1717c3a31b6542a036d142",
       "key": [
         "date",
         "event"
@@ -8761,9 +10211,9 @@
       "page": "safety",
       "path": "data/tables/people-on-both-sides.csv",
       "about": "data/tables/people-on-both-sides.md",
-      "rows": 90,
-      "bytes": 16456,
-      "sha256": "1b796f2e251a83de76281b835634e7d8f29a94c7eda4b14449977918f1e36fd6",
+      "rows": 92,
+      "bytes": 22078,
+      "sha256": "6ff568f48acc8caf474e3067e125db1f4fe08d8c73112d3ca2b8ef912ae5c77e",
       "key": [
         "person",
         "group"
@@ -9256,9 +10706,9 @@
       "page": "people",
       "path": "data/tables/people.csv",
       "about": "data/tables/people.md",
-      "rows": 213,
-      "bytes": 32310,
-      "sha256": "f09cd41e77d4ae1e7247339e9edf69097194007c104e689c72a882622cfe885c",
+      "rows": 215,
+      "bytes": 33033,
+      "sha256": "a0d9b64718f18c372e04d77a01a4a3abe9b602c26cb7257bc7d90fc68e1d896d",
       "key": [
         "person_id"
       ],
@@ -9318,9 +10768,9 @@
       "page": "people",
       "path": "data/tables/people-roles.csv",
       "about": "data/tables/people-roles.md",
-      "rows": 465,
-      "bytes": 102860,
-      "sha256": "a470ecf2b443a7ef3022fc5e4cae1e3aff6b2d1ed8b4da73983eda4b92a161b0",
+      "rows": 469,
+      "bytes": 109126,
+      "sha256": "4f88e50e779097b9d8e09e071e07a5af787b22584587068dbcb92d2e5c817b20",
       "key": [
         "person_id",
         "where",
@@ -9335,7 +10785,7 @@
           "to": [
             "person_id"
           ],
-          "matched": 465,
+          "matched": 469,
           "unmatched": 0
         },
         {
@@ -9346,7 +10796,7 @@
           "to": [
             "organization_id"
           ],
-          "matched": 334,
+          "matched": 338,
           "unmatched": 0
         }
       ],
@@ -19713,12 +21163,585 @@
       ]
     }
   ],
+  "directory": {
+    "index": "directory.html",
+    "pages": [
+      "directory-members.html",
+      "directory-members-2.html",
+      "directory-members-3.html",
+      "directory-panels.html",
+      "directory-earlier.html",
+      "directory-donors.html",
+      "directory-payees.html",
+      "directory-payees-2.html",
+      "directory-outside.html",
+      "directory-federal-gifts.html",
+      "directory-federal-gifts-2.html",
+      "directory-federal-gifts-3.html",
+      "directory-federal-candidates.html",
+      "directory-federal-candidates-2.html",
+      "directory-spending.html",
+      "directory-pac-members.html",
+      "directory-pac-members-2.html",
+      "directory-pac-members-3.html",
+      "directory-pac-other.html",
+      "directory-committee-reports.html",
+      "directory-committee-reports-2.html",
+      "directory-committee-reports-3.html",
+      "directory-bills.html",
+      "directory-bills-2.html",
+      "directory-bills-3.html",
+      "directory-statements.html",
+      "directory-statements-2.html",
+      "directory-letters.html",
+      "directory-organizations.html",
+      "directory-background.html",
+      "directory-background-2.html",
+      "directory-background-3.html",
+      "directory-background-4.html",
+      "directory-background-5.html",
+      "directory-background-6.html",
+      "directory-background-7.html",
+      "directory-analysis.html",
+      "directory-analysis-2.html",
+      "directory-cards.html",
+      "directory-pages.html",
+      "directory-tables.html"
+    ],
+    "sha256": {
+      "directory.html": "3aea042c7e3d8ba5afc0765602557cedcfd55b1fc256638e4940b13b8a5480c1",
+      "directory-members.html": "9edff944acb0b5685213c73de3c246422fc216c52cf2c2c2defdfea192cdea89",
+      "directory-members-2.html": "2fee47854dffa52c5b0d6121ff83b02b467d157664558c96da5a84903bc78dd1",
+      "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
+      "directory-panels.html": "5086483e49a46f3c57382c45ff27dffdabf6893243601736ec1fc4056a8a7a86",
+      "directory-earlier.html": "35d16b53ae33fc700ed330932cb9f3752a41dae0f64ebb090bf993711708488b",
+      "directory-donors.html": "4d32b714a5da8f7549e9f95a7e54fc1fb52818010b9222c4b2520b769cb628d6",
+      "directory-payees.html": "c2235366512fe358a3ff20dc22f420a56f2bd46912009d7e3bd2da117e8d020a",
+      "directory-payees-2.html": "63acd533d7b76c00c198f40b35f72d630567ff7fa452f759d5ede32b033f16d8",
+      "directory-outside.html": "eecabc99cf65dcf33c8f29748561d14e89b6e13ae04e4cb2148d3d2d1e7d4efc",
+      "directory-federal-gifts.html": "51d795f05760afdee90ae0e6863817627eee97c5aa0b4eba8f0aae3317de2856",
+      "directory-federal-gifts-2.html": "d99d691fbf6f86083bd6666885f011932042ec25c528cb634f5f55a1a5c6bc38",
+      "directory-federal-gifts-3.html": "74d7e623a20459eed4a6bfaf4c5585487aa6d9b383b8c346387284dfa5ff2e37",
+      "directory-federal-candidates.html": "fcab335344808d2cb693e76b8f1433f9d1b507e99cd6f19d36d0c1e1a7e31c6e",
+      "directory-federal-candidates-2.html": "d26cf6f5927a4ae388f97c6894ca4d7d6b496e1fdc6ab7edbb425ae6aa5b5a5c",
+      "directory-spending.html": "02159d771df2651ceb4761fb68f46fe40051945191e29814cf1497fc58f52cff",
+      "directory-pac-members.html": "fa1795b3c3b7131aa11ce21d8cd4d3d4a8e55b22c5d726fe77cf1c8322bcb5d4",
+      "directory-pac-members-2.html": "804b201d50fe60595d23eacf3574157bff46e8acaf61e7a5e53a85310d610bb9",
+      "directory-pac-members-3.html": "3a2f2afd61a268c85e188d405e6e0291004ae9009b973281e1ddaa17f66c53c9",
+      "directory-pac-other.html": "68dc352cab3b30150a1a74a945315217142e8920a472ef812ceb490fdb6b4b85",
+      "directory-committee-reports.html": "9dc58e2394b640c8bb5cea4fbe3acbc7a485bb6e3d94ca5740815426b93de1b1",
+      "directory-committee-reports-2.html": "d0305d73c1c60f3f8def1f338fe3e51ca7b3c64be3990d066607609be4699816",
+      "directory-committee-reports-3.html": "10346078d6fa245b9aaff1c245d86cb818c5a9f8568bc757609e08db859b9ec5",
+      "directory-bills.html": "e709679af8799f16c0fa0f5452d060ae565f3e16cc246aa2cf2c43ba844713d1",
+      "directory-bills-2.html": "cf703dfce26ebd352a99989a93b609cdf11b0fbabd364a2fd651f0d2b158aaac",
+      "directory-bills-3.html": "060f249b8e9a301bb8da6a50bc9d7d78e757dc6d97000a42c5d34167a39e5063",
+      "directory-statements.html": "14dead7a9be714cb8f081ed65eac26f9513b3f34450689f9c7ed8e1e4b1ded43",
+      "directory-statements-2.html": "3223a5bc4a105fc3f5d830d3a2898ce3497713c592fde6e0ff42b68915f903fd",
+      "directory-letters.html": "0faa272a31b68470df66b526a9c64d96f220011e157c5f598a1e6a6ef6a5ade0",
+      "directory-organizations.html": "4e7bfab43e9de00fa2b277c80f6dfbc25c9a97f17a74e8ecb1c2161a8aae0511",
+      "directory-background.html": "6f784125adc6fb3c92d2e0ccd9750ad325624daefbe885d83494fea6bc3a9a2f",
+      "directory-background-2.html": "b22aef166464b4819896d7e48c4758b0f63c7e74e150c33ec9d975fbae137cd2",
+      "directory-background-3.html": "c274d2d19d18278fc9a79e3595e73f56570c0667226ff91f79c76bcf3b4265b5",
+      "directory-background-4.html": "d4a1fa813f90eb00fa94eb0bc970aad9e0750a4ecb8e2ed920fe201e47d063bf",
+      "directory-background-5.html": "5cfefeda6f7c2979e857608443b7708faeb8a88ee327144e5f9ff6dcb5d32a1e",
+      "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
+      "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
+      "directory-analysis.html": "39dbc56059f0139b720805b824231a7055ef3921a889f056de768817aa9420db",
+      "directory-analysis-2.html": "f00d059e93122dfb2beb306f0452d25bc4d11e131e69c1ff421f6b19bc0915c0",
+      "directory-cards.html": "6ad83132cea6b82c2f98284f5400f56e2cfac2b959bf7a8c77a281350fc8b4cb",
+      "directory-pages.html": "3640c122258f9b5b0987a409f3a9b7bbeb989a044db9566128629460498ead09",
+      "directory-tables.html": "eed072522df886ee398d7ed4676db48b8935b3c17ef8f558298fb3e737600740"
+    }
+  },
+  "profiles": {
+    "methodology": "methodology.html",
+    "candidates": "candidates/index.html",
+    "races": "races/index.html",
+    "campaign_methods": "candidates/method.html",
+    "spending_methods": "races/method.html",
+    "candidate_pattern": "candidates/{candidate_id}.html",
+    "race_pattern": "races/{race}.html",
+    "pages": [
+      "candidates/H0AR01083.html",
+      "candidates/H0CA03078.html",
+      "candidates/H0CA08135.html",
+      "candidates/H0CA15213.html",
+      "candidates/H0FL13158.html",
+      "candidates/H0FL15104.html",
+      "candidates/H0GA14048.html",
+      "candidates/H0IN01150.html",
+      "candidates/H0MA04192.html",
+      "candidates/H0MI02094.html",
+      "candidates/H0MI10287.html",
+      "candidates/H0NJ07261.html",
+      "candidates/H0NY02234.html",
+      "candidates/H0TN03254.html",
+      "candidates/H0TX04219.html",
+      "candidates/H0TX11230.html",
+      "candidates/H0TX35015.html",
+      "candidates/H0VA09055.html",
+      "candidates/H0WA08046.html",
+      "candidates/H0WA10034.html",
+      "candidates/H2AL03032.html",
+      "candidates/H2CA13115.html",
+      "candidates/H2CA14162.html",
+      "candidates/H2CA31125.html",
+      "candidates/H2CA36439.html",
+      "candidates/H2FL10259.html",
+      "candidates/H2FL15241.html",
+      "candidates/H2FL21108.html",
+      "candidates/H2FL22171.html",
+      "candidates/H2HI02581.html",
+      "candidates/H2IA02111.html",
+      "candidates/H2IA03119.html",
+      "candidates/H2IL03162.html",
+      "candidates/H2IN02295.html",
+      "candidates/H2KY04121.html",
+      "candidates/H2LA02149.html",
+      "candidates/H2LA05126.html",
+      "candidates/H2MI07123.html",
+      "candidates/H2NC02287.html",
+      "candidates/H2NC06098.html",
+      "candidates/H2NC06114.html",
+      "candidates/H2NC08185.html",
+      "candidates/H2NC13243.html",
+      "candidates/H2NM02191.html",
+      "candidates/H2NV04011.html",
+      "candidates/H2NY01190.html",
+      "candidates/H2NY04244.html",
+      "candidates/H2NY06116.html",
+      "candidates/H2NY10092.html",
+      "candidates/H2NY10308.html",
+      "candidates/H2NY13096.html",
+      "candidates/H2NY17162.html",
+      "candidates/H2OH01194.html",
+      "candidates/H2OH09031.html",
+      "candidates/H2OH13264.html",
+      "candidates/H2OR06066.html",
+      "candidates/H2PA04135.html",
+      "candidates/H2PA18200.html",
+      "candidates/H2RI02184.html",
+      "candidates/H2SC02042.html",
+      "candidates/H2SC07280.html",
+      "candidates/H2TX01112.html",
+      "candidates/H2TX23082.html",
+      "candidates/H2TX30178.html",
+      "candidates/H2TX35144.html",
+      "candidates/H2VT01076.html",
+      "candidates/H2WA03217.html",
+      "candidates/H4AL02170.html",
+      "candidates/H4AZ01194.html",
+      "candidates/H4AZ02184.html",
+      "candidates/H4AZ03109.html",
+      "candidates/H4CA12055.html",
+      "candidates/H4CA12154.html",
+      "candidates/H4CA16049.html",
+      "candidates/H4CA16197.html",
+      "candidates/H4CA20181.html",
+      "candidates/H4CA27111.html",
+      "candidates/H4CA33119.html",
+      "candidates/H4CA45170.html",
+      "candidates/H4CO04280.html",
+      "candidates/H4CO08034.html",
+      "candidates/H4DE00045.html",
+      "candidates/H4IN06185.html",
+      "candidates/H4MA05084.html",
+      "candidates/H4MD06340.html",
+      "candidates/H4MI04126.html",
+      "candidates/H4MI08218.html",
+      "candidates/H4MN06087.html",
+      "candidates/H4MO05234.html",
+      "candidates/H4NC05294.html",
+      "candidates/H4NC13116.html",
+      "candidates/H4NH02399.html",
+      "candidates/H4NJ03080.html",
+      "candidates/H4NJ09194.html",
+      "candidates/H4NY11138.html",
+      "candidates/H4OR05304.html",
+      "candidates/H4PA10104.html",
+      "candidates/H4PA13199.html",
+      "candidates/H4RI01265.html",
+      "candidates/H4TN04270.html",
+      "candidates/H4UT02296.html",
+      "candidates/H4UT03260.html",
+      "candidates/H4VA04066.html",
+      "candidates/H4VA07234.html",
+      "candidates/H4VA08224.html",
+      "candidates/H4WA05234.html",
+      "candidates/H6AK01092.html",
+      "candidates/H6AL01086.html",
+      "candidates/H6AR02286.html",
+      "candidates/H6AZ06099.html",
+      "candidates/H6AZ07121.html",
+      "candidates/H6CA01269.html",
+      "candidates/H6CA03158.html",
+      "candidates/H6CA04222.html",
+      "candidates/H6CA05195.html",
+      "candidates/H6CA11219.html",
+      "candidates/H6CA11268.html",
+      "candidates/H6CA14163.html",
+      "candidates/H6CA20152.html",
+      "candidates/H6CA22190.html",
+      "candidates/H6CA22208.html",
+      "candidates/H6CA26266.html",
+      "candidates/H6CA32173.html",
+      "candidates/H6CA34286.html",
+      "candidates/H6CA38139.html",
+      "candidates/H6CA46116.html",
+      "candidates/H6CA48310.html",
+      "candidates/H6CO01141.html",
+      "candidates/H6CO01273.html",
+      "candidates/H6CO03253.html",
+      "candidates/H6CO04202.html",
+      "candidates/H6CO05324.html",
+      "candidates/H6CO08013-gifts-1.html",
+      "candidates/H6CO08013-gifts-2.html",
+      "candidates/H6CO08013.html",
+      "candidates/H6CO08047.html",
+      "candidates/H6CT01206.html",
+      "candidates/H6DC01079.html",
+      "candidates/H6FL07215.html",
+      "candidates/H6FL09070.html",
+      "candidates/H6FL09179.html",
+      "candidates/H6FL11126.html",
+      "candidates/H6FL13312.html",
+      "candidates/H6FL16158.html",
+      "candidates/H6FL18097.html",
+      "candidates/H6FL20077.html",
+      "candidates/H6FL21034.html",
+      "candidates/H6FL21059.html",
+      "candidates/H6FL23188.html",
+      "candidates/H6FL24095.html",
+      "candidates/H6FL27098.html",
+      "candidates/H6GA13070.html",
+      "candidates/H6GU01032.html",
+      "candidates/H6IA01197.html",
+      "candidates/H6IA02211.html",
+      "candidates/H6IA03268.html",
+      "candidates/H6IL02355.html",
+      "candidates/H6IL04153.html",
+      "candidates/H6IL07354.html",
+      "candidates/H6IL08329.html",
+      "candidates/H6IL09178.html",
+      "candidates/H6IL09228.html",
+      "candidates/H6IL09319.html",
+      "candidates/H6IL18088.html",
+      "candidates/H6IN05307.html",
+      "candidates/H6IN09143.html",
+      "candidates/H6KY06184.html",
+      "candidates/H6LA04138.html",
+      "candidates/H6MA06145.html",
+      "candidates/H6MA08307.html",
+      "candidates/H6MD01320.html",
+      "candidates/H6MD05321.html",
+      "candidates/H6ME02171.html",
+      "candidates/H6MI04204.html",
+      "candidates/H6MI07298.html",
+      "candidates/H6MI10276.html",
+      "candidates/H6MI10292.html",
+      "candidates/H6MI10300.html",
+      "candidates/H6MI11191.html",
+      "candidates/H6MI13254.html",
+      "candidates/H6MN01190.html",
+      "candidates/H6MN02230.html",
+      "candidates/H6MN08195.html",
+      "candidates/H6MO02343.html",
+      "candidates/H6MT01137.html",
+      "candidates/H6NC03229.html",
+      "candidates/H6NC06164.html",
+      "candidates/H6NC07196.html",
+      "candidates/H6NC09218.html",
+      "candidates/H6NC11248.html",
+      "candidates/H6NC13228.html",
+      "candidates/H6NC14069.html",
+      "candidates/H6NE02174.html",
+      "candidates/H6NH01321.html",
+      "candidates/H6NJ02251.html",
+      "candidates/H6NJ05171.html",
+      "candidates/H6NJ07201.html",
+      "candidates/H6NJ07235.html",
+      "candidates/H6NJ11203.html",
+      "candidates/H6NJ12417.html",
+      "candidates/H6NV02362.html",
+      "candidates/H6NV04020.html",
+      "candidates/H6NY02140.html",
+      "candidates/H6NY03247.html",
+      "candidates/H6NY07214.html",
+      "candidates/H6NY10176.html",
+      "candidates/H6NY12172.html",
+      "candidates/H6NY12214-gifts-1.html",
+      "candidates/H6NY12214-gifts-2.html",
+      "candidates/H6NY12214-items-1.html",
+      "candidates/H6NY12214-items-2.html",
+      "candidates/H6NY12214.html",
+      "candidates/H6NY12222.html",
+      "candidates/H6NY13279.html",
+      "candidates/H6NY17171.html",
+      "candidates/H6NY17189.html",
+      "candidates/H6NY21199.html",
+      "candidates/H6OH04082.html",
+      "candidates/H6OH07168.html",
+      "candidates/H6OH10121.html",
+      "candidates/H6OH15112.html",
+      "candidates/H6PA01181.html",
+      "candidates/H6PA03203.html",
+      "candidates/H6PA07188.html",
+      "candidates/H6PA08293.html",
+      "candidates/H6PA09127.html",
+      "candidates/H6SC01359.html",
+      "candidates/H6TN05397.html",
+      "candidates/H6TN07286.html",
+      "candidates/H6TX09124.html",
+      "candidates/H6TX09140.html",
+      "candidates/H6TX09231.html",
+      "candidates/H6TX15162.html",
+      "candidates/H6TX15246.html",
+      "candidates/H6TX23273.html",
+      "candidates/H6TX30245.html",
+      "candidates/H6TX35087.html",
+      "candidates/H6TX35095.html",
+      "candidates/H6VA00028.html",
+      "candidates/H6VA01299.html",
+      "candidates/H6VA02198.html",
+      "candidates/H6VI01065.html",
+      "candidates/H6WA07458.html",
+      "candidates/H6WA09025.html",
+      "candidates/H6WI01283.html",
+      "candidates/H8AZ09040.html",
+      "candidates/H8CA10126.html",
+      "candidates/H8CA11116-gifts-1.html",
+      "candidates/H8CA11116-gifts-2.html",
+      "candidates/H8CA11116.html",
+      "candidates/H8CA39240.html",
+      "candidates/H8CT04172.html",
+      "candidates/H8CT05245.html",
+      "candidates/H8FL17053.html",
+      "candidates/H8FL27185.html",
+      "candidates/H8IA02043.html",
+      "candidates/H8IL14067.html",
+      "candidates/H8KY02031.html",
+      "candidates/H8MA03072.html",
+      "candidates/H8MA03106.html",
+      "candidates/H8MA07032.html",
+      "candidates/H8MD01094.html",
+      "candidates/H8MI13250.html",
+      "candidates/H8MN05239.html",
+      "candidates/H8NJ03073.html",
+      "candidates/H8NY06048.html",
+      "candidates/H8NY15148.html",
+      "candidates/H8NY19223.html",
+      "candidates/H8NY22177.html",
+      "candidates/H8OH12180.html",
+      "candidates/H8PA04116.html",
+      "candidates/H8PA15195.html",
+      "candidates/H8PA18199.html",
+      "candidates/H8TX02166.html",
+      "candidates/H8TX05144.html",
+      "candidates/H8TX29052.html",
+      "candidates/H8TX32098.html",
+      "candidates/H8UT04053.html",
+      "candidates/H8VA01147.html",
+      "candidates/H8VA06104.html",
+      "candidates/H8WA08189.html",
+      "candidates/S0AZ00350.html",
+      "candidates/S0CO00575.html",
+      "candidates/S0CT00177.html",
+      "candidates/S0DE00092.html",
+      "candidates/S0GA00559.html",
+      "candidates/S0KS00315.html",
+      "candidates/S0NM00058.html",
+      "candidates/S0NY00410.html",
+      "candidates/S0TN00169.html",
+      "candidates/S2CA00955.html",
+      "candidates/S2NC00505.html",
+      "candidates/S2NM00088.html",
+      "candidates/S2OK00186.html",
+      "candidates/S2PA00661.html",
+      "candidates/S2TX00106.html",
+      "candidates/S2TX00312.html",
+      "candidates/S2WA00189.html",
+      "candidates/S2WI00219.html",
+      "candidates/S4AK00214.html",
+      "candidates/S4AR00103.html",
+      "candidates/S4CA00555.html",
+      "candidates/S4DE00060.html",
+      "candidates/S4HI00136.html",
+      "candidates/S4IN00196.html",
+      "candidates/S4LA00107.html",
+      "candidates/S4MA00028.html",
+      "candidates/S4MI00595.html",
+      "candidates/S4MT00183.html",
+      "candidates/S4NE00207.html",
+      "candidates/S4NJ00185.html",
+      "candidates/S4OH00192.html",
+      "candidates/S4SD00049.html",
+      "candidates/S4VT00033.html",
+      "candidates/S4WV00159.html",
+      "candidates/S6AK00276.html",
+      "candidates/S6FL00640.html",
+      "candidates/S6FL00830.html",
+      "candidates/S6FL00855.html",
+      "candidates/S6IA00272.html",
+      "candidates/S6IA00298.html",
+      "candidates/S6IA00314.html",
+      "candidates/S6IL00482.html",
+      "candidates/S6KS00312.html",
+      "candidates/S6MA00296.html",
+      "candidates/S6ME00373.html",
+      "candidates/S6ME00464.html",
+      "candidates/S6MI00392.html",
+      "candidates/S6MI00418.html",
+      "candidates/S6MN00440.html",
+      "candidates/S6MN00499.html",
+      "candidates/S6MS00133.html",
+      "candidates/S6NC00407.html",
+      "candidates/S6NE00129.html",
+      "candidates/S6NH00091.html",
+      "candidates/S6NH00141.html",
+      "candidates/S6NH00224.html",
+      "candidates/S6NV00200.html",
+      "candidates/S6OH00163.html",
+      "candidates/S6OH00304.html",
+      "candidates/S6OK04247.html",
+      "candidates/S6OR00110.html",
+      "candidates/S6RI00163.html",
+      "candidates/S6SC04239.html",
+      "candidates/S6TX00479.html",
+      "candidates/S6VA00093.html",
+      "candidates/S8FL00273.html",
+      "candidates/S8GA00180.html",
+      "candidates/S8ID00092.html",
+      "candidates/S8MS00196.html",
+      "candidates/S8ND00120.html",
+      "candidates/S8NV00156.html",
+      "candidates/S8NY00082.html",
+      "candidates/S8WA00194.html",
+      "candidates/index.html",
+      "candidates/method.html",
+      "methodology.html",
+      "races/H-AL-2.html",
+      "races/H-AZ-1.html",
+      "races/H-AZ-2.html",
+      "races/H-AZ-3.html",
+      "races/H-AZ-4.html",
+      "races/H-AZ-6.html",
+      "races/H-AZ-7.html",
+      "races/H-CA-11.html",
+      "races/H-CA-22.html",
+      "races/H-CO-8.html",
+      "races/H-FL-16.html",
+      "races/H-FL-25.html",
+      "races/H-FL-27.html",
+      "races/H-FL-9.html",
+      "races/H-GA-11.html",
+      "races/H-NC-1.html",
+      "races/H-NC-11.html",
+      "races/H-NC-4.html",
+      "races/H-NE-2.html",
+      "races/H-NJ-2.html",
+      "races/H-NJ-7.html",
+      "races/H-NY-12.html",
+      "races/H-NY-13.html",
+      "races/H-OH-7.html",
+      "races/H-PA-10.html",
+      "races/H-PA-2.html",
+      "races/H-PA-7.html",
+      "races/H-PA-8.html",
+      "races/H-TX-15.html",
+      "races/H-TX-29.html",
+      "races/H-TX-33.html",
+      "races/H-TX-34.html",
+      "races/H-TX-35.html",
+      "races/H-TX-9.html",
+      "races/H-UT-3.html",
+      "races/S-FL.html",
+      "races/S-MA.html",
+      "races/S-MI.html",
+      "races/S-NC.html",
+      "races/S-NE.html",
+      "races/S-NJ.html",
+      "races/S-OK.html",
+      "races/S-TX.html",
+      "races/file-1962725-11.html",
+      "races/file-1968761-41.html",
+      "races/file-1968761-51.html",
+      "races/file-1975047-11.html",
+      "races/file-1981393-1.html",
+      "races/file-1981393-11.html",
+      "races/file-1981393-21.html",
+      "races/file-1982724-1.html",
+      "races/file-1986051-21.html",
+      "races/file-1986051-31.html",
+      "races/file-1994790-41.html",
+      "races/file-1997889-1.html",
+      "races/file-2000860-21.html",
+      "races/file-2000860-31.html",
+      "races/file-2000860-41.html",
+      "races/file-2004796-1.html",
+      "races/file-2004796-11.html",
+      "races/file-2004797-1.html",
+      "races/file-2004797-11.html",
+      "races/file-2007298-11.html",
+      "races/file-2007298-21.html",
+      "races/file-2007298-31.html",
+      "races/file-2009185-41.html",
+      "races/file-2009185-51.html",
+      "races/file-2011820-11.html",
+      "races/file-2011821-11.html",
+      "races/file-2020738-21.html",
+      "races/file-2020738-31.html",
+      "races/file-2026005-41.html",
+      "races/file-2027592-1.html",
+      "races/file-2027592-11.html",
+      "races/file-2027592-21.html",
+      "races/file-2033557-11.html",
+      "races/file-2041629-21.html",
+      "races/file-2041629-31.html",
+      "races/file-2041629-41.html",
+      "races/file-2047581-31.html",
+      "races/file-2047581-41.html",
+      "races/file-2047581-51.html",
+      "races/file-2047581-61.html",
+      "races/file-2047582-1.html",
+      "races/file-2047582-11.html",
+      "races/file-2047582-21.html",
+      "races/file-2056666-1.html",
+      "races/file-2056666-11.html",
+      "races/file-2056692-21.html",
+      "races/file-2056692-31.html",
+      "races/file-2056808-21.html",
+      "races/file-2056808-31.html",
+      "races/file-2056808-41.html",
+      "races/file-2056808-51.html",
+      "races/file-2056808-61.html",
+      "races/file-2056821-101.html",
+      "races/file-2056821-21.html",
+      "races/file-2056821-31.html",
+      "races/file-2056821-41.html",
+      "races/file-2056821-51.html",
+      "races/file-2056821-61.html",
+      "races/file-2056821-71.html",
+      "races/file-2056821-81.html",
+      "races/file-2056821-91.html",
+      "races/file-2058705-11.html",
+      "races/file-2058705-21.html",
+      "races/file-2058705-31.html",
+      "races/file-2059224-101.html",
+      "races/file-2059224-111.html",
+      "races/file-2059224-121.html",
+      "races/file-2059224-131.html",
+      "races/file-2059224-81.html",
+      "races/file-2059224-91.html",
+      "races/index.html",
+      "races/method.html"
+    ]
+  },
   "political_records": {
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 28645146,
-    "sha256": "7c5eb9fd409460edaeae0a0f4d56f316a7120b3b7381916c78ab73f05e0dc465",
+    "bytes": 29397546,
+    "sha256": "fb2f0ecd3a240f3d6497207d61dc3c368d4fa4ffc2806d103b5843899f3d4da3",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

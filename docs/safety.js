@@ -13,7 +13,14 @@ const safeYears=unique(safe.grants.map(r=>r.date.slice(0,4)));
 const safeRecipients=descending(Array.from(groupBy(safe.grants,'org'),([org,rows])=>({org,page:rows[0].page,n:rows.length,usd:sum(rows,r=>r.usd),first:rows[0].date.slice(0,4),last:rows.at(-1).date.slice(0,4)})),r=>r.usd);
 const safeByPage=indexBy(safeRecipients.filter(r=>r.page),'page');
 for(const r of safe.grants)r.search=norm([r.org,r.listed||'',r.title,r.date].join(' '));
-const safePeople=sorted(Array.from(groupBy(safe.both,'name'),([name,rows])=>({name,side:rows[0].side,other:rows[0].other,rows,urls:unique(rows.flatMap(r=>r.urls)),search:norm([name,rows[0].other,safeSides[rows[0].side],...rows.flatMap(r=>[safeName(r.org),r.role])].join(' '))})),r=>r.name.split(' ').at(-1)+r.name);
+// Apply the testing-group filter before joining people. A role or source from
+// another group must not be searched, displayed or downloaded under this filter.
+const safeGroupPeople=pairs=>sorted(Array.from(groupBy(pairs,'name'),([name,rows])=>{
+  const bio=rows.find(r=>r.biography)||rows[0];
+  return {name,side:bio.side,other:bio.other,rows,urls:unique(rows.flatMap(r=>r.urls)),
+    search:norm([name,safeSides[bio.side],...rows.flatMap(r=>[safeName(r.org),r.role,r.other])].join(' '))};
+}),r=>r.name.split(' ').at(-1)+r.name);
+const safePeople=safeGroupPeople(safe.both);
 // The 40 groups of the evaluator study outside government, and those with a documented working tie to Anthropic.
 const safeGroups=Object.keys(atlas.routes).filter(k=>orgMap.get(k).area!=='Public agencies'), safePaidIds=new Set(safe.testers.map(r=>r.id));
 const safeWorked=ids=>ids.filter(k=>atlas.routes[k].includes('Engaged')).length;
@@ -93,13 +100,15 @@ function safeGrantsPage(){
 }
 function safePeoplePage(){
   const orgs=Object.fromEntries(sorted(unique(safe.both.map(r=>r.org)),safeName).map(k=>[k,safeName(k)]));
-  const rows=safePeople.filter(r=>(!query.org||r.rows.some(x=>x.org===query.org))&&(!query.side||r.side===query.side)&&matches(r.search,query.q)), all=!hasFilters(['q','org','side']);
+  const selected=query.org?safeGroupPeople(safe.both.filter(r=>r.org===query.org)):safePeople;
+  const rows=selected.filter(r=>(!query.side||r.side===query.side)&&matches(r.search,query.q)), all=!hasFilters(['q','org','side']);
   const n=k=>safePeople.filter(r=>r.side===k).length;
   return prose(`These ${safePeople.length} people have had a role at a group in the evaluator study, or at a government office that tests AI, and also at Anthropic or Coefficient Giving. For ${n('anthropic')} the other side is Anthropic. For ${n('coefficient')} it is the funder. The roles need not have overlapped in time.`)+
     filterbar([filter('Find a person, a group or a role'),select('org','Testing group',{'':'All groups',...orgs}),select('side','Other side',{'':'Both',...safeSides})])+
     resultbar(rows.length,'of '+safePeople.length+' people',(all?'':resetLink('safety/people'))+exportButton('people-on-both-sides',rows.flatMap(r=>r.rows),safePersonCsv))+
-    (rows.length?table(th('Person','namecol')+th('At the testing group')+th('At Anthropic or the funder')+th('Sources'),rows.map(r=>`<tr><th scope="row"><span class="table-name">${personLink('both',r.name,r.name)}</span></th><td data-label="At the testing group">${r.rows.map(x=>`${orgLink(x.org)}<small>${esc(x.role)}</small>`).join('')}</td><td data-label="At Anthropic or the funder" class="stated">${orgLink(r.side)}<small>${esc(r.other)}</small>${safeTied.has(r.name)?`<small>${link('safety','Also at '+safeSides[r.side==='anthropic'?'coefficient':'anthropic'],'textlink')}</small>`:''}</td><td data-label="Sources" class="gov-links">${safeSources(r.urls.map(u=>[safeSource(u),u]))}</td></tr>`).join(''),'directory staff-grid gov-people safe-people'):noResults('safety/people'))+
-    note('Roles are as the sources give them, and some people have moved since. Fellowships and residencies count as roles. The list comes from public pages and may lack others.')+
+    (rows.length?table(th('Person','namecol')+th('At the testing group')+th('At Anthropic or the funder')+th('Sources'),rows.map(r=>`<tr><th scope="row"><span class="table-name">${personLink('both',r.name,r.name)}</span></th><td data-label="At the testing group">${r.rows.map(x=>`${orgLink(x.org)}<small>${esc(x.role)}</small>`).join('')}</td><td data-label="At Anthropic or the funder" class="stated">${orgLink(r.side)}<small>${esc(r.other)}</small>${!query.org&&safeTied.has(r.name)?`<small>${link('safety','Also at '+safeSides[r.side==='anthropic'?'coefficient':'anthropic'],'textlink')}</small>`:''}</td><td data-label="Sources" class="gov-links">${safeSources(r.urls.map(u=>[safeSource(u),u]))}</td></tr>`).join(''),'directory staff-grid gov-people safe-people'):noResults('safety/people'))+
+    (query.org?note('The search and download cover the selected group. Clear the testing group filter to see the other roles.'):'')+
+    note('The December 20, 2026 review added biographies for Apollo Research, Redwood Research and the US and UK institutes. The list is incomplete. Advisers, trustees, fellows and residents can appear here. A listing alone does not establish employment today.')+
     sourceLinks([ref(evalRepo,'The study’s people table','data/tables/people_edges.csv'),storyLink('evaluators'),link('safety','Who pays for AI safety work','textlink')]);
 }
 // A line on the page of each organization that has had one of the grants.
@@ -134,7 +143,7 @@ function safetyPage(){
   const titles={'':['Who pays for AI safety work',`One funder has awarded ${usd(safeTotal)} for work on advanced AI. ${capital(numberWord(safe.ties.length))} people have had roles at both it and Anthropic, and it has awarded grants to many of the groups that test AI models.`],
     funders:['Other funders’ lists','Search public recommendations and project records across causes.'],
     grants:['Grants for work on advanced AI','Every grant Coefficient Giving lists under its heading for advanced AI since 2015.'],
-    people:['People on both sides',`${safePeople.length} people who have worked with a testing group and with Anthropic or the funder.`],metr:metrTitle()};
+    people:['People on both sides',`This list covers ${safePeople.length} people. Select a testing group or government office to see who had a role there.`],metr:metrTitle()};
   setTitle(titles[view][0]);
   return container(headline(view?'AI safety  /  '+safeViews[view]:'AI safety',titles[view][0],titles[view][1],[shared()])+{'':safeOverview,grants:safeGrantsPage,funders:safetyFunders.page,people:safePeoplePage,metr:metrPage}[view]());
 }

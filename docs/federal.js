@@ -40,7 +40,7 @@ const federal = (() => {
   const home = 'federal';
   const viewLabels = {givers:'Givers',committees:'Committees',lines:'All lines',candidates:'Candidates','pac-members':'PAC by member','pac-other':'Other PAC payees',periods:'Committee reports'};
   const dates = 'Gifts dated '+givDate(givQ.from)+' onward, in reports received through '+givDate(givQ.received)+'.';
-  const whose = 'Personal gifts by people who list Anthropic as employer. ';
+  const whose = givWorkNote+' ';
   const own = 'The study counts personal gifts. The campaign ledger and the whole-person donor tables overlap with this count and use different rules. Keep them separate.';
   const limits = 'The study uses itemized federal reports. Some small direct gifts are unitemized. State gifts and later reports are outside this count. The study could not match '+count(givQ.unmatched)+' conduit refund lines to a gift.';
   const grouped = 'The study groups filed names, sometimes with a city and state. Two people may share a group, and one person may have several spellings.';
@@ -72,10 +72,54 @@ const federal = (() => {
   const craigPartial=byLine.get('1359'),craigCampaign=byLine.get('587');
   const craigWhole=Math.round(Number(craigPartial.usd_as_filed)*100);
   const splitApplies=rows=>rows.some(r=>r===craigPartial||r===craigCampaign);
-  const splitText='ActBlue reported a '+cash(craigWhole)+' earmark for Angie Craig. The study counts '+cash(craigCampaign.amount)+' on the campaign’s report and the remaining '+cash(craigPartial.amount)+' on the ActBlue line. Those two amounts make up one gift.';
+  const splitText='ActBlue named Monty Evans on a '+cash(craigWhole)+' earmark for Angie Craig. Craig’s campaign listed Evans for '+cash(craigCampaign.amount)+' without ActBlue’s transaction ID. The election field reads P2025 on ActBlue’s payment and P2026 on Craig’s receipt. ActBlue’s receipt leaves that field blank. Craig’s campaign reports examined here cover transactions through September 30, 2026. In the study, that campaign line and the remaining '+cash(craigPartial.amount)+' on ActBlue’s report make up one gift.';
   const splitNote=rows=>splitApplies(rows)?note('<b>One gift on two lines.</b> '+splitText+' '+
     giftLink(craigCampaign.line_no)+' · '+filed(craigCampaign.filing,'Campaign')+' · '+
     giftLink(craigPartial.line_no)+' · '+filed(craigPartial.filing,'ActBlue')+'.'):'';
+  // A comparison stays with a specific counted line, even when another group has the same name.
+  const {bills,marcus}=giving.giftPairs;
+  const suffix=event=>event.id.split('_')[1];
+  const paidDay=event=>longDate(event.date).split(',')[0];
+  const billsIntro='Steven Bills gave New Democrat Coalition Action Fund '+cash(bills.cents)+' twice. The study counts one gift dated '+longDate(bills.date)+'. The filings point to '+paidDay(bills.aprilGift)+' as the date of the gift the fund kept.';
+  const billsApril='ActBlue received and forwarded the money that day under suffix '+suffix(bills.aprilIn)+'. The fund recorded receipt '+bills.aprilGift.id+'.';
+  const billsJune='The fund recorded receipt '+bills.juneGift.id+'. ActBlue used suffix '+suffix(bills.juneIn)+' for this gift, its '+paidDay(bills.juneOut)+' payment to the fund, its '+paidDay(bills.donorRefund)+' refund to Bills and the return from the fund dated '+paidDay(bills.fundReturn)+'.';
+  const billsLimit='The fund’s '+paidDay(bills.fundRefund)+' refund cites '+paidDay(bills.juneMemo)+', the date on its ActBlue memo '+bills.juneMemo.id+'. The refund gives no original receipt ID. These entries describe one refund.';
+  const marcusIntro='ActBlue recorded two '+cash(marcus.cents)+' payments from Jonathan Marcus of New York on '+longDate(marcus.date)+'. The study counts one receipt reported by Alex Bores for NY.';
+  const marcusBack='ActBlue refunded the payment with suffix '+suffix(marcus.returned)+' on '+paidDay(marcus.refund)+'.';
+  const marcusSent='ActBlue sent the payment with suffix '+suffix(marcus.forwarded)+' to the campaign on '+paidDay(marcus.payout)+'. The campaign linked its '+paidDay(marcus.receipt)+' receipt '+marcus.receipt.id+' to its '+paidDay(marcus.memo)+' memo '+marcus.memo.id+'. Neither line gives the ActBlue suffix. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank.';
+  const billsReports=[
+    ['Fund, April',bills.aprilGift,bills.aprilMemo],['ActBlue, April',bills.aprilIn,bills.aprilOut],
+    ['Fund, June',bills.juneGift,bills.juneMemo,bills.fundRefund],
+    ['ActBlue, June',bills.juneIn,bills.juneOut,bills.donorRefund,bills.fundReturn]
+  ];
+  const marcusReports=[
+    ['ActBlue, returned',marcus.returned,marcus.refund],['ActBlue, forwarded',marcus.forwarded,marcus.payout],
+    ['Campaign',marcus.receipt,marcus.memo]
+  ];
+  const filingRefs=(reports,html)=>reports.map(([label,...events])=>{
+    const file=events[0].file;
+    const text=(html?filed(file,label):label+' '+file)+' · '+
+      events.map(e=>'line '+e.line+' ('+e.id+')').join(' · ');
+    return html?note(text):text+'.';
+  }).join(html?'':' ');
+  const pairLink=pair=>giftLink(pair.number)+' · '+external(pair.source,'Counted study row','textlink');
+  const payment=(event,label,text)=>'<p class="note" data-payment="'+suffix(event)+'"><b>'+label+'</b> '+text+'</p>';
+  const billsNote=()=>'<section data-gift-pair="'+bills.number+'" aria-label="Steven Bills payments">'+
+    note('<b>Two gifts, one refund.</b> '+billsIntro+' '+pairLink(bills))+
+    payment(bills.aprilIn,paidDay(bills.aprilGift)+'.',billsApril)+
+    payment(bills.juneIn,paidDay(bills.juneGift)+'.',billsJune)+note(billsLimit)+
+    details('FEC filings for the two Bills gifts',filingRefs(billsReports,true))+'</section>';
+  const marcusNote=()=>'<section data-gift-pair="'+marcus.number+'" aria-label="Jonathan Marcus payments">'+
+    note('<b>Two payments, one campaign gift.</b> '+marcusIntro+' '+pairLink(marcus))+
+    payment(marcus.returned,'Returned.',marcusBack)+payment(marcus.forwarded,'Forwarded.',marcusSent)+
+    note('The '+external(marcus.earlier,'earlier study note','textlink')+' mentions a refund beside the forwarded payment. '+
+      external(marcus.correction,'Section 19','textlink')+' identifies the other payment as the one ActBlue refunded.')+
+    details('FEC filings for the two Marcus payments',filingRefs(marcusReports,true))+'</section>';
+  const marcusCampaign=r=>r.candidate_id===marcus.candidate&&r.line_nos.includes(marcus.number);
+  const pairGuide=[
+    '• Gift '+bills.number+'. '+billsIntro+' '+paidDay(bills.aprilGift)+'. '+billsApril+' '+paidDay(bills.juneGift)+'. '+billsJune+' '+billsLimit+' '+filingRefs(billsReports,false)+' '+bills.source,
+    '• Gift '+marcus.number+'. '+marcusIntro+' '+marcusBack+' '+marcusSent+' '+filingRefs(marcusReports,false)+' Earlier note '+marcus.earlier+' · Section 19 identifies the refunded payment '+marcus.correction+' · Counted row '+marcus.source
+  ];
   function filingNotes(rows){
     const returned=hasNumber(rows,refund.number);
     const mc=hasNumber(rows,amended.number);
@@ -91,7 +135,9 @@ const federal = (() => {
     const earmarks=Object.entries(amended.earmarks).filter(([n])=>hasNumber(rows,n));
     const intent=earmarks.length?note('<b>Named campaigns.</b> The Zinc receipts name the intended committees. Its technology service entries repeat the names without referencing specific gifts. These entries alone cannot establish receipt by a campaign. '+
       filed(zinc.filing,'Zinc report')+' · '+earmarks.map(([n,[a,b,name]])=>giftLink(n)+' for '+esc(name)+' (receipt '+a+', service '+b+')').join(' · ')+'.'):'';
-    const parts=[returned?refundNote():'',zincNote,intent,splitNote(rows),mc?mcNote():'',other?note('<b>Employer label.</b> '+labelText):''].filter(Boolean);
+    const parts=[returned?refundNote():'',
+      hasNumber(rows,bills.number)?billsNote():'',hasNumber(rows,marcus.number)?marcusNote():'',
+      zincNote,intent,splitNote(rows),mc?mcNote():'',other?note('<b>Employer label.</b> '+labelText):''].filter(Boolean);
     if(parts.length<=2)return parts.join('');
     return note('<b>Study totals.</b> '+[returned?refundShort:'',matches.length?'A nominee label does not establish a current balance.':'',
       mc?'The McBride count uses a receipt omitted from an amendment.':''].filter(Boolean).join(' '))+
@@ -216,6 +262,7 @@ const federal = (() => {
     sheet('Giver rankings','Net amounts by category, leading committees, last gift dates and links to the profiles.','giving-giver-ranks',rank(lines,'givers'),giverRank);
   const guide = [
     '• Federal gifts. '+whose+dates+' '+signed,
+    '• giving-by-donor. '+givDonorBasisNote+' Keep the bases separate.',
     '• Sum giving-lines.usd_counted once. Match giver_id to giving-givers and giving-giver-ranks, recipient_id to giving-recipients and category to giving-by-category.category_key. The summaries describe those same rows.',
     '• '+grouped+' '+own+' '+attribution+' '+limits,
     '• '+exception+' See FEC reports 1923347, 1923912, 1997298 and 2027026.',
@@ -223,6 +270,7 @@ const federal = (() => {
     '• '+zincText+' See FEC reports '+zinc.receipt+' and '+zinc.filing+'. The published category does not establish a remaining balance.',
     '• '+mcText+' See FEC reports '+amended.receipt+', '+amended.actblue+' and '+amended.amendment+'. '+labelText,
     '• '+splitText+' See FEC reports '+craigCampaign.filing+' and '+craigPartial.filing+'.',
+    ...pairGuide,
     '• Federal gift source '+sourceRoot
   ];
   const search = q=>{
@@ -457,6 +505,6 @@ const federal = (() => {
       note(rowsAt({giver:g.giver_id,...(c?{committee:c.recipient_id}:{unassigned:1})},'Other lines in this group')+' · '+pin())+
       sourceNote(),'fed');
   }
-  return {categoryNote,donorCategoryNote,memberNote,refundShort,splitNote,directory,giver:()=>profile(true),committee:()=>profile(false),line,sheets,guide,search,
-    donorLink,payeeLink,memberLink,fundLink,campaign,sourceRoot,selectRows,rank,giverRank,profilePath,committeePath,rowPath};
+  return {categoryNote,donorCategoryNote,memberNote,marcusCampaign,marcusNote,refundShort,splitNote,directory,giver:()=>profile(true),committee:()=>profile(false),line,sheets,guide,search,
+    donorLink,payeeLink,memberLink,fundLink,campaign,sourceRoot,selectRows,rank,giverRank,profilePath,committeePath,rowPath,reportFields,amendmentFor};
 })();

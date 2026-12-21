@@ -83,7 +83,7 @@ function billPage(b){
     return formerIndex.has(r.b)?anchor(href('network/'+r.b),text+icon('next',16)):`<div class="plain-line">${text}</div>`;
   }).join('')}</div>`,!serving.length):'';
   return container(bread([['bills','Bills'],[null,b.bill]])+headline(b.bill+'  /  '+congressName(b.congress),unnamed?b.bill:b.title,intro,[external(billUrl(b),'Congress.gov','btn primary'),shared()])+comp+
-    fieldList([['Full title',unnamed?'':b.official||b.also],['Also titled',b.official?b.also:''],['Status',[lawSteps[b.step],b.law,date(b.when)].filter(Boolean).join(' · ')],['Latest action',date(b.last[0])+' · '+b.last[1]],['Policy area',b.area],['Why it is listed',why]])+
+    fieldList([['Full title',unnamed?'':b.official||b.also],['Also titled',b.official?b.also:''],...(study?.part_title?[['Title of one part',study.part_title]]:[]),['Status',[lawSteps[b.step],b.law,date(b.when)].filter(Boolean).join(' · ')],['Latest action',date(b.last[0])+' · '+b.last[1]],['Policy area',b.area],['Why it is listed',why]])+
     billContext(b)+(study?band('Reports naming this bill')+reportLinks(study)+note(billCaution):'')+
     band('Sponsor and cosponsors',caption(wordCount(b.cosponsors.length,'cosponsor')))+
     (serving.length?(serving.length>8?filterbar([filter('Find a member'),fparty(),fstate()]):'')+

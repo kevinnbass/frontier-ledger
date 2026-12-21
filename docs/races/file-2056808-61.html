@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FEC 2056808 · Lines 61 · Frontier Ledger</title>
+<link rel="canonical" href="https://kevinnbass.github.io/frontier-ledger/races/file-2056808-61.html">
+<meta name="description" content="FEC 2056808 · Lines 61 in the public records of Frontier Ledger.">
+<style>@font-face{font-family:Inter;src:url(../assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Newsreader;src:url(../assets/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--ink:#192d37;--blue:#304e5e;--rust:#953e26;--fine:#d6d6cc;--wash:#eeeee7;--muted:#445961;background:#faf9f5;color:var(--ink);scroll-padding-top:1rem}
+*{box-sizing:border-box}
+body{font:1rem/1.58 Inter,Arial,sans-serif;width:min(66rem,92%);margin:auto;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+a{color:var(--rust);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover,a:focus-visible{text-decoration-thickness:.13em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:.2rem}
+a[href*="index.html#/"]::after{content:" ↗";font-size:.78em}
+section:target,article:target,nav:target,.jump:target,header:target{border-top:3px solid var(--rust)}
+.alphabet{column-gap:.55rem;row-gap:.38rem}
+.alphabet a{display:inline-block;min-width:1.85rem;text-align:center;font-weight:600}
+header,nav,.nav,.linkset,.jump,footer,.band{display:flex;flex-wrap:wrap;gap:.55rem 1.25rem;align-items:baseline}
+header,footer{justify-content:space-between;padding:1.05rem 0;border-block-end:2px solid}
+footer{margin-top:3rem;border-block:1px solid var(--fine);padding-block:1.6rem}
+header a,nav a,footer a,.nav a,.jump a{padding-block:.25rem}
+.brand,h1,h2,h3,caption{font:550 2.1rem/1.09 Newsreader,Georgia,serif;letter-spacing:-.025em}
+.brand{font-size:1.78rem;color:inherit;text-decoration:none;font-weight:650}
+h1{font-size:clamp(2.2rem,5.3vw,4.1rem);margin:.4rem 0 1rem;text-wrap:balance}
+h2{margin:1.8rem 0 .7rem;text-wrap:balance}
+h3{font-size:1.58rem;margin:1.3rem 0 .6rem}
+h4{font-size:1.05rem;margin:1.15rem 0 .5rem}
+p{max-width:76ch;margin:.8rem 0}
+.eyebrow{display:block;margin-top:1.6rem;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.095em;color:var(--muted)}
+.lead{font-size:1.105rem;line-height:1.55;max-width:70ch}
+small,.caption,.stat-sub,.ie-description,.muted{font-size:.91rem;color:var(--muted)}
+small{display:block;font-weight:400}
+nav,.jump{border-block:1px solid var(--fine);padding:.7rem 0;margin:1rem 0}
+nav .eyebrow{flex-basis:100%;margin:0}
+section,article{margin:2rem 0;border-top:1px solid var(--fine)}
+section.series,article{border-top:2px solid var(--blue)}
+aside{border-left:.25rem solid var(--rust);padding:.35rem 1rem;margin:1.25rem 0;background:var(--wash)}
+aside p:first-child{margin-top:.4rem}
+dl,dd{margin:0}
+dl{margin-block:1.1rem 1.5rem}
+dt{font-weight:600}
+.fields>div{display:grid;grid-template-columns:minmax(9rem,24%) minmax(0,1fr);border-block-end:1px solid var(--fine);gap:.35rem 1.15rem;padding:.62rem 0}
+dl:not(.fields){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));border-block:1px solid var(--fine);background:var(--wash)}
+dl:not(.fields)>div{padding:.95rem;min-width:0}
+dl:not(.fields) dt{font-size:.89rem;color:var(--muted)}
+dl:not(.fields) dd:first-of-type{font-size:clamp(1.15rem,2.8vw,1.58rem);margin:.25rem 0;line-height:1.2;font-weight:600}
+dl.ie-scenario dd:first-of-type{font-size:1.07rem}
+summary{font-weight:600;cursor:pointer}
+details{border-top:1px solid var(--fine);padding:.85rem 0;margin-top:1.2rem}
+summary+div{padding-left:.85rem}
+ul,ol{padding-inline-start:1.35rem}
+li{margin:.55rem 0}
+.cand-items,.names,.sources{list-style:none;padding:0;margin:1rem 0}
+.cand-items li{display:grid;grid-template-columns:9rem minmax(0,1fr) auto;gap:.4rem 1rem;padding:.72rem 0;border-top:1px solid var(--fine);margin:0}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:0 2rem}
+.names li,.sources li{border-top:1px solid var(--fine);padding:.7rem 0;margin:0;break-inside:avoid}
+.names a{font-weight:600}
+.line-list a{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.48;margin:1rem 0 2rem}
+caption{text-align:left;font-size:1.6rem;padding:.6rem 0}
+th,td{padding:.7rem .58rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--fine)}
+thead{background:var(--wash)}
+thead th{font-size:.85rem}
+td.moneycol{font-variant-numeric:tabular-nums}
+td,th{overflow-wrap:normal;word-break:normal}
+code,.fields dd,.ie-items td,.ie-groups td,.ie-reasons td{overflow-wrap:anywhere}
+:where(.fields,.line-list,.cand-items) *{min-width:0}
+@media(max-width:54rem){
+  table,caption,tbody,tr,th,td{display:block;width:100%;overflow-wrap:anywhere}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{border-top:1px solid var(--ink);padding-bottom:1rem}
+  tbody th{background:var(--wash)}
+  td{display:grid;grid-template-columns:minmax(6rem,34%) minmax(0,1fr);gap:.6rem}
+  td::before{content:attr(data-label);font-size:.84rem;font-weight:600;color:var(--muted)}
+  td>*{min-width:0}
+}
+@media(max-width:39rem){
+  body{width:90%}
+  header{display:block;padding-bottom:.6rem}
+  .brand{display:block}
+  header .nav{gap:.2rem 1rem;font-size:.93rem}
+  .fields>div{display:block}
+  dt{margin-bottom:.2rem}
+  .cand-items li{grid-template-columns:1fr auto}
+  .cand-items li span:nth-child(2){grid-column:1/-1;grid-row:2}
+  dl:not(.fields)>div{padding:.7rem}
+  .line-list a{display:block}
+  summary+div{padding-left:.2rem}
+  .jump{gap:.25rem 1rem}
+}
+@media(max-width:24rem){
+  header .nav{display:grid;grid-template-columns:1fr 1fr;gap:.1rem 1rem}
+}
+@media print{header,footer,.jump{display:none}body{width:100%}section,article{break-inside:auto}a{color:inherit}}</style></head>
+<body><header id="top"><a class="brand" href="../directory.html">Frontier Ledger</a>
+<div class="nav"><a href="../candidates/index.html">Candidates</a> <a href="index.html">Races</a> <a href="../methodology.html">Methodology</a> <a href="../directory.html">Directory</a></div></header>
+<main>
+<span class="eyebrow">Independent spending · Original records</span><h1>FEC filing 2056808</h1><p class="lead">Selected physical lines from this filing, counting the header as the first line. Each item is included once in the series. The committee’s report can also contain other entries.</p><div class="jump"><a href="https://docquery.fec.gov/dcdev/posted/2056808.fec">Direct FEC file</a> <a href="https://docquery.fec.gov/cgi-bin/forms/C00928374/2056808/">Report page</a> <a href="method.html">Adjustments and ranking rules</a> <a href="#line-61">Line 61</a></div><article id="line-61" data-record="2056808:61"><div class="wrap inner ie"><div class="page-intro"><div><span class="eyebrow">Capitol Ledger  /  Independent spending</span><h2>File 2056808 · Line 61</h2><p class="lead">$153,468.96 for <a href="../candidates/H6NY12214.html#spending">Alexander Bores</a> · Jun 10, 2026 · <span class="ie-code">H-NY-12</span></p></div></div><dl class="ie-figures "><div><dt>Original item</dt><dd>$153,468.96</dd><dd class="ie-description">nonmemo item</dd></div><div><dt>After refunds</dt><dd>$153,468.96</dd><dd class="ie-description">Also setting disputes aside, $153,468.96</dd></div><div><dt>Qualifying amount</dt><dd>$153,468.96</dd><dd class="ie-description">In ranking</dd></div></dl><p class="note">Prepayment and reversal on Schedule B offset each other. Schedule E and the notice say mailers. The reversal says TV. <a href="method.html">How this affects the totals</a></p><div class="band"><h3>The reported item</h3><a href="https://docquery.fec.gov/dcdev/posted/2056808.fec">FEC filing 2056808</a></div><dl class="fields"><div><dt>Committee</dt><dd><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928374">Jobs and Democracy PAC</a> · <a href="https://www.fec.gov/data/committee/C00928374/?cycle=2026">C00928374</a> · <a href="../index.html#/federal?view=periods&amp;committee=C00928374&amp;file=2056808">Receipts and disbursements for this filing</a></dd></div><div><dt>Vendor</dt><dd>Bryson Gillette, LLC</dd></div><div><dt>Purpose</dt><dd>Mailers</dd></div><div><dt>Dissemination</dt><dd>June 10, 2026</dd></div><div><dt>Expenditure</dt><dd>May 29, 2026</dd></div><div><dt>Election</dt><dd>P2026</dd></div><div><dt>Side</dt><dd>For · S</dd></div><div><dt>First receipt</dt><dd>On or after the committee’s first reported receipt from Public First Action on February 17, 2026</dd></div><div><dt>Committee coverage</dt><dd>Through November 23, 2026</dd></div></dl><p class="note">The filings identify the spending committee and named candidate. They do not identify which donor’s money went to a particular ad.</p><div class="band"><h3>Candidate and seat</h3></div><dl class="fields"><div><dt>Candidate named</dt><dd><a href="../candidates/H6NY12214.html#spending">Alexander Bores</a> · <a href="https://www.fec.gov/data/candidate/H6NY12214/?cycle=2026">H6NY12214</a></dd></div><div><dt>Roster status</dt><dd>Outside the member roster</dd></div><div><dt>Race</dt><dd><a href="H-NY-12.html">H-NY-12 · New York House 12</a></dd></div><div><dt>Seat on Nov 26, 2026</dt><dd><a href="../members/nadler.html">Jerrold Nadler</a> · Different person</dd></div><div><dt>Campaign gifts</dt><dd><a href="../candidates/H6NY12214.html#giving">Separate campaign records for H6NY12214</a></dd></div></dl><dl class="fields"><div><dt>Name as filed</dt><dd>BORES, ALEXANDER</dd></div><div><dt>ID as filed</dt><dd>H6NY12214</dd></div><div><dt>Committee field</dt><dd>C00928374</dd></div><div><dt>Identity check</dt><dd>Candidate ID on Schedule E</dd></div><div><dt>Candidate source</dt><dd><a href="https://docquery.fec.gov/dcdev/posted/2056808.fec">2056808:61</a></dd></div><div><dt>Master entry</dt><dd><a href="https://www.fec.gov/files/bulk-downloads/2026/cn26.zip">Line 4481 · BORES, ALEXANDER</a></dd></div></dl><div class="band"><h3>Filing and amendments</h3></div><dl class="fields"><div><dt>Filing</dt><dd><a href="https://docquery.fec.gov/dcdev/posted/2056808.fec">FEC filing 2056808</a> · <a href="https://docquery.fec.gov/cgi-bin/forms/C00928374/2056808/">FEC report page</a></dd></div><div><dt>Physical line</dt><dd>61 · The header counts as line 1</dd></div><div><dt>Transaction</dt><dd>SE.4335</dd></div><div><dt>Form and schedule</dt><dd>F3XA · 12P · SE</dd></div><div><dt>Period</dt><dd>Apr 1, 2026 – Jun 3, 2026</dd></div><div><dt>Signed</dt><dd>Dec 3, 2026</dd></div><div><dt>Amendment</dt><dd>Amendment 1</dd></div><div><dt>Original</dt><dd><a href="https://docquery.fec.gov/dcdev/posted/1982850.fec">Filing 1982850</a></dd></div><div><dt>Earlier filings</dt><dd><a href="https://docquery.fec.gov/dcdev/posted/1982850.fec">1982850</a></dd></div><div><dt>Amendments</dt><dd><a href="https://docquery.fec.gov/dcdev/posted/2056808.fec">Amendment file 1</a></dd></div><div><dt>Related records</dt><dd><a href="https://docquery.fec.gov/dcdev/posted/2056808.fec">2056808:21</a> · <a href="https://docquery.fec.gov/dcdev/posted/2056821.fec">2056821:15</a> · <a href="https://docquery.fec.gov/dcdev/posted/1982808.fec">1982808:3</a></dd></div><div><dt>Daily archive</dt><dd><a href="https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/20261203.zip">Dec 3, 2026 · ZIP</a></dd></div><div><dt>Filing SHA-256</dt><dd>4f9598ee7a59bf0b700cc857efb4a66d3f407f55bfbdcc427328a88b55b99574</dd></div></dl><details open><summary>How this line joins the tables</summary><div><dl class="fields"><div><dt>Record key</dt><dd>2056808:61</dd></div><div><dt>Race row</dt><dd>H-NY-12:C00928374:H6NY12214:S</dd></div><div><dt>Committee, candidate and side</dt><dd><a href="https://github.com/kevinnbass/frontier-ledger/blob/7db42297480d23accc16817a5a671d116977312b/docs/data/tables/signals-races.csv#L29">Original race row 29</a></dd></div></dl><p class="note">Use the filing number and physical line together. Transaction IDs can repeat. Other records linked here provide context and may already be counted separately.</p></div></details><div class="ie-next"><a href="../candidates/H6NY12214.html#spending">All spending naming Alexander Bores</a> · <a href="../index.html#/patterns?view=spending-lines&amp;person=H6NY12214">Filter this candidate’s lines</a> · <a href="H-NY-12.html">See all candidates in the race</a></div></div><div class="jump"><a href="../candidates/H6NY12214.html#spending">BORES, ALEXANDER · H6NY12214</a> <a href="H-NY-12.html">H-NY-12</a> <a href="../index.html#/patterns?view=spending-lines&amp;line=2056808%3A61">Interactive line 2056808:61</a> <a href="#top">Top</a></div></article><details open><summary>Full tables and column definitions</summary><ul><li><a href="../data/tables/independent-spending-lines.csv">Filing lines (CSV)</a> · <a href="../data/tables/independent-spending-lines.md">Fields for independent-spending-lines</a></li><li><a href="../data/tables/independent-spending-joins.csv">Race links (CSV)</a> · <a href="../data/tables/independent-spending-joins.md">Fields for independent-spending-joins</a></li><li><a href="../data/tables/independent-spending-by-candidate.csv">Named candidates (CSV)</a> · <a href="../data/tables/independent-spending-by-candidate.md">Fields for independent-spending-by-candidate</a></li></ul></details>
+</main>
+<footer><div class="nav"><a href="../data/catalog.json">Data catalog</a> <a href="../data/README.md">Field guide</a> <a href="../data/frontier-ledger-data.zip">All CSVs (ZIP)</a> <a href="../llms.txt">Agent guide</a> <a href="#top">Top</a></div>
+<small>Links marked ↗ open the interactive site and require JavaScript. All records on this page are readable without it.</small></footer></body></html>

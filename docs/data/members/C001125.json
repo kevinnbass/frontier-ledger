@@ -1019,6 +1019,63 @@
         "open": "#/member/carter?view=public"
       }
     ],
+    "refund-checks": [
+      {
+        "return_key": "2026761/569/500612525",
+        "pool_key": "C00763649/TEMPLETON,ADLY",
+        "bioguide": "C001125",
+        "member": "Troy A. Carter",
+        "source": "Employees",
+        "committee_id": "C00763649",
+        "filed_name": "Templeton, Adly",
+        "return_date": "2026-09-30",
+        "returned_usd": "3500.00",
+        "election": "G2026",
+        "filing": "2026761",
+        "line": "569",
+        "transaction": "500612525",
+        "schedule": "SB20A",
+        "candidate_lines": "2026761/81/11473976|2026761/82/11500777",
+        "finding": "Two receipts on one day",
+        "explanation": "Two separate September 10 general receipts have the same amount and address. The return cites neither transaction. The ledger retains 11500777. Either choice leaves the same date and amount.",
+        "exact_receipt_open": "true",
+        "study_dates": "2026-09-10",
+        "alternative_dates": "2026-09-10",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2026761.fec",
+        "study_returned_lines": "2026761/81/11473976",
+        "study_retained_lines": "2026761/82/11500777",
+        "alternative_returned_lines": "2026761/82/11500777",
+        "alternative_retained_lines": "2026761/81/11473976",
+        "additional_deduction_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-checks&entry=2026761%2F569%2F500612525"
+      }
+    ],
+    "refund-pools": [
+      {
+        "pool_key": "C00763649/TEMPLETON,ADLY",
+        "bioguide": "C001125",
+        "member": "Troy A. Carter",
+        "committee_id": "C00763649",
+        "source": "Employees",
+        "contributor": "Templeton, Adly",
+        "record_keys": "e-C001125-5",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "report_numbers": "1887878|1903058|1921190|1982403|2003814|2047168|2002186|2026761|2038766|2058957",
+        "receipt_count": "2",
+        "return_count": "1",
+        "receipts_usd": "7000.00",
+        "returns_usd": "3500.00",
+        "kept_usd": "3500.00",
+        "ledger_usd": "3500.00",
+        "difference_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-pools&entry=C00763649%2FTEMPLETON%2CADLY"
+      }
+    ],
     "seats": [
       {
         "date": "2026-12-07",

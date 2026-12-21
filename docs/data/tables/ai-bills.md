@@ -4,7 +4,7 @@ Table `ai-bills` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One bill since 2013 under the title rule on AI or chip exports, or named in lobbying reports for Anthropic.
 
-Note: The bills table holds three groups that overlap. Use ai_words, chip_exports and named_in_anthropic_reports to separate them.
+Note: The measures fall into three overlapping groups. Use ai_words, chip_exports and named_in_anthropic_reports to separate them. H.R. 7757 in the 119th Congress is the KIDS Act. Safeguarding Adolescents From Exploitative BOTs Act names one part. The measure is included because reports name it.
 
 - Rows: 601
 - CSV: [ai-bills.csv](ai-bills.csv)

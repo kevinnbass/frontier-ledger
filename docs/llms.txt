@@ -2,7 +2,7 @@
 
 > Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source.
 
-Roster as of 2026-11-26. Personal contributions by people listing Anthropic as their employer, AnthroPAC disbursements and contributions by lobbyists have separate totals and coverage periods. A contribution alone cannot establish why a member acted. Check the website methodology for coverage, dates and qualifications.
+Roster as of 2026-11-26. Personal contributions by people in the study’s Anthropic employee series, AnthroPAC disbursements and lobbyists’ gifts have separate totals and coverage periods. A contribution alone cannot establish why a member acted. Check the website methodology for coverage, dates and qualifications.
 
 Read the site without a browser. Relative links start at https://kevinnbass.github.io/frontier-ledger/
 
@@ -10,19 +10,21 @@ Read the site without a browser. Relative links start at https://kevinnbass.gith
 
 ## If you can only fetch pages
 
-- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 10 profiles continue at {member_key}-2.html and onward.
+- [Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
+- Read the [methods](https://kevinnbass.github.io/frontier-ledger/methodology.html), browse [candidates by FEC ID](https://kevinnbass.github.io/frontier-ledger/candidates/index.html) or find [independent spending by race](https://kevinnbass.github.io/frontier-ledger/races/index.html). A seat and a named candidate can have different spending records.
+- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 12 profiles continue at {member_key}-2.html and onward.
 - data/tables/{name}.md gives row definitions and counts, cautions, keys, join matches and misses, columns and rows. Pages over 90,000 characters show the first 20 rows.
 - Read the [guide to joins and limits](data/README.md) before summing or joining.
-- [Text directory](directory.html) and [sitemap](sitemap.xml).
+- [Text directory](directory.html) by topic and state. [All tables](directory-tables.html) links to the field notes and CSV for each table. [Sitemap](sitemap.xml).
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (28645146 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (33988608 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 175 tables.
-- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 35 tables).
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (29397546 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (34951168 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 182 tables.
+- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 38 tables).
 
 ## Start here
 
@@ -176,6 +178,16 @@ Each section below links to the table pages and CSV files.
 
 - [members](data/tables/members.md) ([CSV](data/tables/members.csv), 533 rows)
 
+### methodology (`#/methodology`)
+
+- [ld-checks](data/tables/ld-checks.md) ([CSV](data/tables/ld-checks.csv), 135 rows)
+- [ld-evidence](data/tables/ld-evidence.md) ([CSV](data/tables/ld-evidence.csv), 433 rows)
+- [refund-checks](data/tables/refund-checks.md) ([CSV](data/tables/refund-checks.csv), 19 rows)
+- [refund-pools](data/tables/refund-pools.md) ([CSV](data/tables/refund-pools.csv), 18 rows)
+- [refund-lines](data/tables/refund-lines.md) ([CSV](data/tables/refund-lines.csv), 70 rows)
+- [actblue-checks](data/tables/actblue-checks.md) ([CSV](data/tables/actblue-checks.csv), 298 rows)
+- [conduit-periods](data/tables/conduit-periods.md) ([CSV](data/tables/conduit-periods.csv), 42 rows)
+
 ### network (`#/network`)
 
 - [network-index](data/tables/network-index.md) ([CSV](data/tables/network-index.csv), 1085 rows)
@@ -214,8 +226,8 @@ Each section below links to the table pages and CSV files.
 
 ### people (`#/people`)
 
-- [people](data/tables/people.md) ([CSV](data/tables/people.csv), 213 rows)
-- [people-roles](data/tables/people-roles.md) ([CSV](data/tables/people-roles.csv), 465 rows)
+- [people](data/tables/people.md) ([CSV](data/tables/people.csv), 215 rows)
+- [people-roles](data/tables/people-roles.md) ([CSV](data/tables/people-roles.csv), 469 rows)
 
 ### recipients (`#/recipients`)
 
@@ -238,7 +250,7 @@ Each section below links to the table pages and CSV files.
 - [testing-groups-paid](data/tables/testing-groups-paid.md) ([CSV](data/tables/testing-groups-paid.csv), 16 rows)
 - [funder-and-anthropic](data/tables/funder-and-anthropic.md) ([CSV](data/tables/funder-and-anthropic.csv), 9 rows)
 - [groups-led-by-trustees](data/tables/groups-led-by-trustees.md) ([CSV](data/tables/groups-led-by-trustees.csv), 8 rows)
-- [people-on-both-sides](data/tables/people-on-both-sides.md) ([CSV](data/tables/people-on-both-sides.csv), 90 rows)
+- [people-on-both-sides](data/tables/people-on-both-sides.md) ([CSV](data/tables/people-on-both-sides.csv), 92 rows)
 - [officials-at-funded-groups](data/tables/officials-at-funded-groups.md) ([CSV](data/tables/officials-at-funded-groups.csv), 21 rows)
 - [metr-payments](data/tables/metr-payments.md) ([CSV](data/tables/metr-payments.csv), 71 rows)
 - [metr-companies](data/tables/metr-companies.md) ([CSV](data/tables/metr-companies.csv), 13 rows)
@@ -314,7 +326,7 @@ Each section below links to the table pages and CSV files.
 
 - [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html)
 - [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html)
-- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html)
+- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html) [Part 2](analysis/ai-grants-by-year-part-2.html) [Part 3](analysis/ai-grants-by-year-part-3.html)
 - [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html)
 - [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html)
 - [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html)

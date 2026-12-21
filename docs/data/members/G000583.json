@@ -1699,6 +1699,56 @@
         "note": "3 of the 5 entries that link opens are of this kind"
       }
     ],
+    "refund-checks": [
+      {
+        "return_key": "1955032/52/500812117",
+        "pool_key": "C00652164/BILLS,STEVEN",
+        "bioguide": "G000583",
+        "member": "Josh Gottheimer",
+        "source": "Employees",
+        "committee_id": "C00652164",
+        "filed_name": "Bills, Steven",
+        "return_date": "2026-02-28",
+        "returned_usd": "5000.00",
+        "filing": "1955032",
+        "line": "52",
+        "transaction": "500812117",
+        "schedule": "SB28A",
+        "candidate_lines": "1955032/5/10917393",
+        "finding": "Receipt marked refunded",
+        "explanation": "The committee marked the February receipt as refunded. The January receipt remains in the ledger.",
+        "exact_receipt_open": "false",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1955032.fec",
+        "additional_deduction_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-checks&entry=1955032%2F52%2F500812117"
+      }
+    ],
+    "refund-pools": [
+      {
+        "pool_key": "C00652164/BILLS,STEVEN",
+        "bioguide": "G000583",
+        "member": "Josh Gottheimer",
+        "committee_id": "C00652164",
+        "source": "Employees",
+        "contributor": "Bills, Steven",
+        "record_keys": "e-G000583-6",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "report_numbers": "1909646|1943205|1948804|1955032|1969287|1976850|1985860|2000501|2008332|2014282|2032170|2037946|2057219",
+        "receipt_count": "2",
+        "return_count": "1",
+        "receipts_usd": "10000.00",
+        "returns_usd": "5000.00",
+        "kept_usd": "5000.00",
+        "ledger_usd": "5000.00",
+        "difference_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-pools&entry=C00652164%2FBILLS%2CSTEVEN"
+      }
+    ],
     "seats": [
       {
         "date": "2026-12-07",

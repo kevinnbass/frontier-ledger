@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>John Cowan · H0GA14048 · Frontier Ledger</title>
+<link rel="canonical" href="https://kevinnbass.github.io/frontier-ledger/candidates/H0GA14048.html">
+<meta name="description" content="John Cowan · H0GA14048 in the public records of Frontier Ledger.">
+<style>@font-face{font-family:Inter;src:url(../assets/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Newsreader;src:url(../assets/newsreader.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--ink:#192d37;--blue:#304e5e;--rust:#953e26;--fine:#d6d6cc;--wash:#eeeee7;--muted:#445961;background:#faf9f5;color:var(--ink);scroll-padding-top:1rem}
+*{box-sizing:border-box}
+body{font:1rem/1.58 Inter,Arial,sans-serif;width:min(66rem,92%);margin:auto;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+a{color:var(--rust);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover,a:focus-visible{text-decoration-thickness:.13em}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:.2rem}
+a[href*="index.html#/"]::after{content:" ↗";font-size:.78em}
+section:target,article:target,nav:target,.jump:target,header:target{border-top:3px solid var(--rust)}
+.alphabet{column-gap:.55rem;row-gap:.38rem}
+.alphabet a{display:inline-block;min-width:1.85rem;text-align:center;font-weight:600}
+header,nav,.nav,.linkset,.jump,footer,.band{display:flex;flex-wrap:wrap;gap:.55rem 1.25rem;align-items:baseline}
+header,footer{justify-content:space-between;padding:1.05rem 0;border-block-end:2px solid}
+footer{margin-top:3rem;border-block:1px solid var(--fine);padding-block:1.6rem}
+header a,nav a,footer a,.nav a,.jump a{padding-block:.25rem}
+.brand,h1,h2,h3,caption{font:550 2.1rem/1.09 Newsreader,Georgia,serif;letter-spacing:-.025em}
+.brand{font-size:1.78rem;color:inherit;text-decoration:none;font-weight:650}
+h1{font-size:clamp(2.2rem,5.3vw,4.1rem);margin:.4rem 0 1rem;text-wrap:balance}
+h2{margin:1.8rem 0 .7rem;text-wrap:balance}
+h3{font-size:1.58rem;margin:1.3rem 0 .6rem}
+h4{font-size:1.05rem;margin:1.15rem 0 .5rem}
+p{max-width:76ch;margin:.8rem 0}
+.eyebrow{display:block;margin-top:1.6rem;font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.095em;color:var(--muted)}
+.lead{font-size:1.105rem;line-height:1.55;max-width:70ch}
+small,.caption,.stat-sub,.ie-description,.muted{font-size:.91rem;color:var(--muted)}
+small{display:block;font-weight:400}
+nav,.jump{border-block:1px solid var(--fine);padding:.7rem 0;margin:1rem 0}
+nav .eyebrow{flex-basis:100%;margin:0}
+section,article{margin:2rem 0;border-top:1px solid var(--fine)}
+section.series,article{border-top:2px solid var(--blue)}
+aside{border-left:.25rem solid var(--rust);padding:.35rem 1rem;margin:1.25rem 0;background:var(--wash)}
+aside p:first-child{margin-top:.4rem}
+dl,dd{margin:0}
+dl{margin-block:1.1rem 1.5rem}
+dt{font-weight:600}
+.fields>div{display:grid;grid-template-columns:minmax(9rem,24%) minmax(0,1fr);border-block-end:1px solid var(--fine);gap:.35rem 1.15rem;padding:.62rem 0}
+dl:not(.fields){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));border-block:1px solid var(--fine);background:var(--wash)}
+dl:not(.fields)>div{padding:.95rem;min-width:0}
+dl:not(.fields) dt{font-size:.89rem;color:var(--muted)}
+dl:not(.fields) dd:first-of-type{font-size:clamp(1.15rem,2.8vw,1.58rem);margin:.25rem 0;line-height:1.2;font-weight:600}
+dl.ie-scenario dd:first-of-type{font-size:1.07rem}
+summary{font-weight:600;cursor:pointer}
+details{border-top:1px solid var(--fine);padding:.85rem 0;margin-top:1.2rem}
+summary+div{padding-left:.85rem}
+ul,ol{padding-inline-start:1.35rem}
+li{margin:.55rem 0}
+.cand-items,.names,.sources{list-style:none;padding:0;margin:1rem 0}
+.cand-items li{display:grid;grid-template-columns:9rem minmax(0,1fr) auto;gap:.4rem 1rem;padding:.72rem 0;border-top:1px solid var(--fine);margin:0}
+.names{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:0 2rem}
+.names li,.sources li{border-top:1px solid var(--fine);padding:.7rem 0;margin:0;break-inside:avoid}
+.names a{font-weight:600}
+.line-list a{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.48;margin:1rem 0 2rem}
+caption{text-align:left;font-size:1.6rem;padding:.6rem 0}
+th,td{padding:.7rem .58rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--fine)}
+thead{background:var(--wash)}
+thead th{font-size:.85rem}
+td.moneycol{font-variant-numeric:tabular-nums}
+td,th{overflow-wrap:normal;word-break:normal}
+code,.fields dd,.ie-items td,.ie-groups td,.ie-reasons td{overflow-wrap:anywhere}
+:where(.fields,.line-list,.cand-items) *{min-width:0}
+@media(max-width:54rem){
+  table,caption,tbody,tr,th,td{display:block;width:100%;overflow-wrap:anywhere}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody tr{border-top:1px solid var(--ink);padding-bottom:1rem}
+  tbody th{background:var(--wash)}
+  td{display:grid;grid-template-columns:minmax(6rem,34%) minmax(0,1fr);gap:.6rem}
+  td::before{content:attr(data-label);font-size:.84rem;font-weight:600;color:var(--muted)}
+  td>*{min-width:0}
+}
+@media(max-width:39rem){
+  body{width:90%}
+  header{display:block;padding-bottom:.6rem}
+  .brand{display:block}
+  header .nav{gap:.2rem 1rem;font-size:.93rem}
+  .fields>div{display:block}
+  dt{margin-bottom:.2rem}
+  .cand-items li{grid-template-columns:1fr auto}
+  .cand-items li span:nth-child(2){grid-column:1/-1;grid-row:2}
+  dl:not(.fields)>div{padding:.7rem}
+  .line-list a{display:block}
+  summary+div{padding-left:.2rem}
+  .jump{gap:.25rem 1rem}
+}
+@media(max-width:24rem){
+  header .nav{display:grid;grid-template-columns:1fr 1fr;gap:.1rem 1rem}
+}
+@media print{header,footer,.jump{display:none}body{width:100%}section,article{break-inside:auto}a{color:inherit}}</style></head>
+<body><header id="top"><a class="brand" href="../directory.html">Frontier Ledger</a>
+<div class="nav"><a href="index.html">Candidates</a> <a href="../races/index.html">Races</a> <a href="../methodology.html">Methodology</a> <a href="../directory.html">Directory</a></div></header>
+<main>
+<span class="eyebrow">FEC candidate · H0GA14048</span><h1>John Cowan</h1><div class="jump"><a href="#spending">Independent spending</a> <a href="../races/H-GA-11.html">Race H-GA-11</a> <a href="#sources">Data</a></div><p class="caption">Independent spending · <a href="https://www.fec.gov/files/bulk-downloads/2026/cn26.zip">candidate file</a> read December 17, 2026, line 143.</p><section class="series" id="spending"><h2>Independent spending naming this candidate</h2><div class="jump"><a href="../index.html#/patterns?view=spending&amp;candidate=H0GA14048">Interactive spending profile</a> <a href="../races/method.html">Ranking rules and adjustments</a></div><p>Rank by the sum for and against each candidate on 2026-designated Schedule E items. Includes in-kind production, explicit actual costs and partial payments. Excludes refunds, estimates, unpaid balances, disputed follow-ups and other election years. Covers these committees and races only.</p><p>Across the full series · 32 of 49 candidates, 357 of 411 items. $36,165,431.43 ranked out of $36,638,718.62. $473,287.19 excluded.</p><p>The reported item sum and the amount used for ranking answer different questions. Published item total for these committees and races. Includes a refunded ad buy, estimates, unpaid amounts, one in-kind item, two disputed follow-up entries and a 2028 designation.</p><div class="wrap inner ie"><div class="page-intro"><div><span class="eyebrow">Capitol Ledger  /  Independent spending</span><h3>John Cowan</h3><p class="lead">Georgia House 11 · Republican · H0GA14048 · May 22, 2026 – Oct 23, 2026</p></div></div><dl class="ie-figures "><div><dt>Qualifying total</dt><dd>$758,575.50</dd><dd class="ie-description">Rank 15 · 2.0975% of total</dd></div><div><dt>For</dt><dd>$758,575.50</dd><dd class="ie-description">Rank 11</dd></div><div><dt>Against</dt><dd>$0</dd><dd class="ie-description">No qualifying amount</dd></div></dl><p class="note">The ranking includes 7 of 7 items. Rank adds qualifying 2026 spending for and against a candidate. Equal amounts share a rank. Filters keep those ranks. <a href="../races/method.html">Ranking rules</a></p><div class="band "><h3>Original and adjusted amounts</h3></div><dl class="ie-figures "><div><dt>Original items</dt><dd>$758,575.50</dd><dd class="ie-description">All filed amounts in this series</dd></div><div><dt>After refund</dt><dd>$758,575.50</dd><dd class="ie-description">No refund adjustment</dd></div><div><dt>Also setting disputes aside</dt><dd>$758,575.50</dd><dd class="ie-description">No disputed follow-ups</dd></div></dl><p class="note">Of all items, $758,575.50 (100%) was for John Cowan and $0 (0%) against. $758,575.50 dates on or after each spender’s first reported receipt from Public First Action. Reports through November 23, 2026, or November 30, 2026 for Abundant Future. The filings identify the spending committee and named candidate. They do not identify which donor’s money went to a particular ad.</p><div class="band "><h3>Excluded items</h3></div><p class="note">Every item here qualifies for the ranking.</p><div class="band "><h3>Who the filings name</h3></div><dl class="fields"><div><dt>Candidate named</dt><dd><a href="#spending">John Cowan</a> · <a href="https://www.fec.gov/data/candidate/H0GA14048/?cycle=2026">H0GA14048</a></dd></div><div><dt>Roster status</dt><dd>Outside the member roster</dd></div><div><dt>Race</dt><dd><a href="../races/H-GA-11.html">H-GA-11 · Georgia House 11</a></dd></div><div><dt>Seat on Nov 26, 2026</dt><dd><a href="../members/loudermilk.html">Barry Loudermilk</a> · Different person</dd></div></dl><p class="note">The officeholder is a navigation link. Only rows naming the candidate count here. The FEC candidate master lists COWAN, JOHN on <a href="https://www.fec.gov/files/bulk-downloads/2026/cn26.zip">line 143 of the candidate file</a>. </p><div class="band "><h3>Filing lines</h3></div><p class="note"><a href="../index.html#/patterns?view=spending-lines&amp;person=H0GA14048">Filter these 7 items</a> · <a href="../races/H-GA-11.html">See the race and committee assumptions</a></p><div class="table-wrap directory ie-table ie-items"><table><thead><tr><th scope="col" class="">Filing and candidate</th><th scope="col" class="">Committee and vendor</th><th scope="col" class="">Dissemination</th><th scope="col" class="">Ranking</th><th scope="col" class="moneycol">Reported item</th></tr></thead><tbody><tr data-item="1981393:6"><th scope="row"><strong><a href="../races/file-1981393-1.html#line-6">File 1981393 · Line 6</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · P2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>Apex Strategic</small></div></td><td class="" data-label="Dissemination"><div>May 22, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>Digital Ad Buy</small></div></td><td class="moneycol" data-label="Reported item"><div>$150,000<small><a href="https://docquery.fec.gov/dcdev/posted/1981393.fec">FEC file</a></small></div></td></tr><tr data-item="1981393:15"><th scope="row"><strong><a href="../races/file-1981393-11.html#line-15">File 1981393 · Line 15</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · R2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>Red Eagle Media Group</small></div></td><td class="" data-label="Dissemination"><div>May 29, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>TV-Buy</small></div></td><td class="moneycol" data-label="Reported item"><div>$92,150<small><a href="https://docquery.fec.gov/dcdev/posted/1981393.fec">FEC file</a></small></div></td></tr><tr data-item="1982724:3"><th scope="row"><strong><a href="../races/file-1982724-1.html#line-3">File 1982724 · Line 3</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · R2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>ColdSpark</small></div></td><td class="" data-label="Dissemination"><div>May 29, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>Mailers</small></div></td><td class="moneycol" data-label="Reported item"><div>$197,727.50<small><a href="https://docquery.fec.gov/dcdev/posted/1982724.fec">FEC file</a></small></div></td></tr><tr data-item="1982724:4"><th scope="row"><strong><a href="../races/file-1982724-1.html#line-4">File 1982724 · Line 4</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · R2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>Gamechangers</small></div></td><td class="" data-label="Dissemination"><div>May 29, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>Production - TV Ad</small></div></td><td class="moneycol" data-label="Reported item"><div>$12,000<small><a href="https://docquery.fec.gov/dcdev/posted/1982724.fec">FEC file</a></small></div></td></tr><tr data-item="1997889:7"><th scope="row"><strong><a href="../races/file-1997889-1.html#line-7">File 1997889 · Line 7</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · R2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>Apex Strategic</small></div></td><td class="" data-label="Dissemination"><div>Jun 15, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>Digital Ad Buy</small></div></td><td class="moneycol" data-label="Reported item"><div>$49,962<small><a href="https://docquery.fec.gov/dcdev/posted/1997889.fec">FEC file</a></small></div></td></tr><tr data-item="2056666:9"><th scope="row"><strong><a href="../races/file-2056666-1.html#line-9">File 2056666 · Line 9</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · G2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>Apex Strategic</small></div></td><td class="" data-label="Dissemination"><div>Oct 23, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>Digital Ad Buy</small></div></td><td class="moneycol" data-label="Reported item"><div>$249,236<small><a href="https://docquery.fec.gov/dcdev/posted/2056666.fec">FEC file</a></small></div></td></tr><tr data-item="2056666:11"><th scope="row"><strong><a href="../races/file-2056666-11.html#line-11">File 2056666 · Line 11</a></strong><small>For <a href="#spending">John Cowan</a></small><small><a href="../races/H-GA-11.html">H-GA-11</a> · G2026</small></th><td class="" data-label="Committee and vendor"><div><a href="../index.html#/patterns?view=spending-lines&amp;spender=C00928390">Defending Our Values PAC</a><small>Gamechangers</small></div></td><td class="" data-label="Dissemination"><div>Oct 23, 2026<small>nonmemo item</small></div></td><td class="" data-label="Ranking"><div>In ranking<small>Digital Ad Production</small></div></td><td class="moneycol" data-label="Reported item"><div>$7,500<small><a href="https://docquery.fec.gov/dcdev/posted/2056666.fec">FEC file</a></small></div></td></tr></tbody></table></div><p class="note"><a href="../races/method.html">Field definitions and all three downloads</a></p></div></section><section id="sources"><h2>Data and sources</h2><details open><summary>Full tables and column definitions</summary><ul><li><a href="../data/tables/independent-spending-by-candidate.csv">Named candidates (CSV)</a> · <a href="../data/tables/independent-spending-by-candidate.md">Fields for independent-spending-by-candidate</a></li><li><a href="../data/tables/independent-spending-lines.csv">Filing lines (CSV)</a> · <a href="../data/tables/independent-spending-lines.md">Fields for independent-spending-lines</a></li><li><a href="../data/tables/independent-spending-joins.csv">Race links (CSV)</a> · <a href="../data/tables/independent-spending-joins.md">Fields for independent-spending-joins</a></li><li><a href="../data/tables/signals-races.csv">Original race series (CSV)</a> · <a href="../data/tables/signals-races.md">Fields for signals-races</a></li><li><a href="../data/tables/signals-committees.csv">Spending committees (CSV)</a> · <a href="../data/tables/signals-committees.md">Fields for signals-committees</a></li><li><a href="../data/tables/signals-chain.csv">Payment chain (CSV)</a> · <a href="../data/tables/signals-chain.md">Fields for signals-chain</a></li><li><a href="../data/tables/money-and-actions.csv">Money and actions (CSV)</a> · <a href="../data/tables/money-and-actions.md">Fields for money-and-actions</a></li><li><a href="../data/tables/committee-period-totals.csv">Committee reports (CSV)</a> · <a href="../data/tables/committee-period-totals.md">Fields for committee-period-totals</a></li></ul></details></section>
+</main>
+<footer><div class="nav"><a href="../data/catalog.json">Data catalog</a> <a href="../data/README.md">Field guide</a> <a href="../data/frontier-ledger-data.zip">All CSVs (ZIP)</a> <a href="../llms.txt">Agent guide</a> <a href="#top">Top</a></div>
+<small>Links marked ↗ open the interactive site and require JavaScript. All records on this page are readable without it.</small></footer></body></html>

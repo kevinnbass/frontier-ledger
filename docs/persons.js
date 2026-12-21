@@ -7,7 +7,7 @@ for(const p of prs)for(const [t,keys] of Object.entries(p.keys))for(const k of k
 const personFor=(table,key)=>prsOwner.get(table+'\t'+key);
 // A name in another section's table opens the person's page. A name without a person stays plain.
 const personLink=(table,key,label,cls='table-link')=>{const p=personFor(table,key);return p?link('person/'+p.id,label,cls):`<strong>${esc(label)}</strong>`;};
-const prsParts={anthropic:'Anthropic',government:'Government',coefficient:'Coefficient Giving',testers:'Testing groups',funded:'Groups the funder pays',lobbying:'Lobbying',staff:'Congress staff',gifts:'Campaign gifts',letters:'Letters'};
+const prsParts={anthropic:'Anthropic',government:'Government',coefficient:'Coefficient Giving',testers:'Testing groups',funded:'Groups linked to grant awards',lobbying:'Lobbying',staff:'Congress staff',gifts:'Campaign gifts',letters:'Letters'};
 const prsOrgId=new Map();
 for(const o of atlas.orgs)for(const n of [o.name,orgName(o)])if(!prsOrgId.has(norm(n)))prsOrgId.set(norm(n),o.id);
 // The site's organization caisi is the Center for AI Standards and Innovation under its full name.
@@ -117,6 +117,9 @@ function prsBuild(p){
   const council=k('council').map(n=>atlas.council.find(r=>r.name===n)), lobby=k('lobbyists').map(id=>govLobbyist.get(id));
   const ties=k('ties').flatMap(n=>prsRows(safe.ties,'name',n)), trustees=k('trustees').flatMap(n=>prsRows(safe.trustees,'name',n));
   const both=k('both').flatMap(n=>prsRows(safe.both,'name',n)), bridge=k('bridge').flatMap(n=>prsRows(safe.bridge,'name',n));
+  // For people listed at multiple groups, use the dated biography for the shared role.
+  // Keep the original group order and every source of the individual group roles.
+  const bios=both.filter(r=>r.biography);
   const signers=k('signers').map(n=>atlas.signers.find(r=>r.name===n));
   const staffRows=staff.filter(r=>k('staff').includes(r.lobbyist||r.person)), donorRows=k('donors').map(id=>donorMap.get(id));
   const rows=new Map(), hidden=[];
@@ -126,16 +129,16 @@ function prsBuild(p){
   // Public agencies other than the U.S. government's own posts come first among the others.
   const orgRow=(id,name)=>{const o=id&&orgMap.get(id), pub=o&&o.area==='Public agencies';return row(id||'name:'+norm(name),o?orgName(o):name,pub?2.5:3);};
   const idOf=name=>prsOrgId.get(norm(name));
-  // Anthropic and the funder: the fullest wording from one table, in the order ties, circle, trustees, both.
+  // Use the joint record first, then dated biographies, then the other tables.
   const firstOf=list=>list.find(x=>x&&x[0]);
   const bothUrls=(r,where)=>r.urls.filter(u=>prsLinkGoes(p,'both',u,where,v=>{const h=prsHostSide(v);return h===r.side?'mine':h==='other'?'both':'other';},r.org)).map(u=>[safeSource(u),u]);
   const moreGoes=(x,where)=>prsLinkGoes(p,'circle',x[1],where,()=>'other');
-  const anth=firstOf([...ties.map(r=>[r.anthropic,prsTieSources(r,'anthropic'),'ties']),...circle.filter(r=>r.group!=='lobbyist').map(r=>[r.role,[r.role_at],'circle']),
+  const anth=firstOf([...ties.map(r=>[r.anthropic,prsTieSources(r,'anthropic'),'ties']),...bios.filter(r=>r.side==='anthropic').map(r=>[r.other,bothUrls(r,'mine'),'both']),...circle.filter(r=>r.group!=='lobbyist').map(r=>[r.role,[r.role_at],'circle']),
     ...trustees.map(r=>['Trustee, '+r.when,r.sources.filter(x=>prsLinkGoes(p,'trustees',x[1],'mine',()=>'both',r.org)),'trustees']),...both.filter(r=>r.side==='anthropic').map(r=>[r.other,bothUrls(r,'mine'),'both']),
     ...officials.filter(r=>r.kind==='anthropic').map(r=>[capital(r.role),[[prsLabel(r.url,r.date),r.url]],'officials'])]);
   if(anth){const a=row('anthropic','Anthropic',0);put(a,anth[0],[...anth[1],...circle.flatMap(r=>(r.more||[]).filter(x=>moreGoes(x,'mine')))]);a.from=anth[2];}
   if(council.length){const a=row('anthropic','Anthropic',0);put(a,'Member of its national security and public sector advisory council',[['Announcement',councilPage]]);}
-  const fund=firstOf([...ties.map(r=>[r.funder,prsTieSources(r,'coefficient'),'ties']),...both.filter(r=>r.side==='coefficient').map(r=>[r.other,bothUrls(r,'mine'),'both'])]);
+  const fund=firstOf([...ties.map(r=>[r.funder,prsTieSources(r,'coefficient'),'ties']),...[...bios,...both].filter(r=>r.side==='coefficient').map(r=>[r.other,bothUrls(r,'mine'),'both'])]);
   if(fund){const c=row('coefficient','Coefficient Giving',2);put(c,fund[0],fund[1]);c.from=fund[2];}
   // The government: posts as each table prints them. A lobbyist's posts that the filing already prints, as the Lobbying block shows it, are left out here.
   const g=()=>row('government','U.S. government',1);
@@ -164,8 +167,10 @@ function prsBuild(p){
   // Rule C: the Letters block says "Signed the letter ... as <title>, <group>"; the same title is not given again as a role.
   for(const r of signers)hidden.push({label:r.group,id:r.org||idOf(r.group)||'',roles:[r.title],sources:[['The letter',atlas.letterUrl]],letter:true});
   // Rule 1 (confirm14b finding 1): a link that sides.tsv sends to the Anthropic or funder side stands on that side's row, whichever table gave the row's wording.
-  for(const [pid,table,u,s] of data.persons.sides||[])if(pid===p.id&&s!=='other'){
-    const x=rows.get(prsHostSide(u)==='coefficient'?'coefficient':'anthropic');
+  if(bios.length&&anth?.[2]==='both')for(const r of circle)if(r.role_at)rows.get('anthropic').sources.push(r.role_at);
+  for(const [pid,table,u,s,place] of data.persons.sides||[])if(pid===p.id&&s!=='other'){
+    const bio=table==='both'&&bios.find(r=>r.org===place);
+    const x=rows.get(bio?bio.side:prsHostSide(u)==='coefficient'?'coefficient':'anthropic');
     const label=(trustees.flatMap(r=>r.sources).find(y=>y[1]===u)||[safeSource(u)])[0];
     if(x&&!x.sources.some(y=>y[1]===u))x.sources.push([label,u]);
   }
@@ -272,7 +277,7 @@ function peoplePage(){
   setTitle('People');
   const part=pick(prsParts,query.part,'');
   const rows=prsOrdered.filter(p=>(!part||p.parts.includes(part))&&matches(p.search,query.q)), pg=pagination(rows.length,25);
-  const head=headline('Directory','People','Everyone named in this site’s tables on Anthropic, the government, the AI safety funder, the groups that test AI, and lobbying. Each page gathers what they hold on one person.',[shared()]);
+  const head=headline('Directory','People','Look up roles in government, AI research and testing, grantmaking and lobbying. Each profile brings together the records linked to one person.',[shared()]);
   return container(head+
     filterbar([filter('Find a person or an organization'),select('part','Section of the site',{'':'All sections',...prsParts},part)])+
     resultbar(rows.length,'of '+wordCount(prsAll.length,'person','people'),(hasFilters(['q','part'])?resetLink('people'):'')+exportButton('people',rows,prsCsv)+exportButton('people-roles',prsRoleRows().filter(r=>rows.includes(r.p)),prsRoleCsv,'Roles CSV'))+

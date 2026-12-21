@@ -2065,6 +2065,40 @@
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00401224"
       }
     ],
+    "ld-checks": [
+      {
+        "record_key": "l-010481c7-e826-4cdc-b788-08258b5a4d4d-015-P000614",
+        "bioguide": "P000614",
+        "member": "Chris Pappas",
+        "lobbyist": "TRACY SPICER",
+        "registrant": "AVENUE SOLUTIONS",
+        "item": "LD203-010481c7-e826-4cdc-b788-08258b5a4d4d-015",
+        "item_position": "15",
+        "payee": "CHRIS PAPPAS FOR SENATE",
+        "honoree": "Rep. Chris Pappas",
+        "disclosure_date": "2026-02-13",
+        "disclosed_usd": "1000.00",
+        "allocated_usd": "1000.00",
+        "disclosure_url": "https://lda.gov/api/v1/contributions/010481c7-e826-4cdc-b788-08258b5a4d4d/",
+        "study_url": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/data/money/anthropic_lobbyist_gifts.tsv#L382",
+        "receipt_result": "Same-day split receipt",
+        "receipt_note": "The individual receipt lines split the disclosed sum. Their date and combined amount agree with the disclosure. The filing reports the election on each part.",
+        "identity_note": "The donor name and firm details correspond. This does not prove that both filings refer to the same payment.",
+        "return_note": "The records checked do not establish a return of this gift.",
+        "receipt_date": "2026-02-13",
+        "receipt_usd": "1000.00",
+        "examined_ids": "C00660464",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "period_note": "The reported endpoints apply to this committee. Later filings and other identifiers can fall outside the comparison.",
+        "report_numbers": "1887783|1902709|1942256|1997320|1997325|2001226|2010001|2027053|2036889|2057938",
+        "primary_url": "https://docquery.fec.gov/dcdev/posted/1997325.fec",
+        "comparison_count": "2",
+        "additional_deduction_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-010481c7-e826-4cdc-b788-08258b5a4d4d-015-P000614"
+      }
+    ],
     "network-index": [
       {
         "id": "P000614",
@@ -2138,6 +2172,63 @@
         "count": "6",
         "usd": "10000.00",
         "open": "#/member/pappas?view=records&by=lobbyist"
+      }
+    ],
+    "refund-checks": [
+      {
+        "return_key": "2036889/15864/500301838",
+        "pool_key": "C00660464/BILLS,STEVEN",
+        "bioguide": "P000614",
+        "member": "Chris Pappas",
+        "source": "Employees",
+        "committee_id": "C00660464",
+        "filed_name": "Bills, Steven",
+        "return_date": "2026-10-12",
+        "returned_usd": "3500.00",
+        "election": "G2026",
+        "filing": "2036889",
+        "line": "15864",
+        "transaction": "500301838",
+        "schedule": "SB20A",
+        "candidate_lines": "2010001/10052/12976674|2001226/7633/12614952",
+        "finding": "Election and memo conflict",
+        "explanation": "The campaign split one April 30 ActBlue gift between the primary and general elections. The October return says G2026. An August 8 P2026 in-kind receipt carries a refund or reattribution memo. The ledger retains both April lines. A separate nominee earmark and a technology service have no shared receipt reference.",
+        "exact_receipt_open": "true",
+        "study_dates": "2026-04-30|2026-04-30",
+        "alternative_dates": "2026-04-30|2026-08-08",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2036889.fec",
+        "study_returned_lines": "2010001/10052/12976674",
+        "study_retained_lines": "2001226/7633/12614952|2001226/23883/12591687",
+        "alternative_returned_lines": "2001226/7633/12614952",
+        "alternative_retained_lines": "2001226/23883/12591687|2010001/10052/12976674",
+        "additional_deduction_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-checks&entry=2036889%2F15864%2F500301838"
+      }
+    ],
+    "refund-pools": [
+      {
+        "pool_key": "C00660464/BILLS,STEVEN",
+        "bioguide": "P000614",
+        "member": "Chris Pappas",
+        "committee_id": "C00660464",
+        "source": "Employees",
+        "contributor": "Bills, Steven",
+        "record_keys": "e-P000614-2|e-P000614-3",
+        "period_start": "2025-01-01",
+        "period_end": "2026-11-23",
+        "report_numbers": "1887783|1902709|1942256|1997320|1997325|2001226|2010001|2027053|2036889|2057938",
+        "receipt_count": "3",
+        "return_count": "1",
+        "receipts_usd": "10500.00",
+        "returns_usd": "3500.00",
+        "kept_usd": "7000.00",
+        "ledger_usd": "7000.00",
+        "difference_usd": "0.00",
+        "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
+        "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=refund-pools&entry=C00660464%2FBILLS%2CSTEVEN"
       }
     ],
     "seats": [

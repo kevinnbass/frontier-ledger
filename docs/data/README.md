@@ -1,5 +1,13 @@
 # Frontier Ledger data
 
+The plain study [ai-grants-by-year](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) spans 3 parts. [Part 1 · Rows 1–225](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) · [Part 2 · Rows 226–425](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-2.html) · [Part 3 · Rows 426–639](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-3.html).
+
+[Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
+
+Read the [methods](https://kevinnbass.github.io/frontier-ledger/methodology.html), browse [candidates by FEC ID](https://kevinnbass.github.io/frontier-ledger/candidates/index.html) or find [independent spending by race](https://kevinnbass.github.io/frontier-ledger/races/index.html). A seat and a named candidate can have different spending records.
+
+Use the [text directory](https://kevinnbass.github.io/frontier-ledger/directory.html) to browse by topic or state. The [table index](https://kevinnbass.github.io/frontier-ledger/directory-tables.html) pairs each table with its column definitions and full CSV. The catalog lists the index, parts and checksums under `directory`.
+
 This folder holds the tables of the site's Data page as plain files. Each table is `tables/<name>.csv`: UTF-8, no byte-order mark, LF line ends, a header row, every cell quoted. The names drop the `capitol-ledger-` prefix the browser download uses.
 `catalog.json` lists every table with its columns, types, meanings, keys, joins, row counts and sha256. `members/<bioguide>.json` holds one member's rows. `frontier-ledger-data.zip` holds this guide, the catalog and the tables.
 
@@ -39,16 +47,19 @@ Campaign amounts are in US dollars. Other funding lists retain their stated unit
 In the campaign summary a zero indicates no positive net amount. A blank congressional panel total means no usable matched roster. An unavailable filing period has blank amounts.
 
 How to join the tables
-• Federal gifts. Personal gifts by people who list Anthropic as employer. Gifts dated Jan. 1, 2025 onward, in reports received through Dec. 9, 2026. Only gift lines count as gifts. The study net adds all its signed rows once, including recorded refunds on their refund dates, duplicate shares removed and the cents restored to rounded amounts.
+• Federal gifts. The study counts personal gifts from people it links to Anthropic through their reported work. An individual line can list Anthropic under occupation or leave the employer blank. The study table also includes variant spellings and entries with both fields blank. Gifts dated Jan. 1, 2025 onward, in reports received through Dec. 9, 2026. Only gift lines count as gifts. The study net adds all its signed rows once, including recorded refunds on their refund dates, duplicate shares removed and the cents restored to rounded amounts.
+• giving-by-donor. The study uses “Names Anthropic on the line” as a label. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. Keep the bases separate.
 • Sum giving-lines.usd_counted once. Match giver_id to giving-givers and giving-giver-ranks, recipient_id to giving-recipients and category to giving-by-category.category_key. The summaries describe those same rows.
 • The study groups filed names, sometimes with a city and state. Two people may share a group, and one person may have several spellings. The study counts personal gifts. The campaign ledger and the whole-person donor tables overlap with this count and use different rules. Keep them separate. Committees can collect for others. These labels follow the published study. Its rule uses committee type on the gift date. A joint committee’s full receipt may go to several participants. A gift held for a nominee does not establish that the nominee received it. The study uses itemized federal reports. Some small direct gifts are unitemized. State gifts and later reports are outside this count. The study could not match 15 conduit refund lines to a gift.
 • The study puts three June 2026 gifts to Graham for Maine (C00916437) in Other PACs. It was still a Senate campaign committee when it received them. The committee changed its designation in October. The figures keep the study’s categories so readers can reproduce its totals. See FEC reports 1923347, 1923912, 1997298 and 2027026.
 • ActBlue refunded the full $512.83 gift for the Alaska House nominee on July 30, 2026. The published study counts the gift without deducting this refund. The donor table lists the same return as -$512 on a whole-dollar line with a blank employer, outside the count. See FEC reports 1949164 and 2034267, refund line 9894482.
 • Zinc’s September report lists technology services from DigiDems LLC. The service entries name Chris Pappas in the candidate fields. Their memos repeat donor names from August. No transaction reference links those entries to individual gifts. See FEC reports 2013337 and 2029278. The published category does not establish a remaining balance.
 • McBride for Delaware first reported a $7,000 gift from Daisy Hollman. ActBlue also lists the earmark. An amendment received on November 12, 2026 omits the name and transaction. The study counts the first report once. The filings give no reason for the change and do not establish a refund. See FEC reports 2010744, 2034271 and 2047378. The supplied line index labels this group as naming another employer or none. All five entries name Anthropic. The study lists these conduit gifts separately from its Members row.
-• ActBlue reported a $7,000 earmark for Angie Craig. The study counts $3,500 on the campaign’s report and the remaining $3,500 on the ActBlue line. Those two amounts make up one gift. See FEC reports 2003115 and 2034267.
+• ActBlue named Monty Evans on a $7,000 earmark for Angie Craig. Craig’s campaign listed Evans for $3,500 without ActBlue’s transaction ID. The election field reads P2025 on ActBlue’s payment and P2026 on Craig’s receipt. ActBlue’s receipt leaves that field blank. Craig’s campaign reports examined here cover transactions through September 30, 2026. In the study, that campaign line and the remaining $3,500 on ActBlue’s report make up one gift. See FEC reports 2003115 and 2034267.
+• Gift 3243. Steven Bills gave New Democrat Coalition Action Fund $5,000 twice. The study counts one gift dated June 15, 2026. The filings point to April 30 as the date of the gift the fund kept. April 30. ActBlue received and forwarded the money that day under suffix 795939335. The fund recorded receipt 20051279. June 15. The fund recorded receipt 20229768. ActBlue used suffix 808204481 for this gift, its June 21 payment to the fund, its June 26 refund to Bills and the return from the fund dated June 28. The fund’s June 29 refund cites June 22, the date on its ActBlue memo 20229768E. The refund gives no original receipt ID. These entries describe one refund. Fund, April 1977074 · line 5 (20051279) · line 6 (20051279E). ActBlue, April 2034260 · line 320943 (SA11AI_795939335) · line 6817775 (SB23_795939335). Fund, June 2000502 · line 4 (20229768) · line 5 (20229768E) · line 815 (500485383). ActBlue, June 2034264 · line 386252 (SA11AI_808204481) · line 8552021 (SB23_808204481) · line 9605957 (SB28A_808204481) · line 5358395 (SA16_808204481). https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record/donor_other_federal.tsv#L49
+• Gift 1752. ActBlue recorded two $3,500 payments from Jonathan Marcus of New York on June 1, 2026. The study counts one receipt reported by Alex Bores for NY. ActBlue refunded the payment with suffix 804701921 on June 2. ActBlue sent the payment with suffix 804701779 to the campaign on June 3. The campaign linked its June 1 receipt 10066410 to its June 3 memo 10066410E. Neither line gives the ActBlue suffix. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. ActBlue, returned 2034264 · line 3003224 (SA11AI_804701921) · line 9627476 (SB28A_804701921). ActBlue, forwarded 2034264 · line 3003225 (SA11AI_804701779) · line 5476037 (SB23_804701779). Campaign 1982842 · line 18 (10066410) · line 19 (10066410E). Earlier note https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record/wide_all_lines_outside.tsv#L49 · Section 19 identifies the refunded payment https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record/section19_refunds_not_taken.tsv#L2 · Counted row https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record/wide_all_lines_outside.tsv#L48
 • Federal gift source https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record
-• giving-candidates. People who listed Anthropic as their employer gave the personal gifts. They date from Jan. 1, 2025 onward and appear in reports received through Dec. 9, 2026. The member records cover AnthroPAC payments through Nov. 23, 2026. Each campaign here links to one FEC candidate ID in the 2026 filing cycle. Office, district, party and roster reflect Nov. 26, 2026. Districts come from the dated FEC candidate file. The linked statements cover selected registration changes. Individual statements or payment reports can list another district. Sources show which amounts remain positive after recorded refunds and voids. Count the signed entries in each channel once. Keep the two channels separate. A dash in the PAC column means the source does not cover that candidate. A zero can mean no payment assigned or a payment canceled in full.
+• giving-candidates. The study counts personal gifts from people it links to Anthropic through their reported work. An individual line can list Anthropic under occupation or leave the employer blank. Gifts date from Jan. 1, 2025 onward and appear in reports received through Dec. 9, 2026. The member records cover AnthroPAC payments through Nov. 23, 2026. Each campaign here links to one FEC candidate ID in the 2026 filing cycle. Office, district, party and roster reflect Nov. 26, 2026. Districts come from the dated FEC candidate file. The linked statements cover selected registration changes. Individual statements or payment reports can list another district. Sources show which amounts remain positive after recorded refunds and voids. Count the signed entries in each channel once. Keep the two channels separate. A dash in the PAC column means the source does not cover that candidate. A zero can mean no payment assigned or a payment canceled in full.
 • Use line_nos with giving-lines.line_no and pac_record_keys with contributions.record_key. A vertical bar separates keys. Use only the listed keys. The directory assigns direct entries to a specific campaign committee. A conduit earmark by itself cannot show what the campaign received or kept. A joint committee can distribute a receipt among several participants. Givers are distinct study name groups with a positive balance for this campaign. A group may cover more than one person, and one giver may appear in several groups or campaigns.
 • Last report covers only the entries counted here. We check when each filing first appeared in the daily FEC archive and show the latest of those dates. Registration statements and excluded gifts do not set this date. A conduit report, notice or adjustment can set it. AnthroPAC reports what it paid and voided. Campaigns can report different receipts. See the campaign directory at https://kevinnbass.github.io/frontier-ledger/#/federal?view=candidates.
 • AnthroPAC source https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/EM12-money-by-month-in-rows-gifts-pacs-lobbying-public-first/record/panel2_pac_gifts_lines.tsv
@@ -111,6 +122,183 @@ How to join the tables
   archive_through (date) · Last daily FEC electronic filing archive checked. Paper filings are outside this series.
   committee_url (url) · FEC profile for the filer ID in the 2026 cycle.
   filings_url (url) · FEC filing index for the filer. Live listings can change after this edition.
+• Receipt and return checks. https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns
+• The filing archive runs through December 9, 2026. Coverage ends with each report period. Later filings, unitemized payments and different identifiers can escape the comparison.
+• The ActBlue comparison uses transaction suffixes. The PAC filing on federal gift 3243 shows why a different identifier needs a separate check. A return can already be reflected in the balance.
+• Split list fields on |. Use contributions.record_key for member entries and giving-lines.line_no for the federal study. Use each table on its own terms.
+• ld-checks. One member allocation from a personal LD-203 item without an earlier receipt match to an FEC committee ID. Keep payee and honoree separate. A joint item has two allocations. Use allocated_usd once per record_key. A comparison does not change the disclosure.
+  record_key (id) · Member ledger entry key. Blank on related lines outside the retained member amount.
+  bioguide (id) · Congressional Bioguide ID of the member credited under the study rules.
+  member (string) · Member credited under the study rules. A committee may have several beneficiaries.
+  lobbyist (string) · Lobbyist name on the personal contribution disclosure.
+  registrant (string) · Registered firm attached to the disclosure. A committee can report another employer.
+  item (id) · LD-203 filing identifier and item position. Two member allocations share one joint item.
+  item_position (integer) · Position starting at one in the contribution items on the disclosure.
+  payee (string) · Payee printed on the LD-203 item, retained even when identification remains open.
+  honoree (string) · Honoree printed on the LD-203 item. This does not establish who received the money.
+  disclosure_date (date) · Date on the LD-203 contribution item. Other records can give a different date.
+  disclosed_usd (usd) · Full amount of the LD-203 item, repeated for the two shares of one joint gift.
+  allocated_usd (usd) · Amount of this item credited to this member in contributions.
+  disclosure_url (url) · Public LD-203 disclosure. Locate the contribution by its item position.
+  study_url (url) · Public study record for the member entry at the revision used here.
+  receipt_result (string) · How the identified records compare. An agreement on date and amount alone is insufficient.
+  receipt_note (string) · Reason and limits of the receipt comparison, including other payees and transfers.
+  identity_note (string) · Name, firm or other identity evidence and qualifications.
+  return_note (string) · Whether the checked records establish another return for the disclosed gift.
+  receipt_date (date) · Individual receipt date in the compared filing. It can differ from a memo or disclosure.
+  receipt_usd (usd) · Compared receipt amount, combining its split lines before comparison where applicable.
+  earmark_date (date) · Date on the intermediary’s earmark entry where cited.
+  description_date (date) · Date printed within a purpose or memo on the compared individual receipt.
+  memo_date (date) · Date field of a linked intermediary memo on the recipient report. May describe an aggregate.
+  examined_ids (list) · FEC committee IDs examined. Inclusion need not establish the payee. A vertical bar separates values.
+  period_start (date) · Start of the recipient comparison. For the earlier cohort this is the earliest relevant date in the linked records.
+  period_end (date) · Last covered date of the comparison interval or reporting period. Later filings can exist.
+  period_note (string) · Coverage qualifications for the named committee or related identifications.
+  report_numbers (list) · Selected recipient report numbers for the interval, grouped by committee in examined order. A vertical bar separates values.
+  primary_url (url) · FEC report for the comparison, which may show only a related transaction.
+  attribution_dates (list) · Dates of any downstream attribution memos on a pooled transfer. A vertical bar separates values.
+  comparison_count (integer) · Number of ld-evidence records for this allocation, including other-party comparisons.
+  additional_deduction_usd (usd) · Additional member deduction established by this comparison. Zero leaves prior entries intact.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
+• ld-evidence. One FEC entry compared with one disclosure allocation, including other donors, memos and earlier versions. Join by record_key. The same transaction can appear for more than one allocation. Do not sum these comparisons. Blank line numbers leave a filing and transaction ID. These comparisons show selected fields. A blank here can have a value in the original filing.
+  record_key (id) · Member ledger entry key. Blank on related lines outside the retained member amount.
+  role (string) · How this filing entry is used. Individual receipts, memos and transfers can overlap.
+  filing (id) · FEC electronic filing number for this record.
+  line (integer) · Physical line counting the electronic filing header as one, where located.
+  transaction (id) · Transaction ID as reported within the indicated filing.
+  schedule (id) · FEC schedule and line code, when recorded.
+  committee_id (id) · FEC committee ID of the filer of this entry or the account being compared.
+  filed_name (string) · Name from the filed contributor or payee fields. A comparison may identify another party.
+  date (date) · Transaction date from the filing entry.
+  amount_usd (usd) · Amount on this filing entry. Memos and related records are separate from the gift.
+  election (id) · Election designation where filed. P and G refer to primary and general elections.
+  employer (string) · Employer field on the compared filing when present.
+  occupation (string) · Occupation field on the compared filing when present.
+  reference (id) · Related transaction ID where given, including references to memos or pooled transfers.
+  memo (string) · Memo text from the filing entry where recorded.
+  purpose (string) · Reported purpose text from the entry where recorded.
+  selected_filing (id) · Filing used for this period. Earlier versions appear for comparison only.
+  detail (string) · Reason for including a record or a qualification about the link.
+  filing_url (url) · FEC electronic report containing this record.
+  image_url (url) · FEC filing image for the cited entry where located.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
+• refund-checks. One committee return compared with other receipts for the same donor and committee. See refund-pools for the balance. Two returns can share a balance. Alternative dates describe the same dollars. The exact receipt can remain open.
+  return_key (id) · Committee return identified by filing, physical line and transaction ID.
+  pool_key (id) · Key combining committee ID and donor for one set of receipts and returns.
+  bioguide (id) · Congressional Bioguide ID of the member credited under the study rules.
+  member (string) · Member credited under the study rules. A committee may have several beneficiaries.
+  source (string) · Member series under comparison, employees or lobbyists. Keep the two separate.
+  committee_id (id) · FEC committee ID of the filer of this entry or the account being compared.
+  filed_name (string) · Name from the filed contributor or payee fields. A comparison may identify another party.
+  return_date (date) · Return date on the cited committee or intermediary entry.
+  returned_usd (usd) · Full amount on the return, shown as a positive number.
+  election (id) · Election designation where filed. P and G refer to primary and general elections.
+  filing (id) · FEC electronic filing number for this record.
+  line (integer) · Physical line counting the electronic filing header as one, where located.
+  transaction (id) · Transaction ID as reported within the indicated filing.
+  schedule (id) · FEC schedule and line code, when recorded.
+  candidate_lines (list) · Receipt keys in refund-lines for this return. Alternatives apply when exact_receipt_open is true. A vertical bar separates values.
+  finding (string) · How the committee return relates to the receipts in this group.
+  explanation (string) · Reasons for the result and any competing reading of the dates or references.
+  exact_receipt_open (boolean) · True if the compared evidence leaves two possible receipt assignments.
+  study_dates (list) · Retained receipt dates under the published treatment in an open case. Repeated dates are distinct entries. A vertical bar separates values.
+  alternative_dates (list) · Retained receipt dates under the other assignment in an open case. A vertical bar separates values.
+  period_start (date) · First day of the comparison interval or reporting period for this row.
+  period_end (date) · Last covered date of the comparison interval or reporting period. Later filings can exist.
+  filing_url (url) · FEC electronic report containing this record.
+  study_returned_lines (list) · Receipt keys treated as returned in the published balance for an open case, including any separate return. A vertical bar separates values.
+  study_retained_lines (list) · Receipt keys retained in the published balance for an open case. A vertical bar separates values.
+  alternative_returned_lines (list) · Receipt keys treated as returned under the other possible assignment in this group. A vertical bar separates values.
+  alternative_retained_lines (list) · Receipt keys retained under the other possible assignment in this group. A vertical bar separates values.
+  additional_deduction_usd (usd) · Additional member deduction established by this comparison. Zero leaves prior entries intact.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
+• refund-pools. One donor and one committee across the receipts and returns examined for a balance. Sum Receipt lines and subtract Return lines in refund-lines once per pool_key. Compare kept_usd with ledger_usd. Keep employees and lobbyists separate.
+  pool_key (id) · Key combining committee ID and donor for one set of receipts and returns.
+  bioguide (id) · Congressional Bioguide ID of the member credited under the study rules.
+  member (string) · Member credited under the study rules. A committee may have several beneficiaries.
+  committee_id (id) · FEC committee ID of the filer of this entry or the account being compared.
+  source (string) · Member series under comparison, employees or lobbyists. Keep the two separate.
+  contributor (string) · Contributor name on the corresponding ledger entry.
+  record_keys (list) · Matching positive record_key values in contributions. Shares can use the same filing. A vertical bar separates values.
+  period_start (date) · First day of the comparison interval or reporting period for this row.
+  period_end (date) · Last covered date of the comparison interval or reporting period. Later filings can exist.
+  report_numbers (list) · Selected recipient report numbers for the interval, grouped by committee in examined order. A vertical bar separates values.
+  receipt_count (integer) · Count of Receipt lines included in this balance.
+  return_count (integer) · Count of Return lines included in this balance.
+  receipts_usd (usd) · Sum of Receipt amounts in refund-lines for this group.
+  returns_usd (usd) · Sum of Return amounts in refund-lines before subtraction.
+  kept_usd (usd) · Receipts minus returns within this group. This balance can agree even if the exact receipt remains open.
+  ledger_usd (usd) · Sum of the linked member entries in contributions.
+  difference_usd (usd) · Receipts less returns, minus the amount in the linked ledger entries.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
+• refund-lines. One filing entry used to check a donor and committee balance or explain a separate transaction. Only the Receipt and Return roles enter the balance. A service expense, a memo or a related payment does not count again.
+  pool_key (id) · Key combining committee ID and donor for one set of receipts and returns.
+  line_key (id) · Filing number, physical line and transaction ID of the evidence record.
+  role (string) · Receipt adds to the balance and Return subtracts from it. All other roles supply context only.
+  committee_id (id) · FEC committee ID of the filer of this entry or the account being compared.
+  filing (id) · FEC electronic filing number for this record.
+  line (integer) · Physical line counting the electronic filing header as one, where located.
+  transaction (id) · Transaction ID as reported within the indicated filing.
+  schedule (id) · FEC schedule and line code, when recorded.
+  date (date) · Transaction date from the filing entry.
+  amount_usd (usd) · Amount on this filing entry. Memos and related records are separate from the gift.
+  election (id) · Election designation where filed. P and G refer to primary and general elections.
+  filed_name (string) · Name from the filed contributor or payee fields. A comparison may identify another party.
+  purpose (string) · Reported purpose text from the entry where recorded.
+  memo (string) · Memo text from the filing entry where recorded.
+  reference (id) · Related transaction ID where given, including references to memos or pooled transfers.
+  record_key (id) · Member ledger entry key. Blank on related lines outside the retained member amount.
+  ledger_date (date) · Date on the linked member entry. For an LD-203 allocation this is the disclosure date.
+  disclosure_item (id) · LD-203 filing and item position corresponding to a retained lobbyist entry.
+  disclosure_url (url) · Public LD-203 disclosure. Locate the contribution by its item position.
+  study_url (url) · Public study record for the member entry at the revision used here.
+  filing_url (url) · FEC electronic report containing this record.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
+• actblue-checks. One ActBlue receipt ID cited by the study of federal gifts, with any member allocations using that receipt ID. A matching return uses the same transaction suffix. Blank return fields leave other identifiers open. The two studies overlap. Do not add them.
+  receipt_transaction (id) · ActBlue receipt transaction ID from a federal study gift.
+  receipt_date (date) · Individual receipt date in the compared filing. It can differ from a memo or disclosure.
+  filed_name (string) · Name from the filed contributor or payee fields. A comparison may identify another party.
+  receipt_usd (usd) · ActBlue amount before allocation to any shares or subtraction of returns.
+  earmark (string) · Designation printed by ActBlue on the individual receipt.
+  study_filing (id) · ActBlue filing number cited by the federal study, including earlier versions.
+  receipt_filing (id) · ActBlue filing containing the receipt in the selected report series.
+  receipt_line (integer) · Physical receipt line in the selected ActBlue report, starting at one.
+  gift_lines (list) · Numbers in giving-lines citing this ActBlue receipt. Multiple entries can split one payment. A vertical bar separates values.
+  study_gift_usd (usd) · Amount on the indicated study gift lines before offsets. A committee line can hold the other part.
+  record_keys (list) · Matching positive record_key values in contributions. Shares can use the same filing. A vertical bar separates values.
+  member_filings (list) · Original ActBlue filing pointers in contributions, in record_keys order. A vertical bar separates values.
+  other_gift_line (id) · Committee line in giving-lines carrying the other part of a divided receipt.
+  return_transaction (id) · ActBlue return ID with the same suffix as the receipt, if located.
+  return_filing (id) · Selected ActBlue filing containing the matching return.
+  return_line (integer) · Physical return line in that ActBlue report, starting at one.
+  return_date (date) · Return date on the cited committee or intermediary entry.
+  returned_usd (usd) · Full amount on the return, shown as a positive number.
+  return_memo (string) · Memo on the ActBlue return entry, where available.
+  gift_offset (id) · Federal study line number already subtracting the return, if any.
+  member_offset (id) · Member ledger key already subtracting the return, if any.
+  receipt_url (url) · FEC report containing the selected ActBlue receipt.
+  return_url (url) · FEC report containing the ActBlue return with a corresponding transaction suffix.
+  result (string) · What the matching identifier establishes and how the two studies treat the return.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
+• conduit-periods. One intermediary filing and its coverage dates, type of check and counts where available. Name searches and transaction searches differ. Counts cover the individual lines screened in a report across donors. A blank count is unavailable.
+  conduit (string) · Intermediary named on the report, ActBlue or WinRed.
+  committee_id (id) · FEC committee ID of the filer of this entry or the account being compared.
+  filing (id) · FEC electronic filing number for this record.
+  period_start (date) · First day of the comparison interval or reporting period for this row.
+  period_end (date) · Last covered date of the comparison interval or reporting period. Later filings can exist.
+  amends (id) · Earlier FEC report referenced for this amendment where applicable.
+  check_type (string) · Scope of the comparison. Earlier name searches have more limited coverage.
+  refund_lines (integer) · Individual nonmemo SB20 and SB28 lines screened across donors, where available.
+  negative_lines (integer) · Individual nonmemo negative Schedule A lines screened across donors, where available.
+  filing_url (url) · FEC electronic report containing this record.
+  methodology_url (url) · Public methodology with the comparison rules, limits and links to the related tables.
+  entry_url (url) · Link to this comparison row in the public evidence table.
 • Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.
 • Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.
 • LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.
@@ -370,6 +558,13 @@ capitol-ledger-giving-candidates.csv  331 rows
 capitol-ledger-anthropac-by-recipient-type.csv  533 rows
 capitol-ledger-anthropac-other-payments.csv  11 rows
 capitol-ledger-committee-period-totals.csv  6,267 rows
+capitol-ledger-ld-checks.csv  135 rows
+capitol-ledger-ld-evidence.csv  433 rows
+capitol-ledger-refund-checks.csv  19 rows
+capitol-ledger-refund-pools.csv  18 rows
+capitol-ledger-refund-lines.csv  70 rows
+capitol-ledger-actblue-checks.csv  298 rows
+capitol-ledger-conduit-periods.csv  42 rows
 capitol-ledger-panels.csv  279 rows
 capitol-ledger-seats.csv  5,190 rows
 capitol-ledger-bills.csv  41 rows
@@ -406,7 +601,7 @@ capitol-ledger-safety-funder-records.csv  3,538 rows
 capitol-ledger-testing-groups-paid.csv  16 rows
 capitol-ledger-funder-and-anthropic.csv  9 rows
 capitol-ledger-groups-led-by-trustees.csv  8 rows
-capitol-ledger-people-on-both-sides.csv  90 rows
+capitol-ledger-people-on-both-sides.csv  92 rows
 capitol-ledger-officials-at-funded-groups.csv  21 rows
 capitol-ledger-metr-payments.csv  71 rows
 capitol-ledger-metr-companies.csv  13 rows
@@ -414,8 +609,8 @@ capitol-ledger-metr-unknown.csv  22 rows
 capitol-ledger-release-cells.csv  137 rows
 capitol-ledger-release-open.csv  6 rows
 capitol-ledger-release-notread.csv  1 row
-capitol-ledger-people.csv  213 rows
-capitol-ledger-people-roles.csv  465 rows
+capitol-ledger-people.csv  215 rows
+capitol-ledger-people-roles.csv  469 rows
 capitol-ledger-chips-events.csv  66 rows
 capitol-ledger-chips-studies.csv  12 rows
 capitol-ledger-posted-cards.csv  45 rows

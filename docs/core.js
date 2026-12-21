@@ -47,7 +47,7 @@ const oldest='2022-10-30', studyDate='2026-11-26', committeeDate='2026-12-07', s
 const chan={employee:'Employees',pac:'AnthroPAC',lobbyist:'Lobbyists'};
 const fullChan={employee:'Employee contributions',pac:'AnthroPAC contributions',lobbyist:'Lobbyist contributions'};
 const channelNotes={
-  employee:'People who listed Anthropic as their employer, including founders and executives.',
+  employee:'Personal gifts the study links to Anthropic through donors’ reported work, including gifts from founders and executives.',
   pac:'The political action committee’s own disbursements, including voids. Reports through Nov 23, 2026.',
   lobbyist:'Personal giving by lobbyists named in filings for Anthropic in the relevant quarter, from lobbyist disclosures and additional committee records.'
 };
@@ -122,7 +122,7 @@ for(const b of laws){
     study.backers=b.backers.filter(r=>members.has(r.b));
   }
   if(b.ai||b.chip)for(const {b:id,role,date} of b.backers)members.get(id)?.laws.push({law:b,role,date});
-  b.search=norm([b.title,b.also,b.official,b.bill,b.id,b.congress,b.bill.replace(/[. ]/g,''),personOnBill(b.sponsor).name].join(' '));
+  b.search=norm([b.title,b.also,b.official,study?.part_title,b.bill,b.id,b.congress,b.bill.replace(/[. ]/g,''),personOnBill(b.sponsor).name].join(' '));
 }
 for(const t of bills){
   for(const backer of t.backers)members.get(backer.b).bills.push({bill:t,...backer});

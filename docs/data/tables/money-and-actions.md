@@ -31,8 +31,8 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | chamber | string | House or Senate for the member or candidate. |
 | state | string | Two-letter postal code of the state. |
 | party | string | Party letter of the member (D, R or I); blank for a candidate row. |
-| employees_gifts_usd | string | Net total, in dollars, of gifts to the member's committees by people whose filing line names Anthropic as employer, refunds taken out; each gift is that person's own money; or the words not yet checked. |
-| employees_giving | integer | Number of different people whose filing names Anthropic as employer and who have a gift above zero to the member's committees; blank where employees' gifts are not yet checked. |
+| employees_gifts_usd | string | Net personal gifts in dollars to the member’s or candidate’s committees in the study’s employee series after refunds, or the words “not yet checked”. The study links donors in its employee series to Anthropic through their reported work. |
+| employees_giving | integer | For a member, the number of donor groups in the employee series with at least one positive gift to that member’s committees. For a candidate, the study’s reported donor count. Blank when employee gifts are not yet checked. |
 | largest_30_days_usd | usd | Employees' gifts in the 30-day window with the most giving. |
 | largest_30_days_from | date | First gift date in that 30-day window. |
 | largest_30_days_to | date | Last gift date in that 30-day window. |

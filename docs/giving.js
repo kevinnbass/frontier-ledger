@@ -4,9 +4,12 @@
 const GIVING_HOLD=false;
 // All federal giving on file, by category: the section on the Money page, the numbers of the front page's screen, the block on a donor's page
 // and two downloads. Every number is read from data/giving.js (tools/wide.py), which the build checks against the study's ruling, or from
-// this site's own contribution rows. Two bases, never mixed: the employer on the line (section, front page) and the whole person (a donor).
+// this site's own contribution rows. Two bases, never mixed: the study’s federal categories (section, front page) and the whole person (a donor).
 const giving=data.giving, givQ=giving.quoted, givRow=k=>giving.rows.find(r=>r.k===k);
 const givLimit='no limit on the size of a gift';
+const givPeopleScope='The study counts personal gifts from people it links to Anthropic through their reported work. An individual line can list Anthropic under occupation or leave the employer blank.';
+const givWorkNote=givPeopleScope+' The study table also includes variant spellings and entries with both fields blank.';
+const givDonorBasisNote='The study uses “Names Anthropic on the line” as a label. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table.';
 // the three thin conduit rows (the owner's card shows them together as "Other conduit lines"; this page keeps them apart under the owner's three names)
 const givThin=['members_other_lines','held_for_nominee','other'];
 const givSeven=()=>giving.rows.filter(r=>!givThin.includes(r.k));
@@ -47,22 +50,23 @@ function givCampaignStudy(r){
 }
 const givDates=()=>`Gifts dated ${givDate(givQ.from)} or later, ${givReceived}.`;
 const givCsv=r=>({category_key:r.k,category:r.name,record_donors_usd:(r.record/100).toFixed(2),outside_the_record_usd:(r.outside/100).toFixed(2),first_filed_nov29_to_dec9_2026_usd:(r.late/100).toFixed(2),found_by_reconciliation_dec18_2026_usd:(r.found/100).toFixed(2),together_usd:(r.both/100).toFixed(2),givers:r.givers,lines:r.lines,
-  refunds_taken_out_usd:(r.back/100).toFixed(2),basis:'names Anthropic as employer on the line, with the study’s recorded adjustments only',dated_from:givQ.from,filings_received_to:givQ.received});
+  refunds_taken_out_usd:(r.back/100).toFixed(2),basis:'personal gifts the study links to Anthropic through reported work, with the study’s recorded adjustments only',dated_from:givQ.from,filings_received_to:givQ.received});
 function givingSection(){
   const t=giving.total,amount=(label,n)=>`<td data-label="${label}" class="moneycol">${moneyCell(n)}</td>`;
   const row=r=>`<tr data-giving="${r.k}"><th scope="row"><span class="table-name"><a class="textlink" href="${esc(href('federal',{view:'lines',category:r.k}))}"><strong>${esc(r.name)}</strong></a>${r.k==='super_hybrid'?`<small>${givLimit}</small>`:''}</span></th>
     ${amount('The record’s donors',r.record)}${amount('People outside the record',r.outside)}${amount('First filed Nov. 29 to Dec. 9',r.late)}${amount('Found by the reconciliation',r.found)}${amount('Together',r.both)}<td data-label="Giver groups" class="moneycol">${count(r.givers)}</td></tr>`;
   const total=`<tr data-giving="all" class="giving-total"><th scope="row"><span class="table-name"><strong>All federal</strong></span></th>${amount('The record’s donors',t.record)}${amount('People outside the record',t.outside)}${amount('First filed Nov. 29 to Dec. 9',t.late)}${amount('Found by the reconciliation',t.found)}${amount('Together',t.both)}<td data-label="Giver groups" class="moneycol">${count(t.givers)}</td></tr>`;
   const a=giving.apart,q=givQ;
-  return `<section class="giving" id="read-giving">${band('Federal gifts from people who name Anthropic as employer, by category',exportButton('giving-by-category',giving.rows,givCsv))}
-    ${caption(esc(givDates())+' Each gift is counted once. These are people’s own gifts.')}
+  return `<section class="giving" id="read-giving">${band('Federal gifts by category',exportButton('giving-by-category',giving.rows,givCsv))}
+    ${caption(esc(givDates())+' Each gift is counted once.')}
+    ${note(givWorkNote)}
     ${link('federal','Find a giver, a committee or a line','textlink')}
     ${federal.categoryNote()}
     ${table(th('Category','namecol')+th('The record’s donors','moneycol')+th('People outside the record','moneycol')+th('First filed Nov. 29 to Dec. 9','moneycol')+th('Found by the reconciliation','moneycol')+th('Together','moneycol')+th('Giver groups','moneycol'),giving.rows.map(row).join('')+total,'directory giving-grid')}
     ${note(esc(givReconcileSay()))}
     ${note(givRefundsSay())}
     ${exportButton('giving-refunds',giving.refunds,givRefundCsv,'Download the '+count(giving.refunded.cases)+' refund cases')}
-    ${note(`<b>Who is in it.</b> The record’s donors name Anthropic as employer and gave to a sitting member, or to one of the two candidates the study follows. People outside the record name Anthropic and are not among the record’s donors. The third column is ${count(giving.late.lines)} gift lines first filed in ${givLate}, whoever gave, dated ${givDate(giving.late.first)} to ${givDate(giving.late.last)}. ${givFoundSay()} Of the ${cash(givRow('members').outside)} to members from outside the record, ${cash(q.lobbyistUsd)} is from the company’s registered in-house lobbyist, whose gifts this site also counts under Lobbyists. A name that gave in two categories counts in both rows.`)}
+    ${note(`<b>Who is in it.</b> The record’s donors gave to a sitting member or to one of the two other candidates the study follows. “People outside the record” covers gifts from other donors. “First filed Nov. 29 to Dec. 9” covers ${count(giving.late.lines)} gift lines first filed in ${givLate}, whoever gave, dated ${givDate(giving.late.first)} to ${givDate(giving.late.last)}. ${givFoundSay()} Of the ${cash(givRow('members').outside)} to members from outside the record, ${cash(q.lobbyistUsd)} is from the company’s registered in-house lobbyist, whose gifts this site also counts under Lobbyists. A name that gave in two categories counts in both rows.`)}
     ${note(`<b>Giver groups.</b> The ${count(giving.detail.lines.filter(r=>r.kind_of_row==='gift line').length)} gift lines contain ${count(new Set(giving.detail.lines.filter(r=>r.kind_of_row==='gift line').map(r=>r.name_as_filed)).size)} name spellings. The study grouped them under ${count(t.givers)} keys, using location for ${count(giving.detail.givers.filter(g=>g.place).length)}. The directory shows the most frequent spelling for each group. That gives ${count(new Set(giving.detail.givers.map(g=>g.name)).size)} distinct display names. A group counts in a category when its net there is positive. It can count in more than one category.`)}
     ${note(`<b>Why ${givAbout}.</b> Different people can share a name. The same person may appear under more than one key. ${capital(numberWord(q.pairsAll))} pairs of names may each be one person, which would make ${count(t.givers-q.pairsAll)} groups. Two keys of the record that each count as filed are probably one person, which would make ${count(t.givers-1)} groups and ${count(givRow('members').givers-1)} in the Members of Congress row, with no dollar moved. “About ${givQ.about} people” is the wording of the study’s owner, stated on ${givDate(q.ruled)}.`)}
     ${note(`<b>Counted once.</b> When both a conduit and the recipient report the same gift, the study counts it once. A joint fundraising gift and the shares passed on from it are one gift. A transaction in both the FEC’s bulk file and an electronic filing counts once. Memo lines are out. An earlier review excluded ${count(giving.conduit.lines)} earmarked lines (${cash(giving.conduit.usd)}) at Zinc Collective PAC. The study later counted ${numberWord(Object.keys(giving.nomineeNotes.zinc.references).length)} of those receipts in the nominee category.`)}
@@ -78,7 +82,7 @@ function givingSection(){
 // What the reconciliation of section 19 added (tools/wide.py checks each figure against the ruling and the pinned lists).
 function givFoundSay(){
   const n=giving.taken.nineteen,f=giving.total;
-  return `The fourth column is what the study found on ${givDate(givQ.ruled)} when it matched this table line by line against a count of the same day made by one method: ${count(n.added[0])} lines naming Anthropic that its tables did not hold (${cash(n.added[1])}), less ${wordCount(n.addedRefunds[0],'refund')} of those gifts (${cash(-n.addedRefunds[1])}), and the filed cents on ${count(n.cents[0])} lines its tables held in whole dollars (${cash(n.cents[1])}): ${cash(f.found)} in all.`;
+  return `“Found by the reconciliation” shows what the study found on ${givDate(givQ.ruled)} when it matched this table line by line against a count of the same day made by one method: ${count(n.added[0])} lines naming Anthropic that its tables did not hold (${cash(n.added[1])}), less ${wordCount(n.addedRefunds[0],'refund')} of those gifts (${cash(-n.addedRefunds[1])}), and the filed cents on ${count(n.cents[0])} lines its tables held in whole dollars (${cash(n.cents[1])}): ${cash(f.found)} in all.`;
 }
 // What the study's section 18 took out of section 17's table (tools/wide.py checks each list against the table).
 function givTakenSay(){
@@ -107,11 +111,11 @@ function givTwentySay(){
     `${esc(from.name)}: ${cash(n.rows[n.from].before)} before, now ${cash(from.both)}. ${esc(to.name)}: ${cash(n.rows[n.to].before)} before, now ${cash(to.both)}. The total does not change. One lead of ${cash(n.leads[1])} moves too and stays out of every total.`;
 }
 // At the top of the records: where the by-category table is (its own view, ledger?section=giving).
-const givingPointer=()=>note(`The records listed here are gifts to members’ committees. All federal gifts dated ${givDate(givQ.from)} or later, ${givReceived}, from people who name Anthropic as employer on the line come to ${cash(giving.total.both)}. `+link('ledger','See them by category','textlink',{section:'giving'})+'.');
+const givingPointer=()=>note(`The records here cover members’ committees. Across all federal categories, the study counts ${cash(giving.total.both)} in personal gifts linked to Anthropic through reported work. ${givDates()} `+link('ledger','See them by category','textlink',{section:'giving'})+'.');
 // The view ledger?section=giving: the section alone, and a link back to the records.
 function givingView(){
   setTitle('Federal giving by category');
-  return container(headline('Money  /  119th Congress','Federal giving by category','Gifts from people who name Anthropic as employer, to every kind of federal committee.',[shared()])+
+  return container(headline('Money  /  119th Congress','Federal giving by category','See how much went to candidates, parties and other federal committees.',[shared()])+
     givingSection()+note(link('ledger','Back to the contribution records','textlink')+'.'));
 }
 
@@ -119,19 +123,19 @@ function givingView(){
 function givingScreen(){
   const t=giving.total,sp=givRow('super_hybrid'),m=givRow('members'),seven=givSeven().slice().sort((a,b)=>b.both-a.both);
   return {id:'giving',label:'Giving, by category',open:'ledger?section=giving',
-    numbers:[['giving-all',compact(t.both),`in federal gifts from ${givAbout} who name Anthropic as employer`],['giving-super',compact(sp.both),`of it to super PACs and hybrid PACs, ${givLimit}`]],
+    numbers:[['giving-all',compact(t.both),`in federal gifts from ${givAbout} the study links to Anthropic through their reported work`],['giving-super',compact(sp.both),`of it to super PACs and hybrid PACs, ${givLimit}`]],
     say:`Of the federal gifts dated ${givDate(givQ.from)} or later, ${givReceived}, ${compact(m.both)} went to committees of members of Congress and ${compact(sp.both)} to super PACs and hybrid PACs; the figure shows the ${numberWord(seven.length)} categories, and its caption names the ${numberWord(givThin.length)} small rows of conduit lines not drawn.`,
     figure:frontFigure('Where it went',rankRows(seven.map(r=>({name:r.name,sub:r.k==='super_hybrid'?givLimit:'',n:r.both,text:compact(r.both)}))),
       esc(`Each gift is counted once. These are people’s own gifts. ${federal.refundShort} The nominee category does not show a current balance. Not drawn: ${givThin.map(k=>givRow(k)).map(r=>r.name[0].toLowerCase()+r.name.slice(1)+', '+cash(r.both)).join('; ')}.${GIVING_HOLD?' Not final: the study that made the table will issue it again, and these figures will change.':''}`))};
 }
 
-// One donor, the whole person, by the bases the study's per-donor table gives, each apart: lines that name Anthropic; refunded money taken out;
+// One donor, the whole person, by the bases the study's per-donor table gives, each apart: the study’s “Names Anthropic on the line” column, refunds,
 // the same person's lines that name no employer or another, and refunded money on them; leads, never added. Nothing is said of a line's
 // employer beyond that basis. Gifts first filed in the late reports stand in their own rows. A site donor whose key the study counts under
 // another key (giving.alias) shows that key's rows.
 const givBases=[['on','Names Anthropic on the line'],['back','Refunded money, taken out'],['share','A campaign’s share of a gift to its joint committee, held on a second line, taken out'],['cents','Cents of the filed amount, where the study held whole dollars'],['off','Same person, line names no employer or another'],['offback','Refunded money on such a line, taken out']];
 const givDonorNames={members_other_lines:'Members’ committees, lines the study’s count does not hold',other:'Other or not stated'};
-// On lines that name Anthropic the row "other" holds only gifts to ActBlue itself (tools/wide.py checks it), so it takes the table's name there.
+// For the study’s counted entries the row "other" holds only gifts to ActBlue itself (tools/wide.py checks it), so it takes the table's name there.
 const givDonorName=(k,on)=>k==='other'&&on?givRow(k).name:givDonorNames[k]||givRow(k).name;
 const givDonorKey=d=>Object.hasOwn(giving.alias,d.group)?giving.alias[d.group]:d.group;
 const givDonorRows=d=>d.channel==='employee'&&Object.hasOwn(giving.donors,givDonorKey(d))?giving.donors[givDonorKey(d)]:null;
@@ -155,6 +159,7 @@ function givingDonor(d){
   return `<section class="giving-donor">${band('All federal giving on file, by category')}
     ${federal.donorCategoryNote(givDonorKey(d))}
     ${note('The study’s table per donor, for the whole person: each column is one of its bases, kept apart and not added together. It covers the 2025–26 files, '+givReceived+', and the gifts dated before 2025 this study already counted; other gifts dated before 2025 are not in it. The other figures on this page count gifts to members’ committees only.')}
+    ${note(givDonorBasisNote)}
     ${givMerged(d).length?note('The filings give this name two ways, and the study counts both as one person: '+[d.group,...givMerged(d)].map(k=>esc(k)).join(' and ')+'. This page holds the gifts filed under both; the address of the other page leads here.'):''}
     ${pages.length>1?note('The filings give this name two ways, and the study counts both as one person. The figures here are for both pages together: '+pages.map(x=>link('donor/'+x.id,x.name,'textlink')+' ('+esc(x.group)+')').join(' and ')+'.'):''}
     ${late?note(`The rows marked “first filed” are gifts first filed in ${givLate}.${rows.some(r=>r.p==='late'&&r.k==='members')?` For gifts to members’ committees, the contribution list on this page draws on ${correctedSay()}.`:''}`):''}
@@ -162,16 +167,16 @@ function givingDonor(d){
     ${table(th('Category','namecol')+bases.map(([,label])=>th(label,'moneycol')).join(''),
       rows.map(r=>`<tr data-giving="${r.p==='now'?'':r.p+'-'}${r.k}"><th scope="row"><span class="table-name"><strong>${esc(r.name)}</strong>${r.k==='super_hybrid'?`<small>${givLimit}</small>`:''}</span></th>${cells(r)}</tr>`).join('')+
       `<tr data-giving="all" class="giving-total"><th scope="row"><span class="table-name"><strong>All federal, each column</strong></span></th>${cells(total)}</tr>`,'directory giving-grid')}
-    ${note('Members of Congress'+(late&&rows.some(r=>r.p==='late'&&r.k==='members')?', with the rows marked “first filed”':'')+(rows.some(r=>r.p==='found'&&r.k==='members')?', without the row marked “found by the reconciliation”':'')+': the lines that name Anthropic'+(list.some(r=>r.k==='members'&&r.b==='back')?' less the refunded money':'')+' equal '+(pages.length>1?'the net amounts to members’ committees on the two pages, '+pages.map(x=>cash(x.amount)).join(' and ')+'.':'this page’s net amount to members’ committees.'))}
+    ${note('For the Members of Congress row'+(late&&rows.some(r=>r.p==='late'&&r.k==='members')?', with the rows marked “first filed”':'')+(rows.some(r=>r.p==='found'&&r.k==='members')?', without the row marked “found by the reconciliation”':'')+', the amounts in the study’s “Names Anthropic on the line” column'+(list.some(r=>r.k==='members'&&r.p!=='found'&&r.b==='back')?' less the refunded money':'')+' equal '+(pages.length>1?'the net amounts to members’ committees on the two pages, '+pages.map(x=>cash(x.amount)).join(' and ')+'.':'this page’s net amount to members’ committees.'))}
     ${list.some(r=>r.b==='share')?note('<b>A campaign’s share of a gift to its joint committee, held on a second line, taken out.</b> The study found the campaign’s share of this person’s gift to a joint fundraising committee also on a 48-hour notice line of the campaign, so the money stood twice; the gift stays whole at the joint committee and the share comes out in its own column ('+cash(sum(list.filter(r=>r.b==='share'),r=>r.usd))+'), as the study ruled on '+givDate(givQ.ruled)+'.'):''}
     ${leads.length?note(`<b>Apart, never added.</b> ${cash(sum(leads,r=>r.usd))} in leads: ${wordCount(sum(leads,r=>r.lines),'line')} that may or may not be this person’s.`):''}</section>`;
 }
-// the bases the table sums: the lines that name Anthropic, refunded money taken out, (section 18) a campaign's share held on a second line, taken out,
+// the bases the table sums: the study’s “on” entries, refunded money taken out, (section 18) a campaign's share held on a second line, taken out,
 // and (section 19) the cents of the filed amount where the tables held whole dollars
 const givCounted=['on','back','share','cents'];
 const givBasisWords={cents:'cents of the filed amount, where the tables held whole dollars',share:'a campaign’s share of a gift to its joint committee, held on a second line, taken out',on:'names Anthropic on the line',back:'refunded money the tables still held, taken out',off:'same person, line names no employer or another',offback:'refunded money on a line naming no employer or another, taken out',lead:'lead only (never added)'};
 const givDonorCsvRows=()=>Object.entries(giving.donors).flatMap(([key,list])=>list.map(r=>({person_key:key,part:giving.parts[r.p==='late'?'late':r.p==='found'?'found':'record'],period:r.p==='before'?'before 2025':'2025 on',category_key:r.k,category:givDonorName(r.k,givCounted.includes(r.b)),
   basis:givBasisWords[r.b],lines:r.lines,amount_usd:(r.usd/100).toFixed(2)})));
-const givingSheets=sheet=>sheet('Giving by category','Federal gifts from people who name Anthropic as employer on the line, '+givDate(givQ.from)+' on, '+givReceived+', each gift once with the study’s recorded adjustments. '+federal.refundShort,'giving-by-category',giving.rows,givCsv)+
-  sheet('Giving by donor and category','The record’s donors by part, period, category and basis, as the study gives them. Do not add it to the table above, and do not add the bases together. Leads are marked.','giving-by-donor',givDonorCsvRows())+
+const givingSheets=sheet=>sheet('Giving by category',givWorkNote+' '+givDates()+' Each gift counts once with the study’s recorded adjustments. '+federal.refundShort,'giving-by-category',giving.rows,givCsv)+
+  sheet('Giving by donor and category','The record’s donors by part, period, category and basis, as the study gives them. '+givDonorBasisNote+' Do not add it to the table above, and do not add the bases together. Leads are marked.','giving-by-donor',givDonorCsvRows())+
   sheet('Refunded money taken out','Each case taken out of the giving tables, with the filing lines that show it.','giving-refunds',giving.refunds,givRefundCsv);
