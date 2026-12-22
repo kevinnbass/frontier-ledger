@@ -21,7 +21,7 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (29397546 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (29396678 bytes). Cells are strings in column order. [Python example](data/README.md).
 - [SQLite](data/frontier-ledger.sqlite) (34951168 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
 - [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 182 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 38 tables).

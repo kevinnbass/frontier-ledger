@@ -1889,11 +1889,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "ee33b8108fcc1e896ae9d5c81e59480ba2140348009a6222c7b81e25229fc6cc",
+  "data_sha256": "8c05fe4af081c4faf44715e0829e1462d40d94c6467a998e656a5c260aa59306",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 3221162,
-    "sha256": "ac15da1436c4818ac3b5f45a2c02613ab66d13308b33f2bc8c2488949e22c546"
+    "bytes": 3221104,
+    "sha256": "aa926e650b9eda15fca268a9af065deeaf995b4ca13f4ec0444e1e5d4a1f7646"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -2200,7 +2200,7 @@
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
     "bytes": 34951168,
-    "sha256": "4daf96c0c6210ef7eb2c6421ce175dcccad4e173a28ec8fea35a113822e0186b",
+    "sha256": "552170e45e485fca0e443ca638ae7f00031d953295f29a70487660e5efd44c91",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -19011,8 +19011,8 @@
       "path": "data/tables/network-records.csv",
       "about": "data/tables/network-records.md",
       "rows": 10532,
-      "bytes": 4181892,
-      "sha256": "b9510196b7211446879e42aed028bbd6d5939417fb71fc14b6e396013e343ee3",
+      "bytes": 4181024,
+      "sha256": "71e0ff642e48646517a2fd6347d44eb408de339871aad868cf0ffe8ad8826300",
       "key": [
         "reference"
       ],
@@ -21740,8 +21740,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 29397546,
-    "sha256": "fb2f0ecd3a240f3d6497207d61dc3c368d4fa4ffc2806d103b5843899f3d4da3",
+    "bytes": 29396678,
+    "sha256": "25a433b59e209c07e1b9536f24d3686b6017b02fda332ca95c6ffe120064d5d1",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }
