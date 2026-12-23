@@ -695,7 +695,7 @@ async function render(options={}){
       if(el?.setSelectionRange&&options.selection)el.setSelectionRange(...options.selection);
       scrollTo(0,savedY);
     }else if(options.pager){
-      const top=$('[data-results]',main);
+      const top=$('[data-results="'+options.pager+'"]',main)||$('[data-results]',main);
       if(top){top.scrollIntoView({block:'start'});top.setAttribute('tabindex','-1');top.focus({preventScroll:true});}
     }else if(options.stay){
       scrollTo(0,savedY);
@@ -878,7 +878,7 @@ function doClick(event){
   event.preventDefault();
   if(searchBox.open)searchBox.close();
   const stay=a?.hasAttribute('data-stay');
-  navigate(dest,{stay,pager:a?.hasAttribute('data-paginate'),focus:stay?dest:undefined,replace:drawer.open&&dest.includes('record=')});
+  navigate(dest,{stay,pager:a?.getAttribute('data-paginate'),focus:stay?dest:undefined,replace:drawer.open&&dest.includes('record=')});
 }
 function keyboard(event){
   if(event.isComposing)return;

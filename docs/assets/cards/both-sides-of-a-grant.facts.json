@@ -1,0 +1,253 @@
+{
+ "card": "both-sides-of-a-grant",
+ "files_read": {
+  "data/tables/grant-seats.csv": "0a1fdc732c3c158bcc2d80ed927a162d23eb02bba43623235cc79f458ac0e406"
+ },
+ "texts": [
+  "Officers at a funder and at a group it funded",
+  "Around a June 2023 grant, tax returns list Holden Karnofsky at funder and recipient",
+  "$5,300,000",
+  "grant to Redwood Research, dated June 6, 2023",
+  "Award",
+  "Title at the funder",
+  "Title at Redwood",
+  "Nov. 22, 2021",
+  "CO-CEO/DIRECTOR",
+  "TREASURER",
+  "Aug. 4, 2022",
+  "CO-CEO/DIRECTOR",
+  "TREASURER/CFO",
+  "June 6, 2023",
+  "DIRECTOR (CO-CEO THRU 7/23/23)",
+  "DIRECTOR (THRU 11/23)",
+  "Titles as printed in the tax returns for the years of the three awards.",
+  "Tax returns and the funder’s own list of awards.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "karnofsky": {
+   "value": "Holden Karnofsky",
+   "format": "raw",
+   "shown": "Holden Karnofsky",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "the one value of person over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
+  },
+  "when": {
+   "value": "June 2023",
+   "format": "raw",
+   "shown": "June 2023",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "the one value of award_month over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
+  },
+  "a3": {
+   "value": 5300000,
+   "format": "cash",
+   "shown": "$5,300,000",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "sum of awarded_usd over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
+  },
+  "d3": {
+   "value": "2023-06-06",
+   "format": "date",
+   "shown": "June 6, 2023",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "the one value of award_date over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
+  },
+  "grants": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "grant-seats",
+   "rows": [
+    "givewell-2017-10-03-tuna",
+    "givewell-2017-10-03-hassenfeld",
+    "givewell-2017-10-03-karnofsky",
+    "givewell-2018-06-26-tuna",
+    "givewell-2018-06-26-hassenfeld",
+    "givewell-2018-06-26-karnofsky",
+    "givewell-2020-01-tuna",
+    "givewell-2020-01-hassenfeld",
+    "givewell-2020-01-karnofsky",
+    "givewell-2020-10-29-tuna",
+    "givewell-2020-10-29-hassenfeld",
+    "givewell-2020-10-29-karnofsky",
+    "givewell-2021-10-21-tuna",
+    "givewell-2021-10-21-hassenfeld",
+    "givewell-2021-10-21-karnofsky",
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
+    "givewell-2022-12-07-tuna",
+    "givewell-2022-12-07-hassenfeld",
+    "givewell-2022-12-07-karnofsky",
+    "redwood-2023-06-06-karnofsky",
+    "givewell-2023-12-08-tuna",
+    "givewell-2023-12-08-hassenfeld",
+    "givewell-2024-12-tuna",
+    "givewell-2024-12-hassenfeld",
+    "givewell-2024-12-18-tuna",
+    "givewell-2024-12-18-hassenfeld"
+   ],
+   "arithmetic": "distinct grant_key"
+  },
+  "n": {
+   "value": 27,
+   "format": "int",
+   "shown": "27",
+   "source": "grant-seats",
+   "rows": [
+    "givewell-2017-10-03-tuna",
+    "givewell-2017-10-03-hassenfeld",
+    "givewell-2017-10-03-karnofsky",
+    "givewell-2018-06-26-tuna",
+    "givewell-2018-06-26-hassenfeld",
+    "givewell-2018-06-26-karnofsky",
+    "givewell-2020-01-tuna",
+    "givewell-2020-01-hassenfeld",
+    "givewell-2020-01-karnofsky",
+    "givewell-2020-10-29-tuna",
+    "givewell-2020-10-29-hassenfeld",
+    "givewell-2020-10-29-karnofsky",
+    "givewell-2021-10-21-tuna",
+    "givewell-2021-10-21-hassenfeld",
+    "givewell-2021-10-21-karnofsky",
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
+    "givewell-2022-12-07-tuna",
+    "givewell-2022-12-07-hassenfeld",
+    "givewell-2022-12-07-karnofsky",
+    "redwood-2023-06-06-karnofsky",
+    "givewell-2023-12-08-tuna",
+    "givewell-2023-12-08-hassenfeld",
+    "givewell-2024-12-tuna",
+    "givewell-2024-12-hassenfeld",
+    "givewell-2024-12-18-tuna",
+    "givewell-2024-12-18-hassenfeld"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "ret": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "grant-seats",
+   "rows": [
+    "givewell-2017-10-03-tuna",
+    "givewell-2018-06-26-tuna",
+    "givewell-2020-01-tuna",
+    "givewell-2020-10-29-tuna",
+    "givewell-2021-10-21-tuna",
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
+    "givewell-2022-12-07-tuna",
+    "givewell-2022-12-07-karnofsky",
+    "redwood-2023-06-06-karnofsky",
+    "givewell-2023-12-08-tuna",
+    "givewell-2024-12-tuna",
+    "givewell-2024-12-18-tuna"
+   ],
+   "arithmetic": "count of rows over rows where {\"returns_list_both\": \"Yes\"}"
+  },
+  "r1.award_label": {
+   "value": "Nov. 22, 2021",
+   "format": "raw",
+   "shown": "Nov. 22, 2021",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2021-11-22-karnofsky"
+   ],
+   "arithmetic": "column award_label of row 1 in the table's order"
+  },
+  "r1.funder_return_title": {
+   "value": "CO-CEO/DIRECTOR",
+   "format": "raw",
+   "shown": "CO-CEO/DIRECTOR",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2021-11-22-karnofsky"
+   ],
+   "arithmetic": "column funder_return_title of row 1 in the table's order"
+  },
+  "r1.recipient_return_title": {
+   "value": "TREASURER",
+   "format": "raw",
+   "shown": "TREASURER",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2021-11-22-karnofsky"
+   ],
+   "arithmetic": "column recipient_return_title of row 1 in the table's order"
+  },
+  "r2.award_label": {
+   "value": "Aug. 4, 2022",
+   "format": "raw",
+   "shown": "Aug. 4, 2022",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2022-08-04-karnofsky"
+   ],
+   "arithmetic": "column award_label of row 2 in the table's order"
+  },
+  "r2.funder_return_title": {
+   "value": "CO-CEO/DIRECTOR",
+   "format": "raw",
+   "shown": "CO-CEO/DIRECTOR",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2022-08-04-karnofsky"
+   ],
+   "arithmetic": "column funder_return_title of row 2 in the table's order"
+  },
+  "r2.recipient_return_title": {
+   "value": "TREASURER/CFO",
+   "format": "raw",
+   "shown": "TREASURER/CFO",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2022-08-04-karnofsky"
+   ],
+   "arithmetic": "column recipient_return_title of row 2 in the table's order"
+  },
+  "r3.award_label": {
+   "value": "June 6, 2023",
+   "format": "raw",
+   "shown": "June 6, 2023",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "column award_label of row 3 in the table's order"
+  },
+  "r3.funder_return_title": {
+   "value": "DIRECTOR (CO-CEO THRU 7/23/23)",
+   "format": "raw",
+   "shown": "DIRECTOR (CO-CEO THRU 7/23/23)",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "column funder_return_title of row 3 in the table's order"
+  },
+  "r3.recipient_return_title": {
+   "value": "DIRECTOR (THRU 11/23)",
+   "format": "raw",
+   "shown": "DIRECTOR (THRU 11/23)",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "column recipient_return_title of row 3 in the table's order"
+  }
+ }
+}

@@ -1,0 +1,302 @@
+{
+ "card": "ai-committees-counted-once",
+ "files_read": {
+  "data/tables/ai-political-committees.csv": "892156bfe537c8175d462ac6d616304da577af73c59e8de121a3c99a21c49731"
+ },
+ "texts": [
+  "AI committees in federal elections",
+  "Outside money in 11 AI political committees, counted once",
+  "$121.7 million",
+  "from outside donors, Jan. 1, 2025 to Nov. 23, 2026",
+  "$51.6 million",
+  "passed between the committees and left out of the total",
+  "Outside money by group",
+  "Leading the Future group",
+  "3 committees",
+  "$75.85 million",
+  "Public First group",
+  "3 committees",
+  "$28.77 million",
+  "Other committees",
+  "5 committees",
+  "$17.06 million",
+  "Committee reports to the Federal Election Commission",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "outside_m": {
+   "value": 121674442.45,
+   "format": "m1",
+   "shown": "$121.7 million",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "sum of from_outside_usd"
+  },
+  "n_word": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "receipts": {
+   "value": 176496475.93,
+   "format": "cash",
+   "shown": "$176,496,475.93",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "sum of receipts_usd"
+  },
+  "refunds": {
+   "value": 2165689.61,
+   "format": "cash",
+   "shown": "$2,165,689.61",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "sum of refunds_usd"
+  },
+  "passed_m": {
+   "value": 51599000.0,
+   "format": "m1",
+   "shown": "$51.6 million",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "sum of from_listed_committees_usd"
+  },
+  "first": {
+   "value": "2025-01-01",
+   "format": "date",
+   "shown": "Jan. 1, 2025",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "smallest of coverage_from"
+  },
+  "through": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "smallest of coverage_to"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "count of distinct money_group"
+  },
+  "bar1.label": {
+   "value": "Leading the Future group",
+   "format": "raw",
+   "shown": "Leading the Future group",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692"
+   ],
+   "arithmetic": "value of money_group, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 75850000.0,
+   "format": "m2",
+   "shown": "$75.85 million",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692"
+   ],
+   "arithmetic": "sum of from_outside_usd where money_group is Leading the Future group"
+  },
+  "bar1.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692"
+   ],
+   "arithmetic": "count of rows where money_group is Leading the Future group"
+  },
+  "bar2.label": {
+   "value": "Public First group",
+   "format": "raw",
+   "shown": "Public First group",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00930503",
+    "C00928374",
+    "C00928390"
+   ],
+   "arithmetic": "value of money_group, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 28766317.669999998,
+   "format": "m2",
+   "shown": "$28.77 million",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00930503",
+    "C00928374",
+    "C00928390"
+   ],
+   "arithmetic": "sum of from_outside_usd where money_group is Public First group"
+  },
+  "bar2.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00930503",
+    "C00928374",
+    "C00928390"
+   ],
+   "arithmetic": "count of rows where money_group is Public First group"
+  },
+  "bar3.label": {
+   "value": "Other committees",
+   "format": "raw",
+   "shown": "Other committees",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "value of money_group, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 17058124.78,
+   "format": "m2",
+   "shown": "$17.06 million",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "sum of from_outside_usd where money_group is Other committees"
+  },
+  "bar3.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "count of rows where money_group is Other committees"
+  }
+ }
+}

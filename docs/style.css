@@ -1662,6 +1662,26 @@ html{scroll-padding-top:110px}
 /* short analyses (briefs.js): the card at most 600 px wide, full width on a phone; an entry without a card uses the whole row */
 .brief-card{margin:0 0 28px;max-width:600px}.brief-card img{display:block;width:100%;height:auto;border:1px solid var(--line)}
 .feature.brief-plain{grid-template-columns:1fr}
+/* the Analysis index lists the short analyses by subject: links with counts, then each group; a small picture and two lines of the dek an entry */
+.briefs-count{font-size:14px;color:var(--muted)}
+.briefs-subjects{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.briefs-subjects a{padding:7px 12px;border:1px solid var(--line);background:var(--soft);font-size:14px;line-height:1.35}
+.briefs-subjects a:hover{border-color:var(--accent);color:var(--accent)}
+.briefs-subjects span{color:var(--muted);font-variant-numeric:tabular-nums}
+.briefs-subject{margin-top:34px;outline:0}
+.briefs-subject>h3{font:520 25px/1.15 var(--serif);letter-spacing:-.02em}
+.briefs-subject>.note{margin-top:4px}
+.briefs-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;margin-top:12px;border-top:1px solid var(--line)}
+.feature.brief-entry{grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start;padding-block:14px}
+.feature.brief-entry.brief-plain{grid-template-columns:minmax(0,1fr)}
+.brief-entry .posted-thumb{height:auto;aspect-ratio:12/13}
+.brief-entry h4{margin-top:4px;font:540 19px/1.2 var(--serif);letter-spacing:-.015em;text-wrap:balance}
+.brief-entry:hover h4{color:var(--accent)}
+.brief-entry p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;margin-top:5px;font-size:15px;line-height:1.45}
+/* no longer story matches but a short analysis does: the notice "No matches" would be wrong */
+.empty:has(~.briefs-group:not(.briefs-none)){display:none}
+@media(max-width:900px){.briefs-list{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.feature.brief-entry{grid-template-columns:76px minmax(0,1fr);gap:14px}.briefs-subjects a{padding:8px 10px}}
 /* the patterns page's wide tables fit their frames on a desktop (round 22; found by tables_whole) */
 .sig-committees thead th{white-space:normal;vertical-align:bottom;line-height:1.25;overflow-wrap:normal;word-break:normal}
 .sig-committees th,.sig-committees td{padding-inline:8px}
@@ -1686,6 +1706,7 @@ html{scroll-padding-top:110px}
   .brief-table th,.brief-table td{overflow-wrap:normal;word-break:normal}
   .brief-table :is(th,td).amount{display:table-cell;text-align:right;white-space:nowrap;line-height:inherit}
   .brief-table :is(.brief-date,.brief-short){white-space:nowrap}
+  .directory.brief-table thead th{white-space:normal}
 }
 @media(min-width:731px) and (max-width:1000px){.brief-table :is(th,td){padding-left:7px;padding-right:7px;font-size:.8rem}}
 @media(max-width:730px){.brief-table td.amount{display:block;line-height:inherit}}
@@ -1700,6 +1721,7 @@ html{scroll-padding-top:110px}
   .directory.brief-table tbody td:only-of-type{grid-column:1/-1}
   .directory.brief-table tbody td:not(.amount,.brief-short,.brief-date){max-width:none;text-align:left}
 }
+@media(max-width:350px){.directory.brief-table tbody tr{grid-template-columns:repeat(2,minmax(min-content,1fr))}}
 
 /* The industry overview places the filed amounts beside the definitions that determine each comparison. */
 .employers-giving{margin:36px 0 56px}

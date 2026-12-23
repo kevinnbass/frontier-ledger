@@ -1,0 +1,325 @@
+{
+ "card": "ai-committee-money-by-race",
+ "files_read": {
+  "data/tables/ai-committee-money-by-race.csv": "af42e217eba5f616295ab5a88937a92841a348df9b7c1bc8efafbd79d28e0417",
+  "data/tables/ai-political-committees.csv": "892156bfe537c8175d462ac6d616304da577af73c59e8de121a3c99a21c49731"
+ },
+ "texts": [
+  "AI committees’ spending in federal races",
+  "AI committees spent most on a New York primary, for and against Bores",
+  "$15,319,023",
+  "spent for Bores",
+  "$8,155,898",
+  "spent against Bores",
+  "Spending for and against all candidates, by race",
+  "New York House, district 12",
+  "$23.5 million",
+  "South Carolina Senate",
+  "$5.2 million",
+  "California House, district 11",
+  "$4.7 million",
+  "Colorado House, district 8",
+  "$2.6 million",
+  "Florida House, district 25",
+  "$1.9 million",
+  "North Carolina House, district 4",
+  "$1.6 million",
+  "Committee reports to the Federal Election Commission through Nov. 23, 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "bores_for": {
+   "value": 15319023.18,
+   "format": "dollars0",
+   "shown": "$15,319,023",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H6NY12214"
+   ],
+   "arithmetic": "sum of for_usd over rows where {\"candidate_id\": \"H6NY12214\"}"
+  },
+  "bores_usd": {
+   "value": 23474920.86,
+   "format": "cash",
+   "shown": "$23,474,920.86",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H6NY12214"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"candidate_id\": \"H6NY12214\"}"
+  },
+  "all_usd": {
+   "value": 75298142.49,
+   "format": "cash",
+   "shown": "$75,298,142.49",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "sum of independent_spending_usd"
+  },
+  "bores_against": {
+   "value": 8155897.68,
+   "format": "dollars0",
+   "shown": "$8,155,898",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H6NY12214"
+   ],
+   "arithmetic": "sum of against_usd over rows where {\"candidate_id\": \"H6NY12214\"}"
+  },
+  "through": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "smallest of coverage_to"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NY-12|H6NY12214",
+    "S-SC|S6SC04437",
+    "S-SC|S0SC00149",
+    "H-CA-11|H8CA11116",
+    "H-CA-11|H6CA11268",
+    "H-CA-11|H6CA11219",
+    "H-CO-8|H6CO08013",
+    "H-CO-8|H6CO08047",
+    "H-CO-8|H4CO08034",
+    "H-FL-25|H6FL23188",
+    "H-FL-25|H2FL21108",
+    "H-FL-25|H2FL22171",
+    "H-NC-4|H2NC06114"
+   ],
+   "arithmetic": "count of distinct race_name"
+  },
+  "bar1.label": {
+   "value": "New York House, district 12",
+   "format": "raw",
+   "shown": "New York House, district 12",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NY-12|H6NY12214"
+   ],
+   "arithmetic": "value of race_name, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 23474920.86,
+   "format": "m1",
+   "shown": "$23.5 million",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NY-12|H6NY12214"
+   ],
+   "arithmetic": "sum of total_usd where race_name is New York House, district 12"
+  },
+  "bar1.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NY-12|H6NY12214"
+   ],
+   "arithmetic": "count of rows where race_name is New York House, district 12"
+  },
+  "bar2.label": {
+   "value": "South Carolina Senate",
+   "format": "raw",
+   "shown": "South Carolina Senate",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "S-SC|S6SC04437",
+    "S-SC|S0SC00149"
+   ],
+   "arithmetic": "value of race_name, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 5176274.19,
+   "format": "m1",
+   "shown": "$5.2 million",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "S-SC|S6SC04437",
+    "S-SC|S0SC00149"
+   ],
+   "arithmetic": "sum of total_usd where race_name is South Carolina Senate"
+  },
+  "bar2.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "S-SC|S6SC04437",
+    "S-SC|S0SC00149"
+   ],
+   "arithmetic": "count of rows where race_name is South Carolina Senate"
+  },
+  "bar3.label": {
+   "value": "California House, district 11",
+   "format": "raw",
+   "shown": "California House, district 11",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-CA-11|H8CA11116",
+    "H-CA-11|H6CA11268",
+    "H-CA-11|H6CA11219"
+   ],
+   "arithmetic": "value of race_name, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 4723528.51,
+   "format": "m1",
+   "shown": "$4.7 million",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-CA-11|H8CA11116",
+    "H-CA-11|H6CA11268",
+    "H-CA-11|H6CA11219"
+   ],
+   "arithmetic": "sum of total_usd where race_name is California House, district 11"
+  },
+  "bar3.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-CA-11|H8CA11116",
+    "H-CA-11|H6CA11268",
+    "H-CA-11|H6CA11219"
+   ],
+   "arithmetic": "count of rows where race_name is California House, district 11"
+  },
+  "bar4.label": {
+   "value": "Colorado House, district 8",
+   "format": "raw",
+   "shown": "Colorado House, district 8",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-CO-8|H6CO08013",
+    "H-CO-8|H6CO08047",
+    "H-CO-8|H4CO08034"
+   ],
+   "arithmetic": "value of race_name, rank 4 by size"
+  },
+  "bar4.value": {
+   "value": 2599445.0,
+   "format": "m1",
+   "shown": "$2.6 million",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-CO-8|H6CO08013",
+    "H-CO-8|H6CO08047",
+    "H-CO-8|H4CO08034"
+   ],
+   "arithmetic": "sum of total_usd where race_name is Colorado House, district 8"
+  },
+  "bar4.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-CO-8|H6CO08013",
+    "H-CO-8|H6CO08047",
+    "H-CO-8|H4CO08034"
+   ],
+   "arithmetic": "count of rows where race_name is Colorado House, district 8"
+  },
+  "bar5.label": {
+   "value": "Florida House, district 25",
+   "format": "raw",
+   "shown": "Florida House, district 25",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-FL-25|H6FL23188",
+    "H-FL-25|H2FL21108",
+    "H-FL-25|H2FL22171"
+   ],
+   "arithmetic": "value of race_name, rank 5 by size"
+  },
+  "bar5.value": {
+   "value": 1907263.99,
+   "format": "m1",
+   "shown": "$1.9 million",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-FL-25|H6FL23188",
+    "H-FL-25|H2FL21108",
+    "H-FL-25|H2FL22171"
+   ],
+   "arithmetic": "sum of total_usd where race_name is Florida House, district 25"
+  },
+  "bar5.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-FL-25|H6FL23188",
+    "H-FL-25|H2FL21108",
+    "H-FL-25|H2FL22171"
+   ],
+   "arithmetic": "count of rows where race_name is Florida House, district 25"
+  },
+  "bar6.label": {
+   "value": "North Carolina House, district 4",
+   "format": "raw",
+   "shown": "North Carolina House, district 4",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NC-4|H2NC06114"
+   ],
+   "arithmetic": "value of race_name, rank 6 by size"
+  },
+  "bar6.value": {
+   "value": 1621658.36,
+   "format": "m1",
+   "shown": "$1.6 million",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NC-4|H2NC06114"
+   ],
+   "arithmetic": "sum of total_usd where race_name is North Carolina House, district 4"
+  },
+  "bar6.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-committee-money-by-race",
+   "rows": [
+    "H-NC-4|H2NC06114"
+   ],
+   "arithmetic": "count of rows where race_name is North Carolina House, district 4"
+  }
+ }
+}

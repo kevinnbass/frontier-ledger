@@ -1527,6 +1527,307 @@
         }
       }
     },
+    "funder-awards-by-year-list": {
+      "repository": null,
+      "commit": null,
+      "about": "Coefficient Giving’s public list of grants, all years and subjects.",
+      "official_url": "https://coefficientgiving.org/funds/",
+      "sha256": "9dbdc9ac1f41703ab5bd798ee44b01b11a313edbc93ae3086c9ffcffab70525a",
+      "captured": "2026-12-18"
+    },
+    "first-money-tallinn-ledger": {
+      "repository": null,
+      "commit": null,
+      "about": "Jaan Tallinn’s published list of donations.",
+      "official_url": "https://jaan.info/philanthropy/donations.html",
+      "sha256": "57ebf17c5a48ad24184942b81d39685aa34df9ae2b37b39aa39d7cc149f48b8e",
+      "captured": "2026-09-13"
+    },
+    "ftx-grants-archive": {
+      "repository": null,
+      "commit": null,
+      "about": "Coefficient Giving’s published archive of grant pages, with the two pages that name FTX.",
+      "official_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "sha256": "915b7988a89dc47d85fc5d66a336c479351eef9b465357466940004538d36cf2",
+      "captured": "2026-11-24"
+    },
+    "ai-journalism-tarbell-policy": {
+      "repository": null,
+      "commit": null,
+      "about": "Tarbell Center for AI Journalism, About.",
+      "official_url": "https://www.tarbellcenter.org/about",
+      "sha256": "8b555fcaa5e4b9704edc3c4a8e4f2a64a87d311e5b889641fd2ab1f5e81cef30",
+      "captured": "2026-12-18"
+    },
+    "funder-fields-returns": {
+      "repository": null,
+      "commit": null,
+      "about": "IRS nonprofit tax returns filed electronically.",
+      "official_url": "https://www.irs.gov/charities-non-profits/form-990-series-downloads"
+    },
+    "safety-nonprofits-record-names": {
+      "repository": "https://github.com/kevinnbass/ai-safety-nonprofits-funding-record",
+      "commit": "e0a738657654f5c94071c7b21060acb8b2dc5315",
+      "about": "Half of the money that Coefficient Giving has committed to AI went to ten groups. Tables and limits.",
+      "official_url": "https://github.com/kevinnbass/ai-safety-nonprofits-funding-record/tree/e0a738657654f5c94071c7b21060acb8b2dc5315/figures/half_of_the_ai_money_went_to_ten_groups"
+    },
+    "ai-lobbying-register": {
+      "repository": null,
+      "commit": null,
+      "about": "Federal lobbying register, public data. Search results listed with address, date and checksum in the source record.",
+      "official_url": "https://lda.gov/api/v1/",
+      "saved_date_utc": "2026-12-23"
+    },
+    "ai-lobbying-unit-wiz": {
+      "repository": null,
+      "commit": null,
+      "about": "Alphabet report for the quarter to March 2026: Wiz bought on March 11, 2026",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000048/goog-20260331.htm",
+      "saved_date_utc": "2026-12-23",
+      "sha256": "64cedca61ed10c6205e5c3c905faa878f6800365b5273291ffe462874583b66d"
+    },
+    "ai-lobbying-unit-mandiant": {
+      "repository": null,
+      "commit": null,
+      "about": "Alphabet annual report for 2022: Mandiant bought on Sept. 12, 2022",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204423000016/goog-20221231.htm",
+      "saved_date_utc": "2026-12-23",
+      "sha256": "188171a6412f45976c55d2bbd42e4e324c442d8f1517ffc880fbbc36a26b22fe"
+    },
+    "ai-lobbying-unit-fitbit": {
+      "repository": null,
+      "commit": null,
+      "about": "Alphabet annual report for 2021: Fitbit bought in January 2021, DeepMind",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204422000019/goog-20211231.htm",
+      "saved_date_utc": "2026-12-23",
+      "sha256": "a8669d633a510a1d9a2fb694a748cdc40eb3be8fe46ad7225204878a475646e2"
+    },
+    "ai-lobbying-unit-cerner": {
+      "repository": null,
+      "commit": null,
+      "about": "Oracle annual report for fiscal 2023: Cerner bought on June 8, 2022",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/1341439/000095017023028914/orcl-20230531.htm",
+      "saved_date_utc": "2026-12-23",
+      "sha256": "9c6fd6a9e363b9adf02611f55600005aef25061479d20b1cfe3f09e404053aa3"
+    },
+    "ai-lobbying-unit-hashicorp": {
+      "repository": null,
+      "commit": null,
+      "about": "IBM annual report for 2025: HashiCorp bought on Feb. 27, 2025, and Red Hat in 2019",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/51143/000005114326000010/ibm-20251231.htm",
+      "saved_date_utc": "2026-12-23",
+      "sha256": "21a0e13d34a79bdd62518802772628699076d407dc53eb21d4383f924fc23fe5"
+    },
+    "ai-lobbying-unit-x": {
+      "repository": null,
+      "commit": null,
+      "about": "SpaceX prospectus: X bought by xAI on March 28, 2025, and xAI by SpaceX on Feb. 2, 2026",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "saved_date_utc": "2026-12-23",
+      "sha256": "16f0f374ce3cc9879a04e944960f6a2ce49214ee8d8d58b2f633e5b541cdf2f0"
+    },
+    "ai-lobbying-bill-status": {
+      "repository": null,
+      "commit": null,
+      "about": "Bill status files of the 116th to 119th Congress, with every title a bill has carried. Used to tell reused bill numbers apart.",
+      "official_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS",
+      "saved_date_utc": "2026-12-23"
+    },
+    "ai-political-committees-fec-committees": {
+      "repository": null,
+      "commit": null,
+      "about": "FEC committee list for 2026",
+      "official_url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
+      "sha256": "37a5e7dd94485f8c21f99356e76deae4fea9fe8d87d6515518752bb5595a0e01",
+      "saved_utc": "2026-12-17"
+    },
+    "ai-political-committees-fec-committee-totals": {
+      "repository": null,
+      "commit": null,
+      "about": "FEC summary of committee totals for 2026",
+      "official_url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
+      "sha256": "36506767db02fc309d7ddff67c399945a510b56a42571c7bb22226a245e733d7",
+      "saved_utc": "2026-12-17"
+    },
+    "ai-political-committees-fec-candidates": {
+      "repository": null,
+      "commit": null,
+      "about": "FEC candidate list for 2026",
+      "official_url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip",
+      "sha256": "c1b1cf7c85780929cf4134d5593dbee8a4d5c3d63f030a6ba20329c1022510b6",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-page-leading-the-future": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Leading The Future",
+      "official_url": "https://www.leadingthefuture.com/",
+      "sha256": "a742d1336619f8750fcb52f4fe234e53ae1444de3662eef3697a0202f9b2092b",
+      "saved_utc": "2026-11-25"
+    },
+    "ai-political-committees-page-think-big": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Think Big",
+      "official_url": "https://thinkbigpac.ai/",
+      "sha256": "0547413a6843c26b22ba4bfa886d1c5c7ef539cd32d481622bbbb03b7a3ad0e6",
+      "saved_utc": "2026-11-25"
+    },
+    "ai-political-committees-page-american-mission": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of American Mission",
+      "official_url": "https://www.americanmission.com/",
+      "sha256": "c39e472ee8d12fba1954e9fd17ef8b8f843c540fb00da552678a3ab5637c167e",
+      "saved_utc": "2026-11-25"
+    },
+    "ai-political-committees-page-public-first": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Public First",
+      "official_url": "https://www.publicfirstpac.com/",
+      "sha256": "ce88a3a7d1b29e8ebe2f257d089647f8b756bd1f797a596b3d1fc901deab5f2a",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-page-public-first-action": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Public First Action",
+      "official_url": "https://publicfirstaction.us/",
+      "sha256": "6879c3c10202446a87f4acf75bd28e50b7c50f62b6165baad4e8fb5ad875f61b",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-page-guardrails-alliance": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Guardrails Alliance",
+      "official_url": "https://www.guardrailsalliance.org/",
+      "sha256": "fa4811b970b5ccda20f2b19b3d4bbf636879efbc9010ea1f02bb75ad7e3327ba",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-page-guardrails-action": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Guardrails Action",
+      "official_url": "https://guardrailsaction.org/",
+      "sha256": "ddfdf2f3617a39d6236bba00792b7d0e31c1976a8a8f59bb093b232fd29ee233",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-page-humanity-above-ai": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Humanity Above AI",
+      "official_url": "https://www.humanityaboveai.org/",
+      "sha256": "2e9753bc46b7b22787a3a9d58cf256c446390eefe1ec55a393c4aec5054768aa",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-page-build-american-ai": {
+      "repository": null,
+      "commit": null,
+      "about": "Home page of Build American AI",
+      "official_url": "https://www.buildamericanai.org/",
+      "sha256": "8037de0127f248bf9c7e285d196563b29365c0a35c496aa6770e5b76409a1f55",
+      "saved_utc": "2026-12-22"
+    },
+    "ai-political-committees-irs-eo2": {
+      "repository": null,
+      "commit": null,
+      "about": "IRS list of exempt organizations, eo2.csv",
+      "official_url": "https://www.irs.gov/pub/irs-soi/eo2.csv",
+      "sha256": "d97e07b3c8ffb152b21a0e496a84865b4751c4e82c26b3fb80394b13a087d62e",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-irs-eo3": {
+      "repository": null,
+      "commit": null,
+      "about": "IRS list of exempt organizations, eo3.csv",
+      "official_url": "https://www.irs.gov/pub/irs-soi/eo3.csv",
+      "sha256": "04968a21fd88623ced3150fd3c438c36beb8b5b3d35b5936c2404bd22395df15",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-nonprofit-filing-1952561": {
+      "repository": null,
+      "commit": null,
+      "about": "Public First Action filing with the FEC, 2026-03-10",
+      "official_url": "https://docquery.fec.gov/dcdev/posted/1952561.fec",
+      "sha256": "96db978fa2f4a79a89c4b629b3c89d4d4329a66f6659a06e6c8c79a4ec058134",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-nonprofit-filing-2018833": {
+      "repository": null,
+      "commit": null,
+      "about": "Guardrails Action filing with the FEC, 2026-10-09",
+      "official_url": "https://docquery.fec.gov/dcdev/posted/2018833.fec",
+      "sha256": "aeb8c8679d56b8f846594a47ac31c3caf36a3efd05610233caef505d6db3af13",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-nonprofit-filing-2019903": {
+      "repository": null,
+      "commit": null,
+      "about": "Guardrails Action filing with the FEC, 2026-10-12",
+      "official_url": "https://docquery.fec.gov/dcdev/posted/2019903.fec",
+      "sha256": "d03aca70d818f3af8a4a8767df55b686dbe75d05df47f1260c354ae3d366a67e",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-nonprofit-filing-2020923": {
+      "repository": null,
+      "commit": null,
+      "about": "Guardrails Action filing with the FEC, 2026-10-13",
+      "official_url": "https://docquery.fec.gov/dcdev/posted/2020923.fec",
+      "sha256": "5e970afdc25f3972e2e6a9870ce06a2e30ec0219ad4902d604ac239f926efa0f",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-nonprofit-filing-2029977": {
+      "repository": null,
+      "commit": null,
+      "about": "Guardrails Action filing with the FEC, 2026-10-18",
+      "official_url": "https://docquery.fec.gov/dcdev/posted/2029977.fec",
+      "sha256": "6344a06d4435406b4344e6a76b6af63576fdd1b5975102b2ad7efa14d8214c08",
+      "saved_utc": "2026-12-23"
+    },
+    "ai-political-committees-nonprofit-filing-2045657": {
+      "repository": null,
+      "commit": null,
+      "about": "Guardrails Action filing with the FEC, 2026-11-01",
+      "official_url": "https://docquery.fec.gov/dcdev/posted/2045657.fec",
+      "sha256": "b631b59a3bdd149a7cb9b074ac15cc7d6656fcfb9b274921d91933016656baaf",
+      "saved_utc": "2026-12-23"
+    },
+    "lab-shareholders-prospectus": {
+      "repository": null,
+      "commit": null,
+      "about": "Anthropic prospectus, November 2026",
+      "official_url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "sha256": "8cd51052bf45920689443d8fb7a4a4dfa63bec3c533d2066b8dc732a7f50f696"
+    },
+    "government-ai-posts-us-list": {
+      "repository": null,
+      "commit": null,
+      "about": "Commerce Department announcement of US AI Safety Institute leaders, April 16, 2024",
+      "official_url": "https://www.nist.gov/news-events/news/2024/04/us-commerce-secretary-gina-raimondo-announces-expansion-us-ai-safety",
+      "sha256": "ad6a4d907004e7cf8d09eb48d447802b8446d2b2438c8309b9cd1220a83d281b"
+    },
+    "government-ai-posts-uk-list": {
+      "repository": null,
+      "commit": null,
+      "about": "UK AI Safety Institute, third progress report, February 5, 2024",
+      "official_url": "https://www.gov.uk/government/publications/uk-ai-safety-institute-third-progress-report/ai-safety-institute-third-progress-report",
+      "sha256": "8cd48919cc04a55b67065420f1d55993da61e4f4516d22770186a606204575ea"
+    },
+    "government-ai-posts-agency-list": {
+      "repository": null,
+      "commit": null,
+      "about": "Federal list of agency chief AI officers, archived January 21, 2025",
+      "official_url": "https://web.archive.org/web/20250121051828/https://ai.gov/ai-in-gov/",
+      "sha256": "e49eb1ed718e7208ecf72c305c9c15a5e31d67076e03ee09f70bcdffce252d46"
+    },
+    "grant-seats-award-list": {
+      "repository": null,
+      "commit": null,
+      "about": "Coefficient Giving list of awards (CSV)",
+      "official_url": "https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv",
+      "sha256": "915b7988a89dc47d85fc5d66a336c479351eef9b465357466940004538d36cf2"
+    },
     "return_checks": {
       "as_of": "2026-12-20",
       "archive_through": "2026-12-09",
@@ -1889,11 +2190,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "8c05fe4af081c4faf44715e0829e1462d40d94c6467a998e656a5c260aa59306",
+  "data_sha256": "fed3eec6af393cd357bed8bd9ba27df073a3191290b9d412688351ec1768dd57",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 3221104,
-    "sha256": "aa926e650b9eda15fca268a9af065deeaf995b4ca13f4ec0444e1e5d4a1f7646"
+    "bytes": 4700146,
+    "sha256": "5be18f4b4dec7ee1822dbb49bf1e5256e999da3442d64edf691b106719dfca2a"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -1995,7 +2296,25 @@
       "analysis/anthropic-product-safeguards.html",
       "analysis/anthropic-access-cases.html",
       "analysis/anthropic-account-reports.html",
-      "analysis/anthropic-own-rules.html"
+      "analysis/anthropic-own-rules.html",
+      "analysis/ai-committees-counted-once.html",
+      "analysis/ai-committees-by-source.html",
+      "analysis/ai-committees-undisclosed.html",
+      "analysis/ai-committee-money-by-race.html",
+      "analysis/ai-lobbying-growth.html",
+      "analysis/ai-lobbying-ai-share.html",
+      "analysis/ai-lobbyists-former-posts.html",
+      "analysis/ai-lobbying-bills.html",
+      "analysis/funder-awards-network.html",
+      "analysis/first-money.html",
+      "analysis/after-ftx.html",
+      "analysis/ai-journalism-money.html",
+      "analysis/funder-fields-compared.html",
+      "analysis/safety-nonprofits-record.html",
+      "analysis/lab-shareholders.html",
+      "analysis/people-moves.html",
+      "analysis/government-ai-posts.html",
+      "analysis/both-sides-of-a-grant.html"
     ],
     "parts": {
       "ai-grants-by-year": [
@@ -2004,24 +2323,24 @@
           "first_row": 1,
           "last_row": 225,
           "interactive_page": 1,
-          "bytes": 72378,
-          "sha256": "b10b1bcdae241ed93fd783a9d99327db93d2ba9085cfb6bf08c266a727df2cf8"
+          "bytes": 73104,
+          "sha256": "aac7022aa50ae7152ded2ba7b3bbaac0cede603c73d4e931e6901daab4a8a4cc"
         },
         {
           "page": "analysis/ai-grants-by-year-part-2.html",
           "first_row": 226,
           "last_row": 425,
           "interactive_page": 10,
-          "bytes": 81927,
-          "sha256": "49f37354162ad4f2bf03be5facf6292f695e8362d8f8c32e8c70f5050a2fc4d1"
+          "bytes": 82653,
+          "sha256": "6a857745a792a773116ece6b1ad6f496e3bd24cf4499f632c28264d7c7507a45"
         },
         {
           "page": "analysis/ai-grants-by-year-part-3.html",
           "first_row": 426,
           "last_row": 639,
           "interactive_page": 18,
-          "bytes": 89940,
-          "sha256": "0ed45b5c57ad0cb376fdb021ca99adce60422787628d195bb400be227a4102fb"
+          "bytes": 90666,
+          "sha256": "6384d10e9a887c24a1aba19c4eb07bb5f78e127682e91d05ecd3fd16bfe71e09"
         }
       ]
     },
@@ -2124,6 +2443,40 @@
       "assets/cards/anthropic-account-reports.facts.json",
       "assets/cards/anthropic-own-rules.png",
       "assets/cards/anthropic-own-rules.facts.json",
+      "assets/cards/ai-committees-counted-once.png",
+      "assets/cards/ai-committees-counted-once.facts.json",
+      "assets/cards/ai-committees-by-source.png",
+      "assets/cards/ai-committees-by-source.facts.json",
+      "assets/cards/ai-committees-undisclosed.png",
+      "assets/cards/ai-committees-undisclosed.facts.json",
+      "assets/cards/ai-committee-money-by-race.png",
+      "assets/cards/ai-committee-money-by-race.facts.json",
+      "assets/cards/ai-lobbying-growth.png",
+      "assets/cards/ai-lobbying-growth.facts.json",
+      "assets/cards/ai-lobbying-ai-share.png",
+      "assets/cards/ai-lobbying-ai-share.facts.json",
+      "assets/cards/ai-lobbyists-former-posts.png",
+      "assets/cards/ai-lobbyists-former-posts.facts.json",
+      "assets/cards/ai-lobbying-bills.png",
+      "assets/cards/ai-lobbying-bills.facts.json",
+      "assets/cards/funder-awards-network.png",
+      "assets/cards/funder-awards-network.facts.json",
+      "assets/cards/first-money.png",
+      "assets/cards/first-money.facts.json",
+      "assets/cards/after-ftx.png",
+      "assets/cards/after-ftx.facts.json",
+      "assets/cards/ai-journalism-money.png",
+      "assets/cards/ai-journalism-money.facts.json",
+      "assets/cards/funder-fields-compared.png",
+      "assets/cards/funder-fields-compared.facts.json",
+      "assets/cards/lab-shareholders.png",
+      "assets/cards/lab-shareholders.facts.json",
+      "assets/cards/people-moves.png",
+      "assets/cards/people-moves.facts.json",
+      "assets/cards/government-ai-posts.png",
+      "assets/cards/government-ai-posts.facts.json",
+      "assets/cards/both-sides-of-a-grant.png",
+      "assets/cards/both-sides-of-a-grant.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -2199,8 +2552,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 34951168,
-    "sha256": "552170e45e485fca0e443ca638ae7f00031d953295f29a70487660e5efd44c91",
+    "bytes": 50991104,
+    "sha256": "9e1941c9d49b81c4bffaa9caedcf31f0720092424541357ee0c0f519fcc34670",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -2225,7 +2578,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 1114
+    "urls": 1132
   },
   "types": {
     "string": "Any text.",
@@ -17794,6 +18147,3225 @@
       "note": "The account is dated December 18, 2026. The December step describes a plan. The internal exception is a statement about the same measures. June is known to the month. Dates identify a launch, announcement or statement as specified."
     },
     {
+      "name": "funder-awards-by-year",
+      "title": "Coefficient Giving’s awards by group and year",
+      "one_row_is": "One organization in one award year on Coefficient Giving’s list of grants, all subjects.",
+      "page": "analysis/funder-awards-network",
+      "path": "data/tables/funder-awards-by-year.csv",
+      "about": "data/tables/funder-awards-by-year.md",
+      "rows": 206,
+      "bytes": 70031,
+      "sha256": "92f5aa170564c8dac63d90b77d6b1b958ee5c9ceff10e5b79856fc4e29ca58ab",
+      "key": [
+        "organization",
+        "year"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 107,
+          "unmatched": 0,
+          "note": "Blank where the site has no page for the organization."
+        }
+      ],
+      "columns": [
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "Organization that got the awards. The site looked for 86 names on the list and found awards to 50. Names printed in several ways are joined under one."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The site’s key for the organization. Blank where the site has no page for it."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year of the award dates."
+        },
+        {
+          "name": "awards",
+          "type": "integer",
+          "meaning": "Number of awards on the funder’s list to this organization in this year."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Sum of these awards as the funder lists them, on any subject. An award is not a payment."
+        },
+        {
+          "name": "ai_awards",
+          "type": "integer",
+          "meaning": "Awards among them that carry the funder’s label “Navigating Transformative AI”."
+        },
+        {
+          "name": "ai_amount_usd",
+          "type": "usd",
+          "meaning": "Sum of the awards with that label, a part of amount_usd."
+        },
+        {
+          "name": "first_award",
+          "type": "date",
+          "meaning": "Date of the first award in the year."
+        },
+        {
+          "name": "last_award",
+          "type": "date",
+          "meaning": "Date of the last award in the year."
+        },
+        {
+          "name": "largest_award",
+          "type": "string",
+          "meaning": "Title of the largest award in the year."
+        },
+        {
+          "name": "largest_award_url",
+          "type": "url",
+          "meaning": "Saved copy of the grant page in the Internet Archive. The funder’s own grant pages no longer opened on Dec. 23, 2026. Where no copy was matched, the funder’s page of its funds."
+        },
+        {
+          "name": "largest_award_link",
+          "type": "string",
+          "meaning": "saved page or funder’s list, by what the link opens."
+        },
+        {
+          "name": "grant_ids",
+          "type": "string",
+          "meaning": "The funder’s identifiers of all awards in the row, separated by a bar."
+        },
+        {
+          "name": "possible_repeat_usd",
+          "type": "usd",
+          "meaning": "Part of amount_usd in an award that may repeat another one on the list: same group, title and day, amounts at most one dollar apart."
+        },
+        {
+          "name": "matched_by_address_usd",
+          "type": "usd",
+          "meaning": "Part of amount_usd in awards tied to the organization only by where a former web address leads today."
+        },
+        {
+          "name": "list_read",
+          "type": "date",
+          "meaning": "Day on which the funder’s list was copied for this table."
+        },
+        {
+          "name": "list_url",
+          "type": "url",
+          "meaning": "The funder’s page of its funds, from which its lists of grants open."
+        }
+      ],
+      "note": "Covers 50 organizations that this site follows, not every grantee. ai_amount_usd is part of amount_usd and the same grants as in ai-safety-grants. Do not add this table to ai-safety-grants, policy-funding, testing-groups-paid or safety-nonprofits-record: they hold the same awards. Awards are not payments."
+    },
+    {
+      "name": "first-money-by-group",
+      "title": "First money of 68 groups",
+      "one_row_is": "One group and the first outside money that a public record shows for it.",
+      "page": "analysis/first-money",
+      "path": "data/tables/first-money-by-group.csv",
+      "about": "data/tables/first-money-by-group.md",
+      "rows": 68,
+      "bytes": 17493,
+      "sha256": "0e8819bde11b837a356138bceb4cdaf03b250dda8e3c11cdb04ecc77f6eb9624",
+      "key": [
+        "organization"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 31,
+          "unmatched": 0,
+          "note": "Blank where the site has no page for the organization."
+        }
+      ],
+      "columns": [
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "One of the 68 groups. They include research and policy groups, community groups and political committees."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The site’s key for the organization. Blank where the site has no page for it."
+        },
+        {
+          "name": "result",
+          "type": "string",
+          "meaning": "What the public record shows. first: a record names the first outside giver. own: the founders’ own money. seed: a statement names a giver of seed or launch money. several: a statement names more than one. earliest: the first record found, with nothing to show that it was the first money. unknown: no usable record, or a first record that does not fix the first money."
+        },
+        {
+          "name": "payer",
+          "type": "string",
+          "meaning": "Giver in the first record or statement. A public copy of a tax return can leave the name out."
+        },
+        {
+          "name": "date_shown",
+          "type": "string",
+          "meaning": "Date or period of that record, in words. An award date is not the day on which money arrived."
+        },
+        {
+          "name": "date_from",
+          "type": "date",
+          "meaning": "First day the date can mean. Blank where only a latest day is known."
+        },
+        {
+          "name": "date_to",
+          "type": "date",
+          "meaning": "Last day the date can mean."
+        },
+        {
+          "name": "date_basis",
+          "type": "string",
+          "meaning": "Kind of date: an award, a payment, a tax year, a statement and so on."
+        },
+        {
+          "name": "amount_as_printed",
+          "type": "string",
+          "meaning": "Amount in that record with its currency. Blank where the record gives none."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "The words of the statement, exact. Blank where the row rests on a list, a ledger or a return."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record. For a grant on Coefficient Giving’s list, a saved copy of its page or the funder’s page of its funds."
+        },
+        {
+          "name": "other_payers_within_12_months",
+          "type": "integer",
+          "meaning": "Other givers with a dated record in the twelve months after the first record. Blank for groups marked unknown."
+        },
+        {
+          "name": "coefficient_record",
+          "type": "string",
+          "meaning": "yes if any dated record shows a grant from Coefficient Giving, formerly Open Philanthropy, or a body that makes the grants it recommends, at any time. Good Ventures is not counted here."
+        },
+        {
+          "name": "tallinn_record",
+          "type": "string",
+          "meaning": "yes if any dated record shows money from Jaan Tallinn, at any time."
+        }
+      ],
+      "note": "Read result first. Only first and seed name an early giver. For earliest, an earlier gift may exist. An award date is not the day on which money arrived."
+    },
+    {
+      "name": "ftx-grantees-next-funder",
+      "title": "After FTX",
+      "one_row_is": "One organization on the FTX Future Fund’s grant lists and the money it got after the fund collapsed.",
+      "page": "analysis/after-ftx",
+      "path": "data/tables/ftx-grantees-next-funder.csv",
+      "about": "data/tables/ftx-grantees-next-funder.md",
+      "rows": 24,
+      "bytes": 12841,
+      "sha256": "502d2260533f6b4e8d95e1039ba0ce7e7b55e72edd80f6d85d2b48f7ec52ffa6",
+      "key": [
+        "organization"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 9,
+          "unmatched": 0,
+          "note": "Blank where the site has no page for the organization."
+        }
+      ],
+      "columns": [
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "Organization on the grant lists of the FTX Future Fund that a second record confirms as the same body."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The site’s key for the organization. Blank where the site has no page for it."
+        },
+        {
+          "name": "later_money",
+          "type": "string",
+          "meaning": "Who gave money decided after Nov. 11, 2022. coefficient: Coefficient Giving, formerly Open Philanthropy. other: one of the other funders searched. both: both. none: none found."
+        },
+        {
+          "name": "ftx_listed_usd",
+          "type": "usd",
+          "meaning": "Sum the Future Fund listed for the organization on its website in 2022. A listing is not a payment."
+        },
+        {
+          "name": "ftx_months",
+          "type": "string",
+          "meaning": "Months printed with the listings (YYYY-MM)."
+        },
+        {
+          "name": "ftx_records",
+          "type": "string",
+          "meaning": "The listings’ keys in the table safety-funder-records, separated by a bar."
+        },
+        {
+          "name": "ftx_url",
+          "type": "url",
+          "meaning": "Saved page of the Future Fund with the listing."
+        },
+        {
+          "name": "ftx_paid_usd",
+          "type": "usd",
+          "meaning": "Amount a court record or the organization’s own statement says FTX paid. Blank where no such record was found."
+        },
+        {
+          "name": "ftx_paid_alleged_usd",
+          "type": "usd",
+          "meaning": "Amount that the FTX estate alleges in a complaint."
+        },
+        {
+          "name": "returned_to_estate",
+          "type": "string",
+          "meaning": "What a record says the organization, or the charity that hosted it, gave back to the FTX estate."
+        },
+        {
+          "name": "estate_notice_name_only",
+          "type": "string",
+          "meaning": "yes if a court notice lists a settling party of the same name. The notice does not say more about who that is."
+        },
+        {
+          "name": "coefficient_last_before",
+          "type": "date",
+          "meaning": "Last award from Coefficient Giving dated on or before the day FTX filed for bankruptcy. Blank where none is on its list."
+        },
+        {
+          "name": "coefficient_awards_after",
+          "type": "integer",
+          "meaning": "Awards on its list, as copied on Dec. 18, 2026, dated after Nov. 11, 2022, on any subject."
+        },
+        {
+          "name": "coefficient_after_usd",
+          "type": "usd",
+          "meaning": "Sum of those awards as listed. An award is not a payment."
+        },
+        {
+          "name": "coefficient_awards_after_2024",
+          "type": "integer",
+          "meaning": "Those of these awards dated after Dec. 31, 2024."
+        },
+        {
+          "name": "coefficient_after_2024_usd",
+          "type": "usd",
+          "meaning": "Sum of the awards dated after Dec. 31, 2024. Part of coefficient_after_usd."
+        },
+        {
+          "name": "coefficient_first_after",
+          "type": "date",
+          "meaning": "Date of the first of those awards."
+        },
+        {
+          "name": "coefficient_first_after_shown",
+          "type": "string",
+          "meaning": "The same date in words."
+        },
+        {
+          "name": "coefficient_first_after_usd",
+          "type": "usd",
+          "meaning": "Amount of the first of those awards."
+        },
+        {
+          "name": "coefficient_first_after_title",
+          "type": "string",
+          "meaning": "Title of the first of those awards."
+        },
+        {
+          "name": "coefficient_first_after_url",
+          "type": "url",
+          "meaning": "Saved copy of its page in the Internet Archive, or the funder’s page of its funds."
+        },
+        {
+          "name": "grant_pages_read",
+          "type": "integer",
+          "meaning": "Pages of those awards that were read."
+        },
+        {
+          "name": "grant_pages_naming_ftx",
+          "type": "integer",
+          "meaning": "Pages among them that name FTX. Of 2,714 saved pages of this funder two do: $350,000 to the University of Maryland and $753,162 for people whose names it does not print."
+        },
+        {
+          "name": "other_funder",
+          "type": "string",
+          "meaning": "First record found of another funder that decided after the collapse, in that funder’s list or ledger as this site holds it. Blank where none was found."
+        },
+        {
+          "name": "other_when",
+          "type": "string",
+          "meaning": "Date, quarter or round of that decision."
+        },
+        {
+          "name": "other_amount_usd",
+          "type": "usd",
+          "meaning": "Amount in that record: a recommendation, a listed grant, or a payment in Jaan Tallinn’s ledger."
+        },
+        {
+          "name": "other_url",
+          "type": "url",
+          "meaning": "Address of that record."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Remark on the organization. Blank where none is needed."
+        }
+      ],
+      "note": "A later grant is not called a replacement. No page of the grants read says so. Listed, paid, alleged, awarded and recommended are different kinds of money and are never added."
+    },
+    {
+      "name": "ai-journalism-grants",
+      "title": "Money for AI journalism",
+      "one_row_is": "One grant, payment, pledge or gift for journalism about AI.",
+      "page": "analysis/ai-journalism-money",
+      "path": "data/tables/ai-journalism-grants.csv",
+      "about": "data/tables/ai-journalism-grants.md",
+      "rows": 26,
+      "bytes": 9619,
+      "sha256": "5062b33f8a6c7d3da778a6e7cea9cda4fe015425078ac9cfa18ebdc9ff3d3b59",
+      "key": [
+        "grant_no"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 18,
+          "unmatched": 0,
+          "note": "Blank where the site has no page for the organization."
+        }
+      ],
+      "columns": [
+        {
+          "name": "grant_no",
+          "type": "id",
+          "meaning": "Row number in this table."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "Who gave, recommended or passed on the money."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Outlet, center or reporter."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "The site’s key for the organization. Blank where the site has no page for it."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of record: awarded, recommended, pledged, paid, regranted or given. One gift can appear as a recommendation and again as a payment, so kinds are never added."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount in U.S. dollars as recorded."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year of the record. For a tax return, the year it covers."
+        },
+        {
+          "name": "date_shown",
+          "type": "string",
+          "meaning": "Date or period as recorded."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "What the money is for, from the record. Left out: $2.8 million for the magazine Asterisk, which also covers AI, in three awards from Coefficient Giving."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Remark on the record. Blank where none is needed."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record. For an award from Coefficient Giving, a saved copy of its page or the funder’s page of its funds."
+        },
+        {
+          "name": "says_funders_have_no_control",
+          "type": "string",
+          "meaning": "What the recipient’s own site says. yes: it says that funders have no say over its journalism, or that it is editorially independent. about advertisers: it says so of advertisers and sponsors. none found: no such statement on the pages read."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "The recipient’s own words on funders, exact. Blank where none were found."
+        },
+        {
+          "name": "words_url",
+          "type": "url",
+          "meaning": "Page with those words, or the page that was read."
+        }
+      ],
+      "note": "Do not add kinds: a payment can be the payment of a listed award. Grants for other journalism, and general grants to outlets that also cover AI, are outside the table. A stated policy is not proof of practice."
+    },
+    {
+      "name": "funder-fields-compared",
+      "title": "One funder, four fields",
+      "one_row_is": "One of four fields in which Coefficient Giving, formerly Open Philanthropy, makes grants, with two measures of the groups it funds.",
+      "page": "analysis/funder-fields-compared",
+      "path": "data/tables/funder-fields-compared.csv",
+      "about": "data/tables/funder-fields-compared.md",
+      "rows": 4,
+      "bytes": 4065,
+      "sha256": "b4bbfe3856812899a4b03eafe52b033d47a96f13f87c760b692e4a2a6e6443fe",
+      "key": [
+        "field"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "field",
+          "type": "string",
+          "meaning": "Field of work, by the funder’s own labels."
+        },
+        {
+          "name": "names_on_list",
+          "type": "integer",
+          "meaning": "Names of grantees printed on the funder’s list in this field."
+        },
+        {
+          "name": "groups_counted",
+          "type": "integer",
+          "meaning": "U.S. nonprofits among them with a tax number, a second matching fact and a filed return."
+        },
+        {
+          "name": "new_groups",
+          "type": "integer",
+          "meaning": "Groups among them whose first tax return covers a year from 2015 on."
+        },
+        {
+          "name": "new_groups_early",
+          "type": "integer",
+          "meaning": "New groups with an award from this funder dated by the end of their first tax year."
+        },
+        {
+          "name": "early_share",
+          "type": "number",
+          "meaning": "new_groups_early divided by new_groups."
+        },
+        {
+          "name": "groups_with_board_list",
+          "type": "integer",
+          "meaning": "Groups with a list of directors and officers in a return for 2015 to 2024."
+        },
+        {
+          "name": "groups_sharing",
+          "type": "integer",
+          "meaning": "Groups that share a name on that list with another group of the same field, in tax years that overlap."
+        },
+        {
+          "name": "sharing_share",
+          "type": "number",
+          "meaning": "groups_sharing divided by groups_with_board_list."
+        },
+        {
+          "name": "sharing_without_related",
+          "type": "integer",
+          "meaning": "The same count without pairs that a return or address shows to be related bodies."
+        },
+        {
+          "name": "sharing_without_related_share",
+          "type": "number",
+          "meaning": "sharing_without_related divided by groups_with_board_list."
+        },
+        {
+          "name": "sharing_share_equal_sets",
+          "type": "number",
+          "meaning": "Average share in random sets of equal size, computed exactly over all sets. A larger field gives a group more others to share with."
+        },
+        {
+          "name": "equal_sets_percent",
+          "type": "integer",
+          "meaning": "The same average in whole percent."
+        },
+        {
+          "name": "equal_set_size",
+          "type": "integer",
+          "meaning": "Groups in each such set."
+        },
+        {
+          "name": "smallest_gap_early",
+          "type": "integer",
+          "meaning": "Gap to the AI groups in early_share, in percentage points, that samples of this size would show four times in five. 100 means that no gap would. Blank for AI."
+        },
+        {
+          "name": "smallest_gap_sharing",
+          "type": "integer",
+          "meaning": "The same for sharing_share. Blank for AI."
+        },
+        {
+          "name": "also_in_ai",
+          "type": "integer",
+          "meaning": "Groups of this field that are also counted under advanced AI. Blank for AI."
+        },
+        {
+          "name": "new_groups_early_names",
+          "type": "string",
+          "meaning": "Names behind new_groups_early, as on the funder’s list, separated by a bar."
+        },
+        {
+          "name": "new_groups_later_names",
+          "type": "string",
+          "meaning": "The other new groups."
+        },
+        {
+          "name": "groups_sharing_names",
+          "type": "string",
+          "meaning": "Names behind groups_sharing."
+        }
+      ],
+      "note": "The groups are few. No difference between AI and the other fields could be shown on either measure. A shared name on two returns is not proof of one person, and an award date is not a payment date."
+    },
+    {
+      "name": "safety-nonprofits-record",
+      "title": "Who has the AI money",
+      "one_row_is": "One name on Coefficient Giving’s list of AI grants, as a public repository read it on Dec. 21, 2026.",
+      "page": "analysis/safety-nonprofits-record",
+      "path": "data/tables/safety-nonprofits-record.csv",
+      "about": "data/tables/safety-nonprofits-record.md",
+      "rows": 291,
+      "bytes": 78992,
+      "sha256": "41332eda56cf7f0c2ef803f9ae6e52f9c30e9735cb1bf320ac64827a03c0f1b1",
+      "key": [
+        "name_on_list"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "place",
+          "type": "integer",
+          "meaning": "Rank by the sum committed. Equal sums are ranked by name."
+        },
+        {
+          "name": "name_on_list",
+          "type": "string",
+          "meaning": "Grantee as the funder’s list prints it. Spellings of one organization are not joined."
+        },
+        {
+          "name": "grants",
+          "type": "integer",
+          "meaning": "Grants under the label “Navigating Transformative AI”."
+        },
+        {
+          "name": "committed_usd",
+          "type": "usd",
+          "meaning": "Sum of these grants. Committed is the funder’s word for grants it has formally recommended. It is not money paid."
+        },
+        {
+          "name": "share",
+          "type": "number",
+          "meaning": "Part of all grants under the label."
+        },
+        {
+          "name": "running_share",
+          "type": "number",
+          "meaning": "Part held by this name and all names above it."
+        },
+        {
+          "name": "first_award",
+          "type": "date",
+          "meaning": "Date of the first grant."
+        },
+        {
+          "name": "last_award",
+          "type": "date",
+          "meaning": "Date of the latest grant."
+        },
+        {
+          "name": "added_since_earlier_copy_usd",
+          "type": "usd",
+          "meaning": "Part of committed_usd in grants that are not in ai-safety-grants, the site’s copy of the same list made four days earlier."
+        },
+        {
+          "name": "list_read",
+          "type": "date",
+          "meaning": "Day on which the repository read the list."
+        },
+        {
+          "name": "repository_url",
+          "type": "url",
+          "meaning": "Folder of the public repository with the grants, at a fixed commit."
+        }
+      ],
+      "note": "Names are as printed. The list is the one behind ai-safety-grants, read four days later. Do not add the two."
+    },
+    {
+      "name": "ai-lobbying-growth",
+      "title": "Lobbying growth by company",
+      "one_row_is": "One company or advocacy body, with its own lobbying expenses for January to September of 2024, 2025 and 2026.",
+      "page": "analysis/ai-lobbying-growth",
+      "path": "data/tables/ai-lobbying-growth.csv",
+      "about": "data/tables/ai-lobbying-growth.md",
+      "rows": 30,
+      "bytes": 7038,
+      "sha256": "d92873650d127ad8a31c778d483ebc557865b3ccb1fde7f2a1fc052c0815038f",
+      "key": [
+        "company"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "company_kind",
+          "type": "string",
+          "meaning": "Kind of organization: lab, big technology, chips and computing, enterprise software, defense and space, investor or advocacy body. This site’s grouping."
+        },
+        {
+          "name": "own_2024_usd",
+          "type": "usd",
+          "meaning": "Own expenses reported for January to September 2024. Covers only the quarters counted in quarters_2024."
+        },
+        {
+          "name": "quarters_2024",
+          "type": "integer",
+          "meaning": "Quarters of January to September 2024 with an own report and an amount."
+        },
+        {
+          "name": "own_2025_usd",
+          "type": "usd",
+          "meaning": "Own expenses reported for January to September 2025. Covers only the quarters counted in quarters_2025."
+        },
+        {
+          "name": "quarters_2025",
+          "type": "integer",
+          "meaning": "Quarters of January to September 2025 with an own report and an amount."
+        },
+        {
+          "name": "own_2026_usd",
+          "type": "usd",
+          "meaning": "Own expenses reported for January to September 2026. Covers only the quarters counted in quarters_2026."
+        },
+        {
+          "name": "quarters_2026",
+          "type": "integer",
+          "meaning": "Quarters of January to September 2026 with an own report and an amount."
+        },
+        {
+          "name": "change_usd",
+          "type": "usd",
+          "meaning": "2026 amount less the 2024 amount, only with all three quarters in both years."
+        },
+        {
+          "name": "times",
+          "type": "number",
+          "meaning": "2026 amount divided by the 2024 amount, two decimals."
+        },
+        {
+          "name": "compared",
+          "type": "string",
+          "meaning": "yes when both years have all three quarters."
+        },
+        {
+          "name": "first_own_report",
+          "type": "string",
+          "meaning": "First quarter with an own report, from 2021 Q1."
+        },
+        {
+          "name": "method",
+          "type": "list",
+          "meaning": "Reporting methods of the own reports from 2024: A, B or C."
+        },
+        {
+          "name": "firms_2026_usd",
+          "type": "usd",
+          "meaning": "Income reported by its outside firms for January to September 2026. Never add to the own amounts."
+        },
+        {
+          "name": "latest_own_filing_url",
+          "type": "url",
+          "meaning": "Address of the latest own report."
+        },
+        {
+          "name": "change_label",
+          "type": "string",
+          "meaning": "The 2024 and 2026 amounts in millions of dollars."
+        },
+        {
+          "name": "own_2026_label",
+          "type": "string",
+          "meaning": "The 2026 amount in millions of dollars, or none."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "What the register holds for the comparison."
+        },
+        {
+          "name": "place",
+          "type": "integer",
+          "meaning": "Place by times, largest first."
+        }
+      ],
+      "note": "A company’s own figure already includes what it paid outside firms. Never add firms_2026_usd to it. Microsoft, Nvidia and Oracle report under a tax-code method, marked C, which can count more than method A."
+    },
+    {
+      "name": "ai-lobbying-ai-share",
+      "title": "How much lobbying names AI",
+      "one_row_is": "One company, with the lines of its own lobbying reports and how many name AI, for each year from 2021.",
+      "page": "analysis/ai-lobbying-ai-share",
+      "path": "data/tables/ai-lobbying-ai-share.csv",
+      "about": "data/tables/ai-lobbying-ai-share.md",
+      "rows": 22,
+      "bytes": 2980,
+      "sha256": "335c5fb886bb2f86ef9bfb256810287a89e9c66bdfdc792232165c5596e39ea1",
+      "key": [
+        "company"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "ai-lobbying-growth",
+          "to": [
+            "company"
+          ],
+          "matched": 22,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "company_kind",
+          "type": "string",
+          "meaning": "Kind of organization: lab, big technology, chips and computing, enterprise software, defense and space, investor or advocacy body. This site’s grouping."
+        },
+        {
+          "name": "lines_2021",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own reports for 2021."
+        },
+        {
+          "name": "naming_ai_2021",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule, 2021."
+        },
+        {
+          "name": "share_2021_percent",
+          "type": "number",
+          "meaning": "Lines naming AI per 100 lines, 2021, one decimal. Blank without an own report."
+        },
+        {
+          "name": "lines_2022",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own reports for 2022."
+        },
+        {
+          "name": "naming_ai_2022",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule, 2022."
+        },
+        {
+          "name": "share_2022_percent",
+          "type": "number",
+          "meaning": "Lines naming AI per 100 lines, 2022, one decimal. Blank without an own report."
+        },
+        {
+          "name": "lines_2023",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own reports for 2023."
+        },
+        {
+          "name": "naming_ai_2023",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule, 2023."
+        },
+        {
+          "name": "share_2023_percent",
+          "type": "number",
+          "meaning": "Lines naming AI per 100 lines, 2023, one decimal. Blank without an own report."
+        },
+        {
+          "name": "lines_2024",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own reports for 2024."
+        },
+        {
+          "name": "naming_ai_2024",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule, 2024."
+        },
+        {
+          "name": "share_2024_percent",
+          "type": "number",
+          "meaning": "Lines naming AI per 100 lines, 2024, one decimal. Blank without an own report."
+        },
+        {
+          "name": "lines_2025",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own reports for 2025."
+        },
+        {
+          "name": "naming_ai_2025",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule, 2025."
+        },
+        {
+          "name": "share_2025_percent",
+          "type": "number",
+          "meaning": "Lines naming AI per 100 lines, 2025, one decimal. Blank without an own report."
+        },
+        {
+          "name": "lines_2026",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own reports for 2026 (three quarters)."
+        },
+        {
+          "name": "naming_ai_2026",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule, 2026."
+        },
+        {
+          "name": "share_2026_percent",
+          "type": "number",
+          "meaning": "Lines naming AI per 100 lines, 2026, one decimal. Blank without an own report."
+        }
+      ],
+      "note": "Counts lines, not money or time. One line can cover many subjects."
+    },
+    {
+      "name": "ai-lobbyists-former-posts",
+      "title": "Lobbyists with past government posts",
+      "one_row_is": "One company, with the people named as its lobbyists and how many list a covered government post.",
+      "page": "analysis/ai-lobbyists-former-posts",
+      "path": "data/tables/ai-lobbyists-former-posts.csv",
+      "about": "data/tables/ai-lobbyists-former-posts.md",
+      "rows": 27,
+      "bytes": 2884,
+      "sha256": "90289846e1b7a97303b00ee92d90e28b1f5968133dfaa929c1bf2c76e5859a95",
+      "key": [
+        "company"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "ai-lobbying-growth",
+          "to": [
+            "company"
+          ],
+          "matched": 26,
+          "unmatched": 1,
+          "note": "The row for all companies has no match."
+        }
+      ],
+      "columns": [
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company, or All companies with each person counted once."
+        },
+        {
+          "name": "lobbyists",
+          "type": "integer",
+          "meaning": "People named as lobbyists for it, 2021 Q1 to 2026 Q3."
+        },
+        {
+          "name": "with_post",
+          "type": "integer",
+          "meaning": "Those with a covered government post stated on a report."
+        },
+        {
+          "name": "share_percent",
+          "type": "number",
+          "meaning": "With a post, per 100 people, one decimal."
+        },
+        {
+          "name": "with_post_on_reports_since_2021",
+          "type": "integer",
+          "meaning": "Those with a post stated on a quarterly report for 2021 Q1 or later, without registrations and older reports."
+        },
+        {
+          "name": "only_internships",
+          "type": "integer",
+          "meaning": "Those whose stated posts are all internships. Part of with_post."
+        },
+        {
+          "name": "own_staff",
+          "type": "integer",
+          "meaning": "People named on the company’s or its units’ own reports."
+        },
+        {
+          "name": "own_staff_with_post",
+          "type": "integer",
+          "meaning": "Those with a stated post."
+        },
+        {
+          "name": "outside",
+          "type": "integer",
+          "meaning": "People named only by outside firms."
+        },
+        {
+          "name": "outside_with_post",
+          "type": "integer",
+          "meaning": "Those with a stated post."
+        },
+        {
+          "name": "post_congress",
+          "type": "integer",
+          "meaning": "People whose listed posts name Congress. The office columns overlap."
+        },
+        {
+          "name": "post_white_house",
+          "type": "integer",
+          "meaning": "People whose listed posts name the White House or an office of the president. The office columns overlap."
+        },
+        {
+          "name": "post_commerce",
+          "type": "integer",
+          "meaning": "People whose listed posts name the Commerce Department or its bureaus. The office columns overlap."
+        },
+        {
+          "name": "post_defense",
+          "type": "integer",
+          "meaning": "People whose listed posts name the Defense Department or a military service. The office columns overlap."
+        },
+        {
+          "name": "post_state",
+          "type": "integer",
+          "meaning": "People whose listed posts name the State Department. The office columns overlap."
+        },
+        {
+          "name": "post_treasury",
+          "type": "integer",
+          "meaning": "People whose listed posts name the Treasury. The office columns overlap."
+        },
+        {
+          "name": "post_justice",
+          "type": "integer",
+          "meaning": "People whose listed posts name the Justice Department. The office columns overlap."
+        },
+        {
+          "name": "post_homeland_security",
+          "type": "integer",
+          "meaning": "People whose listed posts name Homeland Security. The office columns overlap."
+        },
+        {
+          "name": "post_other",
+          "type": "integer",
+          "meaning": "People whose posts match no office rule."
+        }
+      ],
+      "note": "People are counted once a company by first and last name. The office columns overlap. A blank post on a report does not show that a person never held one. The first row counts each person once across companies, so companies must not be added."
+    },
+    {
+      "name": "ai-lobbyist-offices",
+      "title": "Offices in those past posts",
+      "one_row_is": "One office, with the number of lobbyists whose listed posts name it.",
+      "page": "analysis/ai-lobbyists-former-posts",
+      "path": "data/tables/ai-lobbyist-offices.csv",
+      "about": "data/tables/ai-lobbyist-offices.md",
+      "rows": 9,
+      "bytes": 262,
+      "sha256": "4614855cc9ae024819e3ea4866cfb181e96793ee06e495a898a6d4ff4dc00f2e",
+      "key": [
+        "office"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Office group in the word rule."
+        },
+        {
+          "name": "lobbyists",
+          "type": "integer",
+          "meaning": "People whose listed posts name it, each counted once."
+        },
+        {
+          "name": "share_percent",
+          "type": "number",
+          "meaning": "Per 100 people with a stated post, one decimal."
+        }
+      ],
+      "note": "Offices are found by a word rule in the posts as filed. One person can count in several rows."
+    },
+    {
+      "name": "ai-lobbying-quarters",
+      "title": "AI company lobbying by quarter",
+      "one_row_is": "One company and quarter, with its own expenses and its outside firms’ income in separate columns.",
+      "page": "analysis/ai-lobbying-growth",
+      "path": "data/tables/ai-lobbying-quarters.csv",
+      "about": "data/tables/ai-lobbying-quarters.md",
+      "rows": 690,
+      "bytes": 171115,
+      "sha256": "5a04408071c7335241b7cd3879a5d6dce3bac171eadcea6aadf356a64958eafb",
+      "key": [
+        "company_quarter"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "ai-lobbying-growth",
+          "to": [
+            "company"
+          ],
+          "matched": 690,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "company_quarter",
+          "type": "id",
+          "meaning": "Company and quarter."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "company_kind",
+          "type": "string",
+          "meaning": "Kind of organization: lab, big technology, chips and computing, enterprise software, defense and space, investor or advocacy body. This site’s grouping."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year of the quarter."
+        },
+        {
+          "name": "quarter",
+          "type": "string",
+          "meaning": "Quarter, such as 2025 Q1."
+        },
+        {
+          "name": "own_amount_usd",
+          "type": "usd",
+          "meaning": "Expenses on the company’s own report in force. Includes what it paid outside firms."
+        },
+        {
+          "name": "own_method",
+          "type": "string",
+          "meaning": "Reporting method of that report: A, B or C."
+        },
+        {
+          "name": "own_state",
+          "type": "string",
+          "meaning": "amount, less than $5,000, no activity, no own report, or no filing found for the whole period."
+        },
+        {
+          "name": "own_printed_usd",
+          "type": "usd",
+          "meaning": "Amount printed on an own report that is also marked no activity. It enters no sum."
+        },
+        {
+          "name": "firms_amount_usd",
+          "type": "usd",
+          "meaning": "Income the outside firms reported for the company. Never add to own_amount_usd."
+        },
+        {
+          "name": "firms_reports",
+          "type": "integer",
+          "meaning": "Reports by outside firms."
+        },
+        {
+          "name": "firms_reports_under_5000",
+          "type": "integer",
+          "meaning": "Firm reports that say less than $5,000. They carry no amount."
+        },
+        {
+          "name": "firms_reports_no_activity",
+          "type": "integer",
+          "meaning": "Firm reports marked no activity."
+        },
+        {
+          "name": "units_own_amount_usd",
+          "type": "usd",
+          "meaning": "Expenses on own reports of the company’s units, such as LinkedIn or Waymo. Whether the parent’s figure includes them is not stated."
+        },
+        {
+          "name": "units_own_reports",
+          "type": "integer",
+          "meaning": "Own reports of units."
+        },
+        {
+          "name": "subcontract_amount_usd",
+          "type": "usd",
+          "meaning": "Income of firms working for the company under another firm. The same money can also be in that firm’s report."
+        },
+        {
+          "name": "subcontract_reports",
+          "type": "integer",
+          "meaning": "Reports of such subcontractors."
+        },
+        {
+          "name": "filings",
+          "type": "integer",
+          "meaning": "All reports in force for the company in the quarter."
+        },
+        {
+          "name": "own_lines",
+          "type": "integer",
+          "meaning": "Issue lines on the company’s own report."
+        },
+        {
+          "name": "own_lines_naming_ai",
+          "type": "integer",
+          "meaning": "Those lines that name AI under the word rule."
+        },
+        {
+          "name": "own_filing_url",
+          "type": "url",
+          "meaning": "Address of the own report."
+        },
+        {
+          "name": "search_url",
+          "type": "url",
+          "meaning": "Address of the register search for the client name."
+        }
+      ],
+      "note": "Never add own_amount_usd, firms_amount_usd, units_own_amount_usd and subcontract_amount_usd. A company’s own report already includes what it pays firms. Reports of less than $5,000 carry no amount and are counted in their own column."
+    },
+    {
+      "name": "ai-lobbying-filings",
+      "title": "AI company lobbying reports",
+      "one_row_is": "One federal lobbying report in force, for an AI company, a large technology company or an advocacy body.",
+      "page": "analysis/ai-lobbying-growth",
+      "path": "data/tables/ai-lobbying-filings.csv",
+      "about": "data/tables/ai-lobbying-filings.md",
+      "rows": 4916,
+      "bytes": 1636826,
+      "sha256": "f32d9951f514137f2517d91486a10dd1ea9d5f3e6868363d5aa9954d67915a89",
+      "key": [
+        "filing_uuid"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "ai-lobbying-growth",
+          "to": [
+            "company"
+          ],
+          "matched": 4916,
+          "unmatched": 0,
+          "note": "The company’s growth row."
+        },
+        {
+          "columns": [
+            "filing_url"
+          ],
+          "table": "lobbying-reports",
+          "to": [
+            "report"
+          ],
+          "matched": 68,
+          "unmatched": 4848,
+          "note": "Reports for Anthropic also in the site’s earlier table."
+        }
+      ],
+      "columns": [
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "company_kind",
+          "type": "string",
+          "meaning": "Kind of organization: lab, big technology, chips and computing, enterprise software, defense and space, investor or advocacy body. This site’s grouping."
+        },
+        {
+          "name": "unit",
+          "type": "string",
+          "meaning": "Name in the map that the client matched, such as Google or Waymo."
+        },
+        {
+          "name": "filer",
+          "type": "string",
+          "meaning": "Who filed: company (its own report), unit of the company, outside firm, or subcontractor of an outside firm."
+        },
+        {
+          "name": "registrant",
+          "type": "string",
+          "meaning": "Company or firm that filed, by its name in the register today. An older form can print a former name, such as Facebook, Inc. for Meta Platforms."
+        },
+        {
+          "name": "registrant_id",
+          "type": "id",
+          "meaning": "Registrant number in the lobbying register."
+        },
+        {
+          "name": "client_as_filed",
+          "type": "string",
+          "meaning": "Client by its name in the register today. An older form can print a former name."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year the report covers."
+        },
+        {
+          "name": "quarter",
+          "type": "string",
+          "meaning": "Quarter the report covers, such as 2025 Q1."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount on the report. Blank when the report says less than $5,000 or no activity."
+        },
+        {
+          "name": "amount_state",
+          "type": "string",
+          "meaning": "amount, less than $5,000, or no activity."
+        },
+        {
+          "name": "printed_amount_usd",
+          "type": "usd",
+          "meaning": "Amount printed on a report that is also marked no activity. It enters no sum."
+        },
+        {
+          "name": "amount_kind",
+          "type": "string",
+          "meaning": "expenses for a company’s own report; income for a firm’s report."
+        },
+        {
+          "name": "method",
+          "type": "string",
+          "meaning": "Reporting method of an own report: A for the lobbying act’s definitions, B or C for the tax code’s."
+        },
+        {
+          "name": "report_type",
+          "type": "string",
+          "meaning": "Quarterly, amended or termination report, in words."
+        },
+        {
+          "name": "posted",
+          "type": "date",
+          "meaning": "Date the report was posted."
+        },
+        {
+          "name": "filing_uuid",
+          "type": "id",
+          "meaning": "Report identifier in the register."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Address of the printed report."
+        },
+        {
+          "name": "replaced",
+          "type": "integer",
+          "meaning": "Number of earlier versions this report replaced."
+        },
+        {
+          "name": "replaced_uuids",
+          "type": "list",
+          "meaning": "Identifiers of the replaced versions, separated by a semicolon with spaces."
+        },
+        {
+          "name": "first_amount_usd",
+          "type": "usd",
+          "meaning": "Amount on the first version, where one was replaced."
+        }
+      ],
+      "note": "Amounts must not be added across the values of filer. A company’s own report already includes what it pays outside firms. The latest amendment replaces the first report of a quarter."
+    },
+    {
+      "name": "ai-lobbying-firms",
+      "title": "Lobbying firms of AI companies",
+      "one_row_is": "One outside firm and one company it lobbied for.",
+      "page": "analysis/ai-lobbying-growth",
+      "path": "data/tables/ai-lobbying-firms.csv",
+      "about": "data/tables/ai-lobbying-firms.md",
+      "rows": 360,
+      "bytes": 83995,
+      "sha256": "d2c4c47561e3a09f8b6155395cd933b2bd6006a0e8465d06ab966abe6bcb7be9",
+      "key": [
+        "firm_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "ai-lobbying-growth",
+          "to": [
+            "company"
+          ],
+          "matched": 360,
+          "unmatched": 0
+        }
+      ],
+      "columns": [
+        {
+          "name": "firm_key",
+          "type": "id",
+          "meaning": "Registrant number and company."
+        },
+        {
+          "name": "firm",
+          "type": "string",
+          "meaning": "Firm by its name in the register today."
+        },
+        {
+          "name": "registrant_id",
+          "type": "id",
+          "meaning": "Registrant number in the lobbying register."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "outside firm, or subcontractor when every report names another firm as the go-between."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter with a report, from 2021 Q1."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter with a report, to 2026 Q3."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports in force."
+        },
+        {
+          "name": "reports_total_usd",
+          "type": "usd",
+          "meaning": "Sum of the amounts on the firm’s reports for the company."
+        },
+        {
+          "name": "reports_under_5000",
+          "type": "integer",
+          "meaning": "Reports that say less than $5,000 and add nothing to the sum."
+        },
+        {
+          "name": "lobbyists_named",
+          "type": "integer",
+          "meaning": "Distinct register numbers of lobbyists on those reports."
+        },
+        {
+          "name": "clients_as_filed",
+          "type": "list",
+          "meaning": "Client names in the register today, separated by a semicolon with spaces. An older form can print a former name."
+        },
+        {
+          "name": "latest_filing_url",
+          "type": "url",
+          "meaning": "Address of the firm’s latest report for the company."
+        }
+      ],
+      "note": "The total is the sum of the firm’s own reports for that company. It must not be added to the company’s expenses."
+    },
+    {
+      "name": "ai-lobbying-issues",
+      "title": "What the lobbying reports name",
+      "one_row_is": "One issue line of one report, as filed, with the AI words, bill numbers and offices in it.",
+      "page": "analysis/ai-lobbying-bills",
+      "path": "data/tables/ai-lobbying-issues.csv",
+      "about": "data/tables/ai-lobbying-issues.md",
+      "rows": 13812,
+      "bytes": 7553465,
+      "sha256": "f7d94c796601a38ce412aa616c1897a848b7067bb46ef03ac66d63f6a18e8011",
+      "key": [
+        "line_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "filing_uuid"
+          ],
+          "table": "ai-lobbying-filings",
+          "to": [
+            "filing_uuid"
+          ],
+          "matched": 13812,
+          "unmatched": 0,
+          "note": "The report the line stands in."
+        },
+        {
+          "columns": [
+            "filing_url"
+          ],
+          "table": "lobbying-reports",
+          "to": [
+            "report"
+          ],
+          "matched": 112,
+          "unmatched": 13700,
+          "note": "Reports for Anthropic also in the site’s earlier table."
+        }
+      ],
+      "columns": [
+        {
+          "name": "line_key",
+          "type": "id",
+          "meaning": "Report identifier and line number."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "filer",
+          "type": "string",
+          "meaning": "Who filed: company, unit of the company, outside firm or subcontractor."
+        },
+        {
+          "name": "registrant",
+          "type": "string",
+          "meaning": "Company or firm that filed, by its name in the register today."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year the report covers."
+        },
+        {
+          "name": "quarter",
+          "type": "string",
+          "meaning": "Quarter the report covers."
+        },
+        {
+          "name": "issue_code",
+          "type": "id",
+          "meaning": "Three-letter issue code as filed."
+        },
+        {
+          "name": "issue",
+          "type": "string",
+          "meaning": "Name of the issue code in the register."
+        },
+        {
+          "name": "text_as_filed",
+          "type": "string",
+          "meaning": "Specific lobbying issues as filed, with line breaks closed up."
+        },
+        {
+          "name": "names_ai",
+          "type": "string",
+          "meaning": "yes when the text holds one of the AI words, otherwise no."
+        },
+        {
+          "name": "ai_words",
+          "type": "list",
+          "meaning": "AI words found, separated by semicolons."
+        },
+        {
+          "name": "bills",
+          "type": "list",
+          "meaning": "Bill numbers found, each with its Congress, separated by semicolons."
+        },
+        {
+          "name": "offices",
+          "type": "list",
+          "meaning": "Offices contacted as filed, separated by semicolons."
+        },
+        {
+          "name": "filing_uuid",
+          "type": "id",
+          "meaning": "Report identifier in the register."
+        },
+        {
+          "name": "line",
+          "type": "integer",
+          "meaning": "Place of the line on the report."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Address of the printed report."
+        }
+      ],
+      "note": "A line names a subject or a bill. It gives no position. Bill numbers are read by script. They take the Congress of the report’s year unless the text prints another or the name beside the number fits only another Congress’s bill."
+    },
+    {
+      "name": "ai-lobbyists",
+      "title": "Lobbyists named for AI companies",
+      "one_row_is": "One lobbyist, registrant and company, with the covered government posts as filed.",
+      "page": "analysis/ai-lobbyists-former-posts",
+      "path": "data/tables/ai-lobbyists.csv",
+      "about": "data/tables/ai-lobbyists.md",
+      "rows": 1883,
+      "bytes": 834454,
+      "sha256": "edfa75b6cdd8332608086f021ef27043642afa078263e9232d5c7e9dc6656b86",
+      "key": [
+        "entry_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "lobbyist_id"
+          ],
+          "table": "lobbyists",
+          "to": [
+            "lobbyist_id"
+          ],
+          "matched": 97,
+          "unmatched": 1786,
+          "note": "Lobbyists also on the roster of Anthropic’s lobbyists."
+        }
+      ],
+      "columns": [
+        {
+          "name": "entry_key",
+          "type": "id",
+          "meaning": "Lobbyist number, registrant number and company."
+        },
+        {
+          "name": "lobbyist_id",
+          "type": "id",
+          "meaning": "The lobbyist’s number in the register."
+        },
+        {
+          "name": "lobbyist",
+          "type": "string",
+          "meaning": "Name as filed on the latest report."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company or advocacy body the row is counted for, under the stated map of names and units."
+        },
+        {
+          "name": "filer",
+          "type": "string",
+          "meaning": "Who named the lobbyist: company, unit of the company, outside firm or subcontractor."
+        },
+        {
+          "name": "registrant",
+          "type": "string",
+          "meaning": "Company or firm that filed, by its name in the register today."
+        },
+        {
+          "name": "registrant_id",
+          "type": "id",
+          "meaning": "Registrant number in the lobbying register."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter named, from 2021 Q1."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter named, to 2026 Q3."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports in force that name the lobbyist for the company."
+        },
+        {
+          "name": "post_stated",
+          "type": "string",
+          "meaning": "yes when such a filing states a covered government position."
+        },
+        {
+          "name": "covered_position_as_filed",
+          "type": "string",
+          "meaning": "The latest covered positions stated on any filing by this registrant for this company, as filed. It includes registrations and filings before 2021. Blank leaves the person’s history open."
+        },
+        {
+          "name": "post_on_report_since_2021",
+          "type": "string",
+          "meaning": "yes when a quarterly report for 2021 Q1 or later by this registrant for this company states a post for the person."
+        },
+        {
+          "name": "offices_named",
+          "type": "list",
+          "meaning": "Offices the word rule finds in the posts, separated by semicolons."
+        },
+        {
+          "name": "position_posted",
+          "type": "date",
+          "meaning": "Date that filing was posted."
+        },
+        {
+          "name": "position_url",
+          "type": "url",
+          "meaning": "Address of the filing that states the posts."
+        },
+        {
+          "name": "latest_filing_url",
+          "type": "url",
+          "meaning": "Address of the latest report naming the lobbyist."
+        }
+      ],
+      "note": "One person can appear on several rows, for several firms or companies, and under several register numbers."
+    },
+    {
+      "name": "ai-lobbying-bills",
+      "title": "Bills in the lobbying reports",
+      "one_row_is": "One bill named by number in these reports, with how many companies’ reports name it.",
+      "page": "analysis/ai-lobbying-bills",
+      "path": "data/tables/ai-lobbying-bills.csv",
+      "about": "data/tables/ai-lobbying-bills.md",
+      "rows": 1045,
+      "bytes": 375328,
+      "sha256": "5705f6852a2f7e54fc55991e6c4eed4546f69fcec417d7d2505741e89e25f9a0",
+      "key": [
+        "bill_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "congress",
+            "bill"
+          ],
+          "table": "ai-bills",
+          "to": [
+            "congress",
+            "bill"
+          ],
+          "matched": 155,
+          "unmatched": 890,
+          "note": "Only bills that are also in the site’s list of AI bills."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bill_key",
+          "type": "id",
+          "meaning": "Congress and bill number."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Congress of the bill."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Bill number as Congress prints it, such as S. 1705."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title in the government’s bill status data."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name used on this site. For a few bills it is the name the reports print, otherwise the title. A bill is shown under its last name, also where a report used an earlier one."
+        },
+        {
+          "name": "names_ai_or_chips",
+          "type": "string",
+          "meaning": "yes when the title names AI, chips or semiconductors."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "Date introduced."
+        },
+        {
+          "name": "companies",
+          "type": "integer",
+          "meaning": "Companies and bodies with a report naming the bill, by any filer."
+        },
+        {
+          "name": "companies_in_own_reports",
+          "type": "integer",
+          "meaning": "Companies and bodies whose own reports name it."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports naming it."
+        },
+        {
+          "name": "lines",
+          "type": "integer",
+          "meaning": "Issue lines naming it."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter named. A number that first carried a bill on another subject counts from the quarter in which it carried this one."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter named."
+        },
+        {
+          "name": "company_names",
+          "type": "list",
+          "meaning": "Those companies and bodies, separated by semicolons."
+        },
+        {
+          "name": "congress_url",
+          "type": "url",
+          "meaning": "Address of the bill at congress.gov."
+        },
+        {
+          "name": "example_filing_url",
+          "type": "url",
+          "meaning": "Address of the latest report naming it."
+        },
+        {
+          "name": "companies_any_version",
+          "type": "integer",
+          "meaning": "Companies and groups whose reports name this bill or another bill with the same name, each counted once."
+        },
+        {
+          "name": "place",
+          "type": "integer",
+          "meaning": "Place by companies, then reports."
+        },
+        {
+          "name": "ai_place",
+          "type": "integer",
+          "meaning": "Place among bills whose title names AI, chips or semiconductors. Blank for others."
+        }
+      ],
+      "note": "Only bills named by number count. A bill named by title alone is missed. A report names a bill, not a position on it."
+    },
+    {
+      "name": "ai-political-committees",
+      "title": "AI political committees",
+      "one_row_is": "One federal political committee on the list of eleven active on AI policy in the 2026 cycle.",
+      "page": "analysis/ai-committees-counted-once",
+      "path": "data/tables/ai-political-committees.csv",
+      "about": "data/tables/ai-political-committees.md",
+      "rows": 11,
+      "bytes": 9302,
+      "sha256": "892156bfe537c8175d462ac6d616304da577af73c59e8de121a3c99a21c49731",
+      "key": [
+        "committee_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "outside-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 5,
+          "unmatched": 6,
+          "note": "Five committees are in both. The other table holds selected receipts only."
+        }
+      ],
+      "columns": [
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC ID of the committee."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name used on this site."
+        },
+        {
+          "name": "name_as_filed",
+          "type": "string",
+          "meaning": "Name on the FEC committee list."
+        },
+        {
+          "name": "committee_type",
+          "type": "string",
+          "meaning": "Super PAC or hybrid PAC, from the type code on the FEC committee list."
+        },
+        {
+          "name": "money_group",
+          "type": "string",
+          "meaning": "Group used for the totals. Two committees join Leading the Future because it supplied more than nine tenths of their receipts. Two join Public First through their FEC registrations."
+        },
+        {
+          "name": "connected_as_filed",
+          "type": "string",
+          "meaning": "Connected organization on the FEC committee list. Blank when none is given."
+        },
+        {
+          "name": "why_listed",
+          "type": "string",
+          "meaning": "The test that put the committee on the list. The list leaves out company employee committees, among them Anthropic’s ($440,840.70 in receipts), and four small committees whose own statement of an AI aim was not found: ARI PAC ($433,620.29), The AI Policy Network PAC ($141,500), Americans for AI Accountability ($94,999.13) and Responsible Innovation PAC ($1,000)."
+        },
+        {
+          "name": "own_words",
+          "type": "string",
+          "meaning": "Exact words from the publisher page that supports the listing. For two committees it is a list of names on Public First Action’s page. Blank for committees listed by the money test."
+        },
+        {
+          "name": "own_words_url",
+          "type": "url",
+          "meaning": "Address of that page."
+        },
+        {
+          "name": "coverage_from",
+          "type": "date",
+          "meaning": "First day covered by the reports used."
+        },
+        {
+          "name": "coverage_to",
+          "type": "date",
+          "meaning": "Last day covered by the reports used."
+        },
+        {
+          "name": "receipts_usd",
+          "type": "usd",
+          "meaning": "All receipts, equal to the FEC’s own summary."
+        },
+        {
+          "name": "from_outside_usd",
+          "type": "usd",
+          "meaning": "Receipts less transfers from listed committees, refunds and bank interest."
+        },
+        {
+          "name": "from_listed_committees_usd",
+          "type": "usd",
+          "meaning": "Receipts from other committees on the list."
+        },
+        {
+          "name": "refunds_usd",
+          "type": "usd",
+          "meaning": "Refunds and other offsets received."
+        },
+        {
+          "name": "interest_usd",
+          "type": "usd",
+          "meaning": "Bank interest received."
+        },
+        {
+          "name": "independent_spending_usd",
+          "type": "usd",
+          "meaning": "Independent expenditures on the committee’s own report totals. Dream NYC, a super PAC that is not on the list, spent $2,482,687.65, all of it for Alex Bores. It received $2,829,010, of which $790,000 came from one person who names Anthropic as employer."
+        },
+        {
+          "name": "passed_on_usd",
+          "type": "usd",
+          "meaning": "Money given to other committees on the list, as the receivers reported it."
+        },
+        {
+          "name": "paid_to_donor_nonprofits_usd",
+          "type": "usd",
+          "meaning": "Donations to a nonprofit that later gave to a listed committee."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Number of reports used, the last version of each."
+        },
+        {
+          "name": "report_urls",
+          "type": "list",
+          "meaning": "Addresses of those reports. A vertical bar separates values."
+        },
+        {
+          "name": "fec_url",
+          "type": "url",
+          "meaning": "The committee’s page at the FEC."
+        }
+      ],
+      "note": "A committee is listed when its own website states an AI policy aim, when its federal registration names a listed committee, or when half or more of its receipts came from a nonprofit that states an AI policy aim. Receipts, spending and money passed on are different measures. Do not add them. For money from outside, add from_outside_usd, which leaves out transfers between listed committees, refunds and bank interest."
+    },
+    {
+      "name": "ai-committee-donors",
+      "title": "Donors to AI committees",
+      "one_row_is": "One donor to one listed committee, with that donor’s receipts added together.",
+      "page": "analysis/ai-committees-counted-once",
+      "path": "data/tables/ai-committee-donors.csv",
+      "about": "data/tables/ai-committee-donors.md",
+      "rows": 1048,
+      "bytes": 323684,
+      "sha256": "88fbc75a87674dbfd49fc958481aa52b917e8aafee4cecf45ea78d997a21b5da",
+      "key": [
+        "donor_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "ai-political-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 1048,
+          "unmatched": 0,
+          "note": "The committee that received the gift."
+        }
+      ],
+      "columns": [
+        {
+          "name": "donor_key",
+          "type": "id",
+          "meaning": "Committee ID, donor name and state joined."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC ID of the receiving committee."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name of the receiving committee on this site."
+        },
+        {
+          "name": "donor",
+          "type": "string",
+          "meaning": "Donor’s name as filed, in its most frequent spelling."
+        },
+        {
+          "name": "names_as_filed",
+          "type": "list",
+          "meaning": "Every spelling in the reports. A vertical bar separates values."
+        },
+        {
+          "name": "donor_kind",
+          "type": "string",
+          "meaning": "Person, company, nonprofit, committee or other organization."
+        },
+        {
+          "name": "nonprofit_status",
+          "type": "string",
+          "meaning": "Tax code section for nonprofits. Blank for other donors."
+        },
+        {
+          "name": "status_basis",
+          "type": "string",
+          "meaning": "Where the nonprofit status comes from. Blank for other donors."
+        },
+        {
+          "name": "status_url",
+          "type": "url",
+          "meaning": "Address of that source."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "State in the donor’s address as filed. Blank when not given."
+        },
+        {
+          "name": "employer_as_filed",
+          "type": "list",
+          "meaning": "Employer on the receipts. A vertical bar separates values."
+        },
+        {
+          "name": "names_anthropic",
+          "type": "boolean",
+          "meaning": "Whether every receipt in the row names Anthropic as employer."
+        },
+        {
+          "name": "receipts",
+          "type": "integer",
+          "meaning": "Number of receipts."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Sum of the receipts."
+        },
+        {
+          "name": "in_kind_usd",
+          "type": "usd",
+          "meaning": "Part of the sum given as staff time, services or other support in kind."
+        },
+        {
+          "name": "first_date",
+          "type": "date",
+          "meaning": "Date of the first receipt."
+        },
+        {
+          "name": "last_date",
+          "type": "date",
+          "meaning": "Date of the last receipt."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Report with the first receipt."
+        },
+        {
+          "name": "filing_urls",
+          "type": "list",
+          "meaning": "All reports with these receipts. A vertical bar separates values."
+        }
+      ],
+      "note": "People are grouped by last name, first name and state within a committee, organizations by name and state. Two people can share a name. Memo lines that repeat another receipt are left out, among them the lines that credit A16Z Capital Management’s gifts to Marc Andreessen and Ben Horowitz. Transfers between listed committees are in ai-committee-transfers. An employer is what the report says. A person’s gift is that person’s own."
+    },
+    {
+      "name": "ai-committee-transfers",
+      "title": "Transfers between AI committees",
+      "one_row_is": "One payment from one listed committee to another, as the receiving committee reported it.",
+      "page": "analysis/ai-committees-counted-once",
+      "path": "data/tables/ai-committee-transfers.csv",
+      "about": "data/tables/ai-committee-transfers.md",
+      "rows": 24,
+      "bytes": 5354,
+      "sha256": "a2ce25225d5fdbf51a84ba4e33aa981199fadf5a3cf4668903035e3659e7e3c9",
+      "key": [
+        "transfer_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "from_id"
+          ],
+          "table": "ai-political-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 24,
+          "unmatched": 0,
+          "note": "The committee that paid."
+        },
+        {
+          "columns": [
+            "to_id"
+          ],
+          "table": "ai-political-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 24,
+          "unmatched": 0,
+          "note": "The committee that received the money."
+        }
+      ],
+      "columns": [
+        {
+          "name": "transfer_id",
+          "type": "id",
+          "meaning": "FEC file number and line number in the receiver’s report."
+        },
+        {
+          "name": "from_id",
+          "type": "id",
+          "meaning": "FEC ID of the paying committee."
+        },
+        {
+          "name": "from_committee",
+          "type": "string",
+          "meaning": "Name of the paying committee."
+        },
+        {
+          "name": "to_id",
+          "type": "id",
+          "meaning": "FEC ID of the receiving committee."
+        },
+        {
+          "name": "to_committee",
+          "type": "string",
+          "meaning": "Name of the receiving committee."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date the receiver reported."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount the receiver reported."
+        },
+        {
+          "name": "in_kind",
+          "type": "boolean",
+          "meaning": "Whether the receiver reported it as a gift in kind."
+        },
+        {
+          "name": "in_payer_report",
+          "type": "boolean",
+          "meaning": "Whether the paying committee reported the same date and amount."
+        },
+        {
+          "name": "receiver_filing_url",
+          "type": "url",
+          "meaning": "The receiver’s report."
+        },
+        {
+          "name": "payer_filing_url",
+          "type": "url",
+          "meaning": "The payer’s report. Blank when it does not list the transfer."
+        }
+      ],
+      "note": "The money is already in the paying committee’s receipts. Adding it to the receiver’s outside money would count it twice. One gift in kind appears only in the receiver’s report."
+    },
+    {
+      "name": "ai-committee-sources",
+      "title": "Sources of AI committees’ money",
+      "one_row_is": "One listed committee with its receipts divided by kind of source.",
+      "page": "analysis/ai-committees-by-source",
+      "path": "data/tables/ai-committee-sources.csv",
+      "about": "data/tables/ai-committee-sources.md",
+      "rows": 11,
+      "bytes": 3896,
+      "sha256": "b64d28d1fc513f1770cc5181fab5c7ef43e843b1b0276ccf82f9f4da56c4e487",
+      "key": [
+        "committee_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "ai-political-committees",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 11,
+          "unmatched": 0,
+          "note": "The same committee."
+        }
+      ],
+      "columns": [
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC ID of the committee."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name used on this site."
+        },
+        {
+          "name": "money_group",
+          "type": "string",
+          "meaning": "Group used for the totals in ai-political-committees."
+        },
+        {
+          "name": "receipts_usd",
+          "type": "usd",
+          "meaning": "All receipts of this committee."
+        },
+        {
+          "name": "people_at_anthropic_usd",
+          "type": "usd",
+          "meaning": "Receipts from people whose receipt names Anthropic as employer."
+        },
+        {
+          "name": "public_first_action_usd",
+          "type": "usd",
+          "meaning": "Receipts from the nonprofit Public First Action."
+        },
+        {
+          "name": "other_people_usd",
+          "type": "usd",
+          "meaning": "Receipts from all other people, with small gifts reported as one sum."
+        },
+        {
+          "name": "companies_usd",
+          "type": "usd",
+          "meaning": "Receipts from companies."
+        },
+        {
+          "name": "other_committees_usd",
+          "type": "usd",
+          "meaning": "Receipts from other political committees, listed or not."
+        },
+        {
+          "name": "other_nonprofits_usd",
+          "type": "usd",
+          "meaning": "Receipts from nonprofits other than Public First Action, by their websites or the IRS list."
+        },
+        {
+          "name": "other_organizations_usd",
+          "type": "usd",
+          "meaning": "Receipts from unions, union funds, trusts and organizations whose kind the report does not show."
+        },
+        {
+          "name": "refunds_interest_other_usd",
+          "type": "usd",
+          "meaning": "Receipts from refunds, bank interest, loans and receipts with no source listed."
+        },
+        {
+          "name": "people_at_anthropic_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from people whose receipt names Anthropic as employer."
+        },
+        {
+          "name": "public_first_action_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from the nonprofit Public First Action."
+        },
+        {
+          "name": "other_people_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from all other people, with small gifts reported as one sum."
+        },
+        {
+          "name": "companies_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from companies."
+        },
+        {
+          "name": "other_committees_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from other political committees, listed or not."
+        },
+        {
+          "name": "other_nonprofits_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from nonprofits other than Public First Action, by their websites or the IRS list."
+        },
+        {
+          "name": "other_organizations_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from unions, union funds, trusts and organizations whose kind the report does not show."
+        },
+        {
+          "name": "refunds_interest_other_share",
+          "type": "number",
+          "meaning": "Fraction of this committee’s receipts from refunds, bank interest, loans and receipts with no source listed."
+        },
+        {
+          "name": "everything_else_share",
+          "type": "number",
+          "meaning": "Fraction from other nonprofits, other organizations and the last kind together."
+        },
+        {
+          "name": "small_gifts_usd",
+          "type": "usd",
+          "meaning": "Small gifts the committee reported as one sum without names. Included in other_people_usd."
+        },
+        {
+          "name": "fec_url",
+          "type": "url",
+          "meaning": "The committee’s page at the FEC."
+        }
+      ],
+      "note": "The eight kinds add up to the committee’s receipts. People at Anthropic are people whose receipt names Anthropic as employer. They, the company and Public First Action are different givers. Do not add their columns together or carry a share through a nonprofit or another committee."
+    },
+    {
+      "name": "ai-committee-money-by-race",
+      "title": "AI committees’ spending by race",
+      "one_row_is": "One candidate in one federal race with the listed committees’ independent spending for and against that candidate.",
+      "page": "analysis/ai-committee-money-by-race",
+      "path": "data/tables/ai-committee-money-by-race.csv",
+      "about": "data/tables/ai-committee-money-by-race.md",
+      "rows": 79,
+      "bytes": 26432,
+      "sha256": "af42e217eba5f616295ab5a88937a92841a348df9b7c1bc8efafbd79d28e0417",
+      "key": [
+        "race",
+        "candidate_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "candidate_id"
+          ],
+          "table": "independent-spending-by-candidate",
+          "to": [
+            "candidate_id"
+          ],
+          "matched": 28,
+          "unmatched": 51,
+          "note": "Partial overlap. The two tables cover different sets of committees."
+        }
+      ],
+      "columns": [
+        {
+          "name": "race",
+          "type": "id",
+          "meaning": "Office, state and House district, such as H-NY-12."
+        },
+        {
+          "name": "race_name",
+          "type": "string",
+          "meaning": "State and office in words, with the district number for the House."
+        },
+        {
+          "name": "race_rank",
+          "type": "integer",
+          "meaning": "Place of the race by spending for and against all its candidates."
+        },
+        {
+          "name": "race_total_usd",
+          "type": "usd",
+          "meaning": "That spending. The same sum stands on each candidate’s row."
+        },
+        {
+          "name": "candidate_id",
+          "type": "id",
+          "meaning": "FEC candidate ID. Missing or outdated IDs in a report were matched by name, state and office."
+        },
+        {
+          "name": "candidate",
+          "type": "string",
+          "meaning": "Name on the FEC candidate list."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party code on the FEC candidate list, DEM or REP."
+        },
+        {
+          "name": "for_usd",
+          "type": "usd",
+          "meaning": "Spending the committees reported in support of the candidate."
+        },
+        {
+          "name": "against_usd",
+          "type": "usd",
+          "meaning": "Spending the committees reported against the candidate."
+        },
+        {
+          "name": "total_usd",
+          "type": "usd",
+          "meaning": "The two sums together."
+        },
+        {
+          "name": "for_by",
+          "type": "string",
+          "meaning": "Committees that spent for the candidate, largest first."
+        },
+        {
+          "name": "against_by",
+          "type": "string",
+          "meaning": "Committees that spent against the candidate, largest first."
+        },
+        {
+          "name": "items",
+          "type": "integer",
+          "meaning": "Number of itemized expenditures above zero."
+        },
+        {
+          "name": "first_date",
+          "type": "date",
+          "meaning": "First date of an expenditure."
+        },
+        {
+          "name": "last_date",
+          "type": "date",
+          "meaning": "Last date of an expenditure."
+        },
+        {
+          "name": "filing_urls",
+          "type": "list",
+          "meaning": "Reports with these items. A vertical bar separates values."
+        },
+        {
+          "name": "candidate_url",
+          "type": "url",
+          "meaning": "The candidate’s page at the FEC."
+        }
+      ],
+      "note": "Amounts are as filed and include estimates, unpaid amounts and items refunded later. The race total repeats on each candidate’s row. Use total_usd to add rows. Abundant Future’s lines add up to $130 more than its own report total. The table independent-spending-by-candidate covers other committees too and applies its own ranking rules."
+    },
+    {
+      "name": "lab-shareholders",
+      "title": "Holders of AI lab stakes",
+      "one_row_is": "One holder of a stake in Anthropic or OpenAI, as a public record names it.",
+      "page": "analysis/lab-shareholders",
+      "path": "data/tables/lab-shareholders.csv",
+      "about": "data/tables/lab-shareholders.md",
+      "rows": 259,
+      "bytes": 160462,
+      "sha256": "e956d60e008e7d9d4e0a959221cffdd00427308ca40d12842db6b4d5285d8911",
+      "key": [
+        "holder_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 6,
+          "unmatched": 0,
+          "note": "Linked only with a second fact beside the name. Blank where none was found."
+        }
+      ],
+      "columns": [
+        {
+          "name": "holder_id",
+          "type": "id",
+          "meaning": "Key for this holder and company. Registered funds keep the series number the regulator gives them."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company the stake is in: Anthropic or OpenAI. OpenAI covers its for-profit side under each of its names."
+        },
+        {
+          "name": "holder",
+          "type": "string",
+          "meaning": "Holder as the record names it. Unnamed trusts and one unnamed spouse are described as the filing describes them."
+        },
+        {
+          "name": "kind_of_holder",
+          "type": "string",
+          "meaning": "Registered fund, investment firm, person, company, trust or holding company, or foundation, nonprofit or fund sponsor."
+        },
+        {
+          "name": "fund",
+          "type": "string",
+          "meaning": "Yes for an investment fund that files portfolio reports with the US regulator."
+        },
+        {
+          "name": "kind_of_stake",
+          "type": "string",
+          "meaning": "What the record says is held, such as shares, preferred shares, a convertible interest or units."
+        },
+        {
+          "name": "record_date",
+          "type": "string",
+          "meaning": "Earliest date a record found gives for the holding: a day, a month or a year."
+        },
+        {
+          "name": "record_date_label",
+          "type": "string",
+          "meaning": "The same date in words. \"By\" means the holding began on or before that date."
+        },
+        {
+          "name": "date_means",
+          "type": "string",
+          "meaning": "Whether the date is the day or month of the event, or a day or month by which the stake was held."
+        },
+        {
+          "name": "amount",
+          "type": "number",
+          "meaning": "Number the record states, where it states one. Its unit is in the next column. Never add amounts across rows."
+        },
+        {
+          "name": "amount_unit",
+          "type": "string",
+          "meaning": "Unit of the amount: shares, share units, share options, fund units, rights, percent or US dollars. A right here is a convertible interest that the fund values at one dollar, so the number is also its value in dollars."
+        },
+        {
+          "name": "amount_label",
+          "type": "string",
+          "meaning": "Amount and unit in words, with what the sum takes in where the record says so."
+        },
+        {
+          "name": "amount_is",
+          "type": "string",
+          "meaning": "What the amount counts, and what else the same record prints."
+        },
+        {
+          "name": "amount_as_of",
+          "type": "string",
+          "meaning": "Date the amount is for: a day or a month. It can be years after the first record of the stake."
+        },
+        {
+          "name": "amount_as_of_label",
+          "type": "string",
+          "meaning": "The same date in words."
+        },
+        {
+          "name": "amount_basis",
+          "type": "string",
+          "meaning": "Held, bought, received or paid as the record says, or Announced where no record of payment was found."
+        },
+        {
+          "name": "amount_record",
+          "type": "string",
+          "meaning": "Kind of record the amount comes from."
+        },
+        {
+          "name": "amount_source",
+          "type": "url",
+          "meaning": "Address of the record the amount comes from."
+        },
+        {
+          "name": "value_usd",
+          "type": "usd",
+          "meaning": "Value in US dollars a registered fund gave the holding in that report. Blank for other holders."
+        },
+        {
+          "name": "security_as_printed",
+          "type": "string",
+          "meaning": "Name of each security as a registered fund printed it, separated by semicolons."
+        },
+        {
+          "name": "status_dec_2026",
+          "type": "string",
+          "meaning": "Whether a record found by Dec. 18, 2026 shows the stake ended or partly sold."
+        },
+        {
+          "name": "record",
+          "type": "string",
+          "meaning": "Kind of record that names the holder."
+        },
+        {
+          "name": "source",
+          "type": "url",
+          "meaning": "Address of the record that names the holder. Blank where the court paper has no open address."
+        },
+        {
+          "name": "source_note",
+          "type": "string",
+          "meaning": "Court, case and docket item for a record without an open address."
+        },
+        {
+          "name": "other_company_holder_id",
+          "type": "id",
+          "meaning": "Row of the same registered fund for the other company, matched by its series number or filer number."
+        },
+        {
+          "name": "possible_same_as",
+          "type": "id",
+          "meaning": "Row that may be the same body under another printed name. Not proven, so both rows stay, but the page’s counts leave this row out."
+        },
+        {
+          "name": "sec_series_id",
+          "type": "id",
+          "meaning": "Series number, or filer number starting cik, that the US regulator gives the fund."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Profile key in the people table, set where a second fact beside the name shows it is the same person."
+        },
+        {
+          "name": "source_sha256",
+          "type": "id",
+          "meaning": "SHA-256 checksum of the saved copy that was read."
+        }
+      ],
+      "note": "Counted through Dec. 18, 2026. A holder is a person or body that a filing, a company announcement, a court paper or its own statement names as holding a stake at some time. Proposed buyers, press-only names and claims by another party are left out. Neither company’s list of holders is public. Each amount has its own date and unit, which can differ from the first record of the stake. Amounts are never added. An announced sum counts as paid only where a record says so. A parent and its subsidiary, or a person and a trust, are separate holders if the records name both."
+    },
+    {
+      "name": "people-moves",
+      "title": "Dated roles across organizations",
+      "one_row_is": "One role held by one person, with the dates its records give.",
+      "page": "analysis/people-moves",
+      "path": "data/tables/people-moves.csv",
+      "about": "data/tables/people-moves.md",
+      "rows": 722,
+      "bytes": 369861,
+      "sha256": "89dbe951e71ef41dbdee838d08136190619f8f3dfbd53227db449e395e9b2f75",
+      "key": [
+        "role_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 156,
+          "unmatched": 0,
+          "note": "Linked only with a second fact beside the name. Blank where none was found."
+        },
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 225,
+          "unmatched": 0,
+          "note": "Linked where both cite the organization’s own pages."
+        }
+      ],
+      "columns": [
+        {
+          "name": "role_id",
+          "type": "id",
+          "meaning": "Key for this role."
+        },
+        {
+          "name": "study_person",
+          "type": "id",
+          "meaning": "Key shared by all rows of one person in this table."
+        },
+        {
+          "name": "person",
+          "type": "string",
+          "meaning": "Name of the person in the public records."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "Organization, office or program where the role was held."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of organization: funder, AI lab, research or testing group, policy group, community group, government, company or investor, media or political group. Google, with its former Brain team, is a company. Google DeepMind is an AI lab."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "Job or other post as the records describe it. The table covers jobs, not internships or student posts. This rule took out 12 entries. One person then had no second kind of organization and left the table."
+        },
+        {
+          "name": "dates_as_sourced",
+          "type": "string",
+          "meaning": "What the records say about time, in short: a term, a start, an end, or days on which a page listed the person."
+        },
+        {
+          "name": "first_date",
+          "type": "string",
+          "meaning": "Earliest date named in the dates column: a day, month or year. It is not always the first day in the role."
+        },
+        {
+          "name": "last_date",
+          "type": "string",
+          "meaning": "Latest date named in the dates column. It is not always the last day in the role."
+        },
+        {
+          "name": "timing",
+          "type": "string",
+          "meaning": "What the dates show for the person across kinds of organization: one job and then another, two kinds at the same time, or no clear order."
+        },
+        {
+          "name": "person_row",
+          "type": "string",
+          "meaning": "Yes on one row a person. Count these rows to count people."
+        },
+        {
+          "name": "move_from",
+          "type": "string",
+          "meaning": "Kind of organization of the earlier job, where only one move is counted for each person."
+        },
+        {
+          "name": "move_to",
+          "type": "string",
+          "meaning": "Kind of organization of the later job, where only one move is counted for each person."
+        },
+        {
+          "name": "all_moves",
+          "type": "string",
+          "meaning": "Every move from one kind of organization to another that the records date for this person, separated by semicolons."
+        },
+        {
+          "name": "moved_to_ai_lab",
+          "type": "string",
+          "meaning": "Yes where any of the person’s dated moves is to an AI lab."
+        },
+        {
+          "name": "moved_to_government",
+          "type": "string",
+          "meaning": "Yes where any of the person’s dated moves is to a government post."
+        },
+        {
+          "name": "order_basis",
+          "type": "string",
+          "meaning": "Stated in the records where a record gives the order of two jobs. By dates where the earlier job ended before the later one is first named."
+        },
+        {
+          "name": "part_in_moves",
+          "type": "string",
+          "meaning": "Whether this role is the earlier job, the later job or both in the person’s dated moves. Blank for other roles."
+        },
+        {
+          "name": "evidence",
+          "type": "string",
+          "meaning": "Whether the role rests on a dated record, two or more records, or a page of one publisher."
+        },
+        {
+          "name": "source",
+          "type": "url",
+          "meaning": "First public record for the role."
+        },
+        {
+          "name": "more_sources",
+          "type": "string",
+          "meaning": "Further public records for the role, separated by semicolons."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Profile key in the people table, set where a second fact beside the name shows it is the same person."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Key in the organizations table, set where both cite the organization’s own pages."
+        }
+      ],
+      "note": "Covers people with dated roles in two or more kinds of organization, from records read through Dec. 20, 2026. It covers jobs, not internships or student posts. Use person_row = Yes to count people. all_moves lists every dated move, and move_from and move_to only one for each person. A move is a dated job in one kind of organization after a job in another. Other work can lie between them. A page date is not a first or last day at work. The table gives no rate for the field."
+    },
+    {
+      "name": "government-ai-posts",
+      "title": "Government AI posts",
+      "one_row_is": "One person on one of three dated lists of government AI posts.",
+      "page": "analysis/government-ai-posts",
+      "path": "data/tables/government-ai-posts.csv",
+      "about": "data/tables/government-ai-posts.md",
+      "rows": 79,
+      "bytes": 32389,
+      "sha256": "e80379d9e64d0155005e5c66e1ac1c4330c9b779a11220f252c94d417eecf2a2",
+      "key": [
+        "post_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "Linked only with a second fact beside the name. Blank where none was found."
+        }
+      ],
+      "columns": [
+        {
+          "name": "post_id",
+          "type": "id",
+          "meaning": "Key for this person on this list."
+        },
+        {
+          "name": "list_id",
+          "type": "id",
+          "meaning": "Key of the list. The three lists are separate counts and are never added."
+        },
+        {
+          "name": "list_name",
+          "type": "string",
+          "meaning": "Name of the list in words."
+        },
+        {
+          "name": "person",
+          "type": "string",
+          "meaning": "Person named on the list."
+        },
+        {
+          "name": "post",
+          "type": "string",
+          "meaning": "Post or posts as the list gives them."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Agency or office."
+        },
+        {
+          "name": "date_named",
+          "type": "date",
+          "meaning": "Date of the announcement, report or archived page that lists the person. Not a first day at work."
+        },
+        {
+          "name": "at_that_date",
+          "type": "string",
+          "meaning": "Whether the list names the person to the post or shows the person already in it."
+        },
+        {
+          "name": "list_source",
+          "type": "url",
+          "meaning": "Address of the government list or announcement."
+        },
+        {
+          "name": "person_count",
+          "type": "integer",
+          "meaning": "Always 1, for adding up the people on one list."
+        },
+        {
+          "name": "earlier_count",
+          "type": "integer",
+          "meaning": "1 where an earlier role was found, otherwise 0."
+        },
+        {
+          "name": "earlier_role",
+          "type": "string",
+          "meaning": "Yes where a record shows a job, board seat, adviser post or fellowship at an AI lab, a funder, a testing or policy group, a large technology company or a university before the date. None found is not proof that there was none. For 19 agency chiefs without one, no career record beyond the federal list was found."
+        },
+        {
+          "name": "ai_group_role",
+          "type": "string",
+          "meaning": "Yes where one of those organizations is an AI lab, a funder, a testing or policy group, Google or Amazon. Universities and other companies do not count here."
+        },
+        {
+          "name": "ai_group_count",
+          "type": "integer",
+          "meaning": "1 where ai_group_role is Yes, otherwise 0."
+        },
+        {
+          "name": "core_group",
+          "type": "string",
+          "meaning": "The same, without Google DeepMind."
+        },
+        {
+          "name": "ai_lab",
+          "type": "string",
+          "meaning": "Yes where one of those organizations is OpenAI, Anthropic, Google DeepMind or xAI."
+        },
+        {
+          "name": "earlier_organizations",
+          "type": "string",
+          "meaning": "Organizations where an earlier role was found, separated by semicolons."
+        },
+        {
+          "name": "earlier_roles",
+          "type": "string",
+          "meaning": "Each earlier role with its dates as the records give them, separated by vertical bars."
+        },
+        {
+          "name": "earlier_sources",
+          "type": "string",
+          "meaning": "Public records for the earlier roles, separated by semicolons."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Profile key in the people table, set where a second fact beside the name shows it is the same person."
+        }
+      ],
+      "note": "The three lists are separate counts and are never added. Earlier roles at AI labs, funders, testing and policy groups, large technology companies and universities were looked for. ai_group_role leaves out universities. None found is not proof that there was no earlier role. For 19 agency chiefs without one, no career record beyond the federal list was found. An earlier job does not show who arranged an appointment."
+    },
+    {
+      "name": "grant-seats",
+      "title": "Offices around a grant",
+      "one_row_is": "One person and one award, with the offices that tax returns and other records list on both sides.",
+      "page": "analysis/both-sides-of-a-grant",
+      "path": "data/tables/grant-seats.csv",
+      "about": "data/tables/grant-seats.md",
+      "rows": 27,
+      "bytes": 45969,
+      "sha256": "0a1fdc732c3c158bcc2d80ed927a162d23eb02bba43623235cc79f458ac0e406",
+      "key": [
+        "comparison_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "person_id"
+          ],
+          "table": "people",
+          "to": [
+            "person_id"
+          ],
+          "matched": 9,
+          "unmatched": 0,
+          "note": "Linked only with a second fact beside the name. Blank where none was found."
+        },
+        {
+          "columns": [
+            "grant_id"
+          ],
+          "table": "ai-safety-grants",
+          "to": [
+            "grant_id"
+          ],
+          "matched": 3,
+          "unmatched": 0,
+          "note": "The awards to Redwood Research. The GiveWell awards are outside that table."
+        }
+      ],
+      "columns": [
+        {
+          "name": "comparison_id",
+          "type": "id",
+          "meaning": "Key for this person and this award."
+        },
+        {
+          "name": "grant_key",
+          "type": "id",
+          "meaning": "Key of the award record: recipient and date."
+        },
+        {
+          "name": "award_date",
+          "type": "string",
+          "meaning": "Date of the award: a day, or a month where the funder’s list gives no day."
+        },
+        {
+          "name": "date_precision",
+          "type": "string",
+          "meaning": "Whether the funder’s list gives the day of the award or only the month."
+        },
+        {
+          "name": "funder",
+          "type": "string",
+          "meaning": "Funder that lists the award, under its present name. It was called Open Philanthropy until November 2025."
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "meaning": "Organization that received the award."
+        },
+        {
+          "name": "awarded_usd",
+          "type": "usd",
+          "meaning": "Amount awarded, as the funder lists it. It is not a payment."
+        },
+        {
+          "name": "person",
+          "type": "string",
+          "meaning": "Person listed in office on both sides around the award."
+        },
+        {
+          "name": "seat_at_funder",
+          "type": "string",
+          "meaning": "Legal body on the funder’s side where the person held office. The list does not say which body paid."
+        },
+        {
+          "name": "funder_seat_before",
+          "type": "string",
+          "meaning": "Office at the funder’s side in the last record found before the award."
+        },
+        {
+          "name": "funder_before_record",
+          "type": "string",
+          "meaning": "Kind of record behind that office."
+        },
+        {
+          "name": "funder_before_from",
+          "type": "date",
+          "meaning": "First day that record covers."
+        },
+        {
+          "name": "funder_before_to",
+          "type": "date",
+          "meaning": "Last day that record covers."
+        },
+        {
+          "name": "funder_before_source",
+          "type": "url",
+          "meaning": "Address of that record."
+        },
+        {
+          "name": "funder_seat_after",
+          "type": "string",
+          "meaning": "Office at the funder’s side in the first record found after the award."
+        },
+        {
+          "name": "funder_after_record",
+          "type": "string",
+          "meaning": "Kind of record behind that office."
+        },
+        {
+          "name": "funder_after_from",
+          "type": "date",
+          "meaning": "First day that record covers."
+        },
+        {
+          "name": "funder_after_to",
+          "type": "date",
+          "meaning": "Last day that record covers."
+        },
+        {
+          "name": "funder_after_source",
+          "type": "url",
+          "meaning": "Address of that record."
+        },
+        {
+          "name": "funder_return_for_award_year",
+          "type": "string",
+          "meaning": "Yes where a tax return covering the award date also lists the person at the funder’s side. A return covers a year."
+        },
+        {
+          "name": "funder_return_title",
+          "type": "string",
+          "meaning": "Title at the funder’s side in that return, exactly as printed. THRU gives the last day or month in an office."
+        },
+        {
+          "name": "funder_return_year",
+          "type": "string",
+          "meaning": "Period that return covers."
+        },
+        {
+          "name": "funder_return_source",
+          "type": "url",
+          "meaning": "Address of that return."
+        },
+        {
+          "name": "recipient_seat_before",
+          "type": "string",
+          "meaning": "Office at the recipient in the last record found before the award."
+        },
+        {
+          "name": "recipient_before_record",
+          "type": "string",
+          "meaning": "Kind of record behind that office."
+        },
+        {
+          "name": "recipient_before_from",
+          "type": "date",
+          "meaning": "First day that record covers."
+        },
+        {
+          "name": "recipient_before_to",
+          "type": "date",
+          "meaning": "Last day that record covers."
+        },
+        {
+          "name": "recipient_before_source",
+          "type": "url",
+          "meaning": "Address of that record."
+        },
+        {
+          "name": "recipient_seat_after",
+          "type": "string",
+          "meaning": "Office at the recipient in the first record found after the award."
+        },
+        {
+          "name": "recipient_after_record",
+          "type": "string",
+          "meaning": "Kind of record behind that office."
+        },
+        {
+          "name": "recipient_after_from",
+          "type": "date",
+          "meaning": "First day that record covers."
+        },
+        {
+          "name": "recipient_after_to",
+          "type": "date",
+          "meaning": "Last day that record covers."
+        },
+        {
+          "name": "recipient_after_source",
+          "type": "url",
+          "meaning": "Address of that record."
+        },
+        {
+          "name": "recipient_return_for_award_year",
+          "type": "string",
+          "meaning": "Yes where a tax return covering the award date also lists the person at the recipient. A return covers a year."
+        },
+        {
+          "name": "recipient_return_title",
+          "type": "string",
+          "meaning": "Title at the recipient in that return, exactly as printed. THRU gives the last day or month in an office."
+        },
+        {
+          "name": "recipient_return_year",
+          "type": "string",
+          "meaning": "Period that return covers."
+        },
+        {
+          "name": "recipient_return_source",
+          "type": "url",
+          "meaning": "Address of that return."
+        },
+        {
+          "name": "award_label",
+          "type": "string",
+          "meaning": "Award date in words."
+        },
+        {
+          "name": "award_month",
+          "type": "string",
+          "meaning": "Month and year of the award."
+        },
+        {
+          "name": "funder_dates",
+          "type": "string",
+          "meaning": "Dates of the records before and after the award at the funder’s side, separated by a semicolon."
+        },
+        {
+          "name": "funder_sources",
+          "type": "string",
+          "meaning": "Addresses of those two records, in the same order."
+        },
+        {
+          "name": "recipient_dates",
+          "type": "string",
+          "meaning": "Dates of the records before and after the award at the recipient, separated by a semicolon."
+        },
+        {
+          "name": "recipient_sources",
+          "type": "string",
+          "meaning": "Addresses of those two records, in the same order."
+        },
+        {
+          "name": "returns_list_both",
+          "type": "string",
+          "meaning": "Yes where yearly tax returns covering the award date list the person at both bodies. A return does not show who decided an award. The search covered 2,249 pairs of a funder and a recipient. Lists of officers could be compared for 890. The funder’s list was missing for 1,329."
+        },
+        {
+          "name": "weakest_record",
+          "type": "string",
+          "meaning": "Weakest kind of record the comparison rests on."
+        },
+        {
+          "name": "same_award_possible",
+          "type": "string",
+          "meaning": "Yes for two records of December 2024 that may be one award. Never add them."
+        },
+        {
+          "name": "grant_id",
+          "type": "id",
+          "meaning": "Key of the award in the site’s table of AI safety grants, where it is listed there."
+        },
+        {
+          "name": "award_source",
+          "type": "url",
+          "meaning": "Archived page of the award, or the funder’s downloadable list."
+        },
+        {
+          "name": "recusal_record",
+          "type": "string",
+          "meaning": "Whether a public record was found that shows the person stepped aside from the decision."
+        },
+        {
+          "name": "person_id",
+          "type": "id",
+          "meaning": "Profile key in the people table, set where a second fact beside the name shows it is the same person."
+        }
+      ],
+      "note": "The search covered 2,249 pairs of a funder and a recipient. Lists of officers could be compared for 890. The funder’s list was missing for 1,329, and both lists for 30. The rows are the awards where the lists before and after match on both sides. returns_list_both says where tax returns covering the award date list the person at both bodies. A return covers a year and does not show who decided an award. Two records of December 2024 may be one award. Awards are not payments, and the table gives no total."
+    },
+    {
       "name": "outside-committees",
       "title": "Outside committees",
       "one_row_is": "One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action.",
@@ -21209,7 +24781,7 @@
       "directory-tables.html"
     ],
     "sha256": {
-      "directory.html": "3aea042c7e3d8ba5afc0765602557cedcfd55b1fc256638e4940b13b8a5480c1",
+      "directory.html": "8034a3c58be886018a00aac4cf313ee096f83bc202ab87b452a5126e3f851c38",
       "directory-members.html": "9edff944acb0b5685213c73de3c246422fc216c52cf2c2c2defdfea192cdea89",
       "directory-members-2.html": "2fee47854dffa52c5b0d6121ff83b02b467d157664558c96da5a84903bc78dd1",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -21247,10 +24819,10 @@
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
       "directory-analysis.html": "39dbc56059f0139b720805b824231a7055ef3921a889f056de768817aa9420db",
-      "directory-analysis-2.html": "f00d059e93122dfb2beb306f0452d25bc4d11e131e69c1ff421f6b19bc0915c0",
+      "directory-analysis-2.html": "9b0f511d4edf2889a9c8f1231990bf8be198818f3bb8991fdaea5499ab22c3be",
       "directory-cards.html": "6ad83132cea6b82c2f98284f5400f56e2cfac2b959bf7a8c77a281350fc8b4cb",
       "directory-pages.html": "3640c122258f9b5b0987a409f3a9b7bbeb989a044db9566128629460498ead09",
-      "directory-tables.html": "eed072522df886ee398d7ed4676db48b8935b3c17ef8f558298fb3e737600740"
+      "directory-tables.html": "cdd3402c05b5e63ce5dfcaa0f2d4f1e976ca32c6496a27e4dabd931b8e7f231f"
     }
   },
   "profiles": {
@@ -21740,8 +25312,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 29396678,
-    "sha256": "25a433b59e209c07e1b9536f24d3686b6017b02fda332ca95c6ffe120064d5d1",
+    "bytes": 41373469,
+    "sha256": "420f0b39e5b7aa90ad3cc91389bb0735616ade2603907c32d476e2bfb1f2f585",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

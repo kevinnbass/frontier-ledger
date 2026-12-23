@@ -1,0 +1,322 @@
+{
+ "card": "funder-fields-compared",
+ "files_read": {
+  "data/tables/ai-safety-grants.md": "83f0e00e7628aca58dfcf58f61cc483150e14e4ef5b280db65110f61d77d6bf1",
+  "data/tables/funder-fields-compared.csv": "b4bbfe3856812899a4b03eafe52b033d47a96f13f87c760b692e4a2a6e6443fe"
+ },
+ "texts": [
+  "AI safety funding",
+  "No difference shown between 49 AI groups and others with the same funder",
+  "26 of 49",
+  "AI groups share a director or officer with another AI group",
+  "Groups that share a director or officer with another group in their field",
+  "Advanced AI",
+  "26 of 49",
+  "Farm animal welfare",
+  "28 of 59",
+  "Biosecurity and pandemics",
+  "17 of 31",
+  "Science and global health",
+  "11 of 31",
+  "Coefficient Giving’s list of grants and IRS tax returns.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "funder": {
+   "value": "Coefficient Giving",
+   "format": "raw",
+   "shown": "Coefficient Giving",
+   "source": "data/tables/ai-safety-grants.md",
+   "rows": [],
+   "arithmetic": "the one match of /One row is: One grant on ([A-Z][A-Za-z ]+?)['’]s list/ in data/tables/ai-safety-grants.md"
+  },
+  "ai_s": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Advanced AI\"}"
+  },
+  "ai_n": {
+   "value": 49,
+   "format": "int",
+   "shown": "49",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Advanced AI\"}"
+  },
+  "fa_s": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Farm animal welfare\"}"
+  },
+  "fa_n": {
+   "value": 59,
+   "format": "int",
+   "shown": "59",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Farm animal welfare\"}"
+  },
+  "bi_s": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Biosecurity and pandemics\"}"
+  },
+  "bi_n": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Biosecurity and pandemics\"}"
+  },
+  "sc_s": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Science and global health\"}"
+  },
+  "sc_n": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Science and global health\"}"
+  },
+  "bar1.n": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Advanced AI\"}"
+  },
+  "bar1.of": {
+   "value": 49,
+   "format": "int",
+   "shown": "49",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Advanced AI\"}"
+  },
+  "bar1.share": {
+   "value": 0.5306122448979592,
+   "format": "pct1",
+   "shown": "53.1%",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Advanced AI",
+   "format": "raw",
+   "shown": "Advanced AI",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "column field"
+  },
+  "bar1.value": {
+   "value": "26 of 49",
+   "format": "raw",
+   "shown": "26 of 49",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Advanced AI"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Farm animal welfare\"}"
+  },
+  "bar2.of": {
+   "value": 59,
+   "format": "int",
+   "shown": "59",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Farm animal welfare\"}"
+  },
+  "bar2.share": {
+   "value": 0.4745762711864407,
+   "format": "pct1",
+   "shown": "47.5%",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "Farm animal welfare",
+   "format": "raw",
+   "shown": "Farm animal welfare",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "column field"
+  },
+  "bar2.value": {
+   "value": "28 of 59",
+   "format": "raw",
+   "shown": "28 of 59",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Farm animal welfare"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Biosecurity and pandemics\"}"
+  },
+  "bar3.of": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Biosecurity and pandemics\"}"
+  },
+  "bar3.share": {
+   "value": 0.5483870967741935,
+   "format": "pct1",
+   "shown": "54.8%",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Biosecurity and pandemics",
+   "format": "raw",
+   "shown": "Biosecurity and pandemics",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "column field"
+  },
+  "bar3.value": {
+   "value": "17 of 31",
+   "format": "raw",
+   "shown": "17 of 31",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Biosecurity and pandemics"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "sum of groups_sharing over rows where {\"field\": \"Science and global health\"}"
+  },
+  "bar4.of": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "sum of groups_with_board_list over rows where {\"field\": \"Science and global health\"}"
+  },
+  "bar4.share": {
+   "value": 0.3548387096774194,
+   "format": "pct1",
+   "shown": "35.5%",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Science and global health",
+   "format": "raw",
+   "shown": "Science and global health",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "column field"
+  },
+  "bar4.value": {
+   "value": "11 of 31",
+   "format": "raw",
+   "shown": "11 of 31",
+   "source": "funder-fields-compared",
+   "rows": [
+    "Science and global health"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "funder-fields-compared",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

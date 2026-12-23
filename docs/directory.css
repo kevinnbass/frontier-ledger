@@ -136,3 +136,5 @@ a[href^="?explore=1#/"]:not(.compact)::after{content:' ↗'}
   .roster>div{break-inside:auto}
   .chapters{display:block}
 }
+.entries h2.subject{margin-top:2.4rem;font-size:1.65rem}
+.entries .index-note h3{margin:0;font:600 1.04rem/1.5 Inter,Arial,sans-serif;letter-spacing:-.01em}

@@ -21,9 +21,9 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (29396678 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (34951168 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 182 tables.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (41373469 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (50991104 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 207 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 38 tables).
 
 ## Start here
@@ -98,6 +98,31 @@ Each section below links to the table pages and CSV files.
 - [anthropic-own-rules](data/tables/anthropic-own-rules.md): One selected provision in one effective version of Anthropic’s Responsible Scaling Policy. ([CSV](data/tables/anthropic-own-rules.csv), 187 rows)
 - [anthropic-customer-terms](data/tables/anthropic-customer-terms.md): One saved copy of a usage policy or set of console, business or consumer terms. ([CSV](data/tables/anthropic-customer-terms.csv), 26 rows)
 - [anthropic-product-safeguards](data/tables/anthropic-product-safeguards.md): One step for released models or the separate exception for internal research models. ([CSV](data/tables/anthropic-product-safeguards.csv), 4 rows)
+- [funder-awards-by-year](data/tables/funder-awards-by-year.md): One organization in one award year on Coefficient Giving’s list of grants, all subjects. ([CSV](data/tables/funder-awards-by-year.csv), 206 rows)
+- [first-money-by-group](data/tables/first-money-by-group.md): One group and the first outside money that a public record shows for it. ([CSV](data/tables/first-money-by-group.csv), 68 rows)
+- [ftx-grantees-next-funder](data/tables/ftx-grantees-next-funder.md): One organization on the FTX Future Fund’s grant lists and the money it got after the fund collapsed. ([CSV](data/tables/ftx-grantees-next-funder.csv), 24 rows)
+- [ai-journalism-grants](data/tables/ai-journalism-grants.md): One grant, payment, pledge or gift for journalism about AI. ([CSV](data/tables/ai-journalism-grants.csv), 26 rows)
+- [funder-fields-compared](data/tables/funder-fields-compared.md): One of four fields in which Coefficient Giving, formerly Open Philanthropy, makes grants, with two measures of the groups it funds. ([CSV](data/tables/funder-fields-compared.csv), 4 rows)
+- [safety-nonprofits-record](data/tables/safety-nonprofits-record.md): One name on Coefficient Giving’s list of AI grants, as a public repository read it on Dec. 21, 2026. ([CSV](data/tables/safety-nonprofits-record.csv), 291 rows)
+- [ai-lobbying-growth](data/tables/ai-lobbying-growth.md): One company or advocacy body, with its own lobbying expenses for January to September of 2024, 2025 and 2026. ([CSV](data/tables/ai-lobbying-growth.csv), 30 rows)
+- [ai-lobbying-ai-share](data/tables/ai-lobbying-ai-share.md): One company, with the lines of its own lobbying reports and how many name AI, for each year from 2021. ([CSV](data/tables/ai-lobbying-ai-share.csv), 22 rows)
+- [ai-lobbyists-former-posts](data/tables/ai-lobbyists-former-posts.md): One company, with the people named as its lobbyists and how many list a covered government post. ([CSV](data/tables/ai-lobbyists-former-posts.csv), 27 rows)
+- [ai-lobbyist-offices](data/tables/ai-lobbyist-offices.md): One office, with the number of lobbyists whose listed posts name it. ([CSV](data/tables/ai-lobbyist-offices.csv), 9 rows)
+- [ai-lobbying-quarters](data/tables/ai-lobbying-quarters.md): One company and quarter, with its own expenses and its outside firms’ income in separate columns. ([CSV](data/tables/ai-lobbying-quarters.csv), 690 rows)
+- [ai-lobbying-filings](data/tables/ai-lobbying-filings.md): One federal lobbying report in force, for an AI company, a large technology company or an advocacy body. ([CSV](data/tables/ai-lobbying-filings.csv), 4916 rows)
+- [ai-lobbying-firms](data/tables/ai-lobbying-firms.md): One outside firm and one company it lobbied for. ([CSV](data/tables/ai-lobbying-firms.csv), 360 rows)
+- [ai-lobbying-issues](data/tables/ai-lobbying-issues.md): One issue line of one report, as filed, with the AI words, bill numbers and offices in it. ([CSV](data/tables/ai-lobbying-issues.csv), 13812 rows)
+- [ai-lobbyists](data/tables/ai-lobbyists.md): One lobbyist, registrant and company, with the covered government posts as filed. ([CSV](data/tables/ai-lobbyists.csv), 1883 rows)
+- [ai-lobbying-bills](data/tables/ai-lobbying-bills.md): One bill named by number in these reports, with how many companies’ reports name it. ([CSV](data/tables/ai-lobbying-bills.csv), 1045 rows)
+- [ai-political-committees](data/tables/ai-political-committees.md): One federal political committee on the list of eleven active on AI policy in the 2026 cycle. ([CSV](data/tables/ai-political-committees.csv), 11 rows)
+- [ai-committee-donors](data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](data/tables/ai-committee-donors.csv), 1048 rows)
+- [ai-committee-transfers](data/tables/ai-committee-transfers.md): One payment from one listed committee to another, as the receiving committee reported it. ([CSV](data/tables/ai-committee-transfers.csv), 24 rows)
+- [ai-committee-sources](data/tables/ai-committee-sources.md): One listed committee with its receipts divided by kind of source. ([CSV](data/tables/ai-committee-sources.csv), 11 rows)
+- [ai-committee-money-by-race](data/tables/ai-committee-money-by-race.md): One candidate in one federal race with the listed committees’ independent spending for and against that candidate. ([CSV](data/tables/ai-committee-money-by-race.csv), 79 rows)
+- [lab-shareholders](data/tables/lab-shareholders.md): One holder of a stake in Anthropic or OpenAI, as a public record names it. ([CSV](data/tables/lab-shareholders.csv), 259 rows)
+- [people-moves](data/tables/people-moves.md): One role held by one person, with the dates its records give. ([CSV](data/tables/people-moves.csv), 722 rows)
+- [government-ai-posts](data/tables/government-ai-posts.md): One person on one of three dated lists of government AI posts. ([CSV](data/tables/government-ai-posts.csv), 79 rows)
+- [grant-seats](data/tables/grant-seats.md): One person and one award, with the offices that tax returns and other records list on both sides. ([CSV](data/tables/grant-seats.csv), 27 rows)
 
 ### bills (`#/bills`)
 
@@ -322,17 +347,43 @@ Each section below links to the table pages and CSV files.
 
 ## Short analyses
 
-[Index](analysis/index.html) with sources and limits. Read #/analysis/{slug} at analysis/{slug}.html. See [calculations](data/briefs.js).
+[Index](analysis/index.html). Read #/analysis/{slug} at analysis/{slug}.html. See [calculations](data/briefs.js).
 
-- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html): AI safety funding. Table [testing-groups-paid](data/tables/testing-groups-paid.md).
-- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
-- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html): AI safety funding. Table [ai-safety-grants](data/tables/ai-safety-grants.md). [Part 2](analysis/ai-grants-by-year-part-2.html) [Part 3](analysis/ai-grants-by-year-part-3.html)
-- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
+### Money in elections
+
+Gifts, refunds and ads in campaign records, and who received the money.
+
 - [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html): Campaign money. Table [contributions](data/tables/contributions.md).
-- [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html): Press sourcing. Table [times-spy-claim-statements](data/tables/times-spy-claim-statements.md).
-- [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html): Chip licences. Table [h200-licence-applications](data/tables/h200-licence-applications.md).
-- [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html): Who said what. Table [huang-claims-by-day](data/tables/huang-claims-by-day.md).
 - [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html): Lutnick hearing. Table [lutnick-hearing](data/tables/lutnick-hearing.md).
+- [Donors linked to OpenAI led in federal giving, followed by Anthropic](analysis/giving-by-employer.html): Giving by employer. Table [giving-by-employer](data/tables/giving-by-employer.md).
+- [Donors listing Anthropic gave to committees linked to 217 members, up from 16](analysis/members-reached.html): Personal gifts over time. Table [members-reached-by-date](data/tables/members-reached-by-date.md).
+- [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders](analysis/eight-leaders.html): Committee leaders. Table [committee-leaders-gifts](data/tables/committee-leaders-gifts.md).
+- [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](analysis/tao-lin.html): Tao Lin’s federal gifts. Table [tao-lin-by-category](data/tables/tao-lin-by-category.md).
+- [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html): House Intelligence. Table [house-intelligence-gifts](data/tables/house-intelligence-gifts.md).
+- [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html): Political money. Table [political-money-parts](data/tables/political-money-parts.md).
+- [A study puts 14 of 18 transcribed ads in its “keep going” category](analysis/public-first-action-ads.html): Public First Action ads. Table [pfa-ads](data/tables/pfa-ads.md).
+- [A roster change moved Mark R. Warner from No. 4 to No. 3 in the September study](analysis/september-gift-revision.html): September archive. Table [september-gift-revision](data/tables/september-gift-revision.md).
+- [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](analysis/house-china-huang-interview.html): Jensen Huang’s House interview. Table [house-china-huang-interview](data/tables/house-china-huang-interview.md).
+- [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](analysis/blunt-rochester-refunds.html): Senate campaign refunds · September 2026. Table [blunt-rochester-campaign-lines](data/tables/blunt-rochester-campaign-lines.md).
+- [AI political committees took in $121.7 million from outside donors, counted once](analysis/ai-committees-counted-once.html): AI committees in federal elections. Table [ai-political-committees](data/tables/ai-political-committees.md).
+- [People who name Anthropic as employer gave 64.2% of the Public First super PAC’s money](analysis/ai-committees-by-source.html): Where each AI committee’s money came from. Table [ai-committee-sources](data/tables/ai-committee-sources.md).
+- [AI committees got $36.7 million from three nonprofits whose donors their reports do not name](analysis/ai-committees-undisclosed.html): Nonprofit money in AI committees. Table [ai-committee-donors](data/tables/ai-committee-donors.md).
+- [AI committees put $23.5 million into a New York primary, for and against Alex Bores](analysis/ai-committee-money-by-race.html): AI committees’ spending in federal races. Table [ai-committee-money-by-race](data/tables/ai-committee-money-by-race.md).
+
+### Lobbying
+
+Bills and subjects named in lobbying reports.
+
+- [Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor](analysis/cotton-three-listed-bills.html): Senate bills · 2026 Q2 and 2026 Q3. Table [cotton-bill-mentions](data/tables/cotton-bill-mentions.md).
+- [Anthropic’s lobbying spending is 12 times its 2024 level. Meta’s and Amazon’s barely moved](analysis/ai-lobbying-growth.html): Lobbying spending. Table [ai-lobbying-growth](data/tables/ai-lobbying-growth.md).
+- [AI is named in 39% of the lines in Google’s 2026 lobbying reports, up from 6% in 2021](analysis/ai-lobbying-ai-share.html): What lobbying reports name. Table [ai-lobbying-ai-share](data/tables/ai-lobbying-ai-share.md).
+- [966 of the 1,220 lobbyists named for AI and tech companies list a past government post](analysis/ai-lobbyists-former-posts.html): Past government posts. Table [ai-lobbyists-former-posts](data/tables/ai-lobbyists-former-posts.md).
+- [Tax and defense bills lead AI and tech lobbying reports: 14 of 26 name the One Big Beautiful Bill Act](analysis/ai-lobbying-bills.html): Bills in lobbying reports. Table [ai-lobbying-bills](data/tables/ai-lobbying-bills.md).
+
+### Hearings, bills and votes
+
+Who testified, what the bills say and who sponsored them.
+
 - [The index covers 37 congressional hearings and meetings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html): Hearings and meetings. Table [hearings](data/tables/hearings.md).
 - [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html): Before Congress. Table [anthropic-testimony](data/tables/anthropic-testimony.md).
 - [Two of five witnesses at a Senate hearing on rogue AI came from testing groups](analysis/rogue-ai-hearing.html): Rogue AI hearing. Table [rogue-ai-witnesses](data/tables/rogue-ai-witnesses.md).
@@ -340,36 +391,67 @@ Each section below links to the table pages and CSV files.
 - [House Foreign Affairs listed three witnesses for a hearing the day before the H200 rule](analysis/house-ai-arms-race-hearing.html): House hearing. Table [house-ai-arms-race-witnesses](data/tables/house-ai-arms-race-witnesses.md).
 - [Four company leaders testified at a Senate Commerce hearing on AI](analysis/winning-ai-race-hearing.html): Senate hearing. Table [winning-ai-race-witnesses](data/tables/winning-ai-race-witnesses.md).
 - [21 of 259 Democrats and 1 of 271 Republicans sponsored or cosponsored a data center pause bill](analysis/pause-bills-by-party.html): Data center moratorium bills. Table [pause-bills-by-party](data/tables/pause-bills-by-party.md).
-- [Donors linked to OpenAI led in federal giving, followed by Anthropic](analysis/giving-by-employer.html): Giving by employer. Table [giving-by-employer](data/tables/giving-by-employer.md).
 - [SAFE AI Act discussion draft would put “Resident examination teams” at each covered developer](analysis/section-402-resident-examiners.html): Discussion draft • Section 402. Table [safe-ai-draft-402](data/tables/safe-ai-draft-402.md).
-- [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](analysis/frontier-supporters-funding.html): H.R. 9925 • July 28, 2026. Table [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md).
+- [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html): Senate hearings. Table [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md).
+- [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html): The FRONTIER Act and Anthropic’s framework. Table [frontier-act-provisions](data/tables/frontier-act-provisions.md).
+- [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](analysis/slotkin-ai-committee.html): AI oversight in Congress. Table [slotkin-ai-committee](data/tables/slotkin-ai-committee.md).
+
+### Chips and export rules
+
+Licences, bills and claims about AI chips sold abroad.
+
+- [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html): Chip licences. Table [h200-licence-applications](data/tables/h200-licence-applications.md).
 - [The study classifies 25 of 62 dated records as “Beijing holds Nvidia back”](analysis/beijing-chip-policy.html): Beijing and its AI labs. Table [beijing-chip-records](data/tables/beijing-chip-records.md).
 - [The account found no document showing that chips sold to Megaspeed reached mainland China](analysis/megaspeed-record.html): The Megaspeed story • Through Nov. 26, 2026. Table [megaspeed-unshown](data/tables/megaspeed-unshown.md).
-- [Donors listing Anthropic gave to committees linked to 217 members, up from 16](analysis/members-reached.html): Personal gifts over time. Table [members-reached-by-date](data/tables/members-reached-by-date.md).
-- [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders](analysis/eight-leaders.html): Committee leaders. Table [committee-leaders-gifts](data/tables/committee-leaders-gifts.md).
-- [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](analysis/tao-lin.html): Tao Lin’s federal gifts. Table [tao-lin-by-category](data/tables/tao-lin-by-category.md).
-- [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html): House Intelligence. Table [house-intelligence-gifts](data/tables/house-intelligence-gifts.md).
-- [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html): Senate hearings. Table [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md).
-- [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html): Political money. Table [political-money-parts](data/tables/political-money-parts.md).
-- [What supports 69 claims in a Times story on Nvidia?](analysis/times-influence-claims-checked.html): Press coverage. Table [times-influence-claims](data/tables/times-influence-claims.md).
-- [A study classifies a Times headline about Nvidia as a question](analysis/times-headline-and-text.html): Press coverage. Table [times-headline-and-text](data/tables/times-headline-and-text.md).
-- [A single share carries 50.1% of Anthropic’s general voting power](analysis/anthropic-shares-and-votes.html): Anthropic’s share classes. Table [anthropic-share-classes](data/tables/anthropic-share-classes.md).
-- [A study puts 14 of 18 transcribed ads in its “keep going” category](analysis/public-first-action-ads.html): Public First Action ads. Table [pfa-ads](data/tables/pfa-ads.md).
-- [Tarbell appeared on every story page read at two newsrooms and none at four](analysis/tarbell-by-newsroom.html): Tarbell journalism fellowships. Table [tarbell-by-newsroom](data/tables/tarbell-by-newsroom.md).
-- [A roster change moved Mark R. Warner from No. 4 to No. 3 in the September study](analysis/september-gift-revision.html): September archive. Table [september-gift-revision](data/tables/september-gift-revision.md).
-- [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](analysis/house-china-huang-interview.html): Jensen Huang’s House interview. Table [house-china-huang-interview](data/tables/house-china-huang-interview.md).
-- [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html): The FRONTIER Act and Anthropic’s framework. Table [frontier-act-provisions](data/tables/frontier-act-provisions.md).
-- [Anthropic said it limited Claude’s help with building advanced language models](analysis/claude-sabotage-documents.html): Model safeguards. Table [claude-development-limits](data/tables/claude-development-limits.md).
-- [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](analysis/blunt-rochester-refunds.html): Senate campaign refunds · September 2026. Table [blunt-rochester-campaign-lines](data/tables/blunt-rochester-campaign-lines.md).
-- [Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor](analysis/cotton-three-listed-bills.html): Senate bills · 2026 Q2 and 2026 Q3. Table [cotton-bill-mentions](data/tables/cotton-bill-mentions.md).
-- [Anthropic was the main destination listed for three of 27 Biden officials](analysis/biden-officials-destinations.html): Biden administration · AI policy. Table [biden-officials-destinations](data/tables/biden-officials-destinations.md).
-- [Anthropic paid the Trust $8,425,213 in nine months](analysis/anthropic-trust-funding.html): Long-Term Benefit Trust. Table [anthropic-trust-funding](data/tables/anthropic-trust-funding.md).
 - [The House defense bill would allow alternatives to chip location checks](analysis/chip-bill-versions.html): Chip export bills. Table [chip-bill-versions](data/tables/chip-bill-versions.md).
-- [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](analysis/slotkin-ai-committee.html): AI oversight in Congress. Table [slotkin-ai-committee](data/tables/slotkin-ai-committee.md).
-- [Who directs a donation of Anthropic shares?](analysis/employee-share-plan.html): Employee giving. Table [employee-share-plan](data/tables/employee-share-plan.md).
 - [How Kevin Bass checked Chris McGuire’s chip claims](analysis/mcguire-checks.html): Chip exports. Table [mcguire-checks](data/tables/mcguire-checks.md).
+
+### Government jobs
+
+Where officials worked before and after their posts.
+
+- [Anthropic was the main destination listed for three of 27 Biden officials](analysis/biden-officials-destinations.html): Biden administration · AI policy. Table [biden-officials-destinations](data/tables/biden-officials-destinations.md).
+- [Two of seven US AI Safety Institute leaders had earlier roles at AI labs, funders or testing groups](analysis/government-ai-posts.html): Government AI posts. Table [government-ai-posts](data/tables/government-ai-posts.md).
+
+### AI safety funding
+
+Grants for work on AI safety, by funder and recipient.
+
+- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html): AI safety funding. Table [testing-groups-paid](data/tables/testing-groups-paid.md).
+- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
+- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html): AI safety funding. Table [ai-safety-grants](data/tables/ai-safety-grants.md). [Part 2](analysis/ai-grants-by-year-part-2.html) [Part 3](analysis/ai-grants-by-year-part-3.html)
+- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html): AI safety funding. Table [policy-funding](data/tables/policy-funding.md).
+- [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](analysis/frontier-supporters-funding.html): H.R. 9925 • July 28, 2026. Table [frontier-act-statement-groups](data/tables/frontier-act-statement-groups.md).
+- [Coefficient Giving lists $1.5 billion in awards to 50 groups in and around AI safety](analysis/funder-awards-network.html): AI safety funding. Table [funder-awards-by-year](data/tables/funder-awards-by-year.md).
+- [Public records show who gave the first outside money to only 2 of 68 groups](analysis/first-money.html): AI safety funding. Table [first-money-by-group](data/tables/first-money-by-group.md).
+- [22 of 24 groups on FTX Future Fund lists were later awarded or recommended money, 19 by Coefficient Giving](analysis/after-ftx.html): AI safety funding. Table [ftx-grantees-next-funder](data/tables/ftx-grantees-next-funder.md).
+- [88% of Coefficient Giving’s AI journalism money went to the Tarbell Center: $22.1 million of $25.2 million](analysis/ai-journalism-money.html): AI safety funding. Table [ai-journalism-grants](data/tables/ai-journalism-grants.md).
+- [No difference could be shown between AI groups and other groups with the same funder, but the groups are few](analysis/funder-fields-compared.html): AI safety funding. Table [funder-fields-compared](data/tables/funder-fields-compared.md).
+- [10 names have half of the $1.17 billion that Coefficient Giving has committed to AI](analysis/safety-nonprofits-record.html): AI safety funding. Table [safety-nonprofits-record](data/tables/safety-nonprofits-record.md).
+- [Dated records show 96 of 236 people moving between labs, funders, policy groups, companies and government](analysis/people-moves.html): Jobs across labs, funders, groups and government. Table [people-moves](data/tables/people-moves.md).
+- [Tax returns list Holden Karnofsky at both Open Philanthropy and Redwood Research around a June 2023 grant](analysis/both-sides-of-a-grant.html): Officers at a funder and at a group it funded. Table [grant-seats](data/tables/grant-seats.md).
+
+### The companies’ own rules and shares
+
+Company policies, customer terms, share classes and the payments they report.
+
+- [A single share carries 50.1% of Anthropic’s general voting power](analysis/anthropic-shares-and-votes.html): Anthropic’s share classes. Table [anthropic-share-classes](data/tables/anthropic-share-classes.md).
+- [Anthropic said it limited Claude’s help with building advanced language models](analysis/claude-sabotage-documents.html): Model safeguards. Table [claude-development-limits](data/tables/claude-development-limits.md).
+- [Anthropic paid the Trust $8,425,213 in nine months](analysis/anthropic-trust-funding.html): Long-Term Benefit Trust. Table [anthropic-trust-funding](data/tables/anthropic-trust-funding.md).
+- [Who directs a donation of Anthropic shares?](analysis/employee-share-plan.html): Employee giving. Table [employee-share-plan](data/tables/employee-share-plan.md).
 - [Anthropic restricted model training in all 15 versions reviewed](analysis/anthropic-customer-terms.html): Customer terms. Table [anthropic-customer-terms](data/tables/anthropic-customer-terms.md).
 - [Anthropic planned to block work in five areas of AI research by default](analysis/anthropic-product-safeguards.html): Product safeguards. Table [anthropic-product-safeguards](data/tables/anthropic-product-safeguards.md).
 - [Reports describe restored Claude access in three of seven selected cases](analysis/anthropic-access-cases.html): Access to Claude. Table [anthropic-access-cases](data/tables/anthropic-access-cases.md).
 - [Anthropic reported 11.4 million banned accounts for January–June 2026](analysis/anthropic-account-reports.html): Account enforcement. Table [anthropic-account-reports](data/tables/anthropic-account-reports.md).
 - [Anthropic’s promise to delay some AI releases depends on competitors](analysis/anthropic-own-rules.html): Responsible Scaling Policy across nine versions. Table [anthropic-own-rules](data/tables/anthropic-own-rules.md).
+- [Public records name at least 168 holders of Anthropic stakes and 87 of OpenAI](analysis/lab-shareholders.html): Who holds stakes in the AI labs. Table [lab-shareholders](data/tables/lab-shareholders.md).
+
+### Press and public claims
+
+What news reports and public statements say, and the sources they give.
+
+- [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html): Press sourcing. Table [times-spy-claim-statements](data/tables/times-spy-claim-statements.md).
+- [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html): Who said what. Table [huang-claims-by-day](data/tables/huang-claims-by-day.md).
+- [What supports 69 claims in a Times story on Nvidia?](analysis/times-influence-claims-checked.html): Press coverage. Table [times-influence-claims](data/tables/times-influence-claims.md).
+- [A study classifies a Times headline about Nvidia as a question](analysis/times-headline-and-text.html): Press coverage. Table [times-headline-and-text](data/tables/times-headline-and-text.md).
+- [Tarbell appeared on every story page read at two newsrooms and none at four](analysis/tarbell-by-newsroom.html): Tarbell journalism fellowships. Table [tarbell-by-newsroom](data/tables/tarbell-by-newsroom.md).

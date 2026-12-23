@@ -337,15 +337,16 @@ const resetLink=(path=page,extras={})=>link(path,'Clear filters','textlink',extr
 function empty(title,sub='',action='',tag='h2'){
   return `<div class="empty">${icon('search',25)}<${tag}>${esc(title)}</${tag}>${sub?`<p>${esc(sub)}</p>`:''}${action}</div>`;
 }
-function pagination(size,per=25){
+// key: the address parameter of this table's page (p; a second long table on the same page has p2)
+function pagination(size,per=25,key='p'){
   const pages=Math.ceil(size/per);
-  const current=Math.max(1,Math.min(pages,Math.floor(+query.p)||1));
+  const current=Math.max(1,Math.min(pages,Math.floor(+query[key])||1));
   const offset=(current-1)*per;
-  const pg=(n,label,html)=>`<a data-paginate href="${esc(update({p:n===1?'':n}))}" aria-label="${esc(label)}" ${current===n?'aria-current="page"':''}>${html}</a>`;
+  const pg=(n,label,html)=>`<a data-paginate="${key}" href="${esc(update({[key]:n===1?'':n}))}" aria-label="${esc(label)}" ${current===n?'aria-current="page"':''}>${html}</a>`;
   let html='';
   if(pages>1){
     const nums=unique([1,current-1,current,current+1,pages]).filter(n=>n>=1&&n<=pages).sort((a,b)=>a-b);
-    html=`<nav aria-label="Results pages" class="pager"><span>${count(offset+1)}–${count(Math.min(offset+per,size))} of ${count(size)}</span><div>
+    html=`<nav aria-label="Results pages${key==='p'?'':', table '+key.slice(1)}" class="pager"><span>${count(offset+1)}–${count(Math.min(offset+per,size))} of ${count(size)}</span><div>
     ${current>1?pg(current-1,'Previous page',icon('prev')):''}
     ${nums.map((n,i)=>(n-nums[i-1]>1?'<span>…</span>':'')+pg(n,'Page '+n,n)).join('')}
     ${current<pages?pg(current+1,'Next page',icon('next')):''}</div></nav>`;

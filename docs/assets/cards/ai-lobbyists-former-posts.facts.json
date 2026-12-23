@@ -1,0 +1,187 @@
+{
+ "card": "ai-lobbyists-former-posts",
+ "files_read": {
+  "data/tables/ai-lobbyists-former-posts.csv": "90289846e1b7a97303b00ee92d90e28b1f5968133dfaa929c1bf2c76e5859a95",
+  "data/tables/ai-lobbyist-offices.csv": "4614855cc9ae024819e3ea4866cfb181e96793ee06e495a898a6d4ff4dc00f2e"
+ },
+ "texts": [
+  "Past government posts",
+  "Most lobbyists for AI and tech companies list a past government post",
+  "966",
+  "of the 1,220 people named list a past post",
+  "People whose posts include each office",
+  "Congress",
+  "915",
+  "White House",
+  "96",
+  "Commerce",
+  "26",
+  "Treasury",
+  "22",
+  "Defense",
+  "20",
+  "One person can count in several offices.",
+  "Posts as filed in the federal lobbying register, lda.gov.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "post": {
+   "value": 966,
+   "format": "int",
+   "shown": "966",
+   "source": "ai-lobbyists-former-posts",
+   "rows": [
+    "All companies"
+   ],
+   "arithmetic": "sum of with_post over rows where {\"company\": \"All companies\"}"
+  },
+  "all": {
+   "value": 1220,
+   "format": "int",
+   "shown": "1,220",
+   "source": "ai-lobbyists-former-posts",
+   "rows": [
+    "All companies"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"company\": \"All companies\"}"
+  },
+  "cong": {
+   "value": 915,
+   "format": "int",
+   "shown": "915",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Congress"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"Congress\"}"
+  },
+  "wh": {
+   "value": 96,
+   "format": "int",
+   "shown": "96",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "White House"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"White House\"}"
+  },
+  "com": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Commerce"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"Commerce\"}"
+  },
+  "bar1.label": {
+   "value": "Congress",
+   "format": "raw",
+   "shown": "Congress",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Congress"
+   ],
+   "arithmetic": "column office"
+  },
+  "bar1.value": {
+   "value": 915,
+   "format": "int",
+   "shown": "915",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Congress"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"Congress\"}"
+  },
+  "bar2.label": {
+   "value": "White House",
+   "format": "raw",
+   "shown": "White House",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "White House"
+   ],
+   "arithmetic": "column office"
+  },
+  "bar2.value": {
+   "value": 96,
+   "format": "int",
+   "shown": "96",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "White House"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"White House\"}"
+  },
+  "bar3.label": {
+   "value": "Commerce",
+   "format": "raw",
+   "shown": "Commerce",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Commerce"
+   ],
+   "arithmetic": "column office"
+  },
+  "bar3.value": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Commerce"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"Commerce\"}"
+  },
+  "bar4.label": {
+   "value": "Treasury",
+   "format": "raw",
+   "shown": "Treasury",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Treasury"
+   ],
+   "arithmetic": "column office"
+  },
+  "bar4.value": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Treasury"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"Treasury\"}"
+  },
+  "bar5.label": {
+   "value": "Defense",
+   "format": "raw",
+   "shown": "Defense",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Defense"
+   ],
+   "arithmetic": "column office"
+  },
+  "bar5.value": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "ai-lobbyist-offices",
+   "rows": [
+    "Defense"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"office\": \"Defense\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-lobbyist-offices",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

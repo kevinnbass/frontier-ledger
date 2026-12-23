@@ -1,0 +1,154 @@
+{
+ "card": "ai-journalism-money",
+ "files_read": {
+  "data/tables/ai-safety-grants.md": "83f0e00e7628aca58dfcf58f61cc483150e14e4ef5b280db65110f61d77d6bf1",
+  "data/tables/ai-journalism-grants.csv": "5062b33f8a6c7d3da778a6e7cea9cda4fe015425078ac9cfa18ebdc9ff3d3b59"
+ },
+ "texts": [
+  "AI safety funding",
+  "One center got $22.1 million of the $25.2 million listed for AI journalism",
+  "$22.1 million",
+  "awarded to the Tarbell Center, which places reporters in newsrooms",
+  "Coefficient Giving’s awards for journalism about AI",
+  "Tarbell Center for AI Journalism",
+  "$22.1 million",
+  "ChinaTalk",
+  "$3.0 million",
+  "Mordechai Rorvig",
+  "$0.1 million",
+  "Coefficient Giving’s list of grants.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "funder": {
+   "value": "Coefficient Giving",
+   "format": "raw",
+   "shown": "Coefficient Giving",
+   "source": "data/tables/ai-safety-grants.md",
+   "rows": [],
+   "arithmetic": "the one match of /One row is: One grant on ([A-Z][A-Za-z ]+?)['’]s list/ in data/tables/ai-safety-grants.md"
+  },
+  "tb": {
+   "value": 22101930,
+   "format": "m1",
+   "shown": "$22.1 million",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"Tarbell Center for AI Journalism\"}"
+  },
+  "cg": {
+   "value": 25211930,
+   "format": "m1",
+   "shown": "$25.2 million",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\"}"
+  },
+  "ct": {
+   "value": 3000000,
+   "format": "m1",
+   "shown": "$3.0 million",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"ChinaTalk\"}"
+  },
+  "mr": {
+   "value": 110000,
+   "format": "usd",
+   "shown": "$110,000",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "6"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"Mordechai Rorvig\"}"
+  },
+  "bar1.label": {
+   "value": "Tarbell Center for AI Journalism",
+   "format": "raw",
+   "shown": "Tarbell Center for AI Journalism",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "arithmetic": "column recipient"
+  },
+  "bar1.value": {
+   "value": 22101930,
+   "format": "m1",
+   "shown": "$22.1 million",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "1",
+    "3",
+    "4",
+    "5"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"Tarbell Center for AI Journalism\"}"
+  },
+  "bar2.label": {
+   "value": "ChinaTalk",
+   "format": "raw",
+   "shown": "ChinaTalk",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "column recipient"
+  },
+  "bar2.value": {
+   "value": 3000000,
+   "format": "m1",
+   "shown": "$3.0 million",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "2"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"ChinaTalk\"}"
+  },
+  "bar3.label": {
+   "value": "Mordechai Rorvig",
+   "format": "raw",
+   "shown": "Mordechai Rorvig",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "6"
+   ],
+   "arithmetic": "column recipient"
+  },
+  "bar3.value": {
+   "value": 110000,
+   "format": "m1",
+   "shown": "$0.1 million",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "6"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"Mordechai Rorvig\"}"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-journalism-grants",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

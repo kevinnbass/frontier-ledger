@@ -1,0 +1,258 @@
+{
+ "card": "ai-committees-undisclosed",
+ "files_read": {
+  "data/tables/ai-committee-donors.csv": "88fbc75a87674dbfd49fc958481aa52b917e8aafee4cecf45ea78d997a21b5da"
+ },
+ "texts": [
+  "Nonprofit money in AI committees",
+  "Three nonprofits funded AI committees. The reports do not name their donors",
+  "$36,719,128",
+  "given to AI political committees, Dec. 24, 2025 to Oct. 21, 2026",
+  "Given by each nonprofit",
+  "Public First Action",
+  "To 5 committees",
+  "$29.8 million",
+  "Build American AI",
+  "To one committee",
+  "$4.0 million",
+  "Guardrails Action, Inc.",
+  "To one committee",
+  "$2.9 million",
+  "Committee reports to the Federal Election Commission",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "own_m": {
+   "value": 36719127.87,
+   "format": "dollars0",
+   "shown": "$36,719,128",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00960328-build-american-ai-wa",
+    "C00922229-public-first-action-dc",
+    "C00949487-guardrails-action-md",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"status_basis\": \"Its own website\"}"
+  },
+  "own_n": {
+   "value": 3,
+   "format": "cwords",
+   "shown": "Three",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00960328-build-american-ai-wa",
+    "C00922229-public-first-action-dc",
+    "C00949487-guardrails-action-md",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "distinct donor over rows where {\"status_basis\": \"Its own website\"}"
+  },
+  "own_usd": {
+   "value": 36719127.87,
+   "format": "cash",
+   "shown": "$36,719,127.87",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00960328-build-american-ai-wa",
+    "C00922229-public-first-action-dc",
+    "C00949487-guardrails-action-md",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"status_basis\": \"Its own website\"}"
+  },
+  "pfa_m": {
+   "value": 29834052.669999998,
+   "format": "m1",
+   "shown": "$29.8 million",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00922229-public-first-action-dc",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"donor\": \"Public First Action\"}"
+  },
+  "baai_m": {
+   "value": 4000000.0,
+   "format": "m1",
+   "shown": "$4.0 million",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00960328-build-american-ai-wa"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"donor\": \"Build American AI\"}"
+  },
+  "gact_m": {
+   "value": 2885075.2,
+   "format": "m1",
+   "shown": "$2.9 million",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00949487-guardrails-action-md"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"donor\": \"Guardrails Action, Inc.\"}"
+  },
+  "first": {
+   "value": "2025-12-24",
+   "format": "date",
+   "shown": "Dec. 24, 2025",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00960328-build-american-ai-wa",
+    "C00922229-public-first-action-dc",
+    "C00949487-guardrails-action-md",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "smallest of first_date over rows where {\"status_basis\": \"Its own website\"}"
+  },
+  "last": {
+   "value": "2026-10-21",
+   "format": "date",
+   "shown": "Oct. 21, 2026",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00960328-build-american-ai-wa",
+    "C00922229-public-first-action-dc",
+    "C00949487-guardrails-action-md",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "largest of last_date over rows where {\"status_basis\": \"Its own website\"}"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00960328-build-american-ai-wa",
+    "C00922229-public-first-action-dc",
+    "C00949487-guardrails-action-md",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "count of distinct donor"
+  },
+  "bar1.label": {
+   "value": "Public First Action",
+   "format": "raw",
+   "shown": "Public First Action",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00922229-public-first-action-dc",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "value of donor, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 29834052.669999998,
+   "format": "m1",
+   "shown": "$29.8 million",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00922229-public-first-action-dc",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "sum of amount_usd where donor is Public First Action"
+  },
+  "bar1.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00928374-public-first-action-dc",
+    "C00928390-public-first-action-dc",
+    "C00922229-public-first-action-dc",
+    "C00562777-public-first-action-dc",
+    "C00930503-public-first-action-dc"
+   ],
+   "arithmetic": "count of rows where donor is Public First Action"
+  },
+  "bar2.label": {
+   "value": "Build American AI",
+   "format": "raw",
+   "shown": "Build American AI",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00960328-build-american-ai-wa"
+   ],
+   "arithmetic": "value of donor, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 4000000.0,
+   "format": "m1",
+   "shown": "$4.0 million",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00960328-build-american-ai-wa"
+   ],
+   "arithmetic": "sum of amount_usd where donor is Build American AI"
+  },
+  "bar2.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00960328-build-american-ai-wa"
+   ],
+   "arithmetic": "count of rows where donor is Build American AI"
+  },
+  "bar3.label": {
+   "value": "Guardrails Action, Inc.",
+   "format": "raw",
+   "shown": "Guardrails Action, Inc.",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00949487-guardrails-action-md"
+   ],
+   "arithmetic": "value of donor, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 2885075.2,
+   "format": "m1",
+   "shown": "$2.9 million",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00949487-guardrails-action-md"
+   ],
+   "arithmetic": "sum of amount_usd where donor is Guardrails Action, Inc."
+  },
+  "bar3.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-committee-donors",
+   "rows": [
+    "C00949487-guardrails-action-md"
+   ],
+   "arithmetic": "count of rows where donor is Guardrails Action, Inc."
+  }
+ }
+}

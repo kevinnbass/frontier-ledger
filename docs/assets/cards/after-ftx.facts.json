@@ -1,0 +1,425 @@
+{
+ "card": "after-ftx",
+ "files_read": {
+  "data/tables/ai-safety-grants.md": "83f0e00e7628aca58dfcf58f61cc483150e14e4ef5b280db65110f61d77d6bf1",
+  "data/tables/ftx-grantees-next-funder.csv": "502d2260533f6b4e8d95e1039ba0ce7e7b55e72edd80f6d85d2b48f7ec52ffa6"
+ },
+ "texts": [
+  "AI safety funding",
+  "22 of 24 FTX-listed groups were later awarded or recommended other money",
+  "22 of 24",
+  "groups on the FTX Future Fund’s lists were later awarded or recommended money by another funder",
+  "Who awarded or recommended money after the collapse",
+  "Coefficient Giving and another funder",
+  "14",
+  "Coefficient Giving only",
+  "5",
+  "Another funder only",
+  "3",
+  "None found",
+  "2",
+  "The Future Fund’s archived lists, Coefficient Giving’s list, other funders’ lists and Jaan Tallinn’s ledger.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "funder": {
+   "value": "Coefficient Giving",
+   "format": "raw",
+   "shown": "Coefficient Giving",
+   "source": "data/tables/ai-safety-grants.md",
+   "rows": [],
+   "arithmetic": "the one match of /One row is: One grant on ([A-Z][A-Za-z ]+?)['’]s list/ in data/tables/ai-safety-grants.md"
+  },
+  "later": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Constellation",
+    "Lightcone Infrastructure",
+    "Manifold Markets",
+    "Cornell University",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Giving What We Can",
+    "Institute for Progress",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes",
+    "Center for Election Science",
+    "Berkeley Existential Risk Initiative",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "count of rows over rows where {\"later_money\": [\"both\", \"coefficient\", \"other\"]}"
+  },
+  "groups": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Constellation",
+    "Lightcone Infrastructure",
+    "Manifold Markets",
+    "Cornell University",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Giving What We Can",
+    "Institute for Progress",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes",
+    "Center for Election Science",
+    "Nonlinear",
+    "Berkeley Existential Risk Initiative",
+    "Prometheus Science Bowl",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "cg": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Constellation",
+    "Lightcone Infrastructure",
+    "Cornell University",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Giving What We Can",
+    "Institute for Progress",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes",
+    "Berkeley Existential Risk Initiative"
+   ],
+   "arithmetic": "count of rows over rows where {\"later_money\": [\"both\", \"coefficient\"]}"
+  },
+  "other": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Lightcone Infrastructure",
+    "Manifold Markets",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Institute for Progress",
+    "Center for Election Science",
+    "Berkeley Existential Risk Initiative",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "count of rows over rows where {\"later_money\": [\"both\", \"other\"]}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Constellation",
+    "Lightcone Infrastructure",
+    "Manifold Markets",
+    "Cornell University",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Giving What We Can",
+    "Institute for Progress",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes",
+    "Center for Election Science",
+    "Nonlinear",
+    "Berkeley Existential Risk Initiative",
+    "Prometheus Science Bowl",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "count of distinct later_money"
+  },
+  "bar1.label": {
+   "value": "both",
+   "format": "raw",
+   "shown": "both",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Lightcone Infrastructure",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Institute for Progress",
+    "Berkeley Existential Risk Initiative"
+   ],
+   "arithmetic": "value of later_money, place 1 in the order the spec gives"
+  },
+  "bar1.words": {
+   "value": "Coefficient Giving and another funder",
+   "format": "raw",
+   "shown": "Coefficient Giving and another funder",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Lightcone Infrastructure",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Institute for Progress",
+    "Berkeley Existential Risk Initiative"
+   ],
+   "arithmetic": "the words the spec gives later_money value both"
+  },
+  "bar1.value": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Lightcone Infrastructure",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Institute for Progress",
+    "Berkeley Existential Risk Initiative"
+   ],
+   "arithmetic": "count of rows where later_money is both"
+  },
+  "bar1.count": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Longview Philanthropy",
+    "Centre for Effective Altruism",
+    "Redwood Research",
+    "EA Funds (Long-Term Future Fund)",
+    "Lightcone Infrastructure",
+    "Alignment Research Center",
+    "Global Priorities Institute",
+    "SecureBio",
+    "Legal Priorities Project",
+    "FAR AI",
+    "Federation of American Scientists",
+    "Rethink Priorities",
+    "Institute for Progress",
+    "Berkeley Existential Risk Initiative"
+   ],
+   "arithmetic": "count of rows where later_money is both"
+  },
+  "bar2.label": {
+   "value": "coefficient",
+   "format": "raw",
+   "shown": "coefficient",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Constellation",
+    "Cornell University",
+    "Giving What We Can",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes"
+   ],
+   "arithmetic": "value of later_money, place 2 in the order the spec gives"
+  },
+  "bar2.words": {
+   "value": "Coefficient Giving only",
+   "format": "raw",
+   "shown": "Coefficient Giving only",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Constellation",
+    "Cornell University",
+    "Giving What We Can",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes"
+   ],
+   "arithmetic": "the words the spec gives later_money value coefficient"
+  },
+  "bar2.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Constellation",
+    "Cornell University",
+    "Giving What We Can",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes"
+   ],
+   "arithmetic": "count of rows where later_money is coefficient"
+  },
+  "bar2.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Constellation",
+    "Cornell University",
+    "Giving What We Can",
+    "Lead Exposure Elimination Project",
+    "High Impact Athletes"
+   ],
+   "arithmetic": "count of rows where later_money is coefficient"
+  },
+  "bar3.label": {
+   "value": "other",
+   "format": "raw",
+   "shown": "other",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Manifold Markets",
+    "Center for Election Science",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "value of later_money, place 3 in the order the spec gives"
+  },
+  "bar3.words": {
+   "value": "Another funder only",
+   "format": "raw",
+   "shown": "Another funder only",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Manifold Markets",
+    "Center for Election Science",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "the words the spec gives later_money value other"
+  },
+  "bar3.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Manifold Markets",
+    "Center for Election Science",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "count of rows where later_money is other"
+  },
+  "bar3.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Manifold Markets",
+    "Center for Election Science",
+    "Center for Strategic and International Studies"
+   ],
+   "arithmetic": "count of rows where later_money is other"
+  },
+  "bar4.label": {
+   "value": "none",
+   "format": "raw",
+   "shown": "none",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Nonlinear",
+    "Prometheus Science Bowl"
+   ],
+   "arithmetic": "value of later_money, place 4 in the order the spec gives"
+  },
+  "bar4.words": {
+   "value": "None found",
+   "format": "raw",
+   "shown": "None found",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Nonlinear",
+    "Prometheus Science Bowl"
+   ],
+   "arithmetic": "the words the spec gives later_money value none"
+  },
+  "bar4.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Nonlinear",
+    "Prometheus Science Bowl"
+   ],
+   "arithmetic": "count of rows where later_money is none"
+  },
+  "bar4.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ftx-grantees-next-funder",
+   "rows": [
+    "Nonlinear",
+    "Prometheus Science Bowl"
+   ],
+   "arithmetic": "count of rows where later_money is none"
+  }
+ }
+}

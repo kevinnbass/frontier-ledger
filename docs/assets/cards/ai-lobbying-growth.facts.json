@@ -1,0 +1,341 @@
+{
+ "card": "ai-lobbying-growth",
+ "files_read": {
+  "data/tables/ai-lobbying-quarters.csv": "5a04408071c7335241b7cd3879a5d6dce3bac171eadcea6aadf356a64958eafb",
+  "data/tables/ai-lobbying-growth.csv": "d92873650d127ad8a31c778d483ebc557865b3ccb1fde7f2a1fc052c0815038f"
+ },
+ "texts": [
+  "Federal lobbying",
+  "Anthropic’s lobbying spending is 12 times its 2024 level",
+  "$5.64 million",
+  "Anthropic’s own lobbying, January to September 2026, up from $470,000",
+  "January to September 2026, as a multiple of the same months of 2024",
+  "Anthropic",
+  "$0.47M to $5.64M",
+  "12.00",
+  "Scale AI",
+  "$0.53M to $1.65M",
+  "3.11",
+  "OpenAI",
+  "$1.25M to $3.75M",
+  "3.00",
+  "Apple",
+  "$6.16M to $8.31M",
+  "1.35",
+  "Google",
+  "$9.24M to $9.66M",
+  "1.05",
+  "Microsoft",
+  "$7.17M to $7.52M",
+  "1.05",
+  "Meta",
+  "$18.85M to $18.95M",
+  "1.01",
+  "Amazon",
+  "$13.20M to $13.23M",
+  "1.00",
+  "Each company’s own reports, which include what it paid outside firms.",
+  "Quarterly reports in the federal lobbying register, lda.gov.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "y0": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "ai-lobbying-quarters",
+   "rows": [
+    "Anthropic 2024 Q1"
+   ],
+   "arithmetic": "the one value of year over rows where {\"company_quarter\": \"Anthropic 2024 Q1\"}"
+  },
+  "y2": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "ai-lobbying-quarters",
+   "rows": [
+    "Anthropic 2026 Q1"
+   ],
+   "arithmetic": "the one value of year over rows where {\"company_quarter\": \"Anthropic 2026 Q1\"}"
+  },
+  "anth_times": {
+   "value": 12.0,
+   "format": "rint",
+   "shown": "12",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Anthropic\"}"
+  },
+  "anth_a": {
+   "value": 470000,
+   "format": "cash",
+   "shown": "$470,000",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of own_2024_usd over rows where {\"company\": \"Anthropic\"}"
+  },
+  "anth_b": {
+   "value": 5640000,
+   "format": "m2",
+   "shown": "$5.64 million",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of own_2026_usd over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar1.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar1.value": {
+   "value": 12.0,
+   "format": "p2",
+   "shown": "12.00",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar1.sub": {
+   "value": "$0.47M to $5.64M",
+   "format": "raw",
+   "shown": "$0.47M to $5.64M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar2.label": {
+   "value": "Scale AI",
+   "format": "raw",
+   "shown": "Scale AI",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar2.value": {
+   "value": 3.11,
+   "format": "p2",
+   "shown": "3.11",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Scale AI\"}"
+  },
+  "bar2.sub": {
+   "value": "$0.53M to $1.65M",
+   "format": "raw",
+   "shown": "$0.53M to $1.65M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar3.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar3.value": {
+   "value": 3.0,
+   "format": "p2",
+   "shown": "3.00",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar3.sub": {
+   "value": "$1.25M to $3.75M",
+   "format": "raw",
+   "shown": "$1.25M to $3.75M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar4.label": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar4.value": {
+   "value": 1.35,
+   "format": "p2",
+   "shown": "1.35",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Apple\"}"
+  },
+  "bar4.sub": {
+   "value": "$6.16M to $8.31M",
+   "format": "raw",
+   "shown": "$6.16M to $8.31M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar5.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar5.value": {
+   "value": 1.05,
+   "format": "p2",
+   "shown": "1.05",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Google\"}"
+  },
+  "bar5.sub": {
+   "value": "$9.24M to $9.66M",
+   "format": "raw",
+   "shown": "$9.24M to $9.66M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar6.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar6.value": {
+   "value": 1.05,
+   "format": "p2",
+   "shown": "1.05",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar6.sub": {
+   "value": "$7.17M to $7.52M",
+   "format": "raw",
+   "shown": "$7.17M to $7.52M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar7.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar7.value": {
+   "value": 1.01,
+   "format": "p2",
+   "shown": "1.01",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Meta\"}"
+  },
+  "bar7.sub": {
+   "value": "$18.85M to $18.95M",
+   "format": "raw",
+   "shown": "$18.85M to $18.95M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "bar8.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar8.value": {
+   "value": 1.0,
+   "format": "p2",
+   "shown": "1.00",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of times over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar8.sub": {
+   "value": "$13.20M to $13.23M",
+   "format": "raw",
+   "shown": "$13.20M to $13.23M",
+   "source": "ai-lobbying-growth",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column change_label"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-lobbying-growth",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

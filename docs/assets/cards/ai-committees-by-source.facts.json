@@ -1,0 +1,152 @@
+{
+ "card": "ai-committees-by-source",
+ "files_read": {
+  "data/tables/ai-committee-sources.csv": "b64d28d1fc513f1770cc5181fab5c7ef43e843b1b0276ccf82f9f4da56c4e487",
+  "data/tables/ai-political-committees.csv": "892156bfe537c8175d462ac6d616304da577af73c59e8de121a3c99a21c49731"
+ },
+ "texts": [
+  "Where one super PAC’s money came from",
+  "Most of Public First’s money came from people who name Anthropic as employer",
+  "64.2%",
+  "of its $4,910,655 in receipts, Jan. 1, 2026 to Nov. 23, 2026",
+  "Public First’s receipts from three separate kinds of giver",
+  "People who name Anthropic as employer",
+  "$3,154,900",
+  "Public First Action, a nonprofit",
+  "$1,000,000",
+  "Other people",
+  "$755,755",
+  "Public First’s reports to the Federal Election Commission",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "pf_usd": {
+   "value": 3154900.0,
+   "format": "cash",
+   "shown": "$3,154,900",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of people_at_anthropic_usd over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "pf_pfa": {
+   "value": 0.203639,
+   "format": "pct1",
+   "shown": "20.4%",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of public_first_action_share over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "pf_ant": {
+   "value": 0.64246,
+   "format": "pct1",
+   "shown": "64.2%",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of people_at_anthropic_share over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "pf_all": {
+   "value": 4910655.0,
+   "format": "cash",
+   "shown": "$4,910,655",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of receipts_usd over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "first": {
+   "value": "2026-01-01",
+   "format": "date",
+   "shown": "Jan. 1, 2026",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "the one value of coverage_from over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "through": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-political-committees",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "the one value of coverage_to over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "bar1.label": {
+   "value": "People who name Anthropic as employer",
+   "format": "raw",
+   "shown": "People who name Anthropic as employer",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "bar1.value": {
+   "value": 3154900.0,
+   "format": "cash",
+   "shown": "$3,154,900",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of people_at_anthropic_usd over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "bar2.label": {
+   "value": "Public First Action, a nonprofit",
+   "format": "raw",
+   "shown": "Public First Action, a nonprofit",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "bar2.value": {
+   "value": 1000000.0,
+   "format": "cash",
+   "shown": "$1,000,000",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of public_first_action_usd over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "bar3.label": {
+   "value": "Other people",
+   "format": "raw",
+   "shown": "Other people",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "bar3.value": {
+   "value": 755755.0,
+   "format": "cash",
+   "shown": "$755,755",
+   "source": "ai-committee-sources",
+   "rows": [
+    "C00930503"
+   ],
+   "arithmetic": "sum of other_people_usd over rows where {\"committee_id\": \"C00930503\"}"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-committee-sources",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

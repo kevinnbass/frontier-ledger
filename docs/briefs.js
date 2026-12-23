@@ -23,10 +23,11 @@ function briefTable(b,t){
     if(x.extra)inner+=(x.text?'; ':'')+(x.extra.url?external(x.extra.url,x.extra.text,'textlink'):esc(x.extra.text));
     if(x.sub)inner+=`<small>${esc(x.sub)}</small>`;
     return c.header?`<th scope="row"${c.format==='date'?' class="brief-date"':''}>${inner}</th>`:`<td data-label="${esc(c.heading)}"${c.numeric?' class="amount"':c.format==='date'?' class="brief-date"':!x.sub&&!x.extra&&String(x.text??'').length<=14?' class="brief-short"':''}>${inner}</td>`;};
-  const pag=t.per_page?pagination(t.rows.length,t.per_page):null,rows=pag?pag.take(t.rows):t.rows;
+  const nth=(b.tables||[b.table]).filter(x=>x.per_page).indexOf(t),key=nth>0?'p'+(nth+1):'p';
+  const pag=t.per_page?pagination(t.rows.length,t.per_page,key):null,rows=pag?pag.take(t.rows):t.rows;
   const total=t.total?`<tr class="giving-total">${t.total.map((x,i)=>cols[i].header?`<th scope="row">${esc(x.text)}</th>`:`<td data-label="${esc(cols[i].heading)}"${cols[i].numeric?' class="amount"':''}>${esc(x.text)}</td>`).join('')}</tr>`:'';
   const csv=briefData().base+t.csv;
-  return `<section class="staff-group"${pag&&pag.html?' data-results aria-label="'+esc(t.title)+'"':''}>${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' '+esc(t.coded_note||'The table holds the repository’s codes; this page shows them in words.'):''}`)}`+
+  return `<section class="staff-group"${pag&&pag.html?' data-results="'+key+'" aria-label="'+esc(t.title)+'"':''}>${band(t.title)}${note(`From the table ${external(briefData().base+t.about,t.name)}${t.filter?(t.filter_words?', rows ':', rows where ')+esc(t.filter):''}. ${external(csv,'The whole table as CSV')}.${t.coded?' '+esc(t.coded_note||'The table holds the repository’s codes; this page shows them in words.'):''}`)}`+
     table(head,rows.map(r=>`<tr>${r.map((x,i)=>cell(x,cols[i])).join('')}</tr>`).join('')+total,'directory brief-table')+(pag?pag.html:'')+
     // a table cut to its first rows links the whole table; each line under the table carries one link (tools/briefs.cjs more, lines)
     (t.more?note(`${esc(t.more.text)} ${external(csv,'CSV')}, ${external(briefData().base+t.about,t.name)}.`):'')+(t.lines||[]).map(l=>note(external(l.url,l.text,'textlink'))).join('')+'</section>';
@@ -43,15 +44,39 @@ function briefPage(b){
     `<nav class="reading-list" aria-label="Sources">${stamp('Sources')+links(sources)}</nav>`+
     (b.post?`<p class="note brief-post">${external(b.post.url,'The post on X','textlink')}, ${esc(b.post.shown)}.</p>${(b.post.lines||[]).length?prose(...b.post.lines.map(esc)):''}`:'')+
     (b.related.length?`<nav class="reading-list" aria-label="Related pages">${stamp('Related pages')+links(b.related.map(r=>link(r.route,r.label,'textlink',r.query||{})))}</nav>`:'')+
+    ((b.more||[]).length?`<nav class="reading-list" aria-label="More on this subject">${stamp('More on this subject')+links([...b.more.map(m=>link('analysis/'+m.slug,m.label,'textlink')),link('analysis','All on this subject','textlink',{section:b.subject})])}</nav>`:'')+
     `</div></article>`);
 }
 const briefEntry=b=>anchor(href('analysis/'+b.slug),(b.card?`<img class="posted-thumb" src="${briefImg(b)}" width="${b.card.w}" height="${b.card.h}" alt="" loading="lazy">`:'')+
-  `<div>${stamp(b.kicker)}<h3>${esc(b.headline)}</h3><p>${esc(b.dek)}</p></div>`,'feature brief-entry'+(b.card?'':' brief-plain'));
-// the one group the Analysis index adds: the briefs of the scope shown
+  `<div>${stamp(b.kicker)}<h4>${esc(b.headline)}</h4><p>${esc(b.dek)}</p></div>`,'feature brief-entry'+(b.card?'':' brief-plain'));
+// The short analyses on the Analysis index: those of the scope shown, by subject (tools/subjects.json, in data/briefs.js), under the page's own
+// search box and subject filter. A subject belongs to one topic of that filter; a subject with nothing to show is not drawn.
+const briefSubjects=()=>briefData().subjects||[];
+const briefSubject=b=>briefSubjects().find(s=>s.key===b.subject);
+const briefSearch=b=>norm([b.slug,b.kicker,b.headline,b.dek,(briefSubject(b)||{}).label].join(' '));
+function briefsShown(){
+  const all=SCOPES_ON?briefsIn(inIndustry()?'industry':'network'):briefList();
+  // the filter offers a topic only where a longer story of the scope has it (gallery in studies.js); any other value means every topic there and here
+  const topic=Object.hasOwn(topics,query.topic||'')&&scopeStories().some(s=>topics[query.topic].includes(s.id))?query.topic:'';
+  const list=all.filter(b=>(!topic||(briefSubject(b)||{}).topic===topic)&&matches(briefSearch(b),query.q||''));
+  return {all,list,groups:briefSubjects().map(s=>({...s,pages:list.filter(b=>b.subject===s.key)})).filter(g=>g.pages.length)};
+}
 function briefsGroup(){
-  const list=SCOPES_ON?briefsIn(inIndustry()?'industry':'network'):briefList();
-  if(!list.length)return '';
-  return `<section class="posted-group briefs-group">${band('Short analyses')}${prose('Each makes one point from one of the site’s tables, with the table, what it does not show and its sources.')}<div class="more-stories">${list.map(briefEntry).join('')}</div></section>`;
+  const {all,list,groups}=briefsShown();
+  if(!all.length)return '';
+  if(query.section)briefsJump();
+  return `<section class="posted-group briefs-group${list.length?'':' briefs-none'}">${band('Short analyses',`<span class="briefs-count" role="status" aria-live="polite">${list.length<all.length?count(list.length)+' of ':''}${wordCount(all.length,'short analysis','short analyses')}</span>`)}${prose('Each makes one point from one of the site’s tables, with the table, what it does not show and its sources.')}`+
+    (groups.length?`<nav class="briefs-subjects" aria-label="Subjects of the short analyses">${groups.map(g=>anchor(update({section:g.key}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</nav>`:'')+
+    groups.map(g=>`<section class="briefs-subject" id="read-${g.key}" aria-labelledby="subject-${g.key}"><h3 id="subject-${g.key}">${esc(g.label)}</h3><p class="note">${esc(g.line)}</p><div class="briefs-list">${g.pages.map(briefEntry).join('')}</div></section>`).join('')+'</section>';
+}
+// #/analysis?section=<subject> opens at that group once the page is drawn; not while a filter is in use or on the way back to a place further down
+function briefsJump(){
+  if(typeof requestAnimationFrame!=='function')return;
+  requestAnimationFrame(()=>{
+    const group=page==='analysis'&&!param&&document.getElementById('read-'+query.section);
+    if(!group||(window.history.state||{}).y>0||document.activeElement?.matches('[data-field]'))return;
+    group.scrollIntoView({block:'start'});group.setAttribute('tabindex','-1');group.focus({preventScroll:true});
+  });
 }
 // The tables made for the short analyses of round 24 (tools/analyses.py, data/analyses.js): one sheet each on the Data page, rows as built.
 const ANALYSES_SHEETS=[
@@ -126,4 +151,51 @@ ANALYSES_SHEETS.push(["anthropic-own-rules", "Anthropic’s rules for releasing 
 ANALYSES_SHEETS.push(
   ["anthropic-customer-terms", "Anthropic’s customer terms", "One saved copy of a usage policy or set of console, business or consumer terms."],
   ["anthropic-product-safeguards", "Anthropic’s product safeguards", "One step for released models or the separate exception for internal research models."]);
+// Who funds the AI safety field, from analyses_funders41.py.
+ANALYSES_SHEETS.push(
+  ["funder-awards-by-year", "Coefficient Giving’s awards by group and year", "One organization in one award year on Coefficient Giving’s list of grants, all subjects."],
+  ["first-money-by-group", "First money of 68 groups", "One group and the first outside money that a public record shows for it."],
+  ["ftx-grantees-next-funder", "After FTX", "One organization on the FTX Future Fund’s grant lists and the money it got after the fund collapsed."],
+  ["ai-journalism-grants", "Money for AI journalism", "One grant, payment, pledge or gift for journalism about AI."],
+  ["funder-fields-compared", "One funder, four fields", "One of four fields in which Coefficient Giving, formerly Open Philanthropy, makes grants, with two measures of the groups it funds."],
+  ["safety-nonprofits-record", "Who has the AI money", "One name on Coefficient Giving’s list of AI grants, as a public repository read it on Dec. 21, 2026."]
+);
+// The large lobbying tables (analyses_lobby41.py) keep each distinct value once. Rows are made on first use, on the Data page or for a download.
+function unpackTable({length:rows,columns}){
+  const out=Array.from({length:rows},()=>({}));
+  // two passes: an address is joined from columns that can stand after it
+  for(const joined of [false,true])for(const [key,how,a,b] of columns)for(let i=0;i<rows;i++)
+    if(how!=='join')out[i][key]=how==='rows'?a[i]:a[b[i]];
+    else out[i][key]=joined?a.map((x,j)=>j%2?out[i][x]:x).join(''):'';
+  return out;
+}
+for(const [name,held] of Object.entries((data.analyses||{}).tables||{}))if(held.columns){
+  let rows;
+  Object.defineProperty(data.analyses.tables,name,{enumerable:true,configurable:true,get:()=>rows??=unpackTable(held)});
+}
+ANALYSES_SHEETS.push(
+  ["ai-lobbying-growth", "Lobbying growth by company", "One company or advocacy body, with its own lobbying expenses for January to September of 2024, 2025 and 2026."],
+  ["ai-lobbying-ai-share", "How much lobbying names AI", "One company, with the lines of its own lobbying reports and how many name AI, for each year from 2021."],
+  ["ai-lobbyists-former-posts", "Lobbyists with past government posts", "One company, with the people named as its lobbyists and how many list a covered government post."],
+  ["ai-lobbyist-offices", "Offices in those past posts", "One office, with the number of lobbyists whose listed posts name it."],
+  ["ai-lobbying-quarters", "AI company lobbying by quarter", "One company and quarter, with its own expenses and its outside firms’ income in separate columns."],
+  ["ai-lobbying-filings", "AI company lobbying reports", "One federal lobbying report in force, for an AI company, a large technology company or an advocacy body."],
+  ["ai-lobbying-firms", "Lobbying firms of AI companies", "One outside firm and one company it lobbied for."],
+  ["ai-lobbying-issues", "What the lobbying reports name", "One issue line of one report, as filed, with the AI words, bill numbers and offices in it."],
+  ["ai-lobbyists", "Lobbyists named for AI companies", "One lobbyist, registrant and company, with the covered government posts as filed."],
+  ["ai-lobbying-bills", "Bills in the lobbying reports", "One bill named by number in these reports, with how many companies’ reports name it."]);
+// Federal committees active on AI policy, from analyses_pacs41.py.
+ANALYSES_SHEETS.push(
+  ["ai-political-committees", "AI political committees", "One federal political committee on the list of eleven active on AI policy in the 2026 cycle."],
+  ["ai-committee-donors", "Donors to AI committees", "One donor to one listed committee, with that donor’s receipts added together."],
+  ["ai-committee-transfers", "Transfers between AI committees", "One payment from one listed committee to another, as the receiving committee reported it."],
+  ["ai-committee-sources", "Sources of AI committees’ money", "One listed committee with its receipts divided by kind of source."],
+  ["ai-committee-money-by-race", "AI committees’ spending by race", "One candidate in one federal race with the listed committees’ independent spending for and against that candidate."]);
+// People and holdings from analyses_people41.py.
+ANALYSES_SHEETS.push(
+  ["lab-shareholders", "Holders of AI lab stakes", "One holder of a stake in Anthropic or OpenAI, as a public record names it."],
+  ["people-moves", "Dated roles across organizations", "One role held by one person, with the dates its records give."],
+  ["government-ai-posts", "Government AI posts", "One person on one of three dated lists of government AI posts."],
+  ["grant-seats", "Offices around a grant", "One person and one award, with the offices that tax returns and other records list on both sides."]
+);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

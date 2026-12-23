@@ -1,0 +1,66 @@
+# AI political committees
+
+Table `ai-political-committees` of Frontier Ledger. Roster as of 2026-11-26.
+
+One row is: One federal political committee on the list of eleven active on AI policy in the 2026 cycle.
+
+Note: A committee is listed when its own website states an AI policy aim, when its federal registration names a listed committee, or when half or more of its receipts came from a nonprofit that states an AI policy aim. Receipts, spending and money passed on are different measures. Do not add them. For money from outside, add from_outside_usd, which leaves out transfers between listed committees, refunds and bank interest.
+
+- Rows: 11
+- CSV: [ai-political-committees.csv](ai-political-committees.csv)
+- Key: `committee_id`
+- Shown on the site at: `#/analysis/ai-committees-counted-once`
+- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+
+## Joins
+
+| columns | to table | to columns | matched | unmatched |
+| --- | --- | --- | --- | --- |
+| committee_id | outside-committees | committee_id | 5 | 6 |
+
+matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
+
+## Columns
+
+| name | type | meaning |
+| --- | --- | --- |
+| committee_id | id | FEC ID of the committee. |
+| committee | string | Name used on this site. |
+| name_as_filed | string | Name on the FEC committee list. |
+| committee_type | string | Super PAC or hybrid PAC, from the type code on the FEC committee list. |
+| money_group | string | Group used for the totals. Two committees join Leading the Future because it supplied more than nine tenths of their receipts. Two join Public First through their FEC registrations. |
+| connected_as_filed | string | Connected organization on the FEC committee list. Blank when none is given. |
+| why_listed | string | The test that put the committee on the list. The list leaves out company employee committees, among them Anthropic’s ($440,840.70 in receipts), and four small committees whose own statement of an AI aim was not found: ARI PAC ($433,620.29), The AI Policy Network PAC ($141,500), Americans for AI Accountability ($94,999.13) and Responsible Innovation PAC ($1,000). |
+| own_words | string | Exact words from the publisher page that supports the listing. For two committees it is a list of names on Public First Action’s page. Blank for committees listed by the money test. |
+| own_words_url | url | Address of that page. |
+| coverage_from | date | First day covered by the reports used. |
+| coverage_to | date | Last day covered by the reports used. |
+| receipts_usd | usd | All receipts, equal to the FEC’s own summary. |
+| from_outside_usd | usd | Receipts less transfers from listed committees, refunds and bank interest. |
+| from_listed_committees_usd | usd | Receipts from other committees on the list. |
+| refunds_usd | usd | Refunds and other offsets received. |
+| interest_usd | usd | Bank interest received. |
+| independent_spending_usd | usd | Independent expenditures on the committee’s own report totals. Dream NYC, a super PAC that is not on the list, spent $2,482,687.65, all of it for Alex Bores. It received $2,829,010, of which $790,000 came from one person who names Anthropic as employer. |
+| passed_on_usd | usd | Money given to other committees on the list, as the receivers reported it. |
+| paid_to_donor_nonprofits_usd | usd | Donations to a nonprofit that later gave to a listed committee. |
+| reports | integer | Number of reports used, the last version of each. |
+| report_urls | list | Addresses of those reports. A vertical bar separates values. |
+| fec_url | url | The committee’s page at the FEC. |
+
+## Rows
+
+All 11 rows.
+
+| committee_id | committee | name_as_filed | committee_type | money_group | connected_as_filed | why_listed | own_words | own_words_url | coverage_from | coverage_to | receipts_usd | from_outside_usd | from_listed_committees_usd | refunds_usd | interest_usd | independent_spending_usd | passed_on_usd | paid_to_donor_nonprofits_usd | reports | report_urls | fec_url |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| C00916114 | Leading the Future | LEADING THE FUTURE | Super PAC | Leading the Future group |  | Its website states an AI policy aim | Leading The Future is focused on advancing a positive, forward-looking agenda for AI innovation in Washington, D.C. and across the states | https://www.leadingthefuture.com/ | 2025-08-15 | 2026-11-23 | 76021919.08 | 75100000.00 | 0.00 | 0.00 | 921919.08 | 0.00 | 47000000.00 | 500000.00 | 6 | https://docquery.fec.gov/dcdev/posted/1939734.fec\|https://docquery.fec.gov/dcdev/posted/1963186.fec\|https://docquery.fec.gov/dcdev/posted/1993396.fec\|https://docquery.fec.gov/dcdev/posted/2022785.fec\|https://docquery.fec.gov/dcdev/posted/2035844.fec\|https://docquery.fec.gov/dcdev/posted/2057215.fec | https://www.fec.gov/data/committee/C00916114/?cycle=2026 |
+| C00923417 | Think Big | THINK BIG | Super PAC | Leading the Future group |  | Its website states an AI policy aim | back Democratic candidates who champion a pro-innovation, pro-AI vision | https://thinkbigpac.ai/ | 2025-10-15 | 2026-11-23 | 25027804.81 | 500000.00 | 24500000.00 | 0.00 | 27804.81 | 18787298.15 | 0.00 | 0.00 | 11 | https://docquery.fec.gov/dcdev/posted/1939862.fec\|https://docquery.fec.gov/dcdev/posted/1970692.fec\|https://docquery.fec.gov/dcdev/posted/1977886.fec\|https://docquery.fec.gov/dcdev/posted/1977907.fec\|https://docquery.fec.gov/dcdev/posted/1986310.fec\|https://docquery.fec.gov/dcdev/posted/2047623.fec\|https://docquery.fec.gov/dcdev/posted/2014388.fec\|https://docquery.fec.gov/dcdev/posted/2014935.fec\|https://docquery.fec.gov/dcdev/posted/2033002.fec\|https://docquery.fec.gov/dcdev/posted/2054669.fec\|https://docquery.fec.gov/dcdev/posted/2054694.fec | https://www.fec.gov/data/committee/C00923417/?cycle=2026 |
+| C00916692 | American Mission | AMERICAN MISSION | Super PAC | Leading the Future group |  | Its website states an AI policy aim | backs Republican candidates who champion a pro-innovation, pro-AI vision | https://www.americanmission.com/ | 2025-08-20 | 2026-11-23 | 23984491.65 | 250000.00 | 22500000.00 | 1126871.67 | 107619.98 | 16313398.24 | 0.00 | 0.00 | 12 | https://docquery.fec.gov/dcdev/posted/1939888.fec\|https://docquery.fec.gov/dcdev/posted/1947777.fec\|https://docquery.fec.gov/dcdev/posted/1954867.fec\|https://docquery.fec.gov/dcdev/posted/1969690.fec\|https://docquery.fec.gov/dcdev/posted/1976950.fec\|https://docquery.fec.gov/dcdev/posted/1985777.fec\|https://docquery.fec.gov/dcdev/posted/2000718.fec\|https://docquery.fec.gov/dcdev/posted/2007859.fec\|https://docquery.fec.gov/dcdev/posted/2014406.fec\|https://docquery.fec.gov/dcdev/posted/2031854.fec\|https://docquery.fec.gov/dcdev/posted/2053672.fec\|https://docquery.fec.gov/dcdev/posted/2057223.fec | https://www.fec.gov/data/committee/C00916692/?cycle=2026 |
+| C00930503 | Public First | PUBLIC FIRST | Super PAC | Public First group | DEFENDING OUR VALUES PAC | Its website states an AI policy aim | Public First is a bipartisan super PAC that supports candidates committed to defending the public interest against those who aim to buy their way out of sensible AI regulation | https://www.publicfirstpac.com/ | 2026-01-01 | 2026-11-23 | 4910655.00 | 4910655.00 | 0.00 | 0.00 | 0.00 | 0.00 | 4599000.00 | 0.00 | 4 | https://docquery.fec.gov/dcdev/posted/2020829.fec\|https://docquery.fec.gov/dcdev/posted/2020830.fec\|https://docquery.fec.gov/dcdev/posted/2027572.fec\|https://docquery.fec.gov/dcdev/posted/2056871.fec | https://www.fec.gov/data/committee/C00930503/?cycle=2026 |
+| C00928374 | Jobs and Democracy PAC | JOBS AND DEMOCRACY PAC | Super PAC | Public First group | PUBLIC FIRST | Its FEC registration names Public First | Public First Action Public First PAC Jobs and Democracy PAC Defending Our Values PAC | https://publicfirstaction.us/ | 2026-01-01 | 2026-11-23 | 21025723.37 | 15749595.04 | 4239000.00 | 1037128.33 | 0.00 | 18474781.49 | 0.00 | 0.00 | 5 | https://docquery.fec.gov/dcdev/posted/2020738.fec\|https://docquery.fec.gov/dcdev/posted/2056808.fec\|https://docquery.fec.gov/dcdev/posted/2056821.fec\|https://docquery.fec.gov/dcdev/posted/2027566.fec\|https://docquery.fec.gov/dcdev/posted/2056692.fec | https://www.fec.gov/data/committee/C00928374/?cycle=2026 |
+| C00928390 | Defending Our Values PAC | DEFENDING OUR VALUES PAC | Super PAC | Public First group | JOBS AND DEMOCRACY PAC | Its FEC registration names Jobs and Democracy PAC | Public First Action Public First PAC Jobs and Democracy PAC Defending Our Values PAC | https://publicfirstaction.us/ | 2025-07-01 | 2026-11-23 | 8466067.63 | 8106067.63 | 360000.00 | 0.00 | 0.00 | 7880855.10 | 0.00 | 0.00 | 10 | https://docquery.fec.gov/dcdev/posted/1942380.fec\|https://docquery.fec.gov/dcdev/posted/2007298.fec\|https://docquery.fec.gov/dcdev/posted/1975047.fec\|https://docquery.fec.gov/dcdev/posted/1981393.fec\|https://docquery.fec.gov/dcdev/posted/1982724.fec\|https://docquery.fec.gov/dcdev/posted/1997889.fec\|https://docquery.fec.gov/dcdev/posted/2004796.fec\|https://docquery.fec.gov/dcdev/posted/2004797.fec\|https://docquery.fec.gov/dcdev/posted/2027592.fec\|https://docquery.fec.gov/dcdev/posted/2056666.fec | https://www.fec.gov/data/committee/C00928390/?cycle=2026 |
+| C00922229 | Abundant Future | ABUNDANT FUTURE | Super PAC | Other committees |  | More than half of its receipts came from a nonprofit that states an AI policy aim |  |  | 2025-10-03 | 2026-11-30 | 5139101.00 | 5139101.00 | 0.00 | 0.00 | 0.00 | 4723398.51 | 0.00 | 0.00 | 8 | https://docquery.fec.gov/dcdev/posted/1959483.fec\|https://docquery.fec.gov/dcdev/posted/1962725.fec\|https://docquery.fec.gov/dcdev/posted/2011820.fec\|https://docquery.fec.gov/dcdev/posted/2011821.fec\|https://docquery.fec.gov/dcdev/posted/2047581.fec\|https://docquery.fec.gov/dcdev/posted/2047582.fec\|https://docquery.fec.gov/dcdev/posted/2058705.fec\|https://docquery.fec.gov/dcdev/posted/2058719.fec | https://www.fec.gov/data/committee/C00922229/?cycle=2026 |
+| C00949487 | Guardrails Alliance | GUARDRAILS ALLIANCE | Super PAC | Other committees |  | Its website states an AI policy aim | fair elections and guardrails that protect everyone | https://www.guardrailsalliance.org/ | 2026-05-04 | 2026-11-23 | 4273688.24 | 4272248.62 | 0.00 | 1439.62 | 0.00 | 3635305.44 | 0.00 | 0.00 | 4 | https://docquery.fec.gov/dcdev/posted/1993865.fec\|https://docquery.fec.gov/dcdev/posted/2023499.fec\|https://docquery.fec.gov/dcdev/posted/2034917.fec\|https://docquery.fec.gov/dcdev/posted/2054475.fec | https://www.fec.gov/data/committee/C00949487/?cycle=2026 |
+| C00960328 | Building the Future | BUILDING THE FUTURE | Super PAC | Other committees |  | All of its receipts came from a nonprofit that states an AI policy aim |  |  | 2026-08-30 | 2026-11-23 | 4000000.00 | 4000000.00 | 0.00 | 0.00 | 0.00 | 2510605.56 | 0.00 | 0.00 | 2 | https://docquery.fec.gov/dcdev/posted/2022888.fec\|https://docquery.fec.gov/dcdev/posted/2057217.fec | https://www.fec.gov/data/committee/C00960328/?cycle=2026 |
+| C00562777 | Latino Victory Fund | LATINO VICTORY FUND | Hybrid PAC | Other committees |  | More than half of its receipts came from a nonprofit that states an AI policy aim |  |  | 2025-01-01 | 2026-11-23 | 3625644.55 | 3625394.56 | 0.00 | 249.99 | 0.00 | 2972500.00 | 0.00 | 0.00 | 23 | https://docquery.fec.gov/dcdev/posted/1877507.fec\|https://docquery.fec.gov/dcdev/posted/1881752.fec\|https://docquery.fec.gov/dcdev/posted/1889286.fec\|https://docquery.fec.gov/dcdev/posted/1893267.fec\|https://docquery.fec.gov/dcdev/posted/1896043.fec\|https://docquery.fec.gov/dcdev/posted/1903903.fec\|https://docquery.fec.gov/dcdev/posted/1912042.fec\|https://docquery.fec.gov/dcdev/posted/1916003.fec\|https://docquery.fec.gov/dcdev/posted/1922262.fec\|https://docquery.fec.gov/dcdev/posted/1926320.fec\|https://docquery.fec.gov/dcdev/posted/1929059.fec\|https://docquery.fec.gov/dcdev/posted/1940262.fec\|https://docquery.fec.gov/dcdev/posted/1949558.fec\|https://docquery.fec.gov/dcdev/posted/1968761.fec\|https://docquery.fec.gov/dcdev/posted/1968764.fec\|https://docquery.fec.gov/dcdev/posted/1977816.fec\|https://docquery.fec.gov/dcdev/posted/1986051.fec\|https://docquery.fec.gov/dcdev/posted/2000860.fec\|https://docquery.fec.gov/dcdev/posted/2007880.fec\|https://docquery.fec.gov/dcdev/posted/2012888.fec\|https://docquery.fec.gov/dcdev/posted/2033546.fec\|https://docquery.fec.gov/dcdev/posted/2036040.fec\|https://docquery.fec.gov/dcdev/posted/2058750.fec | https://www.fec.gov/data/committee/C00562777/?cycle=2026 |
+| C00946855 | Humanity Above AI PAC | HUMANITY ABOVE ARTIFICIAL INTELLIGENCE PAC | Hybrid PAC | Other committees |  | Its website states an AI policy aim | Keep jobs human. Put humanity above A.I. | https://www.humanityaboveai.org/ | 2026-04-01 | 2026-11-23 | 21380.60 | 21380.60 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 3 | https://docquery.fec.gov/dcdev/posted/1991953.fec\|https://docquery.fec.gov/dcdev/posted/2019406.fec\|https://docquery.fec.gov/dcdev/posted/2053269.fec | https://www.fec.gov/data/committee/C00946855/?cycle=2026 |

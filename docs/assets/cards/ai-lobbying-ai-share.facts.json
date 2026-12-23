@@ -1,0 +1,503 @@
+{
+ "card": "ai-lobbying-ai-share",
+ "files_read": {
+  "data/tables/ai-lobbying-quarters.csv": "5a04408071c7335241b7cd3879a5d6dce3bac171eadcea6aadf356a64958eafb",
+  "data/tables/ai-lobbying-ai-share.csv": "335c5fb886bb2f86ef9bfb256810287a89e9c66bdfdc792232165c5596e39ea1"
+ },
+ "texts": [
+  "What lobbying reports name",
+  "How often lobbying reports name AI, company by company",
+  "22 of 57",
+  "lines in Google’s 2026 reports name AI, up from 4 of 66 in 2021",
+  "Lines that name AI, of all lines in the company’s own 2026 reports",
+  "Anthropic",
+  "15 of 15",
+  "OpenAI",
+  "9 of 9",
+  "Scale AI",
+  "12 of 15",
+  "Google",
+  "22 of 57",
+  "Microsoft",
+  "11 of 39",
+  "Amazon",
+  "13 of 69",
+  "Apple",
+  "6 of 39",
+  "Meta",
+  "3 of 30",
+  "Three quarters of 2026. A line can cover several subjects.",
+  "Quarterly reports in the federal lobbying register, lda.gov.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "y2": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "ai-lobbying-quarters",
+   "rows": [
+    "Anthropic 2026 Q1"
+   ],
+   "arithmetic": "the one value of year over rows where {\"company_quarter\": \"Anthropic 2026 Q1\"}"
+  },
+  "y0": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "ai-lobbying-quarters",
+   "rows": [
+    "Anthropic 2021 Q1"
+   ],
+   "arithmetic": "the one value of year over rows where {\"company_quarter\": \"Anthropic 2021 Q1\"}"
+  },
+  "goog_n21": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of naming_ai_2021 over rows where {\"company\": \"Google\"}"
+  },
+  "goog_n26": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Google\"}"
+  },
+  "goog_l21": {
+   "value": 66,
+   "format": "int",
+   "shown": "66",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of lines_2021 over rows where {\"company\": \"Google\"}"
+  },
+  "goog_l26": {
+   "value": 57,
+   "format": "int",
+   "shown": "57",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Google\"}"
+  },
+  "bar1.n": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar1.of": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar1.share": {
+   "value": 1.0,
+   "format": "pct1",
+   "shown": "100.0%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar1.value": {
+   "value": "15 of 15",
+   "format": "raw",
+   "shown": "15 of 15",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar2.of": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar2.share": {
+   "value": 1.0,
+   "format": "pct1",
+   "shown": "100.0%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar2.value": {
+   "value": "9 of 9",
+   "format": "raw",
+   "shown": "9 of 9",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Scale AI\"}"
+  },
+  "bar3.of": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Scale AI\"}"
+  },
+  "bar3.share": {
+   "value": 0.8,
+   "format": "pct1",
+   "shown": "80.0%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Scale AI",
+   "format": "raw",
+   "shown": "Scale AI",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar3.value": {
+   "value": "12 of 15",
+   "format": "raw",
+   "shown": "12 of 15",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Scale AI"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Google\"}"
+  },
+  "bar4.of": {
+   "value": 57,
+   "format": "int",
+   "shown": "57",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Google\"}"
+  },
+  "bar4.share": {
+   "value": 0.38596491228070173,
+   "format": "pct1",
+   "shown": "38.6%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar4.value": {
+   "value": "22 of 57",
+   "format": "raw",
+   "shown": "22 of 57",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar5.n": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar5.of": {
+   "value": 39,
+   "format": "int",
+   "shown": "39",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar5.share": {
+   "value": 0.28205128205128205,
+   "format": "pct1",
+   "shown": "28.2%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar5.value": {
+   "value": "11 of 39",
+   "format": "raw",
+   "shown": "11 of 39",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar6.n": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar6.of": {
+   "value": 69,
+   "format": "int",
+   "shown": "69",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar6.share": {
+   "value": 0.18840579710144928,
+   "format": "pct1",
+   "shown": "18.8%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar6.value": {
+   "value": "13 of 69",
+   "format": "raw",
+   "shown": "13 of 69",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "bar7.n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Apple\"}"
+  },
+  "bar7.of": {
+   "value": 39,
+   "format": "int",
+   "shown": "39",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Apple\"}"
+  },
+  "bar7.share": {
+   "value": 0.15384615384615385,
+   "format": "pct1",
+   "shown": "15.4%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "bar7.n / bar7.of"
+  },
+  "bar7.label": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar7.value": {
+   "value": "6 of 39",
+   "format": "raw",
+   "shown": "6 of 39",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "bar7.n of bar7.of"
+  },
+  "bar8.n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of naming_ai_2026 over rows where {\"company\": \"Meta\"}"
+  },
+  "bar8.of": {
+   "value": 30,
+   "format": "int",
+   "shown": "30",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of lines_2026 over rows where {\"company\": \"Meta\"}"
+  },
+  "bar8.share": {
+   "value": 0.1,
+   "format": "pct1",
+   "shown": "10.0%",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "bar8.n / bar8.of"
+  },
+  "bar8.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar8.value": {
+   "value": "3 of 30",
+   "format": "raw",
+   "shown": "3 of 30",
+   "source": "ai-lobbying-ai-share",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "bar8.n of bar8.of"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-lobbying-ai-share",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}
