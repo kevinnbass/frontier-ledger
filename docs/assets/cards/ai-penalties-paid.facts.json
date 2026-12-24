@@ -1,0 +1,225 @@
+{
+ "card": "ai-penalties-paid",
+ "files_read": {
+  "data/tables/ai-penalties.csv": "423ad11778471fdcafb8df1c4923dabd44a74142ab7599547da06e335ecf38d2"
+ },
+ "texts": [
+  "Penalties",
+  "Texas got $1.2 billion from Meta and Google, none under an AI law",
+  "$1.2 billion",
+  "reported received by Texas from Meta and Google, in three installments",
+  "Company",
+  "Law",
+  "Paid",
+  "Meta",
+  "Texas law on biometric data and consumer law",
+  "$725 million",
+  "Google",
+  "Texas privacy laws",
+  "$475 million",
+  "Applied Materials",
+  "Export Administration Regulations",
+  "$253 million",
+  "Cadence Design Systems",
+  "Export Administration Regulations",
+  "$140.6 million",
+  "Applied Materials and Cadence Design Systems paid $393.6 million in export penalties, by their own account.",
+  "State of Texas annual reports; company filings with the SEC.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "inst": {
+   "value": 3,
+   "format": "words",
+   "shown": "three",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-meta-faces",
+    "texas-google"
+   ],
+   "arithmetic": "sum of installments_received over rows where {\"case_id\": [\"texas-meta-faces\", \"texas-google\"]}"
+  },
+  "tx": {
+   "value": 1200000000,
+   "format": "b1",
+   "shown": "$1.2 billion",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-meta-faces",
+    "texas-google"
+   ],
+   "arithmetic": "sum of paid_usd over rows where {\"case_id\": [\"texas-meta-faces\", \"texas-google\"]}"
+  },
+  "xp": {
+   "value": 393600000,
+   "format": "m1",
+   "shown": "$393.6 million",
+   "source": "ai-penalties",
+   "rows": [
+    "applied-materials",
+    "cadence"
+   ],
+   "arithmetic": "sum of paid_usd over rows where {\"case_id\": [\"applied-materials\", \"cadence\"]}"
+  },
+  "ma": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-meta-faces"
+   ],
+   "arithmetic": "the one value of party over rows where {\"case_id\": \"texas-meta-faces\"}"
+  },
+  "go": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-google"
+   ],
+   "arithmetic": "the one value of party over rows where {\"case_id\": \"texas-google\"}"
+  },
+  "am": {
+   "value": "Applied Materials",
+   "format": "raw",
+   "shown": "Applied Materials",
+   "source": "ai-penalties",
+   "rows": [
+    "applied-materials"
+   ],
+   "arithmetic": "the one value of party over rows where {\"case_id\": \"applied-materials\"}"
+  },
+  "ca": {
+   "value": "Cadence Design Systems",
+   "format": "raw",
+   "shown": "Cadence Design Systems",
+   "source": "ai-penalties",
+   "rows": [
+    "cadence"
+   ],
+   "arithmetic": "the one value of party over rows where {\"case_id\": \"cadence\"}"
+  },
+  "r1.party": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-meta-faces"
+   ],
+   "arithmetic": "column party of row 1 in the table's order"
+  },
+  "r1.law": {
+   "value": "Texas law on biometric data and consumer law",
+   "format": "raw",
+   "shown": "Texas law on biometric data and consumer law",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-meta-faces"
+   ],
+   "arithmetic": "column law of row 1 in the table's order"
+  },
+  "r1.paid": {
+   "value": "$725 million",
+   "format": "raw",
+   "shown": "$725 million",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-meta-faces"
+   ],
+   "arithmetic": "column paid of row 1 in the table's order"
+  },
+  "r2.party": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-google"
+   ],
+   "arithmetic": "column party of row 2 in the table's order"
+  },
+  "r2.law": {
+   "value": "Texas privacy laws",
+   "format": "raw",
+   "shown": "Texas privacy laws",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-google"
+   ],
+   "arithmetic": "column law of row 2 in the table's order"
+  },
+  "r2.paid": {
+   "value": "$475 million",
+   "format": "raw",
+   "shown": "$475 million",
+   "source": "ai-penalties",
+   "rows": [
+    "texas-google"
+   ],
+   "arithmetic": "column paid of row 2 in the table's order"
+  },
+  "r3.party": {
+   "value": "Applied Materials",
+   "format": "raw",
+   "shown": "Applied Materials",
+   "source": "ai-penalties",
+   "rows": [
+    "applied-materials"
+   ],
+   "arithmetic": "column party of row 3 in the table's order"
+  },
+  "r3.law": {
+   "value": "Export Administration Regulations",
+   "format": "raw",
+   "shown": "Export Administration Regulations",
+   "source": "ai-penalties",
+   "rows": [
+    "applied-materials"
+   ],
+   "arithmetic": "column law of row 3 in the table's order"
+  },
+  "r3.paid": {
+   "value": "$253 million",
+   "format": "raw",
+   "shown": "$253 million",
+   "source": "ai-penalties",
+   "rows": [
+    "applied-materials"
+   ],
+   "arithmetic": "column paid of row 3 in the table's order"
+  },
+  "r4.party": {
+   "value": "Cadence Design Systems",
+   "format": "raw",
+   "shown": "Cadence Design Systems",
+   "source": "ai-penalties",
+   "rows": [
+    "cadence"
+   ],
+   "arithmetic": "column party of row 4 in the table's order"
+  },
+  "r4.law": {
+   "value": "Export Administration Regulations",
+   "format": "raw",
+   "shown": "Export Administration Regulations",
+   "source": "ai-penalties",
+   "rows": [
+    "cadence"
+   ],
+   "arithmetic": "column law of row 4 in the table's order"
+  },
+  "r4.paid": {
+   "value": "$140.6 million",
+   "format": "raw",
+   "shown": "$140.6 million",
+   "source": "ai-penalties",
+   "rows": [
+    "cadence"
+   ],
+   "arithmetic": "column paid of row 4 in the table's order"
+  }
+ }
+}

@@ -173,6 +173,26 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3447"
       }
     ],
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "party": "R",
+        "state": "MI",
+        "chamber": "House",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "8",
+        "sponsored": "3",
+        "signs_now": "yes",
+        "signed_this_congress": "8",
+        "sponsored_this_congress": "3",
+        "title_this_congress": "yes",
+        "export_signed": "12",
+        "first_signed": "2025-06-05",
+        "rank_this_congress": "128"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1999114-87",
@@ -627,6 +647,58 @@
         "report_links": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
         "role": "cosponsor",
         "date": "2026-09-10"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-HR3447",
+        "congress": "119",
+        "bill": "H.R. 3447",
+        "name": "Chip Security Act",
+        "title": "Chip Security Act",
+        "part": "Location checks on chips",
+        "sponsor_id": "H001058",
+        "sponsor": "Bill Huizenga",
+        "party": "R",
+        "introduced": "2025-05-15",
+        "print_read": "as introduced",
+        "committee_day": "2026-03-26",
+        "committee_vote": "42 to 0",
+        "bill_words": "1540",
+        "words_in_house_defense_bill": "607",
+        "house_defense_sections": "§ 10302; § 10303; § 10306",
+        "words_in_s6088": "444",
+        "s6088_sections": "§ 4",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3447ih/xml/BILLS-119hr3447ih.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3447.xml",
+        "text_sha256": "ac9e93fcc2b9864e6a9de4248691fbf0c728ebc99e55382e32a5d72a161b9cda",
+        "saved_day": "2026-12-23"
+      },
+      {
+        "measure_id": "us-119-HR8283",
+        "congress": "119",
+        "bill": "H.R. 8283",
+        "name": "Deterring American AI Model Theft Act",
+        "title": "Deterring American AI Model Theft Act of 2026",
+        "part": "Copying of AI models",
+        "sponsor_id": "H001058",
+        "sponsor": "Bill Huizenga",
+        "party": "R",
+        "introduced": "2026-04-15",
+        "print_read": "as introduced",
+        "committee_day": "2026-04-22",
+        "committee_vote": "43 to 0",
+        "bill_words": "2854",
+        "words_in_house_defense_bill": "600",
+        "house_defense_sections": "§ 10312; § 10313; § 10314; § 10315; § 10316; § 10321",
+        "words_in_s6088": "597",
+        "s6088_sections": "§ 2; § 6",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8283ih/xml/BILLS-119hr8283ih.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8283.xml",
+        "text_sha256": "6d72e3feacdd469d55318bb74a0fa3b816a1ce72e3ffbe0f0062b65cf878e881",
+        "saved_day": "2026-12-23"
       }
     ],
     "chip-bill-versions": [

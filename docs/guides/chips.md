@@ -2,7 +2,7 @@
 
 > Licences, bills and claims about AI chips sold abroad.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 10 short analyses, each with the tables behind it. This guide lists 15 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 13 short analyses, each with the tables behind it. This guide lists 20 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -64,6 +64,26 @@ The Chip Security Act would require location checks on advanced chips before the
 
 - [chip-bill-in-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.md): One senator on the study’s list of Dec. 7, 2026, with any role on S. 1705. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.csv), 100 rows)
 - [chip-bill-dates](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.md): One dated step for S. 1705, a related House bill or the export controls hearing. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.csv), 5 rows)
+
+### [Chip rules passed the House 331 to 0, days after a defense bill failed](https://kevinnbass.github.io/frontier-ledger/analysis/how-the-chip-bill-passed.html)
+
+The rules on exports of AI chips stood in H.R. 11244, the House defense bill for fiscal year 2027. It failed on Dec. 16, 2026, 205 to 216. The Senate passed nearly the same words as a bill of their own, S. 6088, on Dec. 20, 2026, and the House on Dec. 21, 2026.
+
+- [chip-bill-steps](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.md): One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.csv), 8 rows)
+- [chip-bill-path](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.md): One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.csv), 21 rows)
+
+### [The numbers that define a controlled AI chip did not change in 2026](https://kevinnbass.github.io/frontier-ledger/analysis/chip-export-rules-by-date.html)
+
+The Commerce Department’s Bureau of Industry and Security decides which chips need a license, for whom and how strictly it reviews them. This site counts 18 changes in 2026, to buyers, review, exceptions and know-how. Two of them set new limits, one for license review and one for data centers.
+
+- [chip-export-conditions](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-export-conditions.md): One change of 2026 to the U.S. export rules for advanced chips, chip know-how or AI model weights, one repeat of an older rule, or one date set for later. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-export-conditions.csv), 26 rows)
+
+### [Nvidia’s $4.5 billion chip charge came from a government notice, not a published rule](https://kevinnbass.github.io/frontier-ledger/analysis/what-the-chip-rules-cost.html)
+
+Chip companies put 17 dollar amounts on U.S. export limits in the filings read here. Of these, 10 rest on rules printed in the Federal Register. For the other seven, all from Nvidia and AMD, no printed rule was found.
+
+- [chip-control-costs](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-control-costs.md): One dollar amount that a company tied to U.S. export limits in a filing with the Securities and Exchange Commission. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-control-costs.csv), 17 rows)
+- [chip-money-benefits](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-money-benefits.md): One award, receipt, booked sum, tax credit, loan or licensed sale of one firm. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-money-benefits.csv), 40 rows)
 
 ### [The U.S. put 249 names in China on its trade blacklist in 2024, a record. In 2026 it has added three](https://kevinnbass.github.io/frontier-ledger/analysis/entity-list-by-year.html)
 

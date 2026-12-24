@@ -1,0 +1,224 @@
+{
+ "card": "chip-rule-signers",
+ "files_read": {
+  "data/tables/chip-rule-signers.csv": "ae36c2c40f2797ee89183540600de11b10cba25b62b779af1b19d751767b1a35"
+ },
+ "texts": [
+  "Chip rule signers",
+  "Two officials signed 32 of 35 chip export documents, then joined law firms",
+  "32",
+  "of 35 chip export documents signed by Thea Rozman Kendler and Matthew Borman, 2022 to early 2025",
+  "Official",
+  "Signed",
+  "Law firm",
+  "Thea Rozman Kendler",
+  "18",
+  "Mayer Brown, partner",
+  "Matthew Borman",
+  "14",
+  "Akin, senior counsel",
+  "Alan Estevez",
+  "1",
+  "Covington, senior advisor",
+  "Thea Rozman Kendler, Matthew Borman and their chief Alan Estevez held senior export posts at the Commerce Department.",
+  "Federal Register; pages of the law firms and of a university.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "two": {
+   "value": 2,
+   "format": "cwords",
+   "shown": "Two",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler",
+    "matthew-borman"
+   ],
+   "arithmetic": "count of rows over rows where {\"signer_id\": [\"thea-rozman-kendler\", \"matthew-borman\"]}"
+  },
+  "k": {
+   "value": "Thea Rozman Kendler",
+   "format": "raw",
+   "shown": "Thea Rozman Kendler",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler"
+   ],
+   "arithmetic": "the one value of official over rows where {\"signer_id\": \"thea-rozman-kendler\"}"
+  },
+  "b": {
+   "value": "Matthew Borman",
+   "format": "raw",
+   "shown": "Matthew Borman",
+   "source": "chip-rule-signers",
+   "rows": [
+    "matthew-borman"
+   ],
+   "arithmetic": "the one value of official over rows where {\"signer_id\": \"matthew-borman\"}"
+  },
+  "e": {
+   "value": "Alan Estevez",
+   "format": "raw",
+   "shown": "Alan Estevez",
+   "source": "chip-rule-signers",
+   "rows": [
+    "alan-estevez"
+   ],
+   "arithmetic": "the one value of official over rows where {\"signer_id\": \"alan-estevez\"}"
+  },
+  "led": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler",
+    "matthew-borman"
+   ],
+   "arithmetic": "sum of documents_2022_2025 over rows where {\"signer_id\": [\"thea-rozman-kendler\", \"matthew-borman\"]}"
+  },
+  "win": {
+   "value": 35,
+   "format": "int",
+   "shown": "35",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler",
+    "matthew-borman",
+    "alan-estevez",
+    "kevin-wolf",
+    "sue-eckert",
+    "eileen-albanese",
+    "julia-khersonsky",
+    "roger-majak",
+    "iain-baird",
+    "james-jochum",
+    "madeleine-clayton",
+    "richard-ashooh",
+    "jeffrey-kessler",
+    "linda-engelmeier",
+    "peter-lichtenbaum",
+    "bernard-kritzer",
+    "christopher-padilla",
+    "daniel-brinza",
+    "eric-hirschhorn",
+    "jennifer-thornton",
+    "john-despres",
+    "juan-millan",
+    "karen-nies-vogel",
+    "wilbur-ross"
+   ],
+   "arithmetic": "sum of documents_2022_2025"
+  },
+  "cy1": {
+   "value": "2022-03-09",
+   "format": "year",
+   "shown": "2022",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler"
+   ],
+   "arithmetic": "the one value of first_published over rows where {\"signer_id\": \"thea-rozman-kendler\"}"
+  },
+  "cy2": {
+   "value": "2025-02-14",
+   "format": "year",
+   "shown": "2025",
+   "source": "chip-rule-signers",
+   "rows": [
+    "matthew-borman"
+   ],
+   "arithmetic": "the one value of last_published over rows where {\"signer_id\": \"matthew-borman\"}"
+  },
+  "r1.official": {
+   "value": "Thea Rozman Kendler",
+   "format": "raw",
+   "shown": "Thea Rozman Kendler",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler"
+   ],
+   "arithmetic": "column official of row 1 in the table's order"
+  },
+  "r1.documents_2022_2025": {
+   "value": "18",
+   "format": "raw",
+   "shown": "18",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler"
+   ],
+   "arithmetic": "column documents_2022_2025 of row 1 in the table's order"
+  },
+  "r1.private_after": {
+   "value": "Mayer Brown, partner",
+   "format": "raw",
+   "shown": "Mayer Brown, partner",
+   "source": "chip-rule-signers",
+   "rows": [
+    "thea-rozman-kendler"
+   ],
+   "arithmetic": "column private_after of row 1 in the table's order"
+  },
+  "r2.official": {
+   "value": "Matthew Borman",
+   "format": "raw",
+   "shown": "Matthew Borman",
+   "source": "chip-rule-signers",
+   "rows": [
+    "matthew-borman"
+   ],
+   "arithmetic": "column official of row 2 in the table's order"
+  },
+  "r2.documents_2022_2025": {
+   "value": "14",
+   "format": "raw",
+   "shown": "14",
+   "source": "chip-rule-signers",
+   "rows": [
+    "matthew-borman"
+   ],
+   "arithmetic": "column documents_2022_2025 of row 2 in the table's order"
+  },
+  "r2.private_after": {
+   "value": "Akin, senior counsel",
+   "format": "raw",
+   "shown": "Akin, senior counsel",
+   "source": "chip-rule-signers",
+   "rows": [
+    "matthew-borman"
+   ],
+   "arithmetic": "column private_after of row 2 in the table's order"
+  },
+  "r3.official": {
+   "value": "Alan Estevez",
+   "format": "raw",
+   "shown": "Alan Estevez",
+   "source": "chip-rule-signers",
+   "rows": [
+    "alan-estevez"
+   ],
+   "arithmetic": "column official of row 3 in the table's order"
+  },
+  "r3.documents_2022_2025": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "chip-rule-signers",
+   "rows": [
+    "alan-estevez"
+   ],
+   "arithmetic": "column documents_2022_2025 of row 3 in the table's order"
+  },
+  "r3.private_after": {
+   "value": "Covington, senior advisor",
+   "format": "raw",
+   "shown": "Covington, senior advisor",
+   "source": "chip-rule-signers",
+   "rows": [
+    "alan-estevez"
+   ],
+   "arithmetic": "column private_after of row 3 in the table's order"
+  }
+ }
+}

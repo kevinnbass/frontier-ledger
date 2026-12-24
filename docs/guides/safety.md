@@ -2,7 +2,7 @@
 
 > Grants for work on AI safety, by funder and recipient.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 17 short analyses, each with the tables behind it. This guide lists 15 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 18 short analyses, each with the tables behind it. This guide lists 16 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -115,6 +115,12 @@ That compares pay at 20 AI charities with pay at others of their size in their o
 
 - [safety-group-pay-compared](https://kevinnbass.github.io/frontier-ledger/data/tables/safety-group-pay-compared.md): One AI charity and its best-paid full-time officer in a year that ended in 2024. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/safety-group-pay-compared.csv), 21 rows)
 - [safety-group-pay](https://kevinnbass.github.io/frontier-ledger/data/tables/safety-group-pay.md): One person on one return of an AI group or funder. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/safety-group-pay.csv), 1208 rows)
+
+### [Three state laws make large AI developers guard only the model weights they have not released](https://kevinnbass.github.io/frontier-ledger/analysis/open-weights-in-ai-laws.html)
+
+Weights are the numbers an AI model has learned. Whoever has them can run and change the model without its maker. This page lists 22 legal texts in which their release changes what is asked.
+
+- [model-weights-in-law](https://kevinnbass.github.io/frontier-ledger/data/tables/model-weights-in-law.md): One law, rule or bill in which releasing a model’s weights changes what is asked. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/model-weights-in-law.csv), 22 rows)
 
 ## Other subjects
 

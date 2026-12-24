@@ -109,6 +109,26 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8287"
       }
     ],
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "S001211",
+        "member": "Greg Stanton",
+        "party": "D",
+        "state": "AZ",
+        "chamber": "House",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "10",
+        "sponsored": "0",
+        "signs_now": "yes",
+        "signed_this_congress": "7",
+        "sponsored_this_congress": "0",
+        "title_this_congress": "yes",
+        "export_signed": "6",
+        "first_signed": "2021-02-05",
+        "rank_this_congress": "156"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4692",
@@ -622,6 +642,33 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-HR8287",
+        "congress": "119",
+        "bill": "H.R. 8287",
+        "name": "Semiconductor Controls Effectiveness Act",
+        "title": "Semiconductor Controls Effectiveness Act of 2026",
+        "part": "Enforcement",
+        "sponsor_id": "S001211",
+        "sponsor": "Greg Stanton",
+        "party": "D",
+        "introduced": "2026-04-15",
+        "print_read": "as introduced",
+        "committee_day": "2026-04-22",
+        "committee_vote": "43 to 0",
+        "bill_words": "829",
+        "words_in_house_defense_bill": "109",
+        "house_defense_sections": "§ 10322",
+        "words_in_s6088": "109",
+        "s6088_sections": "§ 5",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8287ih/xml/BILLS-119hr8287ih.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8287.xml",
+        "text_sha256": "4d3d8468608708d9e3b7c97472c0dac35a6846e8097523befe0f373db74d5cb9",
+        "saved_day": "2026-12-23"
       }
     ],
     "chip-group": [

@@ -13,11 +13,11 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 A guide gives every short analysis of its subject by headline and, under it, the tables behind it: what one row is, the number of rows and the addresses.
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) (28 analyses, 39 tables): Gifts, refunds and ads in campaign records, and who received the money.
-- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) (14 analyses, 25 tables): Bills and subjects named in lobbying reports.
-- [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) (20 analyses, 26 tables): Who testified, what the bills say and who sponsored them.
-- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) (10 analyses, 15 tables): Licences, bills and claims about AI chips sold abroad.
-- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) (9 analyses, 18 tables): What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
-- [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) (17 analyses, 15 tables): Grants for work on AI safety, by funder and recipient.
+- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) (18 analyses, 31 tables): Bills and subjects named in lobbying reports.
+- [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) (23 analyses, 31 tables): Who testified, what the bills say and who sponsored them.
+- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) (13 analyses, 20 tables): Licences, bills and claims about AI chips sold abroad.
+- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) (13 analyses, 25 tables): What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
+- [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) (18 analyses, 16 tables): Grants for work on AI safety, by funder and recipient.
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) (14 analyses, 20 tables): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md) (5 analyses, 7 tables): What news reports and public statements say, and the sources they give.
 
@@ -34,15 +34,15 @@ A guide gives every short analysis of its subject by headline and, under it, the
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (60253112 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (73773056 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 329 tables.
-- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 52 tables).
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (65615686 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (80871424 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 360 tables.
+- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 54 tables).
 
 ## Joining and adding up
 
 - Read the [guide to joins and limits](data/README.md) before summing or joining. Each table page gives its joins, with the rows that match and the rows that do not.
-- `bioguide` joins 46 tables to [members](data/tables/members.md).
+- `bioguide` joins 47 tables to [members](data/tables/members.md).
 - `organization_id` joins 35 tables to [organizations](data/tables/organizations.md).
 - `person_id` joins 10 tables to [people](data/tables/people.md).
 - `congress` and `bill` together join 9 tables to [ai-bills](data/tables/ai-bills.md).
@@ -271,6 +271,37 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 - [entity-list-china-names](data/tables/entity-list-china-names.md): One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List. ([CSV](data/tables/entity-list-china-names.csv), 1189 rows)
 - [entity-list-china-years](data/tables/entity-list-china-years.md): One year of additions to and removals from the Entity List. ([CSV](data/tables/entity-list-china-years.csv), 30 rows)
 - [entity-list-china-days](data/tables/entity-list-china-days.md): One day on which names in China or Hong Kong went on the Entity List. ([CSV](data/tables/entity-list-china-days.csv), 86 rows)
+- [chip-bill-path](data/tables/chip-bill-path.md): One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088. ([CSV](data/tables/chip-bill-path.csv), 21 rows)
+- [chip-bill-sections](data/tables/chip-bill-sections.md): One section of the House defense bill H.R. 11244, with the words that also stand in S. 6088. ([CSV](data/tables/chip-bill-sections.csv), 16 rows)
+- [chip-bill-steps](data/tables/chip-bill-steps.md): One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088. ([CSV](data/tables/chip-bill-steps.csv), 8 rows)
+- [chip-export-conditions](data/tables/chip-export-conditions.md): One change of 2026 to the U.S. export rules for advanced chips, chip know-how or AI model weights, one repeat of an older rule, or one date set for later. ([CSV](data/tables/chip-export-conditions.csv), 26 rows)
+- [chip-control-costs](data/tables/chip-control-costs.md): One dollar amount that a company tied to U.S. export limits in a filing with the Securities and Exchange Commission. ([CSV](data/tables/chip-control-costs.csv), 17 rows)
+- [chip-money-benefits](data/tables/chip-money-benefits.md): One award, receipt, booked sum, tax credit, loan or licensed sale of one firm. ([CSV](data/tables/chip-money-benefits.csv), 40 rows)
+- [ai-chip-bills-since-2013](data/tables/ai-chip-bills-since-2013.md): One bill or resolution in Congress since 2013 with a provision on AI or on export controls. ([CSV](data/tables/ai-chip-bills-since-2013.csv), 1188 rows)
+- [ai-chip-bill-roles](data/tables/ai-chip-bill-roles.md): One member’s signature on one AI or export control bill, as sponsor or cosponsor. ([CSV](data/tables/ai-chip-bill-roles.csv), 10499 rows)
+- [ai-chip-bills-by-congress](data/tables/ai-chip-bills-by-congress.md): One two-year Congress, with its AI bills by sponsor and result, its export control bills, and all bills and resolutions introduced. ([CSV](data/tables/ai-chip-bills-by-congress.csv), 7 rows)
+- [ai-chip-bill-members](data/tables/ai-chip-bill-members.md): One member of Congress, past or present, who signed at least one AI or export control bill since 2013. ([CSV](data/tables/ai-chip-bill-members.csv), 985 rows)
+- [ai-bill-committee-votes](data/tables/ai-bill-committee-votes.md): One committee vote of the 119th Congress to approve an AI or export control bill. ([CSV](data/tables/ai-bill-committee-votes.csv), 90 rows)
+- [ai-bill-backer-positions](data/tables/ai-bill-backer-positions.md): One member who had signed an AI or export control bill before their committee voted on it in the 119th Congress. ([CSV](data/tables/ai-bill-backer-positions.csv), 359 rows)
+- [ai-bill-backers-on-the-floor](data/tables/ai-bill-backers-on-the-floor.md): One backer of an AI or export control bill and their vote when the House passed it, for bills a committee had approved. ([CSV](data/tables/ai-bill-backers-on-the-floor.csv), 57 rows)
+- [ai-chip-bill-lobbying](data/tables/ai-chip-bill-lobbying.md): One AI or chip export bill in Congress since 2013, with the lobbying clients whose federal reports print its number. ([CSV](data/tables/ai-chip-bill-lobbying.csv), 1202 rows)
+- [ai-chip-bill-lobbying-clients](data/tables/ai-chip-bill-lobbying-clients.md): One bill and one lobbying client whose federal reports print its number. ([CSV](data/tables/ai-chip-bill-lobbying-clients.csv), 12863 rows)
+- [frontier-act-clients](data/tables/frontier-act-clients.md): One lobbying client whose report for the third quarter of 2026 names the FRONTIER Act or a bill called much like it. ([CSV](data/tables/frontier-act-clients.csv), 29 rows)
+- [anthropic-bills-other-clients](data/tables/anthropic-bills-other-clients.md): One bill named by number in Anthropic’s federal lobbying reports, with the other clients that named it. ([CSV](data/tables/anthropic-bills-other-clients.csv), 41 rows)
+- [anthropic-state-lobbying](data/tables/anthropic-state-lobbying.md): One state whose lobbying register lists Anthropic. ([CSV](data/tables/anthropic-state-lobbying.csv), 18 rows)
+- [ai-companies-in-state-registers](data/tables/ai-companies-in-state-registers.md): One state lobbying list, with whether it shows Anthropic and other AI companies. ([CSV](data/tables/ai-companies-in-state-registers.csv), 33 rows)
+- [anthropic-state-bills](data/tables/anthropic-state-bills.md): One bill that a state lobbying register or report ties to Anthropic. ([CSV](data/tables/anthropic-state-bills.csv), 32 rows)
+- [state-bill-positions](data/tables/state-bill-positions.md): One bill in Nebraska or Colorado, with the word the register prints for each company. ([CSV](data/tables/state-bill-positions.csv), 7 rows)
+- [state-ai-size-lines](data/tables/state-ai-size-lines.md): One state AI bill whose text sets a line by size or exempts small business. ([CSV](data/tables/state-ai-size-lines.csv), 77 rows)
+- [state-ai-size-changes](data/tables/state-ai-size-changes.md): One change of a size line, between versions of a bill or by a later law. ([CSV](data/tables/state-ai-size-changes.csv), 29 rows)
+- [state-ai-bills-by-state](data/tables/state-ai-bills-by-state.md): One state, with the AI bills this site read and those that set a size line. ([CSV](data/tables/state-ai-bills-by-state.csv), 43 rows)
+- [model-weights-in-law](data/tables/model-weights-in-law.md): One law, rule or bill in which releasing a model’s weights changes what is asked. ([CSV](data/tables/model-weights-in-law.csv), 22 rows)
+- [chip-rule-signers](data/tables/chip-rule-signers.md): One official who signed a chip export document of the Federal Register, with a private job before or after on record. ([CSV](data/tables/chip-rule-signers.csv), 24 rows)
+- [chip-rule-documents](data/tables/chip-rule-documents.md): One document of the Federal Register on exports of chips, chipmaking equipment or fast computers, with the official who signed it. ([CSV](data/tables/chip-rule-documents.csv), 123 rows)
+- [diffusion-rule-meetings](data/tables/diffusion-rule-meetings.md): One meeting of the Office of Information and Regulatory Affairs on the AI Diffusion rule or on a chip rule of October 2023, held or missed. ([CSV](data/tables/diffusion-rule-meetings.csv), 7 rows)
+- [chip-rule-meeting-counts](data/tables/chip-rule-meeting-counts.md): One chip export rule number with the meetings that the office lists for it. ([CSV](data/tables/chip-rule-meeting-counts.csv), 7 rows)
+- [ai-penalties](data/tables/ai-penalties.md): One case with an amount ordered, agreed or paid, or one law written for AI with no payment found. ([CSV](data/tables/ai-penalties.csv), 14 rows)
+- [chip-smuggling-cases](data/tables/chip-smuggling-cases.md): One person or company named by the Justice Department in a case about AI chips sent to China. ([CSV](data/tables/chip-smuggling-cases.csv), 18 rows)
 
 ### bills (`#/bills`)
 
@@ -544,6 +575,10 @@ Bills and subjects named in lobbying reports.
 - [AI and tech companies reported $11.9 million for presidential foundations, nearly all from Apple and Palantir](analysis/ai-company-library-gifts.html): Presidential foundations. Table [ai-company-library-gifts](data/tables/ai-company-library-gifts.md).
 - [OpenAI reported $1.8 million for California lobbying in 2026 through September, Anthropic $161,110.36](analysis/california-ai-lobbying.html): California lobbying. Table [state-ai-lobbying-years](data/tables/state-ai-lobbying-years.md).
 - [100 organizations reported lobbying on California’s SB 1047, an AI safety bill](analysis/state-ai-safety-bill-lobbying.html): State AI safety bills. Table [state-ai-lobbying-bills](data/tables/state-ai-lobbying-bills.md).
+- [Lobbying reports name 855 of 1,202 AI and chip export bills. Outside the large packages, data privacy leads](analysis/lobbied-ai-bills.html): AI bills in lobbying reports. Table [ai-chip-bill-lobbying](data/tables/ai-chip-bill-lobbying.md).
+- [25 lobbying clients named the FRONTIER Act by number. Anthropic is the only AI lab among them](analysis/who-lobbied-on-the-frontier-act.html): The FRONTIER Act in lobbying reports. Table [frontier-act-clients](data/tables/frontier-act-clients.md).
+- [Other lobbying clients also named 39 of the 41 bills in Anthropic’s federal lobbying reports](analysis/anthropic-bills-other-clients.html): Anthropic’s bills. Table [anthropic-bills-other-clients](data/tables/anthropic-bills-other-clients.md).
+- [Anthropic is on the lobbying register of 18 states. Four of the registers tie it to a bill](analysis/anthropic-in-state-capitols.html): State capitols. Table [anthropic-state-lobbying](data/tables/anthropic-state-lobbying.md).
 - [At least 209 clients named data centers in lobbying reports from January to September 2026, up from 16 in 2023](analysis/data-center-lobbying.html): Data centers in Washington. Table [data-center-lobbying-by-year](data/tables/data-center-lobbying-by-year.md).
 - [All 33 of Anthropic’s outside lobbyists have other clients, and so do all 80 of Google’s](analysis/anthropics-lobbyists-other-clients.html): Anthropic’s lobbyists. Table [anthropic-firms-technology-clients](data/tables/anthropic-firms-technology-clients.md).
 - [Chinese technology companies reported spending $20.6 million on their own federal lobbying in 2025](analysis/chinese-tech-lobbying.html): Lobbying from abroad. Table [foreign-technology-lobbying](data/tables/foreign-technology-lobbying.md).
@@ -571,6 +606,9 @@ Who testified, what the bills say and who sponsored them.
 - [Companies had 175 of 664 witness places at hearings on AI or chips, think tanks and nonprofits 154](analysis/who-testifies-on-ai.html): Witnesses on AI. Table [ai-witness-kinds](data/tables/ai-witness-kinds.md).
 - [Only seven AI or chip export bills had their own recorded vote in the full House or Senate, and all passed](analysis/how-congress-voted-on-ai.html): Votes in Congress. Table [ai-roll-call-votes](data/tables/ai-roll-call-votes.md).
 - [On seven AI and chip export bills, 92% of Republican votes and more than 99% of Democratic votes were yes](analysis/ai-votes-by-party.html): Votes in Congress. Table [ai-roll-call-votes](data/tables/ai-roll-call-votes.md).
+- [AI bills in Congress: 22 in 2017–18, 515 in 2025–26. Six of the 515 became law](analysis/ai-bills-since-2013.html): AI bills in Congress. Table [ai-chip-bills-by-congress](data/tables/ai-chip-bills-by-congress.md).
+- [500 of 533 voting members of Congress have signed a bill with AI provisions in this Congress](analysis/members-behind-ai-bills.html): Who signs AI bills. Table [ai-chip-bill-members](data/tables/ai-chip-bill-members.md).
+- [Backers of AI and export control bills voted yes in committee 224 times in this Congress and never no](analysis/backers-in-committee.html): Backers in committee. Table [ai-bill-backers-on-the-floor](data/tables/ai-bill-backers-on-the-floor.md).
 - [109 House members’ offices have bought ChatGPT, Claude or Grok; the House paid $2.9 million for Copilot](analysis/house-offices-buy-ai.html): AI bought with public money. Table [house-ai-by-quarter](data/tables/house-ai-by-quarter.md).
 - [67 bills in this Congress have data centers in the title, and 65 of them came in 2026](analysis/data-center-bills.html): Data centers in Congress. Table [data-center-bills](data/tables/data-center-bills.md).
 
@@ -587,6 +625,9 @@ Licences, bills and claims about AI chips sold abroad.
 - [The panel that put seven firms on the export control list can take them off only by unanimous vote](analysis/entity-list-vote-rule.html): Entity List. Table [entity-list-vote-rule](data/tables/entity-list-vote-rule.md).
 - [Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence](analysis/nvidia-ecosystem-warning.html): Nvidia filings. Table [nvidia-ecosystem-warning](data/tables/nvidia-ecosystem-warning.md).
 - [11 of 24 Senate Banking members cosponsor the chip location bill sent to them on May 8, 2025](analysis/chip-bill-in-committee.html): Chip Security Act. Table [chip-bill-in-committee](data/tables/chip-bill-in-committee.md).
+- [Chip rules passed the House 331 to 0, days after a defense bill failed](analysis/how-the-chip-bill-passed.html): Chip export bill. Table [chip-bill-steps](data/tables/chip-bill-steps.md).
+- [The numbers that define a controlled AI chip did not change in 2026](analysis/chip-export-rules-by-date.html): Chip export rules. Table [chip-export-conditions](data/tables/chip-export-conditions.md).
+- [Nvidia’s $4.5 billion chip charge came from a government notice, not a published rule](analysis/what-the-chip-rules-cost.html): Cost of chip rules. Table [chip-control-costs](data/tables/chip-control-costs.md).
 - [The U.S. put 249 names in China on its trade blacklist in 2024, a record. In 2026 it has added three](analysis/entity-list-by-year.html): The export blacklist. Table [entity-list-china-years](data/tables/entity-list-china-years.md).
 
 ### The government and AI
@@ -601,6 +642,10 @@ What agencies buy and use, who met White House officials, who answered requests 
 - [White House logs show at least 175 meetings with people from 22 AI companies, funders and policy groups](analysis/white-house-ai-visits.html): White House visitor logs. Table [wh-ai-visits-by-organization](data/tables/wh-ai-visits-by-organization.md).
 - [In their 2025 AI lists, 42 federal agencies name Copilot, 26 ChatGPT or OpenAI and 12 Claude](analysis/agency-ai-use-cases.html): AI in federal agencies. Table [agency-ai-names-by-year](data/tables/agency-ai-names-by-year.md).
 - [At least six agencies updated their 2025 AI lists in 2026. Their 15 mentions of Claude are unchanged](analysis/claude-in-later-lists.html): AI in federal agencies. Table [claude-order-and-list-dates](data/tables/claude-order-and-list-dates.md).
+- [77 of 456 state AI bills set a size line. In 20 the line moved, and in 13 of them firms were let off](analysis/state-ai-bills-size-lines.html): State AI bills. Table [state-ai-size-changes](data/tables/state-ai-size-changes.md).
+- [Two officials signed 32 of 35 chip export documents. They and their chief later joined law firms](analysis/chip-rule-signers.html): Chip rule signers. Table [chip-rule-signers](data/tables/chip-rule-signers.md).
+- [Two outside parties met the White House on the AI Diffusion rule, and a third on undoing it](analysis/who-met-on-the-diffusion-rule.html): AI Diffusion rule. Table [diffusion-rule-meetings](data/tables/diffusion-rule-meetings.md).
+- [Texas got $1.2 billion from Meta and Google under privacy and consumer laws, not AI laws](analysis/ai-penalties-paid.html): Penalties. Table [ai-penalties](data/tables/ai-penalties.md).
 - [Oregon spared Amazon, Meta, Google and Apple an estimated $314.1 million in tax on rural data centers](analysis/data-center-tax-breaks.html): Tax breaks for data centers. Table [oregon-data-center-tax-breaks](data/tables/oregon-data-center-tax-breaks.md).
 
 ### AI safety funding
@@ -624,6 +669,7 @@ Grants for work on AI safety, by funder and recipient.
 - [Of 27 AI nonprofits with returns for both years, 10 took in over $10 million for 2025, up from four for 2024](analysis/safety-group-income.html): Tax returns of AI nonprofits. Table [safety-group-returns](data/tables/safety-group-returns.md).
 - [22 of 39 AI nonprofits held less than two years of spending](analysis/safety-group-reserves.html): Tax returns of AI nonprofits. Table [safety-group-returns](data/tables/safety-group-returns.md).
 - [For 2024, best-paid officers at AI charities had a median of $191,230; in the same state and size, $166,503](analysis/safety-group-pay.html): Tax returns of AI nonprofits. Table [safety-group-pay-compared](data/tables/safety-group-pay-compared.md).
+- [Three state laws make large AI developers guard only the model weights they have not released](analysis/open-weights-in-ai-laws.html): Open models. Table [model-weights-in-law](data/tables/model-weights-in-law.md).
 
 ### The companies’ own rules and shares
 

@@ -19,6 +19,26 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/K000375.jpg"
   },
   "tables": {
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "K000375",
+        "member": "William R. Keating",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "7",
+        "sponsored": "0",
+        "signs_now": "yes",
+        "signed_this_congress": "2",
+        "sponsored_this_congress": "0",
+        "title_this_congress": "no",
+        "export_signed": "7",
+        "first_signed": "2021-02-05",
+        "rank_this_congress": "393"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2032",
@@ -220,6 +240,29 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-HR10912",
+        "congress": "119",
+        "bill": "H.R. 10912",
+        "name": "European investment in Ukraine’s defense",
+        "title": "Fast Tracking European Investment in Ukraine’s Defense Act",
+        "part": "Other",
+        "sponsor_id": "K000375",
+        "sponsor": "William Keating",
+        "party": "D",
+        "introduced": "2026-10-26",
+        "print_read": "as introduced",
+        "bill_words": "523",
+        "words_in_house_defense_bill": "0",
+        "words_in_s6088": "0",
+        "carried": "nothing",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10912ih/xml/BILLS-119hr10912ih.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10912.xml",
+        "text_sha256": "d1d66ec2af6e835b7796f6229624a7d03fb8658b9bb471f6f37e57c52ee6b24c",
+        "saved_day": "2026-12-23"
       }
     ],
     "employer-comparison": [

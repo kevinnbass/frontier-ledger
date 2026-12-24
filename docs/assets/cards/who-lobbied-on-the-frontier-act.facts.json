@@ -1,0 +1,472 @@
+{
+ "card": "who-lobbied-on-the-frontier-act",
+ "files_read": {
+  "data/tables/frontier-act-clients.csv": "f4baef0ec73f392274b97895085d88679904b883e2eb42cf657581c30dfb8789"
+ },
+ "texts": [
+  "The FRONTIER Act in lobbying reports",
+  "25 lobbying clients named the FRONTIER Act by number. One is an AI lab",
+  "25",
+  "clients whose reports print the bill’s number",
+  "Clients by kind",
+  "Trade and professional groups",
+  "9",
+  "Nonprofit and advocacy groups",
+  "7",
+  "Other companies and health plans",
+  "6",
+  "AI lab: Anthropic",
+  "1",
+  "Labor federation: AFL-CIO",
+  "1",
+  "State law commission",
+  "1",
+  "Federal lobbying register, lda.gov.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "seen": {
+   "value": 25,
+   "format": "int",
+   "shown": "25",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201",
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707",
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734",
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413",
+    "100404",
+    "176236"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_count\": \"yes\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201",
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707",
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734",
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413",
+    "100404",
+    "176236"
+   ],
+   "arithmetic": "count of distinct kind"
+  },
+  "bar1.label": {
+   "value": "trade or professional group",
+   "format": "raw",
+   "shown": "trade or professional group",
+   "source": "frontier-act-clients",
+   "rows": [
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734"
+   ],
+   "arithmetic": "value of kind, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "Trade and professional groups",
+   "format": "raw",
+   "shown": "Trade and professional groups",
+   "source": "frontier-act-clients",
+   "rows": [
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734"
+   ],
+   "arithmetic": "the words the spec gives kind value trade or professional group"
+  },
+  "bar1.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "frontier-act-clients",
+   "rows": [
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734"
+   ],
+   "arithmetic": "count of rows where kind is trade or professional group"
+  },
+  "bar1.count": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "frontier-act-clients",
+   "rows": [
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734"
+   ],
+   "arithmetic": "count of rows where kind is trade or professional group"
+  },
+  "trade": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "frontier-act-clients",
+   "rows": [
+    "67260",
+    "74562",
+    "110754",
+    "146969",
+    "134220",
+    "134255",
+    "134269",
+    "156026",
+    "201734"
+   ],
+   "arithmetic": "count of rows where kind is trade or professional group"
+  },
+  "bar2.label": {
+   "value": "nonprofit or advocacy group",
+   "format": "raw",
+   "shown": "nonprofit or advocacy group",
+   "source": "frontier-act-clients",
+   "rows": [
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413"
+   ],
+   "arithmetic": "value of kind, rank 2 by size"
+  },
+  "bar2.words": {
+   "value": "Nonprofit and advocacy groups",
+   "format": "raw",
+   "shown": "Nonprofit and advocacy groups",
+   "source": "frontier-act-clients",
+   "rows": [
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413"
+   ],
+   "arithmetic": "the words the spec gives kind value nonprofit or advocacy group"
+  },
+  "bar2.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "frontier-act-clients",
+   "rows": [
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413"
+   ],
+   "arithmetic": "count of rows where kind is nonprofit or advocacy group"
+  },
+  "bar2.count": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "frontier-act-clients",
+   "rows": [
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413"
+   ],
+   "arithmetic": "count of rows where kind is nonprofit or advocacy group"
+  },
+  "non": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "frontier-act-clients",
+   "rows": [
+    "102662",
+    "67891",
+    "74573",
+    "70193",
+    "193732",
+    "66471",
+    "75413"
+   ],
+   "arithmetic": "count of rows where kind is nonprofit or advocacy group"
+  },
+  "bar3.label": {
+   "value": "other company or health plan",
+   "format": "raw",
+   "shown": "other company or health plan",
+   "source": "frontier-act-clients",
+   "rows": [
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707"
+   ],
+   "arithmetic": "value of kind, rank 3 by size"
+  },
+  "bar3.words": {
+   "value": "Other companies and health plans",
+   "format": "raw",
+   "shown": "Other companies and health plans",
+   "source": "frontier-act-clients",
+   "rows": [
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707"
+   ],
+   "arithmetic": "the words the spec gives kind value other company or health plan"
+  },
+  "bar3.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "frontier-act-clients",
+   "rows": [
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707"
+   ],
+   "arithmetic": "count of rows where kind is other company or health plan"
+  },
+  "bar3.count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "frontier-act-clients",
+   "rows": [
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707"
+   ],
+   "arithmetic": "count of rows where kind is other company or health plan"
+  },
+  "comp": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "frontier-act-clients",
+   "rows": [
+    "152847",
+    "201038",
+    "127757",
+    "199618",
+    "177668",
+    "149707"
+   ],
+   "arithmetic": "count of rows where kind is other company or health plan"
+  },
+  "bar4.label": {
+   "value": "AI company",
+   "format": "raw",
+   "shown": "AI company",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201"
+   ],
+   "arithmetic": "value of kind, rank 4 by size"
+  },
+  "bar4.words": {
+   "value": "AI lab: Anthropic",
+   "format": "raw",
+   "shown": "AI lab: Anthropic",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201"
+   ],
+   "arithmetic": "the words the spec gives kind value AI company"
+  },
+  "bar4.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201"
+   ],
+   "arithmetic": "count of rows where kind is AI company"
+  },
+  "bar4.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201"
+   ],
+   "arithmetic": "count of rows where kind is AI company"
+  },
+  "one_ai": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "59201"
+   ],
+   "arithmetic": "count of rows where kind is AI company"
+  },
+  "bar5.label": {
+   "value": "labor federation",
+   "format": "raw",
+   "shown": "labor federation",
+   "source": "frontier-act-clients",
+   "rows": [
+    "100404"
+   ],
+   "arithmetic": "value of kind, rank 5 by size"
+  },
+  "bar5.words": {
+   "value": "Labor federation: AFL-CIO",
+   "format": "raw",
+   "shown": "Labor federation: AFL-CIO",
+   "source": "frontier-act-clients",
+   "rows": [
+    "100404"
+   ],
+   "arithmetic": "the words the spec gives kind value labor federation"
+  },
+  "bar5.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "100404"
+   ],
+   "arithmetic": "count of rows where kind is labor federation"
+  },
+  "bar5.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "100404"
+   ],
+   "arithmetic": "count of rows where kind is labor federation"
+  },
+  "bar6.label": {
+   "value": "state law commission",
+   "format": "raw",
+   "shown": "state law commission",
+   "source": "frontier-act-clients",
+   "rows": [
+    "176236"
+   ],
+   "arithmetic": "value of kind, rank 6 by size"
+  },
+  "bar6.words": {
+   "value": "State law commission",
+   "format": "raw",
+   "shown": "State law commission",
+   "source": "frontier-act-clients",
+   "rows": [
+    "176236"
+   ],
+   "arithmetic": "the words the spec gives kind value state law commission"
+  },
+  "bar6.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "176236"
+   ],
+   "arithmetic": "count of rows where kind is state law commission"
+  },
+  "bar6.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "frontier-act-clients",
+   "rows": [
+    "176236"
+   ],
+   "arithmetic": "count of rows where kind is state law commission"
+  }
+ }
+}

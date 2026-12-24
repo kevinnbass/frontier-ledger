@@ -300,6 +300,26 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3150"
       }
     ],
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "B001299",
+        "member": "Jim Banks",
+        "party": "R",
+        "state": "IN",
+        "chamber": "Senate",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "20",
+        "sponsored": "4",
+        "signs_now": "yes",
+        "signed_this_congress": "17",
+        "sponsored_this_congress": "4",
+        "title_this_congress": "yes",
+        "export_signed": "16",
+        "first_signed": "2020-10-20",
+        "rank_this_congress": "27"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4583",
@@ -1031,6 +1051,54 @@
         "bill_file_date": "2026-11-17",
         "file_checked": "2026-12-23",
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-S4456",
+        "congress": "119",
+        "bill": "S. 4456",
+        "name": "AI OVERWATCH Act",
+        "title": "AI OVERWATCH Act",
+        "part": "Licenses for AI chips",
+        "sponsor_id": "B001299",
+        "sponsor": "Jim Banks",
+        "party": "R",
+        "introduced": "2026-04-30",
+        "print_read": "as introduced",
+        "bill_words": "2869",
+        "words_in_house_defense_bill": "1089",
+        "house_defense_sections": "§ 10303; § 10316; § 10321",
+        "words_in_s6088": "1061",
+        "s6088_sections": "§ 2; § 4; § 6",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4456is/xml/BILLS-119s4456is.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4456.xml",
+        "text_sha256": "fc1304cba0aaf1d8e14bc09f6488f5d2ea388e3504e99d832af09de3226a30be",
+        "saved_day": "2026-12-23"
+      },
+      {
+        "measure_id": "us-119-S3150",
+        "congress": "119",
+        "bill": "S. 3150",
+        "name": "GAIN AI Act",
+        "title": "GAIN AI Act of 2025",
+        "part": "Licenses for AI chips",
+        "sponsor_id": "B001299",
+        "sponsor": "Jim Banks",
+        "party": "R",
+        "introduced": "2025-11-06",
+        "print_read": "as introduced",
+        "bill_words": "1867",
+        "words_in_house_defense_bill": "208",
+        "house_defense_sections": "§ 10321",
+        "words_in_s6088": "208",
+        "s6088_sections": "§ 2",
+        "carried": "definitions only",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3150is/xml/BILLS-119s3150is.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3150.xml",
+        "text_sha256": "07211995798ebdd9f1482a3d9b916a802f8eacca9b1f210948583b70a4c668c1",
+        "saved_day": "2026-12-23"
       }
     ],
     "chip-bill-versions": [

@@ -2,7 +2,7 @@
 
 > Bills and subjects named in lobbying reports.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 14 short analyses, each with the tables behind it. This guide lists 25 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 18 short analyses, each with the tables behind it. This guide lists 31 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -74,6 +74,32 @@ OpenAI’s sum is mostly payments to one group: $1,681,385.60 went to the Parent
 Another California bill, SB 53, was named by 59, and New York’s RAISE Act by 42. A report names a bill. It does not say which side the filer took.
 
 - [state-ai-lobbying-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-bills.md): One company or group that reported lobbying on SB 1047, SB 53 or New York’s RAISE Act. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-bills.csv), 201 rows)
+
+### [Lobbying reports name 855 of 1,202 AI and chip export bills. Outside the large packages, data privacy leads](https://kevinnbass.github.io/frontier-ledger/analysis/lobbied-ai-bills.html)
+
+This site looked for the number of every AI and chip export bill since 2013 in the federal lobbying register, through the third quarter of 2026. A client is the company or group a report was filed for. A report names a bill. It need not show a side. A bill is on the list if any part of it deals with AI or with export controls that cover chips.
+
+- [ai-chip-bill-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bill-lobbying.md): One AI or chip export bill in Congress since 2013, with the lobbying clients whose federal reports print its number. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bill-lobbying.csv), 1202 rows)
+
+### [25 lobbying clients named the FRONTIER Act by number. Anthropic is the only AI lab among them](https://kevinnbass.github.io/frontier-ledger/analysis/who-lobbied-on-the-frontier-act.html)
+
+The FRONTIER Act, H.R. 9925, would set oversight, independent evaluation and reporting rules for developers of the most advanced AI models. It was introduced on July 23, 2026. These are the clients whose lobbying reports for the third quarter of 2026 print its number.
+
+- [frontier-act-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/frontier-act-clients.md): One lobbying client whose report for the third quarter of 2026 names the FRONTIER Act or a bill called much like it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/frontier-act-clients.csv), 29 rows)
+
+### [Other lobbying clients also named 39 of the 41 bills in Anthropic’s federal lobbying reports](https://kevinnbass.github.io/frontier-ledger/analysis/anthropic-bills-other-clients.html)
+
+This site took every bill number in Anthropic’s federal lobbying reports from 2023 Q1 to 2026 Q3, and counted the other clients whose reports name the same bill. The reports are those by Anthropic and by its outside firms.
+
+- [anthropic-bills-other-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-bills-other-clients.md): One bill named by number in Anthropic’s federal lobbying reports, with the other clients that named it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-bills-other-clients.csv), 41 rows)
+
+### [Anthropic is on the lobbying register of 18 states. Four of the registers tie it to a bill](https://kevinnbass.github.io/frontier-ledger/analysis/anthropic-in-state-capitols.html)
+
+A lobbying register shows who may speak to a state’s lawmakers for a company. It often does not show about which bill. This site read the lists up to Dec. 23, 2026.
+
+- [anthropic-state-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-state-lobbying.md): One state whose lobbying register lists Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-state-lobbying.csv), 18 rows)
+- [state-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/state-bill-positions.md): One bill in Nebraska or Colorado, with the word the register prints for each company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-bill-positions.csv), 7 rows)
+- [ai-companies-in-state-registers](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-companies-in-state-registers.md): One state lobbying list, with whether it shows Anthropic and other AI companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-companies-in-state-registers.csv), 33 rows)
 
 ### [At least 209 clients named data centers in lobbying reports from January to September 2026, up from 16 in 2023](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-lobbying.html)
 

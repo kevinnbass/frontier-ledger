@@ -2,7 +2,7 @@
 
 > Who testified, what the bills say and who sponsored them.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 20 short analyses, each with the tables behind it. This guide lists 26 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 23 short analyses, each with the tables behind it. This guide lists 31 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -121,6 +121,26 @@ All seven votes needed two-thirds to pass. Republicans cast 115 of the 122 no vo
 - Shows [ai-roll-call-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-roll-call-votes.md): One recorded vote in the House or Senate on AI or chip exports since January 2019. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-roll-call-votes.csv), 11 rows). Listed above under “Only seven AI or chip export bills had their own recorded vote in the full House or Senate, and all passed”.
 - [house-shortcut-votes-by-party](https://kevinnbass.github.io/frontier-ledger/data/tables/house-shortcut-votes-by-party.md): One party’s yes and no votes in House votes that used the two-thirds shortcut, on all subjects or on AI and chip export bills, over all days or in one period. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-shortcut-votes-by-party.csv), 18 rows)
 - [ai-member-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-member-votes.md): One member on one of the recorded votes in ai-roll-call-votes. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-member-votes.csv), 4422 rows)
+
+### [AI bills in Congress: 22 in 2017–18, 515 in 2025–26. Six of the 515 became law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-since-2013.html)
+
+A program searched every printed bill and resolution of seven Congresses. The hits were then judged by the rule below, 495 of the 1,003 AI bills by the program alone. The count runs to Dec. 21, 2026.
+
+- [ai-chip-bills-by-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-by-congress.md): One two-year Congress, with its AI bills by sponsor and result, its export control bills, and all bills and resolutions introduced. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-by-congress.csv), 7 rows)
+- [ai-chip-bills-since-2013](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-since-2013.md): One bill or resolution in Congress since 2013 with a provision on AI or on export controls. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-since-2013.csv), 1188 rows)
+
+### [500 of 533 voting members of Congress have signed a bill with AI provisions in this Congress](https://kevinnbass.github.io/frontier-ledger/analysis/members-behind-ai-bills.html)
+
+To sign means to introduce a bill as its sponsor or to join it as a cosponsor. Since 2017, 744 members, past and present, have signed at least one bill with AI provisions. The 533 are the voting members as of Nov. 26, 2026.
+
+- [ai-chip-bill-members](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bill-members.md): One member of Congress, past or present, who signed at least one AI or export control bill since 2013. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bill-members.csv), 985 rows)
+
+### [Backers of AI and export control bills voted yes in committee 224 times in this Congress and never no](https://kevinnbass.github.io/frontier-ledger/analysis/backers-in-committee.html)
+
+In 132 of these cases nobody on the committee voted no. In the other 92 someone did, but no backer. A backer is a sponsor or cosponsor who had signed the bill before the committee voted on it.
+
+- [ai-bill-backers-on-the-floor](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-backers-on-the-floor.md): One backer of an AI or export control bill and their vote when the House passed it, for bills a committee had approved. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-backers-on-the-floor.csv), 57 rows)
+- [ai-bill-committee-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-committee-votes.md): One committee vote of the 119th Congress to approve an AI or export control bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-committee-votes.csv), 90 rows)
 
 ### [109 House members’ offices have bought ChatGPT, Claude or Grok; the House paid $2.9 million for Copilot](https://kevinnbass.github.io/frontier-ledger/analysis/house-offices-buy-ai.html)
 

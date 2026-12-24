@@ -255,6 +255,26 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1705"
       }
     ],
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "C001095",
+        "member": "Tom Cotton",
+        "party": "R",
+        "state": "AR",
+        "chamber": "Senate",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "18",
+        "sponsored": "5",
+        "signs_now": "yes",
+        "signed_this_congress": "13",
+        "sponsored_this_congress": "5",
+        "title_this_congress": "yes",
+        "export_signed": "19",
+        "first_signed": "2019-09-26",
+        "rank_this_congress": "55"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2005",
@@ -1143,6 +1163,31 @@
         "bill_file_date": "2026-11-17",
         "file_checked": "2026-12-23",
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-S1705",
+        "congress": "119",
+        "bill": "S. 1705",
+        "name": "Chip Security Act",
+        "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products, and for other purposes",
+        "part": "Location checks on chips",
+        "sponsor_id": "C001095",
+        "sponsor": "Tom Cotton",
+        "party": "R",
+        "introduced": "2025-05-08",
+        "print_read": "as introduced",
+        "bill_words": "1561",
+        "words_in_house_defense_bill": "606",
+        "house_defense_sections": "§ 10302; § 10303; § 10306",
+        "words_in_s6088": "443",
+        "s6088_sections": "§ 4",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s1705is/xml/BILLS-119s1705is.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml",
+        "text_sha256": "a00b13652f0772f991e550b492b9b4c767486113c4068fc8b5d1416fe1074c2e",
+        "saved_day": "2026-12-23"
       }
     ],
     "chip-bill-versions": [

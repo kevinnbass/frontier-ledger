@@ -1,0 +1,236 @@
+{
+ "card": "ai-bills-since-2013",
+ "files_read": {
+  "data/tables/ai-chip-bills-by-congress.csv": "790f653d8389f69d2197c83544176444fb4545febf7855c7c0af59fe01a0f7ba"
+ },
+ "texts": [
+  "AI bills in Congress",
+  "AI bills in Congress: 22 in 2017–18, 515 now",
+  "515",
+  "AI bills in the Congress of 2025–26. By Dec. 23, 2026, six had become law.",
+  "AI bills introduced in each two-year Congress",
+  "2017–18",
+  "22",
+  "2019–20",
+  "86",
+  "2021–22",
+  "112",
+  "2023–24",
+  "268",
+  "2025–26",
+  "515",
+  "Share of all bills and resolutions: 0.16% then, 2.45% now.",
+  "Bill status files and bill texts, Government Publishing Office.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "a2": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "sum of ai_bills over rows where {\"congress\": \"115\"}"
+  },
+  "a": {
+   "value": 515,
+   "format": "int",
+   "shown": "515",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of ai_bills over rows where {\"congress\": \"119\"}"
+  },
+  "l_low": {
+   "value": 6,
+   "format": "words",
+   "shown": "six",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of became_law over rows where {\"congress\": \"119\"}"
+  },
+  "y2": {
+   "value": "2017–18",
+   "format": "raw",
+   "shown": "2017–18",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "the one value of years over rows where {\"congress\": \"115\"}"
+  },
+  "y": {
+   "value": "2025–26",
+   "format": "raw",
+   "shown": "2025–26",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of years over rows where {\"congress\": \"119\"}"
+  },
+  "r2": {
+   "value": "0.16",
+   "format": "raw",
+   "shown": "0.16",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "the one value of ai_per_100 over rows where {\"congress\": \"115\"}"
+  },
+  "r": {
+   "value": "2.45",
+   "format": "raw",
+   "shown": "2.45",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of ai_per_100 over rows where {\"congress\": \"119\"}"
+  },
+  "as_of": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of status_read over rows where {\"congress\": \"119\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115",
+    "116",
+    "117",
+    "118",
+    "119"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 1003,
+   "format": "int",
+   "shown": "1,003",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115",
+    "116",
+    "117",
+    "118",
+    "119"
+   ],
+   "arithmetic": "sum of ai_bills over all rows"
+  },
+  "bar1.label": {
+   "value": "2017–18",
+   "format": "raw",
+   "shown": "2017–18",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "column years of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "column ai_bills"
+  },
+  "bar2.label": {
+   "value": "2019–20",
+   "format": "raw",
+   "shown": "2019–20",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "column years of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 86,
+   "format": "int",
+   "shown": "86",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "column ai_bills"
+  },
+  "bar3.label": {
+   "value": "2021–22",
+   "format": "raw",
+   "shown": "2021–22",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "column years of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 112,
+   "format": "int",
+   "shown": "112",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "column ai_bills"
+  },
+  "bar4.label": {
+   "value": "2023–24",
+   "format": "raw",
+   "shown": "2023–24",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "column years of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 268,
+   "format": "int",
+   "shown": "268",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "column ai_bills"
+  },
+  "bar5.label": {
+   "value": "2025–26",
+   "format": "raw",
+   "shown": "2025–26",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "column years of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 515,
+   "format": "int",
+   "shown": "515",
+   "source": "ai-chip-bills-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "column ai_bills"
+  }
+ }
+}

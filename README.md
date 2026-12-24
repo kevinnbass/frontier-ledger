@@ -35,7 +35,7 @@ To reproduce the published total, add the signed amounts in `giving-lines.usd_co
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
 | [How returns were checked](https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns) | Compare disclosures, original receipts and returns. An exact receipt can remain uncertain even when a balance agrees. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 329 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 360 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 The U.S.–China Economic and Security Review Commission’s [bulletin of October 7, 2020, page 3](https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3) explains “presumption of denial” in its discussion of SMIC. The [chip timeline](https://kevinnbass.github.io/frontier-ledger/#/chips) uses that account for context at E23 and E49. The phrase does not say how Commerce decided any individual application.
 

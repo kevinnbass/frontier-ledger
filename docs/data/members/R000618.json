@@ -212,6 +212,26 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2765"
       }
     ],
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "R000618",
+        "member": "Pete Ricketts",
+        "party": "R",
+        "state": "NE",
+        "chamber": "Senate",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "14",
+        "sponsored": "1",
+        "signs_now": "yes",
+        "signed_this_congress": "11",
+        "sponsored_this_congress": "0",
+        "title_this_congress": "yes",
+        "export_signed": "10",
+        "first_signed": "2023-06-07",
+        "rank_this_congress": "73"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4675",
@@ -754,6 +774,54 @@
         "bill_file_date": "2026-11-17",
         "file_checked": "2026-12-23",
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-S4281",
+        "congress": "119",
+        "bill": "S. 4281",
+        "name": "MATCH Act",
+        "title": "Multilateral Alignment of Technology Controls on Hardware (MATCH) Act",
+        "part": "Chipmaking equipment",
+        "sponsor_id": "R000618",
+        "sponsor": "Pete Ricketts",
+        "party": "R",
+        "introduced": "2026-04-13",
+        "print_read": "as introduced",
+        "bill_words": "2553",
+        "words_in_house_defense_bill": "388",
+        "house_defense_sections": "§ 10323",
+        "words_in_s6088": "388",
+        "s6088_sections": "§ 3",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4281is/xml/BILLS-119s4281is.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4281.xml",
+        "text_sha256": "e1be3e9207b2fc140440847bd5babcef2862d16252750af4142ba9b23f9fcdfd",
+        "saved_day": "2026-12-23"
+      },
+      {
+        "measure_id": "us-119-S3374",
+        "congress": "119",
+        "bill": "S. 3374",
+        "name": "SAFE Chips Act",
+        "title": "SAFE Chips Act of 2025",
+        "part": "Licenses for AI chips",
+        "sponsor_id": "R000618",
+        "sponsor": "Pete Ricketts",
+        "party": "R",
+        "introduced": "2025-12-04",
+        "print_read": "as introduced",
+        "bill_words": "691",
+        "words_in_house_defense_bill": "108",
+        "house_defense_sections": "§ 10321",
+        "words_in_s6088": "108",
+        "s6088_sections": "§ 2",
+        "carried": "definitions only",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s3374is/xml/BILLS-119s3374is.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3374.xml",
+        "text_sha256": "ada77eaca02d99d66fd7834bb771f27c94055dade3856526550d71aa3b9f5fcb",
+        "saved_day": "2026-12-23"
       }
     ],
     "chip-bill-versions": [

@@ -373,4 +373,45 @@ ANALYSES_SHEETS.push(
   ["entity-list-china-names", "Names in China on the Entity List", "One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List."],
   ["entity-list-china-years", "Entity List names in China by year", "One year of additions to and removals from the Entity List."],
   ["entity-list-china-days", "Entity List names in China by day", "One day on which names in China or Hong Kong went on the Entity List."]);
+// The chip rules and the chip bill, from analyses_chips44.py.
+ANALYSES_SHEETS.push(
+  ["chip-bill-path", "Earlier bills in the chip bill S. 6088", "One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088."],
+  ["chip-bill-sections", "Sections of the defense bill beside S. 6088", "One section of the House defense bill H.R. 11244, with the words that also stand in S. 6088."],
+  ["chip-bill-steps", "Steps of the chip bill", "One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088."],
+  ["chip-export-conditions", "Chip export rules by date", "One change of 2026 to the U.S. export rules for advanced chips, chip know-how or AI model weights, one repeat of an older rule, or one date set for later."],
+  ["chip-control-costs", "Costs companies tie to export limits", "One dollar amount that a company tied to U.S. export limits in a filing with the Securities and Exchange Commission."],
+  ["chip-money-benefits", "Chip money, credits and licensed sales", "One award, receipt, booked sum, tax credit, loan or licensed sale of one firm."]);
+// AI and export control bills, from analyses_bills44.py.
+ANALYSES_SHEETS.push(
+  ["ai-chip-bills-since-2013", "AI and export control bills since 2013", "One bill or resolution in Congress since 2013 with a provision on AI or on export controls."],
+  ["ai-chip-bill-roles", "Signatures on AI and export control bills", "One member’s signature on one AI or export control bill, as sponsor or cosponsor."],
+  ["ai-chip-bills-by-congress", "AI and export control bills by Congress", "One two-year Congress, with its AI bills by sponsor and result, its export control bills, and all bills and resolutions introduced."],
+  ["ai-chip-bill-members", "Members on AI and export control bills", "One member of Congress, past or present, who signed at least one AI or export control bill since 2013."],
+  ["ai-bill-committee-votes", "Committee votes on AI and export control bills", "One committee vote of the 119th Congress to approve an AI or export control bill."],
+  ["ai-bill-backer-positions", "Backers’ positions in committee", "One member who had signed an AI or export control bill before their committee voted on it in the 119th Congress."],
+  ["ai-bill-backers-on-the-floor", "Backers on the House floor", "One backer of an AI or export control bill and their vote when the House passed it, for bills a committee had approved."]);
+// Lobbying clients on AI and chip export bills, from analyses_lobbybills44.py.
+ANALYSES_SHEETS.push(
+  ["ai-chip-bill-lobbying", "Lobbying clients by AI and chip export bill", "One AI or chip export bill in Congress since 2013, with the lobbying clients whose federal reports print its number."],
+  ["ai-chip-bill-lobbying-clients", "Clients that named each bill", "One bill and one lobbying client whose federal reports print its number."],
+  ["frontier-act-clients", "Clients naming the FRONTIER Act", "One lobbying client whose report for the third quarter of 2026 names the FRONTIER Act or a bill called much like it."],
+  ["anthropic-bills-other-clients", "Other clients on Anthropic’s bills", "One bill named by number in Anthropic’s federal lobbying reports, with the other clients that named it."]);
+// AI bills in the states, from analyses_states44.py.
+ANALYSES_SHEETS.push(
+  ["anthropic-state-lobbying", "Anthropic on state lobbying registers", "One state whose lobbying register lists Anthropic."],
+  ["ai-companies-in-state-registers", "AI companies on state lobbying registers", "One state lobbying list, with whether it shows Anthropic and other AI companies."],
+  ["anthropic-state-bills", "State bills that registers tie to Anthropic", "One bill that a state lobbying register or report ties to Anthropic."],
+  ["state-bill-positions", "Company positions on the same state bills", "One bill in Nebraska or Colorado, with the word the register prints for each company."],
+  ["state-ai-size-lines", "State AI bills with a size line", "One state AI bill whose text sets a line by size or exempts small business."],
+  ["state-ai-size-changes", "How size lines changed", "One change of a size line, between versions of a bill or by a later law."],
+  ["state-ai-bills-by-state", "State AI bills read, by state", "One state, with the AI bills this site read and those that set a size line."],
+  ["model-weights-in-law", "Model weights in law", "One law, rule or bill in which releasing a model’s weights changes what is asked."]);
+// Signers, meetings, penalties and chip cases, from analyses_officials44.py.
+ANALYSES_SHEETS.push(
+  ["chip-rule-signers", "Officials who signed chip export documents", "One official who signed a chip export document of the Federal Register, with a private job before or after on record."],
+  ["chip-rule-documents", "Signed chip export documents", "One document of the Federal Register on exports of chips, chipmaking equipment or fast computers, with the official who signed it."],
+  ["diffusion-rule-meetings", "White House meetings on chip rules", "One meeting of the Office of Information and Regulatory Affairs on the AI Diffusion rule or on a chip rule of October 2023, held or missed."],
+  ["chip-rule-meeting-counts", "White House meetings per chip rule", "One chip export rule number with the meetings that the office lists for it."],
+  ["ai-penalties", "AI and chip penalties", "One case with an amount ordered, agreed or paid, or one law written for AI with no payment found."],
+  ["chip-smuggling-cases", "Defendants in AI chip smuggling cases", "One person or company named by the Justice Department in a case about AI chips sent to China."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

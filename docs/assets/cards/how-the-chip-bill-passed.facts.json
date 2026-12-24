@@ -1,0 +1,229 @@
+{
+ "card": "how-the-chip-bill-passed",
+ "files_read": {
+  "data/tables/chip-bill-steps.csv": "6015a6a387ce50e4fa987e71b3b58161093e21f82557d2fdb1a89551ab7a04e1"
+ },
+ "texts": [
+  "Chip export bill",
+  "Chip rules passed the House 331 to 0, days after a defense bill failed",
+  "331 to 0",
+  "House vote on the chip bill, S. 6088, Dec. 21, 2026",
+  "Date",
+  "What was voted on",
+  "Vote",
+  "Dec. 16, 2026",
+  "Defense bill, needs two thirds",
+  "205 to 216",
+  "Dec. 20, 2026",
+  "Chip bill, S. 6088",
+  "No recorded vote",
+  "Dec. 21, 2026",
+  "Chip bill, S. 6088",
+  "331 to 0",
+  "The Senate passed S. 6088 on Dec. 20, 2026. In the House, 101 members did not vote on it. On Dec. 23, 2026, it was not yet signed.",
+  "House roll calls and the official status file of S. 6088.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "h_yes": {
+   "value": 331,
+   "format": "int",
+   "shown": "331",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "sum of yeas over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "h_no": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "sum of nays over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "h_vote": {
+   "value": "331 to 0",
+   "format": "raw",
+   "shown": "331 to 0",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "the one value of vote over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "h_day": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "h_nv": {
+   "value": 101,
+   "format": "int",
+   "shown": "101",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "sum of not_voting over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "d_vote": {
+   "value": "205 to 216",
+   "format": "raw",
+   "shown": "205 to 216",
+   "source": "chip-bill-steps",
+   "rows": [
+    "defense-vote"
+   ],
+   "arithmetic": "the one value of vote over rows where {\"step_id\": \"defense-vote\"}"
+  },
+  "d_day": {
+   "value": "2026-12-16",
+   "format": "date",
+   "shown": "Dec. 16, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "defense-vote"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"defense-vote\"}"
+  },
+  "s_day": {
+   "value": "2026-12-20",
+   "format": "date",
+   "shown": "Dec. 20, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "senate-passage"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"senate-passage\"}"
+  },
+  "bill": {
+   "value": "S. 6088",
+   "format": "raw",
+   "shown": "S. 6088",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "the one value of bill over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "now": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "status"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"status\"}"
+  },
+  "status": {
+   "value": "it was not yet signed",
+   "format": "raw",
+   "shown": "it was not yet signed",
+   "source": "chip-bill-steps",
+   "rows": [
+    "status"
+   ],
+   "arithmetic": "the one value of short over rows where {\"step_id\": \"status\"}"
+  },
+  "r1.date_label": {
+   "value": "Dec. 16, 2026",
+   "format": "raw",
+   "shown": "Dec. 16, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "defense-vote"
+   ],
+   "arithmetic": "column date_label of row 1 in the table's order"
+  },
+  "r1.short": {
+   "value": "Defense bill, needs two thirds",
+   "format": "raw",
+   "shown": "Defense bill, needs two thirds",
+   "source": "chip-bill-steps",
+   "rows": [
+    "defense-vote"
+   ],
+   "arithmetic": "column short of row 1 in the table's order"
+  },
+  "r1.vote": {
+   "value": "205 to 216",
+   "format": "raw",
+   "shown": "205 to 216",
+   "source": "chip-bill-steps",
+   "rows": [
+    "defense-vote"
+   ],
+   "arithmetic": "column vote of row 1 in the table's order"
+  },
+  "r2.date_label": {
+   "value": "Dec. 20, 2026",
+   "format": "raw",
+   "shown": "Dec. 20, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "senate-passage"
+   ],
+   "arithmetic": "column date_label of row 2 in the table's order"
+  },
+  "r2.short": {
+   "value": "Chip bill, S. 6088",
+   "format": "raw",
+   "shown": "Chip bill, S. 6088",
+   "source": "chip-bill-steps",
+   "rows": [
+    "senate-passage"
+   ],
+   "arithmetic": "column short of row 2 in the table's order"
+  },
+  "r2.vote": {
+   "value": "No recorded vote",
+   "format": "raw",
+   "shown": "No recorded vote",
+   "source": "chip-bill-steps",
+   "rows": [
+    "senate-passage"
+   ],
+   "arithmetic": "column vote of row 2 in the table's order"
+  },
+  "r3.date_label": {
+   "value": "Dec. 21, 2026",
+   "format": "raw",
+   "shown": "Dec. 21, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "column date_label of row 3 in the table's order"
+  },
+  "r3.short": {
+   "value": "Chip bill, S. 6088",
+   "format": "raw",
+   "shown": "Chip bill, S. 6088",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "column short of row 3 in the table's order"
+  },
+  "r3.vote": {
+   "value": "331 to 0",
+   "format": "raw",
+   "shown": "331 to 0",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "column vote of row 3 in the table's order"
+  }
+ }
+}

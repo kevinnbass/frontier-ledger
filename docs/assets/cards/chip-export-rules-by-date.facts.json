@@ -1,0 +1,250 @@
+{
+ "card": "chip-export-rules-by-date",
+ "files_read": {
+  "data/tables/chip-export-conditions.csv": "5673f52ee6874f5698df3874abe04195b403820ce6ce624b82bdfa03adb809ec"
+ },
+ "texts": [
+  "Chip export rules",
+  "The numbers that define a controlled AI chip did not change in 2026",
+  "18",
+  "other changes to the chip export rules in 2026, two of them new limits",
+  "In force",
+  "Change",
+  "Jan. 15, 2026",
+  "Some AI chips for China: case by case, no longer presumed denied",
+  "July 10, 2026",
+  "Approved buyers in the United Arab Emirates: no license needed",
+  "Nov. 19, 2026",
+  "License needed for Indonesia, Malaysia, Singapore, Thailand and Brazil",
+  "Nov. 19, 2026",
+  "Data centers that serve Chinese firms: license needed above a limit",
+  "Nov. 19, 2026",
+  "Chip factories can no longer clear some designers’ chips",
+  "Nov. 19, 2026",
+  "Control on AI model weights ends",
+  "Dec. 15, 2026",
+  "Know-how for chips powered from the back: license needed worldwide",
+  "Some of the 18 changes.",
+  "Rules of the Bureau of Industry and Security in the Federal Register, Jan. 15, 2026 to Dec. 18, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "chip-export-conditions",
+   "rows": [
+    "china-case-by-case",
+    "designer-date",
+    "uae",
+    "syria",
+    "affiliates-paused",
+    "worldwide-ended",
+    "five-countries",
+    "other-groups-approval",
+    "data-centers",
+    "exceptions-ended",
+    "chip-factories",
+    "model-weights",
+    "trusted-data-centers",
+    "seven-firms",
+    "backside-power",
+    "cold-chip-software",
+    "gate-all-around",
+    "forty-seven"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"in force\", \"changed\": \"yes\"}"
+  },
+  "y": {
+   "value": "2026-01-15",
+   "format": "year",
+   "shown": "2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "china-case-by-case"
+   ],
+   "arithmetic": "the one value of date over rows where {\"condition_id\": \"china-case-by-case\"}"
+  },
+  "jan": {
+   "value": "2026-01-15",
+   "format": "date",
+   "shown": "Jan. 15, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "china-case-by-case"
+   ],
+   "arithmetic": "the one value of date over rows where {\"condition_id\": \"china-case-by-case\"}"
+  },
+  "nov": {
+   "value": "2026-11-19",
+   "format": "date",
+   "shown": "Nov. 19, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "thresholds"
+   ],
+   "arithmetic": "the one value of date over rows where {\"condition_id\": \"thresholds\"}"
+  },
+  "uae_day": {
+   "value": "2026-07-10",
+   "format": "date",
+   "shown": "July 10, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "uae"
+   ],
+   "arithmetic": "the one value of date over rows where {\"condition_id\": \"uae\"}"
+  },
+  "l2": {
+   "value": "2026-12-18",
+   "format": "date",
+   "shown": "Dec. 18, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "forty-seven"
+   ],
+   "arithmetic": "the one value of date over rows where {\"condition_id\": \"forty-seven\"}"
+  },
+  "r1.date_label": {
+   "value": "Jan. 15, 2026",
+   "format": "raw",
+   "shown": "Jan. 15, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "china-case-by-case"
+   ],
+   "arithmetic": "column date_label of row 1 in the table's order"
+  },
+  "r1.short": {
+   "value": "Some AI chips for China: case by case, no longer presumed denied",
+   "format": "raw",
+   "shown": "Some AI chips for China: case by case, no longer presumed denied",
+   "source": "chip-export-conditions",
+   "rows": [
+    "china-case-by-case"
+   ],
+   "arithmetic": "column short of row 1 in the table's order"
+  },
+  "r2.date_label": {
+   "value": "July 10, 2026",
+   "format": "raw",
+   "shown": "July 10, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "uae"
+   ],
+   "arithmetic": "column date_label of row 2 in the table's order"
+  },
+  "r2.short": {
+   "value": "Approved buyers in the United Arab Emirates: no license needed",
+   "format": "raw",
+   "shown": "Approved buyers in the United Arab Emirates: no license needed",
+   "source": "chip-export-conditions",
+   "rows": [
+    "uae"
+   ],
+   "arithmetic": "column short of row 2 in the table's order"
+  },
+  "r3.date_label": {
+   "value": "Nov. 19, 2026",
+   "format": "raw",
+   "shown": "Nov. 19, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "five-countries"
+   ],
+   "arithmetic": "column date_label of row 3 in the table's order"
+  },
+  "r3.short": {
+   "value": "License needed for Indonesia, Malaysia, Singapore, Thailand and Brazil",
+   "format": "raw",
+   "shown": "License needed for Indonesia, Malaysia, Singapore, Thailand and Brazil",
+   "source": "chip-export-conditions",
+   "rows": [
+    "five-countries"
+   ],
+   "arithmetic": "column short of row 3 in the table's order"
+  },
+  "r4.date_label": {
+   "value": "Nov. 19, 2026",
+   "format": "raw",
+   "shown": "Nov. 19, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "data-centers"
+   ],
+   "arithmetic": "column date_label of row 4 in the table's order"
+  },
+  "r4.short": {
+   "value": "Data centers that serve Chinese firms: license needed above a limit",
+   "format": "raw",
+   "shown": "Data centers that serve Chinese firms: license needed above a limit",
+   "source": "chip-export-conditions",
+   "rows": [
+    "data-centers"
+   ],
+   "arithmetic": "column short of row 4 in the table's order"
+  },
+  "r5.date_label": {
+   "value": "Nov. 19, 2026",
+   "format": "raw",
+   "shown": "Nov. 19, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "chip-factories"
+   ],
+   "arithmetic": "column date_label of row 5 in the table's order"
+  },
+  "r5.short": {
+   "value": "Chip factories can no longer clear some designers’ chips",
+   "format": "raw",
+   "shown": "Chip factories can no longer clear some designers’ chips",
+   "source": "chip-export-conditions",
+   "rows": [
+    "chip-factories"
+   ],
+   "arithmetic": "column short of row 5 in the table's order"
+  },
+  "r6.date_label": {
+   "value": "Nov. 19, 2026",
+   "format": "raw",
+   "shown": "Nov. 19, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "model-weights"
+   ],
+   "arithmetic": "column date_label of row 6 in the table's order"
+  },
+  "r6.short": {
+   "value": "Control on AI model weights ends",
+   "format": "raw",
+   "shown": "Control on AI model weights ends",
+   "source": "chip-export-conditions",
+   "rows": [
+    "model-weights"
+   ],
+   "arithmetic": "column short of row 6 in the table's order"
+  },
+  "r7.date_label": {
+   "value": "Dec. 15, 2026",
+   "format": "raw",
+   "shown": "Dec. 15, 2026",
+   "source": "chip-export-conditions",
+   "rows": [
+    "backside-power"
+   ],
+   "arithmetic": "column date_label of row 7 in the table's order"
+  },
+  "r7.short": {
+   "value": "Know-how for chips powered from the back: license needed worldwide",
+   "format": "raw",
+   "shown": "Know-how for chips powered from the back: license needed worldwide",
+   "source": "chip-export-conditions",
+   "rows": [
+    "backside-power"
+   ],
+   "arithmetic": "column short of row 7 in the table's order"
+  }
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "card": "anthropic-in-state-capitols",
+ "files_read": {
+  "data/tables/anthropic-state-bills.csv": "dcf38ec9a4872aa63daec5922840f86c416e7d69b3b19418a28ccd6128bcc1b8",
+  "data/tables/anthropic-state-lobbying.csv": "4d2cc174bf243b8eeac5663f73f7614ddf6f62441ac593b1133cdbf179ad4377"
+ },
+ "texts": [
+  "State capitols",
+  "Anthropic is on 18 states’ lobbying registers. Four name a bill",
+  "18",
+  "states list the company",
+  "Bills the register ties to the company",
+  "New York",
+  "14",
+  "California",
+  "11",
+  "Nebraska",
+  "6",
+  "Colorado",
+  "1",
+  "12 other registers read",
+  "0",
+  "Nebraska prints positions: support on two, neutral on four.",
+  "State lobbying registers.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "ca": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "anthropic-state-bills",
+   "rows": [
+    "ca-20232024-AB2013",
+    "ca-20232024-SB1047",
+    "ca-20252026-SB53",
+    "ca-20252026-SB420",
+    "ca-20252026-AB2023",
+    "ca-20252026-SB1119",
+    "ca-20252026-AB1405",
+    "ca-20252026-AB1864",
+    "ca-20252026-SB813",
+    "ca-20252026-SB503",
+    "ca-20252026-SB1106"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"California\"}"
+  },
+  "ny": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "anthropic-state-bills",
+   "rows": [
+    "ny-20252026-A10141",
+    "ny-20252026-A10379",
+    "ny-20252026-A6453",
+    "ny-20252026-A6540",
+    "ny-20252026-A9039",
+    "ny-20252026-A9449",
+    "ny-20252026-S1169",
+    "ny-20252026-S6953",
+    "ny-20252026-S7263",
+    "ny-20252026-S8540",
+    "ny-20252026-S905",
+    "ny-20252026-S9051",
+    "ny-20252026-S9141",
+    "ny-20252026-S9144"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"New York\"}"
+  },
+  "sup": {
+   "value": 2,
+   "format": "words",
+   "shown": "two",
+   "source": "anthropic-state-bills",
+   "rows": [
+    "ne-20252026-LB1083",
+    "ne-20252026-LB1185"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"Nebraska\", \"register_says\": \"support\"}"
+  },
+  "neu": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "anthropic-state-bills",
+   "rows": [
+    "ne-20252026-LB525",
+    "ne-20252026-LB642",
+    "ne-20252026-LB939",
+    "ne-20252026-LB1006"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"Nebraska\", \"register_says\": \"neutral\"}"
+  },
+  "on": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "New York",
+    "California",
+    "Nebraska",
+    "Colorado",
+    "Illinois",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Michigan",
+    "Missouri",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Washington"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "four": {
+   "value": 4,
+   "format": "cwords",
+   "shown": "Four",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "New York",
+    "California",
+    "Nebraska",
+    "Colorado"
+   ],
+   "arithmetic": "count of rows over rows where {\"bills_named\": [\"1\", \"6\", \"11\", \"14\"]}"
+  },
+  "n": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "New York",
+    "California",
+    "Nebraska",
+    "Colorado",
+    "Illinois",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Michigan",
+    "Ohio",
+    "Oklahoma",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Washington"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "New York",
+    "California",
+    "Nebraska",
+    "Colorado",
+    "Illinois",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Michigan",
+    "Ohio",
+    "Oklahoma",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Washington"
+   ],
+   "arithmetic": "sum of bills_named over all rows"
+  },
+  "bar1.label": {
+   "value": "New York",
+   "format": "raw",
+   "shown": "New York",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "New York"
+   ],
+   "arithmetic": "column state of rank 1 by bills_named, descending"
+  },
+  "bar1.value": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "New York"
+   ],
+   "arithmetic": "column bills_named"
+  },
+  "bar2.label": {
+   "value": "California",
+   "format": "raw",
+   "shown": "California",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "California"
+   ],
+   "arithmetic": "column state of rank 2 by bills_named, descending"
+  },
+  "bar2.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "California"
+   ],
+   "arithmetic": "column bills_named"
+  },
+  "bar3.label": {
+   "value": "Nebraska",
+   "format": "raw",
+   "shown": "Nebraska",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "Nebraska"
+   ],
+   "arithmetic": "column state of rank 3 by bills_named, descending"
+  },
+  "bar3.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "Nebraska"
+   ],
+   "arithmetic": "column bills_named"
+  },
+  "bar4.label": {
+   "value": "Colorado",
+   "format": "raw",
+   "shown": "Colorado",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "Colorado"
+   ],
+   "arithmetic": "column state of rank 4 by bills_named, descending"
+  },
+  "bar4.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "Colorado"
+   ],
+   "arithmetic": "column bills_named"
+  },
+  "others.n": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "Illinois",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Michigan",
+    "Ohio",
+    "Oklahoma",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Washington"
+   ],
+   "arithmetic": "count of rows ranked below 4"
+  },
+  "others.value": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "anthropic-state-lobbying",
+   "rows": [
+    "Illinois",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Michigan",
+    "Ohio",
+    "Oklahoma",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Washington"
+   ],
+   "arithmetic": "sum of bills_named over rows ranked below 4"
+  }
+ }
+}

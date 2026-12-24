@@ -76,6 +76,26 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5252"
       }
     ],
+    "ai-chip-bill-members": [
+      {
+        "bioguide": "H000601",
+        "member": "Bill Hagerty",
+        "party": "R",
+        "state": "TN",
+        "chamber": "Senate",
+        "serving": "yes",
+        "signs_ai": "yes",
+        "signed": "9",
+        "sponsored": "1",
+        "signs_now": "yes",
+        "signed_this_congress": "7",
+        "sponsored_this_congress": "1",
+        "title_this_congress": "yes",
+        "export_signed": "5",
+        "first_signed": "2024-03-07",
+        "rank_this_congress": "156"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2026",
@@ -1034,6 +1054,31 @@
         "bill_file_date": "2026-11-17",
         "file_checked": "2026-12-23",
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
+    "chip-bill-path": [
+      {
+        "measure_id": "us-119-S5252",
+        "congress": "119",
+        "bill": "S. 5252",
+        "name": "BLADE Act",
+        "title": "BLADE Act",
+        "part": "Copying of AI models",
+        "sponsor_id": "H000601",
+        "sponsor": "Bill Hagerty",
+        "party": "R",
+        "introduced": "2026-08-05",
+        "print_read": "as introduced",
+        "bill_words": "2976",
+        "words_in_house_defense_bill": "1730",
+        "house_defense_sections": "§ 10312; § 10313; § 10314; § 10315; § 10316; § 10321; § 10322",
+        "words_in_s6088": "1436",
+        "s6088_sections": "§ 2; § 5; § 6",
+        "carried": "passages",
+        "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s5252is/xml/BILLS-119s5252is.xml",
+        "status_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5252.xml",
+        "text_sha256": "b3dc2226bd0265fbe12fd4ff92cdf02569b2a0df6ae756a6aad659122de1e4e2",
+        "saved_day": "2026-12-23"
       }
     ],
     "chip-bills": [

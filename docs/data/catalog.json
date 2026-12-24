@@ -3584,11 +3584,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "3003d1d5c840106ab8acb54859156e7d8ee10bb4913c483bc6747c963a7b54ae",
+  "data_sha256": "8f1249a66e5ecd8f2ec6b4ac02c7a57f109644b1bcb9069d23c4dc58d80b4d1c",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 6935128,
-    "sha256": "b2d1a39453eea679bf8d6587ba7b57f2ca1d5a44c81a482d797c852d88eceddc"
+    "bytes": 7930847,
+    "sha256": "2131c0941524d2084bae763debe973e0be868d990582687bba77069ec7afb98f"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -3596,6 +3596,7 @@
     "tables": [
       "ai-bill-sponsors",
       "ai-bills",
+      "ai-chip-bill-members",
       "ai-company-pac-payments",
       "ai-member-votes",
       "anthropac-by-recipient-type",
@@ -3605,6 +3606,7 @@
       "bis-funding-vote",
       "blunt-rochester-campaign-lines",
       "chip-bill-in-committee",
+      "chip-bill-path",
       "chip-bill-versions",
       "chip-bills",
       "chip-group",
@@ -3758,6 +3760,21 @@
       "analysis/california-ai-lobbying.html",
       "analysis/state-ai-safety-bill-lobbying.html",
       "analysis/gifts-and-ads-in-one-race.html",
+      "analysis/ai-bills-since-2013.html",
+      "analysis/members-behind-ai-bills.html",
+      "analysis/backers-in-committee.html",
+      "analysis/lobbied-ai-bills.html",
+      "analysis/who-lobbied-on-the-frontier-act.html",
+      "analysis/anthropic-bills-other-clients.html",
+      "analysis/anthropic-in-state-capitols.html",
+      "analysis/state-ai-bills-size-lines.html",
+      "analysis/open-weights-in-ai-laws.html",
+      "analysis/chip-rule-signers.html",
+      "analysis/who-met-on-the-diffusion-rule.html",
+      "analysis/ai-penalties-paid.html",
+      "analysis/how-the-chip-bill-passed.html",
+      "analysis/chip-export-rules-by-date.html",
+      "analysis/what-the-chip-rules-cost.html",
       "analysis/house-offices-buy-ai.html",
       "analysis/campaigns-buy-ai.html",
       "analysis/company-money-in-california.html",
@@ -4005,6 +4022,26 @@
       "assets/cards/state-ai-safety-bill-lobbying.facts.json",
       "assets/cards/gifts-and-ads-in-one-race.png",
       "assets/cards/gifts-and-ads-in-one-race.facts.json",
+      "assets/cards/ai-bills-since-2013.png",
+      "assets/cards/ai-bills-since-2013.facts.json",
+      "assets/cards/members-behind-ai-bills.png",
+      "assets/cards/members-behind-ai-bills.facts.json",
+      "assets/cards/lobbied-ai-bills.png",
+      "assets/cards/lobbied-ai-bills.facts.json",
+      "assets/cards/who-lobbied-on-the-frontier-act.png",
+      "assets/cards/who-lobbied-on-the-frontier-act.facts.json",
+      "assets/cards/anthropic-in-state-capitols.png",
+      "assets/cards/anthropic-in-state-capitols.facts.json",
+      "assets/cards/state-ai-bills-size-lines.png",
+      "assets/cards/state-ai-bills-size-lines.facts.json",
+      "assets/cards/chip-rule-signers.png",
+      "assets/cards/chip-rule-signers.facts.json",
+      "assets/cards/ai-penalties-paid.png",
+      "assets/cards/ai-penalties-paid.facts.json",
+      "assets/cards/how-the-chip-bill-passed.png",
+      "assets/cards/how-the-chip-bill-passed.facts.json",
+      "assets/cards/chip-export-rules-by-date.png",
+      "assets/cards/chip-export-rules-by-date.facts.json",
       "assets/cards/house-offices-buy-ai.png",
       "assets/cards/house-offices-buy-ai.facts.json",
       "assets/cards/campaigns-buy-ai.png",
@@ -4102,8 +4139,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 73773056,
-    "sha256": "5c94364da6448ae1688093d5b227ada295397b2a2d7b61f8c66122272f42db52",
+    "bytes": 80871424,
+    "sha256": "ecbf289a38683ce9720d6cb5d96e70002a775edb0367418021c75280508d03b2",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -4149,7 +4186,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 1216
+    "urls": 1231
   },
   "types": {
     "string": "Any text.",
@@ -32120,8 +32157,8 @@
       "path": "data/tables/race-gifts-and-ads.csv",
       "about": "data/tables/race-gifts-and-ads.md",
       "rows": 62,
-      "bytes": 52158,
-      "sha256": "997902fc9614a8724ffb6b4f9e949022162bac589332b388091535ba484f3516",
+      "bytes": 52161,
+      "sha256": "662a4b19cebdb3d2bc309b5759cc995db8934e05a9af082b3f8f6b23614df3f8",
       "key": [
         "race",
         "candidate_id"
@@ -36758,6 +36795,3335 @@
       "note": "Names with an address in mainland China or Hong Kong, through Dec. 22, 2026. A name listed several times counts once. The mark for AI and chips is this site’s. The day is the day the notice took effect."
     },
     {
+      "name": "chip-bill-path",
+      "title": "Earlier bills in the chip bill S. 6088",
+      "one_row_is": "One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088.",
+      "page": "analysis/how-the-chip-bill-passed",
+      "path": "data/tables/chip-bill-path.csv",
+      "about": "data/tables/chip-bill-path.md",
+      "rows": 21,
+      "bytes": 11099,
+      "sha256": "b335a7bb40e57864019e7cdd3d2f0e3daf6725f6593e5604b0eebfb7c43f4362",
+      "key": [
+        "measure_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "sponsor_id"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 21,
+          "unmatched": 0,
+          "note": "The sponsor."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Number of the Congress."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name in short, or its subject where it has no name."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Official title of the bill."
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "meaning": "Subject the bill is grouped under. This site’s grouping."
+        },
+        {
+          "name": "sponsor_id",
+          "type": "id",
+          "meaning": "Bioguide identifier of the sponsor."
+        },
+        {
+          "name": "sponsor",
+          "type": "string",
+          "meaning": "Member who introduced the bill."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party code of the sponsor."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "Day the bill was introduced."
+        },
+        {
+          "name": "print_read",
+          "type": "string",
+          "meaning": "Version of the text that was compared."
+        },
+        {
+          "name": "committee_day",
+          "type": "date",
+          "meaning": "Day a House committee ordered the bill reported. Blank where none did."
+        },
+        {
+          "name": "committee_vote",
+          "type": "string",
+          "meaning": "Committee vote, yes to no."
+        },
+        {
+          "name": "house_day",
+          "type": "date",
+          "meaning": "Day the House passed the bill. Blank where it did not."
+        },
+        {
+          "name": "house_vote",
+          "type": "string",
+          "meaning": "House vote, yes to no."
+        },
+        {
+          "name": "bill_words",
+          "type": "integer",
+          "meaning": "Words in the text of the bill."
+        },
+        {
+          "name": "words_in_house_defense_bill",
+          "type": "integer",
+          "meaning": "Words of the bill that stand in a run of 25 or more equal words in sections 10301 to 10324 of H.R. 11244."
+        },
+        {
+          "name": "house_defense_sections",
+          "type": "list",
+          "meaning": "Those sections, separated by a semicolon."
+        },
+        {
+          "name": "words_in_s6088",
+          "type": "integer",
+          "meaning": "Words of the bill that stand in a run of 25 or more equal words in S. 6088."
+        },
+        {
+          "name": "s6088_sections",
+          "type": "list",
+          "meaning": "Those sections of S. 6088, separated by a semicolon."
+        },
+        {
+          "name": "carried",
+          "type": "string",
+          "meaning": "passages, definitions only when every shared run lies in the list of definitions, or nothing."
+        },
+        {
+          "name": "text_url",
+          "type": "url",
+          "meaning": "Address of the text compared."
+        },
+        {
+          "name": "status_url",
+          "type": "url",
+          "meaning": "Address of the bill’s status file."
+        },
+        {
+          "name": "text_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved text."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        }
+      ],
+      "note": "Equal words show no authorship. The bills are those this site compared, not every bill on the subject."
+    },
+    {
+      "name": "chip-bill-sections",
+      "title": "Sections of the defense bill beside S. 6088",
+      "one_row_is": "One section of the House defense bill H.R. 11244, with the words that also stand in S. 6088.",
+      "page": "analysis/how-the-chip-bill-passed",
+      "path": "data/tables/chip-bill-sections.csv",
+      "about": "data/tables/chip-bill-sections.md",
+      "rows": 16,
+      "bytes": 2625,
+      "sha256": "2e4d8cceeb2f62c7f22399ede267bfe6497e6a5ac2866b93b90c4cb0dffca7f9",
+      "key": [
+        "section"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "section",
+          "type": "id",
+          "meaning": "Section number in H.R. 11244."
+        },
+        {
+          "name": "heading",
+          "type": "string",
+          "meaning": "Heading of the section."
+        },
+        {
+          "name": "part",
+          "type": "string",
+          "meaning": "Subject the section is grouped under. This site’s grouping."
+        },
+        {
+          "name": "words",
+          "type": "integer",
+          "meaning": "Words in the section."
+        },
+        {
+          "name": "words_in_s6088",
+          "type": "integer",
+          "meaning": "Words that stand in a run of eight or more equal words in S. 6088."
+        },
+        {
+          "name": "share_in_s6088",
+          "type": "number",
+          "meaning": "Those words as a share of the section."
+        },
+        {
+          "name": "s6088_section",
+          "type": "string",
+          "meaning": "Section of S. 6088 that shares the most words."
+        },
+        {
+          "name": "s6088_heading",
+          "type": "string",
+          "meaning": "Heading of that section."
+        }
+      ],
+      "note": "Sections 10301 to 10324 only. The short titles share no run of words because S. 6088 has one short title of its own."
+    },
+    {
+      "name": "chip-bill-steps",
+      "title": "Steps of the chip bill",
+      "one_row_is": "One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088.",
+      "page": "analysis/how-the-chip-bill-passed",
+      "path": "data/tables/chip-bill-steps.csv",
+      "about": "data/tables/chip-bill-steps.md",
+      "rows": 8,
+      "bytes": 3025,
+      "sha256": "6015a6a387ce50e4fa987e71b3b58161093e21f82557d2fdb1a89551ab7a04e1",
+      "key": [
+        "step_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "step_id",
+          "type": "id",
+          "meaning": "Short key of the step."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the step or of the reading."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "House, Senate or both."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Bill the step belongs to."
+        },
+        {
+          "name": "event",
+          "type": "string",
+          "meaning": "What happened, in one sentence."
+        },
+        {
+          "name": "short",
+          "type": "string",
+          "meaning": "The row in a few words."
+        },
+        {
+          "name": "yeas",
+          "type": "integer",
+          "meaning": "Votes for the motion. Blank where no vote was recorded."
+        },
+        {
+          "name": "nays",
+          "type": "integer",
+          "meaning": "Votes against the motion."
+        },
+        {
+          "name": "not_voting",
+          "type": "integer",
+          "meaning": "Members who did not vote."
+        },
+        {
+          "name": "republican_yeas",
+          "type": "integer",
+          "meaning": "Republicans who voted yes."
+        },
+        {
+          "name": "democratic_yeas",
+          "type": "integer",
+          "meaning": "Democrats who voted yes."
+        },
+        {
+          "name": "result",
+          "type": "string",
+          "meaning": "Result as the record gives it, or the state of the bill."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "date_label",
+          "type": "string",
+          "meaning": "The date as the site prints it."
+        },
+        {
+          "name": "vote",
+          "type": "string",
+          "meaning": "Votes for and against in words, or that no vote was recorded."
+        }
+      ],
+      "note": "Votes on H.R. 11244 were on the whole defense bill or on its debate. The status row holds for the day it was read."
+    },
+    {
+      "name": "chip-export-conditions",
+      "title": "Chip export rules by date",
+      "one_row_is": "One change of 2026 to the U.S. export rules for advanced chips, chip know-how or AI model weights, one repeat of an older rule, or one date set for later.",
+      "page": "analysis/chip-export-rules-by-date",
+      "path": "data/tables/chip-export-conditions.csv",
+      "about": "data/tables/chip-export-conditions.md",
+      "rows": 26,
+      "bytes": 24084,
+      "sha256": "5673f52ee6874f5698df3874abe04195b403820ce6ce624b82bdfa03adb809ec",
+      "key": [
+        "condition_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "condition_id",
+          "type": "id",
+          "meaning": "Short key of the change."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day the change took effect, or the later day a rule sets."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "in force, or ahead on Dec. 23, 2026."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "What changed: destination, license review, end use, exception, named buyers, chip factories, know-how, model weights or threshold."
+        },
+        {
+          "name": "changed",
+          "type": "string",
+          "meaning": "yes, or no where a rule or a guidance paper states again what already held or tidies up the code. Only yes is counted."
+        },
+        {
+          "name": "places",
+          "type": "list",
+          "meaning": "Places concerned, separated by a semicolon. In the row five-countries the five countries are Indonesia, Malaysia, Singapore, Thailand and Brazil. In the row seven-firms the seven firms are in Malaysia, Singapore and Thailand."
+        },
+        {
+          "name": "change",
+          "type": "string",
+          "meaning": "The change in plain words."
+        },
+        {
+          "name": "before",
+          "type": "string",
+          "meaning": "What held before the change."
+        },
+        {
+          "name": "after",
+          "type": "string",
+          "meaning": "What holds after the change."
+        },
+        {
+          "name": "document",
+          "type": "string",
+          "meaning": "Federal Register rule or agency guidance."
+        },
+        {
+          "name": "rule_number",
+          "type": "string",
+          "meaning": "Federal Register document number. The table holds 10 of the 20 rule documents, corrections included, that the bureau printed from Jan. 1 to Dec. 23, 2026."
+        },
+        {
+          "name": "rule_title",
+          "type": "string",
+          "meaning": "Title of the document."
+        },
+        {
+          "name": "citation",
+          "type": "string",
+          "meaning": "Volume and page in the Federal Register."
+        },
+        {
+          "name": "published",
+          "type": "date",
+          "meaning": "Day the document was published."
+        },
+        {
+          "name": "rule_effective",
+          "type": "date",
+          "meaning": "Day the rule itself took effect. It can differ from the day of the change."
+        },
+        {
+          "name": "quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "What a reader should know about this row."
+        },
+        {
+          "name": "short",
+          "type": "string",
+          "meaning": "The row in a few words."
+        },
+        {
+          "name": "date_label",
+          "type": "string",
+          "meaning": "The date as the site prints it."
+        }
+      ],
+      "note": "One rule can fill several rows. Count rows with state = in force and changed = yes. Not legal advice."
+    },
+    {
+      "name": "chip-control-costs",
+      "title": "Costs companies tie to export limits",
+      "one_row_is": "One dollar amount that a company tied to U.S. export limits in a filing with the Securities and Exchange Commission.",
+      "page": "analysis/what-the-chip-rules-cost",
+      "path": "data/tables/chip-control-costs.csv",
+      "about": "data/tables/chip-control-costs.md",
+      "rows": 17,
+      "bytes": 12104,
+      "sha256": "df1ffa65dc9540a7d9fc774297553680bed4bf92702e9ec424816596fcbe1347",
+      "key": [
+        "cost_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "cost_id",
+          "type": "id",
+          "meaning": "Short key of the amount."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company that filed."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Measure: charge, part of the charge taken back, forecast of lost sales, estimate of lost sales, sales it could not make, sales at risk or orders removed."
+        },
+        {
+          "name": "amount_low_usd",
+          "type": "usd",
+          "meaning": "Amount, or the low end of a range. Zero where the filing says up to."
+        },
+        {
+          "name": "amount_high_usd",
+          "type": "usd",
+          "meaning": "Amount, or the high end of a range."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "Period the amount covers."
+        },
+        {
+          "name": "basis",
+          "type": "string",
+          "meaning": "printed rule, or no printed rule found. No Federal Register document since January 2025 names the H20 or the MI308 as an export control; the same search finds the rule that names the H200."
+        },
+        {
+          "name": "rule_behind",
+          "type": "string",
+          "meaning": "Rule or notice the filing names. The notice on the H20 is dated April 9, 2025."
+        },
+        {
+          "name": "rule_number",
+          "type": "string",
+          "meaning": "Federal Register document number of the rule. Blank for a notice."
+        },
+        {
+          "name": "rule_effective",
+          "type": "date",
+          "meaning": "Day the rule took effect. Blank for a notice."
+        },
+        {
+          "name": "rule_url",
+          "type": "url",
+          "meaning": "Address of the rule."
+        },
+        {
+          "name": "filing",
+          "type": "string",
+          "meaning": "Kind of filing with the commission."
+        },
+        {
+          "name": "filed",
+          "type": "date",
+          "meaning": "Day the filing was made."
+        },
+        {
+          "name": "quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "What a reader should know about this row."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "The amount in words. Amounts given only on calls with investors are left out: Lam Research gave one for 2023."
+        },
+        {
+          "name": "filed_label",
+          "type": "string",
+          "meaning": "That day as the site prints it."
+        }
+      ],
+      "note": "Charges, lost sales, forecasts and removed orders are different measures. Never add them."
+    },
+    {
+      "name": "chip-money-benefits",
+      "title": "Chip money, credits and licensed sales",
+      "one_row_is": "One award, receipt, booked sum, tax credit, loan or licensed sale of one firm.",
+      "page": "analysis/what-the-chip-rules-cost",
+      "path": "data/tables/chip-money-benefits.csv",
+      "about": "data/tables/chip-money-benefits.md",
+      "rows": 40,
+      "bytes": 19798,
+      "sha256": "0080af1c810d6b5630f0677ef73e31e963c3850221386eb4674f843823abf404",
+      "key": [
+        "benefit_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "benefit_id",
+          "type": "id",
+          "meaning": "Short key of the row."
+        },
+        {
+          "name": "firm",
+          "type": "string",
+          "meaning": "Firm that received the money, the award or the sales."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "grant, payment for shares, tax credit in cash, tax credit used against taxes, loan, or sales under a license."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "received, booked, credit used, sales, none received, or award only where no record read shows a receipt."
+        },
+        {
+          "name": "as_of",
+          "type": "date",
+          "meaning": "Day by which the record counts the money, or the day of the record."
+        },
+        {
+          "name": "received_usd",
+          "type": "usd",
+          "meaning": "Money the record shows as received. Blank where no record gives one."
+        },
+        {
+          "name": "booked_usd",
+          "type": "usd",
+          "meaning": "Grant booked by the firm, found by this site’s subtraction: the grant less the part the filing calls not yet recognized. Part of it may not yet be paid."
+        },
+        {
+          "name": "credit_used_usd",
+          "type": "usd",
+          "meaning": "Tax credit used to lower taxes. No cash was paid out."
+        },
+        {
+          "name": "sales_usd",
+          "type": "usd",
+          "meaning": "Sales under an export license. They are revenue from buyers, not public money."
+        },
+        {
+          "name": "award_usd",
+          "type": "usd",
+          "meaning": "Highest amount of the award. Blank where the row is no award."
+        },
+        {
+          "name": "loan_usd",
+          "type": "usd",
+          "meaning": "Highest amount of the loan agreed. What was drawn is not public. Blank where the row is no loan."
+        },
+        {
+          "name": "basis",
+          "type": "string",
+          "meaning": "Kind of record: company filing, agency award list, federal spending register or press report."
+        },
+        {
+          "name": "what",
+          "type": "string",
+          "meaning": "What the money, credit or sale was."
+        },
+        {
+          "name": "quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "What a reader should know about this row."
+        },
+        {
+          "name": "amount",
+          "type": "string",
+          "meaning": "The amount received, booked, used or sold, in words."
+        },
+        {
+          "name": "measure",
+          "type": "string",
+          "meaning": "What that amount measures, in words."
+        },
+        {
+          "name": "award",
+          "type": "string",
+          "meaning": "The award or loan in words."
+        }
+      ],
+      "note": "An award, a receipt, a tax credit and a sale are different things. Never add them, and never set them against the costs."
+    },
+    {
+      "name": "ai-chip-bills-since-2013",
+      "title": "AI and export control bills since 2013",
+      "one_row_is": "One bill or resolution in Congress since 2013 with a provision on AI or on export controls.",
+      "page": "analysis/ai-bills-since-2013",
+      "path": "data/tables/ai-chip-bills-since-2013.csv",
+      "about": "data/tables/ai-chip-bills-since-2013.md",
+      "rows": 1188,
+      "bytes": 533022,
+      "sha256": "e62536d9055cc5cfce7c4dd7ce70f757e850db4edff5bbb3a8fc5d6f569c5801",
+      "key": [
+        "measure_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "sponsor_id"
+          ],
+          "table": "ai-chip-bill-members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 1188,
+          "unmatched": 0,
+          "note": "The sponsor."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447. Twenty late bills and resolutions, whose text or status file was not published by Dec. 23, 2026, are not listed."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Number of the Congress."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the bill as the official status file displays it."
+        },
+        {
+          "name": "official_title",
+          "type": "string",
+          "meaning": "Official title at introduction, where it differs."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "What the provisions deal with: AI, export controls, or AI and export controls."
+        },
+        {
+          "name": "on_ai",
+          "type": "string",
+          "meaning": "yes where the bill has a provision on AI, automated decisions or deepfakes."
+        },
+        {
+          "name": "ai_in_title",
+          "type": "string",
+          "meaning": "yes where one of the bill’s titles holds the words artificial intelligence or AI. 495 of the AI bills are listed on the reading of a program alone."
+        },
+        {
+          "name": "names_chip",
+          "type": "string",
+          "meaning": "For a bill on export controls: yes where any printed version names a chip, semiconductor, integrated circuit, supercomputer or the like. Blank for other bills."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "Day of introduction. The table is complete through Dec. 21, 2026."
+        },
+        {
+          "name": "sponsor_id",
+          "type": "id",
+          "meaning": "Bioguide identifier of the sponsor."
+        },
+        {
+          "name": "sponsor",
+          "type": "string",
+          "meaning": "Member who introduced the bill, which may have been on another subject then."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter of the sponsor in the official file."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "State or territory of the sponsor."
+        },
+        {
+          "name": "cosponsors",
+          "type": "integer",
+          "meaning": "Cosponsors, without those who withdrew."
+        },
+        {
+          "name": "both_parties",
+          "type": "string",
+          "meaning": "yes where at least one Democrat and one Republican signed the bill."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Furthest step reached by the bill, such as Introduced or Passed House."
+        },
+        {
+          "name": "status_date",
+          "type": "date",
+          "meaning": "Day the bill reached that step."
+        },
+        {
+          "name": "public_law",
+          "type": "string",
+          "meaning": "Public law number, where the bill became law."
+        },
+        {
+          "name": "ai_in_law",
+          "type": "string",
+          "meaning": "For a law: yes where its final text has a provision on AI, no where not. The aviation law of 2018 (Public Law 115-254) is not listed: AI stands there in a sense of Congress and in one item of a review."
+        },
+        {
+          "name": "ai_sections",
+          "type": "string",
+          "meaning": "Sections of the final text with the provisions on AI; examples in large laws."
+        },
+        {
+          "name": "export_in_law",
+          "type": "string",
+          "meaning": "For a law: yes where its final text has a provision on export controls, no where not."
+        },
+        {
+          "name": "export_sections",
+          "type": "string",
+          "meaning": "Sections of the final text with the provisions on export controls."
+        },
+        {
+          "name": "subject_came",
+          "type": "string",
+          "meaning": "For a law: added later where the first printed version had nothing on AI or export controls. Otherwise the cell says which of the two that version had; the sections named here may still have come later."
+        },
+        {
+          "name": "in_ai_bills",
+          "type": "string",
+          "meaning": "yes where the bill is also in the older table ai-bills. Of the other 27 bills of that table, nine had no printed text by Dec. 23, 2026 and 18 were judged out."
+        },
+        {
+          "name": "congress_url",
+          "type": "url",
+          "meaning": "Address of the bill on congress.gov."
+        }
+      ],
+      "note": "Use on_ai for AI bills and names_chip to find export bills that name a chip. Large defense and spending bills are included. The same proposal in both chambers is two rows. The older table ai-bills goes by titles."
+    },
+    {
+      "name": "ai-chip-bill-roles",
+      "title": "Signatures on AI and export control bills",
+      "one_row_is": "One member’s signature on one AI or export control bill, as sponsor or cosponsor.",
+      "page": "analysis/members-behind-ai-bills",
+      "path": "data/tables/ai-chip-bill-roles.csv",
+      "about": "data/tables/ai-chip-bill-roles.md",
+      "rows": 10499,
+      "bytes": 1106275,
+      "sha256": "160caef23b41451609cc01a6967701b1d3ac1bbee2d388cd1936d0eb711d3b00",
+      "key": [
+        "measure_id",
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "ai-chip-bills-since-2013",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 10499,
+          "unmatched": 0,
+          "note": "The bill."
+        },
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "ai-chip-bill-members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 10499,
+          "unmatched": 0,
+          "note": "The member."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Number of the Congress."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter in the official file: D, R or I."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter code of the state or territory."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "House or Senate."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "sponsor or cosponsor."
+        },
+        {
+          "name": "signed",
+          "type": "date",
+          "meaning": "Day the member signed. For a sponsor, the day the bill was introduced."
+        },
+        {
+          "name": "withdrawn",
+          "type": "date",
+          "meaning": "Day the signature was withdrawn. Blank for all others."
+        }
+      ],
+      "note": "Rows with a withdrawn date were taken back; leave them out when counting backers."
+    },
+    {
+      "name": "ai-chip-bills-by-congress",
+      "title": "AI and export control bills by Congress",
+      "one_row_is": "One two-year Congress, with its AI bills by sponsor and result, its export control bills, and all bills and resolutions introduced.",
+      "page": "analysis/ai-bills-since-2013",
+      "path": "data/tables/ai-chip-bills-by-congress.csv",
+      "about": "data/tables/ai-chip-bills-by-congress.md",
+      "rows": 7,
+      "bytes": 1216,
+      "sha256": "790f653d8389f69d2197c83544176444fb4545febf7855c7c0af59fe01a0f7ba",
+      "key": [
+        "congress"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Number of the Congress."
+        },
+        {
+          "name": "years",
+          "type": "string",
+          "meaning": "Years of the Congress. The present one ends on Jan. 3, 2027."
+        },
+        {
+          "name": "all_measures",
+          "type": "integer",
+          "meaning": "Bills and resolutions of all kinds introduced, on every subject, through Dec. 21, 2026."
+        },
+        {
+          "name": "ai_bills",
+          "type": "integer",
+          "meaning": "Bills and resolutions with a provision on AI. With identical House and Senate bills counted once, 20 in 2017–18 and 478 in 2025–26."
+        },
+        {
+          "name": "ai_per_100",
+          "type": "number",
+          "meaning": "AI bills among every 100 bills and resolutions introduced."
+        },
+        {
+          "name": "ai_in_title",
+          "type": "integer",
+          "meaning": "AI bills with artificial intelligence or AI in a title."
+        },
+        {
+          "name": "democratic_sponsors",
+          "type": "integer",
+          "meaning": "AI bills introduced by a Democrat."
+        },
+        {
+          "name": "republican_sponsors",
+          "type": "integer",
+          "meaning": "AI bills introduced by a Republican."
+        },
+        {
+          "name": "independent_sponsors",
+          "type": "integer",
+          "meaning": "AI bills introduced by an independent."
+        },
+        {
+          "name": "with_cosponsors",
+          "type": "integer",
+          "meaning": "AI bills with at least one cosponsor."
+        },
+        {
+          "name": "both_parties",
+          "type": "integer",
+          "meaning": "AI bills signed by at least one Democrat and one Republican."
+        },
+        {
+          "name": "past_committee",
+          "type": "integer",
+          "meaning": "AI bills that got further than introduction."
+        },
+        {
+          "name": "became_law",
+          "type": "integer",
+          "meaning": "AI bills that became law under their own number with a provision on AI in the final text."
+        },
+        {
+          "name": "ai_added_later",
+          "type": "integer",
+          "meaning": "Of these laws, those with nothing on AI in the first printed version."
+        },
+        {
+          "name": "members",
+          "type": "integer",
+          "meaning": "Members who signed at least one AI bill."
+        },
+        {
+          "name": "export_bills",
+          "type": "integer",
+          "meaning": "Bills and resolutions with a provision on export controls."
+        },
+        {
+          "name": "export_names_chip",
+          "type": "integer",
+          "meaning": "Of these, bills that name a chip in some printed version."
+        },
+        {
+          "name": "export_no_chip",
+          "type": "integer",
+          "meaning": "Of these, bills that name none in any."
+        },
+        {
+          "name": "export_and_ai",
+          "type": "integer",
+          "meaning": "Of the export control bills, those also on AI."
+        },
+        {
+          "name": "export_laws",
+          "type": "integer",
+          "meaning": "Export control bills that became law with such a provision."
+        },
+        {
+          "name": "last_introduced",
+          "type": "date",
+          "meaning": "Day the latest of the listed bills was introduced."
+        },
+        {
+          "name": "status_read",
+          "type": "date",
+          "meaning": "Day the official status files of bills that had passed both chambers were last read. Blank for earlier Congresses."
+        }
+      ],
+      "note": "A bill can be on AI and on export controls at once, so the two counts can add up to more than the bills."
+    },
+    {
+      "name": "ai-chip-bill-members",
+      "title": "Members on AI and export control bills",
+      "one_row_is": "One member of Congress, past or present, who signed at least one AI or export control bill since 2013.",
+      "page": "analysis/members-behind-ai-bills",
+      "path": "data/tables/ai-chip-bill-members.csv",
+      "about": "data/tables/ai-chip-bill-members.md",
+      "rows": 985,
+      "bytes": 100628,
+      "sha256": "d8699da579bcab0aef5aec39f57ccbb844e93ccd4d93d928d74e4597bf097e1f",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 529,
+          "unmatched": 456,
+          "note": "Partial by design: former members and delegates are not in the directory."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter in the official file of the latest bill the member signed."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter code of the state or territory."
+        },
+        {
+          "name": "chamber",
+          "type": "string",
+          "meaning": "House or Senate."
+        },
+        {
+          "name": "serving",
+          "type": "string",
+          "meaning": "yes where the member is among the voting members in this site’s directory."
+        },
+        {
+          "name": "signs_ai",
+          "type": "string",
+          "meaning": "yes where the member signed at least one AI bill."
+        },
+        {
+          "name": "signed",
+          "type": "integer",
+          "meaning": "AI bills signed, as sponsor or cosponsor."
+        },
+        {
+          "name": "sponsored",
+          "type": "integer",
+          "meaning": "Of these, bills introduced as sponsor."
+        },
+        {
+          "name": "signs_now",
+          "type": "string",
+          "meaning": "yes where the member signed at least one AI bill of the 119th Congress."
+        },
+        {
+          "name": "signed_this_congress",
+          "type": "integer",
+          "meaning": "AI bills of the 119th Congress signed."
+        },
+        {
+          "name": "sponsored_this_congress",
+          "type": "integer",
+          "meaning": "Of these, bills introduced as sponsor."
+        },
+        {
+          "name": "title_this_congress",
+          "type": "string",
+          "meaning": "yes where one of the AI bills signed in the 119th Congress has AI in a title."
+        },
+        {
+          "name": "export_signed",
+          "type": "integer",
+          "meaning": "Bills on export controls signed since 2013."
+        },
+        {
+          "name": "first_signed",
+          "type": "date",
+          "meaning": "Day of the first signature on an AI bill. Blank where there is none."
+        },
+        {
+          "name": "rank_this_congress",
+          "type": "integer",
+          "meaning": "Rank by AI bills signed in the 119th Congress. Equal numbers share a rank. Blank where there is none."
+        }
+      ],
+      "note": "The counts are of AI bills; export_signed counts bills on export controls. A signature shows support for a bill, which can be large and mostly about other subjects."
+    },
+    {
+      "name": "ai-bill-committee-votes",
+      "title": "Committee votes on AI and export control bills",
+      "one_row_is": "One committee vote of the 119th Congress to approve an AI or export control bill.",
+      "page": "analysis/backers-in-committee",
+      "path": "data/tables/ai-bill-committee-votes.csv",
+      "about": "data/tables/ai-bill-committee-votes.md",
+      "rows": 90,
+      "bytes": 26005,
+      "sha256": "0c3828db0dbebb34528233821978dd744cd15f3cd6549ce6afdbb9819ee16995",
+      "key": [
+        "order_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "ai-chip-bills-since-2013",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 90,
+          "unmatched": 0,
+          "note": "The bill."
+        }
+      ],
+      "columns": [
+        {
+          "name": "order_id",
+          "type": "id",
+          "meaning": "Bill and committee."
+        },
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the bill as the official status file displays it."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee that voted, with its chamber."
+        },
+        {
+          "name": "day",
+          "type": "date",
+          "meaning": "Day of the committee’s vote."
+        },
+        {
+          "name": "yes",
+          "type": "integer",
+          "meaning": "Votes for, in the official status file; for S. 3062, S. 4749 and S. 3097, and for H.R. 3633 in the Senate, on the committee’s own page."
+        },
+        {
+          "name": "no",
+          "type": "integer",
+          "meaning": "Votes against, from the same record."
+        },
+        {
+          "name": "count",
+          "type": "string",
+          "meaning": "Votes for and against in words. Blank where this site found none."
+        },
+        {
+          "name": "record",
+          "type": "string",
+          "meaning": "names read, count of the whole committee (every member voted yes), voice vote or consent, count without a no; count, names not found; or no count in the status file. The last means that this site found no kind of vote either."
+        },
+        {
+          "name": "backers",
+          "type": "integer",
+          "meaning": "Members who had signed the bill before that day and whose place in the vote is recorded."
+        },
+        {
+          "name": "backers_yes",
+          "type": "integer",
+          "meaning": "Backers who voted yes, by name or because the full count leaves no other vote."
+        },
+        {
+          "name": "backers_no",
+          "type": "integer",
+          "meaning": "Backers who voted no."
+        },
+        {
+          "name": "backers_unmarked",
+          "type": "integer",
+          "meaning": "Backers with no mark on the sheet, or on a voice vote or consent."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        }
+      ],
+      "note": "A blank count means that this site found none. Backers are counted only where a record shows where they stood. Votes to reject or put off a bill are not covered."
+    },
+    {
+      "name": "ai-bill-backer-positions",
+      "title": "Backers’ positions in committee",
+      "one_row_is": "One member who had signed an AI or export control bill before their committee voted on it in the 119th Congress.",
+      "page": "analysis/backers-in-committee",
+      "path": "data/tables/ai-bill-backer-positions.csv",
+      "about": "data/tables/ai-bill-backer-positions.md",
+      "rows": 359,
+      "bytes": 101521,
+      "sha256": "218e7f4c9c8407af1bad47bc39004b98d5e26be1872519bdac66269229796e2a",
+      "key": [
+        "position_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "ai-chip-bills-since-2013",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 359,
+          "unmatched": 0,
+          "note": "The bill."
+        },
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "ai-chip-bill-members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 359,
+          "unmatched": 0,
+          "note": "The member."
+        }
+      ],
+      "columns": [
+        {
+          "name": "position_id",
+          "type": "id",
+          "meaning": "Bill, committee where one voted, and member."
+        },
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter in the official file: D, R or I."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter code of the state or territory."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "sponsor or cosponsor."
+        },
+        {
+          "name": "signed",
+          "type": "date",
+          "meaning": "Day the member signed. For a sponsor, the day the bill was introduced."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee that voted, with its chamber."
+        },
+        {
+          "name": "committee_day",
+          "type": "date",
+          "meaning": "Day of the committee’s vote."
+        },
+        {
+          "name": "committee_vote",
+          "type": "string",
+          "meaning": "yes; yes, by the count; no; no mark; voice vote; or unanimous consent."
+        },
+        {
+          "name": "someone_voted_no",
+          "type": "string",
+          "meaning": "yes where the count of the committee’s vote has at least one no. Blank where there is no count."
+        },
+        {
+          "name": "house_day",
+          "type": "date",
+          "meaning": "Day of the House vote to pass the bill. Blank where there was no such vote."
+        },
+        {
+          "name": "house_vote",
+          "type": "string",
+          "meaning": "yes, no or not voting, from the House Clerk. Blank where there was no such vote. A vote on Senate changes, such as that on H.R. 8730 on Dec. 17, 2026, is not included."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        }
+      ],
+      "note": "Only votes with a record read by this site. Votes in committee and on the floor can be on different versions."
+    },
+    {
+      "name": "ai-bill-backers-on-the-floor",
+      "title": "Backers on the House floor",
+      "one_row_is": "One backer of an AI or export control bill and their vote when the House passed it, for bills a committee had approved.",
+      "page": "analysis/backers-in-committee",
+      "path": "data/tables/ai-bill-backers-on-the-floor.csv",
+      "about": "data/tables/ai-bill-backers-on-the-floor.md",
+      "rows": 57,
+      "bytes": 12003,
+      "sha256": "abb0aec9e0bcd0b5fbf4b91766de604082ed096a1fe5cb20bc43c059edcede56",
+      "key": [
+        "position_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "ai-chip-bills-since-2013",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 57,
+          "unmatched": 0,
+          "note": "The bill."
+        },
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "ai-chip-bill-members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 57,
+          "unmatched": 0,
+          "note": "The member."
+        }
+      ],
+      "columns": [
+        {
+          "name": "position_id",
+          "type": "id",
+          "meaning": "Bill, committee where one voted, and member."
+        },
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the bill as the official status file displays it."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party letter in the official file: D, R or I."
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "meaning": "sponsor or cosponsor."
+        },
+        {
+          "name": "signed",
+          "type": "date",
+          "meaning": "Day the member signed. For a sponsor, the day the bill was introduced."
+        },
+        {
+          "name": "committee_vote",
+          "type": "string",
+          "meaning": "The member’s vote on the bill in committee, where this site has one and the member had signed before it."
+        },
+        {
+          "name": "house_day",
+          "type": "date",
+          "meaning": "Day of the House vote to pass the bill. Blank where there was no such vote."
+        },
+        {
+          "name": "house_vote",
+          "type": "string",
+          "meaning": "yes, no or not voting, from the House Clerk. Blank where there was no such vote. A vote on Senate changes, such as that on H.R. 8730 on Dec. 17, 2026, is not included."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        }
+      ],
+      "note": "Covers seven recorded House votes of the 119th Congress on whole bills."
+    },
+    {
+      "name": "ai-chip-bill-lobbying",
+      "title": "Lobbying clients by AI and chip export bill",
+      "one_row_is": "One AI or chip export bill in Congress since 2013, with the lobbying clients whose federal reports print its number.",
+      "page": "analysis/lobbied-ai-bills",
+      "path": "data/tables/ai-chip-bill-lobbying.csv",
+      "about": "data/tables/ai-chip-bill-lobbying.md",
+      "rows": 1202,
+      "bytes": 338790,
+      "sha256": "4f7bc071946d3b110fbddbaac31960bad7c91972a41eaa19def84bdc1a914949",
+      "key": [
+        "measure_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Number of the Congress."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name used on this site: for a few bills the name the reports print, otherwise the title in the official status file. For S. 4707 and S. 4728 it is the short title in the text."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "What the provisions deal with: AI, chip exports, or AI and chip exports. The list of bills was read on Dec. 23, 2026."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "Day of introduction."
+        },
+        {
+          "name": "pages",
+          "type": "integer",
+          "meaning": "Pages of the latest printed text, from the Government Publishing Office. Looked up for the bills named in a report; blank for the others."
+        },
+        {
+          "name": "package",
+          "type": "string",
+          "meaning": "Why the bill is set apart as a large package: defense, spending or budget bill by its title, or more than 200 pages. Blank for other bills."
+        },
+        {
+          "name": "named",
+          "type": "string",
+          "meaning": "yes where at least one client’s report prints the number. For bills introduced after Sept. 30, 2026 no report was due yet."
+        },
+        {
+          "name": "clients",
+          "type": "integer",
+          "meaning": "Clients whose reports print the number, each counted once."
+        },
+        {
+          "name": "client_quarters",
+          "type": "integer",
+          "meaning": "Clients added up over the quarters in which they named the bill."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports that print the number and do not put another act’s title or subject beside it. An amended report counts once. Reports through 2025 are counted as posted by April 10, 2026, and those for 2026 by Dec. 14, 2026."
+        },
+        {
+          "name": "number_only",
+          "type": "integer",
+          "meaning": "Of the clients, those whose reports print the number with neither the bill’s title nor its subject beside it."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter whose reports print the number."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter whose reports print the number. Reports are covered through the third quarter of 2026."
+        },
+        {
+          "name": "place",
+          "type": "integer",
+          "meaning": "Place by clients, among large packages or among the other bills. Equal numbers share a place. Blank for bills not named."
+        },
+        {
+          "name": "congress_url",
+          "type": "url",
+          "meaning": "Address of the bill on congress.gov."
+        },
+        {
+          "name": "latest_report_url",
+          "type": "url",
+          "meaning": "Address of one report from the last quarter that prints the number."
+        }
+      ],
+      "note": "A client is the company or group a report was filed for. A report names a bill and need not show a side. Large packages are marked in the column package; leave them out to compare bills about AI."
+    },
+    {
+      "name": "ai-chip-bill-lobbying-clients",
+      "title": "Clients that named each bill",
+      "one_row_is": "One bill and one lobbying client whose federal reports print its number.",
+      "page": "analysis/lobbied-ai-bills",
+      "path": "data/tables/ai-chip-bill-lobbying-clients.csv",
+      "about": "data/tables/ai-chip-bill-lobbying-clients.md",
+      "rows": 12863,
+      "bytes": 2707353,
+      "sha256": "bf7760a2ac256356d173e95bcd008c0ca0d87ac0f2525adfdc0af5b1a757ea5b",
+      "key": [
+        "measure_id",
+        "client"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "ai-chip-bill-lobbying",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 12247,
+          "unmatched": 616,
+          "note": "Partial by design: six bills in Anthropic’s reports have no provision on AI or chip exports."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name used on this site: for a few bills the name the reports print, otherwise the title in the official status file. For S. 4707 and S. 4728 it is the short title in the text."
+        },
+        {
+          "name": "client",
+          "type": "string",
+          "meaning": "Client as the register prints it, or the name this site uses for an AI or technology company, as of the day of the report. An organization with several entries stands under one name. The register’s entry X Corp. (formerly Twitter) stands as Twitter for 2022, X Corp. for 2023 and 2024 and xAI from 2025."
+        },
+        {
+          "name": "quarters",
+          "type": "integer",
+          "meaning": "Quarters in which the client’s reports print the number."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter whose reports print the number."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter whose reports print the number. Reports are covered through the third quarter of 2026."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports that print the number and do not put another act’s title or subject beside it. An amended report counts once. Reports through 2025 are counted as posted by April 10, 2026, and those for 2026 by Dec. 14, 2026."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "Address of the latest report that names the bill for this client."
+        }
+      ],
+      "note": "Covers every bill outside the large packages and every bill in Anthropic’s reports. The clients of the other large packages are counted in ai-chip-bill-lobbying and not listed."
+    },
+    {
+      "name": "frontier-act-clients",
+      "title": "Clients naming the FRONTIER Act",
+      "one_row_is": "One lobbying client whose report for the third quarter of 2026 names the FRONTIER Act or a bill called much like it.",
+      "page": "analysis/who-lobbied-on-the-frontier-act",
+      "path": "data/tables/frontier-act-clients.csv",
+      "about": "data/tables/frontier-act-clients.md",
+      "rows": 29,
+      "bytes": 7915,
+      "sha256": "f4baef0ec73f392274b97895085d88679904b883e2eb42cf657581c30dfb8789",
+      "key": [
+        "client_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "client_id",
+          "type": "id",
+          "meaning": "Number of the client in the federal lobbying register."
+        },
+        {
+          "name": "client",
+          "type": "string",
+          "meaning": "Client as the register prints it, or the name this site uses for an AI or technology company, as of the day of the report. An organization with several entries stands under one name."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of organization, read from its name and the register’s description."
+        },
+        {
+          "name": "prints",
+          "type": "string",
+          "meaning": "Bill number printed beside the name."
+        },
+        {
+          "name": "in_count",
+          "type": "string",
+          "meaning": "yes where the report prints H.R. 9925."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "Words of the report, copied."
+        },
+        {
+          "name": "report",
+          "type": "string",
+          "meaning": "quarterly report, final report (the lobbying for this client ended) or registration."
+        },
+        {
+          "name": "filed_by",
+          "type": "string",
+          "meaning": "Outside firm that filed the report, or its own staff."
+        },
+        {
+          "name": "posted",
+          "type": "date",
+          "meaning": "Day the report was posted."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "Address of the report."
+        }
+      ],
+      "note": "Count the rows where in_count is yes. The others print no number or another bill’s number."
+    },
+    {
+      "name": "anthropic-bills-other-clients",
+      "title": "Other clients on Anthropic’s bills",
+      "one_row_is": "One bill named by number in Anthropic’s federal lobbying reports, with the other clients that named it.",
+      "page": "analysis/anthropic-bills-other-clients",
+      "path": "data/tables/anthropic-bills-other-clients.csv",
+      "about": "data/tables/anthropic-bills-other-clients.md",
+      "rows": 41,
+      "bytes": 11630,
+      "sha256": "dbb71d923670a4785e251213561092618d4daa66e23467bfac2950c83629f526",
+      "key": [
+        "measure_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "ai-chip-bill-lobbying",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 35,
+          "unmatched": 6,
+          "note": "Partial by design: six of the bills have no provision on AI or chip exports."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "Congress and bill, such as us-119-HR3447."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill or resolution, such as H.R. 3447."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name used on this site: for a few bills the name the reports print, otherwise the title in the official status file. For S. 4707 and S. 4728 it is the short title in the text."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "Day of introduction."
+        },
+        {
+          "name": "package",
+          "type": "string",
+          "meaning": "Why the bill is set apart as a large package: defense, spending or budget bill by its title, or more than 200 pages. Blank for other bills."
+        },
+        {
+          "name": "listed",
+          "type": "string",
+          "meaning": "yes where the bill has a provision on AI or chip exports and is in ai-chip-bill-lobbying."
+        },
+        {
+          "name": "anthropic_quarters",
+          "type": "list",
+          "meaning": "Quarters in which Anthropic’s reports print the number."
+        },
+        {
+          "name": "anthropic_last",
+          "type": "string",
+          "meaning": "Last of those quarters."
+        },
+        {
+          "name": "other_clients",
+          "type": "integer",
+          "meaning": "Other clients whose reports print the number, in any quarter."
+        },
+        {
+          "name": "same_quarter",
+          "type": "integer",
+          "meaning": "Of these, clients that did so in a quarter when Anthropic did."
+        },
+        {
+          "name": "shared",
+          "type": "string",
+          "meaning": "yes where there is at least one other client."
+        },
+        {
+          "name": "congress_url",
+          "type": "url",
+          "meaning": "Address of the bill on congress.gov."
+        },
+        {
+          "name": "anthropic_report_url",
+          "type": "url",
+          "meaning": "Address of Anthropic’s latest report that prints the number."
+        }
+      ],
+      "note": "Naming the same bill shows no contact and no shared view."
+    },
+    {
+      "name": "anthropic-state-lobbying",
+      "title": "Anthropic on state lobbying registers",
+      "one_row_is": "One state whose lobbying register lists Anthropic.",
+      "page": "analysis/anthropic-in-state-capitols",
+      "path": "data/tables/anthropic-state-lobbying.csv",
+      "about": "data/tables/anthropic-state-lobbying.md",
+      "rows": 18,
+      "bytes": 5583,
+      "sha256": "4d2cc174bf243b8eeac5663f73f7614ddf6f62441ac593b1133cdbf179ad4377",
+      "key": [
+        "state"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "state"
+          ],
+          "table": "ai-companies-in-state-registers",
+          "to": [
+            "state"
+          ],
+          "matched": 18,
+          "unmatched": 0,
+          "note": "The same register for all five companies."
+        }
+      ],
+      "columns": [
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state. Fifteen further registers refused automated reading, and three offer no search by company."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "State office that keeps the register."
+        },
+        {
+          "name": "since",
+          "type": "date",
+          "meaning": "First day on the register, where it prints one. Blank otherwise."
+        },
+        {
+          "name": "since_words",
+          "type": "string",
+          "meaning": "The same day, or the period the list covers, in words."
+        },
+        {
+          "name": "name_printed",
+          "type": "string",
+          "meaning": "Name of the company as the register prints it."
+        },
+        {
+          "name": "registered",
+          "type": "string",
+          "meaning": "Who is registered: own staff of the company, outside firms, or lobbyists whose employer the page does not show."
+        },
+        {
+          "name": "record_kind",
+          "type": "string",
+          "meaning": "What the record ties to a bill: support or neutral, monitoring, bill numbers only, no bill, or not read."
+        },
+        {
+          "name": "record_says",
+          "type": "string",
+          "meaning": "What the register or the reports say, in plain words."
+        },
+        {
+          "name": "bills_named",
+          "type": "string",
+          "meaning": "Number of bills the record names for the company. Blank where the reports could not be opened."
+        },
+        {
+          "name": "list_day",
+          "type": "date",
+          "meaning": "Day of the list this site read."
+        },
+        {
+          "name": "register_url",
+          "type": "url",
+          "meaning": "Address of the register or of its search page."
+        }
+      ],
+      "note": "A registration permits lobbying and is no evidence of lobbying on any one bill. Eighteen states are the least there can be."
+    },
+    {
+      "name": "ai-companies-in-state-registers",
+      "title": "AI companies on state lobbying registers",
+      "one_row_is": "One state lobbying list, with whether it shows Anthropic and other AI companies.",
+      "page": "analysis/anthropic-in-state-capitols",
+      "path": "data/tables/ai-companies-in-state-registers.csv",
+      "about": "data/tables/ai-companies-in-state-registers.md",
+      "rows": 33,
+      "bytes": 9042,
+      "sha256": "901b2c26c83c4a6b2b9fbbb94dd3b09f28ad3751243d649f2ecbc848dec2f6d3",
+      "key": [
+        "state"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "State office that keeps the register."
+        },
+        {
+          "name": "anthropic",
+          "type": "string",
+          "meaning": "listed where the register names Anthropic, else not listed. The column says not compared where the list was searched for one other name only."
+        },
+        {
+          "name": "openai",
+          "type": "string",
+          "meaning": "listed where the register names OpenAI, else not listed. The column says not compared where the list was searched for one other name only."
+        },
+        {
+          "name": "google",
+          "type": "string",
+          "meaning": "listed where the register names Google, else not listed. The column says not compared where the list was searched for one other name only."
+        },
+        {
+          "name": "meta",
+          "type": "string",
+          "meaning": "listed where the register names Meta, else not listed. The column says not compared where the list was searched for one other name only."
+        },
+        {
+          "name": "microsoft",
+          "type": "string",
+          "meaning": "listed where the register names Microsoft, else not listed. The column says not compared where the list was searched for one other name only."
+        },
+        {
+          "name": "others_found",
+          "type": "string",
+          "meaning": "Other AI companies found on the same list, or the name used to check the search."
+        },
+        {
+          "name": "compared",
+          "type": "string",
+          "meaning": "Whether all five companies were looked up, or one other name as a check."
+        },
+        {
+          "name": "age",
+          "type": "string",
+          "meaning": "reaches 2026, or ends in 2025 for lists too early to tell about 2026."
+        },
+        {
+          "name": "list_words",
+          "type": "string",
+          "meaning": "Which list it is and of which day, in words."
+        },
+        {
+          "name": "list_day",
+          "type": "date",
+          "meaning": "Day of the list this site read."
+        },
+        {
+          "name": "register_url",
+          "type": "url",
+          "meaning": "Address of the register or of its search page."
+        }
+      ],
+      "note": "A company can be listed later than the day of the list. Nine lists were searched for Anthropic and one other name only. The states were not picked at random."
+    },
+    {
+      "name": "anthropic-state-bills",
+      "title": "State bills that registers tie to Anthropic",
+      "one_row_is": "One bill that a state lobbying register or report ties to Anthropic.",
+      "page": "analysis/anthropic-in-state-capitols",
+      "path": "data/tables/anthropic-state-bills.csv",
+      "about": "data/tables/anthropic-state-bills.md",
+      "rows": 32,
+      "bytes": 6809,
+      "sha256": "dcf38ec9a4872aa63daec5922840f86c416e7d69b3b19418a28ccd6128bcc1b8",
+      "key": [
+        "row_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "state"
+          ],
+          "table": "anthropic-state-lobbying",
+          "to": [
+            "state"
+          ],
+          "matched": 32,
+          "unmatched": 0,
+          "note": "The register that names the bill."
+        }
+      ],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "State or country, session and bill, such as ca-20252026-SB53."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill as the state writes it."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the bill, shortened where it is long."
+        },
+        {
+          "name": "register_says",
+          "type": "string",
+          "meaning": "Word the register prints: support, neutral or Monitoring, or bill number only."
+        },
+        {
+          "name": "when",
+          "type": "string",
+          "meaning": "Period of the report that names the bill."
+        },
+        {
+          "name": "bill_url",
+          "type": "url",
+          "meaning": "Official page of the bill."
+        },
+        {
+          "name": "analyses_say",
+          "type": "string",
+          "meaning": "support where the California legislature’s own bill analysis lists the company in support. Blank otherwise."
+        }
+      ],
+      "note": "California and New York print bill numbers without a position. A number is no sign of support or opposition."
+    },
+    {
+      "name": "state-bill-positions",
+      "title": "Company positions on the same state bills",
+      "one_row_is": "One bill in Nebraska or Colorado, with the word the register prints for each company.",
+      "page": "analysis/anthropic-in-state-capitols",
+      "path": "data/tables/state-bill-positions.csv",
+      "about": "data/tables/state-bill-positions.md",
+      "rows": 7,
+      "bytes": 1558,
+      "sha256": "746cb65c59a5a42427c0a03077cfe542b74fb5aaa0c784e625367b2998ab024b",
+      "key": [
+        "row_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "row_key"
+          ],
+          "table": "anthropic-state-bills",
+          "to": [
+            "row_key"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "The bill."
+        }
+      ],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "State or country, session and bill, such as ca-20252026-SB53."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill as the state writes it."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the bill, shortened where it is long."
+        },
+        {
+          "name": "anthropic",
+          "type": "string",
+          "meaning": "Word the register prints for Anthropic on this bill. Blank where it has no line."
+        },
+        {
+          "name": "openai",
+          "type": "string",
+          "meaning": "Word the register prints for OpenAI on this bill. Blank where it has no line."
+        },
+        {
+          "name": "google",
+          "type": "string",
+          "meaning": "Word the register prints for Google on this bill. Blank where it has no line."
+        },
+        {
+          "name": "meta",
+          "type": "string",
+          "meaning": "Word the register prints for Meta on this bill. Blank where it has no line."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Official page the row rests on."
+        }
+      ],
+      "note": "A blank cell means that the register has no line for the company on that bill. For Microsoft it has none on any of these bills, so the table has no column for it."
+    },
+    {
+      "name": "state-ai-size-lines",
+      "title": "State AI bills with a size line",
+      "one_row_is": "One state AI bill whose text sets a line by size or exempts small business.",
+      "page": "analysis/state-ai-bills-size-lines",
+      "path": "data/tables/state-ai-size-lines.csv",
+      "about": "data/tables/state-ai-size-lines.md",
+      "rows": 77,
+      "bytes": 42213,
+      "sha256": "89ada2905d5ad443e1353c8744e13448f118807c6b22441d4be9a7ee5de0dadf",
+      "key": [
+        "measure_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "state"
+          ],
+          "table": "state-ai-bills-by-state",
+          "to": [
+            "state"
+          ],
+          "matched": 77,
+          "unmatched": 0,
+          "note": "The state."
+        }
+      ],
+      "columns": [
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "State, session and bill, such as ca-20252026-SB53. Later bills with a line are not in the table: Pennsylvania HB 2800, New York S 10731 and New Jersey A 5864. A law outside the collection also sets one: Connecticut SB 5 of 2026."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill as the state writes it."
+        },
+        {
+          "name": "session",
+          "type": "string",
+          "meaning": "Year or years of the session."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the bill, shortened where it is long."
+        },
+        {
+          "name": "measured_by",
+          "type": "string",
+          "meaning": "What the line goes by: revenue, staff, users, training cost, floor space, power, or small business as a class."
+        },
+        {
+          "name": "line",
+          "type": "string",
+          "meaning": "The line in plain words. It is the main one the bill’s texts set. Where it moved, the table of changes shows the later text. As a test, this site read 40 bills again, 20 with a line and 20 without."
+        },
+        {
+          "name": "who",
+          "type": "string",
+          "meaning": "Kind of firm the rule is for."
+        },
+        {
+          "name": "effect",
+          "type": "string",
+          "meaning": "One of three classes, read in the text that sets the line shown. Binds only firms above the line: no firm below it has a duty. Binds smaller firms of the same kind too: they keep some duty. Binds smaller firms too, but only of another kind: such as licensees or cloud operators. Duties that come with joining a voluntary test program are left aside, unless the line is about that program."
+        },
+        {
+          "name": "versions",
+          "type": "string",
+          "meaning": "one or several official versions read by this site."
+        },
+        {
+          "name": "change",
+          "type": "string",
+          "meaning": "How the line changed between versions. Blank where one version was read."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Last step on record, such as Became law or Died. Whether a session is over was read on Dec. 23, 2026."
+        },
+        {
+          "name": "status_day",
+          "type": "date",
+          "meaning": "Day of the last step on record."
+        },
+        {
+          "name": "bill_url",
+          "type": "url",
+          "meaning": "Official page of the bill."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "Words of the official text that carry the class."
+        },
+        {
+          "name": "twin",
+          "type": "id",
+          "meaning": "The twin bill in the other chamber, where both are in the table. Twelve pairs are twins. Counted once, 65 measures are left."
+        },
+        {
+          "name": "last_step",
+          "type": "string",
+          "meaning": "The last step and its day in words. A law can start later: Illinois SB 315 starts on Jan. 1, 2027."
+        }
+      ],
+      "note": "The line is the main one the bill’s texts set. Where it moved, the table of changes shows the later text."
+    },
+    {
+      "name": "state-ai-size-changes",
+      "title": "How size lines changed",
+      "one_row_is": "One change of a size line, between versions of a bill or by a later law.",
+      "page": "analysis/state-ai-bills-size-lines",
+      "path": "data/tables/state-ai-size-changes.csv",
+      "about": "data/tables/state-ai-size-changes.md",
+      "rows": 29,
+      "bytes": 10393,
+      "sha256": "31c23a24ebe7b452b7fdd24cadf9d6e6f5d5395818ceff328167419af675fbe8",
+      "key": [
+        "change_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "measure_id"
+          ],
+          "table": "state-ai-size-lines",
+          "to": [
+            "measure_id"
+          ],
+          "matched": 29,
+          "unmatched": 0,
+          "note": "The bill."
+        }
+      ],
+      "columns": [
+        {
+          "name": "change_id",
+          "type": "id",
+          "meaning": "The bill, with /law added where a later law made the change."
+        },
+        {
+          "name": "measure_id",
+          "type": "id",
+          "meaning": "State, session and bill, such as ca-20252026-SB53."
+        },
+        {
+          "name": "step",
+          "type": "string",
+          "meaning": "between versions of the bill, or law changed by a later law."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state."
+        },
+        {
+          "name": "bill",
+          "type": "string",
+          "meaning": "Number of the bill as the state writes it."
+        },
+        {
+          "name": "earlier_day",
+          "type": "date",
+          "meaning": "Day of the earlier text."
+        },
+        {
+          "name": "earlier",
+          "type": "string",
+          "meaning": "The rule in the earlier text, in plain words."
+        },
+        {
+          "name": "later_day",
+          "type": "date",
+          "meaning": "Day of the later text."
+        },
+        {
+          "name": "later",
+          "type": "string",
+          "meaning": "The rule in the later text, in plain words."
+        },
+        {
+          "name": "effect",
+          "type": "string",
+          "meaning": "By the size line alone: fewer firms bound, more firms bound, or changed which firms are bound. Line came with new duties: the text before had no such duties."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Last step on record, such as Became law or Died. No final vote also covers bills still open."
+        },
+        {
+          "name": "bill_url",
+          "type": "url",
+          "meaning": "Official page of the bill."
+        }
+      ],
+      "note": "Only the size line is compared. Other parts of the bill can have changed as well."
+    },
+    {
+      "name": "state-ai-bills-by-state",
+      "title": "State AI bills read, by state",
+      "one_row_is": "One state, with the AI bills this site read and those that set a size line.",
+      "page": "analysis/state-ai-bills-size-lines",
+      "path": "data/tables/state-ai-bills-by-state.csv",
+      "about": "data/tables/state-ai-bills-by-state.md",
+      "rows": 43,
+      "bytes": 879,
+      "sha256": "c938fd5215796e14a922d6d34aef587b61e88b190096ccecb046fcff37cf121d",
+      "key": [
+        "state"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Name of the state."
+        },
+        {
+          "name": "bills_read",
+          "type": "integer",
+          "meaning": "AI bills and resolutions read by this site, from sessions since 2022: 413 whose official title uses an AI term and 43 from other records. Twelve are broad acts with a passage on AI. The newest was introduced on March 31, 2026."
+        },
+        {
+          "name": "with_a_line",
+          "type": "integer",
+          "meaning": "Of these, bills that set a size line."
+        }
+      ],
+      "note": "The bills are those this site collected, so the numbers do not rank the states."
+    },
+    {
+      "name": "model-weights-in-law",
+      "title": "Model weights in law",
+      "one_row_is": "One law, rule or bill in which releasing a model’s weights changes what is asked.",
+      "page": "analysis/open-weights-in-ai-laws",
+      "path": "data/tables/model-weights-in-law.csv",
+      "about": "data/tables/model-weights-in-law.md",
+      "rows": 22,
+      "bytes": 9211,
+      "sha256": "54e044e4ddad009bf697707f2e310d8dcfb37494dfc66abf5e29bd8357bdad5c",
+      "key": [
+        "row_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "State or country, session and bill, such as ca-20252026-SB53."
+        },
+        {
+          "name": "text",
+          "type": "string",
+          "meaning": "Name or number of the law, rule or bill."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "State, or United States for federal texts."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "law, rule or bill, at the time of reading."
+        },
+        {
+          "name": "effect",
+          "type": "string",
+          "meaning": "What the release of weights does: lifts, adds or moves a duty, brings support or study, or leaves only unreleased weights covered."
+        },
+        {
+          "name": "standing",
+          "type": "string",
+          "meaning": "in force or due, ended, proposed, or not enacted."
+        },
+        {
+          "name": "in_force_from",
+          "type": "date",
+          "meaning": "First day in force or due. Blank for bills."
+        },
+        {
+          "name": "in_force_to",
+          "type": "date",
+          "meaning": "Last day in force. Blank where it has not ended."
+        },
+        {
+          "name": "text_day",
+          "type": "date",
+          "meaning": "Day of the bill text read. Blank for laws."
+        },
+        {
+          "name": "says",
+          "type": "string",
+          "meaning": "What the text says about released weights, in plain words."
+        },
+        {
+          "name": "quote",
+          "type": "string",
+          "meaning": "Words of the official text."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Official page the row rests on."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "The days in force, in words. Blank for bills."
+        }
+      ],
+      "note": "The list is not complete. Texts differ in what counts as open."
+    },
+    {
+      "name": "chip-rule-signers",
+      "title": "Officials who signed chip export documents",
+      "one_row_is": "One official who signed a chip export document of the Federal Register, with a private job before or after on record.",
+      "page": "analysis/chip-rule-signers",
+      "path": "data/tables/chip-rule-signers.csv",
+      "about": "data/tables/chip-rule-signers.md",
+      "rows": 24,
+      "bytes": 19832,
+      "sha256": "ae36c2c40f2797ee89183540600de11b10cba25b62b779af1b19d751767b1a35",
+      "key": [
+        "signer_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "signer_id",
+          "type": "id",
+          "meaning": "Short key of the official."
+        },
+        {
+          "name": "official",
+          "type": "string",
+          "meaning": "Name of the official."
+        },
+        {
+          "name": "post",
+          "type": "string",
+          "meaning": "Post printed under the last document signed."
+        },
+        {
+          "name": "agency",
+          "type": "string",
+          "meaning": "Department or office the official signed for."
+        },
+        {
+          "name": "documents",
+          "type": "integer",
+          "meaning": "Documents signed, of the 123 read."
+        },
+        {
+          "name": "first_published",
+          "type": "date",
+          "meaning": "Day the first of them was published."
+        },
+        {
+          "name": "last_published",
+          "type": "date",
+          "meaning": "Day the last of them was published."
+        },
+        {
+          "name": "last_document_url",
+          "type": "url",
+          "meaning": "Address of the last one."
+        },
+        {
+          "name": "documents_2022_2025",
+          "type": "integer",
+          "meaning": "Documents signed that were published from January 2022 to February 2025."
+        },
+        {
+          "name": "senior_2022_2025",
+          "type": "string",
+          "meaning": "yes where the official signed in that time as an Under Secretary or a deputy or full Assistant Secretary."
+        },
+        {
+          "name": "private_job",
+          "type": "string",
+          "meaning": "before, after, before and after, or none found."
+        },
+        {
+          "name": "private_before",
+          "type": "string",
+          "meaning": "Private job before the post. None found where no record shows one."
+        },
+        {
+          "name": "before_dates",
+          "type": "string",
+          "meaning": "Dates of that job as the record gives them."
+        },
+        {
+          "name": "before_quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "before_source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "before_saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "before_source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "private_after",
+          "type": "string",
+          "meaning": "Private job after the post. None found where no record shows one. A firm named without dates is shown so and not counted."
+        },
+        {
+          "name": "after_dates",
+          "type": "string",
+          "meaning": "Dates of that job as the record gives them."
+        },
+        {
+          "name": "after_quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "after_source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "after_saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "after_source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "What a reader should know about this row."
+        }
+      ],
+      "note": "A signature shows who was responsible, not who decided. None found means that no record was found, not that there was no job."
+    },
+    {
+      "name": "chip-rule-documents",
+      "title": "Signed chip export documents",
+      "one_row_is": "One document of the Federal Register on exports of chips, chipmaking equipment or fast computers, with the official who signed it.",
+      "page": "analysis/chip-rule-signers",
+      "path": "data/tables/chip-rule-documents.csv",
+      "about": "data/tables/chip-rule-documents.md",
+      "rows": 123,
+      "bytes": 65301,
+      "sha256": "02e0594256fa30e538989ac6b5aa758bfe50ffd48e48a50b7d47a7547521782e",
+      "key": [
+        "document_number"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "signer_id"
+          ],
+          "table": "chip-rule-signers",
+          "to": [
+            "signer_id"
+          ],
+          "matched": 123,
+          "unmatched": 0,
+          "note": "The official who signed."
+        }
+      ],
+      "columns": [
+        {
+          "name": "document_number",
+          "type": "id",
+          "meaning": "Federal Register document number."
+        },
+        {
+          "name": "published",
+          "type": "date",
+          "meaning": "Day the document was published."
+        },
+        {
+          "name": "dated",
+          "type": "date",
+          "meaning": "Signing day printed above the name. Blank where the print gives none."
+        },
+        {
+          "name": "signer_id",
+          "type": "id",
+          "meaning": "Short key of the official who signed."
+        },
+        {
+          "name": "signer_printed",
+          "type": "string",
+          "meaning": "Name as printed under the document."
+        },
+        {
+          "name": "post_printed",
+          "type": "string",
+          "meaning": "Post as printed under the name."
+        },
+        {
+          "name": "document_title",
+          "type": "string",
+          "meaning": "Title of the document."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "rule, proposed rule or notice."
+        },
+        {
+          "name": "agency",
+          "type": "string",
+          "meaning": "Department or office the document came from."
+        },
+        {
+          "name": "citation",
+          "type": "string",
+          "meaning": "Volume and page in the Federal Register."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "dated_label",
+          "type": "string",
+          "meaning": "The signing day as the site prints it."
+        }
+      ],
+      "note": "The documents are those this site read, not every export document. A blank signing day means the print gives none."
+    },
+    {
+      "name": "diffusion-rule-meetings",
+      "title": "White House meetings on chip rules",
+      "one_row_is": "One meeting of the Office of Information and Regulatory Affairs on the AI Diffusion rule or on a chip rule of October 2023, held or missed.",
+      "page": "analysis/who-met-on-the-diffusion-rule",
+      "path": "data/tables/diffusion-rule-meetings.csv",
+      "about": "data/tables/diffusion-rule-meetings.md",
+      "rows": 7,
+      "bytes": 5661,
+      "sha256": "95275ee970f069aad50c271916a79d0237595821bcf3212716d820da2e1a3f8e",
+      "key": [
+        "meeting_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "rule_number"
+          ],
+          "table": "chip-rule-meeting-counts",
+          "to": [
+            "rule_number"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "The rule the meeting was about."
+        }
+      ],
+      "columns": [
+        {
+          "name": "meeting_id",
+          "type": "id",
+          "meaning": "Number of the meeting in the register."
+        },
+        {
+          "name": "rule_number",
+          "type": "id",
+          "meaning": "Regulation number that the office gives the rule."
+        },
+        {
+          "name": "rule",
+          "type": "string",
+          "meaning": "The rule in a few words."
+        },
+        {
+          "name": "about",
+          "type": "string",
+          "meaning": "The rule, or taking the rule back."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "held or no-show."
+        },
+        {
+          "name": "rule_title",
+          "type": "string",
+          "meaning": "Title of the rule as the meeting page prints it."
+        },
+        {
+          "name": "stage",
+          "type": "string",
+          "meaning": "Stage of the rule as the page prints it."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the meeting."
+        },
+        {
+          "name": "time",
+          "type": "string",
+          "meaning": "Time of the meeting as printed."
+        },
+        {
+          "name": "requested_by",
+          "type": "string",
+          "meaning": "Who asked for the meeting, as printed."
+        },
+        {
+          "name": "client",
+          "type": "string",
+          "meaning": "Client for whom it was asked, as printed. Blank where none is named."
+        },
+        {
+          "name": "outside_attendees",
+          "type": "list",
+          "meaning": "Outside people on the call with the employer as printed, separated by a semicolon."
+        },
+        {
+          "name": "outside_count",
+          "type": "integer",
+          "meaning": "Number of those people."
+        },
+        {
+          "name": "government_attendees",
+          "type": "list",
+          "meaning": "Officials on the call with the office as printed, separated by a semicolon."
+        },
+        {
+          "name": "government_count",
+          "type": "integer",
+          "meaning": "Number of those officials."
+        },
+        {
+          "name": "documents_filed",
+          "type": "string",
+          "meaning": "Names of the files that the page lists for the meeting."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "outside_names",
+          "type": "string",
+          "meaning": "The outside people as the page shows them, with each employer once. Private people are counted, not named."
+        },
+        {
+          "name": "asked_by",
+          "type": "string",
+          "meaning": "Who asked for the meeting as the page shows it. A private person is not named."
+        }
+      ],
+      "note": "Names are as the office prints them. The pages do not say what was said."
+    },
+    {
+      "name": "chip-rule-meeting-counts",
+      "title": "White House meetings per chip rule",
+      "one_row_is": "One chip export rule number with the meetings that the office lists for it.",
+      "page": "analysis/who-met-on-the-diffusion-rule",
+      "path": "data/tables/chip-rule-meeting-counts.csv",
+      "about": "data/tables/chip-rule-meeting-counts.md",
+      "rows": 7,
+      "bytes": 4432,
+      "sha256": "b668440155be807c44d5ea9152bf0076337224d2714040aee77e5313c7e6b719",
+      "key": [
+        "rule_number"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "rule_number",
+          "type": "id",
+          "meaning": "Regulation number that the office gives the rule. One number can cover several documents: 0694-AI94 also stands on the rule of October 2022."
+        },
+        {
+          "name": "rule",
+          "type": "string",
+          "meaning": "The rule in a few words."
+        },
+        {
+          "name": "published",
+          "type": "date",
+          "meaning": "Day the rule was published."
+        },
+        {
+          "name": "listed",
+          "type": "integer",
+          "meaning": "Meetings the register lists for the number."
+        },
+        {
+          "name": "held",
+          "type": "integer",
+          "meaning": "Meetings held on the rule itself, without those on taking it back."
+        },
+        {
+          "name": "no_show",
+          "type": "integer",
+          "meaning": "Meetings on the rule itself that are marked as a no-show."
+        },
+        {
+          "name": "undoing_held",
+          "type": "integer",
+          "meaning": "Meetings held on taking the rule back."
+        },
+        {
+          "name": "undoing_no_show",
+          "type": "integer",
+          "meaning": "Meetings on taking the rule back that are marked as a no-show."
+        },
+        {
+          "name": "document_number",
+          "type": "string",
+          "meaning": "Federal Register document number of the rule."
+        },
+        {
+          "name": "document_title",
+          "type": "string",
+          "meaning": "Title of the rule."
+        },
+        {
+          "name": "significant",
+          "type": "string",
+          "meaning": "Whether the text of the rule calls it significant for the office’s review: yes or no."
+        },
+        {
+          "name": "document_url",
+          "type": "url",
+          "meaning": "Address of the rule."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "significant_quote",
+          "type": "string",
+          "meaning": "The words of the rule on that, exact."
+        }
+      ],
+      "note": "A rule that the office did not review has no meetings, and the search page does not say so."
+    },
+    {
+      "name": "ai-penalties",
+      "title": "AI and chip penalties",
+      "one_row_is": "One case with an amount ordered, agreed or paid, or one law written for AI with no payment found.",
+      "page": "analysis/ai-penalties-paid",
+      "path": "data/tables/ai-penalties.csv",
+      "about": "data/tables/ai-penalties.md",
+      "rows": 14,
+      "bytes": 11976,
+      "sha256": "423ad11778471fdcafb8df1c4923dabd44a74142ab7599547da06e335ecf38d2",
+      "key": [
+        "case_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "case_id",
+          "type": "id",
+          "meaning": "Short key of the case or law."
+        },
+        {
+          "name": "matter",
+          "type": "string",
+          "meaning": "What the case or law is about."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Company that was to pay. No payer found where the row is a law without one."
+        },
+        {
+          "name": "agency",
+          "type": "string",
+          "meaning": "Office that brought the case or enforces the law."
+        },
+        {
+          "name": "law",
+          "type": "string",
+          "meaning": "Law or rules the case rests on."
+        },
+        {
+          "name": "written_for_ai",
+          "type": "string",
+          "meaning": "yes where the law was written for AI, no where it was not."
+        },
+        {
+          "name": "act",
+          "type": "string",
+          "meaning": "The act on the date shown."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the judgment, order, agreement or filing, or the day the law takes effect."
+        },
+        {
+          "name": "stage",
+          "type": "string",
+          "meaning": "court judgment, agency order, signed agreement, plea agreement or law."
+        },
+        {
+          "name": "ordered_usd",
+          "type": "usd",
+          "meaning": "Amount a court or an agency ordered. Blank where no order was read."
+        },
+        {
+          "name": "agreed_usd",
+          "type": "usd",
+          "meaning": "Amount agreed without an order, or for more than the order covers."
+        },
+        {
+          "name": "paid_usd",
+          "type": "usd",
+          "meaning": "Amount a record shows as paid or received. Blank where none does."
+        },
+        {
+          "name": "paid_by",
+          "type": "date",
+          "meaning": "Last day of the period in which it was paid."
+        },
+        {
+          "name": "lawyers_usd",
+          "type": "usd",
+          "meaning": "Part of the money received that Texas paid to outside law firms."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Where the case or law stands."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "What a reader should know about this row."
+        },
+        {
+          "name": "quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "paid_quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "paid_source_url",
+          "type": "url",
+          "meaning": "Address of the record of the payment."
+        },
+        {
+          "name": "paid_saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "paid_source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "date_label",
+          "type": "string",
+          "meaning": "The date as the site prints it."
+        },
+        {
+          "name": "ordered",
+          "type": "string",
+          "meaning": "The amount ordered in words."
+        },
+        {
+          "name": "agreed",
+          "type": "string",
+          "meaning": "The amount agreed in words."
+        },
+        {
+          "name": "paid",
+          "type": "string",
+          "meaning": "The amount paid in words."
+        },
+        {
+          "name": "installments_received",
+          "type": "integer",
+          "meaning": "Installments that the State of Texas reports as received. Blank where the case has none."
+        }
+      ],
+      "note": "Ordered, agreed and paid are different things. Never add the columns to each other."
+    },
+    {
+      "name": "chip-smuggling-cases",
+      "title": "Defendants in AI chip smuggling cases",
+      "one_row_is": "One person or company named by the Justice Department in a case about AI chips sent to China.",
+      "page": "analysis/ai-penalties-paid",
+      "path": "data/tables/chip-smuggling-cases.csv",
+      "about": "data/tables/chip-smuggling-cases.md",
+      "rows": 18,
+      "bytes": 23336,
+      "sha256": "27ce8dac47a9a735d8adb03588f648d3e24c589f22fbee123c321c76881ac41a",
+      "key": [
+        "defendant_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "defendant_id",
+          "type": "id",
+          "meaning": "Short key of the defendant."
+        },
+        {
+          "name": "case_group",
+          "type": "string",
+          "meaning": "Place and month of the first Justice Department release on the case."
+        },
+        {
+          "name": "announced",
+          "type": "date",
+          "meaning": "Day of that release."
+        },
+        {
+          "name": "court",
+          "type": "string",
+          "meaning": "Federal court where the case is."
+        },
+        {
+          "name": "docket",
+          "type": "string",
+          "meaning": "Case number of the court. Not found where the papers read give none."
+        },
+        {
+          "name": "defendant",
+          "type": "string",
+          "meaning": "Name as the court or the Justice Department prints it."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "person or company."
+        },
+        {
+          "name": "charge",
+          "type": "string",
+          "meaning": "What the defendant is or was charged with, in short."
+        },
+        {
+          "name": "plea",
+          "type": "string",
+          "meaning": "Guilty or Not guilty, from a court paper or a Justice Department release. Or the same by the court’s docket, where only a docket entry shows it, or that none was found in the papers read."
+        },
+        {
+          "name": "plea_day",
+          "type": "date",
+          "meaning": "Day of the plea. Blank where none was found."
+        },
+        {
+          "name": "sentence",
+          "type": "string",
+          "meaning": "Sentence, or that the docket does not print its terms. Blank where no sentence was found."
+        },
+        {
+          "name": "sentence_day",
+          "type": "date",
+          "meaning": "Day of the sentence."
+        },
+        {
+          "name": "step",
+          "type": "string",
+          "meaning": "sentenced, pleaded guilty or charged."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Where the case stands in the papers and dockets read."
+        },
+        {
+          "name": "forfeiture_agreed",
+          "type": "string",
+          "meaning": "Property the defendant agreed in the plea to give up. This is no order and no payment."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "What a reader should know about this row."
+        },
+        {
+          "name": "plea_quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "plea_source_url",
+          "type": "url",
+          "meaning": "Address of the court paper or docket that shows the plea."
+        },
+        {
+          "name": "plea_saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "plea_source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "quote",
+          "type": "string",
+          "meaning": "Words of the record, exact. An ellipsis marks words left out."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record the row rests on."
+        },
+        {
+          "name": "saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "justice_url",
+          "type": "url",
+          "meaning": "Address of the Justice Department release that names the defendant."
+        },
+        {
+          "name": "status_read",
+          "type": "date",
+          "meaning": "Day the status was read."
+        },
+        {
+          "name": "later_quote",
+          "type": "string",
+          "meaning": "Words of a court docket or a news report on a later step, exact. Blank where none was found. A step known only from a news report is marked as reported in the status."
+        },
+        {
+          "name": "later_source_url",
+          "type": "url",
+          "meaning": "Address of that docket or report."
+        },
+        {
+          "name": "later_saved_day",
+          "type": "date",
+          "meaning": "Day the copy was saved."
+        },
+        {
+          "name": "later_source_sha256",
+          "type": "string",
+          "meaning": "Checksum of the saved copy of that record."
+        },
+        {
+          "name": "plea_label",
+          "type": "string",
+          "meaning": "The day of the plea as the site prints it."
+        },
+        {
+          "name": "sentence_label",
+          "type": "string",
+          "meaning": "The day of the sentence as the site prints it."
+        },
+        {
+          "name": "status_url",
+          "type": "url",
+          "meaning": "Address the site opens for the status: the later docket or report where there is one, else the court paper or release."
+        }
+      ],
+      "note": "A charge is not proof. The status is that of the day it was read."
+    },
+    {
       "name": "outside-committees",
       "title": "Outside committees",
       "one_row_is": "One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action.",
@@ -40181,7 +43547,7 @@
       "directory-tables-2.html"
     ],
     "sha256": {
-      "directory.html": "fc5a7de5eddb6759d760f243ba5d92972e01392a1a648812b83371de652f8b73",
+      "directory.html": "343143aa4ca8a29eeb332b7981788ffc4b39593fb9011fa094fc6ca4ccdc90f8",
       "directory-members.html": "9edff944acb0b5685213c73de3c246422fc216c52cf2c2c2defdfea192cdea89",
       "directory-members-2.html": "2fee47854dffa52c5b0d6121ff83b02b467d157664558c96da5a84903bc78dd1",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -40219,13 +43585,13 @@
       "directory-background-5.html": "5cfefeda6f7c2979e857608443b7708faeb8a88ee327144e5f9ff6dcb5d32a1e",
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
-      "directory-analysis.html": "20933fc0661465095f48e1b907ff9470e1c482af3316cc45bdb662028767d26b",
-      "directory-analysis-2.html": "a0217366ca72315243d47188a05a1e26330eae50559cdba1e98defd618c42f8d",
-      "directory-analysis-3.html": "7349bbae8a56991d49b352fe57d26c192f7dfeb07f9d540e272930e2f5933bf3",
+      "directory-analysis.html": "63b44be44d3af98f3272a3f8bbf00630d5c04e6c3f2898b0c99ad9e90b4c52a6",
+      "directory-analysis-2.html": "d77ad4d9a468356957657dc100bc7b01d4e77ecec12d55e287df556efc93d88b",
+      "directory-analysis-3.html": "4cb1680a76e759da7a8e690b22d5a674073e0a3be00bad64bac3fefecb78a087",
       "directory-cards.html": "26ce40bd5c188571ad251b7239da7327ae9abe37669efe251a0e7f8ffe62ba0a",
       "directory-pages.html": "25929b95b0973360766b85c1f0c21246b3a2aab7782d86e03ecfc726ce997920",
-      "directory-tables.html": "0ac39e10baf816a9f8e9544005bc273e50d48a3d8091f9f149bccb0a03501fbc",
-      "directory-tables-2.html": "494213c80eee8c1bb7647110f515e3fc0e91663abfe9ffd6f6f71df0f7257155"
+      "directory-tables.html": "a86540b221330ce9080e977f666f26d329b47dfae279c6169b4a1fec0812b73b",
+      "directory-tables-2.html": "4134f242d4ad5e5c36f11afc2215c64389a36db9fa2b9c9ca8ff1091eca85d56"
     }
   },
   "profiles": {
@@ -40814,6 +44180,10 @@
           "analysis/ai-company-library-gifts.html",
           "analysis/california-ai-lobbying.html",
           "analysis/state-ai-safety-bill-lobbying.html",
+          "analysis/lobbied-ai-bills.html",
+          "analysis/who-lobbied-on-the-frontier-act.html",
+          "analysis/anthropic-bills-other-clients.html",
+          "analysis/anthropic-in-state-capitols.html",
           "analysis/data-center-lobbying.html",
           "analysis/anthropics-lobbyists-other-clients.html",
           "analysis/chinese-tech-lobbying.html",
@@ -40837,6 +44207,12 @@
           "state-ai-lobbying-payees",
           "state-ai-lobbying",
           "state-ai-lobbying-bills",
+          "ai-chip-bill-lobbying",
+          "frontier-act-clients",
+          "anthropic-bills-other-clients",
+          "anthropic-state-lobbying",
+          "state-bill-positions",
+          "ai-companies-in-state-registers",
           "data-center-lobbying-by-year",
           "data-center-lobbying",
           "anthropic-firms-technology-clients",
@@ -40846,8 +44222,8 @@
           "foreign-technology-lobbying",
           "ai-company-offices-by-year"
         ],
-        "bytes": 14953,
-        "sha256": "e059510a68876d3552ddd35c43a7a5774e1478d4b4267cba58a59cc1b5f71c59"
+        "bytes": 18613,
+        "sha256": "50b0762354e604edbe5204587da14ac5d6031d9ac3f91492380a291bc6b62b72"
       },
       {
         "subject": "congress",
@@ -40875,6 +44251,9 @@
           "analysis/who-testifies-on-ai.html",
           "analysis/how-congress-voted-on-ai.html",
           "analysis/ai-votes-by-party.html",
+          "analysis/ai-bills-since-2013.html",
+          "analysis/members-behind-ai-bills.html",
+          "analysis/backers-in-committee.html",
           "analysis/house-offices-buy-ai.html",
           "analysis/data-center-bills.html"
         ],
@@ -40902,12 +44281,17 @@
           "ai-measures-passed-without-names",
           "house-shortcut-votes-by-party",
           "ai-member-votes",
+          "ai-chip-bills-by-congress",
+          "ai-chip-bills-since-2013",
+          "ai-chip-bill-members",
+          "ai-bill-backers-on-the-floor",
+          "ai-bill-committee-votes",
           "house-ai-by-quarter",
           "house-ai-offices",
           "data-center-bills"
         ],
-        "bytes": 17408,
-        "sha256": "aaa1d8a714e373cab506f0264757ab160bfef501235378e9d725f8c56c132935"
+        "bytes": 20206,
+        "sha256": "d5f6ef602a62000c51fb3ad064f8e679722ac49b00d2e667e846246f87de437d"
       },
       {
         "subject": "chips",
@@ -40926,6 +44310,9 @@
           "analysis/entity-list-vote-rule.html",
           "analysis/nvidia-ecosystem-warning.html",
           "analysis/chip-bill-in-committee.html",
+          "analysis/how-the-chip-bill-passed.html",
+          "analysis/chip-export-rules-by-date.html",
+          "analysis/what-the-chip-rules-cost.html",
           "analysis/entity-list-by-year.html"
         ],
         "tables": [
@@ -40941,12 +44328,17 @@
           "nvidia-ecosystem-warning",
           "chip-bill-in-committee",
           "chip-bill-dates",
+          "chip-bill-steps",
+          "chip-bill-path",
+          "chip-export-conditions",
+          "chip-control-costs",
+          "chip-money-benefits",
           "entity-list-china-years",
           "entity-list-china-days",
           "entity-list-china-names"
         ],
-        "bytes": 10149,
-        "sha256": "491e45b75e11561326519bc94140f8c519e57a9ec524935f8886ebbf05e80d3f"
+        "bytes": 12997,
+        "sha256": "43ec4e4132060eaa09546f0f4198f52f5dc82f1ee512fada55529350b31e73ca"
       },
       {
         "subject": "government",
@@ -40964,6 +44356,10 @@
           "analysis/white-house-ai-visits.html",
           "analysis/agency-ai-use-cases.html",
           "analysis/claude-in-later-lists.html",
+          "analysis/state-ai-bills-size-lines.html",
+          "analysis/chip-rule-signers.html",
+          "analysis/who-met-on-the-diffusion-rule.html",
+          "analysis/ai-penalties-paid.html",
           "analysis/data-center-tax-breaks.html"
         ],
         "tables": [
@@ -40981,13 +44377,20 @@
           "agency-ai-inventories",
           "claude-order-and-list-dates",
           "claude-entries-in-later-lists",
+          "state-ai-size-changes",
+          "state-ai-size-lines",
+          "chip-rule-signers",
+          "diffusion-rule-meetings",
+          "chip-rule-meeting-counts",
+          "ai-penalties",
+          "chip-smuggling-cases",
           "oregon-data-center-tax-breaks",
           "oregon-tax-break-totals",
           "prince-william-data-center-status",
           "prince-william-data-centers"
         ],
-        "bytes": 11039,
-        "sha256": "c7a98101d3b3dec2bd49a4afc5b3e5ef90adf130d1d6b91a173d4cc5dfa5d732"
+        "bytes": 14659,
+        "sha256": "5d4de485abcb684e22b1a9f7ad2cfed1f77785432eba3fe2d701c0b88faf4ed1"
       },
       {
         "subject": "safety",
@@ -41013,7 +44416,8 @@
           "analysis/metr-published-record.html",
           "analysis/safety-group-income.html",
           "analysis/safety-group-reserves.html",
-          "analysis/safety-group-pay.html"
+          "analysis/safety-group-pay.html",
+          "analysis/open-weights-in-ai-laws.html"
         ],
         "tables": [
           "frontier-act-statement-groups",
@@ -41030,10 +44434,11 @@
           "safety-group-returns",
           "safety-groups-without-returns",
           "safety-group-pay-compared",
-          "safety-group-pay"
+          "safety-group-pay",
+          "model-weights-in-law"
         ],
-        "bytes": 15478,
-        "sha256": "35a197a29e0d1399ee4778290d734c227f290e92993f724f220c2bdac83fdb48"
+        "bytes": 16148,
+        "sha256": "3c8bdead1897aeb1e4ca019d9f566016f7a577a148f66d970563d627320f678f"
       },
       {
         "subject": "companies",
@@ -41112,7 +44517,7 @@
     ]
   },
   "table_guide": {
-    "count": 329,
+    "count": 360,
     "note": "Every table once, under the section of the site that shows it, with what one row is, its row count and addresses. A section is the first part of a table’s page; the empty name holds the study tables shown inside analysis pages.",
     "files": [
       {
@@ -41320,7 +44725,7 @@
           "ai-lab-pools-by-lab"
         ],
         "bytes": 59937,
-        "sha256": "082b42ac6c1a55afc3b4f4edd0017f2eda0d37d48e898b0e3fbe5dc52d37f4b9"
+        "sha256": "4720fd1d177db8a8891d8c451aa6a3820c70e412e4ed5d85969083409e567fa9"
       },
       {
         "label": "Every table by section",
@@ -41365,6 +44770,37 @@
           "entity-list-china-names",
           "entity-list-china-years",
           "entity-list-china-days",
+          "chip-bill-path",
+          "chip-bill-sections",
+          "chip-bill-steps",
+          "chip-export-conditions",
+          "chip-control-costs",
+          "chip-money-benefits",
+          "ai-chip-bills-since-2013",
+          "ai-chip-bill-roles",
+          "ai-chip-bills-by-congress",
+          "ai-chip-bill-members",
+          "ai-bill-committee-votes",
+          "ai-bill-backer-positions",
+          "ai-bill-backers-on-the-floor",
+          "ai-chip-bill-lobbying",
+          "ai-chip-bill-lobbying-clients",
+          "frontier-act-clients",
+          "anthropic-bills-other-clients",
+          "anthropic-state-lobbying",
+          "ai-companies-in-state-registers",
+          "anthropic-state-bills",
+          "state-bill-positions",
+          "state-ai-size-lines",
+          "state-ai-size-changes",
+          "state-ai-bills-by-state",
+          "model-weights-in-law",
+          "chip-rule-signers",
+          "chip-rule-documents",
+          "diffusion-rule-meetings",
+          "chip-rule-meeting-counts",
+          "ai-penalties",
+          "chip-smuggling-cases",
           "bills",
           "bill-roles",
           "reports-by-bill",
@@ -41497,8 +44933,8 @@
           "anthropic-routes",
           "evaluation-records"
         ],
-        "bytes": 40683,
-        "sha256": "a2bcc348e06897cafe5d83a5b25e361ab0d505f686c7ad5ce7b3c6d949b6453e"
+        "bytes": 50305,
+        "sha256": "0c70a511a92725d19765627641d24c79d32a7264196f40fc086dd6decf917f41"
       }
     ]
   },
@@ -41506,8 +44942,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 60253112,
-    "sha256": "2c0ac8d5d2e665634cb7a0cc54ac6eb9aea35121aeaf458d03e3027a701db1b6",
+    "bytes": 65615686,
+    "sha256": "384f312fdd9512e2aabe6b71e3eeb2f969ca8423687d3d4ad63250b9498151f3",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

@@ -2,7 +2,7 @@
 
 > What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 9 short analyses, each with the tables behind it. This guide lists 18 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 13 short analyses, each with the tables behind it. This guide lists 25 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -61,6 +61,33 @@ On Feb. 27, 2026, President Trump told federal agencies to stop using Anthropic�
 
 - [claude-order-and-list-dates](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-order-and-list-dates.md): One dated event: the order to stop using Anthropic’s technology, a court ruling, a deadline for the lists, or a saved list that names Claude. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-order-and-list-dates.csv), 17 rows)
 - [claude-entries-in-later-lists](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-entries-in-later-lists.md): One 2025 entry or short-form line that names Claude, looked up in the list its agency posts now. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-entries-in-later-lists.csv), 40 rows)
+
+### [77 of 456 state AI bills set a size line. In 20 the line moved, and in 13 of them firms were let off](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-bills-size-lines.html)
+
+A size line decides which firms a rule binds. It can go by yearly revenue, staff, users or the cost of training an AI model. No bill introduced after March 31, 2026 is counted.
+
+- [state-ai-size-changes](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-size-changes.md): One change of a size line, between versions of a bill or by a later law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-size-changes.csv), 29 rows)
+- [state-ai-size-lines](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-size-lines.md): One state AI bill whose text sets a line by size or exempts small business. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-size-lines.csv), 77 rows)
+
+### [Two officials signed 32 of 35 chip export documents. They and their chief later joined law firms](https://kevinnbass.github.io/frontier-ledger/analysis/chip-rule-signers.html)
+
+The documents date from 2022 to early 2025. The three held senior export posts at the Commerce Department. The law firms Mayer Brown, Akin and Covington all advise companies on export rules.
+
+- [chip-rule-signers](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-signers.md): One official who signed a chip export document of the Federal Register, with a private job before or after on record. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-signers.csv), 24 rows)
+
+### [Two outside parties met the White House on the AI Diffusion rule, and a third on undoing it](https://kevinnbass.github.io/frontier-ledger/analysis/who-met-on-the-diffusion-rule.html)
+
+The White House Office of Information and Regulatory Affairs reviews rules that the government marks as significant before they are printed. It lists every meeting it holds on a rule and who joined the call.
+
+- [diffusion-rule-meetings](https://kevinnbass.github.io/frontier-ledger/data/tables/diffusion-rule-meetings.md): One meeting of the Office of Information and Regulatory Affairs on the AI Diffusion rule or on a chip rule of October 2023, held or missed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/diffusion-rule-meetings.csv), 7 rows)
+- [chip-rule-meeting-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-meeting-counts.md): One chip export rule number with the meetings that the office lists for it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-meeting-counts.csv), 7 rows)
+
+### [Texas got $1.2 billion from Meta and Google under privacy and consumer laws, not AI laws](https://kevinnbass.github.io/frontier-ledger/analysis/ai-penalties-paid.html)
+
+Two chip technology companies paid another $393.6 million in export penalties. AI laws of New York City and of several states are listed too, and no payment under them was found.
+
+- [ai-penalties](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-penalties.md): One case with an amount ordered, agreed or paid, or one law written for AI with no payment found. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-penalties.csv), 14 rows)
+- [chip-smuggling-cases](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-smuggling-cases.md): One person or company named by the Justice Department in a case about AI chips sent to China. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-smuggling-cases.csv), 18 rows)
 
 ### [Oregon spared Amazon, Meta, Google and Apple an estimated $314.1 million in tax on rural data centers](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-tax-breaks.html)
 
