@@ -1,0 +1,326 @@
+{
+ "card": "what-ai-companies-offer-to-pay",
+ "files_read": {
+  "data/tables/ai-company-visa-technical-staff.csv": "7411ae802175efd5a3c35d617447f0f84663ad1da4e3a53cf4d556d705244933"
+ },
+ "texts": [
+  "Pay in visa filings, to September 2026",
+  "Anthropic’s middle offer in visa filings for technical staff is now $209,082 to $350,000",
+  "$350,000",
+  "upper end of the middle offer in 2026; in 2024 it was one figure, $320,000",
+  "Middle yearly offer for technical staff",
+  "One figure, or lower end of a range",
+  "Up to the upper end (number at right)",
+  "Anthropic, 2024",
+  "$320,000",
+  "Anthropic, 2025",
+  "$320,000",
+  "Anthropic, 2026",
+  "$350,000",
+  "OpenAI, 2024",
+  "$360,000",
+  "OpenAI, 2025",
+  "$325,000",
+  "OpenAI, 2026",
+  "$380,000",
+  "Labor Department, certified visa filings.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "a_lo": {
+   "value": 209082,
+   "format": "usd",
+   "shown": "$209,082",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "sum of middle_usd over rows where {\"row_key\": \"anthropic-2026\"}"
+  },
+  "a_hi": {
+   "value": 350000,
+   "format": "usd",
+   "shown": "$350,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "sum of middle_top_usd over rows where {\"row_key\": \"anthropic-2026\"}"
+  },
+  "a_old": {
+   "value": 320000,
+   "format": "usd",
+   "shown": "$320,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024"
+   ],
+   "arithmetic": "sum of middle_usd over rows where {\"row_key\": \"anthropic-2024\"}"
+  },
+  "a_n": {
+   "value": 159,
+   "format": "int",
+   "shown": "159",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "sum of filings over rows where {\"row_key\": \"anthropic-2026\"}"
+  },
+  "a_n0": {
+   "value": 45,
+   "format": "int",
+   "shown": "45",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024"
+   ],
+   "arithmetic": "sum of filings over rows where {\"row_key\": \"anthropic-2024\"}"
+  },
+  "y": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "the one value of year over rows where {\"row_key\": \"anthropic-2026\"}"
+  },
+  "y0": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024"
+   ],
+   "arithmetic": "the one value of year over rows where {\"row_key\": \"anthropic-2024\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024",
+    "anthropic-2025",
+    "anthropic-2026",
+    "openai-2024",
+    "openai-2025",
+    "openai-2026"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 2055000,
+   "format": "usd",
+   "shown": "$2.1 million",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024",
+    "anthropic-2025",
+    "anthropic-2026",
+    "openai-2024",
+    "openai-2025",
+    "openai-2026"
+   ],
+   "arithmetic": "sum of middle_top_usd over all rows"
+  },
+  "part_total": {
+   "value": 1719082,
+   "format": "usd",
+   "shown": "$1.7 million",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024",
+    "anthropic-2025",
+    "anthropic-2026",
+    "openai-2024",
+    "openai-2025",
+    "openai-2026"
+   ],
+   "arithmetic": "sum of middle_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "Anthropic, 2024",
+   "format": "raw",
+   "shown": "Anthropic, 2024",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024"
+   ],
+   "arithmetic": "column label of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 320000,
+   "format": "usd",
+   "shown": "$320,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024"
+   ],
+   "arithmetic": "column middle_top_usd"
+  },
+  "bar1.part": {
+   "value": 320000,
+   "format": "usd",
+   "shown": "$320,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2024"
+   ],
+   "arithmetic": "column middle_usd"
+  },
+  "bar2.label": {
+   "value": "Anthropic, 2025",
+   "format": "raw",
+   "shown": "Anthropic, 2025",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2025"
+   ],
+   "arithmetic": "column label of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 320000,
+   "format": "usd",
+   "shown": "$320,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2025"
+   ],
+   "arithmetic": "column middle_top_usd"
+  },
+  "bar2.part": {
+   "value": 315000,
+   "format": "usd",
+   "shown": "$315,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2025"
+   ],
+   "arithmetic": "column middle_usd"
+  },
+  "bar3.label": {
+   "value": "Anthropic, 2026",
+   "format": "raw",
+   "shown": "Anthropic, 2026",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "column label of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 350000,
+   "format": "usd",
+   "shown": "$350,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "column middle_top_usd"
+  },
+  "bar3.part": {
+   "value": 209082,
+   "format": "usd",
+   "shown": "$209,082",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "anthropic-2026"
+   ],
+   "arithmetic": "column middle_usd"
+  },
+  "bar4.label": {
+   "value": "OpenAI, 2024",
+   "format": "raw",
+   "shown": "OpenAI, 2024",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2024"
+   ],
+   "arithmetic": "column label of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 360000,
+   "format": "usd",
+   "shown": "$360,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2024"
+   ],
+   "arithmetic": "column middle_top_usd"
+  },
+  "bar4.part": {
+   "value": 310000,
+   "format": "usd",
+   "shown": "$310,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2024"
+   ],
+   "arithmetic": "column middle_usd"
+  },
+  "bar5.label": {
+   "value": "OpenAI, 2025",
+   "format": "raw",
+   "shown": "OpenAI, 2025",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2025"
+   ],
+   "arithmetic": "column label of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 325000,
+   "format": "usd",
+   "shown": "$325,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2025"
+   ],
+   "arithmetic": "column middle_top_usd"
+  },
+  "bar5.part": {
+   "value": 310000,
+   "format": "usd",
+   "shown": "$310,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2025"
+   ],
+   "arithmetic": "column middle_usd"
+  },
+  "bar6.label": {
+   "value": "OpenAI, 2026",
+   "format": "raw",
+   "shown": "OpenAI, 2026",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2026"
+   ],
+   "arithmetic": "column label of rank 6 in the order the spec gives"
+  },
+  "bar6.value": {
+   "value": 380000,
+   "format": "usd",
+   "shown": "$380,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2026"
+   ],
+   "arithmetic": "column middle_top_usd"
+  },
+  "bar6.part": {
+   "value": 255000,
+   "format": "usd",
+   "shown": "$255,000",
+   "source": "ai-company-visa-technical-staff",
+   "rows": [
+    "openai-2026"
+   ],
+   "arithmetic": "column middle_usd"
+  }
+ }
+}

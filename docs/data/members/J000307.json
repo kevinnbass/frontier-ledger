@@ -240,6 +240,50 @@
         "vote_as_printed": "Aye"
       }
     ],
+    "ai-stock-trades-by-seat": [
+      {
+        "seat_key": "J000307|HSFA",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "committee_code": "HSFA",
+        "committee_chamber": "House",
+        "committee": "House Foreign Affairs",
+        "first_listed": "2023-02-17",
+        "last_listed": "2024-12-17",
+        "congresses": "118",
+        "listed_now": "no",
+        "trades_while_member": "33",
+        "companies": "13",
+        "purchases": "16",
+        "sales": "17",
+        "spouse_or_child": "0",
+        "all_trades_since_2023": "35"
+      },
+      {
+        "seat_key": "J000307|HSIF",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "committee_code": "HSIF",
+        "committee_chamber": "House",
+        "committee": "House Energy and Commerce",
+        "first_listed": "2024-05-01",
+        "last_listed": "2026-12-22",
+        "congresses": "118; 119",
+        "listed_now": "yes",
+        "trades_while_member": "19",
+        "companies": "15",
+        "purchases": "2",
+        "sales": "17",
+        "spouse_or_child": "2",
+        "all_trades_since_2023": "35"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "J000307",
@@ -397,6 +441,25 @@
         "group": "Energy and Commerce",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "late-ai-stock-reports-by-member": [
+      {
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "chamber": "House",
+        "party": "R",
+        "state": "MI",
+        "late_trades": "17",
+        "all_trades": "35",
+        "late_share_pct": "48.6",
+        "longest_days": "297",
+        "over_a_year": "0",
+        "spouse_or_child": "0",
+        "reports": "1",
+        "latest_late_report": "2024-09-02",
+        "cannot_be_told": "0"
       }
     ],
     "member-ai-trades-by-member": [

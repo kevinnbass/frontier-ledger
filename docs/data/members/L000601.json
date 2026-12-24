@@ -413,6 +413,29 @@
         "vote_as_printed": "Aye"
       }
     ],
+    "ai-stock-trades-by-seat": [
+      {
+        "seat_key": "L000601|HSIF",
+        "bioguide": "L000601",
+        "member_key": "landsman",
+        "member": "Greg Landsman",
+        "party": "D",
+        "state": "OH",
+        "committee_code": "HSIF",
+        "committee_chamber": "House",
+        "committee": "House Energy and Commerce",
+        "first_listed": "2025-01-21",
+        "last_listed": "2026-12-22",
+        "congresses": "119",
+        "listed_now": "yes",
+        "trades_while_member": "13",
+        "companies": "7",
+        "purchases": "1",
+        "sales": "12",
+        "spouse_or_child": "6",
+        "all_trades_since_2023": "39"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "L000601",
@@ -1600,6 +1623,25 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00800276/2029637/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00800276"
+      }
+    ],
+    "late-ai-stock-reports-by-member": [
+      {
+        "bioguide": "L000601",
+        "member_key": "landsman",
+        "member": "Greg Landsman",
+        "chamber": "House",
+        "party": "D",
+        "state": "OH",
+        "late_trades": "21",
+        "all_trades": "39",
+        "late_share_pct": "53.8",
+        "longest_days": "580",
+        "over_a_year": "10",
+        "spouse_or_child": "7",
+        "reports": "1",
+        "latest_late_report": "2024-08-14",
+        "cannot_be_told": "0"
       }
     ],
     "letter-signers": [

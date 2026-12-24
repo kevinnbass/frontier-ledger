@@ -2,7 +2,7 @@
 
 > Grants for work on AI safety, by funder and recipient.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 18 short analyses, each with the tables behind it. This guide lists 16 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 20 short analyses, each with the tables behind it. This guide lists 20 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -121,6 +121,20 @@ That compares pay at 20 AI charities with pay at others of their size in their o
 Weights are the numbers an AI model has learned. Whoever has them can run and change the model without its maker. This page lists 22 legal texts in which their release changes what is asked.
 
 - [model-weights-in-law](https://kevinnbass.github.io/frontier-ledger/data/tables/model-weights-in-law.md): One law, rule or bill in which releasing a model’s weights changes what is asked. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/model-weights-in-law.csv), 22 rows)
+
+### [Donor-advised funds gave 30 AI groups $160.8 million in 2020 to 2025; $47.4 million matches public award lists](https://kevinnbass.github.io/frontier-ledger/analysis/anonymous-giving-to-ai-groups.html)
+
+The funds’ tax returns for 2020 to 2025 name no donor. But 29% of the money matches awards to the same groups on three funders’ public lists. That suggests where it came from, but does not prove it.
+
+- [donor-fund-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/donor-fund-grants.md): One line of a donor-advised fund’s tax return that names an AI group. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/donor-fund-grants.csv), 136 rows)
+- [donor-fund-income-shares](https://kevinnbass.github.io/frontier-ledger/data/tables/donor-fund-income-shares.md): One AI group in one calendar year, with its income and the grants from funds with the same year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/donor-fund-income-shares.csv), 66 rows)
+
+### [RAND was awarded $1.7 billion in federal money for all its research, mostly defense, in fiscal 2021 to 2026](https://kevinnbass.github.io/frontier-ledger/analysis/rand-and-think-tanks-federal-money.html)
+
+RAND’s federal money is mostly for defense, health and homeland security research. It is not a count of AI money: agencies in those three fields gave 97% of it, and the record does not say how much is for work on AI.
+
+- [policy-group-federal-totals](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-group-federal-totals.md): One group with its federal awards of six fiscal years. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-group-federal-totals.csv), 11 rows)
+- [policy-group-federal-years](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-group-federal-years.md): One group in one federal fiscal year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-group-federal-years.csv), 66 rows)
 
 ## Other subjects
 

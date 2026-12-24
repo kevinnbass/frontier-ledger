@@ -209,6 +209,29 @@
         "vote_as_printed": "Nay"
       }
     ],
+    "ai-stock-trades-by-seat": [
+      {
+        "seat_key": "D000032|HSBA",
+        "bioguide": "D000032",
+        "member_key": "donalds",
+        "member": "Byron Donalds",
+        "party": "R",
+        "state": "FL",
+        "committee_code": "HSBA",
+        "committee_chamber": "House",
+        "committee": "House Financial Services",
+        "first_listed": "2023-02-17",
+        "last_listed": "2026-12-22",
+        "congresses": "118; 119",
+        "listed_now": "yes",
+        "trades_while_member": "17",
+        "companies": "8",
+        "purchases": "17",
+        "sales": "0",
+        "spouse_or_child": "12",
+        "all_trades_since_2023": "17"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "D000032",
@@ -320,6 +343,25 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "late-ai-stock-reports-by-member": [
+      {
+        "bioguide": "D000032",
+        "member_key": "donalds",
+        "member": "Byron Donalds",
+        "chamber": "House",
+        "party": "R",
+        "state": "FL",
+        "late_trades": "9",
+        "all_trades": "17",
+        "late_share_pct": "52.9",
+        "longest_days": "492",
+        "over_a_year": "8",
+        "spouse_or_child": "4",
+        "reports": "1",
+        "latest_late_report": "2024-11-08",
+        "cannot_be_told": "0"
       }
     ],
     "member-ai-trades-by-member": [

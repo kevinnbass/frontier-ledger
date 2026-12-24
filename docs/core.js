@@ -254,7 +254,7 @@ function recordUrl(r){return update({record:typeof r==='string'?r:r.id});}
 // tables are not on the site is held back by itself.
 const INDUSTRY_HOLD=[];
 const INDUSTRY_NEEDS={committees:['ai-political-committees','ai-committee-donors'],lobbying:['ai-lobbying-quarters','ai-lobbying-firms'],
-  contracts:['ai-federal-contracts','ai-contracts-by-agency'],trades:['member-ai-trades','member-ai-trades-by-company'],hearings:['ai-hearings-all','ai-hearing-witnesses'],companies:[],giving:[]};
+  contracts:['ai-federal-contracts','ai-contracts-by-agency'],trades:['member-ai-trades','member-ai-trades-by-company','ai-stock-trades-people','officials-ai-trades','officials-ai-trades-by-company'],hearings:['ai-hearings-all','ai-hearing-witnesses'],companies:[],giving:[]};
 const industryTable=name=>Object.hasOwn(data.analyses?.tables||{},name);
 const industryOn=key=>Object.hasOwn(INDUSTRY_NEEDS,key)&&!INDUSTRY_HOLD.includes(key)&&INDUSTRY_NEEDS[key].every(industryTable);
 const sections=[
@@ -285,7 +285,7 @@ const sections=[
   {path:'industry',label:'Washington',scope:['industry'],scoped:true,owns:'industry',tabs:[
     {path:'industry',label:'Overview',line:()=>'The main figures and two charts'},
     ...[['committees','Political committees','Who pays the committees active on AI'],['lobbying','Lobbying','What companies spend, quarter by quarter'],
-      ['contracts','Contracts','Federal money committed to AI companies'],['trades','Members’ trades','Trades members of Congress reported'],
+      ['contracts','Contracts','Federal money committed to AI companies'],['trades','Stock trades','Trades that Congress and senior officials reported'],
       ['hearings','Hearings','Hearings on AI and chips, with witnesses'],['giving','Employees’ giving','Personal gifts and company gifts']]
       .filter(([k])=>industryOn(k)).map(([k,label,line])=>({path:'industry/'+k,label,line:()=>line}))]},
   ...(industryOn('companies')?[{path:'companies',label:'Companies',scope:['industry'],scoped:true,owns:'companies company'}]:[]),

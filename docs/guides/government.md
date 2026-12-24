@@ -2,7 +2,7 @@
 
 > What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 13 short analyses, each with the tables behind it. This guide lists 25 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 15 short analyses, each with the tables behind it. This guide lists 29 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -97,6 +97,20 @@ The sum covers 14 entries for rural data centers in the state’s list for tax y
 - [oregon-tax-break-totals](https://kevinnbass.github.io/frontier-ledger/data/tables/oregon-tax-break-totals.md): One yearly Oregon list of property tax exemptions. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/oregon-tax-break-totals.csv), 8 rows)
 - [prince-william-data-center-status](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-center-status.md): One status of data center buildings in Prince William County, Virginia. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-center-status.csv), 4 rows)
 - [prince-william-data-centers](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-centers.md): One data center project in Prince William County, Virginia. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-centers.csv), 82 rows)
+
+### [At least 6 of 36 senior officials reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/officials-ai-stock-reports.html)
+
+In trade reports, President Trump listed at least 754 trades in these companies, and 1,140 more stand only in an annual report. The trade reports of the others list at least 37 sales and no purchase. Of these sales, 30 were in companies they had agreed to sell. A trade here is one line on a form, and one order can fill several lines.
+
+- [officials-ai-trades-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-company.md): One company on the fixed list, with the trades officials reported in it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-company.csv), 33 rows)
+- [officials-ai-trades](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.md): One trade in a listed AI or chip company in a report of an executive branch official. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.csv), 1970 rows)
+- [officials-ai-trades-by-official](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-official.md): One of 36 officials whose reports were looked up. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-official.csv), 36 rows)
+
+### [At least 77 members of Congress and 6 senior officials reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/ai-stock-trades-congress-and-officials.html)
+
+A trade on this list is not a sign of wrongdoing. Of 533 members of Congress, 77 listed 2,949 trades in trade reports, dated Jan. 20, 2025 or later. Of 36 officials looked up, 6 listed 791. The President has 1,140 more only in an annual report. Annual reports count for neither group.
+
+- [ai-stock-trades-people](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-people.md): One member of Congress or executive branch official whose reports were looked up, with trades in AI and chip companies since Jan. 20, 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-people.csv), 569 rows)
 
 ## Other subjects
 

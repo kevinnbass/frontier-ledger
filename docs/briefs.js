@@ -414,4 +414,50 @@ ANALYSES_SHEETS.push(
   ["chip-rule-meeting-counts", "White House meetings per chip rule", "One chip export rule number with the meetings that the office lists for it."],
   ["ai-penalties", "AI and chip penalties", "One case with an amount ordered, agreed or paid, or one law written for AI with no payment found."],
   ["chip-smuggling-cases", "Defendants in AI chip smuggling cases", "One person or company named by the Justice Department in a case about AI chips sent to China."]);
+// Late reports and committee seats from analyses_trades46.py.
+ANALYSES_SHEETS.push(
+  ["late-ai-stock-reports", "AI stock trades reported after day 45", "One trade in a listed AI or chip company first reported more than 45 days after it."],
+  ["late-ai-stock-reports-by-member", "Late trade reports by member", "One sitting member with at least one such trade."],
+  ["late-ai-stock-reports-by-group", "Late trade reports by year and group", "One group of trades, such as a chamber, a year or a length of delay."],
+  ["ai-stock-reports-checked", "Trades that only looked late", "One trade that stands in a report filed over 45 days after it and is not counted as late."],
+  ["ai-stock-trades-by-committee", "AI stock trades by committee", "One committee that handles AI or chips, or a group of members."],
+  ["ai-stock-trades-by-seat", "AI stock trades by member and committee", "One sitting member and one of the twelve committees they sat on since January 2023."]);
+// Officials’ trades from analyses_officials46.py.
+ANALYSES_SHEETS.push(
+  ["officials-ai-trades", "Officials’ trades in AI and chip companies", "One trade in a listed AI or chip company in a report of an executive branch official."],
+  ["officials-ai-trades-by-official", "Officials’ trades by official", "One of 36 officials whose reports were looked up."],
+  ["officials-ai-trades-by-company", "Officials’ trades by company", "One company on the fixed list, with the trades officials reported in it."],
+  ["officials-trade-reports", "Officials’ disclosure reports", "One disclosure report of these officials in the ethics office’s public index."]);
+// Congress and the executive branch side by side, from analyses_both46.py.
+ANALYSES_SHEETS.push(
+  ["ai-stock-trades-people", "AI stock trades, Congress and officials", "One member of Congress or executive branch official whose reports were looked up, with trades in AI and chip companies since Jan. 20, 2025."]);
+// Positions on AI bills, in the order of tools/analyses_positions46.py.
+ANALYSES_SHEETS.push(
+  ["ai-bill-positions", "Positions on AI bills", "One statement of an AI company or a large group on one AI bill."],
+  ["ai-bill-position-counts", "Positions on AI bills, counted", "One AI company or group, with the bills it backed and opposed."],
+  ["ai-bill-position-outcomes", "What became of the bills", "One group and side, with the bills that became law."]
+);
+// The AI committees’ spending of 2026 and the members of the new Congress. From analyses_newcongress46.py.
+ANALYSES_SHEETS.push(
+  ["ai-spending-new-congress", "AI committees’ spending and the new Congress", "One member of the new Congress in whose 2026 race a listed AI committee spent money."],
+  ["ai-spending-not-elected", "AI committees’ spending on candidates who did not take the seat", "One candidate a listed AI committee spent for or against in 2026 who did not win the seat."]);
+// Grants from donor-advised funds to AI groups. From analyses_donorfunds46.py.
+ANALYSES_SHEETS.push(
+  ["donor-fund-grants", "Grants to AI groups from donor-advised funds", "One line of a donor-advised fund’s tax return that names an AI group."],
+  ["donor-fund-years", "Donor-advised funds, year by year", "One yearly tax return of one donor-advised fund."],
+  ["donor-fund-income-shares", "Fund grants beside the groups’ income", "One AI group in one calendar year, with its income and the grants from funds with the same year."]);
+// Federal awards to policy groups. From analyses_policyfed46.py.
+ANALYSES_SHEETS.push(
+  ["policy-group-federal-awards", "Federal awards to policy groups, by agency", "One group, federal fiscal year, agency and kind of award."],
+  ["policy-group-federal-years", "Federal awards to policy groups, by year", "One group in one federal fiscal year."],
+  ["policy-group-federal-totals", "Federal awards to policy groups, six years", "One group with its federal awards of six fiscal years."]);
+// Lawsuits against OpenAI and Anthropic, from analyses_suits46.py.
+ANALYSES_SHEETS.push(
+  ["ai-company-lawsuits", "Lawsuits against OpenAI and Anthropic", "One federal lawsuit that names OpenAI or Anthropic as a defendant."],
+  ["ai-company-lawsuit-subjects", "Those lawsuits by subject", "One subject of these lawsuits."]);
+// Visa filings, from analyses_pay46.py.
+ANALYSES_SHEETS.push(
+  ["ai-company-visa-pay", "Pay in AI companies’ visa filings", "One AI company in one year of visa filings."],
+  ["ai-company-visa-technical-staff", "Technical staff in AI companies’ visa filings", "Technical staff of one AI company in one year of visa filings."],
+  ["ai-company-visa-job-titles", "Visa filings by job title", "One job title of one AI company with at least three visa filings in 2026."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

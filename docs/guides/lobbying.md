@@ -2,7 +2,7 @@
 
 > Bills and subjects named in lobbying reports.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 18 short analyses, each with the tables behind it. This guide lists 31 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 20 short analyses, each with the tables behind it. This guide lists 34 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -128,6 +128,21 @@ TikTok’s owner ByteDance accounts for $8.3 million of it. The law lets foreign
 Every lobbying report must list the offices that were contacted. Most name Congress. This page counts how often AI companies’ reports name the White House and the departments.
 
 - [ai-company-offices-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.md): One AI company in one year, with the number of lobbying reports that name each group of offices. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.csv), 117 rows)
+
+### [AI companies opposed 22 state AI bills on record and backed 32](https://kevinnbass.github.io/frontier-ledger/analysis/ai-companies-on-ai-bills.html)
+
+These numbers depend on which states print positions and which companies write public letters. They do not show that a company is for or against regulation. In Congress the companies backed 33 bills and opposed none.
+
+- [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows)
+- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3389 rows)
+
+### [TechNet opposed 92 state AI bills on record, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
+
+TechNet is a trade group of technology companies. The counts depend on which states print who is for and against a bill, California above all.
+
+- Shows [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
+- [ai-bill-position-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.md): One group and side, with the bills that became law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.csv), 26 rows)
+- Shows [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3389 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
 
 ## Other subjects
 

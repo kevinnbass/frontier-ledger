@@ -1,0 +1,241 @@
+{
+ "card": "who-opposes-state-ai-bills",
+ "files_read": {
+  "data/tables/ai-bill-position-counts.csv": "9cf2727117dc7a3fc1c666dbb49f5dbf2d584c674197a1d157a5eda95b805e75"
+ },
+ "texts": [
+  "State AI bills",
+  "TechNet opposed 92 state AI bills on record, more than any other group",
+  "92",
+  "state AI bills opposed by TechNet, a trade group of technology companies. It backed 30",
+  "45",
+  "backed outright by Oakland Privacy, a privacy group in California, and 4 more if amended",
+  "State AI bills opposed",
+  "TechNet",
+  "92",
+  "Computer & Communications Industry Association",
+  "61",
+  "California Chamber of Commerce",
+  "60",
+  "Chamber of Progress",
+  "60",
+  "Civil Justice Association of California",
+  "26",
+  "American Property Casualty Insurance Association",
+  "23",
+  "State committee reports, hearing records and lobbying registers.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "ta": {
+   "value": 92,
+   "format": "int",
+   "shown": "92",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "sum of state_against over rows where {\"organization\": \"TechNet\"}"
+  },
+  "tf": {
+   "value": 30,
+   "format": "int",
+   "shown": "30",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "sum of state_for over rows where {\"organization\": \"TechNet\"}"
+  },
+  "oo": {
+   "value": 45,
+   "format": "int",
+   "shown": "45",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Oakland Privacy"
+   ],
+   "arithmetic": "sum of state_for_outright over rows where {\"organization\": \"Oakland Privacy\"}"
+  },
+  "oi": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Oakland Privacy"
+   ],
+   "arithmetic": "sum of state_for_if_amended over rows where {\"organization\": \"Oakland Privacy\"}"
+  },
+  "ca": {
+   "value": 60,
+   "format": "int",
+   "shown": "60",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "California Chamber of Commerce"
+   ],
+   "arithmetic": "sum of state_against over rows where {\"organization\": \"California Chamber of Commerce\"}"
+  },
+  "pa": {
+   "value": 60,
+   "format": "int",
+   "shown": "60",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Chamber of Progress"
+   ],
+   "arithmetic": "sum of state_against over rows where {\"organization\": \"Chamber of Progress\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "TechNet",
+    "Computer & Communications Industry Association",
+    "California Chamber of Commerce",
+    "Chamber of Progress",
+    "Civil Justice Association of California",
+    "American Property Casualty Insurance Association"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 322,
+   "format": "int",
+   "shown": "322",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "TechNet",
+    "Computer & Communications Industry Association",
+    "California Chamber of Commerce",
+    "Chamber of Progress",
+    "Civil Justice Association of California",
+    "American Property Casualty Insurance Association"
+   ],
+   "arithmetic": "sum of state_against over all rows"
+  },
+  "bar1.label": {
+   "value": "TechNet",
+   "format": "raw",
+   "shown": "TechNet",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "column organization of rank 1 by state_against, descending"
+  },
+  "bar1.value": {
+   "value": 92,
+   "format": "int",
+   "shown": "92",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "column state_against"
+  },
+  "bar2.label": {
+   "value": "Computer & Communications Industry Association",
+   "format": "raw",
+   "shown": "Computer & Communications Industry Association",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Computer & Communications Industry Association"
+   ],
+   "arithmetic": "column organization of rank 2 by state_against, descending"
+  },
+  "bar2.value": {
+   "value": 61,
+   "format": "int",
+   "shown": "61",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Computer & Communications Industry Association"
+   ],
+   "arithmetic": "column state_against"
+  },
+  "bar3.label": {
+   "value": "California Chamber of Commerce",
+   "format": "raw",
+   "shown": "California Chamber of Commerce",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "California Chamber of Commerce"
+   ],
+   "arithmetic": "column organization of rank 3 by state_against, descending"
+  },
+  "bar3.value": {
+   "value": 60,
+   "format": "int",
+   "shown": "60",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "California Chamber of Commerce"
+   ],
+   "arithmetic": "column state_against"
+  },
+  "bar4.label": {
+   "value": "Chamber of Progress",
+   "format": "raw",
+   "shown": "Chamber of Progress",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Chamber of Progress"
+   ],
+   "arithmetic": "column organization of rank 4 by state_against, descending"
+  },
+  "bar4.value": {
+   "value": 60,
+   "format": "int",
+   "shown": "60",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Chamber of Progress"
+   ],
+   "arithmetic": "column state_against"
+  },
+  "bar5.label": {
+   "value": "Civil Justice Association of California",
+   "format": "raw",
+   "shown": "Civil Justice Association of California",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Civil Justice Association of California"
+   ],
+   "arithmetic": "column organization of rank 5 by state_against, descending"
+  },
+  "bar5.value": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Civil Justice Association of California"
+   ],
+   "arithmetic": "column state_against"
+  },
+  "bar6.label": {
+   "value": "American Property Casualty Insurance Association",
+   "format": "raw",
+   "shown": "American Property Casualty Insurance Association",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "American Property Casualty Insurance Association"
+   ],
+   "arithmetic": "column organization of rank 6 by state_against, descending"
+  },
+  "bar6.value": {
+   "value": 23,
+   "format": "int",
+   "shown": "23",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "American Property Casualty Insurance Association"
+   ],
+   "arithmetic": "column state_against"
+  }
+ }
+}

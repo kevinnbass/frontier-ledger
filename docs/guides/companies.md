@@ -2,7 +2,7 @@
 
 > Company policies, customer terms, share classes and the payments they report.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 14 short analyses, each with the tables behind it. This guide lists 20 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 16 short analyses, each with the tables behind it. This guide lists 25 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -97,6 +97,21 @@ What they sell is a share in the pool, not in the company, and a name does not p
 - [ai-lab-pools-by-lab](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.md): One AI company, with the private pools that carry its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.csv), 3 rows)
 - [ai-lab-pools-by-month](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-month.md): One month, with the pools whose first notice was filed in it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-month.csv), 48 rows)
 - [ai-lab-named-pools](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.md): One private pool with Anthropic, OpenAI or xAI in its name that filed a Form D notice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.csv), 208 rows)
+
+### [Anthropic’s middle offer in visa filings for technical staff: $209,082 to $350,000 in 2026, $320,000 in 2024](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-companies-offer-to-pay.html)
+
+Companies state yearly pay to the Labor Department when they ask to employ foreign workers on H-1B and similar visas. Such a filing is an offer to the government for one job, at times for many workers. It does not show what all staff earn, and it does not list company shares or bonuses.
+
+- [ai-company-visa-technical-staff](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-technical-staff.md): Technical staff of one AI company in one year of visa filings. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-technical-staff.csv), 11 rows)
+- [ai-company-visa-pay](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-pay.md): One AI company in one year of visa filings. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-pay.csv), 33 rows)
+- [ai-company-visa-job-titles](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-job-titles.md): One job title of one AI company with at least three visa filings in 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-job-titles.csv), 932 rows)
+
+### [OpenAI or Anthropic faced at least 126 federal lawsuits, 41 over copyright](https://kevinnbass.github.io/frontier-ledger/analysis/lawsuits-against-openai-and-anthropic.html)
+
+Of these, 106 name OpenAI as a defendant and 32 name Anthropic, with 12 naming both. A lawsuit is a claim, and this list does not say who is right.
+
+- [ai-company-lawsuits](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-lawsuits.md): One federal lawsuit that names OpenAI or Anthropic as a defendant. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-lawsuits.csv), 126 rows)
+- [ai-company-lawsuit-subjects](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-lawsuit-subjects.md): One subject of these lawsuits. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-lawsuit-subjects.csv), 20 rows)
 
 ## Other subjects
 

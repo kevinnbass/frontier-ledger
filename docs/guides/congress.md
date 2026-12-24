@@ -2,7 +2,7 @@
 
 > Who testified, what the bills say and who sponsored them.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 23 short analyses, each with the tables behind it. This guide lists 31 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 25 short analyses, each with the tables behind it. This guide lists 36 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -86,12 +86,12 @@ Sen. Bernard Sanders introduced S. 5493 on Sept. 23, 2026. The Senate file updat
 
 - [pause-bill-text](https://kevinnbass.github.io/frontier-ledger/data/tables/pause-bill-text.md): One provision of S. 5493, one cosponsor count from a dated file, or one senator’s post calling for a pause. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/pause-bill-text.csv), 12 rows)
 
-### [At least 102 of 533 members of Congress reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/member-ai-trades.html)
+### [At least 103 of 533 members of Congress reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/member-ai-trades.html)
 
-Reports filed from Jan. 1, 2023 that could be read list 4,528 trades in 31 companies: 2,214 purchases and 2,307 sales. Senate reports filed electronically in 2024 are missing, and Senate coverage ends Sept. 9, 2026.
+Reports filed from Jan. 1, 2023 that could be read list 5,073 trades in 31 companies: 2,528 purchases and 2,538 sales. Senate reports filed electronically in 2024 are missing, and Senate coverage ends Sept. 9, 2026.
 
 - [member-ai-trades-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-company.md): One company on the fixed list of AI and chip companies, with its reported trades. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-company.csv), 33 rows)
-- [member-ai-trades-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-member.md): One sitting member who reported a trade in a listed AI or chip company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-member.csv), 102 rows)
+- [member-ai-trades-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-member.md): One sitting member who reported a trade in a listed AI or chip company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-member.csv), 103 rows)
 
 ### [143 of 170 congressional hearings on AI or chips since 2019 came in 2023 or later](https://kevinnbass.github.io/frontier-ledger/analysis/ai-hearings-by-year.html)
 
@@ -154,6 +154,21 @@ House offices of all kinds paid $235,006.35 for ChatGPT, Claude and Grok from Ap
 None of them has become law, and two have been approved by a committee. Data centers also stand in the official summaries of 12 other bills. One of those is now law.
 
 - [data-center-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-bills.md): One bill of the 119th Congress that names data centers in a title or official summary, from status files of Dec. 23, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-bills.csv), 79 rows)
+
+### [Members of Congress reported 923 AI and chip trades more than 45 days after the trade, 524 in one report](https://kevinnbass.github.io/frontier-ledger/analysis/late-ai-stock-reports.html)
+
+One report, filed on Dec. 22, 2026, holds 524 of them. With it, 18.2% of 5,073 trades on record were late. Without it, 8.8% of 4,532 were.
+
+- [late-ai-stock-reports-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports-by-member.md): One sitting member with at least one such trade. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports-by-member.csv), 40 rows)
+- [late-ai-stock-reports-by-group](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports-by-group.md): One group of trades, such as a chamber, a year or a length of delay. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports-by-group.csv), 13 rows)
+- [late-ai-stock-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports.md): One trade in a listed AI or chip company first reported more than 45 days after it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports.csv), 923 rows)
+
+### [68 of 339 members who sat on AI-related committees reported AI stock trades; so did 32 of the 194 others](https://kevinnbass.github.io/frontier-ledger/analysis/ai-stock-trades-by-committee.html)
+
+That is 20% and 16%, by the same rule for both groups: at least one trade dated since January 2023. A gap of this size can arise by chance.
+
+- [ai-stock-trades-by-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-by-committee.md): One committee that handles AI or chips, or a group of members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-by-committee.csv), 18 rows)
+- [ai-stock-trades-by-seat](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-by-seat.md): One sitting member and one of the twelve committees they sat on since January 2023. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-by-seat.csv), 487 rows)
 
 ## Other subjects
 

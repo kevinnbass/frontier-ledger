@@ -1,0 +1,381 @@
+{
+ "card": "rand-and-think-tanks-federal-money",
+ "files_read": {
+  "data/tables/policy-group-federal-years.csv": "a7c1157cbcb0cd194c23cb792d5ae4fac3c665b4cb38f41a588881c56a65a376",
+  "data/tables/policy-group-federal-totals.csv": "5d00ac825dfb66248ff11bb4fffaca6244d8a08ddb1f6e220d89f369b8eebd17"
+ },
+ "texts": [
+  "Federal money for policy groups",
+  "RAND was awarded $1.7 billion in federal money, mostly for defense",
+  "$1.7 billion",
+  "for all its research, fiscal 2021 through 2026. The record does not say how much is for AI.",
+  "Federal awards to RAND, by fiscal year",
+  "2021",
+  "$294.2 million",
+  "2022",
+  "$300.2 million",
+  "2023",
+  "$347.9 million",
+  "2024",
+  "$323.9 million",
+  "2025",
+  "$199.0 million",
+  "2026",
+  "$211.0 million",
+  "USAspending.gov",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "rand": {
+   "value": 1676235300.44,
+   "format": "b1",
+   "shown": "$1.7 billion",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2021",
+    "YY46Q97AEZA8-2022",
+    "YY46Q97AEZA8-2023",
+    "YY46Q97AEZA8-2024",
+    "YY46Q97AEZA8-2025",
+    "YY46Q97AEZA8-2026"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\"}"
+  },
+  "oth": {
+   "value": 36402439.05,
+   "format": "m1",
+   "shown": "$36.4 million",
+   "source": "policy-group-federal-totals",
+   "rows": [
+    "UHPBCM47DDK5",
+    "RR8UQXKMLP31",
+    "DRF8L4LUMKK8",
+    "C6E3PJFLXJW8",
+    "K487W9WBD9U1",
+    "KHMQUXDA2K33",
+    "WDKKWWMF1AK4",
+    "PKQCBC6GGWF9",
+    "MTDDMV62MQ35",
+    "C78XLXG36615"
+   ],
+   "arithmetic": "sum of six_years_usd over rows where {\"part\": \"Other group\"}"
+  },
+  "n_oth": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "policy-group-federal-totals",
+   "rows": [
+    "UHPBCM47DDK5",
+    "RR8UQXKMLP31",
+    "DRF8L4LUMKK8",
+    "C6E3PJFLXJW8",
+    "K487W9WBD9U1",
+    "KHMQUXDA2K33",
+    "WDKKWWMF1AK4",
+    "PKQCBC6GGWF9",
+    "MTDDMV62MQ35",
+    "C78XLXG36615"
+   ],
+   "arithmetic": "count of rows over rows where {\"part\": \"Other group\"}"
+  },
+  "ya": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2021",
+    "YY46Q97AEZA8-2022",
+    "YY46Q97AEZA8-2023",
+    "YY46Q97AEZA8-2024",
+    "YY46Q97AEZA8-2025",
+    "YY46Q97AEZA8-2026",
+    "RR8UQXKMLP31-2021",
+    "RR8UQXKMLP31-2022",
+    "RR8UQXKMLP31-2023",
+    "RR8UQXKMLP31-2024",
+    "RR8UQXKMLP31-2025",
+    "RR8UQXKMLP31-2026",
+    "C6E3PJFLXJW8-2021",
+    "C6E3PJFLXJW8-2022",
+    "C6E3PJFLXJW8-2023",
+    "C6E3PJFLXJW8-2024",
+    "C6E3PJFLXJW8-2025",
+    "C6E3PJFLXJW8-2026",
+    "K487W9WBD9U1-2021",
+    "K487W9WBD9U1-2022",
+    "K487W9WBD9U1-2023",
+    "K487W9WBD9U1-2024",
+    "K487W9WBD9U1-2025",
+    "K487W9WBD9U1-2026",
+    "KHMQUXDA2K33-2021",
+    "KHMQUXDA2K33-2022",
+    "KHMQUXDA2K33-2023",
+    "KHMQUXDA2K33-2024",
+    "KHMQUXDA2K33-2025",
+    "KHMQUXDA2K33-2026",
+    "WDKKWWMF1AK4-2021",
+    "WDKKWWMF1AK4-2022",
+    "WDKKWWMF1AK4-2023",
+    "WDKKWWMF1AK4-2024",
+    "WDKKWWMF1AK4-2025",
+    "WDKKWWMF1AK4-2026",
+    "PKQCBC6GGWF9-2021",
+    "PKQCBC6GGWF9-2022",
+    "PKQCBC6GGWF9-2023",
+    "PKQCBC6GGWF9-2024",
+    "PKQCBC6GGWF9-2025",
+    "PKQCBC6GGWF9-2026",
+    "MTDDMV62MQ35-2021",
+    "MTDDMV62MQ35-2022",
+    "MTDDMV62MQ35-2023",
+    "MTDDMV62MQ35-2024",
+    "MTDDMV62MQ35-2025",
+    "MTDDMV62MQ35-2026",
+    "C78XLXG36615-2021",
+    "C78XLXG36615-2022",
+    "C78XLXG36615-2023",
+    "C78XLXG36615-2024",
+    "C78XLXG36615-2025",
+    "C78XLXG36615-2026",
+    "UHPBCM47DDK5-2021",
+    "UHPBCM47DDK5-2022",
+    "UHPBCM47DDK5-2023",
+    "UHPBCM47DDK5-2024",
+    "UHPBCM47DDK5-2025",
+    "UHPBCM47DDK5-2026",
+    "DRF8L4LUMKK8-2021",
+    "DRF8L4LUMKK8-2022",
+    "DRF8L4LUMKK8-2023",
+    "DRF8L4LUMKK8-2024",
+    "DRF8L4LUMKK8-2025",
+    "DRF8L4LUMKK8-2026"
+   ],
+   "arithmetic": "smallest of fiscal_year"
+  },
+  "yz": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2021",
+    "YY46Q97AEZA8-2022",
+    "YY46Q97AEZA8-2023",
+    "YY46Q97AEZA8-2024",
+    "YY46Q97AEZA8-2025",
+    "YY46Q97AEZA8-2026",
+    "RR8UQXKMLP31-2021",
+    "RR8UQXKMLP31-2022",
+    "RR8UQXKMLP31-2023",
+    "RR8UQXKMLP31-2024",
+    "RR8UQXKMLP31-2025",
+    "RR8UQXKMLP31-2026",
+    "C6E3PJFLXJW8-2021",
+    "C6E3PJFLXJW8-2022",
+    "C6E3PJFLXJW8-2023",
+    "C6E3PJFLXJW8-2024",
+    "C6E3PJFLXJW8-2025",
+    "C6E3PJFLXJW8-2026",
+    "K487W9WBD9U1-2021",
+    "K487W9WBD9U1-2022",
+    "K487W9WBD9U1-2023",
+    "K487W9WBD9U1-2024",
+    "K487W9WBD9U1-2025",
+    "K487W9WBD9U1-2026",
+    "KHMQUXDA2K33-2021",
+    "KHMQUXDA2K33-2022",
+    "KHMQUXDA2K33-2023",
+    "KHMQUXDA2K33-2024",
+    "KHMQUXDA2K33-2025",
+    "KHMQUXDA2K33-2026",
+    "WDKKWWMF1AK4-2021",
+    "WDKKWWMF1AK4-2022",
+    "WDKKWWMF1AK4-2023",
+    "WDKKWWMF1AK4-2024",
+    "WDKKWWMF1AK4-2025",
+    "WDKKWWMF1AK4-2026",
+    "PKQCBC6GGWF9-2021",
+    "PKQCBC6GGWF9-2022",
+    "PKQCBC6GGWF9-2023",
+    "PKQCBC6GGWF9-2024",
+    "PKQCBC6GGWF9-2025",
+    "PKQCBC6GGWF9-2026",
+    "MTDDMV62MQ35-2021",
+    "MTDDMV62MQ35-2022",
+    "MTDDMV62MQ35-2023",
+    "MTDDMV62MQ35-2024",
+    "MTDDMV62MQ35-2025",
+    "MTDDMV62MQ35-2026",
+    "C78XLXG36615-2021",
+    "C78XLXG36615-2022",
+    "C78XLXG36615-2023",
+    "C78XLXG36615-2024",
+    "C78XLXG36615-2025",
+    "C78XLXG36615-2026",
+    "UHPBCM47DDK5-2021",
+    "UHPBCM47DDK5-2022",
+    "UHPBCM47DDK5-2023",
+    "UHPBCM47DDK5-2024",
+    "UHPBCM47DDK5-2025",
+    "UHPBCM47DDK5-2026",
+    "DRF8L4LUMKK8-2021",
+    "DRF8L4LUMKK8-2022",
+    "DRF8L4LUMKK8-2023",
+    "DRF8L4LUMKK8-2024",
+    "DRF8L4LUMKK8-2025",
+    "DRF8L4LUMKK8-2026"
+   ],
+   "arithmetic": "largest of fiscal_year"
+  },
+  "top": {
+   "value": 347917973.42,
+   "format": "m1",
+   "shown": "$347.9 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2023"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2023\"}"
+  },
+  "low": {
+   "value": 198972402.39,
+   "format": "m1",
+   "shown": "$199.0 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2025"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2025\"}"
+  },
+  "bar1.label": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2021"
+   ],
+   "arithmetic": "column fiscal_year"
+  },
+  "bar1.value": {
+   "value": 294163702.1,
+   "format": "m1",
+   "shown": "$294.2 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2021"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2021\"}"
+  },
+  "bar2.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2022"
+   ],
+   "arithmetic": "column fiscal_year"
+  },
+  "bar2.value": {
+   "value": 300248037.31,
+   "format": "m1",
+   "shown": "$300.2 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2022"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2022\"}"
+  },
+  "bar3.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2023"
+   ],
+   "arithmetic": "column fiscal_year"
+  },
+  "bar3.value": {
+   "value": 347917973.42,
+   "format": "m1",
+   "shown": "$347.9 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2023"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2023\"}"
+  },
+  "bar4.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2024"
+   ],
+   "arithmetic": "column fiscal_year"
+  },
+  "bar4.value": {
+   "value": 323885184.59,
+   "format": "m1",
+   "shown": "$323.9 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2024"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2024\"}"
+  },
+  "bar5.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2025"
+   ],
+   "arithmetic": "column fiscal_year"
+  },
+  "bar5.value": {
+   "value": 198972402.39,
+   "format": "m1",
+   "shown": "$199.0 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2025"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2025\"}"
+  },
+  "bar6.label": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2026"
+   ],
+   "arithmetic": "column fiscal_year"
+  },
+  "bar6.value": {
+   "value": 211048000.63,
+   "format": "m1",
+   "shown": "$211.0 million",
+   "source": "policy-group-federal-years",
+   "rows": [
+    "YY46Q97AEZA8-2026"
+   ],
+   "arithmetic": "sum of obligated_usd over rows where {\"group\": \"RAND Corporation\", \"fiscal_year\": \"2026\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "policy-group-federal-years",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

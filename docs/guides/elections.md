@@ -2,7 +2,7 @@
 
 > Gifts, refunds and ads in campaign records, and who received the money.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 28 short analyses, each with the tables behind it. This guide lists 39 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 29 short analyses, each with the tables behind it. This guide lists 41 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -191,6 +191,13 @@ This is the company’s own money, which candidates for Congress may not take. T
 
 - [company-state-gifts-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.md): One tech company, with its gifts in six states since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.csv), 8 rows)
 - [company-state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.md): One gift from a tech company’s own funds to a candidate, party or committee in one of six states. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.csv), 3383 rows)
+
+### [AI committees backed 57 winners and 12 losers for Congress. 33 of the winners already sat there](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-and-the-new-congress.html)
+
+The money split more evenly. Of the $59.0 million the committees spent for candidates in the 2026 races, $29.9 million, or 51%, was for people who won. The largest sum, $15.3 million, was for Alex Bores, who lost a New York primary. Without that race’s money the share is 68%.
+
+- [ai-spending-new-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-new-congress.md): One member of the new Congress in whose 2026 race a listed AI committee spent money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-new-congress.csv), 69 rows)
+- [ai-spending-not-elected](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-not-elected.md): One candidate a listed AI committee spent for or against in 2026 who did not win the seat. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-not-elected.csv), 21 rows)
 
 ## Other subjects
 

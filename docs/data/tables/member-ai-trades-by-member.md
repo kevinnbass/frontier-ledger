@@ -6,7 +6,7 @@ One row is: One sitting member who reported a trade in a listed AI or chip compa
 
 Note: Counts of lines, not of money. A member who is absent may have reports that were not read. See member-trade-reports-not-read.
 
-- Rows: 102
+- Rows: 103
 - CSV: [member-ai-trades-by-member.csv](member-ai-trades-by-member.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/member-ai-trades`
@@ -16,7 +16,7 @@ Note: Counts of lines, not of money. A member who is absent may have reports tha
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bioguide | members | bioguide | 102 | 0 |
+| bioguide | members | bioguide | 103 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -49,12 +49,13 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-All 102 rows.
+All 103 rows.
 
 | bioguide | member_key | member | chamber | party | state | trades | companies | company_names | first_trade | last_trade | purchases | sales | exchanges | owner_self | owner_spouse | owner_dependent_child | owner_joint | owner_trust | owner_not_stated | reports | kind_not_legible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | K000389 | khanna | Ro Khanna | House | D | CA | 1415 | 29 | Micron; Alphabet; Microsoft; Amazon; Salesforce; Broadcom; Apple; Nvidia; Tesla; Meta; Oracle; IBM; Qualcomm; Intel; AMD; Applied Materials; Palantir; Lam Research; Arista; Dell; KLA; Super Micro; TSMC; Vertiv; ASML; Snowflake; Arm; CoreWeave; Anthropic | 2022-12-05 | 2026-11-23 | 711 | 703 | 0 | 0 | 687 | 728 | 0 | 0 | 0 | 48 | 1 |
 | M001157 | mccaul | Michael T. McCaul | House | R | TX | 555 | 15 | Alphabet; Meta; Amazon; Microsoft; ASML; Arista; Nvidia; TSMC; Intel; Apple; IBM; Broadcom; AMD; Oracle; Dell | 2022-12-02 | 2026-08-28 | 174 | 375 | 6 | 0 | 381 | 174 | 0 | 0 | 0 | 43 | 0 |
+| M001208 | mcbath | Lucy McBath | House | D | GA | 541 | 28 | Alphabet; Amazon; Nvidia; Apple; Meta; Microsoft; Micron; Broadcom; Lam Research; Applied Materials; AMD; Intel; TSMC; Oracle; Arista; KLA; Tesla; Salesforce; ASML; Dell; Qualcomm; Palantir; SpaceX; Vertiv; IBM; CoreWeave; Anthropic; Snowflake | 2019-08-23 | 2026-11-30 | 314 | 227 | 0 | 0 | 448 | 0 | 0 | 0 | 93 | 1 | 0 |
 | G000583 | gottheimer | Josh Gottheimer | House | D | NJ | 371 | 19 | Microsoft; Tesla; Apple; Alphabet; Nvidia; AMD; Meta; Salesforce; Broadcom; IBM; Oracle; TSMC; ASML; Lam Research; Arista; Vertiv; Applied Materials; Snowflake; Micron | 2023-01-04 | 2026-11-11 | 164 | 207 | 0 | 0 | 0 | 0 | 371 | 0 | 0 | 41 | 0 |
 | F000110 | fields | Cleo Fields | House | D | LA | 192 | 17 | Nvidia; Alphabet; Apple; Microsoft; Amazon; TSMC; Meta; Broadcom; Palantir; AMD; CoreWeave; Oracle; Arm; Intel; Lam Research; Micron; Qualcomm | 2025-02-05 | 2026-10-09 | 188 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 192 | 22 | 0 |
 | C001123 | cisneros | Gilbert Ray Cisneros, Jr. | House | D | CA | 154 | 24 | Microsoft; Nvidia; Amazon; Palantir; AMD; IBM; Tesla; Broadcom; Arista; Oracle; TSMC; Meta; Micron; Vertiv; Alphabet; ASML; Apple; Intel; KLA; Super Micro; Dell; Lam Research; Snowflake; SpaceX | 2025-01-13 | 2026-11-20 | 94 | 60 | 0 | 0 | 0 | 0 | 0 | 154 | 0 | 21 | 0 |
@@ -91,11 +92,11 @@ All 102 rows.
 | T000488 | thanedar | Shri Thanedar | House | D | MI | 24 | 5 | Alphabet; Apple; Amazon; Microsoft; Tesla | 2022-08-01 | 2026-01-09 | 0 | 24 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 4 | 0 |
 | M001239 | mcguire | John J. McGuire III | House | R | VA | 22 | 10 | Micron; Microsoft; Nvidia; Apple; Broadcom; Meta; Amazon; Applied Materials; Dell; SpaceX | 2025-06-30 | 2026-11-20 | 17 | 5 | 0 | 0 | 22 | 0 | 0 | 0 | 0 | 9 | 0 |
 | W000829 | wied | Tony Wied | House | R | WI | 22 | 8 | Salesforce; Lam Research; AMD; Arista; Amazon; Broadcom; Microsoft; Micron | 2025-02-28 | 2026-11-09 | 7 | 15 | 0 | 0 | 0 | 0 | 22 | 0 | 0 | 10 | 0 |
+| H001082 | hern | Kevin Hern | House | R | OK | 21 | 6 | Intel; Microsoft; ASML; Apple; Amazon; Salesforce | 2022-12-01 | 2026-12-15 | 3 | 18 | 0 | 0 | 0 | 2 | 19 | 0 | 0 | 11 | 0 |
 | K000398 | kean | Thomas H. Kean, Jr. | House | R | NJ | 20 | 4 | Alphabet; Microsoft; Amazon; Oracle | 2023-12-14 | 2026-10-27 | 7 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 20 | 14 | 0 |
 | T000486 | torres-ny | Ritchie Torres | House | D | NY | 20 | 10 | ASML; Broadcom; Alphabet; Meta; Microsoft; Oracle; Qualcomm; Salesforce; Apple; Nvidia | 2024-09-26 | 2025-07-11 | 10 | 10 | 0 | 0 | 0 | 0 | 0 | 0 | 20 | 1 | 0 |
 | H001086 | harshbarger | Diana Harshbarger | House | R | TN | 19 | 9 | Alphabet; Meta; Microsoft; Oracle; Amazon; Apple; Broadcom; KLA; Qualcomm | 2022-11-29 | 2023-02-14 | 7 | 12 | 0 | 0 | 2 | 0 | 11 | 6 | 0 | 3 | 0 |
 | D000032 | donalds | Byron Donalds | House | R | FL | 17 | 8 | Alphabet; Amazon; Arista; Broadcom; Lam Research; Meta; Microsoft; Nvidia | 2023-07-05 | 2025-08-07 | 17 | 0 | 0 | 0 | 12 | 0 | 0 | 0 | 5 | 3 | 0 |
-| H001082 | hern | Kevin Hern | House | R | OK | 17 | 6 | Microsoft; Intel; ASML; Apple; Amazon; Salesforce | 2022-12-01 | 2026-11-09 | 3 | 14 | 0 | 0 | 0 | 2 | 15 | 0 | 0 | 10 | 0 |
 | M001220 | mcgarvey | Morgan McGarvey | House | D | KY | 16 | 5 | Nvidia; Amazon; Apple; Tesla; Microsoft | 2023-02-07 | 2024-11-13 | 5 | 11 | 0 | 0 | 13 | 0 | 2 | 0 | 1 | 6 | 0 |
 | D000399 | doggett | Lloyd Doggett | House | D | TX | 15 | 1 | IBM | 2022-12-13 | 2026-09-10 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 15 | 0 |
 | E000296 | evans | Dwight Evans | House | D | PA | 15 | 9 | Intel; Alphabet; Amazon; Micron; Nvidia; IBM; Microsoft; Salesforce; Tesla | 2023-02-28 | 2026-06-10 | 7 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 15 | 9 | 0 |
