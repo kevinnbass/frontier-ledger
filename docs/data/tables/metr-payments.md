@@ -8,7 +8,7 @@ One row is: One line of money or support to METR or its former parent, as one so
 - CSV: [metr-payments.csv](metr-payments.csv)
 - Key: `line`
 - Shown on the site at: `#/safety/metr`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

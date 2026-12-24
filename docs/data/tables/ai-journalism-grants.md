@@ -10,7 +10,7 @@ Note: Do not add kinds: a payment can be the payment of a listed award. Grants f
 - CSV: [ai-journalism-grants.csv](ai-journalism-grants.csv)
 - Key: `grant_no`
 - Shown on the site at: `#/analysis/ai-journalism-money`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

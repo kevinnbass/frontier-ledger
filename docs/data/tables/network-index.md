@@ -10,7 +10,7 @@ Note: Direction matters for outside spending. The wider study overlaps the main 
 - CSV: [network-index.csv](network-index.csv)
 - Key: `id`
 - Shown on the site at: `#/network`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

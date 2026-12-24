@@ -10,7 +10,7 @@ Note: The hearing calendar, the committee announcement and the chairman’s stat
 - CSV: [house-intelligence-session-record.csv](house-intelligence-session-record.csv)
 - Key: `key`
 - Shown on the site at: `#/analysis/house-intelligence-session`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

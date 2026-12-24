@@ -8,7 +8,7 @@ One row is: One role that a person on the Government pages held at a group that 
 - CSV: [officials-at-funded-groups.csv](officials-at-funded-groups.csv)
 - Key: `person`, `funded_group`
 - Shown on the site at: `#/safety`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

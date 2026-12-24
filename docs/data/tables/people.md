@@ -8,7 +8,7 @@ One row is: One person named in the site's tables on Anthropic, the government, 
 - CSV: [people.csv](people.csv)
 - Key: `person_id`
 - Shown on the site at: `#/people`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

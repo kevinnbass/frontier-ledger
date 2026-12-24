@@ -10,7 +10,7 @@ Note: A shared word in a name does not establish common ownership. Other names i
 - CSV: [entity-list-november-additions.csv](entity-list-november-additions.csv)
 - Key: `entry_no`
 - Shown on the site at: `#/analysis/entity-list-vote-rule`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -8,7 +8,7 @@ One row is: One data center record of one of the nine members in both the chip g
 - CSV: [policy-overlap.csv](policy-overlap.csv)
 - Key: `bioguide`, `data_center_record`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

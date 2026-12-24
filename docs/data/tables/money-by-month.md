@@ -10,7 +10,7 @@ Note: Summary of the study from January 2025. Row r1 shows personal gifts to mem
 - CSV: [money-by-month.csv](money-by-month.csv)
 - Key: `mark`
 - Shown on the site at: `#/industry`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

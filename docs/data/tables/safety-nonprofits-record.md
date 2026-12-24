@@ -10,7 +10,7 @@ Note: Names are as printed. The list is the one behind ai-safety-grants, read fo
 - CSV: [safety-nonprofits-record.csv](safety-nonprofits-record.csv)
 - Key: `name_on_list`
 - Shown on the site at: `#/analysis/safety-nonprofits-record`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

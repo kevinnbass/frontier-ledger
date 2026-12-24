@@ -10,7 +10,7 @@ Note: Use row_kind = holder for individual holders. The other rows overlap. The 
 - CSV: [anthropic-holders.csv](anthropic-holders.csv)
 - Key: `row_no`
 - Shown on the site at: `#/analysis/anthropic-shares-and-votes`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

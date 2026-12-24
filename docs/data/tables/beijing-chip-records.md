@@ -10,7 +10,7 @@ Note: The study assigns the categories and writes the summaries. Some entries pr
 - CSV: [beijing-chip-records.csv](beijing-chip-records.csv)
 - Key: `record_no`
 - Shown on the site at: `#/analysis/beijing-chip-policy`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

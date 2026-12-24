@@ -10,7 +10,7 @@ Note: Ads use all original items for and against that person, with a separate to
 - CSV: [money-and-actions.csv](money-and-actions.csv)
 - Key: `member_key`
 - Shown on the site at: `#/patterns`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

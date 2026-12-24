@@ -8,7 +8,7 @@ One row is: One person with a role at both Coefficient Giving and Anthropic.
 - CSV: [funder-and-anthropic.csv](funder-and-anthropic.csv)
 - Key: `person`
 - Shown on the site at: `#/safety`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

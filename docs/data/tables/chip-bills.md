@@ -8,7 +8,7 @@ One row is: One bill version matched to one chip proposal in the December 8 defe
 - CSV: [chip-bills.csv](chip-bills.csv)
 - Key: `bill_key`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

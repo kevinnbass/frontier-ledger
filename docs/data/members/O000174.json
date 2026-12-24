@@ -32,6 +32,74 @@
         "november_roster": "true"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1903931-3310",
+        "company_key": "dell",
+        "company": "Dell",
+        "pac_id": "C00369751",
+        "date": "2025-01-16",
+        "entry": "payment",
+        "amount_usd": "5000.00",
+        "undone_usd": "5000.00",
+        "committee_id": "C00718866",
+        "committee": "JON OSSOFF FOR SENATE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "ossoff",
+        "bioguide": "O000174",
+        "member": "Jon Ossoff",
+        "chamber": "Senate",
+        "state": "GA",
+        "party": "D",
+        "file_number": "1903931",
+        "file_line": "3310",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00369751/1903931/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1903931.fec"
+      },
+      {
+        "payment_key": "1935734-6685",
+        "company_key": "dell",
+        "company": "Dell",
+        "pac_id": "C00369751",
+        "date": "2025-07-16",
+        "entry": "void",
+        "amount_usd": "-5000.00",
+        "undoes": "1903931-3310",
+        "undoes_before_2025_usd": "0.00",
+        "committee_id": "C00718866",
+        "committee": "JON OSSOFF FOR SENATE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "ossoff",
+        "bioguide": "O000174",
+        "member": "Jon Ossoff",
+        "chamber": "Senate",
+        "state": "GA",
+        "party": "D",
+        "file_number": "1935734",
+        "file_line": "6685",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00369751/1935734/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1935734.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "O000174",
+        "member_key": "ossoff",
+        "member": "Jon Ossoff",
+        "party": "D",
+        "state": "GA",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "O000174",

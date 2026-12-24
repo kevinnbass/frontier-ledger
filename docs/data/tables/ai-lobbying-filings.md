@@ -10,7 +10,7 @@ Note: Amounts must not be added across the values of filer. A company’s own re
 - CSV: [ai-lobbying-filings.csv](ai-lobbying-filings.csv)
 - Key: `filing_uuid`
 - Shown on the site at: `#/analysis/ai-lobbying-growth`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

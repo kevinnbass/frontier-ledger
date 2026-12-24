@@ -260,4 +260,64 @@ ANALYSES_SHEETS.push(
   ["employer-gifts-by-recipient-kind", "Gifts by employer and kind of committee", "One employer and one kind of receiving committee."],
   ["members-by-employers", "Members by number of employers", "One member on the roster, with the number of the 21 employers whose people gave to the member’s own committees."],
   ["employers-member-reach", "How far each employer’s people reached", "One of the 21 employers, with the members its people reached at any amount and at $200, $1,000 and $3,500 or more."]);
+// Tax returns of AI groups from analyses_finances43.py.
+ANALYSES_SHEETS.push(
+  ["safety-group-returns", "Tax returns of AI groups", "One yearly tax return of one nonprofit or foundation that this site names."],
+  ["safety-group-pay", "Pay on those returns", "One person on one return of an AI group or funder."],
+  ["safety-group-pay-compared", "Best-paid officers beside similar charities", "One AI charity and its best-paid full-time officer in a year that ended in 2024."],
+  ["safety-groups-without-returns", "Groups without a return", "One group, project or fund named on this site with no US tax return of its own in safety-group-returns."]
+);
+// Payments by company PACs, from analyses_pacpay43.py.
+ANALYSES_SHEETS.push(
+  ["ai-company-pac-payments", "Payments by company PACs", "One payment by a company’s own PAC to a political committee, or one voided or returned payment."],
+  ["ai-company-pac-reach", "Members paid by company PACs", "One company’s own PAC, with the members of Congress whose committees it paid and its other payments."]);
+// Twice-yearly payment reports from analyses_events43.py.
+ANALYSES_SHEETS.push(
+  ["ai-company-contribution-lines", "AI company payment lines under the lobbying law", "One payment line on a twice-yearly contribution report of an AI company or of a lobbyist it employs."],
+  ["ai-company-contribution-reports", "AI company contribution reports", "One twice-yearly contribution report in force, by an AI company or a lobbyist it employs."],
+  ["ai-company-event-payments", "Event payments by payee, company and year", "One payee, company and year, with the event payments the company reported."],
+  ["ai-company-event-totals", "Event payments by company", "One company that files its own lobbying reports, with its reported event payments by year."],
+  ["ai-company-event-payees", "Event payments by payee", "One payee of the event payments, with the amounts by year."],
+  ["ai-company-event-members", "Event payments that name one member", "One member of Congress named as the only honoree of at least one event payment."],
+  ["ai-company-inaugural-gifts", "Inaugural gifts of AI companies", "One AI company and one inauguration, 2025 or 2021, with the gift in the committee’s list or in the company’s lobbying-law report."],
+  ["ai-company-library-gifts", "Gifts to presidential library foundations", "One presidential foundation and one company, or its in-house lobbyists, with the gifts reported."]);
+// Recorded votes from analyses_votes43.py.
+ANALYSES_SHEETS.push(
+  ["ai-roll-call-votes", "Recorded votes on AI", "One recorded vote in the House or Senate on AI or chip exports since January 2019."],
+  ["ai-member-votes", "How each member voted on AI", "One member on one of the recorded votes in ai-roll-call-votes."],
+  ["ai-measures-passed-without-names", "AI measures passed without names", "One time a chamber passed an AI or chip export measure, or agreed to an amendment about AI, without recording names."],
+  ["ai-bills-floor-summary", "AI bills on the floor, in brief", "One count of AI and chip export bills on the floor of Congress since January 2019."],
+  ["house-shortcut-votes-by-party", "House shortcut votes by party", "One party’s yes and no votes in House votes that used the two-thirds shortcut, on all subjects or on AI and chip export bills, over all days or in one period."]);
+// AI tools in the federal inventories, in the order of tools/analyses_usecases43.py.
+ANALYSES_SHEETS.push(
+  ["agency-ai-use-cases", "AI uses that name a company or model", "One entry of a federal AI inventory that names a company or its AI model."],
+  ["agency-ai-inventories", "AI inventories by agency and year", "One agency in one year of the federal AI inventories, also where the agency is not in the file."],
+  ["agency-ai-names-by-year", "AI names in the inventories, by year", "One company or AI product name, counted by year in the federal AI inventories."],
+  ["claude-entries-in-later-lists", "Claude in the agencies’ later lists", "One 2025 entry or short-form line that names Claude, looked up in the list its agency posts now."],
+  ["claude-order-and-list-dates", "Order, court and AI lists, by date", "One dated event: the order to stop using Anthropic’s technology, a court ruling, a deadline for the lists, or a saved list that names Claude."]
+);
+// Comments on AI and chip rules, in the order of tools/analyses_comments41.py.
+ANALYSES_SHEETS.push(
+  ["ai-rule-comments", "Comments on federal AI and chip rules", "One comment by an AI company, policy group or trade association on one federal request about AI or chips."],
+  ["ai-rule-requests", "Federal requests for comments on AI and chips", "One federal rule or request for comments on AI or advanced chips."],
+  ["ai-rule-commenters", "Who answered which request", "One commenter, with a column for each request."]
+);
+// Lobbying in two states, in the order of tools/analyses_statelobby43.py.
+ANALYSES_SHEETS.push(
+  ["state-ai-lobbying", "Lobbying reports in two states", "One lobbying report filed in California or New York by an AI company, technology company, investor or AI policy group."],
+  ["state-ai-lobbying-years", "Lobbying in two states by year", "One company or group in one state, with the lobbying total it reported there for each year since 2021."],
+  ["state-ai-lobbying-bills", "Who named three AI safety bills", "One company or group that reported lobbying on SB 1047, SB 53 or New York’s RAISE Act."],
+  ["state-ai-lobbying-firms", "Lobbying firms in two states", "One lobbying firm paid by one company or group in one state."],
+  ["state-ai-lobbying-payees", "Payments to other organizations", "One organization that one filer paid to influence California’s government, other than a lobbying firm."]
+);
+// White House visits, from analyses_visits43.py.
+ANALYSES_SHEETS.push(
+  ["wh-ai-visits", "White House visits by people in AI", "One entry in the White House visitor logs for one person at an AI company, funder or policy group, confirmed by a fact about the visitor."],
+  ["wh-ai-visits-by-organization", "White House meetings by organization", "One company, funder or policy group, with its confirmed White House meetings and the people who came, by year."],
+  ["wh-ai-visits-by-person-visited", "White House meetings by person visited", "One person visited, as the logs name them, with the confirmed meetings."],
+  ["wh-visitor-log-files", "White House visitor files", "One visitor file the White House published, with its number of records and the matches found in it."]);
+// Gifts and AI committees’ spending in one race, from analyses_races43.py.
+ANALYSES_SHEETS.push(
+  ["race-gifts-and-ads", "Gifts and AI committees’ spending in one race", "One candidate in one 2026 race for Congress where both a listed AI committee spent money and people who name Anthropic as employer gave to a candidate."],
+  ["race-gifts-by-employer", "Races with gifts and AI committees’ spending, by employer", "One employer, with the number of races where people who name it gave to a candidate and AI committees spent money."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

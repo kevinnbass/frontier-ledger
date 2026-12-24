@@ -10,7 +10,7 @@ Note: The three lists are separate counts and are never added. Earlier roles at 
 - CSV: [government-ai-posts.csv](government-ai-posts.csv)
 - Key: `post_id`
 - Shown on the site at: `#/analysis/government-ai-posts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

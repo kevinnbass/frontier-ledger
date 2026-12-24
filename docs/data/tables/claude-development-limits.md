@@ -10,7 +10,7 @@ Note: The company estimated the shares. Read each percentage with its qualifier 
 - CSV: [claude-development-limits.csv](claude-development-limits.csv)
 - Key: `key`
 - Shown on the site at: `#/analysis/claude-sabotage-documents`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

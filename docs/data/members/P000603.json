@@ -19,6 +19,73 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/P000603.jpg"
   },
   "tables": {
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1929440-856",
+        "company_key": "google",
+        "company": "Google",
+        "pac_id": "C00428623",
+        "date": "2025-11-14",
+        "entry": "payment",
+        "amount_usd": "5000.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00493924",
+        "committee": "REINVENTING A NEW DIRECTION POLITICAL ACTION COMMITTEE",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "paul",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "chamber": "Senate",
+        "state": "KY",
+        "party": "R",
+        "file_number": "1929440",
+        "file_line": "856",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00428623/1929440/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1929440.fec"
+      },
+      {
+        "payment_key": "1889434-82",
+        "company_key": "meta",
+        "company": "Meta",
+        "pac_id": "C00502906",
+        "date": "2025-03-26",
+        "entry": "payment",
+        "amount_usd": "2000.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00496075",
+        "committee": "RAND PAUL FOR US SENATE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "paul",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "chamber": "Senate",
+        "state": "KY",
+        "party": "R",
+        "file_number": "1889434",
+        "file_line": "82",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00502906/1889434/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1889434.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "P000603",

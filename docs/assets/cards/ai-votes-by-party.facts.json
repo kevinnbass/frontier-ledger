@@ -1,0 +1,409 @@
+{
+ "card": "ai-votes-by-party",
+ "files_read": {
+  "data/tables/house-shortcut-votes-by-party.csv": "883a64c3f0e3bc93418b3f5c12ef033876a6062e358738d920d85dce19a9583e",
+  "data/tables/ai-roll-call-votes.csv": "279fb85e8dc7786cbdf89f25a7ef5f34ad26845b9d067cb2a051d7787ad528b6"
+ },
+ "texts": [
+  "Votes in Congress",
+  "House votes on AI and chip export bills: Republicans 92% yes, Democrats over 99%",
+  "67 of 74",
+  "no votes on these bills since 2023 were cast by Republicans. The bills needed two-thirds to pass. In all House votes held that way, 2023 to June 2026, their share was 61.1%.",
+  "132 to 67",
+  "how Democrats split on a House amendment of June 5, 2024 to back AI for veterans’ claims. Republicans voted 201 to 3 for it.",
+  "Bill",
+  "Republicans, percent yes",
+  "Democrats, percent yes",
+  "Export Controls Modernization Act of 2026",
+  "100.0",
+  "100.0",
+  "AI for Main Street Act",
+  "94.7",
+  "98.5",
+  "Remote Access Security Act",
+  "88.4",
+  "100.0",
+  "Consumer Safety Technology Act",
+  "83.4",
+  "97.8",
+  "TAKE IT DOWN Act",
+  "99.0",
+  "100.0",
+  "AI Training Act",
+  "85.9",
+  "100.0",
+  "Financial Transparency Act of 2021",
+  "90.6",
+  "100.0",
+  "Roll calls of the Clerk of the House through Dec. 21, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "base_last": {
+   "value": "2026-06-11",
+   "format": "monthyear",
+   "shown": "June 2026",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "all-everybody-2023-2026"
+   ],
+   "arithmetic": "the one value of last_day over rows where {\"row_id\": \"all-everybody-2023-2026\"}"
+  },
+  "rep_pct": {
+   "value": 91.6,
+   "format": "rint",
+   "shown": "92",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "ai-republican"
+   ],
+   "arithmetic": "sum of yes_pct over rows where {\"row_id\": \"ai-republican\"}"
+  },
+  "dem_pct": {
+   "value": 99.5,
+   "format": "int",
+   "shown": "99",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "ai-democratic"
+   ],
+   "arithmetic": "sum of yes_pct over rows where {\"row_id\": \"ai-democratic\"}"
+  },
+  "main": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382",
+    "house-2026-33",
+    "house-2026-13",
+    "house-2025-192",
+    "house-2025-104",
+    "house-2022-464",
+    "house-2021-333"
+   ],
+   "arithmetic": "count of rows over rows where {\"scope\": \"main\"}"
+  },
+  "last": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382",
+    "house-2026-33",
+    "house-2026-13",
+    "house-2025-192",
+    "senate-2025-363",
+    "house-2025-104",
+    "house-2024-244",
+    "house-2024-243",
+    "house-2022-464",
+    "house-2021-333",
+    "house-2021-177"
+   ],
+   "arithmetic": "largest of vote_date"
+  },
+  "a_dy": {
+   "value": 132,
+   "format": "int",
+   "shown": "132",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2024-243"
+   ],
+   "arithmetic": "sum of democratic_yes over rows where {\"vote_id\": \"house-2024-243\"}"
+  },
+  "a_dn": {
+   "value": 67,
+   "format": "int",
+   "shown": "67",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2024-243"
+   ],
+   "arithmetic": "sum of democratic_no over rows where {\"vote_id\": \"house-2024-243\"}"
+  },
+  "a_ry": {
+   "value": 201,
+   "format": "int",
+   "shown": "201",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2024-243"
+   ],
+   "arithmetic": "sum of republican_yes over rows where {\"vote_id\": \"house-2024-243\"}"
+  },
+  "a_rn": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2024-243"
+   ],
+   "arithmetic": "sum of republican_no over rows where {\"vote_id\": \"house-2024-243\"}"
+  },
+  "a_date": {
+   "value": "2024-06-05",
+   "format": "date",
+   "shown": "June 5, 2024",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2024-243"
+   ],
+   "arithmetic": "the one value of vote_date over rows where {\"vote_id\": \"house-2024-243\"}"
+  },
+  "since_r_no": {
+   "value": 67,
+   "format": "int",
+   "shown": "67",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "ai-republican-2023-2026"
+   ],
+   "arithmetic": "sum of no over rows where {\"row_id\": \"ai-republican-2023-2026\"}"
+  },
+  "since_all_no": {
+   "value": 74,
+   "format": "int",
+   "shown": "74",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "ai-everybody-2023-2026"
+   ],
+   "arithmetic": "sum of no over rows where {\"row_id\": \"ai-everybody-2023-2026\"}"
+  },
+  "since_share": {
+   "value": "61.1",
+   "format": "raw",
+   "shown": "61.1",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "all-republican-2023-2026"
+   ],
+   "arithmetic": "the one value of share_of_no_pct over rows where {\"row_id\": \"all-republican-2023-2026\"}"
+  },
+  "since_y": {
+   "value": "2023-01-24",
+   "format": "year",
+   "shown": "2023",
+   "source": "house-shortcut-votes-by-party",
+   "rows": [
+    "all-everybody-2023-2026"
+   ],
+   "arithmetic": "the one value of first_day over rows where {\"row_id\": \"all-everybody-2023-2026\"}"
+  },
+  "r1.title": {
+   "value": "Export Controls Modernization Act of 2026",
+   "format": "raw",
+   "shown": "Export Controls Modernization Act of 2026",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382"
+   ],
+   "arithmetic": "column title of row 1 in the table's order"
+  },
+  "r1.republican_yes_pct": {
+   "value": "100.0",
+   "format": "raw",
+   "shown": "100.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382"
+   ],
+   "arithmetic": "column republican_yes_pct of row 1 in the table's order"
+  },
+  "r1.democratic_yes_pct": {
+   "value": "100.0",
+   "format": "raw",
+   "shown": "100.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 1 in the table's order"
+  },
+  "r2.title": {
+   "value": "AI for Main Street Act",
+   "format": "raw",
+   "shown": "AI for Main Street Act",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-33"
+   ],
+   "arithmetic": "column title of row 2 in the table's order"
+  },
+  "r2.republican_yes_pct": {
+   "value": "94.7",
+   "format": "raw",
+   "shown": "94.7",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-33"
+   ],
+   "arithmetic": "column republican_yes_pct of row 2 in the table's order"
+  },
+  "r2.democratic_yes_pct": {
+   "value": "98.5",
+   "format": "raw",
+   "shown": "98.5",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-33"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 2 in the table's order"
+  },
+  "r3.title": {
+   "value": "Remote Access Security Act",
+   "format": "raw",
+   "shown": "Remote Access Security Act",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-13"
+   ],
+   "arithmetic": "column title of row 3 in the table's order"
+  },
+  "r3.republican_yes_pct": {
+   "value": "88.4",
+   "format": "raw",
+   "shown": "88.4",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-13"
+   ],
+   "arithmetic": "column republican_yes_pct of row 3 in the table's order"
+  },
+  "r3.democratic_yes_pct": {
+   "value": "100.0",
+   "format": "raw",
+   "shown": "100.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-13"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 3 in the table's order"
+  },
+  "r4.title": {
+   "value": "Consumer Safety Technology Act",
+   "format": "raw",
+   "shown": "Consumer Safety Technology Act",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2025-192"
+   ],
+   "arithmetic": "column title of row 4 in the table's order"
+  },
+  "r4.republican_yes_pct": {
+   "value": "83.4",
+   "format": "raw",
+   "shown": "83.4",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2025-192"
+   ],
+   "arithmetic": "column republican_yes_pct of row 4 in the table's order"
+  },
+  "r4.democratic_yes_pct": {
+   "value": "97.8",
+   "format": "raw",
+   "shown": "97.8",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2025-192"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 4 in the table's order"
+  },
+  "r5.title": {
+   "value": "TAKE IT DOWN Act",
+   "format": "raw",
+   "shown": "TAKE IT DOWN Act",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2025-104"
+   ],
+   "arithmetic": "column title of row 5 in the table's order"
+  },
+  "r5.republican_yes_pct": {
+   "value": "99.0",
+   "format": "raw",
+   "shown": "99.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2025-104"
+   ],
+   "arithmetic": "column republican_yes_pct of row 5 in the table's order"
+  },
+  "r5.democratic_yes_pct": {
+   "value": "100.0",
+   "format": "raw",
+   "shown": "100.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2025-104"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 5 in the table's order"
+  },
+  "r6.title": {
+   "value": "AI Training Act",
+   "format": "raw",
+   "shown": "AI Training Act",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2022-464"
+   ],
+   "arithmetic": "column title of row 6 in the table's order"
+  },
+  "r6.republican_yes_pct": {
+   "value": "85.9",
+   "format": "raw",
+   "shown": "85.9",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2022-464"
+   ],
+   "arithmetic": "column republican_yes_pct of row 6 in the table's order"
+  },
+  "r6.democratic_yes_pct": {
+   "value": "100.0",
+   "format": "raw",
+   "shown": "100.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2022-464"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 6 in the table's order"
+  },
+  "r7.title": {
+   "value": "Financial Transparency Act of 2021",
+   "format": "raw",
+   "shown": "Financial Transparency Act of 2021",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2021-333"
+   ],
+   "arithmetic": "column title of row 7 in the table's order"
+  },
+  "r7.republican_yes_pct": {
+   "value": "90.6",
+   "format": "raw",
+   "shown": "90.6",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2021-333"
+   ],
+   "arithmetic": "column republican_yes_pct of row 7 in the table's order"
+  },
+  "r7.democratic_yes_pct": {
+   "value": "100.0",
+   "format": "raw",
+   "shown": "100.0",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2021-333"
+   ],
+   "arithmetic": "column democratic_yes_pct of row 7 in the table's order"
+  }
+ }
+}

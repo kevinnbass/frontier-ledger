@@ -10,7 +10,7 @@ Note: Only counted hearings. This site assigned each kind on the ground given. A
 - CSV: [ai-witness-organizations.csv](ai-witness-organizations.csv)
 - Key: `organization`
 - Shown on the site at: `#/analysis/who-testifies-on-ai`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

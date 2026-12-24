@@ -10,7 +10,7 @@ Note: The account is dated December 18, 2026. The December step describes a plan
 - CSV: [anthropic-product-safeguards.csv](anthropic-product-safeguards.csv)
 - Key: `step_id`
 - Shown on the site at: `#/analysis/anthropic-product-safeguards`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

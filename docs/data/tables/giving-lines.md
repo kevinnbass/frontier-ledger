@@ -10,7 +10,7 @@ Note: Gifts are personal funds. Some entries list Anthropic under occupation or 
 - CSV: [giving-lines.csv](giving-lines.csv)
 - Key: `line_no`
 - Shown on the site at: `#/federal`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

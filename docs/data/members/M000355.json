@@ -19,6 +19,73 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/M000355.jpg"
   },
   "tables": {
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1895839-154",
+        "company_key": "oracle",
+        "company": "Oracle",
+        "pac_id": "C00323048",
+        "date": "2025-05-02",
+        "entry": "refund",
+        "amount_usd": "-2500.00",
+        "undoes_before_2025_usd": "2500.00",
+        "committee_id": "C00193342",
+        "committee": "MCCONNELL SENATE COMMITTEE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "mcconnell",
+        "bioguide": "M000355",
+        "member": "Mitch McConnell",
+        "chamber": "Senate",
+        "state": "KY",
+        "party": "R",
+        "file_number": "1895839",
+        "file_line": "154",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00323048/1895839/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1895839.fec"
+      },
+      {
+        "payment_key": "1895839-155",
+        "company_key": "oracle",
+        "company": "Oracle",
+        "pac_id": "C00323048",
+        "date": "2025-05-02",
+        "entry": "refund",
+        "amount_usd": "-2500.00",
+        "undoes_before_2025_usd": "2500.00",
+        "committee_id": "C00193342",
+        "committee": "MCCONNELL SENATE COMMITTEE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "mcconnell",
+        "bioguide": "M000355",
+        "member": "Mitch McConnell",
+        "chamber": "Senate",
+        "state": "KY",
+        "party": "R",
+        "file_number": "1895839",
+        "file_line": "155",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00323048/1895839/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1895839.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "M000355",
+        "member_key": "mcconnell",
+        "member": "Mitch McConnell",
+        "party": "R",
+        "state": "KY",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "M000355",

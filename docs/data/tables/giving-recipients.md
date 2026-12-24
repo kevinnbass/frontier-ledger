@@ -10,7 +10,7 @@ Note: Committees can appear in more than one category. A conduit may hold money 
 - CSV: [giving-recipients.csv](giving-recipients.csv)
 - Key: `recipient_id`
 - Shown on the site at: `#/federal`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

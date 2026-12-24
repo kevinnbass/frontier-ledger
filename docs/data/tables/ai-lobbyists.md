@@ -10,7 +10,7 @@ Note: One person can appear on several rows, for several firms or companies, and
 - CSV: [ai-lobbyists.csv](ai-lobbyists.csv)
 - Key: `entry_key`
 - Shown on the site at: `#/analysis/ai-lobbyists-former-posts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

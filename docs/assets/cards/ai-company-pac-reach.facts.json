@@ -1,0 +1,468 @@
+{
+ "card": "ai-company-pac-reach",
+ "files_read": {
+  "data/tables/ai-company-pac-reach.csv": "e3ba56a8a26d529f879811241709c8c7b988b75be164b431722447ad8b8f9a4f"
+ },
+ "texts": [
+  "Paid from June 29, 2026 to Nov. 23, 2026",
+  "Since it began giving June 29, Anthropic’s PAC paid 87 members’ committees; Google’s, 111",
+  "87",
+  "members: Anthropic’s PAC, registered April 3, 2026",
+  "111",
+  "members: Google’s PAC, registered in 2006",
+  "Members whose committees were paid: the six AI, cloud, chip and computer company PACs that reached the most. SpaceX owns xAI.",
+  "Google",
+  "164 since April 3, 2026",
+  "111",
+  "SpaceX",
+  "116 since April 3, 2026",
+  "101",
+  "Anthropic",
+  "87 since April 3, 2026",
+  "87",
+  "Dell",
+  "91 since April 3, 2026",
+  "62",
+  "Amazon",
+  "164 since April 3, 2026",
+  "49",
+  "Microsoft",
+  "86 since April 3, 2026",
+  "44",
+  "The order changes with the start day. Counted from the first of June: Amazon 139, Google 132, Anthropic 87.",
+  "PACs’ reports to the Federal Election Commission. A company PAC’s money comes from employees’ gifts.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "anthropic_first": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_since_june_29 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "google_first": {
+   "value": 111,
+   "format": "int",
+   "shown": "111",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_since_june_29 over rows where {\"company_key\": \"google\"}"
+  },
+  "first_paid": {
+   "value": "2026-06-29",
+   "format": "date",
+   "shown": "June 29, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the one value of first_member_payment over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "since": {
+   "value": "2026-04-03",
+   "format": "date",
+   "shown": "April 3, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the one value of registered over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "last_day": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the one value of last_day over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "google_registered": {
+   "value": "2006-09-14",
+   "format": "year",
+   "shown": "2006",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "the one value of registered over rows where {\"company_key\": \"google\"}"
+  },
+  "first_paid_day": {
+   "value": "2026-06-29",
+   "format": "day",
+   "shown": "June 29",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the one value of first_member_payment over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "amazon_june": {
+   "value": 139,
+   "format": "int",
+   "shown": "139",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "sum of members_since_june_1 over rows where {\"company_key\": \"amazon\"}"
+  },
+  "google_june": {
+   "value": 132,
+   "format": "int",
+   "shown": "132",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_since_june_1 over rows where {\"company_key\": \"google\"}"
+  },
+  "anthropic_june": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_since_june_1 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google",
+    "spacex",
+    "anthropic",
+    "dell",
+    "amazon",
+    "microsoft"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 454,
+   "format": "int",
+   "shown": "454",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google",
+    "spacex",
+    "anthropic",
+    "dell",
+    "amazon",
+    "microsoft"
+   ],
+   "arithmetic": "sum of members_since_june_29 over all rows"
+  },
+  "bar1.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "column company of rank 1 by members_since_june_29, descending"
+  },
+  "bar1.value": {
+   "value": 111,
+   "format": "int",
+   "shown": "111",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "column members_since_june_29"
+  },
+  "bar1.count": {
+   "value": 164,
+   "format": "int",
+   "shown": "164",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_since_april_3"
+  },
+  "bar1.first": {
+   "value": "2006-09-14",
+   "format": "date",
+   "shown": "Sept. 14, 2006",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "smallest registered"
+  },
+  "bar1.last": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "largest last_day"
+  },
+  "bar2.label": {
+   "value": "SpaceX",
+   "format": "raw",
+   "shown": "SpaceX",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "spacex"
+   ],
+   "arithmetic": "column company of rank 2 by members_since_june_29, descending"
+  },
+  "bar2.value": {
+   "value": 101,
+   "format": "int",
+   "shown": "101",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "spacex"
+   ],
+   "arithmetic": "column members_since_june_29"
+  },
+  "bar2.count": {
+   "value": 116,
+   "format": "int",
+   "shown": "116",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "spacex"
+   ],
+   "arithmetic": "sum of members_since_april_3"
+  },
+  "bar2.first": {
+   "value": "2005-04-28",
+   "format": "date",
+   "shown": "April 28, 2005",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "spacex"
+   ],
+   "arithmetic": "smallest registered"
+  },
+  "bar2.last": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "spacex"
+   ],
+   "arithmetic": "largest last_day"
+  },
+  "bar3.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "column company of rank 3 by members_since_june_29, descending"
+  },
+  "bar3.value": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "column members_since_june_29"
+  },
+  "bar3.count": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_since_april_3"
+  },
+  "bar3.first": {
+   "value": "2026-04-03",
+   "format": "date",
+   "shown": "April 3, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "smallest registered"
+  },
+  "bar3.last": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "largest last_day"
+  },
+  "bar4.label": {
+   "value": "Dell",
+   "format": "raw",
+   "shown": "Dell",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "dell"
+   ],
+   "arithmetic": "column company of rank 4 by members_since_june_29, descending"
+  },
+  "bar4.value": {
+   "value": 62,
+   "format": "int",
+   "shown": "62",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "dell"
+   ],
+   "arithmetic": "column members_since_june_29"
+  },
+  "bar4.count": {
+   "value": 91,
+   "format": "int",
+   "shown": "91",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "dell"
+   ],
+   "arithmetic": "sum of members_since_april_3"
+  },
+  "bar4.first": {
+   "value": "2001-10-17",
+   "format": "date",
+   "shown": "Oct. 17, 2001",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "dell"
+   ],
+   "arithmetic": "smallest registered"
+  },
+  "bar4.last": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "dell"
+   ],
+   "arithmetic": "largest last_day"
+  },
+  "bar5.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "column company of rank 5 by members_since_june_29, descending"
+  },
+  "bar5.value": {
+   "value": 49,
+   "format": "int",
+   "shown": "49",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "column members_since_june_29"
+  },
+  "bar5.count": {
+   "value": 164,
+   "format": "int",
+   "shown": "164",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "sum of members_since_april_3"
+  },
+  "bar5.first": {
+   "value": "2000-07-31",
+   "format": "date",
+   "shown": "July 31, 2000",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "smallest registered"
+  },
+  "bar5.last": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "largest last_day"
+  },
+  "bar6.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "column company of rank 6 by members_since_june_29, descending"
+  },
+  "bar6.value": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "column members_since_june_29"
+  },
+  "bar6.count": {
+   "value": 86,
+   "format": "int",
+   "shown": "86",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "sum of members_since_april_3"
+  },
+  "bar6.first": {
+   "value": "1988-05-16",
+   "format": "date",
+   "shown": "May 16, 1988",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "smallest registered"
+  },
+  "bar6.last": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-company-pac-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "largest last_day"
+  }
+ }
+}

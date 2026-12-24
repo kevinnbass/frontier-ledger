@@ -10,7 +10,7 @@ Note: The draft would assign an examination team to each covered developer. Its 
 - CSV: [safe-ai-draft-402.csv](safe-ai-draft-402.csv)
 - Key: `provision`
 - Shown on the site at: `#/analysis/section-402-resident-examiners`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

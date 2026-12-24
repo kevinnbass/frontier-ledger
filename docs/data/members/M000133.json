@@ -505,6 +505,74 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/1394"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1903931-3405",
+        "company_key": "dell",
+        "company": "Dell",
+        "pac_id": "C00369751",
+        "date": "2025-01-16",
+        "entry": "payment",
+        "amount_usd": "5000.00",
+        "undone_usd": "5000.00",
+        "committee_id": "C00196774",
+        "committee": "THE MARKEY COMMITTEE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "markey",
+        "bioguide": "M000133",
+        "member": "Edward J. Markey",
+        "chamber": "Senate",
+        "state": "MA",
+        "party": "D",
+        "file_number": "1903931",
+        "file_line": "3405",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00369751/1903931/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1903931.fec"
+      },
+      {
+        "payment_key": "1935734-6715",
+        "company_key": "dell",
+        "company": "Dell",
+        "pac_id": "C00369751",
+        "date": "2025-07-16",
+        "entry": "void",
+        "amount_usd": "-5000.00",
+        "undoes": "1903931-3405",
+        "undoes_before_2025_usd": "0.00",
+        "committee_id": "C00196774",
+        "committee": "THE MARKEY COMMITTEE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "markey",
+        "bioguide": "M000133",
+        "member": "Edward J. Markey",
+        "chamber": "Senate",
+        "state": "MA",
+        "party": "D",
+        "file_number": "1935734",
+        "file_line": "6715",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00369751/1935734/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1935734.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "M000133",
+        "member_key": "markey",
+        "member": "Edward J. Markey",
+        "party": "D",
+        "state": "MA",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "M000133",

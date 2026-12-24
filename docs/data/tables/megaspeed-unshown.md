@@ -10,7 +10,7 @@ Note: The points retain their original numbers. Points 5 and 7 include the accou
 - CSV: [megaspeed-unshown.csv](megaspeed-unshown.csv)
 - Key: `point`
 - Shown on the site at: `#/analysis/megaspeed-record`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

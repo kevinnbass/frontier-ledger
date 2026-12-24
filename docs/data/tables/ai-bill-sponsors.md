@@ -10,7 +10,7 @@ Note: Match ai-bill-sponsors to ai-bills on both congress and bill, and to membe
 - CSV: [ai-bill-sponsors.csv](ai-bill-sponsors.csv)
 - Key: `congress`, `bill`, `bioguide`
 - Shown on the site at: `#/bills`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

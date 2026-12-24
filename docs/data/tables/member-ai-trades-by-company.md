@@ -10,7 +10,7 @@ Note: A company with zero had no trade in the reports read. Funds that hold thes
 - CSV: [member-ai-trades-by-company.csv](member-ai-trades-by-company.csv)
 - Key: `company_key`
 - Shown on the site at: `#/analysis/member-ai-trades`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

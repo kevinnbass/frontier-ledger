@@ -10,7 +10,7 @@ Note: A name can refer to more than one person. One person may appear under more
 - CSV: [giving-givers.csv](giving-givers.csv)
 - Key: `giver_id`
 - Shown on the site at: `#/federal`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

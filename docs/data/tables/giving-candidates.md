@@ -10,7 +10,7 @@ Note: Office, district, party and roster as of Nov. 26, 2026. Gift 1752 counts o
 - CSV: [giving-candidates.csv](giving-candidates.csv)
 - Key: `candidate_id`
 - Shown on the site at: `#/federal`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

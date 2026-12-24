@@ -10,7 +10,7 @@ Note: Titles come from the latest seats roster that lists the office. The year c
 - CSV: [committee-leaders-gifts.csv](committee-leaders-gifts.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/eight-leaders`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

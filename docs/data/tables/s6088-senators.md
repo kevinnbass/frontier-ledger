@@ -10,7 +10,7 @@ Note: Gifts come from people, not from the companies. The thirteen other firms a
 - CSV: [s6088-senators.csv](s6088-senators.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/s6088-senators`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

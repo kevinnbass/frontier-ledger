@@ -10,7 +10,7 @@ Note: Amounts in testing-groups-paid and groups-led-by-trustees cover grants on 
 - CSV: [testing-groups-paid.csv](testing-groups-paid.csv)
 - Key: `group`
 - Shown on the site at: `#/safety`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

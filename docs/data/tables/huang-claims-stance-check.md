@@ -10,7 +10,7 @@ Note: A check made for this site; the full sentences are not published. The rows
 - CSV: [huang-claims-stance-check.csv](huang-claims-stance-check.csv)
 - Key: `sample`
 - Shown on the site at: `#/analysis/huang-spy-claim-stated`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

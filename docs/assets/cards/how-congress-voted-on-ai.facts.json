@@ -1,0 +1,237 @@
+{
+ "card": "how-congress-voted-on-ai",
+ "files_read": {
+  "data/tables/ai-roll-call-votes.csv": "279fb85e8dc7786cbdf89f25a7ef5f34ad26845b9d067cb2a051d7787ad528b6",
+  "data/tables/ai-measures-passed-without-names.csv": "607672c1747bbd4641ffe4856954a2d0edcc5db5ac14d286767e2e7b5d06246b",
+  "data/tables/ai-bills-floor-summary.csv": "af32294c9d9044a263660294445bfdd68ca9c939fda29d35c508f1efcbd7c44e"
+ },
+ "texts": [
+  "Votes in Congress",
+  "Seven AI or chip export bills got their own recorded House or Senate vote",
+  "28",
+  "times the full House or Senate passed such a measure without recording names",
+  "How the full House or Senate passed AI and chip export measures since 2019",
+  "By voice vote",
+  "17",
+  "By unanimous consent or without objection",
+  "11",
+  "By a recorded vote on that bill alone",
+  "7",
+  "By a recorded vote on several bills at once",
+  "1",
+  "Whole bills only. Votes in committees and on amendments are not counted, such as the Senate’s 99 to 1 vote of July 1, 2025 on state AI rules.",
+  "Bill status files and roll calls of Congress through Dec. 21, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "main": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382",
+    "house-2026-33",
+    "house-2026-13",
+    "house-2025-192",
+    "house-2025-104",
+    "house-2022-464",
+    "house-2021-333"
+   ],
+   "arithmetic": "count of rows over rows where {\"scope\": \"main\"}"
+  },
+  "first_day": {
+   "value": "2019-07-16",
+   "format": "date",
+   "shown": "July 16, 2019",
+   "source": "ai-measures-passed-without-names",
+   "rows": [
+    "119-s6088-senate",
+    "119-hr5584-house",
+    "119-hr2385-house",
+    "119-s5171-senate",
+    "119-sres896-senate",
+    "119-hr9339-house",
+    "119-hr8881-house",
+    "119-s1473-senate",
+    "119-hr3679-house",
+    "119-hr5784-house",
+    "119-s1837-senate",
+    "119-hamdt120",
+    "119-hr1736-house",
+    "119-samdt3136",
+    "119-s146-senate",
+    "118-s4569-senate",
+    "118-hamdt1212",
+    "118-hr8152-house",
+    "118-s3696-senate",
+    "118-hr4814-house",
+    "117-s2551-senate",
+    "116-s2904-house",
+    "116-hres1250-house",
+    "116-s2904-senate",
+    "116-hr8132-house",
+    "116-hr8128-house",
+    "116-hr2575-house",
+    "116-samdt1977",
+    "116-samdt1891",
+    "116-hr4355-house",
+    "116-s2065-senate",
+    "116-hamdt640",
+    "116-hr2613-house",
+    "116-hr617-house",
+    "116-hamdt578"
+   ],
+   "arithmetic": "smallest of action_date"
+  },
+  "last": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "house-2026-382",
+    "house-2026-33",
+    "house-2026-13",
+    "house-2025-192",
+    "senate-2025-363",
+    "house-2025-104",
+    "house-2024-244",
+    "house-2024-243",
+    "house-2022-464",
+    "house-2021-333",
+    "house-2021-177"
+   ],
+   "arithmetic": "largest of vote_date"
+  },
+  "unnamed": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-voice",
+    "by-consent"
+   ],
+   "arithmetic": "sum of count over rows where {\"row_id\": [\"by-voice\", \"by-consent\"]}"
+  },
+  "sen_yes": {
+   "value": 99,
+   "format": "int",
+   "shown": "99",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "senate-2025-363"
+   ],
+   "arithmetic": "sum of yes over rows where {\"vote_id\": \"senate-2025-363\"}"
+  },
+  "sen_no": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "senate-2025-363"
+   ],
+   "arithmetic": "sum of no over rows where {\"vote_id\": \"senate-2025-363\"}"
+  },
+  "sen_date": {
+   "value": "2025-07-01",
+   "format": "date",
+   "shown": "July 1, 2025",
+   "source": "ai-roll-call-votes",
+   "rows": [
+    "senate-2025-363"
+   ],
+   "arithmetic": "the one value of vote_date over rows where {\"vote_id\": \"senate-2025-363\"}"
+  },
+  "bar1.label": {
+   "value": "By voice vote",
+   "format": "raw",
+   "shown": "By voice vote",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-voice"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar1.value": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-voice"
+   ],
+   "arithmetic": "sum of count over rows where {\"row_id\": \"by-voice\"}"
+  },
+  "bar2.label": {
+   "value": "By unanimous consent or without objection",
+   "format": "raw",
+   "shown": "By unanimous consent or without objection",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-consent"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar2.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-consent"
+   ],
+   "arithmetic": "sum of count over rows where {\"row_id\": \"by-consent\"}"
+  },
+  "bar3.label": {
+   "value": "By a recorded vote on that bill alone",
+   "format": "raw",
+   "shown": "By a recorded vote on that bill alone",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-roll-call"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar3.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "by-roll-call"
+   ],
+   "arithmetic": "sum of count over rows where {\"row_id\": \"by-roll-call\"}"
+  },
+  "bar4.label": {
+   "value": "By a recorded vote on several bills at once",
+   "format": "raw",
+   "shown": "By a recorded vote on several bills at once",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "in-a-group"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar4.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-bills-floor-summary",
+   "rows": [
+    "in-a-group"
+   ],
+   "arithmetic": "sum of count over rows where {\"row_id\": \"in-a-group\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-floor-summary",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

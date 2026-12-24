@@ -10,7 +10,7 @@ Note: The search covered 2,249 pairs of a funder and a recipient. Lists of offic
 - CSV: [grant-seats.csv](grant-seats.csv)
 - Key: `comparison_id`
 - Shown on the site at: `#/analysis/both-sides-of-a-grant`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

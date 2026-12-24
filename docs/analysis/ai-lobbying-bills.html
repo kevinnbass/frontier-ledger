@@ -26,7 +26,7 @@
 <p><img src="../assets/cards/ai-lobbying-bills.png" width="2400" height="2560" alt="Bills in lobbying reports. The bills AI and tech companies’ lobbying reports name most. 14 of 26 AI and tech companies and groups name the One Big Beautiful Bill Act. Companies and groups naming the top bill, and the top bills on AI or chips. One Big Beautiful Bill Act (H.R. 1), 14. CREATE AI Act of 2024 (S. 2714), 9. Future of Artificial Intelligence Innovation Act of 2024 (S. 4178), 9. Chip Security Act (S. 1705), 8. Chip Security Act (H.R. 3447), 8. Chips and Science Act (H.R. 4346), 8. AI OVERWATCH Act (H.R. 6875), 8. A report names a bill, not a position on it. Quarterly reports in the federal lobbying register, lda.gov." style="max-width:100%;height:auto"></p>
 <p>H.R. 1, the One Big Beautiful Bill Act, is the tax and budget law. Of the 14 companies and groups whose reports name it, 13 name it in reports of their own. 14 name S. 2296, the National Defense Authorization Act for Fiscal Year 2026. Counting the House, Senate and final versions, 17 name the defense bill for 2026.</p>
 <p>Several newer bills concern chip exports. S. 1705, the Chip Security Act, is named by eight companies and groups, and all eight name it in their own reports. The AI OVERWATCH Act is named by eight.</p>
-<p>The count reads the bill numbers in 13,812 lines of 4,916 reports from 2021 Q1 to 2026 Q3. It finds 1,045 bills. A company counts once for a bill, whether its own staff or an outside firm named it.</p>
+<p>The count reads the bill numbers in 13,812 lines of 4,916 reports from 2021 Q1 to 2026 Q3. It finds 1,042 bills. A company counts once for a bill, whether its own staff or an outside firm named it.</p>
 <section><h2>The bills named by the most companies and groups</h2>
 <p class="note">From the table <a href="../data/tables/ai-lobbying-bills.md">ai-lobbying-bills</a> (<a href="../data/tables/ai-lobbying-bills.csv">CSV</a>).</p>
 <table data-table="ai-lobbying-bills"><thead><tr><th scope="col">Bill</th><th scope="col">Companies and groups</th><th scope="col">In their own reports</th><th scope="col">Reports</th><th scope="col">First named</th><th scope="col">Last named</th></tr></thead><tbody>
@@ -51,7 +51,7 @@
 <tr><th scope="row"><a href="https://www.congress.gov/bill/117th-congress/house-bill/3843">Merger Filing Fee Modernization Act of 2022</a><br><small>H.R. 3843</small></th><td>8</td><td>7</td><td><a href="https://lda.gov/filings/public/filing/49eddc5e-3f33-4da6-aaf5-c7e6e175534f/print/">93</a></td><td>2021 Q2</td><td>2023 Q1</td></tr>
 <tr><th scope="row"><a href="https://www.congress.gov/bill/118th-congress/house-bill/4365">Department of Defense Appropriations Act, 2024</a><br><small>H.R. 4365</small></th><td>8</td><td>5</td><td><a href="https://lda.gov/filings/public/filing/767443d1-5a99-4c09-a8ca-d092aa1dcbf7/print/">57</a></td><td>2023 Q2</td><td>2024 Q4</td></tr>
 </tbody></table>
-<p class="note">The first 20 of 1,045 rows; the whole table: <a href="../data/tables/ai-lobbying-bills.csv">CSV</a>, <a href="../data/tables/ai-lobbying-bills.md">ai-lobbying-bills</a>.</p>
+<p class="note">The first 20 of 1,042 rows; the whole table: <a href="../data/tables/ai-lobbying-bills.csv">CSV</a>, <a href="../data/tables/ai-lobbying-bills.md">ai-lobbying-bills</a>.</p>
 </section>
 <section><h2>Bills with AI or chips in the title</h2>
 <p class="note">From the table <a href="../data/tables/ai-lobbying-bills.md">ai-lobbying-bills</a> (<a href="../data/tables/ai-lobbying-bills.csv">CSV</a>), rows for bills whose title names AI, chips or semiconductors.</p>
@@ -81,7 +81,7 @@
 </section>
 <section><h2>What this record does not show</h2>
 <p>Only bills named by number count. A report that gives a title alone is missed, so these counts are low.</p>
-<p>Bill numbers start again with each Congress. The script uses the Congress of the report’s year, or another one when only that bill’s title fits the words around the number. Numbers that match no bill, or none yet introduced, are left out.</p>
+<p>Bill numbers start again with each Congress. The script uses the Congress of the report’s year, or another one when the report prints it or only that bill’s title fits the words around the number. A line copied from a company’s older report does not count for a new bill. Numbers that match no bill, or none yet introduced, are left out.</p>
 <p>Congress sometimes puts a new law into an old bill. H.R. 4346 counts as the Chips and Science Act from 2022 Q3. Before that the number belonged to a spending bill for Congress itself. A bill is shown under its last name, also where a report used an earlier one.</p>
 <p>House and Senate versions of a bill are separate rows. Large tax and spending bills hold many provisions, and a report does not always say which one it concerns.</p>
 </section>
@@ -101,6 +101,8 @@
 </ul></section>
 <section><h2>More on this subject</h2><ul>
 <li><a href="anthropic-outside-firms.html">Lobbying reports for Anthropic named 42 people in the latest quarter, 7 at the start of 2025</a></li>
+<li><a href="ai-company-event-payments.html">Amazon, Meta and Google reported 90% of the $22.5 million that AI and tech companies listed for events honoring officials and for related groups</a></li>
+<li><a href="ai-company-library-gifts.html">AI and tech companies reported $11.9 million for presidential foundations, nearly all from Apple and Palantir</a></li>
 <li><a href="index.html#lobbying">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
@@ -124,7 +126,7 @@
 <dt>over_n</dt><dd>eight: companies of the one row where bill_key is 119-hr6875 (ai-lobbying-bills, 1 row)</dd>
 <dt>chip_all</dt><dd>0: chip_n minus chip_own ((figures of this page))</dd>
 <dt>same2</dt><dd>0: ai1_n minus ai2_n ((figures of this page))</dd>
-<dt>bills</dt><dd>1,045: count of rows (ai-lobbying-bills, 1045 rows)</dd>
+<dt>bills</dt><dd>1,042: count of rows (ai-lobbying-bills, 1042 rows)</dd>
 <dt>lines</dt><dd>13,812: count of rows (ai-lobbying-issues, 13812 rows)</dd>
 <dt>reports</dt><dd>4,916: count of rows (ai-lobbying-filings, 4916 rows)</dd>
 <dt>q0</dt><dd>2021 Q1: smallest quarter (ai-lobbying-issues, 13812 rows)</dd>

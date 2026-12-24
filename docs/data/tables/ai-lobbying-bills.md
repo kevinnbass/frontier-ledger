@@ -6,17 +6,17 @@ One row is: One bill named by number in these reports, with how many companiesâ€
 
 Note: Only bills named by number count. A bill named by title alone is missed. A report names a bill, not a position on it.
 
-- Rows: 1045
+- Rows: 1042
 - CSV: [ai-lobbying-bills.csv](ai-lobbying-bills.csv)
 - Key: `bill_key`
 - Shown on the site at: `#/analysis/ai-lobbying-bills`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| congress,bill | ai-bills | congress,bill | 155 | 890 |
+| congress,bill | ai-bills | congress,bill | 155 | 887 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -46,7 +46,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 1045 rows. The whole table is the CSV.
+First 20 of 1042 rows. The whole table is the CSV.
 
 | bill_key | congress | bill | title | name | names_ai_or_chips | introduced | companies | companies_in_own_reports | reports | lines | first_quarter | last_quarter | company_names | congress_url | example_filing_url | companies_any_version | place | ai_place |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

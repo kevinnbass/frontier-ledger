@@ -10,7 +10,7 @@ Note: The questions and short answers are this site’s. Each rests on the passa
 - CSV: [metr-review-roles.csv](metr-review-roles.csv)
 - Key: `role_id`
 - Shown on the site at: `#/analysis/metr-published-record`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

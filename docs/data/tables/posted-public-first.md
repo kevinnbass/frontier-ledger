@@ -8,7 +8,7 @@ One row is: One gift by Public First Action to a political committee, from the r
 - CSV: [posted-public-first.csv](posted-public-first.csv)
 - Key: `origin`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

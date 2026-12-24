@@ -10,7 +10,7 @@ Note: The date comes from the release. The PDF carries no date. The named member
 - CSV: [safe-ai-draft-documents.csv](safe-ai-draft-documents.csv)
 - Key: `document_id`
 - Shown on the site at: `#/analysis/section-402-resident-examiners`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

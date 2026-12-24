@@ -10,7 +10,7 @@ Note: Counts of lines, not of money. A member who is absent may have reports tha
 - CSV: [member-ai-trades-by-member.csv](member-ai-trades-by-member.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/member-ai-trades`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

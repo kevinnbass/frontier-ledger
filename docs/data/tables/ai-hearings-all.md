@@ -10,7 +10,7 @@ Note: The list runs from January 2019 through Dec. 18, 2026. Count only rows wit
 - CSV: [ai-hearings-all.csv](ai-hearings-all.csv)
 - Key: `hearing_key`
 - Shown on the site at: `#/analysis/ai-hearings-by-year`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

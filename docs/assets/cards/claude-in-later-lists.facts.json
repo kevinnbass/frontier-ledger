@@ -1,0 +1,596 @@
+{
+ "card": "claude-in-later-lists",
+ "files_read": {
+  "data/tables/claude-entries-in-later-lists.csv": "11bd64ba2d437febb143c98bdeedd2728458c46910f3d8c3d7abc011fc048412",
+  "data/tables/government-timeline.csv": "71626e263b293f253a36b88613b901d506cc7b651b1717c3a31b6542a036d142",
+  "data/tables/agency-ai-inventories.csv": "318423626fe07429498f840bb54d3d0f4dc92dbc5c1ab40792c4e4409ad5c9f2",
+  "data/tables/claude-order-and-list-dates.csv": "22f365ed1190774547dc8ffaba26dda2201ad7ba8b5cf63ee01723bcfff69b28"
+ },
+ "texts": [
+  "AI in federal agencies",
+  "Mentions of Claude are unchanged in six updated lists of 2025 AI uses",
+  "15 of 15",
+  "mentions still stand, word for word, in the lists that agencies updated",
+  "Mentions of Claude in each updated list",
+  "State",
+  "6",
+  "Energy",
+  "3",
+  "Homeland Security",
+  "2",
+  "NASA",
+  "2",
+  "Health and Human Services",
+  "1",
+  "Veterans Affairs",
+  "1",
+  "The lists report uses in 2025. A mention does not show that Claude was still in use: a court found that agencies began at once to comply with the order of Feb. 27, 2026 to stop using it. A judge blocked that order on March 26, 2026.",
+  "Lists of the agencies, one of them in the Internet Archive.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "still": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234",
+    "2025-597",
+    "2025-639",
+    "2025-734",
+    "2025-2049",
+    "2025-2305",
+    "2025-2591",
+    "2025-3266",
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "count of rows over rows where {\"list_status\": \"Newer list posted\", \"still_listed\": \"true\"}"
+  },
+  "men": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234",
+    "2025-597",
+    "2025-639",
+    "2025-734",
+    "2025-2049",
+    "2025-2305",
+    "2025-2591",
+    "2025-3266",
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "count of rows over rows where {\"list_status\": \"Newer list posted\"}"
+  },
+  "order_day": {
+   "value": "2026-02-27",
+   "format": "date",
+   "shown": "Feb. 27, 2026",
+   "source": "government-timeline",
+   "rows": [
+    "2026-02-27|President Trump orders federal agencies to stop using Anthropic’s technology. Most must stop at once. The Pentagon gets six months."
+   ],
+   "arithmetic": "the one value of date over rows where {\"date\": \"2026-02-27\", \"source\": \"Associated Press, via PBS\"}"
+  },
+  "first": {
+   "value": "2026-04-03",
+   "format": "date",
+   "shown": "April 3, 2026",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234",
+    "2025-597",
+    "2025-639",
+    "2025-734",
+    "2025-2049",
+    "2025-2305",
+    "2025-2591",
+    "2025-3266",
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "smallest of list_saved over rows where {\"list_status\": \"Newer list posted\"}"
+  },
+  "last": {
+   "value": "2026-07-15",
+   "format": "date",
+   "shown": "July 15, 2026",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234",
+    "2025-597",
+    "2025-639",
+    "2025-734",
+    "2025-2049",
+    "2025-2305",
+    "2025-2591",
+    "2025-3266",
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "largest of list_saved over rows where {\"list_status\": \"Newer list posted\"}"
+  },
+  "agencies": {
+   "value": 6,
+   "format": "words",
+   "shown": "six",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234",
+    "2025-597",
+    "2025-639",
+    "2025-734",
+    "2025-2049",
+    "2025-2305",
+    "2025-2591",
+    "2025-3266",
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "distinct agency over rows where {\"list_status\": \"Newer list posted\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "agency-ai-inventories",
+   "rows": [
+    "CPPBSD-2025",
+    "CFTC-2024",
+    "CFTC-2025",
+    "CFPB-2024",
+    "CSOSA-2025",
+    "USDA-2023",
+    "USDA-2024",
+    "USDA-2025",
+    "DOC-2023",
+    "DOC-2024",
+    "DOC-2025",
+    "ED-2023",
+    "ED-2024",
+    "ED-2025",
+    "DOE-2023",
+    "DOE-2024",
+    "DOE-2025",
+    "HHS-2023",
+    "HHS-2024",
+    "HHS-2025",
+    "DHS-2023",
+    "DHS-2024",
+    "DHS-2025",
+    "HUD-2023",
+    "HUD-2024",
+    "HUD-2025",
+    "DOJ-2023",
+    "DOJ-2024",
+    "DOJ-2025",
+    "DOL-2023",
+    "DOL-2024",
+    "DOL-2025",
+    "STATE-2023",
+    "STATE-2024",
+    "STATE-2025",
+    "DOT-2023",
+    "DOT-2024",
+    "DOT-2025",
+    "VA-2023",
+    "VA-2024",
+    "VA-2025",
+    "VAOIG-2025",
+    "DOI-2023",
+    "DOI-2024",
+    "DOI-2025",
+    "TREAS-2023",
+    "TREAS-2024",
+    "TREAS-2025",
+    "EAC-2024",
+    "EAC-2025",
+    "EPA-2023",
+    "EPA-2024",
+    "EPA-2025",
+    "EEOC-2024",
+    "EXIM-2025",
+    "FCA-2025",
+    "FCC-2025",
+    "FDIC-2024",
+    "FDIC-2025",
+    "FERC-2024",
+    "FERC-2025",
+    "FHFA-2024",
+    "FHFA-2025",
+    "FLRA-2025",
+    "FRB-2024",
+    "FRB-2025",
+    "FTC-2024",
+    "FTC-2025",
+    "GSA-2023",
+    "GSA-2024",
+    "GSA-2025",
+    "UDALL-2025",
+    "NASA-2023",
+    "NASA-2024",
+    "NASA-2025",
+    "NARA-2023",
+    "NARA-2024",
+    "NARA-2025",
+    "NCUA-2024",
+    "NCUA-2025",
+    "NEA-2025",
+    "NEH-2025",
+    "NIGC-2025",
+    "NLRB-2025",
+    "NSF-2024",
+    "NSF-2025",
+    "NTSB-2024",
+    "NTSB-2025",
+    "NRC-2025",
+    "OSHRC-2025",
+    "OPM-2023",
+    "OPM-2024",
+    "OPM-2025",
+    "OSC-2025",
+    "PBGC-2024",
+    "PBGC-2025",
+    "PRC-2024",
+    "PT-2024",
+    "SEC-2024",
+    "SEC-2025",
+    "SBA-2025",
+    "SSA-2023",
+    "SSA-2024",
+    "SSA-2025",
+    "STB-2025",
+    "TVA-2024",
+    "TVA-2025",
+    "USAGM-2024",
+    "USAID-2023",
+    "USAID-2024",
+    "USCCR-2024",
+    "USITC-2025",
+    "USTDA-2024",
+    "USTDA-2025"
+   ],
+   "arithmetic": "largest of year over rows where {\"in_file\": \"true\"}"
+  },
+  "judge_day": {
+   "value": "2026-03-26",
+   "format": "date",
+   "shown": "March 26, 2026",
+   "source": "claude-order-and-list-dates",
+   "rows": [
+    "court-2026-03-26"
+   ],
+   "arithmetic": "the one value of date over rows where {\"event_key\": \"court-2026-03-26\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234",
+    "2025-597",
+    "2025-639",
+    "2025-734",
+    "2025-2049",
+    "2025-2305",
+    "2025-2591",
+    "2025-3266",
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "count of distinct agency"
+  },
+  "bar1.label": {
+   "value": "Department of State",
+   "format": "raw",
+   "shown": "Department of State",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "value of agency, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "State",
+   "format": "raw",
+   "shown": "State",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "the words the spec gives agency value Department of State"
+  },
+  "bar1.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "count of rows where agency is Department of State"
+  },
+  "bar1.count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-short-168",
+    "2025-short-169",
+    "2025-short-170",
+    "2025-short-173",
+    "2025-short-174",
+    "2025-short-178"
+   ],
+   "arithmetic": "count of rows where agency is Department of State"
+  },
+  "bar2.label": {
+   "value": "Department of Energy",
+   "format": "raw",
+   "shown": "Department of Energy",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-597",
+    "2025-639",
+    "2025-734"
+   ],
+   "arithmetic": "value of agency, rank 2 by size"
+  },
+  "bar2.words": {
+   "value": "Energy",
+   "format": "raw",
+   "shown": "Energy",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-597",
+    "2025-639",
+    "2025-734"
+   ],
+   "arithmetic": "the words the spec gives agency value Department of Energy"
+  },
+  "bar2.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-597",
+    "2025-639",
+    "2025-734"
+   ],
+   "arithmetic": "count of rows where agency is Department of Energy"
+  },
+  "bar2.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-597",
+    "2025-639",
+    "2025-734"
+   ],
+   "arithmetic": "count of rows where agency is Department of Energy"
+  },
+  "bar3.label": {
+   "value": "Department of Homeland Security",
+   "format": "raw",
+   "shown": "Department of Homeland Security",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234"
+   ],
+   "arithmetic": "value of agency, rank 3 by size"
+  },
+  "bar3.words": {
+   "value": "Homeland Security",
+   "format": "raw",
+   "shown": "Homeland Security",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234"
+   ],
+   "arithmetic": "the words the spec gives agency value Department of Homeland Security"
+  },
+  "bar3.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234"
+   ],
+   "arithmetic": "count of rows where agency is Department of Homeland Security"
+  },
+  "bar3.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-75",
+    "2025-234"
+   ],
+   "arithmetic": "count of rows where agency is Department of Homeland Security"
+  },
+  "bar4.label": {
+   "value": "National Aeronautics and Space Administration",
+   "format": "raw",
+   "shown": "National Aeronautics and Space Administration",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2305",
+    "2025-2591"
+   ],
+   "arithmetic": "value of agency, rank 4 by size"
+  },
+  "bar4.words": {
+   "value": "NASA",
+   "format": "raw",
+   "shown": "NASA",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2305",
+    "2025-2591"
+   ],
+   "arithmetic": "the words the spec gives agency value National Aeronautics and Space Administration"
+  },
+  "bar4.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2305",
+    "2025-2591"
+   ],
+   "arithmetic": "count of rows where agency is National Aeronautics and Space Administration"
+  },
+  "bar4.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2305",
+    "2025-2591"
+   ],
+   "arithmetic": "count of rows where agency is National Aeronautics and Space Administration"
+  },
+  "bar5.label": {
+   "value": "Department of Health and Human Services",
+   "format": "raw",
+   "shown": "Department of Health and Human Services",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2049"
+   ],
+   "arithmetic": "value of agency, rank 5 by size"
+  },
+  "bar5.words": {
+   "value": "Health and Human Services",
+   "format": "raw",
+   "shown": "Health and Human Services",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2049"
+   ],
+   "arithmetic": "the words the spec gives agency value Department of Health and Human Services"
+  },
+  "bar5.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2049"
+   ],
+   "arithmetic": "count of rows where agency is Department of Health and Human Services"
+  },
+  "bar5.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-2049"
+   ],
+   "arithmetic": "count of rows where agency is Department of Health and Human Services"
+  },
+  "bar6.label": {
+   "value": "Department of Veterans Affairs",
+   "format": "raw",
+   "shown": "Department of Veterans Affairs",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-3266"
+   ],
+   "arithmetic": "value of agency, rank 6 by size"
+  },
+  "bar6.words": {
+   "value": "Veterans Affairs",
+   "format": "raw",
+   "shown": "Veterans Affairs",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-3266"
+   ],
+   "arithmetic": "the words the spec gives agency value Department of Veterans Affairs"
+  },
+  "bar6.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-3266"
+   ],
+   "arithmetic": "count of rows where agency is Department of Veterans Affairs"
+  },
+  "bar6.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "claude-entries-in-later-lists",
+   "rows": [
+    "2025-3266"
+   ],
+   "arithmetic": "count of rows where agency is Department of Veterans Affairs"
+  }
+ }
+}

@@ -10,7 +10,7 @@ Note: Obligations are money legally committed, net of cancellations. Rows for al
 - CSV: [ai-contracts-by-agency.csv](ai-contracts-by-agency.csv)
 - Key: `company`, `agency`
 - Shown on the site at: `#/analysis/ai-federal-contracts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

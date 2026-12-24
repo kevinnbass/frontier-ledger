@@ -10,7 +10,7 @@ Note: Count messages only where words_read is yes. Station labels and Meta recor
 - CSV: [pfa-ads.csv](pfa-ads.csv)
 - Key: `ad_id`
 - Shown on the site at: `#/analysis/public-first-action-ads`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

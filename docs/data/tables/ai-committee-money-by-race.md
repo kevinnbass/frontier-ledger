@@ -10,7 +10,7 @@ Note: Amounts are as filed and include estimates, unpaid amounts and items refun
 - CSV: [ai-committee-money-by-race.csv](ai-committee-money-by-race.csv)
 - Key: `race`, `candidate_id`
 - Shown on the site at: `#/analysis/ai-committee-money-by-race`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

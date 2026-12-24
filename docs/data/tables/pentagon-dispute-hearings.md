@@ -10,7 +10,7 @@ Note: Each row identifies an example from a different hearing. Hearing means a s
 - CSV: [pentagon-dispute-hearings.csv](pentagon-dispute-hearings.csv)
 - Key: `hearing_key`
 - Shown on the site at: `#/analysis/pentagon-dispute-hearings`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

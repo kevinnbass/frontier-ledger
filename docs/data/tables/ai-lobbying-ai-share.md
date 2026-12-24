@@ -10,7 +10,7 @@ Note: Counts lines, not money or time. One line can cover many subjects.
 - CSV: [ai-lobbying-ai-share.csv](ai-lobbying-ai-share.csv)
 - Key: `company`
 - Shown on the site at: `#/analysis/ai-lobbying-ai-share`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

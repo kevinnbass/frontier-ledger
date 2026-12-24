@@ -8,7 +8,7 @@ One row is: One of 27 selected Biden administration officials, with the post hel
 - CSV: [biden-ai-officials.csv](biden-ai-officials.csv)
 - Key: `official`
 - Shown on the site at: `#/government`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

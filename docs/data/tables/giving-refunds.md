@@ -10,7 +10,7 @@ Note: ActBlue returned a gift before it reached [Lisa Blunt Rochester for Senate
 - CSV: [giving-refunds.csv](giving-refunds.csv)
 - Key: `person_key`, `category_key`, `committee_id`, `basis`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

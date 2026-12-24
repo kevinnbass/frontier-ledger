@@ -10,7 +10,7 @@ Note: The provisions are proposals in the bill as introduced. The two cosponsor 
 - CSV: [pause-bill-text.csv](pause-bill-text.csv)
 - Key: `row_id`
 - Shown on the site at: `#/analysis/pause-bill-text`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

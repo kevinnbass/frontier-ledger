@@ -420,6 +420,73 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4838"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "2031402-128",
+        "company_key": "anthropic",
+        "company": "Anthropic",
+        "pac_id": "C00946111",
+        "date": "2026-09-25",
+        "entry": "payment",
+        "amount_usd": "3500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00696526",
+        "committee": "MARK KELLY FOR SENATE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "kelly",
+        "bioguide": "K000377",
+        "member": "Mark Kelly",
+        "chamber": "Senate",
+        "state": "AZ",
+        "party": "D",
+        "file_number": "2031402",
+        "file_line": "128",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      },
+      {
+        "payment_key": "2061898-1209",
+        "company_key": "google",
+        "company": "Google",
+        "pac_id": "C00428623",
+        "date": "2026-10-27",
+        "entry": "payment",
+        "amount_usd": "5000.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00785816",
+        "committee": "LIFTOFF PAC",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "kelly",
+        "bioguide": "K000377",
+        "member": "Mark Kelly",
+        "chamber": "Senate",
+        "state": "AZ",
+        "party": "D",
+        "file_number": "2061898",
+        "file_line": "1209",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00428623/2061898/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2061898.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "K000377",
+        "member_key": "kelly",
+        "member": "Mark Kelly",
+        "party": "D",
+        "state": "AZ",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "K000377",

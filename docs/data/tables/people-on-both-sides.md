@@ -8,7 +8,7 @@ One row is: One person and one testing group, where the person also held a role 
 - CSV: [people-on-both-sides.csv](people-on-both-sides.csv)
 - Key: `person`, `group`
 - Shown on the site at: `#/safety`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

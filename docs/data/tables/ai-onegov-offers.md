@@ -10,7 +10,7 @@ Note: These are the offers this site found, and there may be others. They are an
 - CSV: [ai-onegov-offers.csv](ai-onegov-offers.csv)
 - Key: `offer_id`
 - Shown on the site at: `#/analysis/ai-tools-bought-by-name`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

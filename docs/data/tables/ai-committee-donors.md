@@ -10,7 +10,7 @@ Note: People are grouped by last name, first name and state within a committee, 
 - CSV: [ai-committee-donors.csv](ai-committee-donors.csv)
 - Key: `donor_key`
 - Shown on the site at: `#/analysis/ai-committees-counted-once`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: An announcement alone cannot establish that a payment occurred.
 - CSV: [pledge.csv](pledge.csv)
 - Key: `record_key`
 - Shown on the site at: `#/outside`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

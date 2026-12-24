@@ -10,7 +10,7 @@ Note: The statements come from searches and are not a full record. A missing mem
 - CSV: [statements.csv](statements.csv)
 - Key: `statement_id`
 - Shown on the site at: `#/statements`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

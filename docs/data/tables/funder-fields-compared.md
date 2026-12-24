@@ -10,7 +10,7 @@ Note: The groups are few. No difference between AI and the other fields could be
 - CSV: [funder-fields-compared.csv](funder-fields-compared.csv)
 - Key: `field`
 - Shown on the site at: `#/analysis/funder-fields-compared`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

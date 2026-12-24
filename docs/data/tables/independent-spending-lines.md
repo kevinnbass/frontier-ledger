@@ -10,7 +10,7 @@ Note: Read rank_class and rank_note before summing. Amounts include estimates an
 - CSV: [independent-spending-lines.csv](independent-spending-lines.csv)
 - Key: `record_key`
 - Shown on the site at: `#/patterns?view=spending-lines`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

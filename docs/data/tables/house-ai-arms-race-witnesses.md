@@ -10,7 +10,7 @@ Note: Compiled for this site from the saved official page (sources/edition-heari
 - CSV: [house-ai-arms-race-witnesses.csv](house-ai-arms-race-witnesses.csv)
 - Key: `key`
 - Shown on the site at: `#/analysis/house-ai-arms-race-hearing`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

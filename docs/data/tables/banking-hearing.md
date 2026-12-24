@@ -10,7 +10,7 @@ Note: The Senate Banking comparison uses LD-203 only for lobbyists and leaves ou
 - CSV: [banking-hearing.csv](banking-hearing.csv)
 - Key: `bioguide`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

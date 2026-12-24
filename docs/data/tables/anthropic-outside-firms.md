@@ -10,7 +10,7 @@ Note: Income is each firm’s own estimate to the nearest $10,000. Anthropic’s
 - CSV: [anthropic-outside-firms.csv](anthropic-outside-firms.csv)
 - Key: `firm`
 - Shown on the site at: `#/analysis/anthropic-outside-firms`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

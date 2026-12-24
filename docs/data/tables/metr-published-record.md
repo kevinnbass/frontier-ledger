@@ -10,7 +10,7 @@ Note: The passages are METR’s own words, chosen by the study and this site. Th
 - CSV: [metr-published-record.csv](metr-published-record.csv)
 - Key: `passage_id`
 - Shown on the site at: `#/analysis/metr-published-record`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

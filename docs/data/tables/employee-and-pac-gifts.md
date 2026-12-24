@@ -10,7 +10,7 @@ Note: The gift line is a net total per member, across campaign committees, leade
 - CSV: [employee-and-pac-gifts.csv](employee-and-pac-gifts.csv)
 - Key: `company_key`
 - Shown on the site at: `#/analysis/employee-and-pac-gifts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

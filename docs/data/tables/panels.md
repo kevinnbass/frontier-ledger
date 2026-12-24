@@ -10,7 +10,7 @@ Note: Only seats marked counted=true enter the published panel totals. Panel tot
 - CSV: [panels.csv](panels.csv)
 - Key: `code`
 - Shown on the site at: `#/committees`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

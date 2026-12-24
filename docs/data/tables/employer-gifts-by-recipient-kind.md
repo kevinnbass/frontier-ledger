@@ -10,7 +10,7 @@ Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through De
 - CSV: [employer-gifts-by-recipient-kind.csv](employer-gifts-by-recipient-kind.csv)
 - Key: `employer_key`, `kind`
 - Shown on the site at: `#/analysis/employers-by-member`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

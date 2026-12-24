@@ -10,7 +10,7 @@ Note: The page links to each contributing list. Use the named source and its cov
 - CSV: [safety-funder-records.csv](safety-funder-records.csv)
 - Key: `id`
 - Shown on the site at: `#/safety/funders?source=additional`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

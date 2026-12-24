@@ -10,7 +10,7 @@ Note: Report links document disclosure of an issue. They do not establish an off
 - CSV: [bills.csv](bills.csv)
 - Key: `congress`, `bill`
 - Shown on the site at: `#/bills`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

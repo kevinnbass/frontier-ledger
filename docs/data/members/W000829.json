@@ -19,6 +19,104 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/W000829.jpg"
   },
   "tables": {
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1998551-532",
+        "company_key": "amazon",
+        "company": "Amazon",
+        "pac_id": "C00360354",
+        "date": "2026-06-05",
+        "entry": "payment",
+        "amount_usd": "1000.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00875518",
+        "committee": "TONY WIED FOR CONGRESS",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "wied",
+        "bioguide": "W000829",
+        "member": "Tony Wied",
+        "chamber": "House",
+        "state": "WI",
+        "party": "R",
+        "file_number": "1998551",
+        "file_line": "532",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00360354/1998551/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1998551.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "house-2026-382",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "vote_date": "2026-12-21",
+        "scope": "main",
+        "bill": "S. 6088",
+        "vote": "not voting",
+        "vote_as_printed": "Not Voting"
+      },
+      {
+        "vote_id": "house-2026-33",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "vote_date": "2026-01-20",
+        "scope": "main",
+        "bill": "H.R. 5764",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-13",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "vote_date": "2026-01-12",
+        "scope": "main",
+        "bill": "H.R. 2683",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-192",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "vote_date": "2025-07-14",
+        "scope": "main",
+        "bill": "H.R. 1770",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-104",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "vote_date": "2025-04-28",
+        "scope": "main",
+        "bill": "S. 146",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "W000829",

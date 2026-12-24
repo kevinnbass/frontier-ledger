@@ -10,7 +10,7 @@ Note: Money spent for and against is never added together. A funder of a committ
 - CSV: [bores-race-money.csv](bores-race-money.csv)
 - Key: `committee_id`
 - Shown on the site at: `#/analysis/bores-race-money`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Only seats marked counted=true enter the published panel totals.
 - CSV: [seats.csv](seats.csv)
 - Key: `date`, `committee`, `name_as_listed`
 - Shown on the site at: `#/committees`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

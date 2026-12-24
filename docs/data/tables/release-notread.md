@@ -8,7 +8,7 @@ One row is: One document whose official text could not be saved, with what was t
 - CSV: [release-notread.csv](release-notread.csv)
 - Key: `document`
 - Shown on the site at: `#/release`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

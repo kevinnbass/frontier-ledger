@@ -10,7 +10,7 @@ Note: Dates refer to linked posts in U.S. Central time. Count distinct post_url 
 - CSV: [mcguire-checks.csv](mcguire-checks.csv)
 - Key: `entry_id`
 - Shown on the site at: `#/analysis/mcguire-checks`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

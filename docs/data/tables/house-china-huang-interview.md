@@ -10,7 +10,7 @@ Note: The Nov. 26 date is for the member directory. This table uses the panel ro
 - CSV: [house-china-huang-interview.csv](house-china-huang-interview.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/house-china-huang-interview`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

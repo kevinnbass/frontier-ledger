@@ -10,7 +10,7 @@ Note: Rows are recipient keys, not a count of different committees: an LD-203 pa
 - CSV: [recipients.csv](recipients.csv)
 - Key: `recipient_key`
 - Shown on the site at: `#/recipients`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

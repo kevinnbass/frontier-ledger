@@ -397,7 +397,7 @@ function methodsPage(){
     `<div class="method"><nav aria-label="On this page">${stamp('On this page')}${sections.map(([id,title])=>`<a href="${href('methodology',{section:id})}" data-section="${id}">${esc(title)}</a>`).join('')}</nav><div>${sections.map(s=>part(...s)).join('')}</div></div>`);
 }
 
-const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which names every table and where to fetch it; https://kevinnbass.github.io/frontier-ledger/llms-full.txt adds what one row of each table is, and data/catalog.json what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
+const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which has a guide for each subject and says where to fetch every table; https://kevinnbass.github.io/frontier-ledger/llms-full.txt adds what one row of each table is, and data/catalog.json what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
 const recordsURL='https://kevinnbass.github.io/frontier-ledger/data/political-records.json';
 const downloadSize=f=>f&&f.bytes?' ('+(f.bytes/1e6).toFixed(1)+' MB)':'';
 function recordsLink(){

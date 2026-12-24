@@ -8,7 +8,7 @@ One row is: One committee Public First Action paid: what it raised, what Public 
 - CSV: [signals-committees.csv](signals-committees.csv)
 - Key: `committee_id`
 - Shown on the site at: `#/patterns`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

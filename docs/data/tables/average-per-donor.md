@@ -10,7 +10,7 @@ Note: Summary of the study. Use the second basis for comparisons. It applies the
 - CSV: [average-per-donor.csv](average-per-donor.csv)
 - Key: `basis`, `company`
 - Shown on the site at: `#/industry/giving`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

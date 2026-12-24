@@ -10,7 +10,7 @@ Note: Offices are found by a word rule in the posts as filed. One person can cou
 - CSV: [ai-lobbyist-offices.csv](ai-lobbyist-offices.csv)
 - Key: `office`
 - Shown on the site at: `#/analysis/ai-lobbyists-former-posts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

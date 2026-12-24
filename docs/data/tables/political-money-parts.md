@@ -10,7 +10,7 @@ Note: The published figure combines different kinds of money. The study found no
 - CSV: [political-money-parts.csv](political-money-parts.csv)
 - Key: `part`
 - Shown on the site at: `#/analysis/network-money-counted`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

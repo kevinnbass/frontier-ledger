@@ -10,7 +10,7 @@ Note: Only the written testimony is an official text. The other statements are p
 - CSV: [lutnick-statements-and-records.csv](lutnick-statements-and-records.csv)
 - Key: `statement_id`
 - Shown on the site at: `#/analysis/lutnick-statements-and-records`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

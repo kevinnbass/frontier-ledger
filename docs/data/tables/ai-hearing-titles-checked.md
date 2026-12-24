@@ -10,7 +10,7 @@ Note: A Senate hearing can appear under the title in the Congress.gov record, wh
 - CSV: [ai-hearing-titles-checked.csv](ai-hearing-titles-checked.csv)
 - Key: `title_key`
 - Shown on the site at: `#/analysis/ai-hearings-by-year`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

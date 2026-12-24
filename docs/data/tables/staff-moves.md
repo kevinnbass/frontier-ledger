@@ -8,7 +8,7 @@ One row is: One person tied to a member's office, with the group that ties them 
 - CSV: [staff-moves.csv](staff-moves.csv)
 - Key: `person`, `bioguide`
 - Shown on the site at: `#/staff`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

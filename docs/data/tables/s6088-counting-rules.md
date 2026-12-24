@@ -10,7 +10,7 @@ Note: The rules overlap, so the rows must not be added.
 - CSV: [s6088-counting-rules.csv](s6088-counting-rules.csv)
 - Key: `rule_id`
 - Shown on the site at: `#/analysis/s6088-senators`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

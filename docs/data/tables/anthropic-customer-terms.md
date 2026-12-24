@@ -10,7 +10,7 @@ Note: Use treatment = counted for the version total. A second capture, consumer 
 - CSV: [anthropic-customer-terms.csv](anthropic-customer-terms.csv)
 - Key: `record_id`
 - Shown on the site at: `#/analysis/anthropic-customer-terms`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

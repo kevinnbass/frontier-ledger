@@ -10,7 +10,7 @@ Note: Use race_row_key to join signals-races and independent-spending-lines. Cou
 - CSV: [independent-spending-joins.csv](independent-spending-joins.csv)
 - Key: `race_row_key`
 - Shown on the site at: `#/patterns?view=spending-method`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: A person counts once a quarter. Registrations without a report are not cou
 - CSV: [anthropic-lobbyists-by-quarter.csv](anthropic-lobbyists-by-quarter.csv)
 - Key: `quarter`
 - Shown on the site at: `#/analysis/anthropic-outside-firms`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

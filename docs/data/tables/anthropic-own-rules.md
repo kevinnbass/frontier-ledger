@@ -10,7 +10,7 @@ Note: Count distinct versions for the chronology. Competitors rows include every
 - CSV: [anthropic-own-rules.csv](anthropic-own-rules.csv)
 - Key: `version`, `clause`
 - Shown on the site at: `#/analysis/anthropic-own-rules`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

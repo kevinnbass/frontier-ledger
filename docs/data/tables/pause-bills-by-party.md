@@ -10,7 +10,7 @@ Note: Computed by the site from its own tables members, data-centers (rows of ty
 - CSV: [pause-bills-by-party.csv](pause-bills-by-party.csv)
 - Key: `party`
 - Shown on the site at: `#/analysis/pause-bills-by-party`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

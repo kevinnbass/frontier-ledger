@@ -10,7 +10,7 @@ Note: The morning and evening totals cover the same period. Do not add them. Onl
 - CSV: [september-gift-revision.csv](september-gift-revision.csv)
 - Key: `revision`
 - Shown on the site at: `#/analysis/september-gift-revision`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

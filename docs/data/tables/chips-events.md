@@ -10,7 +10,7 @@ Note: Events E23 and E49. The U.S.–China Economic and Security Review Commissi
 - CSV: [chips-events.csv](chips-events.csv)
 - Key: `id`
 - Shown on the site at: `#/chips`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

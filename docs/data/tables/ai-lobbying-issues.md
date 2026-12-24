@@ -4,13 +4,13 @@ Table `ai-lobbying-issues` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One issue line of one report, as filed, with the AI words, bill numbers and offices in it.
 
-Note: A line names a subject or a bill. It gives no position. Bill numbers are read by script. They take the Congress of the report’s year unless the text prints another or the name beside the number fits only another Congress’s bill.
+Note: A line names a subject or a bill. It gives no position. Bill numbers are read by script. They take the Congress of the report’s year unless the text prints another, the name beside the number fits only another Congress’s bill, or the line is copied from an older report.
 
 - Rows: 13812
 - CSV: [ai-lobbying-issues.csv](ai-lobbying-issues.csv)
 - Key: `line_key`
 - Shown on the site at: `#/analysis/ai-lobbying-bills`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

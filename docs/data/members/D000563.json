@@ -206,6 +206,49 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3696"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1915988-759",
+        "company_key": "google",
+        "company": "Google",
+        "pac_id": "C00428623",
+        "date": "2025-08-04",
+        "entry": "refund",
+        "amount_usd": "-1000.00",
+        "undoes_before_2025_usd": "1000.00",
+        "committee_id": "C00148999",
+        "committee": "FRIENDS OF DICK DURBIN COMMITTEE",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "durbin",
+        "bioguide": "D000563",
+        "member": "Richard J. Durbin",
+        "chamber": "Senate",
+        "state": "IL",
+        "party": "D",
+        "file_number": "1915988",
+        "file_line": "759",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00428623/1915988/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1915988.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "D000563",
+        "member_key": "durbin",
+        "member": "Richard J. Durbin",
+        "party": "D",
+        "state": "IL",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "D000563",

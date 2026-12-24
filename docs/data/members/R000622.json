@@ -32,6 +32,104 @@
         "november_roster": "true"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "2000497-90",
+        "company_key": "micron",
+        "company": "Micron",
+        "pac_id": "C00443671",
+        "date": "2026-06-27",
+        "entry": "payment",
+        "amount_usd": "2500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00793760",
+        "committee": "JOSH RILEY FOR CONGRESS",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "riley",
+        "bioguide": "R000622",
+        "member": "Josh Riley",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "file_number": "2000497",
+        "file_line": "90",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00443671/2000497/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2000497.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "house-2026-382",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "vote_date": "2026-12-21",
+        "scope": "main",
+        "bill": "S. 6088",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-33",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "vote_date": "2026-01-20",
+        "scope": "main",
+        "bill": "H.R. 5764",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-13",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "vote_date": "2026-01-12",
+        "scope": "main",
+        "bill": "H.R. 2683",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-192",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "vote_date": "2025-07-14",
+        "scope": "main",
+        "bill": "H.R. 1770",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-104",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "vote_date": "2025-04-28",
+        "scope": "main",
+        "bill": "S. 146",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "R000622",

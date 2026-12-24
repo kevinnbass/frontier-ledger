@@ -10,7 +10,7 @@ Note: The seat split appears in Slotkin’s proposed conference rule. It gives n
 - CSV: [slotkin-ai-committee.csv](slotkin-ai-committee.csv)
 - Key: `source_id`
 - Shown on the site at: `#/analysis/slotkin-ai-committee`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

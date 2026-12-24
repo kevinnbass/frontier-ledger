@@ -10,7 +10,7 @@ Note: The two lists count different things. AI2050 includes work outside AI safe
 - CSV: [schmidt-listings.csv](schmidt-listings.csv)
 - Key: `id`
 - Shown on the site at: `#/safety/funders?source=schmidt`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Never add own_amount_usd, firms_amount_usd, units_own_amount_usd and subco
 - CSV: [ai-lobbying-quarters.csv](ai-lobbying-quarters.csv)
 - Key: `company_quarter`
 - Shown on the site at: `#/analysis/ai-lobbying-growth`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Three kinds of giver, never added. Reports on file Nov. 26, 2026.
 - CSV: [lutnick-comparison.csv](lutnick-comparison.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/lutnick-hearing`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

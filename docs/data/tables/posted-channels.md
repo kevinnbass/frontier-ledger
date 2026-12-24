@@ -8,7 +8,7 @@ One row is: One gift by AnthroPAC or by a lobbyist named for Anthropic in a set.
 - CSV: [posted-channels.csv](posted-channels.csv)
 - Key: `set`, `date`, `giver`, `to`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

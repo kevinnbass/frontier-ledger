@@ -10,7 +10,7 @@ Note: The study used frozen employee totals for committees linked to members. Re
 - CSV: [posting-by-gift-size.csv](posting-by-gift-size.csv)
 - Key: `tier`
 - Shown on the site at: `#/analysis/posts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

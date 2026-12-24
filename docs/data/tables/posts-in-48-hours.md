@@ -10,7 +10,7 @@ Note: The three kinds of gift have different end dates: Dec. 9, Oct. 14 and June
 - CSV: [posts-in-48-hours.csv](posts-in-48-hours.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/posts-in-48-hours`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: A committee is listed when its own website states an AI policy aim, when i
 - CSV: [ai-political-committees.csv](ai-political-committees.csv)
 - Key: `committee_id`
 - Shown on the site at: `#/analysis/ai-committees-counted-once`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

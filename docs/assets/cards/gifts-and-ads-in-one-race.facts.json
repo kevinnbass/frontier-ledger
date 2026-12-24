@@ -1,0 +1,265 @@
+{
+ "card": "gifts-and-ads-in-one-race",
+ "files_read": {
+  "data/tables/race-gifts-by-employer.csv": "a7ce9f49c525a32ec73bde60d568952b5bc4f0bd94462620eab528ed1318137b",
+  "data/tables/race-gifts-and-ads.csv": "997902fc9614a8724ffb6b4f9e949022162bac589332b388091535ba484f3516"
+ },
+ "texts": [
+  "AI committees’ spending and personal gifts",
+  "Where people at Anthropic gave, AI committees mostly spent on the same side",
+  "41 of 69",
+  "2026 races for Congress with AI committees’ spending where people at Anthropic gave by Election Day. They also gave in 184 of the 401 other races.",
+  "The 41 races, by side of the committees’ spending",
+  "Same side only",
+  "28",
+  "Same side, and in the other party’s primary",
+  "4",
+  "Both sides",
+  "6",
+  "Only on people not on the same ballot",
+  "3",
+  "Reports to the Federal Election Commission",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "with_gifts": {
+   "value": 41,
+   "format": "int",
+   "shown": "41",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of races_with_gifts over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "with_ads": {
+   "value": 69,
+   "format": "int",
+   "shown": "69",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of races_with_ads over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "seats_o": {
+   "value": 401,
+   "format": "int",
+   "shown": "401",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of seats_without_ads over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "same": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of same_side_only over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "primary": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of same_side_and_other_primary over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "both": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of both_sides over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "none": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of no_shared_ballot over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "seats_og": {
+   "value": 184,
+   "format": "int",
+   "shown": "184",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of seats_without_ads_and_gifts over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "year": {
+   "value": "2026-10-31",
+   "format": "year",
+   "shown": "2026",
+   "source": "race-gifts-and-ads",
+   "rows": [
+    "H-NY-12|H6NY12214",
+    "S-SC|S6SC04437",
+    "S-SC|S6SC04239",
+    "S-SC|S0SC00149",
+    "H-CA-11|H8CA11116",
+    "H-CA-11|H6CA11268",
+    "H-CA-11|H6CA11219",
+    "H-CO-8|H6CO08013",
+    "H-CO-8|H6CO08047",
+    "H-CO-8|H4CO08034",
+    "H-FL-25|H2FL22171",
+    "H-FL-25|H6FL23188",
+    "H-FL-25|H2FL21108",
+    "H-NC-4|H2NC06114",
+    "H-NC-4|H2NC06098",
+    "H-TX-35|H6TX35095",
+    "H-TX-35|H6TX35087",
+    "H-AZ-1|H4AZ01194",
+    "H-AZ-1|H6AZ05190",
+    "H-MT-1|H6MT01137",
+    "H-MT-1|H6MT01152",
+    "S-OK|S6OK04247",
+    "S-LA|S6LA00664",
+    "S-LA|S4LA00107",
+    "H-UT-1|H8UT04053",
+    "H-NC-1|H2NC02287",
+    "H-NC-1|H4NC01137",
+    "H-UT-3|H4UT02296",
+    "H-NY-25|H8NY25105",
+    "H-AL-2|H4AL02170",
+    "H-AL-2|H6AL01086",
+    "H-GA-11|H6GA11207",
+    "H-GA-11|H0GA14048",
+    "H-MA-6|H8MA03072",
+    "H-MA-6|H6MA06145",
+    "H-CA-19|H6CA20152",
+    "H-OH-7|H6OH07168",
+    "H-CA-23|H0CA08135",
+    "H-TX-33|H8TX32098",
+    "H-OH-13|H2OH13264",
+    "H-NV-4|H2NV04011",
+    "S-WY|S6WY00209",
+    "S-AL|S6AL00476",
+    "H-NY-9|H4NY11138",
+    "H-WA-10|H0WA10034",
+    "S-NE|S6NE00129",
+    "S-NE|S4NE00207",
+    "H-PA-7|H6PA07188",
+    "S-SD|S4SD00049",
+    "S-TN|S0TN00169",
+    "S-WV|S4WV00159",
+    "H-FL-15|H2FL15241",
+    "H-FL-15|H6FL15168",
+    "H-TX-1|H2TX01112",
+    "H-PA-14|H8PA18199",
+    "H-IN-2|H2IN02295",
+    "S-OH|S6OH00304",
+    "S-OH|S6OH00163",
+    "H-TX-15|H6TX15246",
+    "S-TX|S6TX00479",
+    "S-TX|S2TX00106",
+    "H-NE-2|H6NE02174"
+   ],
+   "arithmetic": "largest of last_ad"
+  },
+  "bar1.label": {
+   "value": "Same side only",
+   "format": "raw",
+   "shown": "Same side only",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar1.value": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of same_side_only over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar2.label": {
+   "value": "Same side, and in the other party’s primary",
+   "format": "raw",
+   "shown": "Same side, and in the other party’s primary",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar2.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of same_side_and_other_primary over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar3.label": {
+   "value": "Both sides",
+   "format": "raw",
+   "shown": "Both sides",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar3.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of both_sides over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar4.label": {
+   "value": "Only on people not on the same ballot",
+   "format": "raw",
+   "shown": "Only on people not on the same ballot",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "bar4.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "race-gifts-by-employer",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of no_shared_ballot over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "race-gifts-by-employer",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

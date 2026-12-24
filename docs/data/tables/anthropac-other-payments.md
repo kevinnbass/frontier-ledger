@@ -10,7 +10,7 @@ Note: Use #/federal?view=pac-other&payment={record_key}. AnthroPAC reports cover
 - CSV: [anthropac-other-payments.csv](anthropac-other-payments.csv)
 - Key: `record_key`
 - Shown on the site at: `#/federal`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

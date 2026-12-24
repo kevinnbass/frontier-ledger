@@ -10,7 +10,7 @@ Note: A status as of May 11, 2026, not later. The table gives no reasons. Its Va
 - CSV: [h200-licence-applications.csv](h200-licence-applications.csv)
 - Key: `row`
 - Shown on the site at: `#/analysis/approved-not-shipped`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

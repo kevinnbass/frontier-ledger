@@ -10,7 +10,7 @@ Note: See refund-pools for the balance. Two returns can share a balance. Alterna
 - CSV: [refund-checks.csv](refund-checks.csv)
 - Key: `return_key`
 - Shown on the site at: `#/methodology`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

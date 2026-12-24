@@ -285,6 +285,74 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4236"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1939691-900",
+        "company_key": "google",
+        "company": "Google",
+        "pac_id": "C00428623",
+        "date": "2025-12-19",
+        "entry": "payment",
+        "amount_usd": "5000.00",
+        "undone_usd": "5000.00",
+        "committee_id": "C00497131",
+        "committee": "PURPOSE PAC",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "booker",
+        "bioguide": "B001288",
+        "member": "Cory A. Booker",
+        "chamber": "Senate",
+        "state": "NJ",
+        "party": "D",
+        "file_number": "1939691",
+        "file_line": "900",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00428623/1939691/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1939691.fec"
+      },
+      {
+        "payment_key": "1977657-494",
+        "company_key": "google",
+        "company": "Google",
+        "pac_id": "C00428623",
+        "date": "2026-04-20",
+        "entry": "void",
+        "amount_usd": "-5000.00",
+        "undoes": "1939691-900",
+        "undoes_before_2025_usd": "0.00",
+        "committee_id": "C00497131",
+        "committee": "PURPOSE PAC",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "booker",
+        "bioguide": "B001288",
+        "member": "Cory A. Booker",
+        "chamber": "Senate",
+        "state": "NJ",
+        "party": "D",
+        "file_number": "1977657",
+        "file_line": "494",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00428623/1977657/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1977657.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "B001288",
+        "member_key": "booker",
+        "member": "Cory A. Booker",
+        "party": "D",
+        "state": "NJ",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "B001288",

@@ -296,6 +296,73 @@
         "congress_url": "https://www.congress.gov/bill/115th-congress/senate-bill/2217"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "2031402-131",
+        "company_key": "anthropic",
+        "company": "Anthropic",
+        "pac_id": "C00946111",
+        "date": "2026-09-25",
+        "entry": "payment",
+        "amount_usd": "3500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00349506",
+        "committee": "FRIENDS OF MARIA",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "cantwell",
+        "bioguide": "C000127",
+        "member": "Maria Cantwell",
+        "chamber": "Senate",
+        "state": "WA",
+        "party": "D",
+        "file_number": "2031402",
+        "file_line": "131",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      },
+      {
+        "payment_key": "2051959-402",
+        "company_key": "hpe",
+        "company": "HPE",
+        "pac_id": "C00196725",
+        "date": "2026-10-21",
+        "entry": "payment",
+        "amount_usd": "2500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00349506",
+        "committee": "FRIENDS OF MARIA",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "cantwell",
+        "bioguide": "C000127",
+        "member": "Maria Cantwell",
+        "chamber": "Senate",
+        "state": "WA",
+        "party": "D",
+        "file_number": "2051959",
+        "file_line": "402",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00196725/2051959/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2051959.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "C000127",
+        "member_key": "cantwell",
+        "member": "Maria Cantwell",
+        "party": "D",
+        "state": "WA",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "C000127",

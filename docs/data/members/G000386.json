@@ -77,6 +77,73 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1792"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1906629-1045",
+        "company_key": "cisco",
+        "company": "Cisco",
+        "pac_id": "C00362707",
+        "date": "2025-03-17",
+        "entry": "payment",
+        "amount_usd": "1000.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00379479",
+        "committee": "THE HAWKEYE PAC",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "file_number": "1906629",
+        "file_line": "1045",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00362707/1906629/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1906629.fec"
+      },
+      {
+        "payment_key": "2037691-383",
+        "company_key": "google",
+        "company": "Google",
+        "pac_id": "C00428623",
+        "date": "2026-10-02",
+        "entry": "payment",
+        "amount_usd": "2500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00379479",
+        "committee": "THE HAWKEYE PAC",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "file_number": "2037691",
+        "file_line": "383",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00428623/2037691/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2037691.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "G000386",
+        "member_key": "grassley",
+        "member": "Chuck Grassley",
+        "party": "R",
+        "state": "IA",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "G000386",

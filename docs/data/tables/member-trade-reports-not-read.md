@@ -10,7 +10,7 @@ Note: All are Senate reports. These reports may hold trades in other companies o
 - CSV: [member-trade-reports-not-read.csv](member-trade-reports-not-read.csv)
 - Key: `report_id`
 - Shown on the site at: `#/analysis/member-ai-trades`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

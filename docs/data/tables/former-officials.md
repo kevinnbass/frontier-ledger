@@ -10,7 +10,7 @@ Note: The group column tells the rows apart. Rows of the group From Anthropic to
 - CSV: [former-officials.csv](former-officials.csv)
 - Key: `person`
 - Shown on the site at: `#/government/people`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

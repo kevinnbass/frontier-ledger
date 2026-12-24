@@ -10,7 +10,7 @@ Note: Both schedules give positive amounts. Total receipts and refunds separatel
 - CSV: [blunt-rochester-campaign-lines.csv](blunt-rochester-campaign-lines.csv)
 - Key: `filing_number`, `transaction_id`
 - Shown on the site at: `#/analysis/blunt-rochester-refunds`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

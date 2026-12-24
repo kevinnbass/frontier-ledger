@@ -10,7 +10,7 @@ Note: Counted through Dec. 23, 2026. A holder is a person or body that a filing,
 - CSV: [lab-shareholders.csv](lab-shareholders.csv)
 - Key: `holder_id`
 - Shown on the site at: `#/analysis/lab-shareholders`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

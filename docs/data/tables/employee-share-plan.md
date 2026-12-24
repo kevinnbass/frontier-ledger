@@ -10,7 +10,7 @@ Note: The plan sets defaults. Receiving an offer and joining the company are dif
 - CSV: [employee-share-plan.csv](employee-share-plan.csv)
 - Key: `cell_id`
 - Shown on the site at: `#/analysis/employee-share-plan`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

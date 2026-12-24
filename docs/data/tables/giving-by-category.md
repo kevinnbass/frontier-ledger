@@ -10,7 +10,7 @@ Note: The givers column counts study groups whose net is positive in each catego
 - CSV: [giving-by-category.csv](giving-by-category.csv)
 - Key: `category_key`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

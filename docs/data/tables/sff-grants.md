@@ -10,7 +10,7 @@ Note: Group by listing_id to see an original line. The overview spans causes and
 - CSV: [sff-grants.csv](sff-grants.csv)
 - Key: `id`
 - Shown on the site at: `#/safety/funders?source=sff`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

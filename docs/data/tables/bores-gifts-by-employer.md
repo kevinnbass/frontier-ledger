@@ -10,7 +10,7 @@ Note: Sums are before refunds. The company did not give; the people did. Not Emp
 - CSV: [bores-gifts-by-employer.csv](bores-gifts-by-employer.csv)
 - Key: `employer`
 - Shown on the site at: `#/analysis/bores-race-money`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

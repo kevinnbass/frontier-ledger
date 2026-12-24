@@ -10,7 +10,7 @@ Note: The vote was on a package of three spending bills, not on the Bureau of In
 - CSV: [bis-funding-vote.csv](bis-funding-vote.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/bis-funding-vote`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

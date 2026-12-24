@@ -1707,6 +1707,7 @@ html{scroll-padding-top:110px}
   .brief-table :is(th,td).amount{display:table-cell;text-align:right;white-space:nowrap;line-height:inherit}
   .brief-table :is(.brief-date,.brief-short){white-space:nowrap}
   .directory.brief-table thead th{white-space:normal}
+  .brief-table td.amount small{white-space:normal;max-width:27ch;margin-left:auto}
 }
 @media(min-width:731px) and (max-width:1000px){.brief-table :is(th,td){padding-left:7px;padding-right:7px;font-size:.8rem}}
 @media(max-width:730px){.brief-table td.amount{display:block;line-height:inherit}}

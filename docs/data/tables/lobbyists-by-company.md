@@ -10,7 +10,7 @@ Note: The posts in lobbyists-by-company overlap. One person can have served in s
 - CSV: [lobbyists-by-company.csv](lobbyists-by-company.csv)
 - Key: `company`
 - Shown on the site at: `#/government`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

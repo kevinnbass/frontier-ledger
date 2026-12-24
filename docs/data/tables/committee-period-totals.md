@@ -10,7 +10,7 @@ Note: FEC electronic archives from January 1, 2025 through December 9, 2026. Eac
 - CSV: [committee-period-totals.csv](committee-period-totals.csv)
 - Key: `period_key`
 - Shown on the site at: `#/federal?view=periods`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

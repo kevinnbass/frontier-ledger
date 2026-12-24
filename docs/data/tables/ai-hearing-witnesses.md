@@ -10,7 +10,7 @@ Note: A person counts once at each hearing. Count only rows with hearing_status 
 - CSV: [ai-hearing-witnesses.csv](ai-hearing-witnesses.csv)
 - Key: `witness_key`
 - Shown on the site at: `#/analysis/who-testifies-on-ai`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

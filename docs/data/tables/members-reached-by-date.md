@@ -10,7 +10,7 @@ Note: The gifts study groups donors by employer. Individual lines can have a dif
 - CSV: [members-reached-by-date.csv](members-reached-by-date.csv)
 - Key: `as_of`
 - Shown on the site at: `#/analysis/members-reached`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

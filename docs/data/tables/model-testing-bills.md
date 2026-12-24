@@ -10,7 +10,7 @@ Note: Six bills are counted on the page. The FRONTIER Act and the RSI Safety Act
 - CSV: [model-testing-bills.csv](model-testing-bills.csv)
 - Key: `congress`, `bill`
 - Shown on the site at: `#/analysis/model-testing-bills-gifts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

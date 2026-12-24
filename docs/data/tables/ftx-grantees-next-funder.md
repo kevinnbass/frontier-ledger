@@ -10,7 +10,7 @@ Note: A later grant is not called a replacement. No page of the grants read says
 - CSV: [ftx-grantees-next-funder.csv](ftx-grantees-next-funder.csv)
 - Key: `organization`
 - Shown on the site at: `#/analysis/after-ftx`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

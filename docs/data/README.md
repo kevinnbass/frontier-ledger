@@ -1,5 +1,7 @@
 # Frontier Ledger data
 
+The short analyses and their tables have one text guide for each subject: [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) · [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) · [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) · [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) · [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) · [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) · [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) · [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md).
+
 The plain study [ai-grants-by-year](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) spans 3 parts. [Part 1 · Rows 1–225](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) · [Part 2 · Rows 226–425](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-2.html) · [Part 3 · Rows 426–639](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-3.html).
 
 [Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
@@ -693,7 +695,7 @@ capitol-ledger-ai-lobbying-filings.csv  4,916 rows
 capitol-ledger-ai-lobbying-firms.csv  360 rows
 capitol-ledger-ai-lobbying-issues.csv  13,812 rows
 capitol-ledger-ai-lobbyists.csv  1,883 rows
-capitol-ledger-ai-lobbying-bills.csv  1,045 rows
+capitol-ledger-ai-lobbying-bills.csv  1,042 rows
 capitol-ledger-ai-political-committees.csv  11 rows
 capitol-ledger-ai-committee-donors.csv  1,048 rows
 capitol-ledger-ai-committee-transfers.csv  24 rows
@@ -747,6 +749,44 @@ capitol-ledger-employer-gifts-by-member.csv  3,996 rows
 capitol-ledger-employer-gifts-by-recipient-kind.csv  189 rows
 capitol-ledger-members-by-employers.csv  533 rows
 capitol-ledger-employers-member-reach.csv  21 rows
+capitol-ledger-safety-group-returns.csv  436 rows
+capitol-ledger-safety-group-pay.csv  1,208 rows
+capitol-ledger-safety-group-pay-compared.csv  21 rows
+capitol-ledger-safety-groups-without-returns.csv  26 rows
+capitol-ledger-ai-company-pac-payments.csv  4,802 rows
+capitol-ledger-ai-company-pac-reach.csv  39 rows
+capitol-ledger-ai-company-contribution-lines.csv  11,134 rows
+capitol-ledger-ai-company-contribution-reports.csv  1,835 rows
+capitol-ledger-ai-company-event-payments.csv  219 rows
+capitol-ledger-ai-company-event-totals.csv  20 rows
+capitol-ledger-ai-company-event-payees.csv  80 rows
+capitol-ledger-ai-company-event-members.csv  36 rows
+capitol-ledger-ai-company-inaugural-gifts.csv  12 rows
+capitol-ledger-ai-company-library-gifts.csv  13 rows
+capitol-ledger-ai-roll-call-votes.csv  11 rows
+capitol-ledger-ai-member-votes.csv  4,422 rows
+capitol-ledger-ai-measures-passed-without-names.csv  35 rows
+capitol-ledger-ai-bills-floor-summary.csv  11 rows
+capitol-ledger-house-shortcut-votes-by-party.csv  18 rows
+capitol-ledger-agency-ai-use-cases.csv  947 rows
+capitol-ledger-agency-ai-inventories.csv  189 rows
+capitol-ledger-agency-ai-names-by-year.csv  11 rows
+capitol-ledger-claude-entries-in-later-lists.csv  40 rows
+capitol-ledger-claude-order-and-list-dates.csv  17 rows
+capitol-ledger-ai-rule-comments.csv  305 rows
+capitol-ledger-ai-rule-requests.csv  31 rows
+capitol-ledger-ai-rule-commenters.csv  48 rows
+capitol-ledger-state-ai-lobbying.csv  574 rows
+capitol-ledger-state-ai-lobbying-years.csv  49 rows
+capitol-ledger-state-ai-lobbying-bills.csv  201 rows
+capitol-ledger-state-ai-lobbying-firms.csv  135 rows
+capitol-ledger-state-ai-lobbying-payees.csv  109 rows
+capitol-ledger-wh-ai-visits.csv  424 rows
+capitol-ledger-wh-ai-visits-by-organization.csv  23 rows
+capitol-ledger-wh-ai-visits-by-person-visited.csv  83 rows
+capitol-ledger-wh-visitor-log-files.csv  33 rows
+capitol-ledger-race-gifts-and-ads.csv  62 rows
+capitol-ledger-race-gifts-by-employer.csv  4 rows
 capitol-ledger-outside-committees.csv  13 rows
 capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows

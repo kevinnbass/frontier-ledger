@@ -10,7 +10,7 @@ Note: people-roles joins people on person_id. Roles are copied from the other ta
 - CSV: [people-roles.csv](people-roles.csv)
 - Key: `person_id`, `where`, `role_as_printed`
 - Shown on the site at: `#/people`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

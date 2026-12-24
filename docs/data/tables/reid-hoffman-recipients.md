@@ -10,7 +10,7 @@ Note: Side follows the study’s rule: the party of a candidate or party committ
 - CSV: [reid-hoffman-recipients.csv](reid-hoffman-recipients.csv)
 - Key: `recipient_id`
 - Shown on the site at: `#/analysis/reid-hoffman-giving`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

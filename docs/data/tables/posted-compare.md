@@ -8,7 +8,7 @@ One row is: One figure on a posted card beside the record's figure today.
 - CSV: [posted-compare.csv](posted-compare.csv)
 - Key: `set`, `card`, `figure`, `card_printed`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

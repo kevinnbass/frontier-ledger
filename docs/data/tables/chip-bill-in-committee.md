@@ -10,7 +10,7 @@ Note: Cosponsors are those in the bill file updated Nov. 17, 2026. The senator f
 - CSV: [chip-bill-in-committee.csv](chip-bill-in-committee.csv)
 - Key: `bioguide`
 - Shown on the site at: `#/analysis/chip-bill-in-committee`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

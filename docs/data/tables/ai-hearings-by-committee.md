@@ -10,7 +10,7 @@ Note: Only counted hearings. A joint sitting of two committees has its own row. 
 - CSV: [ai-hearings-by-committee.csv](ai-hearings-by-committee.csv)
 - Key: `committee_short`
 - Shown on the site at: `#/analysis/ai-hearings-by-year`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

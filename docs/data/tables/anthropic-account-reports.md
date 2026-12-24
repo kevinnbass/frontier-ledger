@@ -10,7 +10,7 @@ Note: The reports cover July 2024 through June 2026. The enforcement paragraph n
 - CSV: [anthropic-account-reports.csv](anthropic-account-reports.csv)
 - Key: `half`
 - Shown on the site at: `#/analysis/anthropic-account-reports`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

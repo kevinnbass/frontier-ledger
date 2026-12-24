@@ -10,7 +10,7 @@ Note: Members whose accounts could not be checked are among the others.
 - CSV: [posts-in-48-hours-comparison.csv](posts-in-48-hours-comparison.csv)
 - Key: `row_id`
 - Shown on the site at: `#/analysis/posts-in-48-hours`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Only the Receipt and Return roles enter the balance. A service expense, a 
 - CSV: [refund-lines.csv](refund-lines.csv)
 - Key: `line_key`
 - Shown on the site at: `#/methodology`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

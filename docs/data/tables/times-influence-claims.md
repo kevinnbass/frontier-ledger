@@ -10,7 +10,7 @@ Note: The verdict describes the support the study found. A draft with no human a
 - CSV: [times-influence-claims.csv](times-influence-claims.csv)
 - Key: `claim_id`
 - Shown on the site at: `#/analysis/times-influence-claims-checked`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

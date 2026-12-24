@@ -10,7 +10,7 @@ Note: People are counted once a company by first and last name. The office colum
 - CSV: [ai-lobbyists-former-posts.csv](ai-lobbyists-former-posts.csv)
 - Key: `company`
 - Shown on the site at: `#/analysis/ai-lobbyists-former-posts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

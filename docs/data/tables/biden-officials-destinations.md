@@ -10,7 +10,7 @@ Note: Each person counts once. Unresolved means the list gives no main destinati
 - CSV: [biden-officials-destinations.csv](biden-officials-destinations.csv)
 - Key: `person_id`
 - Shown on the site at: `#/analysis/biden-officials-destinations`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Amounts are dollars including signed adjustments. Category columns partiti
 - CSV: [giving-giver-ranks.csv](giving-giver-ranks.csv)
 - Key: `giver_id`
 - Shown on the site at: `#/federal`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

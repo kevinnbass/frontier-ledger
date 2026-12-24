@@ -10,7 +10,7 @@ Note: A date beside a date states no cause. The defense bill holds a different p
 - CSV: [chip-bill-dates.csv](chip-bill-dates.csv)
 - Key: `event_id`
 - Shown on the site at: `#/analysis/chip-bill-in-committee`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

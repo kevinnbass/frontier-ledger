@@ -129,6 +129,104 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6996"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1888954-523",
+        "company_key": "spacex",
+        "company": "SpaceX",
+        "pac_id": "C00411116",
+        "date": "2025-03-28",
+        "entry": "payment",
+        "amount_usd": "5000.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00893271",
+        "committee": "RANDY FINE FOR CONGRESS",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "fine",
+        "bioguide": "F000484",
+        "member": "Randy Fine",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "file_number": "1888954",
+        "file_line": "523",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00411116/1888954/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1888954.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "house-2026-382",
+        "bioguide": "F000484",
+        "member_key": "fine",
+        "member": "Randy Fine",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "vote_date": "2026-12-21",
+        "scope": "main",
+        "bill": "S. 6088",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-33",
+        "bioguide": "F000484",
+        "member_key": "fine",
+        "member": "Randy Fine",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "vote_date": "2026-01-20",
+        "scope": "main",
+        "bill": "H.R. 5764",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-13",
+        "bioguide": "F000484",
+        "member_key": "fine",
+        "member": "Randy Fine",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "vote_date": "2026-01-12",
+        "scope": "main",
+        "bill": "H.R. 2683",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-192",
+        "bioguide": "F000484",
+        "member_key": "fine",
+        "member": "Randy Fine",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "vote_date": "2025-07-14",
+        "scope": "main",
+        "bill": "H.R. 1770",
+        "vote": "no",
+        "vote_as_printed": "Nay"
+      },
+      {
+        "vote_id": "house-2025-104",
+        "bioguide": "F000484",
+        "member_key": "fine",
+        "member": "Randy Fine",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "vote_date": "2025-04-28",
+        "scope": "main",
+        "bill": "S. 146",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "F000484",

@@ -8,7 +8,7 @@ One row is: One counted outside ad line by committee and side, or (for Alaska) o
 - CSV: [posted-ads.csv](posted-ads.csv)
 - Key: none (no set of columns is different in every row)
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

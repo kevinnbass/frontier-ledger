@@ -10,7 +10,7 @@ Note: Count only rows where included is true; the four alternative arguments are
 - CSV: [advocacy.csv](advocacy.csv)
 - Key: `organization_id`, `url`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

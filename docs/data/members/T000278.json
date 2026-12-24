@@ -65,6 +65,74 @@
         "november_roster": "true"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "1881909-123",
+        "company_key": "spacex",
+        "company": "SpaceX",
+        "pac_id": "C00411116",
+        "date": "2025-02-20",
+        "entry": "payment",
+        "amount_usd": "2500.00",
+        "undone_usd": "2500.00",
+        "committee_id": "C00701672",
+        "committee": "TUBERVILLE FOR SENATE, INC.",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "tuberville",
+        "bioguide": "T000278",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "state": "AL",
+        "party": "R",
+        "file_number": "1881909",
+        "file_line": "123",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00411116/1881909/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1881909.fec"
+      },
+      {
+        "payment_key": "2058593-2567",
+        "company_key": "spacex",
+        "company": "SpaceX",
+        "pac_id": "C00411116",
+        "date": "2026-11-09",
+        "entry": "refund",
+        "amount_usd": "-2500.00",
+        "undoes": "1881909-123",
+        "undoes_before_2025_usd": "0.00",
+        "committee_id": "C00701672",
+        "committee": "TUBERVILLE FOR SENATE, INC.",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "tuberville",
+        "bioguide": "T000278",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "state": "AL",
+        "party": "R",
+        "file_number": "2058593",
+        "file_line": "2567",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00411116/2058593/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2058593.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "T000278",

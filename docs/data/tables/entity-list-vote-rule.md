@@ -10,7 +10,7 @@ Note: The rules describe thresholds. They do not show how any agency voted on an
 - CSV: [entity-list-vote-rule.csv](entity-list-vote-rule.csv)
 - Key: `step_id`
 - Shown on the site at: `#/analysis/entity-list-vote-rule`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

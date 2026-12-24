@@ -10,7 +10,7 @@ Note: The words of the posts are not repeated here. Follow the address to read o
 - CSV: [posts-in-48-hours-list.csv](posts-in-48-hours-list.csv)
 - Key: `post_id`
 - Shown on the site at: `#/analysis/posts-in-48-hours`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

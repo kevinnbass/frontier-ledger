@@ -109,6 +109,104 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10578"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "2033735-24",
+        "company_key": "broadcom",
+        "company": "Broadcom",
+        "pac_id": "C00680504",
+        "date": "2026-09-15",
+        "entry": "payment",
+        "amount_usd": "2500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00897553",
+        "committee": "MAINTAINING INTEGRITY IN OUR NATION PAC",
+        "recipient_kind": "leadership",
+        "kind_name": "Member’s leadership PAC",
+        "member_key": "min",
+        "bioguide": "M001241",
+        "member": "Dave Min",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "file_number": "2033735",
+        "file_line": "24",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00680504/2033735/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2033735.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "house-2026-382",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "vote_date": "2026-12-21",
+        "scope": "main",
+        "bill": "S. 6088",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-33",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "vote_date": "2026-01-20",
+        "scope": "main",
+        "bill": "H.R. 5764",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2026-13",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "vote_date": "2026-01-12",
+        "scope": "main",
+        "bill": "H.R. 2683",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-192",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "vote_date": "2025-07-14",
+        "scope": "main",
+        "bill": "H.R. 1770",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      },
+      {
+        "vote_id": "house-2025-104",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "vote_date": "2025-04-28",
+        "scope": "main",
+        "bill": "S. 146",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "M001241",

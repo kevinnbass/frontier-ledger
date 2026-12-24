@@ -87,6 +87,73 @@
         "november_roster": "true"
       }
     ],
+    "ai-company-pac-payments": [
+      {
+        "payment_key": "2031402-130",
+        "company_key": "anthropic",
+        "company": "Anthropic",
+        "pac_id": "C00946111",
+        "date": "2026-09-25",
+        "entry": "payment",
+        "amount_usd": "2500.00",
+        "undone_usd": "0.00",
+        "committee_id": "C00736876",
+        "committee": "WARNOCK FOR GEORGIA",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "warnock",
+        "bioguide": "W000790",
+        "member": "Raphael G. Warnock",
+        "chamber": "Senate",
+        "state": "GA",
+        "party": "D",
+        "file_number": "2031402",
+        "file_line": "130",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      },
+      {
+        "payment_key": "1904697-319",
+        "company_key": "sap",
+        "company": "SAP",
+        "pac_id": "C00367375",
+        "date": "2025-02-14",
+        "entry": "void",
+        "amount_usd": "-1000.00",
+        "undoes_before_2025_usd": "1000.00",
+        "committee_id": "C00736876",
+        "committee": "WARNOCK FOR GEORGIA",
+        "recipient_kind": "campaign",
+        "kind_name": "Member’s campaign committee",
+        "member_key": "warnock",
+        "bioguide": "W000790",
+        "member": "Raphael G. Warnock",
+        "chamber": "Senate",
+        "state": "GA",
+        "party": "D",
+        "file_number": "1904697",
+        "file_line": "319",
+        "report_url": "https://docquery.fec.gov/cgi-bin/forms/C00367375/1904697/",
+        "filing_url": "https://docquery.fec.gov/dcdev/posted/1904697.fec"
+      }
+    ],
+    "ai-member-votes": [
+      {
+        "vote_id": "senate-2025-363",
+        "bioguide": "W000790",
+        "member_key": "warnock",
+        "member": "Raphael G. Warnock",
+        "party": "D",
+        "state": "GA",
+        "chamber": "Senate",
+        "vote_date": "2025-07-01",
+        "scope": "part",
+        "bill": "H.R. 1",
+        "amendment": "S.Amdt. 2814",
+        "vote": "yes",
+        "vote_as_printed": "Yea"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "W000790",

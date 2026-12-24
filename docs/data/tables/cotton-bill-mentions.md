@@ -10,7 +10,7 @@ Note: A report may include several activities, and an activity may name several 
 - CSV: [cotton-bill-mentions.csv](cotton-bill-mentions.csv)
 - Key: `filing_uuid`, `activity`, `bill`
 - Shown on the site at: `#/analysis/cotton-three-listed-bills`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

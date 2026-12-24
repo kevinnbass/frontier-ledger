@@ -10,7 +10,7 @@ Note: Sum reading_a for the study's count (345); reading_b is the second reading
 - CSV: [times-attributions-by-kind.csv](times-attributions-by-kind.csv)
 - Key: `key`
 - Shown on the site at: `#/analysis/times-spy-claim-sourcing`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Group a holds awards to the company itself. Group b holds awards to other 
 - CSV: [ai-federal-contracts.csv](ai-federal-contracts.csv)
 - Key: `award_key`
 - Shown on the site at: `#/analysis/ai-federal-contracts`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

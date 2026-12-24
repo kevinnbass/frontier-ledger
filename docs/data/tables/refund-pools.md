@@ -10,7 +10,7 @@ Note: Sum Receipt lines and subtract Return lines in refund-lines once per pool_
 - CSV: [refund-pools.csv](refund-pools.csv)
 - Key: `pool_key`
 - Shown on the site at: `#/methodology`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

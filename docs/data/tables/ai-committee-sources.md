@@ -10,7 +10,7 @@ Note: The eight kinds add up to the committee’s receipts. People at Anthropic 
 - CSV: [ai-committee-sources.csv](ai-committee-sources.csv)
 - Key: `committee_id`
 - Shown on the site at: `#/analysis/ai-committees-by-source`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

@@ -10,7 +10,7 @@ Note: Read the view column first. Rows of the view Anthropic and its network cou
 - CSV: [records-in-full.csv](records-in-full.csv)
 - Key: `view`, `bioguide`, `kind`, `records`
 - Shown on the site at: `#/kinds`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

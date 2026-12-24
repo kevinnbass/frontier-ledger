@@ -8,7 +8,7 @@ One row is: One open point the texts do not settle, with what was read and searc
 - CSV: [release-open.csv](release-open.csv)
 - Key: `question`
 - Shown on the site at: `#/release`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 

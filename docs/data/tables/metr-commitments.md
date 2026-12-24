@@ -8,7 +8,7 @@ One row is: One commitment figure for METR: the announcement, a compatible listi
 - CSV: [metr-commitments.csv](metr-commitments.csv)
 - Key: `name`
 - Shown on the site at: `#/safety/metr`
-- All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
+- Start of the site: [llms.txt](../../llms.txt). All tables: [directory-tables.html](../../directory-tables.html). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins
 
