@@ -2,7 +2,7 @@
 
 > Licences, bills and claims about AI chips sold abroad.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 9 short analyses, each with the tables behind it. 12 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 10 short analyses, each with the tables behind it. This guide lists 15 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -65,6 +65,14 @@ The Chip Security Act would require location checks on advanced chips before the
 - [chip-bill-in-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.md): One senator on the study’s list of Dec. 7, 2026, with any role on S. 1705. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.csv), 100 rows)
 - [chip-bill-dates](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.md): One dated step for S. 1705, a related House bill or the export controls hearing. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.csv), 5 rows)
 
+### [The U.S. put 249 names in China on its trade blacklist in 2024, a record. In 2026 it has added three](https://kevinnbass.github.io/frontier-ledger/analysis/entity-list-by-year.html)
+
+The blacklist is the Commerce Department’s Entity List. Selling American goods or technology to a name on it takes a license, which is often refused. The count covers names with an address in mainland China or Hong Kong, through Dec. 18, 2026.
+
+- [entity-list-china-years](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-years.md): One year of additions to and removals from the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-years.csv), 30 rows)
+- [entity-list-china-days](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-days.md): One day on which names in China or Hong Kong went on the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-days.csv), 86 rows)
+- [entity-list-china-names](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-names.md): One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-names.csv), 1189 rows)
+
 ## Other subjects
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md): Gifts, refunds and ads in campaign records, and who received the money.
@@ -75,4 +83,4 @@ The Chip Security Act would require location checks on advanced chips before the
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

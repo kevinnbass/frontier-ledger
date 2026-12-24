@@ -2,6 +2,8 @@
 
 The short analyses and their tables have one text guide for each subject: [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) · [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) · [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) · [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) · [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) · [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) · [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) · [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md).
 
+The guide to all tables lists each table once, by the section of the site that shows it: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) · [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
+
 The plain study [ai-grants-by-year](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) spans 3 parts. [Part 1 · Rows 1–225](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) · [Part 2 · Rows 226–425](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-2.html) · [Part 3 · Rows 426–639](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-3.html).
 
 [Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
@@ -787,6 +789,46 @@ capitol-ledger-wh-ai-visits-by-person-visited.csv  83 rows
 capitol-ledger-wh-visitor-log-files.csv  33 rows
 capitol-ledger-race-gifts-and-ads.csv  62 rows
 capitol-ledger-race-gifts-by-employer.csv  4 rows
+capitol-ledger-house-ai-subscriptions.csv  2,050 rows
+capitol-ledger-house-ai-offices.csv  135 rows
+capitol-ledger-house-ai-by-quarter.csv  14 rows
+capitol-ledger-campaign-ai-purchases.csv  1,412 rows
+capitol-ledger-campaign-ai-buyers.csv  161 rows
+capitol-ledger-ai-names-in-spending-records.csv  21 rows
+capitol-ledger-company-state-gifts.csv  3,383 rows
+capitol-ledger-company-state-gifts-by-state.csv  8 rows
+capitol-ledger-california-company-committees.csv  216 rows
+capitol-ledger-company-committee-spending.csv  25 rows
+capitol-ledger-board-member-california-gifts.csv  104 rows
+capitol-ledger-nvidia-insider-sales.csv  323 rows
+capitol-ledger-nvidia-insiders.csv  18 rows
+capitol-ledger-nvidia-insider-years.csv  4 rows
+capitol-ledger-nvidia-public-funds.csv  64 rows
+capitol-ledger-data-center-lobbying.csv  260 rows
+capitol-ledger-data-center-lobbying-by-year.csv  11 rows
+capitol-ledger-data-center-lobbying-subjects.csv  37 rows
+capitol-ledger-data-center-bills.csv  79 rows
+capitol-ledger-oregon-data-center-tax-breaks.csv  151 rows
+capitol-ledger-oregon-tax-break-totals.csv  8 rows
+capitol-ledger-prince-william-data-centers.csv  82 rows
+capitol-ledger-prince-william-data-center-status.csv  4 rows
+capitol-ledger-anthropic-outside-lobbyists.csv  36 rows
+capitol-ledger-anthropic-lobbyist-clients.csv  1,399 rows
+capitol-ledger-anthropic-firms-technology-clients.csv  33 rows
+capitol-ledger-outside-lobbyist-client-counts.csv  23 rows
+capitol-ledger-foreign-technology-lobbying.csv  29 rows
+capitol-ledger-foreign-technology-lobbying-years.csv  119 rows
+capitol-ledger-foreign-technology-lobbying-reports.csv  1,526 rows
+capitol-ledger-ai-company-offices-by-year.csv  117 rows
+capitol-ledger-ai-company-offices-as-printed.csv  1,833 rows
+capitol-ledger-big-tech-spending-reports.csv  32 rows
+capitol-ledger-big-tech-spending-by-company.csv  5 rows
+capitol-ledger-ai-lab-named-pools.csv  208 rows
+capitol-ledger-ai-lab-pools-by-lab.csv  3 rows
+capitol-ledger-ai-lab-pools-by-month.csv  48 rows
+capitol-ledger-entity-list-china-names.csv  1,189 rows
+capitol-ledger-entity-list-china-years.csv  30 rows
+capitol-ledger-entity-list-china-days.csv  86 rows
 capitol-ledger-outside-committees.csv  13 rows
 capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows

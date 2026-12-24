@@ -1,0 +1,281 @@
+{
+ "card": "public-pensions-holding-nvidia",
+ "files_read": {
+  "data/tables/nvidia-public-funds.csv": "7d1a234889e6096ca967f86f93346df94bd4fc04b0a3124987e57bc6f03afa72"
+ },
+ "texts": [
+  "Who held Nvidia stock",
+  "American public pension and state funds held billions of dollars of Nvidia stock",
+  "$53.7 billion",
+  "of Nvidia stock, or 307,888,753 shares, held by American public pension and state funds on March 31, 2026",
+  "The six largest holders among them",
+  "CalPERS, California",
+  "$11.9 billion",
+  "CalSTRS, California teachers",
+  "$6.4 billion",
+  "New York State Common Fund",
+  "$4.6 billion",
+  "Florida",
+  "$3.6 billion",
+  "New York teachers",
+  "$3.5 billion",
+  "Wisconsin",
+  "$2.3 billion",
+  "Funds’ quarterly reports to the Securities and Exchange Commission.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "shares": {
+   "value": 307888753,
+   "format": "int",
+   "shown": "307,888,753",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "919079",
+    "1081019",
+    "810265",
+    "938076",
+    "314969",
+    "854157",
+    "315297",
+    "1761054",
+    "1007280",
+    "820478",
+    "1593051",
+    "1587973",
+    "1483066",
+    "796848",
+    "762152",
+    "1558481",
+    "1083190",
+    "1548392",
+    "714142",
+    "2040686",
+    "1398739",
+    "1370102",
+    "1107314",
+    "1537191",
+    "1541910",
+    "1538846",
+    "1795552",
+    "862469",
+    "2064039",
+    "1584686",
+    "1019231",
+    "1483065",
+    "1821626"
+   ],
+   "arithmetic": "sum of shares over rows where {\"side\": \"us\", \"counted\": \"yes\"}"
+  },
+  "value": {
+   "value": 53695795366,
+   "format": "b1",
+   "shown": "$53.7 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "919079",
+    "1081019",
+    "810265",
+    "938076",
+    "314969",
+    "854157",
+    "315297",
+    "1761054",
+    "1007280",
+    "820478",
+    "1593051",
+    "1587973",
+    "1483066",
+    "796848",
+    "762152",
+    "1558481",
+    "1083190",
+    "1548392",
+    "714142",
+    "2040686",
+    "1398739",
+    "1370102",
+    "1107314",
+    "1537191",
+    "1541910",
+    "1538846",
+    "1795552",
+    "862469",
+    "2064039",
+    "1584686",
+    "1019231",
+    "1483065",
+    "1821626"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"side\": \"us\", \"counted\": \"yes\"}"
+  },
+  "day": {
+   "value": "2026-03-31",
+   "format": "date",
+   "shown": "March 31, 2026",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "919079"
+   ],
+   "arithmetic": "the one value of day over rows where {\"filer_id\": \"919079\"}"
+  },
+  "v1": {
+   "value": 11917694981,
+   "format": "b1",
+   "shown": "$11.9 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "919079"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"919079\"}"
+  },
+  "v2": {
+   "value": 6398520093,
+   "format": "b1",
+   "shown": "$6.4 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "1081019"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"1081019\"}"
+  },
+  "v3": {
+   "value": 4569397546,
+   "format": "b1",
+   "shown": "$4.6 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "810265"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"810265\"}"
+  },
+  "bar1.label": {
+   "value": "CalPERS, California",
+   "format": "raw",
+   "shown": "CalPERS, California",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "919079"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"filer_id\": \"919079\"}"
+  },
+  "bar1.value": {
+   "value": 11917694981,
+   "format": "b1",
+   "shown": "$11.9 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "919079"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"919079\"}"
+  },
+  "bar2.label": {
+   "value": "CalSTRS, California teachers",
+   "format": "raw",
+   "shown": "CalSTRS, California teachers",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "1081019"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"filer_id\": \"1081019\"}"
+  },
+  "bar2.value": {
+   "value": 6398520093,
+   "format": "b1",
+   "shown": "$6.4 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "1081019"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"1081019\"}"
+  },
+  "bar3.label": {
+   "value": "New York State Common Fund",
+   "format": "raw",
+   "shown": "New York State Common Fund",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "810265"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"filer_id\": \"810265\"}"
+  },
+  "bar3.value": {
+   "value": 4569397546,
+   "format": "b1",
+   "shown": "$4.6 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "810265"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"810265\"}"
+  },
+  "bar4.label": {
+   "value": "Florida",
+   "format": "raw",
+   "shown": "Florida",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "938076"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"filer_id\": \"938076\"}"
+  },
+  "bar4.value": {
+   "value": 3591403330,
+   "format": "b1",
+   "shown": "$3.6 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "938076"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"938076\"}"
+  },
+  "bar5.label": {
+   "value": "New York teachers",
+   "format": "raw",
+   "shown": "New York teachers",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "314969"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"filer_id\": \"314969\"}"
+  },
+  "bar5.value": {
+   "value": 3455839000,
+   "format": "b1",
+   "shown": "$3.5 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "314969"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"314969\"}"
+  },
+  "bar6.label": {
+   "value": "Wisconsin",
+   "format": "raw",
+   "shown": "Wisconsin",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "854157"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"filer_id\": \"854157\"}"
+  },
+  "bar6.value": {
+   "value": 2272650349,
+   "format": "b1",
+   "shown": "$2.3 billion",
+   "source": "nvidia-public-funds",
+   "rows": [
+    "854157"
+   ],
+   "arithmetic": "sum of value_usd over rows where {\"filer_id\": \"854157\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "nvidia-public-funds",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

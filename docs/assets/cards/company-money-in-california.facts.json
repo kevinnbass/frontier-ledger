@@ -1,0 +1,274 @@
+{
+ "card": "company-money-in-california",
+ "files_read": {
+  "data/tables/company-state-gifts-by-state.csv": "3f62b1cc9939f2717d50c0985b51248b95b278f604b6070a8d935d406a986ddb",
+  "data/tables/company-state-gifts.csv": "bf96eecf669b3992ce5867a783f1cb721f0c8dc5897c7739fb54514ff5d824eb"
+ },
+ "texts": [
+  "Company money in California",
+  "Six tech companies gave $60.2 million to California politics since January 2025",
+  "$60.2 million",
+  "since January 2025, up from $3.9 million in the two years before",
+  "Given to candidates, parties and committees in California",
+  "Meta",
+  "$24,432,300",
+  "Google",
+  "$18,308,999",
+  "OpenAI",
+  "$11,250,000",
+  "Anthropic",
+  "$3,358,700",
+  "Amazon",
+  "$2,804,900",
+  "Microsoft",
+  "$15,000",
+  "Campaign reports to California and San Francisco.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "me": {
+   "value": 24432300.0,
+   "format": "usd",
+   "shown": "$24.4 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of ca_usd over rows where {\"company\": \"Meta\"}"
+  },
+  "go": {
+   "value": 18308999.0,
+   "format": "usd",
+   "shown": "$18.3 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of ca_usd over rows where {\"company\": \"Google\"}"
+  },
+  "oa": {
+   "value": 11250000.0,
+   "format": "usd",
+   "shown": "$11.2 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of ca_usd over rows where {\"company\": \"OpenAI\"}"
+  },
+  "an": {
+   "value": 3358700.0,
+   "format": "usd",
+   "shown": "$3.4 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of ca_usd over rows where {\"company\": \"Anthropic\"}"
+  },
+  "am": {
+   "value": 2804900.0,
+   "format": "usd",
+   "shown": "$2.8 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of ca_usd over rows where {\"company\": \"Amazon\"}"
+  },
+  "given": {
+   "value": 60169899.0,
+   "format": "usd",
+   "shown": "$60.2 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta",
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "Amazon",
+    "Microsoft",
+    "Apple",
+    "Nvidia"
+   ],
+   "arithmetic": "sum of ca_usd"
+  },
+  "before": {
+   "value": 3905980.0,
+   "format": "usd",
+   "shown": "$3.9 million",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta",
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "Amazon",
+    "Microsoft",
+    "Apple",
+    "Nvidia"
+   ],
+   "arithmetic": "sum of ca_before_usd"
+  },
+  "from": {
+   "value": "2025-08-27",
+   "format": "year",
+   "shown": "2025",
+   "source": "company-state-gifts",
+   "rows": [
+    "CA-3114594-INC1"
+   ],
+   "arithmetic": "the one value of day over rows where {\"row_key\": \"CA-3114594-INC1\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta",
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "Amazon",
+    "Microsoft"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 60169899.0,
+   "format": "dollars0",
+   "shown": "$60,169,899",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta",
+    "Google",
+    "OpenAI",
+    "Anthropic",
+    "Amazon",
+    "Microsoft"
+   ],
+   "arithmetic": "sum of ca_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company of rank 1 by ca_usd, descending"
+  },
+  "bar1.value": {
+   "value": 24432300.0,
+   "format": "dollars0",
+   "shown": "$24,432,300",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column ca_usd"
+  },
+  "bar2.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company of rank 2 by ca_usd, descending"
+  },
+  "bar2.value": {
+   "value": 18308999.0,
+   "format": "dollars0",
+   "shown": "$18,308,999",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column ca_usd"
+  },
+  "bar3.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column company of rank 3 by ca_usd, descending"
+  },
+  "bar3.value": {
+   "value": 11250000.0,
+   "format": "dollars0",
+   "shown": "$11,250,000",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column ca_usd"
+  },
+  "bar4.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company of rank 4 by ca_usd, descending"
+  },
+  "bar4.value": {
+   "value": 3358700.0,
+   "format": "dollars0",
+   "shown": "$3,358,700",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column ca_usd"
+  },
+  "bar5.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column company of rank 5 by ca_usd, descending"
+  },
+  "bar5.value": {
+   "value": 2804900.0,
+   "format": "dollars0",
+   "shown": "$2,804,900",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column ca_usd"
+  },
+  "bar6.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company of rank 6 by ca_usd, descending"
+  },
+  "bar6.value": {
+   "value": 15000.0,
+   "format": "dollars0",
+   "shown": "$15,000",
+   "source": "company-state-gifts-by-state",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column ca_usd"
+  }
+ }
+}

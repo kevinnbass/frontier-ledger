@@ -2,7 +2,7 @@
 
 > Company policies, customer terms, share classes and the payments they report.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 10 short analyses, each with the tables behind it. 11 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 14 short analyses, each with the tables behind it. This guide lists 20 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -69,6 +69,35 @@ This site’s count covers people, companies, funds and nonprofits that a filing
 
 - [lab-shareholders](https://kevinnbass.github.io/frontier-ledger/data/tables/lab-shareholders.md): One holder of a stake in Anthropic or OpenAI, as a public record names it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/lab-shareholders.csv), 350 rows)
 
+### [Nvidia insiders have sold $6.3 billion of stock since 2023; a director, not the chief executive, sold the most](https://kevinnbass.github.io/frontier-ledger/analysis/nvidia-insider-sales.html)
+
+The law makes a company’s officers and directors report each sale of its stock, usually within two business days. Their forms name 18 sellers from Jan. 9, 2023 to Nov. 19, 2026.
+
+- [nvidia-insiders](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-insiders.md): One officer or director who sold Nvidia stock. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-insiders.csv), 18 rows)
+- [nvidia-insider-years](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-insider-years.md): One year of stock sales by Nvidia’s officers and directors. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-insider-years.csv), 4 rows)
+- [nvidia-insider-sales](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-insider-sales.md): One day of stock sales by one Nvidia officer or director, as one SEC form reports it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-insider-sales.csv), 323 rows)
+
+### [33 American public funds, most of them pension funds, held $53.7 billion of Nvidia stock on March 31, 2026](https://kevinnbass.github.io/frontier-ledger/analysis/public-pensions-holding-nvidia.html)
+
+These funds pay the pensions of many teachers, police officers and other public workers, or manage a state’s money. The numbers come from their own reports to the Securities and Exchange Commission for March 31, 2026; later reports exist and are not counted here.
+
+- [nvidia-public-funds](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-public-funds.md): One public pension fund, state fund or central bank that reported Nvidia shares. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-public-funds.csv), 64 rows)
+
+### [Five tech giants spent $709.8 billion on buildings and machines in a year; in fiscal 2021, $127.1 billion](https://kevinnbass.github.io/frontier-ledger/analysis/big-tech-building-spending.html)
+
+Not all of it is for artificial intelligence: the same line in their reports pays for warehouses, offices and ordinary computers. The five companies are Amazon, Google’s parent Alphabet, Microsoft, Meta and Oracle.
+
+- [big-tech-spending-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.md): One of five technology companies, with its spending on property and equipment by fiscal year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.csv), 5 rows)
+- [big-tech-spending-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.md): One amount a company reported for property and equipment: a fiscal year, or the months since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.csv), 32 rows)
+
+### [196 private pools named after Anthropic, OpenAI or xAI have told the SEC they are selling shares](https://kevinnbass.github.io/frontier-ledger/analysis/pools-named-after-ai-labs.html)
+
+What they sell is a share in the pool, not in the company, and a name does not prove what a pool holds. The 134 pools that filed by the end of 2025 reported $552.1 million from investors.
+
+- [ai-lab-pools-by-lab](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.md): One AI company, with the private pools that carry its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.csv), 3 rows)
+- [ai-lab-pools-by-month](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-month.md): One month, with the pools whose first notice was filed in it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-month.csv), 48 rows)
+- [ai-lab-named-pools](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.md): One private pool with Anthropic, OpenAI or xAI in its name that filed a Form D notice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.csv), 208 rows)
+
 ## Other subjects
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md): Gifts, refunds and ads in campaign records, and who received the money.
@@ -79,4 +108,4 @@ This site’s count covers people, companies, funds and nonprofits that a filing
 - [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md): Grants for work on AI safety, by funder and recipient.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

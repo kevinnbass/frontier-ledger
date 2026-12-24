@@ -1,0 +1,243 @@
+{
+ "card": "chinese-tech-lobbying",
+ "files_read": {
+  "data/tables/foreign-technology-lobbying-years.csv": "638b7ed487c511f6b0b09cb148e5986c1b65faba8c1a5fe75a19f82404cb8172"
+ },
+ "texts": [
+  "Lobbying from abroad",
+  "Chinese technology companies spend millions on their own lobbying in Washington",
+  "$20.6 million",
+  "reported by Chinese technology companies for their own federal lobbying in 2025",
+  "The six that reported the most",
+  "ByteDance, TikTok’s owner",
+  "$8.3 million",
+  "Tencent",
+  "$4.2 million",
+  "Alibaba",
+  "$3.4 million",
+  "DJI, drones",
+  "$2.2 million",
+  "Lenovo",
+  "$1.4 million",
+  "Ant Group, payments",
+  "$1.1 million",
+  "Quarterly reports in the federal lobbying register.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "t2025": {
+   "value": 20580000,
+   "format": "m1",
+   "shown": "$20.6 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Alibaba 2025",
+    "Ant Group 2025",
+    "ByteDance and TikTok 2025",
+    "DJI 2025",
+    "Tencent 2025",
+    "Lenovo 2025",
+    "DHgate 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"group\": \"china\", \"year\": \"2025\", \"own_filed\": \"yes\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "DJI 2025"
+   ],
+   "arithmetic": "the one value of year over rows where {\"company_year\": \"DJI 2025\"}"
+  },
+  "bd": {
+   "value": 8330000,
+   "format": "m1",
+   "shown": "$8.3 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "ByteDance and TikTok 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"ByteDance and TikTok 2025\"}"
+  },
+  "tc": {
+   "value": 4240000,
+   "format": "m1",
+   "shown": "$4.2 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Tencent 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Tencent 2025\"}"
+  },
+  "al": {
+   "value": 3360000,
+   "format": "m1",
+   "shown": "$3.4 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Alibaba 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Alibaba 2025\"}"
+  },
+  "dj": {
+   "value": 2200000,
+   "format": "m1",
+   "shown": "$2.2 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "DJI 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"DJI 2025\"}"
+  },
+  "ln": {
+   "value": 1350000,
+   "format": "m1",
+   "shown": "$1.4 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Lenovo 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Lenovo 2025\"}"
+  },
+  "an": {
+   "value": 1070000,
+   "format": "m1",
+   "shown": "$1.1 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Ant Group 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Ant Group 2025\"}"
+  },
+  "bar1.label": {
+   "value": "ByteDance, TikTok’s owner",
+   "format": "raw",
+   "shown": "ByteDance, TikTok’s owner",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "ByteDance and TikTok 2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_year\": \"ByteDance and TikTok 2025\"}"
+  },
+  "bar1.value": {
+   "value": 8330000,
+   "format": "usd",
+   "shown": "$8.3 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "ByteDance and TikTok 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"ByteDance and TikTok 2025\"}"
+  },
+  "bar2.label": {
+   "value": "Tencent",
+   "format": "raw",
+   "shown": "Tencent",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Tencent 2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_year\": \"Tencent 2025\"}"
+  },
+  "bar2.value": {
+   "value": 4240000,
+   "format": "usd",
+   "shown": "$4.2 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Tencent 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Tencent 2025\"}"
+  },
+  "bar3.label": {
+   "value": "Alibaba",
+   "format": "raw",
+   "shown": "Alibaba",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Alibaba 2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_year\": \"Alibaba 2025\"}"
+  },
+  "bar3.value": {
+   "value": 3360000,
+   "format": "usd",
+   "shown": "$3.4 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Alibaba 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Alibaba 2025\"}"
+  },
+  "bar4.label": {
+   "value": "DJI, drones",
+   "format": "raw",
+   "shown": "DJI, drones",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "DJI 2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_year\": \"DJI 2025\"}"
+  },
+  "bar4.value": {
+   "value": 2200000,
+   "format": "usd",
+   "shown": "$2.2 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "DJI 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"DJI 2025\"}"
+  },
+  "bar5.label": {
+   "value": "Lenovo",
+   "format": "raw",
+   "shown": "Lenovo",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Lenovo 2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_year\": \"Lenovo 2025\"}"
+  },
+  "bar5.value": {
+   "value": 1350000,
+   "format": "usd",
+   "shown": "$1.4 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Lenovo 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Lenovo 2025\"}"
+  },
+  "bar6.label": {
+   "value": "Ant Group, payments",
+   "format": "raw",
+   "shown": "Ant Group, payments",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Ant Group 2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_year\": \"Ant Group 2025\"}"
+  },
+  "bar6.value": {
+   "value": 1070000,
+   "format": "usd",
+   "shown": "$1.1 million",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [
+    "Ant Group 2025"
+   ],
+   "arithmetic": "sum of own_usd over rows where {\"company_year\": \"Ant Group 2025\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "foreign-technology-lobbying-years",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

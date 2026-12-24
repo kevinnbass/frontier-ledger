@@ -2,7 +2,7 @@
 
 > What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 8 short analyses, each with the tables behind it. 14 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 9 short analyses, each with the tables behind it. This guide lists 18 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -62,6 +62,15 @@ On Feb. 27, 2026, President Trump told federal agencies to stop using Anthropic�
 - [claude-order-and-list-dates](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-order-and-list-dates.md): One dated event: the order to stop using Anthropic’s technology, a court ruling, a deadline for the lists, or a saved list that names Claude. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-order-and-list-dates.csv), 17 rows)
 - [claude-entries-in-later-lists](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-entries-in-later-lists.md): One 2025 entry or short-form line that names Claude, looked up in the list its agency posts now. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/claude-entries-in-later-lists.csv), 40 rows)
 
+### [Oregon spared Amazon, Meta, Google and Apple an estimated $314.1 million in tax on rural data centers](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-tax-breaks.html)
+
+The sum covers 14 entries for rural data centers in the state’s list for tax year 2025–26. It is the state’s estimate of local property tax that was not charged. A second program, with shorter exemptions, spared data center companies $68.2 million in the same year.
+
+- [oregon-data-center-tax-breaks](https://kevinnbass.github.io/frontier-ledger/data/tables/oregon-data-center-tax-breaks.md): One entry of a data center company, or of a tech company whose property is not described, in an Oregon list of property tax exemptions. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/oregon-data-center-tax-breaks.csv), 151 rows)
+- [oregon-tax-break-totals](https://kevinnbass.github.io/frontier-ledger/data/tables/oregon-tax-break-totals.md): One yearly Oregon list of property tax exemptions. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/oregon-tax-break-totals.csv), 8 rows)
+- [prince-william-data-center-status](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-center-status.md): One status of data center buildings in Prince William County, Virginia. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-center-status.csv), 4 rows)
+- [prince-william-data-centers](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-centers.md): One data center project in Prince William County, Virginia. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/prince-william-data-centers.csv), 82 rows)
+
 ## Other subjects
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md): Gifts, refunds and ads in campaign records, and who received the money.
@@ -72,4 +81,4 @@ On Feb. 27, 2026, President Trump told federal agencies to stop using Anthropic�
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

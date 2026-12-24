@@ -25,7 +25,7 @@
 <p>Six people gave $3,154,900 of the $4,910,655 the committee reported through Nov. 23, 2026. In the other committees on the list, that share runs from zero to 1.2%.</p>
 <p><img src="../assets/cards/ai-committees-by-source.png" width="2400" height="2000" alt="Where one super PAC’s money came from. Most of Public First’s money came from people who name Anthropic as employer. 64.2% of its $4,910,655 in receipts, Jan. 1, 2026 to Nov. 23, 2026. Public First’s receipts from three separate kinds of giver. People who name Anthropic as employer, $3,154,900. Public First Action, a nonprofit, $1,000,000. Other people, $755,755. Public First’s reports to the Federal Election Commission." style="max-width:100%;height:auto"></p>
 <p>Public First Action, a separate nonprofit, gave Public First another 20.4%. Other people gave 15.4%. No company and no other committee gave to it.</p>
-<p>Public First Action was the main source for four other committees. It gave 93.7% of the money at Defending Our Values PAC, 73.2% at Jobs and Democracy PAC, 68.1% at Abundant Future and 55.2% at Latino Victory Fund.</p>
+<p>Public First Action was the main source for four other committees. It gave 93.7% of the money at Defending Our Values PAC, 73.2% at Jobs and Democracy PAC, 68.1% at Abundant Future and 55.2% at Latino Victory Fund. The receipts of Jobs and Democracy PAC include $1,037,128.33 that came back as a vendor’s refund. Without it the share there is 77.0%.</p>
 <p>At Leading the Future, 65.9% came from companies and 32.9% from people. None of them named Anthropic as employer. All of Building the Future’s money came from one other nonprofit, Build American AI.</p>
 <p>The people, the company and the nonprofit are three different givers, so these shares are not added together. Anthropic announced two donations to Public First Action and says they “cannot be used to influence the election of any candidate for federal, state, or local office.” An announcement does not show payment, and the committees’ reports do not show which dollars, if any, passed on to them.</p>
 <p>The list leaves out Dream NYC, a super PAC that spent only for Alex Bores in New York. It got $790,000 of its $2,829,010 from one person who names Anthropic as employer. No AI aim of its own was found.</p>
@@ -123,6 +123,9 @@
 <dt>dov_pfa</dt><dd>93.7%: dov_pfa_part over dov_pfa_whole ((figures of this page))</dd>
 <dt>jd_pfa_part</dt><dd>$15,398,985.04: sum of public_first_action_usd where committee_id is C00928374 (ai-committee-sources, 1 row)</dd>
 <dt>jd_pfa_whole</dt><dd>$21,025,723.37: sum of receipts_usd where committee_id is C00928374 (ai-committee-sources, 1 row)</dd>
+<dt>jd_ref</dt><dd>$1,037,128.33: sum of refunds_interest_other_usd where committee_id is C00928374 (ai-committee-sources, 1 row)</dd>
+<dt>jd_rest</dt><dd>$19,988,595.04: jd_pfa_whole minus jd_ref ((figures of this page))</dd>
+<dt>jd_wo</dt><dd>77.0%: jd_pfa_part over jd_rest ((figures of this page))</dd>
 <dt>jd_pfa</dt><dd>73.2%: jd_pfa_part over jd_pfa_whole ((figures of this page))</dd>
 <dt>af_pfa_part</dt><dd>$3,500,000: sum of public_first_action_usd where committee_id is C00922229 (ai-committee-sources, 1 row)</dd>
 <dt>af_pfa_whole</dt><dd>$5,139,101: sum of receipts_usd where committee_id is C00922229 (ai-committee-sources, 1 row)</dd>

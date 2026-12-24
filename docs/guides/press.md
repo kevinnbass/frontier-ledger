@@ -2,7 +2,7 @@
 
 > What news reports and public statements say, and the sources they give.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 5 short analyses, each with the tables behind it. 7 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 5 short analyses, each with the tables behind it. This guide lists 7 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -50,4 +50,4 @@ The study found Tarbell in visible text on 438 of 1,426 story pages across 13 ne
 - [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md): Grants for work on AI safety, by funder and recipient.
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

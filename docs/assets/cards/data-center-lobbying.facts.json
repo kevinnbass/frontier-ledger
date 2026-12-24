@@ -1,0 +1,250 @@
+{
+ "card": "data-center-lobbying",
+ "files_read": {
+  "data/tables/data-center-lobbying-by-year.csv": "ef3aeccfe081ead0a1c294de1c5771615a497637e4a384e7a66bc3b5b95cb303"
+ },
+ "texts": [
+  "Data centers in Washington",
+  "Lobbying clients naming data centers rose from 16 in 2023 to at least 209",
+  "209",
+  "clients named data centers in federal lobbying reports from January to September 2026",
+  "Clients that named data centers, by year",
+  "2020",
+  "16",
+  "2021",
+  "11",
+  "2022",
+  "13",
+  "2023",
+  "16",
+  "2024",
+  "44",
+  "2025",
+  "114",
+  "2026",
+  "January to September",
+  "209",
+  "Lobbying reports filed with Congress, lda.gov.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "now": {
+   "value": 209,
+   "format": "int",
+   "shown": "209",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2026\"}"
+  },
+  "n24": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2024\"}"
+  },
+  "n25": {
+   "value": 114,
+   "format": "int",
+   "shown": "114",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2025\"}"
+  },
+  "y_now": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2026\"}"
+  },
+  "then": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2023\"}"
+  },
+  "y_then": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2023\"}"
+  },
+  "bar1.label": {
+   "value": "2020",
+   "format": "raw",
+   "shown": "2020",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2020"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar1.value": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2020"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2020\"}"
+  },
+  "bar2.label": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar2.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2021\"}"
+  },
+  "bar3.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar3.value": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2022\"}"
+  },
+  "bar4.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar4.value": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2023\"}"
+  },
+  "bar5.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar5.value": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2024\"}"
+  },
+  "bar6.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar6.value": {
+   "value": 114,
+   "format": "int",
+   "shown": "114",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2025\"}"
+  },
+  "bar7.label": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar7.value": {
+   "value": 209,
+   "format": "int",
+   "shown": "209",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of clients over rows where {\"year\": \"2026\"}"
+  },
+  "bar7.sub": {
+   "value": "January to September",
+   "format": "raw",
+   "shown": "January to September",
+   "source": "data-center-lobbying-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "column months"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "data-center-lobbying-by-year",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -3022,6 +3022,206 @@
       "sha256": "d7b25859d3476d1ffc247d98dc51d4c9fd127ca45c43c1a26794343ea9c9660b",
       "saved_utc": "2026-12-23"
     },
+    "house-offices-buy-ai": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "statement_of_disbursements": "https://www.house.gov/the-house-explained/open-government/statement-of-disbursements",
+        "archive": "https://www.house.gov/the-house-explained/open-government/statement-of-disbursements/archive",
+        "senate_reports": "https://www.senate.gov/legislative/common/generic/report_secsen.htm",
+        "house_clerk_members": "https://clerk.house.gov/xml/lists/MemberData.xml"
+      },
+      "files": {
+        "about.md": "0ab0d369feaa347dd4f564cdb6b4d3683562a5b055703a4ff4090b51fcdc226d",
+        "files.tsv": "c53cff95e8decb26179c66033fa7721fa2863678f1701fbd86ebf5d97a2dac16",
+        "lines.tsv": "5bd0d16fac86f9fba0703df0f7cfbcdbac9d61dafc2c5371b3d1cbd92e9a2239",
+        "offices.tsv": "3b09c0130197d4cfe684fdb722c23635936c0bb6413bec0ccf81d2d02dbc74dc",
+        "search.tsv": "dad524aae7caf030ba8f4a40ae3fb746e47e791590371c2e969ce96f7b79c316",
+        "senate_reports.tsv": "3998067a735f24e1546f10b3bc30e91b9542f459698613f4b0829f41e7723187",
+        "spans.tsv": "d1f158e464283a7ad331b95f1b704a1c9b938be3871688eb937a63d3f634bf00"
+      }
+    },
+    "campaigns-buy-ai": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "operating_expenditures": "https://www.fec.gov/files/bulk-downloads/2026/oppexp26.zip",
+        "committee_master": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip"
+      },
+      "files": {
+        "about.md": "ef45f886e88854e59b1cdd2542f91efe59e130eea9cff3bacb2e4d3bc09cf3da",
+        "committees.tsv": "b5115cd86db1b837969fe601ce88a7b89d965e3e2c6de53036c8429574ec00e2",
+        "files.tsv": "fdeb678c28b35a97b526e22e74baaeabc44cd7460130a8d9f38d1fde4e9abdc5",
+        "lines.tsv": "40f0e8ca296fa2969d7d1dc7e3513ab90e07b8fe8f748a774d1ee991221bca54",
+        "misspelled.tsv": "c75c8400ce7d9b34f9ca60bf8614c2d1574b88232403dd4f81ec931e89980323",
+        "search.tsv": "0a6b0b12b6adf3e03bb032e7a8d5a602c49faf20500fa85dcc51079b7f4228a1",
+        "spans.tsv": "f7dfd645e5f8356e29f5704d4eae2eab7c4d45f22ce1b91a6fcebbfc594e72bc"
+      }
+    },
+    "nvidia-insider-sales": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "filing_list": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=4",
+        "filing_list_data": "https://data.sec.gov/submissions/CIK0001045810.json"
+      },
+      "files": {
+        "about.md": "afe8bebfef63a4bc38aae2d7a019ad3492b2a87557c990cb86356125db02e3a9",
+        "forms.tsv": "38df1981255d7e133a58812253f44deee25086b50be40e7c8b00bbfb9a0ff907",
+        "holding.tsv": "91b414d32e793680861975ef5c6bd000c0c28a40fb3e2df2e39cab8b5dbc40f5",
+        "holding_newer.tsv": "1d611e976c361c27aae11b8fee162401f7623bbd4847f9a60b6ab3e4f36ca3e1",
+        "lines.tsv": "9be656f6310472d5804d08ff733d4ef7f1e690c09f7e193e8b8c0d553ba0cdb2",
+        "not_opened.tsv": "dc2945972720a910701b311a6004fb7fb2882b54d6bd6e7f4000320ad5735c7c",
+        "plans.tsv": "6b36968340ef2e7f40e5a683fe507c14c9cb6b9b547b2096eb704f3c3955cb08",
+        "second_copy.tsv": "5143b0eefbf0388f59d5873fab755cddfd9500134f56e65f4115cb4ab80e4a0c"
+      }
+    },
+    "public-pensions-holding-nvidia": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "data_sets": "https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets"
+      },
+      "files": {
+        "about.md": "893f1d024ddd49193535deaab158cdaa5d717a934866791f7ac6b6fc3e820292",
+        "cover_notes.tsv": "a772461e2b5b2732c33063d677369d72bf735ca6c9eefbd57053de5010e0735b",
+        "funds.tsv": "7fdf86e605735f0ca27cf77dcf68353fbf75341556943e46a244a932244f9a2c",
+        "left_out.tsv": "1a70a2c6ffca58bd65d44b5cca433a37c12b8e02219458463e6fa2feda0617b1",
+        "lines.tsv": "4cb8cc192159ee8d2800479d605f109cc67310d5512a0ca122cc13e465fa7076",
+        "newer_reports.tsv": "533d98a145081958e5cf16dacf12f97798854602a90287af3391283872fdf39e",
+        "no_line.tsv": "ddfdc8870396acbb867e07a09fdc054df3349ea47c68efade4302dfecf7f5c31"
+      }
+    },
+    "data-center-lobbying": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "search": "https://lda.gov/filings/public/filing/search/",
+        "api": "https://lda.gov/api/v1/filings/"
+      },
+      "files": {
+        "about.md": "9d0abb362540ed2c6ecbc0a906871947ba0ebc972527a9b59678d3efd6a06a3e",
+        "clients.tsv": "d3e53d0d54a8434ad6fe9fcb8f39c2315a743275657e158d67a191a21795737e",
+        "lines.tsv": "03634eef5af2f8a159ce3ffaf73f65ed04d7225d37bd28230738033e33a29ea5",
+        "spans.tsv": "4babead376709d252bee22f4aa50c3badd423550b4be71a0c1389241998fc1f4"
+      }
+    },
+    "data-center-bills": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "bill_status": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119",
+        "congress": "https://www.congress.gov/"
+      },
+      "files": {
+        "about.md": "e0ad5e9f48f6d64195c149ae1e318f2148302212ebbc7b771b3623befc3ebf6f",
+        "bills.tsv": "ff517d3d9b09d90d72894f0750bfbc084f6ac0ee67f2778197bf27836259d2dc",
+        "files.tsv": "906166886517a2417f1d1d4217f74df0f2ff532e67a1480fe2a3166cddecafc2"
+      }
+    },
+    "data-center-tax-breaks": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "oregon_rural": "https://data.oregon.gov/d/re77-krua",
+        "oregon_standard_2026": "https://data.oregon.gov/d/dw6g-iym3",
+        "oregon_rural_rules": "https://www.oregon.gov/biz/programs/enterprisezones/Long-TermRuralEnterpriseZone/Pages/default.aspx",
+        "oregon_law_2026": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4084",
+        "prince_william": "https://www.pwcva.gov/department/planning-office/build-out-analysis/"
+      },
+      "files": {
+        "about.md": "af04259266ba5766ec4a8225485c166a06247d26088990e3f2ef3bc1dd1cc884",
+        "oregon-2020.csv": "9d31a5f73caf2f63d6dd51f9f4e11d6332f2769ddcbdbca1c719563095900324",
+        "oregon-2021.csv": "27595e56728bc42d6726295b5f2536db86b1d63d7bdd6072e929ee39e1785b00",
+        "oregon-2022.csv": "77aa472db5da61b7486251defc32703026481250ff8adce7192172264c7806a7",
+        "oregon-2023.csv": "de5b999e632d81fa6350615f57fd1dfca1f77444d64a0992bd703abc1236e371",
+        "oregon-2024.csv": "d05b64491ab0029473b5bd405e8e140b31ea30aad75bd86f2f293e3e59ed1c45",
+        "oregon-2025.csv": "2ce639af1a503d6a51ae0c101f644224b372c70928ea722db1df97f73882ce6a",
+        "oregon-2026.csv": "8117d754e653d6596f7131f371b55531cdfbe89bc38f3ece7956e412be609c1a",
+        "oregon-firms.tsv": "d4490c02ddccdb39194b46cb4e07d7c608f6606512cbdb56ad425af4c1153fd9",
+        "oregon-rural-2026.csv": "b5d79c0deae3f17d477c48371fc957631b1e4cd3a0d7b5f5692a1a2f0589884e",
+        "prince-william-buildings.tsv": "303636c21fd8ef498b710a83c466019397bc13cf8974048678497d2aaa962581",
+        "prince-william-campuses.tsv": "6ceeb415a3872bce90defc198a17aa9b141eada703e4471c9826f8aa75886cb5"
+      }
+    },
+    "anthropics-lobbyists-other-clients": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "register": "https://lda.gov/filings/public/filing/search/",
+        "register_data": "https://lda.gov/api/v1/filings/"
+      },
+      "files": {
+        "about.md": "9927241023c7fcf4a78485e9f4e91c12335a3186089c6953203c102aad8ca8d3",
+        "all.tsv": "b41f71f987a0a6c2bf71cae0fad17bab292329b088cc80dbf0e59511212f2109",
+        "base.tsv": "7b077618775cb4edd51a8bad0b8d4638cae76f6a8c848d6aee12364fdf56fe83",
+        "companies.tsv": "7773f1e7e4234e783cf09199359d533b954c1acc1a95ca7165e85c53fa9061d4",
+        "holders.tsv": "34d6d2bf2cf8681dbc9d2a969f8151b3227e85b8346c82fab7eb4662ce8b6797",
+        "lobbyists.tsv": "63a6582130af54cc19a8953d9edd6e21f60e317f4f77d32b910141cf2f56a9cb",
+        "private.tsv": "d386310f45068c4213e3a20d9850681d2fce3a656680398128a013471386d7c4",
+        "reports.tsv": "e3e1ebef23b9490c2736f3407ed0d7b8824703a7d83a7656d73d8ad47acb31b6",
+        "requests.tsv": "525fa4451b7c2a2afa4ee9347bfb3617109d7c1ccd577b4c6dc8a1764483aa62",
+        "technology.tsv": "f6f7560872efb6272e7842e0b8129aecd4ba0d1005ea7c2279ba1124a9f9416b"
+      }
+    },
+    "chinese-tech-lobbying": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "register": "https://lda.gov/filings/public/filing/search/",
+        "register_data": "https://lda.gov/api/v1/filings/"
+      },
+      "files": {
+        "about.md": "0c8cff450556ba58e0008e450facb2c6fffacc701aa7da176fca4c8a76b4322b",
+        "companies.tsv": "a0f261ca81e02dfcc4fb97223fa8b3a64e6174e44b03bba2c1ecd103085555b0",
+        "requests.tsv": "5f1d99dbf97d21fb058b4117b77e6e1fec228c45ee2c22b5cc8a9d2ff54994ae",
+        "versions.tsv": "cd71cc353529a15dd5d9d6c0cf44f5ae453d8381faa8ad71bc22aa608d0e3e91"
+      }
+    },
+    "offices-ai-companies-lobby": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "register": "https://lda.gov/filings/public/filing/search/",
+        "register_data": "https://lda.gov/api/v1/filings/"
+      },
+      "files": {
+        "about.md": "ffb3363017aa3a2d464589ddca3b99019eed4843f2d8affc63a892b66bfc92f9",
+        "offices.tsv": "31e7abf6cfe5c1c1519184e974bd7e58bf27cd82b1834baf87a3eccd936269b2"
+      }
+    },
+    "big-tech-building-spending": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "company_facts": "https://data.sec.gov/api/xbrl/companyfacts/",
+        "statement_data_sets": "https://www.sec.gov/data-research/sec-markets-data/financial-statement-notes-data-sets"
+      },
+      "files": {
+        "about.md": "e10296c6499c3bb3819636b43fc11d27fb2461f70f52850bdae86ab8ea85ce20",
+        "line_names.tsv": "66fb8102ebdc6e45eefe26f2e467d53a78eadbfdde599d3f2c8e8b5a0d54a5ec",
+        "statements.tsv": "d8597f5b2780a6f033efd4763fc726534a5c852c7cd0bd316ccf179b05e16d5b",
+        "values.tsv": "6ce98b97006d065612782d245f85509cbc77458fad7656aee4080a07fbb3697c"
+      }
+    },
+    "pools-named-after-ai-labs": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "form_d_data_sets": "https://www.sec.gov/data-research/sec-markets-data/form-d-data-sets",
+        "search": "https://efts.sec.gov/LATEST/search-index"
+      },
+      "files": {
+        "about.md": "885ddbfaa2eef60c1b27d3cc3bed97cbb30de2ef8c1929419642b58eec2314bd",
+        "forms.tsv": "632aaf37649460deb9219a5767eab727ce6bdeb17dd1a3e5d2b34e5838204932",
+        "search_2026.tsv": "d61257abf92e53e3bf9d97166e1d09a8a01b1f1ba3d43d9f71ac6dc846faf9bf",
+        "search_before_2026.tsv": "c99ff6b65287ae5aa6af1275506b4bd77c902c976ec328a5c4771fe54321eeb1",
+        "warnings.tsv": "70ce8173092426c2077bdc1b1a9506555244e5737958ba564b5717a102faf3f4"
+      }
+    },
+    "entity-list-by-year": {
+      "retrieved": "2026-12-23",
+      "pages": {
+        "screening_list": "https://api.trade.gov/static/consolidated_screening_list/consolidated.json",
+        "federal_register": "https://www.federalregister.gov/api/v1/documents.json"
+      },
+      "files": {
+        "about.md": "23b0787a6cb7ed284a62771051e065ad85f459e17d3867a278e61773452ec3d3",
+        "elsewhere.tsv": "658aca13fd5be1a4fa53a39bd46db0483377e82bd79eb1bf4676b960a3b8ab20",
+        "names.tsv": "3e746937f4563a1646a28a8362b12a37bf0faef84004fd54b35c6b1fdf93bf1e",
+        "notices.tsv": "7c8bb01253078b3d6ecd1e0ce89bfa32e6c39fe61c52c7aeab868821e8e845f3",
+        "removed.tsv": "f90ae12f91abfdeb4997db54b8600d93b0d399dbd904bb99d02e09f2d6d76eea",
+        "year_notes.tsv": "a0db29e3066bd6d8de026112cdf789bef05bec7d1edb93fbc8eb2e5b28f2fb79"
+      }
+    },
     "return_checks": {
       "as_of": "2026-12-20",
       "archive_through": "2026-12-09",
@@ -3384,11 +3584,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "772b4476439f46e129c2b5dbe0b5cf318e07b10ca85eeb7f2249455c682cbe11",
+  "data_sha256": "3003d1d5c840106ab8acb54859156e7d8ee10bb4913c483bc6747c963a7b54ae",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 6383851,
-    "sha256": "ac576ac2dbb8d04da0ddd0ccf6e83fc73e0ec96654956eb5a7ce2d03daec8ffb"
+    "bytes": 6935128,
+    "sha256": "b2d1a39453eea679bf8d6587ba7b57f2ca1d5a44c81a482d797c852d88eceddc"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -3557,7 +3757,22 @@
       "analysis/claude-in-later-lists.html",
       "analysis/california-ai-lobbying.html",
       "analysis/state-ai-safety-bill-lobbying.html",
-      "analysis/gifts-and-ads-in-one-race.html"
+      "analysis/gifts-and-ads-in-one-race.html",
+      "analysis/house-offices-buy-ai.html",
+      "analysis/campaigns-buy-ai.html",
+      "analysis/company-money-in-california.html",
+      "analysis/company-money-in-other-states.html",
+      "analysis/nvidia-insider-sales.html",
+      "analysis/public-pensions-holding-nvidia.html",
+      "analysis/data-center-lobbying.html",
+      "analysis/data-center-bills.html",
+      "analysis/data-center-tax-breaks.html",
+      "analysis/anthropics-lobbyists-other-clients.html",
+      "analysis/chinese-tech-lobbying.html",
+      "analysis/offices-ai-companies-lobby.html",
+      "analysis/big-tech-building-spending.html",
+      "analysis/pools-named-after-ai-labs.html",
+      "analysis/entity-list-by-year.html"
     ],
     "parts": {
       "ai-grants-by-year": [
@@ -3790,6 +4005,28 @@
       "assets/cards/state-ai-safety-bill-lobbying.facts.json",
       "assets/cards/gifts-and-ads-in-one-race.png",
       "assets/cards/gifts-and-ads-in-one-race.facts.json",
+      "assets/cards/house-offices-buy-ai.png",
+      "assets/cards/house-offices-buy-ai.facts.json",
+      "assets/cards/campaigns-buy-ai.png",
+      "assets/cards/campaigns-buy-ai.facts.json",
+      "assets/cards/company-money-in-california.png",
+      "assets/cards/company-money-in-california.facts.json",
+      "assets/cards/nvidia-insider-sales.png",
+      "assets/cards/nvidia-insider-sales.facts.json",
+      "assets/cards/public-pensions-holding-nvidia.png",
+      "assets/cards/public-pensions-holding-nvidia.facts.json",
+      "assets/cards/data-center-lobbying.png",
+      "assets/cards/data-center-lobbying.facts.json",
+      "assets/cards/data-center-tax-breaks.png",
+      "assets/cards/data-center-tax-breaks.facts.json",
+      "assets/cards/anthropics-lobbyists-other-clients.png",
+      "assets/cards/anthropics-lobbyists-other-clients.facts.json",
+      "assets/cards/chinese-tech-lobbying.png",
+      "assets/cards/chinese-tech-lobbying.facts.json",
+      "assets/cards/big-tech-building-spending.png",
+      "assets/cards/big-tech-building-spending.facts.json",
+      "assets/cards/entity-list-by-year.png",
+      "assets/cards/entity-list-by-year.facts.json",
       "assets/cards/hearing.png",
       "assets/cards/hearing.facts.json",
       "assets/cards/metr.png",
@@ -3865,8 +4102,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 68362240,
-    "sha256": "c42979586a2a8a15a8a6ea94d3c7218d5ac8444fff2290d3b1e8b6826a12b44d",
+    "bytes": 73773056,
+    "sha256": "5c94364da6448ae1688093d5b227ada295397b2a2d7b61f8c66122272f42db52",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -3912,7 +4149,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 1198
+    "urls": 1216
   },
   "types": {
     "string": "Any text.",
@@ -32430,6 +32667,4097 @@
       "note": "The rule is the same for all four employers. The two shares compare seats with and without the committees’ spending, by one test without ballots. Far more people name Google or Meta, and most of their gifts are small. AI committees are the eleven of the table ai-political-committees."
     },
     {
+      "name": "house-ai-subscriptions",
+      "title": "AI payments by House offices",
+      "one_row_is": "One payment line in the House’s spending report that names an AI company or its product as the seller, or Copilot as the program.",
+      "page": "analysis/house-offices-buy-ai",
+      "path": "data/tables/house-ai-subscriptions.csv",
+      "about": "data/tables/house-ai-subscriptions.md",
+      "rows": 2050,
+      "bytes": 790424,
+      "sha256": "68cde7c9e9b13b668aaf7bd442cc564cc48f946130d53ffccdf9475c6b6bbadd",
+      "key": [
+        "payment_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "office_key"
+          ],
+          "table": "house-ai-offices",
+          "to": [
+            "office_key"
+          ],
+          "matched": 2050,
+          "unmatched": 0,
+          "note": "The same office."
+        },
+        {
+          "columns": [
+            "quarter"
+          ],
+          "table": "house-ai-by-quarter",
+          "to": [
+            "quarter"
+          ],
+          "matched": 2050,
+          "unmatched": 0,
+          "note": "The same quarter."
+        }
+      ],
+      "columns": [
+        {
+          "name": "payment_key",
+          "type": "id",
+          "meaning": "Quarter and line of the quarter’s file."
+        },
+        {
+          "name": "quarter",
+          "type": "id",
+          "meaning": "Year and quarter of the file."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Transaction date in the file."
+        },
+        {
+          "name": "office_key",
+          "type": "id",
+          "meaning": "Bioguide identifier for a member’s office, else a short key."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Member or office."
+        },
+        {
+          "name": "office_printed",
+          "type": "string",
+          "meaning": "Organization as printed in the file."
+        },
+        {
+          "name": "office_kind",
+          "type": "id",
+          "meaning": "member, committee, leadership, house or central. Central is the House-wide purchase of Copilot by the House’s computer office."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide identifier of the member."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site’s key for the sitting member. Blank for all others."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party in the House Clerk’s newest record of the member. Blank for offices that are not a member’s."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter postal code of the member’s state."
+        },
+        {
+          "name": "seller",
+          "type": "string",
+          "meaning": "Seller as printed."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Program as printed. For Copilot this column names the product, and the seller is a reseller."
+        },
+        {
+          "name": "product",
+          "type": "string",
+          "meaning": "OpenAI, Anthropic, Other or Copilot."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount as printed. Refunds are negative."
+        },
+        {
+          "name": "service_from",
+          "type": "date",
+          "meaning": "First day of the service, if printed."
+        },
+        {
+          "name": "service_to",
+          "type": "date",
+          "meaning": "Last day of the service, if printed."
+        },
+        {
+          "name": "yearly_plan",
+          "type": "string",
+          "meaning": "yes if the printed service runs more than 300 days, else no."
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "meaning": "Kind of expense as printed."
+        },
+        {
+          "name": "file_line",
+          "type": "integer",
+          "meaning": "Line in the quarter’s file, counting its heading as line 1."
+        },
+        {
+          "name": "file_url",
+          "type": "url",
+          "meaning": "The quarter’s file on house.gov."
+        }
+      ],
+      "note": "House Statement of Disbursements, April 2023 to Sept. 2026. Only purchases that name OpenAI, ChatGPT, Anthropic, Claude or xAI as the seller, or Copilot as the program, are here. AI inside other contracts is not. Copilot was bought centrally, by the House’s computer office, and has the office_kind central: never add it to an office’s own purchases. Refunds are negative rows. member_key is blank for committees, for members who have left the House and for delegates."
+    },
+    {
+      "name": "house-ai-offices",
+      "title": "House offices and the AI tools they bought",
+      "one_row_is": "One House office that paid for an AI tool.",
+      "page": "analysis/house-offices-buy-ai",
+      "path": "data/tables/house-ai-offices.csv",
+      "about": "data/tables/house-ai-offices.md",
+      "rows": 135,
+      "bytes": 29959,
+      "sha256": "73b0b1b1886e6b4d97ed641ae5e04b491b848854eb157e30a381199a5e4a9ae2",
+      "key": [
+        "office_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 100,
+          "unmatched": 0,
+          "note": "Only offices of sitting members."
+        }
+      ],
+      "columns": [
+        {
+          "name": "office_key",
+          "type": "id",
+          "meaning": "Bioguide identifier for a member’s office, else a short key."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Member or office."
+        },
+        {
+          "name": "office_kind",
+          "type": "id",
+          "meaning": "member, committee, leadership, house or central. Central is the House’s computer office, which bought Copilot."
+        },
+        {
+          "name": "kind_name",
+          "type": "string",
+          "meaning": "The kind in words."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide identifier of the member."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site’s key for the sitting member. Blank for all others."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party in the House Clerk’s newest record of the member. Blank for offices that are not a member’s."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter postal code of the member’s state."
+        },
+        {
+          "name": "clerk_list",
+          "type": "string",
+          "meaning": "Whether the member is in the House Clerk’s list of members, with the day of the list. Blank for other offices."
+        },
+        {
+          "name": "payments",
+          "type": "integer",
+          "meaning": "Payment lines, refunds included."
+        },
+        {
+          "name": "paid_usd",
+          "type": "usd",
+          "meaning": "Net payments for ChatGPT, Claude and Grok together. Copilot is not in it."
+        },
+        {
+          "name": "openai_usd",
+          "type": "usd",
+          "meaning": "Part paid to OpenAI."
+        },
+        {
+          "name": "anthropic_usd",
+          "type": "usd",
+          "meaning": "Part paid to Anthropic."
+        },
+        {
+          "name": "other_usd",
+          "type": "usd",
+          "meaning": "Part paid to other AI toolmakers."
+        },
+        {
+          "name": "copilot_usd",
+          "type": "usd",
+          "meaning": "Paid for Microsoft’s Copilot, bought centrally."
+        },
+        {
+          "name": "tools",
+          "type": "string",
+          "meaning": "Tools with net payments above zero."
+        },
+        {
+          "name": "first_paid",
+          "type": "date",
+          "meaning": "Day of the first payment line."
+        },
+        {
+          "name": "last_paid",
+          "type": "date",
+          "meaning": "Day of the last payment line."
+        }
+      ],
+      "note": "House Statement of Disbursements, April 2023 to Sept. 2026. Only purchases that name OpenAI, ChatGPT, Anthropic, Claude or xAI as the seller, or Copilot as the program, are here. AI inside other contracts is not. Copilot was bought centrally, by the House’s computer office, and stands apart: paid_usd never includes it. Sums are net of refunds. The same office under two congresses is one row."
+    },
+    {
+      "name": "house-ai-by-quarter",
+      "title": "House spending on AI tools by quarter",
+      "one_row_is": "One quarter of the House’s spending report.",
+      "page": "analysis/house-offices-buy-ai",
+      "path": "data/tables/house-ai-by-quarter.csv",
+      "about": "data/tables/house-ai-by-quarter.md",
+      "rows": 14,
+      "bytes": 2995,
+      "sha256": "097f9c787777ad663eeed8319e1a176f057d54c0277b806cc82995888658361b",
+      "key": [
+        "quarter"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "quarter",
+          "type": "id",
+          "meaning": "Year and quarter."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "The quarter in words."
+        },
+        {
+          "name": "payments",
+          "type": "integer",
+          "meaning": "Payment lines for ChatGPT, Claude and Grok, refunds included."
+        },
+        {
+          "name": "offices",
+          "type": "integer",
+          "meaning": "Offices with such a line."
+        },
+        {
+          "name": "paid_usd",
+          "type": "usd",
+          "meaning": "Net payments for ChatGPT, Claude and Grok together. Copilot is not in it."
+        },
+        {
+          "name": "openai_offices",
+          "type": "integer",
+          "meaning": "Offices with a line for OpenAI."
+        },
+        {
+          "name": "openai_usd",
+          "type": "usd",
+          "meaning": "Net payments to OpenAI."
+        },
+        {
+          "name": "anthropic_offices",
+          "type": "integer",
+          "meaning": "Offices with a line for Anthropic."
+        },
+        {
+          "name": "anthropic_usd",
+          "type": "usd",
+          "meaning": "Net payments to Anthropic."
+        },
+        {
+          "name": "other_usd",
+          "type": "usd",
+          "meaning": "Net payments to other AI toolmakers."
+        },
+        {
+          "name": "copilot_usd",
+          "type": "usd",
+          "meaning": "Paid for Microsoft’s Copilot by the House’s computer office."
+        },
+        {
+          "name": "file_lines",
+          "type": "integer",
+          "meaning": "Lines in the quarter’s file, all sellers."
+        },
+        {
+          "name": "file_url",
+          "type": "url",
+          "meaning": "The quarter’s file on house.gov."
+        }
+      ],
+      "note": "House Statement of Disbursements, April 2023 to Sept. 2026. Only purchases that name OpenAI, ChatGPT, Anthropic, Claude or xAI as the seller, or Copilot as the program, are here. AI inside other contracts is not. Copilot was bought centrally, by the House’s computer office, and stands apart: paid_usd never includes it. An office counts once a quarter for each company it paid. Some offices pay a year at once."
+    },
+    {
+      "name": "campaign-ai-purchases",
+      "title": "AI payments by federal committees",
+      "one_row_is": "One payment line in a federal committee’s report whose payee is an AI company or its product.",
+      "page": "analysis/campaigns-buy-ai",
+      "path": "data/tables/campaign-ai-purchases.csv",
+      "about": "data/tables/campaign-ai-purchases.md",
+      "rows": 1412,
+      "bytes": 325556,
+      "sha256": "ee27fe0a648fb92ac20c30d62b6cc5635d468be3b0323cba37fdbdbaf988449a",
+      "key": [
+        "record_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "committee_id"
+          ],
+          "table": "campaign-ai-buyers",
+          "to": [
+            "committee_id"
+          ],
+          "matched": 1412,
+          "unmatched": 0,
+          "note": "The same committee."
+        }
+      ],
+      "columns": [
+        {
+          "name": "record_id",
+          "type": "id",
+          "meaning": "FEC record number of the line."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID of the buyer."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name in the FEC’s committee list."
+        },
+        {
+          "name": "committee_kind",
+          "type": "id",
+          "meaning": "campaign, national, party, leadership, super, hybrid or other."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party code in the FEC’s committee list. Blank for most PACs."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site’s key for the sitting member. Blank for all others."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide identifier of the member."
+        },
+        {
+          "name": "seller",
+          "type": "string",
+          "meaning": "Payee as filed."
+        },
+        {
+          "name": "seller_read_as",
+          "type": "string",
+          "meaning": "The company’s name spelled right, where the report misspells it. Blank for all other lines."
+        },
+        {
+          "name": "product",
+          "type": "string",
+          "meaning": "OpenAI, Anthropic or Other."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Date of the payment as filed."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount as filed. Voids are negative."
+        },
+        {
+          "name": "purpose",
+          "type": "string",
+          "meaning": "Purpose as filed."
+        },
+        {
+          "name": "itemized_under_another_payment",
+          "type": "string",
+          "meaning": "yes if the line is an item of another payment."
+        },
+        {
+          "name": "memo_text",
+          "type": "string",
+          "meaning": "Explanation the committee filed with the line, if any."
+        },
+        {
+          "name": "file_number",
+          "type": "id",
+          "meaning": "FEC number of the report."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "The report on the FEC’s site."
+        }
+      ],
+      "note": "FEC operating expenditure file of Dec. 20, 2026, payments dated Jan. 1, 2025 to Nov. 23, 2026. Purchases through a consultant or on a card bill that is not itemized do not show. Only OpenAI, Anthropic, Perplexity, Midjourney and xAI are counted, not other firms that sell AI tools. Rows with itemized_under_another_payment yes are items of a card bill or a repayment whose own line names the bank or the person; never add that line to them. seller_read_as is filled where the report misspells the company. member_key is filled only for campaigns of sitting members."
+    },
+    {
+      "name": "campaign-ai-buyers",
+      "title": "Federal committees that bought AI tools",
+      "one_row_is": "One federal committee that paid for an AI tool.",
+      "page": "analysis/campaigns-buy-ai",
+      "path": "data/tables/campaign-ai-buyers.csv",
+      "about": "data/tables/campaign-ai-buyers.md",
+      "rows": 161,
+      "bytes": 37612,
+      "sha256": "5f9f62673538ee7fa21520501ba795c51df7b201507f95400775147a5ebb3f62",
+      "key": [
+        "committee_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 41,
+          "unmatched": 0,
+          "note": "Only campaigns of sitting members."
+        }
+      ],
+      "columns": [
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "FEC committee ID."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Name in the FEC’s committee list."
+        },
+        {
+          "name": "committee_kind",
+          "type": "id",
+          "meaning": "campaign, national, party, leadership, super, hybrid or other."
+        },
+        {
+          "name": "kind_name",
+          "type": "string",
+          "meaning": "The kind in words."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party code in the FEC’s committee list. Blank for most PACs."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site’s key for the sitting member. Blank for all others."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Congressional Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the sitting member."
+        },
+        {
+          "name": "payments",
+          "type": "integer",
+          "meaning": "Payment lines, refunds included."
+        },
+        {
+          "name": "paid_usd",
+          "type": "usd",
+          "meaning": "Net payments for all AI tools counted."
+        },
+        {
+          "name": "openai_usd",
+          "type": "usd",
+          "meaning": "Part paid to OpenAI."
+        },
+        {
+          "name": "anthropic_usd",
+          "type": "usd",
+          "meaning": "Part paid to Anthropic."
+        },
+        {
+          "name": "other_usd",
+          "type": "usd",
+          "meaning": "Part paid to other AI toolmakers."
+        },
+        {
+          "name": "tools",
+          "type": "string",
+          "meaning": "Tools with net payments above zero."
+        },
+        {
+          "name": "first_paid",
+          "type": "date",
+          "meaning": "Day of the first payment line."
+        },
+        {
+          "name": "last_paid",
+          "type": "date",
+          "meaning": "Day of the last payment line."
+        },
+        {
+          "name": "fec_page",
+          "type": "url",
+          "meaning": "The committee’s page on the FEC’s site."
+        },
+        {
+          "name": "bought",
+          "type": "string",
+          "meaning": "yes if net payments are above zero."
+        }
+      ],
+      "note": "FEC operating expenditure file of Dec. 20, 2026, payments dated Jan. 1, 2025 to Nov. 23, 2026. Purchases through a consultant or on a card bill that is not itemized do not show. Only OpenAI, Anthropic, Perplexity, Midjourney and xAI are counted, not other firms that sell AI tools. Sums are net of voids. One committee has only a void, so bought is no."
+    },
+    {
+      "name": "ai-names-in-spending-records",
+      "title": "AI names searched in spending records",
+      "one_row_is": "One AI name searched in one set of spending records.",
+      "page": "analysis/house-offices-buy-ai",
+      "path": "data/tables/ai-names-in-spending-records.csv",
+      "about": "data/tables/ai-names-in-spending-records.md",
+      "rows": 21,
+      "bytes": 5003,
+      "sha256": "bbe165f1b41f016d86a275359144aefc9b3ac695ab70115ac7df1b3f79c939d5",
+      "key": [
+        "search_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "search_key",
+          "type": "id",
+          "meaning": "Record and name."
+        },
+        {
+          "name": "record_kind",
+          "type": "id",
+          "meaning": "house, senate or campaigns."
+        },
+        {
+          "name": "record",
+          "type": "string",
+          "meaning": "The record searched."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Names searched."
+        },
+        {
+          "name": "bought",
+          "type": "string",
+          "meaning": "yes if the record holds a line that counts, else no."
+        },
+        {
+          "name": "lines",
+          "type": "integer",
+          "meaning": "Lines whose seller, or for Copilot whose program, is the AI company or its product."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Net sum of those lines."
+        },
+        {
+          "name": "other_meaning_lines",
+          "type": "integer",
+          "meaning": "Lines with the word in another meaning, left out."
+        },
+        {
+          "name": "purpose_only_lines",
+          "type": "integer",
+          "meaning": "Lines that name the tool only in the purpose, left out. Searched in committee reports only."
+        },
+        {
+          "name": "purpose_only_usd",
+          "type": "usd",
+          "meaning": "Net sum of those lines."
+        },
+        {
+          "name": "found",
+          "type": "string",
+          "meaning": "Where the line stands, for the Senate’s one line and the House’s Copilot."
+        },
+        {
+          "name": "covers_from",
+          "type": "date",
+          "meaning": "First day covered."
+        },
+        {
+          "name": "covers_to",
+          "type": "date",
+          "meaning": "Last day covered."
+        },
+        {
+          "name": "record_url",
+          "type": "url",
+          "meaning": "Official address of the record or its newest part."
+        }
+      ],
+      "note": "Counts for the House and Senate reports, April 2023 to Sept. 2026, and the FEC file from Jan. 2025. In the House files every column was searched, the seller, description and program name among them. The Senate’s report often names only the bank for card purchases, or only a reseller for software licenses. other_meaning_lines are lines about something else, such as people named Claude. Never add the three records."
+    },
+    {
+      "name": "company-state-gifts",
+      "title": "Company gifts in six states",
+      "one_row_is": "One gift from a tech company’s own funds to a candidate, party or committee in one of six states.",
+      "page": "analysis/company-money-in-california",
+      "path": "data/tables/company-state-gifts.csv",
+      "about": "data/tables/company-state-gifts.md",
+      "rows": 3383,
+      "bytes": 1073381,
+      "sha256": "bf96eecf669b3992ce5867a783f1cb721f0c8dc5897c7739fb54514ff5d824eb",
+      "key": [
+        "row_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 3381,
+          "unmatched": 0,
+          "note": "Companies that have a page on this site."
+        },
+        {
+          "columns": [
+            "receiver_id"
+          ],
+          "table": "california-company-committees",
+          "to": [
+            "receiver_id"
+          ],
+          "matched": 1087,
+          "unmatched": 2099,
+          "note": "Receivers in California since January 2025."
+        }
+      ],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "State and the register’s own number for the entry. Florida gives none: day, receiver and amount."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company, under one name in every row. Not looked up: Uber reported $77.5 million to a committee it sponsors, from October 2025 to April 2026."
+        },
+        {
+          "name": "giver",
+          "type": "string",
+          "meaning": "Giver as filed."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "State of the register. California includes San Francisco’s city register."
+        },
+        {
+          "name": "receiver",
+          "type": "string",
+          "meaning": "Who received it, as filed."
+        },
+        {
+          "name": "receiver_id",
+          "type": "id",
+          "meaning": "The register’s number for the receiver. The largest one in Washington State, COMPW--608, had reported $14.0 million in gifts from all givers by Dec. 11, 2026. Florida gives none."
+        },
+        {
+          "name": "receiver_kind",
+          "type": "string",
+          "meaning": "Candidate, party, ballot measure committee, the company’s own committee (it sponsors it by registration or name), or other committee. The groups are this site’s own."
+        },
+        {
+          "name": "day",
+          "type": "date",
+          "meaning": "Day of the gift. From January 2023. California’s companies report again in 2027."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Amount as filed. Refunds are negative. Entries under $100 outside California are left out."
+        },
+        {
+          "name": "counted_usd",
+          "type": "usd",
+          "meaning": "Amount that counts in totals. Zero where a company’s own committee passed the money on. The page on five states lists gifts of at least $25,000."
+        },
+        {
+          "name": "same_dollars",
+          "type": "string",
+          "meaning": "Why a gift is not counted again. Blank for all others."
+        },
+        {
+          "name": "in_kind",
+          "type": "string",
+          "meaning": "Yes where goods or services were given instead of money."
+        },
+        {
+          "name": "report",
+          "type": "string",
+          "meaning": "Kind of report the row comes from."
+        },
+        {
+          "name": "filing",
+          "type": "id",
+          "meaning": "Number of the report. Florida gives none."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "The report or register."
+        },
+        {
+          "name": "second_url",
+          "type": "url",
+          "meaning": "California: the giver’s own report of the same gift, or the report of the committee that passed it on."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Key of the company on this site. Blank for Apple."
+        }
+      ],
+      "note": "Add counted_usd, not amount_usd: money that a company’s own committee passed on stands twice in the reports. These are not gifts by employees or their political committees."
+    },
+    {
+      "name": "company-state-gifts-by-state",
+      "title": "Company gifts by state",
+      "one_row_is": "One tech company, with its gifts in six states since January 2025.",
+      "page": "analysis/company-money-in-other-states",
+      "path": "data/tables/company-state-gifts-by-state.csv",
+      "about": "data/tables/company-state-gifts-by-state.md",
+      "rows": 8,
+      "bytes": 1165,
+      "sha256": "3f62b1cc9939f2717d50c0985b51248b95b278f604b6070a8d935d406a986ddb",
+      "key": [
+        "company"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "organization_id"
+          ],
+          "table": "organizations",
+          "to": [
+            "organization_id"
+          ],
+          "matched": 7,
+          "unmatched": 0,
+          "note": "Companies that have a page on this site."
+        }
+      ],
+      "columns": [
+        {
+          "name": "company",
+          "type": "id",
+          "meaning": "Company, one of the eight that were looked up."
+        },
+        {
+          "name": "organization_id",
+          "type": "id",
+          "meaning": "Key of the company on this site. Blank for Apple."
+        },
+        {
+          "name": "ca_usd",
+          "type": "usd",
+          "meaning": "California since January 2025, from the state’s file of Dec. 23, 2026 and San Francisco’s register. Meta’s sum is after a $3 million refund."
+        },
+        {
+          "name": "wa_usd",
+          "type": "usd",
+          "meaning": "Washington State since January 2025. All registers were read on Dec. 23, 2026."
+        },
+        {
+          "name": "tx_usd",
+          "type": "usd",
+          "meaning": "Texas since January 2025. Not in it: the Texas committee in Anthropic’s name. Its reports to Oct. 25, 2026, saved on Nov. 27, 2026, list $1,021,000 from six givers, who all name Anthropic as employer; two gave $500,000 each."
+        },
+        {
+          "name": "fl_usd",
+          "type": "usd",
+          "meaning": "Florida since January 2025."
+        },
+        {
+          "name": "ny_usd",
+          "type": "usd",
+          "meaning": "New York since January 2025. The register was last updated on Dec. 22, 2026."
+        },
+        {
+          "name": "il_usd",
+          "type": "usd",
+          "meaning": "Illinois since January 2025."
+        },
+        {
+          "name": "other_five_usd",
+          "type": "usd",
+          "meaning": "The five states other than California, since January 2025."
+        },
+        {
+          "name": "ca_before_usd",
+          "type": "usd",
+          "meaning": "California in 2023 and 2024."
+        },
+        {
+          "name": "other_five_before_usd",
+          "type": "usd",
+          "meaning": "The other five states in 2023 and 2024."
+        },
+        {
+          "name": "gifts",
+          "type": "integer",
+          "meaning": "Rows in the table of gifts since January 2023."
+        },
+        {
+          "name": "last_day",
+          "type": "date",
+          "meaning": "Day of the newest gift. Blank where there is none."
+        }
+      ],
+      "note": "Company money only. State rules differ, so a zero does not mean the same in every state."
+    },
+    {
+      "name": "california-company-committees",
+      "title": "Who received the companies’ money in California",
+      "one_row_is": "One candidate, party or committee that a tech company gave to in California since January 2025.",
+      "page": "analysis/company-money-in-california",
+      "path": "data/tables/california-company-committees.csv",
+      "about": "data/tables/california-company-committees.md",
+      "rows": 216,
+      "bytes": 77481,
+      "sha256": "bd7497518c06428b72f3c66a3b8706b501ac8e974f2143700f8df927bef9f15e",
+      "key": [
+        "receiver_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "receiver_id",
+          "type": "id",
+          "meaning": "California’s number for the receiver."
+        },
+        {
+          "name": "receiver",
+          "type": "string",
+          "meaning": "Name, as filed with its largest gift."
+        },
+        {
+          "name": "receiver_kind",
+          "type": "string",
+          "meaning": "Kind, as in the table of gifts."
+        },
+        {
+          "name": "about",
+          "type": "string",
+          "meaning": "What the receiver is for: its registered purpose, else the ballot measure or candidate it names, else its kind."
+        },
+        {
+          "name": "registered_purpose",
+          "type": "string",
+          "meaning": "Purpose in the words of its newest registration (Form 410). Blank where the state’s file has none."
+        },
+        {
+          "name": "sponsors",
+          "type": "string",
+          "meaning": "Sponsors it registered. The registration of California Leads named Google as sponsor from May 7, 2025 to May 13, 2025."
+        },
+        {
+          "name": "registered_candidate",
+          "type": "string",
+          "meaning": "Candidate named in the registration."
+        },
+        {
+          "name": "measure",
+          "type": "string",
+          "meaning": "Ballot measure named on its newest regular report."
+        },
+        {
+          "name": "registration_day",
+          "type": "date",
+          "meaning": "Day of the registration or report the words come from."
+        },
+        {
+          "name": "registration_url",
+          "type": "url",
+          "meaning": "That registration or report."
+        },
+        {
+          "name": "meta_usd",
+          "type": "usd",
+          "meaning": "From Meta since January 2025, counted once."
+        },
+        {
+          "name": "google_usd",
+          "type": "usd",
+          "meaning": "From Google since January 2025, counted once."
+        },
+        {
+          "name": "openai_usd",
+          "type": "usd",
+          "meaning": "From OpenAI since January 2025, counted once."
+        },
+        {
+          "name": "anthropic_usd",
+          "type": "usd",
+          "meaning": "From Anthropic since January 2025, counted once."
+        },
+        {
+          "name": "amazon_usd",
+          "type": "usd",
+          "meaning": "From Amazon since January 2025, counted once."
+        },
+        {
+          "name": "microsoft_usd",
+          "type": "usd",
+          "meaning": "From Microsoft since January 2025, counted once."
+        },
+        {
+          "name": "total_usd",
+          "type": "usd",
+          "meaning": "From the six companies."
+        },
+        {
+          "name": "passed_on_usd",
+          "type": "usd",
+          "meaning": "Passed on by Meta’s own committee in Meta’s name. Not in the total: it is part of the $20 million Meta gave that committee."
+        },
+        {
+          "name": "gifts",
+          "type": "integer",
+          "meaning": "Number of gifts since January 2025."
+        },
+        {
+          "name": "last_day",
+          "type": "date",
+          "meaning": "Day of the newest gift to this receiver."
+        },
+        {
+          "name": "largest_url",
+          "type": "url",
+          "meaning": "Report with the largest gift."
+        },
+        {
+          "name": "received_usd",
+          "type": "usd",
+          "meaning": "All it received since January 2025 from every giver, less refunds, up to the day in books_day. Only for three committees: the two that Meta and OpenAI sponsor, and California Leads."
+        },
+        {
+          "name": "cash_usd",
+          "type": "usd",
+          "meaning": "Money it still had on that day. Blank for all other receivers."
+        },
+        {
+          "name": "books_day",
+          "type": "date",
+          "meaning": "Last day of its newest regular report. Blank for all other receivers."
+        },
+        {
+          "name": "books_url",
+          "type": "url",
+          "meaning": "The regular report that the money left and its day come from."
+        }
+      ],
+      "note": "Money passed on by Meta’s own committee is in a column of its own and not in the total."
+    },
+    {
+      "name": "company-committee-spending",
+      "title": "What the companies’ committees paid for",
+      "one_row_is": "One candidate, firm or group that one of three committees spent money on.",
+      "page": "analysis/company-money-in-california",
+      "path": "data/tables/company-committee-spending.csv",
+      "about": "data/tables/company-committee-spending.md",
+      "rows": 25,
+      "bytes": 6531,
+      "sha256": "2060150f7e296cab060acd8a72107dc36954ddc5c685ff092529f8880ee44620",
+      "key": [
+        "row_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "Committee, payee or candidate, and kind."
+        },
+        {
+          "name": "committee_id",
+          "type": "id",
+          "meaning": "California’s number for the committee."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee that paid."
+        },
+        {
+          "name": "paid_for",
+          "type": "string",
+          "meaning": "Candidate, or the firm or group paid."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Office sought. Blank for firms and groups."
+        },
+        {
+          "name": "direction",
+          "type": "string",
+          "meaning": "For or against the candidate. Blank for firms and groups."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Advertising, a gift to the campaign, or the kind of cost. A refund is negative."
+        },
+        {
+          "name": "entries",
+          "type": "integer",
+          "meaning": "Entries added up."
+        },
+        {
+          "name": "first_day",
+          "type": "date",
+          "meaning": "Day of the first payment added up here."
+        },
+        {
+          "name": "last_day",
+          "type": "date",
+          "meaning": "Last entry. For candidates, from regular reports to Oct. 17, 2026 and 24-hour reports after it."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Sum of the payments, as filed."
+        },
+        {
+          "name": "last_url",
+          "type": "url",
+          "meaning": "Report with the last entry."
+        }
+      ],
+      "note": "This is spending out of money the companies and others gave. It must not be added to the gifts."
+    },
+    {
+      "name": "board-member-california-gifts",
+      "title": "Reed Hastings’s gifts in California",
+      "one_row_is": "One candidate or committee in California that Reed Hastings gave to since January 2025.",
+      "page": "analysis/company-money-in-california",
+      "path": "data/tables/board-member-california-gifts.csv",
+      "about": "data/tables/board-member-california-gifts.md",
+      "rows": 104,
+      "bytes": 21093,
+      "sha256": "bc2dee450398afdabedca98164ca5a905dda6fe5dc7c4d68cf679d75030e79cc",
+      "key": [
+        "receiver_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "receiver_id",
+          "type": "id",
+          "meaning": "California’s number for the receiver."
+        },
+        {
+          "name": "giver",
+          "type": "string",
+          "meaning": "The person who gave, under one spelling."
+        },
+        {
+          "name": "receiver",
+          "type": "string",
+          "meaning": "Receiver as filed."
+        },
+        {
+          "name": "receiver_kind",
+          "type": "string",
+          "meaning": "Kind, as in the table of gifts."
+        },
+        {
+          "name": "entries",
+          "type": "integer",
+          "meaning": "Entries since January 2025."
+        },
+        {
+          "name": "first_day",
+          "type": "date",
+          "meaning": "Day of the first gift to this receiver since January 2025."
+        },
+        {
+          "name": "last_day",
+          "type": "date",
+          "meaning": "Day of the newest gift or refund here."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Gifts, less refunds."
+        },
+        {
+          "name": "before_board_usd",
+          "type": "usd",
+          "meaning": "The part given before May 28, 2025, when Anthropic announced the board seat."
+        },
+        {
+          "name": "largest_url",
+          "type": "url",
+          "meaning": "Report with the largest gift."
+        }
+      ],
+      "note": "A person’s own gifts, not Anthropic’s. Some came before Hastings joined its board in May 2025."
+    },
+    {
+      "name": "nvidia-insider-sales",
+      "title": "Nvidia stock sold by insiders",
+      "one_row_is": "One day of stock sales by one Nvidia officer or director, as one SEC form reports it.",
+      "page": "analysis/nvidia-insider-sales",
+      "path": "data/tables/nvidia-insider-sales.csv",
+      "about": "data/tables/nvidia-insider-sales.md",
+      "rows": 323,
+      "bytes": 110739,
+      "sha256": "4f9e5de2fa80ce7785f611d3b1ab7dff77d359375ed02a59765ab58554d18b9f",
+      "key": [
+        "sale_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "insider_id"
+          ],
+          "table": "nvidia-insiders",
+          "to": [
+            "insider_id"
+          ],
+          "matched": 323,
+          "unmatched": 0,
+          "note": "The same person."
+        }
+      ],
+      "columns": [
+        {
+          "name": "sale_key",
+          "type": "id",
+          "meaning": "SEC number of the form and day of sale."
+        },
+        {
+          "name": "insider_id",
+          "type": "id",
+          "meaning": "SEC number of the person."
+        },
+        {
+          "name": "insider",
+          "type": "string",
+          "meaning": "Name in usual order."
+        },
+        {
+          "name": "insider_printed",
+          "type": "string",
+          "meaning": "Name as printed on the form."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Office in plain words."
+        },
+        {
+          "name": "office_printed",
+          "type": "string",
+          "meaning": "Office as printed. Blank for directors."
+        },
+        {
+          "name": "day",
+          "type": "date",
+          "meaning": "Day of the sale."
+        },
+        {
+          "name": "sale_lines",
+          "type": "integer",
+          "meaning": "Sale lines on the form for that day."
+        },
+        {
+          "name": "shares",
+          "type": "integer",
+          "meaning": "Shares sold, in today’s count."
+        },
+        {
+          "name": "average_price_usd",
+          "type": "usd",
+          "meaning": "Average price of one share in today’s count."
+        },
+        {
+          "name": "dollars_usd",
+          "type": "usd",
+          "meaning": "Shares times price, all lines."
+        },
+        {
+          "name": "shares_printed",
+          "type": "integer",
+          "meaning": "Shares sold as printed."
+        },
+        {
+          "name": "average_price_printed_usd",
+          "type": "usd",
+          "meaning": "Average price in the shares of the form."
+        },
+        {
+          "name": "plan",
+          "type": "string",
+          "meaning": "yes or no as the form’s box on 10b5-1 plans says. not asked for forms from before the box."
+        },
+        {
+          "name": "plan_in_a_note",
+          "type": "string",
+          "meaning": "yes if a footnote of a sale line names such a plan."
+        },
+        {
+          "name": "plan_adopted",
+          "type": "date",
+          "meaning": "Day the plan was adopted, if a footnote prints it."
+        },
+        {
+          "name": "second_copy",
+          "type": "string",
+          "meaning": "yes if a separate copy of the SEC’s forms holds the same sale lines."
+        },
+        {
+          "name": "form",
+          "type": "string",
+          "meaning": "SEC form number, with /A for an amended form."
+        },
+        {
+          "name": "filed",
+          "type": "date",
+          "meaning": "Day the form was filed."
+        },
+        {
+          "name": "accession",
+          "type": "id",
+          "meaning": "SEC number of the form."
+        },
+        {
+          "name": "repeated_by",
+          "type": "id",
+          "meaning": "SEC number of an amended form that repeats the sale."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "The form on the SEC’s site."
+        }
+      ],
+      "note": "SEC forms filed Jan. 1, 2023 to Nov. 23, 2026. Sales only: gifts, shares kept for taxes and uses of options are not sales. An amended form that repeats a sale is not counted again. Shares are in today’s count, after the ten-for-one split of June 7, 2024. Forms filed later are missing."
+    },
+    {
+      "name": "nvidia-insiders",
+      "title": "Nvidia insiders who sold stock",
+      "one_row_is": "One officer or director who sold Nvidia stock.",
+      "page": "analysis/nvidia-insider-sales",
+      "path": "data/tables/nvidia-insiders.csv",
+      "about": "data/tables/nvidia-insiders.md",
+      "rows": 18,
+      "bytes": 4857,
+      "sha256": "17330fcaa2bef8518ffce4647ede5249039a1aebb58301f80dfa0808dac35ae8",
+      "key": [
+        "insider_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "insider_id",
+          "type": "id",
+          "meaning": "SEC number of the person."
+        },
+        {
+          "name": "insider",
+          "type": "string",
+          "meaning": "Name in usual order."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Office in plain words."
+        },
+        {
+          "name": "sale_days",
+          "type": "integer",
+          "meaning": "Days with a sale."
+        },
+        {
+          "name": "filings",
+          "type": "integer",
+          "meaning": "Forms with a sale."
+        },
+        {
+          "name": "shares",
+          "type": "integer",
+          "meaning": "Shares sold, in today’s count."
+        },
+        {
+          "name": "dollars_usd",
+          "type": "usd",
+          "meaning": "Proceeds before tax."
+        },
+        {
+          "name": "planned_usd",
+          "type": "usd",
+          "meaning": "Part sold under a plan set in advance."
+        },
+        {
+          "name": "not_planned_usd",
+          "type": "usd",
+          "meaning": "Part for which the form says no plan."
+        },
+        {
+          "name": "not_asked_usd",
+          "type": "usd",
+          "meaning": "Part on forms from before the box."
+        },
+        {
+          "name": "plan_words",
+          "type": "string",
+          "meaning": "All, Part or None, of the sales for which the form asks."
+        },
+        {
+          "name": "first_sale",
+          "type": "date",
+          "meaning": "First day of sale since 2023."
+        },
+        {
+          "name": "last_sale",
+          "type": "date",
+          "meaning": "Last day of sale."
+        },
+        {
+          "name": "shares_after_last_sale",
+          "type": "integer",
+          "meaning": "All shares printed as held on the form of the last sale. Chief executive only."
+        },
+        {
+          "name": "sold_percent",
+          "type": "number",
+          "meaning": "Shares sold as a percentage of shares sold plus shares held after the last sale."
+        },
+        {
+          "name": "holding_day",
+          "type": "date",
+          "meaning": "Day of that holding."
+        },
+        {
+          "name": "newer_shares_held",
+          "type": "integer",
+          "meaning": "All shares printed as held on the newest saved form. Chief executive only."
+        },
+        {
+          "name": "newer_holding_day",
+          "type": "date",
+          "meaning": "Last day of a transaction on that form."
+        },
+        {
+          "name": "newer_filing_url",
+          "type": "url",
+          "meaning": "The newest saved form, which shows no sale."
+        },
+        {
+          "name": "last_filing_url",
+          "type": "url",
+          "meaning": "The form of the last sale."
+        }
+      ],
+      "note": "SEC forms filed Jan. 1, 2023 to Nov. 23, 2026. Sales only: gifts, shares kept for taxes and uses of options are not sales. An amended form that repeats a sale is not counted again. Shares are in today’s count, after the ten-for-one split of June 7, 2024. Shares held after the last sale are given for the chief executive alone."
+    },
+    {
+      "name": "nvidia-insider-years",
+      "title": "Nvidia insider sales by year",
+      "one_row_is": "One year of stock sales by Nvidia’s officers and directors.",
+      "page": "analysis/nvidia-insider-sales",
+      "path": "data/tables/nvidia-insider-years.csv",
+      "about": "data/tables/nvidia-insider-years.md",
+      "rows": 4,
+      "bytes": 1002,
+      "sha256": "a44d0fc792f91d69fa0fd2034b5ad32f7a5bf60a80c8d0c5e8015ea89fbcc4ac",
+      "key": [
+        "year"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "year",
+          "type": "id",
+          "meaning": "Calendar year of the sale."
+        },
+        {
+          "name": "sellers",
+          "type": "integer",
+          "meaning": "People with a sale."
+        },
+        {
+          "name": "sale_days",
+          "type": "integer",
+          "meaning": "Days of sale, counted for each person."
+        },
+        {
+          "name": "chief_usd",
+          "type": "usd",
+          "meaning": "Sales by Jensen Huang."
+        },
+        {
+          "name": "others_usd",
+          "type": "usd",
+          "meaning": "Sales by all others."
+        },
+        {
+          "name": "dollars_usd",
+          "type": "usd",
+          "meaning": "Sales by all insiders in the year, before tax."
+        },
+        {
+          "name": "last_sale",
+          "type": "date",
+          "meaning": "Last day of sale in the year."
+        },
+        {
+          "name": "gift_lines",
+          "type": "integer",
+          "meaning": "Lines for gifts given."
+        },
+        {
+          "name": "gift_shares",
+          "type": "integer",
+          "meaning": "Shares in them, today’s count."
+        },
+        {
+          "name": "other_transfer_lines",
+          "type": "integer",
+          "meaning": "Lines for other transfers out without payment (code J)."
+        },
+        {
+          "name": "other_transfer_shares",
+          "type": "integer",
+          "meaning": "Shares in them, today’s count."
+        },
+        {
+          "name": "tax_lines",
+          "type": "integer",
+          "meaning": "Lines for shares the company kept for taxes."
+        },
+        {
+          "name": "tax_shares",
+          "type": "integer",
+          "meaning": "Shares in them, today’s count."
+        },
+        {
+          "name": "tax_usd",
+          "type": "usd",
+          "meaning": "Their value on the form."
+        },
+        {
+          "name": "option_lines",
+          "type": "integer",
+          "meaning": "Lines for the use of stock options."
+        },
+        {
+          "name": "option_shares",
+          "type": "integer",
+          "meaning": "Shares in them, today’s count."
+        },
+        {
+          "name": "forms_read",
+          "type": "integer",
+          "meaning": "Insider forms filed in the year and read."
+        },
+        {
+          "name": "last_form_read",
+          "type": "date",
+          "meaning": "Filing day of the last one."
+        },
+        {
+          "name": "sale_forms_not_read",
+          "type": "integer",
+          "meaning": "Forms 4 or 5 on the SEC’s list that could not be opened."
+        },
+        {
+          "name": "last_form_listed",
+          "type": "date",
+          "meaning": "Filing day of the last form on the SEC’s list of Dec. 23, 2026."
+        }
+      ],
+      "note": "SEC forms filed Jan. 1, 2023 to Nov. 23, 2026. Sales only: gifts, shares kept for taxes and uses of options are not sales. An amended form that repeats a sale is not counted again. Shares are in today’s count, after the ten-for-one split of June 7, 2024. The columns on gifts, taxes and options are apart from the sales and never added to them."
+    },
+    {
+      "name": "nvidia-public-funds",
+      "title": "Public funds that held Nvidia",
+      "one_row_is": "One public pension fund, state fund or central bank that reported Nvidia shares.",
+      "page": "analysis/public-pensions-holding-nvidia",
+      "path": "data/tables/nvidia-public-funds.csv",
+      "about": "data/tables/nvidia-public-funds.md",
+      "rows": 64,
+      "bytes": 33153,
+      "sha256": "7d1a234889e6096ca967f86f93346df94bd4fc04b0a3124987e57bc6f03afa72",
+      "key": [
+        "filer_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "filer_id",
+          "type": "id",
+          "meaning": "SEC number of the fund."
+        },
+        {
+          "name": "fund",
+          "type": "string",
+          "meaning": "Name in plain words."
+        },
+        {
+          "name": "name_printed",
+          "type": "string",
+          "meaning": "Name as printed in the data set."
+        },
+        {
+          "name": "side",
+          "type": "id",
+          "meaning": "us for American funds, abroad for others."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "State, or country for funds abroad."
+        },
+        {
+          "name": "kind",
+          "type": "id",
+          "meaning": "pension, state or central bank."
+        },
+        {
+          "name": "kind_name",
+          "type": "string",
+          "meaning": "The kind in words."
+        },
+        {
+          "name": "day",
+          "type": "date",
+          "meaning": "Newer day of the holdings."
+        },
+        {
+          "name": "december_day",
+          "type": "date",
+          "meaning": "Day one quarter before."
+        },
+        {
+          "name": "shares",
+          "type": "integer",
+          "meaning": "Common shares held on the newer day."
+        },
+        {
+          "name": "value_usd",
+          "type": "usd",
+          "meaning": "Value in dollars on the newer day."
+        },
+        {
+          "name": "value_printed",
+          "type": "integer",
+          "meaning": "Value as printed."
+        },
+        {
+          "name": "value_unit",
+          "type": "string",
+          "meaning": "Unit that fits the printed value: dollars, thousands or unclear."
+        },
+        {
+          "name": "filed",
+          "type": "date",
+          "meaning": "Day the report was filed."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "The report on the SEC’s site."
+        },
+        {
+          "name": "december_shares",
+          "type": "integer",
+          "meaning": "Common shares held on one quarter before."
+        },
+        {
+          "name": "december_value_usd",
+          "type": "usd",
+          "meaning": "Value in dollars on one quarter before."
+        },
+        {
+          "name": "december_value_printed",
+          "type": "integer",
+          "meaning": "Value as printed."
+        },
+        {
+          "name": "december_value_unit",
+          "type": "string",
+          "meaning": "Unit that fits the printed value: dollars, thousands or unclear."
+        },
+        {
+          "name": "december_filed",
+          "type": "date",
+          "meaning": "Day the report was filed."
+        },
+        {
+          "name": "december_filing_url",
+          "type": "url",
+          "meaning": "The report on the SEC’s site."
+        },
+        {
+          "name": "counted",
+          "type": "string",
+          "meaning": "yes if the newer value can be used in sums."
+        },
+        {
+          "name": "share_change",
+          "type": "integer",
+          "meaning": "Change in shares between the two days. Blank if a number is missing, a fund took over shares of another or the report does not fit."
+        },
+        {
+          "name": "december_shares_words",
+          "type": "string",
+          "meaning": "Shares one quarter before as the page shows them: no number where the data used here have none."
+        },
+        {
+          "name": "share_change_words",
+          "type": "string",
+          "meaning": "Change as the page shows it: no number, or not comparable after a split of funds."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "Why a number is missing."
+        }
+      ],
+      "note": "SEC Form 13F data sets for March 31, 2026 and Dec. 31, 2025. The list was sorted by hand. Common shares only, no options. A blank share count means no line in the data, which is not always zero: read note. Never add the two days."
+    },
+    {
+      "name": "data-center-lobbying",
+      "title": "Clients that named data centers in lobbying reports",
+      "one_row_is": "One client whose quarterly lobbying reports named data centers.",
+      "page": "analysis/data-center-lobbying",
+      "path": "data/tables/data-center-lobbying.csv",
+      "about": "data/tables/data-center-lobbying.md",
+      "rows": 260,
+      "bytes": 62084,
+      "sha256": "11702f340db1e4994e56724a39d31b5a700306819e730b4669daaf559fc7c255",
+      "key": [
+        "client_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "client_key",
+          "type": "id",
+          "meaning": "Short key made from the client’s name."
+        },
+        {
+          "name": "client",
+          "type": "string",
+          "meaning": "Client under one name. Spellings were joined by a rule and a list checked by hand."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of client, this site’s own label."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter since 2016 with a report that names data centers."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter with such a report, through 2026 Q3."
+        },
+        {
+          "name": "quarters",
+          "type": "integer",
+          "meaning": "Number of quarters with such a report."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Number of such reports, corrections included."
+        },
+        {
+          "name": "in_newest_year",
+          "type": "string",
+          "meaning": "yes if the client named data centers in 2026."
+        },
+        {
+          "name": "main_subject",
+          "type": "string",
+          "meaning": "Subject heading under which data centers stood in most quarters."
+        },
+        {
+          "name": "subjects",
+          "type": "list",
+          "meaning": "All subject headings under which they stood."
+        },
+        {
+          "name": "names_filed",
+          "type": "integer",
+          "meaning": "Number of different spellings of the client in these reports."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "Newest of these reports."
+        }
+      ],
+      "note": "Quarterly reports for 2016 to September 2026, read Dec. 23, 2026. A client counts if a report’s description says data center in any spelling. The search of the register finds whole words, so the counts for 2026 are at least so high. New registrations are left out. A subject named is not a position. Kinds are this site’s own labels."
+    },
+    {
+      "name": "data-center-lobbying-by-year",
+      "title": "Data center lobbying by year",
+      "one_row_is": "One year of lobbying reports that named data centers.",
+      "page": "analysis/data-center-lobbying",
+      "path": "data/tables/data-center-lobbying-by-year.csv",
+      "about": "data/tables/data-center-lobbying-by-year.md",
+      "rows": 11,
+      "bytes": 694,
+      "sha256": "ef3aeccfe081ead0a1c294de1c5771615a497637e4a384e7a66bc3b5b95cb303",
+      "key": [
+        "year"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year of the reports."
+        },
+        {
+          "name": "months",
+          "type": "string",
+          "meaning": "Months covered."
+        },
+        {
+          "name": "clients",
+          "type": "integer",
+          "meaning": "Clients that named data centers."
+        },
+        {
+          "name": "clients_to_september",
+          "type": "integer",
+          "meaning": "Clients that named them in the first three quarters of the year."
+        },
+        {
+          "name": "clients_new",
+          "type": "integer",
+          "meaning": "Clients that had not named them in any earlier year since 2016."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports that named them, corrections included."
+        },
+        {
+          "name": "energy_clients",
+          "type": "integer",
+          "meaning": "Clients that named them under the heading Energy/Nuclear."
+        },
+        {
+          "name": "tax_clients",
+          "type": "integer",
+          "meaning": "Clients that named them under Taxation/Internal Revenue Code."
+        },
+        {
+          "name": "environment_clients",
+          "type": "integer",
+          "meaning": "Clients that named them under Environment/Superfund."
+        }
+      ],
+      "note": "Quarterly reports for 2016 to September 2026, read Dec. 23, 2026. A client counts if a report’s description says data center in any spelling. The search of the register finds whole words, so the counts for 2026 are at least so high. New registrations are left out. A client can appear in several years, so years must not be added. The newest year has nine months."
+    },
+    {
+      "name": "data-center-lobbying-subjects",
+      "title": "Data center lobbying by subject",
+      "one_row_is": "One subject heading of lobbying reports under which clients named data centers.",
+      "page": "analysis/data-center-lobbying",
+      "path": "data/tables/data-center-lobbying-subjects.csv",
+      "about": "data/tables/data-center-lobbying-subjects.md",
+      "rows": 37,
+      "bytes": 2388,
+      "sha256": "3be51893a7ffb2d97d80ba99cf5266656bf6d3c26d99e0579c9cff99520feac0",
+      "key": [
+        "subject_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "subject_key",
+          "type": "id",
+          "meaning": "Short key made from the subject heading."
+        },
+        {
+          "name": "subject",
+          "type": "string",
+          "meaning": "Subject heading as printed in the reports."
+        },
+        {
+          "name": "clients_2024",
+          "type": "integer",
+          "meaning": "Clients that named data centers under it in 2024."
+        },
+        {
+          "name": "clients_2025",
+          "type": "integer",
+          "meaning": "Clients that named data centers under it in 2025."
+        },
+        {
+          "name": "clients_2026",
+          "type": "integer",
+          "meaning": "Clients that named data centers under it from January to September 2026."
+        },
+        {
+          "name": "clients_all_years",
+          "type": "integer",
+          "meaning": "Different clients since 2016."
+        }
+      ],
+      "note": "Quarterly reports for 2016 to September 2026, read Dec. 23, 2026. A client counts if a report’s description says data center in any spelling. The search of the register finds whole words, so the counts for 2026 are at least so high. New registrations are left out. A client can appear under several subjects, so subjects must not be added."
+    },
+    {
+      "name": "data-center-bills",
+      "title": "Bills on data centers in this Congress",
+      "one_row_is": "One bill of the 119th Congress that names data centers in a title or official summary, from status files of Dec. 23, 2026.",
+      "page": "analysis/data-center-bills",
+      "path": "data/tables/data-center-bills.csv",
+      "about": "data/tables/data-center-bills.md",
+      "rows": 79,
+      "bytes": 55863,
+      "sha256": "93357cb02270e3d4dd5bc1af4c84558fe38a086e7872782fddb57ba91ed8b3b4",
+      "key": [
+        "bill"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "member_key"
+          ],
+          "table": "members",
+          "to": [
+            "member_key"
+          ],
+          "matched": 78,
+          "unmatched": 0,
+          "note": "The sponsor."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bill",
+          "type": "id",
+          "meaning": "Bill number in the 119th Congress."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title shown on congress.gov."
+        },
+        {
+          "name": "named_in",
+          "type": "string",
+          "meaning": "title if any title of the whole bill names data centers, else summary."
+        },
+        {
+          "name": "names_it",
+          "type": "string",
+          "meaning": "The title, or the sentence of the summary, that names them."
+        },
+        {
+          "name": "what_it_would_do",
+          "type": "string",
+          "meaning": "Main purpose in at most ten words, written by this site from the bill’s text."
+        },
+        {
+          "name": "topic",
+          "type": "string",
+          "meaning": "Main topic, this site’s own label."
+        },
+        {
+          "name": "introduced",
+          "type": "date",
+          "meaning": "Day the bill was introduced. The files read hold bills introduced through Dec. 20, 2026."
+        },
+        {
+          "name": "sponsor_id",
+          "type": "id",
+          "meaning": "Congressional Bioguide ID of the sponsor."
+        },
+        {
+          "name": "member_key",
+          "type": "id",
+          "meaning": "The site’s key for the sponsor. Blank where the site has no page."
+        },
+        {
+          "name": "sponsor",
+          "type": "string",
+          "meaning": "Name of the sponsor."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party of the sponsor."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "State of the sponsor."
+        },
+        {
+          "name": "sponsor_from",
+          "type": "string",
+          "meaning": "Party and state together."
+        },
+        {
+          "name": "cosponsors",
+          "type": "integer",
+          "meaning": "Cosponsors who have not withdrawn."
+        },
+        {
+          "name": "cosponsors_other_party",
+          "type": "integer",
+          "meaning": "Cosponsors from another party than the sponsor."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Furthest step the bill has reached."
+        },
+        {
+          "name": "status_date",
+          "type": "date",
+          "meaning": "Day it reached that step."
+        },
+        {
+          "name": "public_law",
+          "type": "string",
+          "meaning": "Number of the public law, where it became one."
+        },
+        {
+          "name": "latest_action_date",
+          "type": "date",
+          "meaning": "Day of the latest action."
+        },
+        {
+          "name": "latest_action",
+          "type": "string",
+          "meaning": "Latest action as printed."
+        },
+        {
+          "name": "identical_bills",
+          "type": "list",
+          "meaning": "Bills that the Library of Congress calls identical."
+        },
+        {
+          "name": "official_summary_out",
+          "type": "string",
+          "meaning": "yes if the Library of Congress has published a summary."
+        },
+        {
+          "name": "in_ai_bills",
+          "type": "string",
+          "meaning": "yes if the bill is in this site’s table ai-bills."
+        },
+        {
+          "name": "why_not_in_ai_bills",
+          "type": "string",
+          "meaning": "Reason it is not. That table takes titles that name AI."
+        },
+        {
+          "name": "congress_url",
+          "type": "url",
+          "meaning": "The bill on congress.gov."
+        },
+        {
+          "name": "status_file",
+          "type": "url",
+          "meaning": "Its status file at the Government Publishing Office."
+        }
+      ],
+      "note": "named_in says title or summary. Most bills introduced in 2026 have no official summary yet. The short descriptions are this site’s own."
+    },
+    {
+      "name": "oregon-data-center-tax-breaks",
+      "title": "Data centers in Oregon’s tax break lists",
+      "one_row_is": "One entry of a data center company, or of a tech company whose property is not described, in an Oregon list of property tax exemptions.",
+      "page": "analysis/data-center-tax-breaks",
+      "path": "data/tables/oregon-data-center-tax-breaks.csv",
+      "about": "data/tables/oregon-data-center-tax-breaks.md",
+      "rows": 151,
+      "bytes": 39307,
+      "sha256": "d78d0cb37468fdbd127bf529156e7bd5c8a63511dbd010cd052b3718d1987768",
+      "key": [
+        "entry_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "entry_key",
+          "type": "id",
+          "meaning": "Key of the state’s list and line of its file."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Standard: usually three to five years. Long-term rural: seven to 15 years."
+        },
+        {
+          "name": "tax_year",
+          "type": "string",
+          "meaning": "Tax year, July to June."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company under one name."
+        },
+        {
+          "name": "firm_as_listed",
+          "type": "string",
+          "meaning": "Firm as the list prints it."
+        },
+        {
+          "name": "site",
+          "type": "string",
+          "meaning": "Site as the rural list prints it. The standard lists give none."
+        },
+        {
+          "name": "data_center",
+          "type": "string",
+          "meaning": "yes, or not shown where the list does not describe the property."
+        },
+        {
+          "name": "county",
+          "type": "string",
+          "meaning": "County in Oregon, as listed."
+        },
+        {
+          "name": "zone",
+          "type": "string",
+          "meaning": "Enterprise zone, as listed."
+        },
+        {
+          "name": "exemption_years",
+          "type": "integer",
+          "meaning": "Length of the exemption in years, as listed."
+        },
+        {
+          "name": "began",
+          "type": "string",
+          "meaning": "Year or years the exemption began or is expected to begin, as listed."
+        },
+        {
+          "name": "required_jobs",
+          "type": "integer",
+          "meaning": "Full-time jobs the state requires, as the rural list prints them. Blank for the standard lists."
+        },
+        {
+          "name": "exempt_value_usd",
+          "type": "usd",
+          "meaning": "Assessed value of the exempt property. Blank where the list has none."
+        },
+        {
+          "name": "tax_not_charged_usd",
+          "type": "usd",
+          "meaning": "Property tax that would have been due, by the state’s estimate. Blank where the list has none."
+        },
+        {
+          "name": "taxed",
+          "type": "string",
+          "meaning": "yes if the list gives a sum above zero."
+        },
+        {
+          "name": "why",
+          "type": "string",
+          "meaning": "Why the entry was ruled a data center or not shown."
+        },
+        {
+          "name": "list_url",
+          "type": "url",
+          "meaning": "The state’s list."
+        }
+      ],
+      "note": "Lists of Business Oregon for tax years 2019–20 to 2025–26. The sums are the state’s estimates and leave out fees paid to local governments. The two programs are separate lists. data_center says not shown where the list does not describe the property. Those entries are not in the page’s sums."
+    },
+    {
+      "name": "oregon-tax-break-totals",
+      "title": "Oregon’s tax break programs by year",
+      "one_row_is": "One yearly Oregon list of property tax exemptions.",
+      "page": "analysis/data-center-tax-breaks",
+      "path": "data/tables/oregon-tax-break-totals.csv",
+      "about": "data/tables/oregon-tax-break-totals.md",
+      "rows": 8,
+      "bytes": 1335,
+      "sha256": "c26af4630c33aeb1557ab52c288348f322db1a71a5b1c154b0d93264feb078c5",
+      "key": [
+        "list_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "list_key",
+          "type": "id",
+          "meaning": "Key of the state’s list."
+        },
+        {
+          "name": "program",
+          "type": "string",
+          "meaning": "Standard or long-term rural. A law of 2026 (House Bill 4084) allows no new approval for a data center in the standard program until 90 days after the 2027 session of the legislature ends. A state school fee applies only to agreements signed since Sept. 24, 2023 (House Bill 2009)."
+        },
+        {
+          "name": "tax_year",
+          "type": "string",
+          "meaning": "Tax year, July to June."
+        },
+        {
+          "name": "entries",
+          "type": "integer",
+          "meaning": "Entries in the list."
+        },
+        {
+          "name": "all_usd",
+          "type": "usd",
+          "meaning": "Property tax not charged, all entries. The list of 2025–26 holds an entry for Ascentec Engineering with $9.4 million on property worth $15.1 million, probably an error of the list."
+        },
+        {
+          "name": "data_center_entries",
+          "type": "integer",
+          "meaning": "Entries ruled data centers."
+        },
+        {
+          "name": "data_center_entries_with_tax",
+          "type": "integer",
+          "meaning": "Those with a sum above zero. The rest are planned or not reported."
+        },
+        {
+          "name": "data_center_usd",
+          "type": "usd",
+          "meaning": "Property tax not charged to data centers."
+        },
+        {
+          "name": "data_center_share",
+          "type": "number",
+          "meaning": "Their share of all_usd, from 0 to 1."
+        },
+        {
+          "name": "not_shown_entries",
+          "type": "integer",
+          "meaning": "Entries of tech companies or firms whose property the list does not describe."
+        },
+        {
+          "name": "not_shown_usd",
+          "type": "usd",
+          "meaning": "Property tax not charged to those."
+        },
+        {
+          "name": "list_url",
+          "type": "url",
+          "meaning": "The state’s list."
+        }
+      ],
+      "note": "Lists of Business Oregon for tax years 2019–20 to 2025–26. The sums are the state’s estimates and leave out fees paid to local governments. The two programs are separate lists. Rows of one program can be compared over years."
+    },
+    {
+      "name": "prince-william-data-centers",
+      "title": "Data center projects in Prince William County",
+      "one_row_is": "One data center project in Prince William County, Virginia.",
+      "page": "analysis/data-center-tax-breaks",
+      "path": "data/tables/prince-william-data-centers.csv",
+      "about": "data/tables/prince-william-data-centers.md",
+      "rows": 82,
+      "bytes": 11248,
+      "sha256": "593dea78d0f9213eb9f40f77d701558330e5364db47eaa0e5d4fcd55bfc21c25",
+      "key": [
+        "campus_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "campus_key",
+          "type": "id",
+          "meaning": "The county’s number for the project."
+        },
+        {
+          "name": "campus",
+          "type": "string",
+          "meaning": "Name of the project, as listed."
+        },
+        {
+          "name": "case_name",
+          "type": "string",
+          "meaning": "Name of the zoning case, as listed."
+        },
+        {
+          "name": "case_number",
+          "type": "id",
+          "meaning": "Number of the zoning case. Several projects can share one."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Finished; planned, the county’s word for projects with approval and room left to build; or approval pending."
+        },
+        {
+          "name": "district",
+          "type": "string",
+          "meaning": "Magisterial district of the county."
+        },
+        {
+          "name": "acres",
+          "type": "number",
+          "meaning": "Acres, measured on the county’s map."
+        },
+        {
+          "name": "planned_sqft",
+          "type": "integer",
+          "meaning": "Planned gross floor area in square feet, built or not."
+        },
+        {
+          "name": "not_yet_built_sqft",
+          "type": "integer",
+          "meaning": "Part of it that is still to be built."
+        },
+        {
+          "name": "last_edited",
+          "type": "date",
+          "meaning": "Day the county last changed the entry."
+        }
+      ],
+      "note": "County list read Dec. 23, 2026, changed almost daily. A planned building may never be built. The county calls these campuses. The county’s word planned also covers projects that already hold finished buildings."
+    },
+    {
+      "name": "prince-william-data-center-status",
+      "title": "Data center buildings in Prince William County",
+      "one_row_is": "One status of data center buildings in Prince William County, Virginia.",
+      "page": "analysis/data-center-tax-breaks",
+      "path": "data/tables/prince-william-data-center-status.csv",
+      "about": "data/tables/prince-william-data-center-status.md",
+      "rows": 4,
+      "bytes": 395,
+      "sha256": "7f6e9e7415598936ec3c3e5b51b51624e2f20e231d275e6e970d17ffc13b7215",
+      "key": [
+        "status_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "status_key",
+          "type": "id",
+          "meaning": "Short key of the status."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "Status in plain words."
+        },
+        {
+          "name": "county_word",
+          "type": "string",
+          "meaning": "The county’s own word."
+        },
+        {
+          "name": "buildings",
+          "type": "integer",
+          "meaning": "Number of buildings."
+        },
+        {
+          "name": "buildings_sqft",
+          "type": "integer",
+          "meaning": "Gross floor area in square feet, all of these buildings. For finished ones mostly from tax assessments, for the others from permits and plans."
+        },
+        {
+          "name": "buildings_without_size",
+          "type": "integer",
+          "meaning": "Buildings for which the county gives no size."
+        },
+        {
+          "name": "last_edited",
+          "type": "date",
+          "meaning": "Day the county last changed one of these entries."
+        }
+      ],
+      "note": "County list read Dec. 23, 2026, changed almost daily. A planned building may never be built. Sizes of finished buildings come mostly from tax assessments, the others from permits and plans."
+    },
+    {
+      "name": "anthropic-outside-lobbyists",
+      "title": "Anthropic’s outside lobbyists",
+      "one_row_is": "One person an outside firm named as lobbyist for Anthropic since 2025.",
+      "page": "analysis/anthropics-lobbyists-other-clients",
+      "path": "data/tables/anthropic-outside-lobbyists.csv",
+      "about": "data/tables/anthropic-outside-lobbyists.md",
+      "rows": 36,
+      "bytes": 7165,
+      "sha256": "2cea108b2c3ca7799a6851b56a70827b679967ff6eee3124c785e3ba7e27ea0b",
+      "key": [
+        "lobbyist_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "lobbyist_id",
+          "type": "id",
+          "meaning": "Number of the person in the lobbying register."
+        },
+        {
+          "name": "lobbyist",
+          "type": "string",
+          "meaning": "Name as printed."
+        },
+        {
+          "name": "firm",
+          "type": "string",
+          "meaning": "Outside firm that files the reports."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter counted."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter counted."
+        },
+        {
+          "name": "quarters",
+          "type": "integer",
+          "meaning": "Quarters with a report for Anthropic that names the person."
+        },
+        {
+          "name": "other_clients",
+          "type": "integer",
+          "meaning": "Other clients in those quarters."
+        },
+        {
+          "name": "other_clients_latest",
+          "type": "integer",
+          "meaning": "Other clients in 2026 Q3. Blank if not named for Anthropic then."
+        },
+        {
+          "name": "technology_clients",
+          "type": "string",
+          "meaning": "Companies of the page’s list among them."
+        },
+        {
+          "name": "technology_count",
+          "type": "integer",
+          "meaning": "How many companies of that list there are."
+        },
+        {
+          "name": "private_clients",
+          "type": "integer",
+          "meaning": "Private persons among the other clients."
+        },
+        {
+          "name": "anthropic_report_url",
+          "type": "url",
+          "meaning": "Latest report for Anthropic that names the person."
+        }
+      ],
+      "note": "Federal lobbying reports, 2025 Q1 to 2026 Q3, posted by Dec. 23, 2026. A client counts when the same firm’s report for the same quarter names the same person. Sharing a lobbyist is usual and shows no conflict. Private persons among the clients are only counted."
+    },
+    {
+      "name": "anthropic-lobbyist-clients",
+      "title": "Other clients of Anthropic’s lobbyists",
+      "one_row_is": "One other client for which the same firm named one of Anthropic’s outside lobbyists.",
+      "page": "analysis/anthropics-lobbyists-other-clients",
+      "path": "data/tables/anthropic-lobbyist-clients.csv",
+      "about": "data/tables/anthropic-lobbyist-clients.md",
+      "rows": 1399,
+      "bytes": 333292,
+      "sha256": "907a5d55f7550e43bfc30f42e0496b64e2855c02b88fe435d29938731aef3369",
+      "key": [
+        "row_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "lobbyist_id"
+          ],
+          "table": "anthropic-outside-lobbyists",
+          "to": [
+            "lobbyist_id"
+          ],
+          "matched": 1399,
+          "unmatched": 0,
+          "note": "The same person."
+        }
+      ],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "Person and client."
+        },
+        {
+          "name": "lobbyist_id",
+          "type": "id",
+          "meaning": "Number of the person in the lobbying register."
+        },
+        {
+          "name": "lobbyist",
+          "type": "string",
+          "meaning": "Name as printed."
+        },
+        {
+          "name": "firm",
+          "type": "string",
+          "meaning": "Outside firm that files the reports."
+        },
+        {
+          "name": "client",
+          "type": "string",
+          "meaning": "Client as printed on the latest report."
+        },
+        {
+          "name": "technology_company",
+          "type": "string",
+          "meaning": "Name on the page’s list of technology companies. Blank for others."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter counted."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter counted."
+        },
+        {
+          "name": "quarters",
+          "type": "integer",
+          "meaning": "Quarters with both clients."
+        },
+        {
+          "name": "quarters_named",
+          "type": "string",
+          "meaning": "List of the quarters with both clients."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "Reports for the client that name the person."
+        },
+        {
+          "name": "latest_report_url",
+          "type": "url",
+          "meaning": "Latest report for the client that names the person."
+        }
+      ],
+      "note": "Federal lobbying reports, 2025 Q1 to 2026 Q3, posted by Dec. 23, 2026. A client counts when the same firm’s report for the same quarter names the same person. Sharing a lobbyist is usual and shows no conflict. Clients who are private persons have no row."
+    },
+    {
+      "name": "anthropic-firms-technology-clients",
+      "title": "Technology companies at Anthropic’s firms",
+      "one_row_is": "One technology company and one lobbying firm that also works for Anthropic, or a company that shares neither.",
+      "page": "analysis/anthropics-lobbyists-other-clients",
+      "path": "data/tables/anthropic-firms-technology-clients.csv",
+      "about": "data/tables/anthropic-firms-technology-clients.md",
+      "rows": 33,
+      "bytes": 8198,
+      "sha256": "e0915290554a37d2346fe32f14c78c2ab9c421c1f6d141b0b65f93af9ed21a4c",
+      "key": [
+        "tie_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "tie_key",
+          "type": "id",
+          "meaning": "Company and register number of the firm."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Technology company."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "What the company makes or sells."
+        },
+        {
+          "name": "firm",
+          "type": "string",
+          "meaning": "Lobbying firm. Blank if none is shared."
+        },
+        {
+          "name": "tie",
+          "type": "string",
+          "meaning": "Same lobbyist, Same firm only or Neither."
+        },
+        {
+          "name": "lobbyists_shared",
+          "type": "integer",
+          "meaning": "People named for both."
+        },
+        {
+          "name": "lobbyists",
+          "type": "string",
+          "meaning": "Names of the people named for both."
+        },
+        {
+          "name": "quarters_same_lobbyist",
+          "type": "integer",
+          "meaning": "Quarters in which one person was named for both."
+        },
+        {
+          "name": "quarters_same_firm",
+          "type": "integer",
+          "meaning": "Quarters in which the firm reported for both."
+        },
+        {
+          "name": "first_quarter",
+          "type": "string",
+          "meaning": "First quarter counted."
+        },
+        {
+          "name": "last_quarter",
+          "type": "string",
+          "meaning": "Last quarter counted."
+        },
+        {
+          "name": "owns_anthropic_stake",
+          "type": "string",
+          "meaning": "Yes if the site’s shareholder table has a record."
+        },
+        {
+          "name": "stake_recorded",
+          "type": "string",
+          "meaning": "Date of that record, not of the lobbying."
+        },
+        {
+          "name": "stake_source",
+          "type": "url",
+          "meaning": "Source of that record."
+        },
+        {
+          "name": "report_url",
+          "type": "url",
+          "meaning": "Latest report for the company."
+        }
+      ],
+      "note": "Federal lobbying reports, 2025 Q1 to 2026 Q3, posted by Dec. 23, 2026. A client counts when the same firm’s report for the same quarter names the same person. Sharing a lobbyist is usual and shows no conflict. The list of companies was chosen by hand. A stake is one recorded in lab-shareholders."
+    },
+    {
+      "name": "outside-lobbyist-client-counts",
+      "title": "Clients of outside lobbyists, by company",
+      "one_row_is": "One company, with the number of other clients its outside lobbyists have.",
+      "page": "analysis/anthropics-lobbyists-other-clients",
+      "path": "data/tables/outside-lobbyist-client-counts.csv",
+      "about": "data/tables/outside-lobbyist-client-counts.md",
+      "rows": 23,
+      "bytes": 1671,
+      "sha256": "04b20fde7a01e46fbf7cb00afcca7477e9d5da7b099f072e823150c51fa8f670",
+      "key": [
+        "company"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "company",
+          "type": "id",
+          "meaning": "Company whose outside lobbyists are counted."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "Kind of company, as in ai-lobbying-filings."
+        },
+        {
+          "name": "quarter",
+          "type": "string",
+          "meaning": "Quarter the counts are for."
+        },
+        {
+          "name": "outside_lobbyists",
+          "type": "integer",
+          "meaning": "People outside firms name for it."
+        },
+        {
+          "name": "with_other_clients",
+          "type": "integer",
+          "meaning": "Of them, people with at least one other client at the same firm."
+        },
+        {
+          "name": "median_other_clients",
+          "type": "number",
+          "meaning": "Middle value of the number of other clients."
+        },
+        {
+          "name": "fewest",
+          "type": "integer",
+          "meaning": "Smallest number of other clients."
+        },
+        {
+          "name": "most",
+          "type": "integer",
+          "meaning": "Largest number of other clients."
+        },
+        {
+          "name": "firms",
+          "type": "integer",
+          "meaning": "Outside firms in the quarter."
+        }
+      ],
+      "note": "Federal lobbying reports, 2025 Q1 to 2026 Q3, posted by Dec. 23, 2026. A client counts when the same firm’s report for the same quarter names the same person. Sharing a lobbyist is usual and shows no conflict. The median is the middle value. The last row covers all people at outside firms in the register."
+    },
+    {
+      "name": "foreign-technology-lobbying",
+      "title": "Lobbying by technology companies abroad",
+      "one_row_is": "One Chinese technology company, chip maker abroad or joint venture that reports federal lobbying.",
+      "page": "analysis/chinese-tech-lobbying",
+      "path": "data/tables/foreign-technology-lobbying.csv",
+      "about": "data/tables/foreign-technology-lobbying.md",
+      "rows": 29,
+      "bytes": 17390,
+      "sha256": "5653b2037d26ed4e6c47c8afcc1128d928ad4a5fc8a2ad9ef672299db31d1425",
+      "key": [
+        "company"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "company",
+          "type": "id",
+          "meaning": "Company, with its units."
+        },
+        {
+          "name": "group",
+          "type": "id",
+          "meaning": "china, joint venture or chips abroad."
+        },
+        {
+          "name": "group_name",
+          "type": "string",
+          "meaning": "The group in words."
+        },
+        {
+          "name": "makes",
+          "type": "string",
+          "meaning": "What it makes or runs."
+        },
+        {
+          "name": "home",
+          "type": "string",
+          "meaning": "Home as its record gives it."
+        },
+        {
+          "name": "owner",
+          "type": "string",
+          "meaning": "Owners as the record gives them: all where their parts make 100 percent, otherwise the largest. Blank if none outside the group is named."
+        },
+        {
+          "name": "home_source",
+          "type": "url",
+          "meaning": "Record of the home."
+        },
+        {
+          "name": "owner_source",
+          "type": "url",
+          "meaning": "Record of the owners."
+        },
+        {
+          "name": "own_lobbying",
+          "type": "string",
+          "meaning": "Yes if it filed an own report with activity."
+        },
+        {
+          "name": "own_2021",
+          "type": "usd",
+          "meaning": "Own reported spending in 2021. Blank without an active report."
+        },
+        {
+          "name": "own_2022",
+          "type": "usd",
+          "meaning": "Own reported spending in 2022. Blank without an active report."
+        },
+        {
+          "name": "own_2023",
+          "type": "usd",
+          "meaning": "Own reported spending in 2023. Blank without an active report."
+        },
+        {
+          "name": "own_2024",
+          "type": "usd",
+          "meaning": "Own reported spending in 2024. Blank without an active report."
+        },
+        {
+          "name": "own_2025",
+          "type": "usd",
+          "meaning": "Own reported spending in 2025. Blank without an active report."
+        },
+        {
+          "name": "own_2026",
+          "type": "usd",
+          "meaning": "Own reported spending in 2026. Blank without an active report."
+        },
+        {
+          "name": "firms_2021",
+          "type": "usd",
+          "meaning": "Income outside firms reported in 2021."
+        },
+        {
+          "name": "firms_2022",
+          "type": "usd",
+          "meaning": "Income outside firms reported in 2022."
+        },
+        {
+          "name": "firms_2023",
+          "type": "usd",
+          "meaning": "Income outside firms reported in 2023."
+        },
+        {
+          "name": "firms_2024",
+          "type": "usd",
+          "meaning": "Income outside firms reported in 2024."
+        },
+        {
+          "name": "firms_2025",
+          "type": "usd",
+          "meaning": "Income outside firms reported in 2025."
+        },
+        {
+          "name": "firms_2026",
+          "type": "usd",
+          "meaning": "Income outside firms reported in 2026."
+        },
+        {
+          "name": "own_2021_words",
+          "type": "string",
+          "meaning": "Own spending in 2021 in words."
+        },
+        {
+          "name": "firms_2021_words",
+          "type": "string",
+          "meaning": "Firms’ income in 2021 in words."
+        },
+        {
+          "name": "own_2022_words",
+          "type": "string",
+          "meaning": "Own spending in 2022 in words."
+        },
+        {
+          "name": "firms_2022_words",
+          "type": "string",
+          "meaning": "Firms’ income in 2022 in words."
+        },
+        {
+          "name": "own_2023_words",
+          "type": "string",
+          "meaning": "Own spending in 2023 in words."
+        },
+        {
+          "name": "firms_2023_words",
+          "type": "string",
+          "meaning": "Firms’ income in 2023 in words."
+        },
+        {
+          "name": "own_2024_words",
+          "type": "string",
+          "meaning": "Own spending in 2024 in words."
+        },
+        {
+          "name": "firms_2024_words",
+          "type": "string",
+          "meaning": "Firms’ income in 2024 in words."
+        },
+        {
+          "name": "own_2025_words",
+          "type": "string",
+          "meaning": "Own spending in 2025 in words."
+        },
+        {
+          "name": "firms_2025_words",
+          "type": "string",
+          "meaning": "Firms’ income in 2025 in words."
+        },
+        {
+          "name": "own_2026_words",
+          "type": "string",
+          "meaning": "Own spending in 2026 in words."
+        },
+        {
+          "name": "firms_2026_words",
+          "type": "string",
+          "meaning": "Firms’ income in 2026 in words."
+        },
+        {
+          "name": "latest_report_url",
+          "type": "url",
+          "meaning": "Latest own report, or the latest of a firm."
+        },
+        {
+          "name": "place",
+          "type": "integer",
+          "meaning": "Order on the page: group, then own spending in 2025."
+        }
+      ],
+      "note": "Federal lobbying reports, 2021 Q1 to 2026 Q3, posted by Dec. 23, 2026. The report posted last counts. Never add own spending and firms’ income. Reports marked no activity add nothing. 2026 has three quarters. Home and owner as the linked record gives them, some of them years old."
+    },
+    {
+      "name": "foreign-technology-lobbying-years",
+      "title": "Lobbying from abroad, by year",
+      "one_row_is": "One such company in one year.",
+      "page": "analysis/chinese-tech-lobbying",
+      "path": "data/tables/foreign-technology-lobbying-years.csv",
+      "about": "data/tables/foreign-technology-lobbying-years.md",
+      "rows": 119,
+      "bytes": 21747,
+      "sha256": "638b7ed487c511f6b0b09cb148e5986c1b65faba8c1a5fe75a19f82404cb8172",
+      "key": [
+        "company_year"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "foreign-technology-lobbying",
+          "to": [
+            "company"
+          ],
+          "matched": 119,
+          "unmatched": 0,
+          "note": "The same company."
+        }
+      ],
+      "columns": [
+        {
+          "name": "company_year",
+          "type": "id",
+          "meaning": "Company and year."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company the lobbying is for."
+        },
+        {
+          "name": "group",
+          "type": "id",
+          "meaning": "china, joint venture or chips abroad."
+        },
+        {
+          "name": "group_name",
+          "type": "string",
+          "meaning": "The group in words."
+        },
+        {
+          "name": "year",
+          "type": "id",
+          "meaning": "Year of the reports."
+        },
+        {
+          "name": "months",
+          "type": "integer",
+          "meaning": "Months covered: 9 in 2026."
+        },
+        {
+          "name": "own_filed",
+          "type": "string",
+          "meaning": "yes if there is an own report with activity."
+        },
+        {
+          "name": "own_usd",
+          "type": "usd",
+          "meaning": "Own reported spending."
+        },
+        {
+          "name": "own_first_nine_months_usd",
+          "type": "usd",
+          "meaning": "The part for January to September."
+        },
+        {
+          "name": "own_reports",
+          "type": "integer",
+          "meaning": "Own reports with activity."
+        },
+        {
+          "name": "own_reports_no_activity",
+          "type": "integer",
+          "meaning": "Own reports marked no activity."
+        },
+        {
+          "name": "own_printed_no_activity_usd",
+          "type": "usd",
+          "meaning": "Amounts printed on those. In no total."
+        },
+        {
+          "name": "firms_usd",
+          "type": "usd",
+          "meaning": "Income outside firms reported."
+        },
+        {
+          "name": "firms",
+          "type": "integer",
+          "meaning": "Outside firms with activity."
+        },
+        {
+          "name": "firms_reports",
+          "type": "integer",
+          "meaning": "Reports of outside firms, those without activity included."
+        },
+        {
+          "name": "subcontract_usd",
+          "type": "usd",
+          "meaning": "Income of firms hired by another firm. In no total."
+        },
+        {
+          "name": "latest_own_report_url",
+          "type": "url",
+          "meaning": "Latest own report of the year."
+        }
+      ],
+      "note": "Federal lobbying reports, 2021 Q1 to 2026 Q3, posted by Dec. 23, 2026. The report posted last counts. Never add own spending and firms’ income. Reports marked no activity add nothing. 2026 has three quarters. The group china leaves out the TikTok joint venture and chip makers elsewhere."
+    },
+    {
+      "name": "foreign-technology-lobbying-reports",
+      "title": "Lobbying from abroad, every report",
+      "one_row_is": "One quarterly lobbying report for such a company.",
+      "page": "analysis/chinese-tech-lobbying",
+      "path": "data/tables/foreign-technology-lobbying-reports.csv",
+      "about": "data/tables/foreign-technology-lobbying-reports.md",
+      "rows": 1526,
+      "bytes": 414767,
+      "sha256": "138d761fbc5d2bbaa435a2d79b2bfea7afecc978cf01dfcbeddeaea27f45137a",
+      "key": [
+        "filing_uuid"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company"
+          ],
+          "table": "foreign-technology-lobbying",
+          "to": [
+            "company"
+          ],
+          "matched": 1526,
+          "unmatched": 0,
+          "note": "The same company."
+        }
+      ],
+      "columns": [
+        {
+          "name": "filing_uuid",
+          "type": "id",
+          "meaning": "Number of the report in the register."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Company the lobbying is for."
+        },
+        {
+          "name": "group",
+          "type": "id",
+          "meaning": "china, joint venture or chips abroad."
+        },
+        {
+          "name": "filer",
+          "type": "string",
+          "meaning": "company, outside firm or subcontractor."
+        },
+        {
+          "name": "registrant",
+          "type": "string",
+          "meaning": "Who filed, as printed."
+        },
+        {
+          "name": "client_as_filed",
+          "type": "string",
+          "meaning": "Client as printed on the report."
+        },
+        {
+          "name": "year",
+          "type": "id",
+          "meaning": "Calendar year of the reports."
+        },
+        {
+          "name": "quarter",
+          "type": "string",
+          "meaning": "Quarter the report covers."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Expenses of the company or income of the firm."
+        },
+        {
+          "name": "amount_state",
+          "type": "string",
+          "meaning": "amount, less than $5,000 or no activity."
+        },
+        {
+          "name": "printed_no_activity_usd",
+          "type": "usd",
+          "meaning": "Amount printed on a report marked no activity."
+        },
+        {
+          "name": "posted",
+          "type": "date",
+          "meaning": "Day the report was posted."
+        },
+        {
+          "name": "replaced",
+          "type": "integer",
+          "meaning": "Earlier versions it replaces."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "Printed form of the report at lda.gov."
+        }
+      ],
+      "note": "Federal lobbying reports, 2021 Q1 to 2026 Q3, posted by Dec. 23, 2026. The report posted last counts. Never add own spending and firms’ income. Reports marked no activity add nothing. 2026 has three quarters. Firms working for another firm are marked subcontractor."
+    },
+    {
+      "name": "ai-company-offices-by-year",
+      "title": "Offices AI companies name, by year",
+      "one_row_is": "One AI company in one year, with the number of lobbying reports that name each group of offices.",
+      "page": "analysis/offices-ai-companies-lobby",
+      "path": "data/tables/ai-company-offices-by-year.csv",
+      "about": "data/tables/ai-company-offices-by-year.md",
+      "rows": 117,
+      "bytes": 26759,
+      "sha256": "5f47ff32bb84d396cf3da67492f3b4c821fdb99706731d5ca63405c0921a571c",
+      "key": [
+        "company_year"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "company_year",
+          "type": "id",
+          "meaning": "Company and year."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "AI company as in ai-lobbying-filings."
+        },
+        {
+          "name": "company_kind",
+          "type": "string",
+          "meaning": "Kind of company, as in ai-lobbying-filings."
+        },
+        {
+          "name": "year",
+          "type": "id",
+          "meaning": "Calendar year of the reports."
+        },
+        {
+          "name": "months",
+          "type": "integer",
+          "meaning": "Months covered: 9 in 2026."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "All reports with activity."
+        },
+        {
+          "name": "own_reports",
+          "type": "integer",
+          "meaning": "Of them, reports by the company itself."
+        },
+        {
+          "name": "congress",
+          "type": "integer",
+          "meaning": "Reports naming the House or the Senate."
+        },
+        {
+          "name": "commerce",
+          "type": "integer",
+          "meaning": "Reports naming the Commerce Department or a bureau of it."
+        },
+        {
+          "name": "white_house",
+          "type": "integer",
+          "meaning": "Reports naming a White House office."
+        },
+        {
+          "name": "security_council",
+          "type": "integer",
+          "meaning": "Reports naming the National Security Council."
+        },
+        {
+          "name": "security_council_words",
+          "type": "string",
+          "meaning": "Reports naming the National Security Council, in words."
+        },
+        {
+          "name": "treasury",
+          "type": "integer",
+          "meaning": "Reports naming the Treasury or a bureau of it."
+        },
+        {
+          "name": "defense",
+          "type": "integer",
+          "meaning": "Reports naming the Defense Department or a part of it."
+        },
+        {
+          "name": "energy",
+          "type": "integer",
+          "meaning": "Reports naming the Energy Department."
+        },
+        {
+          "name": "state",
+          "type": "integer",
+          "meaning": "Reports naming the State Department or USAID."
+        },
+        {
+          "name": "other_offices",
+          "type": "integer",
+          "meaning": "Reports naming any other office."
+        },
+        {
+          "name": "beyond_congress",
+          "type": "integer",
+          "meaning": "Reports naming any office besides Congress."
+        },
+        {
+          "name": "congress_only",
+          "type": "integer",
+          "meaning": "Reports naming Congress only."
+        },
+        {
+          "name": "no_office",
+          "type": "integer",
+          "meaning": "Reports naming no office."
+        },
+        {
+          "name": "beyond_percent",
+          "type": "number",
+          "meaning": "Percent of reports that name an office besides Congress."
+        },
+        {
+          "name": "latest_report_url",
+          "type": "url",
+          "meaning": "Latest report, the company’s own if there is one."
+        }
+      ],
+      "note": "Counts of reports from ai-lobbying-filings and ai-lobbying-issues. A report names an office for the whole quarter and shows no meeting. One report can name several offices, so never add the columns. 2026 has three quarters. Advocacy groups are left out."
+    },
+    {
+      "name": "ai-company-offices-as-printed",
+      "title": "Offices AI companies name, as printed",
+      "one_row_is": "One federal office named in one AI company’s lobbying reports of one year.",
+      "page": "analysis/offices-ai-companies-lobby",
+      "path": "data/tables/ai-company-offices-as-printed.csv",
+      "about": "data/tables/ai-company-offices-as-printed.md",
+      "rows": 1833,
+      "bytes": 364921,
+      "sha256": "4f93755215d703f22d16fac524ab5cbc8d9c62eaaa61498dbb1dab8b084b81e9",
+      "key": [
+        "row_key"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "Company, year and office."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "AI company the reports are for."
+        },
+        {
+          "name": "year",
+          "type": "id",
+          "meaning": "Calendar year of the reports."
+        },
+        {
+          "name": "office",
+          "type": "string",
+          "meaning": "Office as the register prints it."
+        },
+        {
+          "name": "office_group",
+          "type": "id",
+          "meaning": "Group used on the page, or other."
+        },
+        {
+          "name": "reports_naming",
+          "type": "integer",
+          "meaning": "Reports that name it."
+        },
+        {
+          "name": "own_reports_naming",
+          "type": "integer",
+          "meaning": "Of them, the company’s own."
+        },
+        {
+          "name": "reports",
+          "type": "integer",
+          "meaning": "All reports of the company in the year."
+        },
+        {
+          "name": "latest_report_url",
+          "type": "url",
+          "meaning": "Latest report that names it."
+        }
+      ],
+      "note": "Counts of reports from ai-lobbying-filings and ai-lobbying-issues. A report names an office for the whole quarter and shows no meeting. One report can name several offices, so never add the columns. 2026 has three quarters. Office names as the register prints them."
+    },
+    {
+      "name": "big-tech-spending-reports",
+      "title": "Big tech spending on property, by report",
+      "one_row_is": "One amount a company reported for property and equipment: a fiscal year, or the months since.",
+      "page": "analysis/big-tech-building-spending",
+      "path": "data/tables/big-tech-spending-reports.csv",
+      "about": "data/tables/big-tech-spending-reports.md",
+      "rows": 32,
+      "bytes": 12131,
+      "sha256": "a1cf139b0674b5fa72bba84802bc91f1756f7e93d4a4a2a82db9e431ab6bc2ce",
+      "key": [
+        "spend_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "company_id"
+          ],
+          "table": "big-tech-spending-by-company",
+          "to": [
+            "company_id"
+          ],
+          "matched": 32,
+          "unmatched": 0,
+          "note": "The same company."
+        }
+      ],
+      "columns": [
+        {
+          "name": "spend_key",
+          "type": "id",
+          "meaning": "Company number and fiscal year, or since and the last day."
+        },
+        {
+          "name": "company_id",
+          "type": "id",
+          "meaning": "SEC number of the company."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Name in plain words."
+        },
+        {
+          "name": "period",
+          "type": "string",
+          "meaning": "Fiscal year or months in words."
+        },
+        {
+          "name": "period_kind",
+          "type": "string",
+          "meaning": "year for a full fiscal year, since for the months after it."
+        },
+        {
+          "name": "fiscal_year",
+          "type": "id",
+          "meaning": "Year in which the fiscal year ends."
+        },
+        {
+          "name": "start",
+          "type": "date",
+          "meaning": "First day of the period."
+        },
+        {
+          "name": "end",
+          "type": "date",
+          "meaning": "Last day of the period."
+        },
+        {
+          "name": "months",
+          "type": "integer",
+          "meaning": "Length in months."
+        },
+        {
+          "name": "amount_usd",
+          "type": "usd",
+          "meaning": "Cash paid, from the newest report that prints the period."
+        },
+        {
+          "name": "first_reported_usd",
+          "type": "usd",
+          "meaning": "The amount in the first report that prints it."
+        },
+        {
+          "name": "restated",
+          "type": "string",
+          "meaning": "yes if the two differ."
+        },
+        {
+          "name": "year_before_usd",
+          "type": "usd",
+          "meaning": "The same months one year before. For since rows only."
+        },
+        {
+          "name": "line",
+          "type": "string",
+          "meaning": "Name of the line as the report prints it."
+        },
+        {
+          "name": "line_read_in",
+          "type": "string",
+          "meaning": "this report, or the report before where the newest is not in the SEC’s line data yet."
+        },
+        {
+          "name": "tag",
+          "type": "string",
+          "meaning": "The SEC’s label for the line."
+        },
+        {
+          "name": "form",
+          "type": "string",
+          "meaning": "10-K for a yearly report, 10-Q for a quarterly one."
+        },
+        {
+          "name": "filed",
+          "type": "date",
+          "meaning": "Day the report was filed."
+        },
+        {
+          "name": "accession",
+          "type": "id",
+          "meaning": "SEC number of the report."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "The report on the SEC’s site."
+        }
+      ],
+      "note": "Cash paid for property and equipment. Not all of it is for AI, and assets under finance leases are not in it. Microsoft’s fiscal year ends in June, Oracle’s in May. Never add a fiscal year to the months since."
+    },
+    {
+      "name": "big-tech-spending-by-company",
+      "title": "Big tech spending on property, by company",
+      "one_row_is": "One of five technology companies, with its spending on property and equipment by fiscal year.",
+      "page": "analysis/big-tech-building-spending",
+      "path": "data/tables/big-tech-spending-by-company.csv",
+      "about": "data/tables/big-tech-spending-by-company.md",
+      "rows": 5,
+      "bytes": 2456,
+      "sha256": "207da2ea59537c3bed95716d8241bfa3469b103d8efb8e2a71b9069de5dd9c88",
+      "key": [
+        "company_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "company_id",
+          "type": "id",
+          "meaning": "SEC number of the company."
+        },
+        {
+          "name": "company",
+          "type": "string",
+          "meaning": "Name in plain words."
+        },
+        {
+          "name": "year_ends_in",
+          "type": "string",
+          "meaning": "Month in which the fiscal year ends."
+        },
+        {
+          "name": "fiscal_2021_usd",
+          "type": "usd",
+          "meaning": "Cash paid in fiscal 2021."
+        },
+        {
+          "name": "fiscal_2022_usd",
+          "type": "usd",
+          "meaning": "Cash paid in fiscal 2022."
+        },
+        {
+          "name": "fiscal_2023_usd",
+          "type": "usd",
+          "meaning": "Cash paid in fiscal 2023."
+        },
+        {
+          "name": "fiscal_2024_usd",
+          "type": "usd",
+          "meaning": "Cash paid in fiscal 2024."
+        },
+        {
+          "name": "fiscal_2025_usd",
+          "type": "usd",
+          "meaning": "Cash paid in fiscal 2025."
+        },
+        {
+          "name": "fiscal_2026_usd",
+          "type": "usd",
+          "meaning": "Cash paid in fiscal 2026. Blank if the year is not over."
+        },
+        {
+          "name": "fiscal_2026_shown",
+          "type": "string",
+          "meaning": "Fiscal 2026 in words, for the page."
+        },
+        {
+          "name": "newest_fiscal_year",
+          "type": "id",
+          "meaning": "The last full fiscal year."
+        },
+        {
+          "name": "since_start",
+          "type": "date",
+          "meaning": "First day after it."
+        },
+        {
+          "name": "since_end",
+          "type": "date",
+          "meaning": "Last day of the newest quarterly report."
+        },
+        {
+          "name": "since_months",
+          "type": "integer",
+          "meaning": "Months between the two days."
+        },
+        {
+          "name": "since_usd",
+          "type": "usd",
+          "meaning": "Cash paid in these months."
+        },
+        {
+          "name": "since_year_before_usd",
+          "type": "usd",
+          "meaning": "Cash paid in the same months one year before."
+        },
+        {
+          "name": "twelve_months_usd",
+          "type": "usd",
+          "meaning": "Cash paid in the latest twelve months, worked out."
+        },
+        {
+          "name": "twelve_months_end",
+          "type": "date",
+          "meaning": "Last day of the twelve months."
+        },
+        {
+          "name": "per_hour_usd",
+          "type": "usd",
+          "meaning": "The twelve months divided by the hours of a year."
+        },
+        {
+          "name": "reports_used",
+          "type": "integer",
+          "meaning": "Number of reports behind the fiscal 2021 amount and the twelve months."
+        },
+        {
+          "name": "printed_twelve_months_usd",
+          "type": "usd",
+          "meaning": "The twelve months as the company prints them in its earnings release, where found."
+        },
+        {
+          "name": "printed_url",
+          "type": "url",
+          "meaning": "The earnings release."
+        },
+        {
+          "name": "finance_leases_2026_usd",
+          "type": "usd",
+          "meaning": "Assets added by finance lease in fiscal 2026. For Microsoft only."
+        },
+        {
+          "name": "newest_filed",
+          "type": "date",
+          "meaning": "Day the newest report was filed."
+        },
+        {
+          "name": "newest_filing_url",
+          "type": "url",
+          "meaning": "The newest report on the SEC’s site."
+        }
+      ],
+      "note": "Cash paid for property and equipment. Not all of it is for AI, and assets under finance leases are not in it. Microsoft’s fiscal year ends in June, Oracle’s in May. The twelve months are the last full year, less its first months, plus the same months of the current year."
+    },
+    {
+      "name": "ai-lab-named-pools",
+      "title": "Private pools named after AI labs",
+      "one_row_is": "One private pool with Anthropic, OpenAI or xAI in its name that filed a Form D notice.",
+      "page": "analysis/pools-named-after-ai-labs",
+      "path": "data/tables/ai-lab-named-pools.csv",
+      "about": "data/tables/ai-lab-named-pools.md",
+      "rows": 208,
+      "bytes": 66372,
+      "sha256": "696356cbb93b3104fd41fbb55b84dfe3468b5c85bae71f6f11fb172113c866f5",
+      "key": [
+        "pool_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "lab"
+          ],
+          "table": "ai-lab-pools-by-lab",
+          "to": [
+            "lab"
+          ],
+          "matched": 208,
+          "unmatched": 0,
+          "note": "The AI company in the name."
+        }
+      ],
+      "columns": [
+        {
+          "name": "pool_id",
+          "type": "id",
+          "meaning": "SEC number of the pool."
+        },
+        {
+          "name": "pool",
+          "type": "string",
+          "meaning": "Name as the SEC’s data print it."
+        },
+        {
+          "name": "lab",
+          "type": "string",
+          "meaning": "The AI company in the name."
+        },
+        {
+          "name": "group_id",
+          "type": "id",
+          "meaning": "pool, own fund, other use or letters."
+        },
+        {
+          "name": "group",
+          "type": "string",
+          "meaning": "The group in words."
+        },
+        {
+          "name": "counted",
+          "type": "string",
+          "meaning": "yes if the pool is in the totals."
+        },
+        {
+          "name": "first_filed",
+          "type": "date",
+          "meaning": "Day of the first notice found since 2023."
+        },
+        {
+          "name": "first_month",
+          "type": "string",
+          "meaning": "Month of that day."
+        },
+        {
+          "name": "last_read",
+          "type": "date",
+          "meaning": "Day of the last notice used here."
+        },
+        {
+          "name": "reports_read",
+          "type": "integer",
+          "meaning": "Notices found in the same source."
+        },
+        {
+          "name": "form",
+          "type": "string",
+          "meaning": "D for a first notice, D/A for a later version."
+        },
+        {
+          "name": "amounts",
+          "type": "string",
+          "meaning": "yes if the amounts of the notice were read."
+        },
+        {
+          "name": "sold_usd",
+          "type": "usd",
+          "meaning": "Amount sold, as printed on the last notice read."
+        },
+        {
+          "name": "offered_usd",
+          "type": "usd",
+          "meaning": "Amount offered, where it is a number."
+        },
+        {
+          "name": "offered_printed",
+          "type": "string",
+          "meaning": "Amount offered as printed."
+        },
+        {
+          "name": "investors",
+          "type": "integer",
+          "meaning": "Number of investors, as printed."
+        },
+        {
+          "name": "later_report",
+          "type": "date",
+          "meaning": "Day of a later notice in 2026 that was not read."
+        },
+        {
+          "name": "later_name",
+          "type": "string",
+          "meaning": "Name on that later notice, if it differs."
+        },
+        {
+          "name": "found_by_search",
+          "type": "string",
+          "meaning": "yes if the full-text search finds the pool by the same words."
+        },
+        {
+          "name": "series_of",
+          "type": "string",
+          "meaning": "The company of which the pool is a series, as its name says."
+        },
+        {
+          "name": "accession",
+          "type": "id",
+          "meaning": "SEC number of the notice."
+        },
+        {
+          "name": "filing_url",
+          "type": "url",
+          "meaning": "The notice on the SEC’s site."
+        }
+      ],
+      "note": "Match on names alone: a name does not prove what a pool holds. The two BaronxAI funds count. Amounts are from the last notice filed by Dec. 31, 2025. Notices of 2026 come from the SEC’s full-text search, without amounts. Rows with counted no are left out of the totals."
+    },
+    {
+      "name": "ai-lab-pools-by-lab",
+      "title": "AI lab pools by company named",
+      "one_row_is": "One AI company, with the private pools that carry its name.",
+      "page": "analysis/pools-named-after-ai-labs",
+      "path": "data/tables/ai-lab-pools-by-lab.csv",
+      "about": "data/tables/ai-lab-pools-by-lab.md",
+      "rows": 3,
+      "bytes": 1042,
+      "sha256": "8d25d8614bf3077a7a9d7e114eb6035438be4c3174841ccffb912858b35998ea",
+      "key": [
+        "lab"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "lab",
+          "type": "id",
+          "meaning": "The AI company in the name."
+        },
+        {
+          "name": "pools",
+          "type": "integer",
+          "meaning": "Pools in the count."
+        },
+        {
+          "name": "pools_to_2025",
+          "type": "integer",
+          "meaning": "Pools with a notice by Dec. 31, 2025."
+        },
+        {
+          "name": "sold_usd",
+          "type": "usd",
+          "meaning": "Amount these had sold."
+        },
+        {
+          "name": "investors",
+          "type": "integer",
+          "meaning": "Investors they counted."
+        },
+        {
+          "name": "no_sale_yet",
+          "type": "integer",
+          "meaning": "Pools among them that had sold nothing."
+        },
+        {
+          "name": "largest_usd",
+          "type": "usd",
+          "meaning": "Amount sold by the largest pool."
+        },
+        {
+          "name": "pools_2026",
+          "type": "integer",
+          "meaning": "Pools whose first notice came in 2026."
+        },
+        {
+          "name": "first_filed",
+          "type": "date",
+          "meaning": "Day of the first notice."
+        },
+        {
+          "name": "last_filed",
+          "type": "date",
+          "meaning": "Day of the newest first notice."
+        },
+        {
+          "name": "notice_published",
+          "type": "date",
+          "meaning": "Day the company’s own notice on such sales was published."
+        },
+        {
+          "name": "notice_changed",
+          "type": "date",
+          "meaning": "Day the notice was last changed, where the page says so."
+        },
+        {
+          "name": "notice_words",
+          "type": "string",
+          "meaning": "Words from it, exact. Blank if none was found."
+        },
+        {
+          "name": "notice_url",
+          "type": "url",
+          "meaning": "The company’s notice."
+        }
+      ],
+      "note": "Match on names alone: a name does not prove what a pool holds. The two BaronxAI funds count. Amounts are from the last notice filed by Dec. 31, 2025. Notices of 2026 come from the SEC’s full-text search, without amounts. An investor in two pools counts twice."
+    },
+    {
+      "name": "ai-lab-pools-by-month",
+      "title": "AI lab pools by month",
+      "one_row_is": "One month, with the pools whose first notice was filed in it.",
+      "page": "analysis/pools-named-after-ai-labs",
+      "path": "data/tables/ai-lab-pools-by-month.csv",
+      "about": "data/tables/ai-lab-pools-by-month.md",
+      "rows": 48,
+      "bytes": 3305,
+      "sha256": "22b379c351246d9ba5d5f8cc7ea56c59858c6c49d8eb0da8dd1a8d66720132f0",
+      "key": [
+        "month"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "month",
+          "type": "string",
+          "meaning": "Month as year and number."
+        },
+        {
+          "name": "month_name",
+          "type": "string",
+          "meaning": "Month in words."
+        },
+        {
+          "name": "anthropic_pools",
+          "type": "integer",
+          "meaning": "New pools with Anthropic in the name."
+        },
+        {
+          "name": "openai_pools",
+          "type": "integer",
+          "meaning": "New pools with OpenAI in the name."
+        },
+        {
+          "name": "xai_pools",
+          "type": "integer",
+          "meaning": "New pools with xAI in the name."
+        },
+        {
+          "name": "pools",
+          "type": "integer",
+          "meaning": "New pools in all."
+        },
+        {
+          "name": "sold_usd",
+          "type": "usd",
+          "meaning": "Amount these pools had sold by their last notice. Blank for 2026."
+        },
+        {
+          "name": "sold_shown",
+          "type": "string",
+          "meaning": "The amount in words, for the page."
+        },
+        {
+          "name": "investors",
+          "type": "integer",
+          "meaning": "Investors of these pools. Blank for 2026."
+        }
+      ],
+      "note": "Match on names alone: a name does not prove what a pool holds. The two BaronxAI funds count. Amounts are from the last notice filed by Dec. 31, 2025. Notices of 2026 come from the SEC’s full-text search, without amounts. A pool stands in the month of its first notice."
+    },
+    {
+      "name": "entity-list-china-names",
+      "title": "Names in China on the Entity List",
+      "one_row_is": "One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List.",
+      "page": "analysis/entity-list-by-year",
+      "path": "data/tables/entity-list-china-names.csv",
+      "about": "data/tables/entity-list-china-names.md",
+      "rows": 1189,
+      "bytes": 389450,
+      "sha256": "50c94b9fff36d6d81de99a0ab2ff2a4fcd74bf6d678470d2f97d255d50f57f8a",
+      "key": [
+        "name_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "year"
+          ],
+          "table": "entity-list-china-years",
+          "to": [
+            "year"
+          ],
+          "matched": 1189,
+          "unmatched": 0,
+          "note": "The year of the listing."
+        }
+      ],
+      "columns": [
+        {
+          "name": "name_id",
+          "type": "id",
+          "meaning": "The name in small letters, numbered if it repeats."
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "meaning": "Name as the list prints it."
+        },
+        {
+          "name": "kind",
+          "type": "string",
+          "meaning": "name, or address for a bare address."
+        },
+        {
+          "name": "day",
+          "type": "date",
+          "meaning": "Day the listing took effect."
+        },
+        {
+          "name": "year",
+          "type": "year",
+          "meaning": "Year of that day."
+        },
+        {
+          "name": "place",
+          "type": "string",
+          "meaning": "Where the addresses are."
+        },
+        {
+          "name": "ai_chip",
+          "type": "string",
+          "meaning": "yes if marked as an AI or chip name."
+        },
+        {
+          "name": "ai_chip_reason",
+          "type": "string",
+          "meaning": "Why it has the mark."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "listed or removed."
+        },
+        {
+          "name": "removed",
+          "type": "date",
+          "meaning": "Day it was taken off."
+        },
+        {
+          "name": "notice",
+          "type": "id",
+          "meaning": "Number of the notice that added it."
+        },
+        {
+          "name": "citation",
+          "type": "string",
+          "meaning": "Place of the notice in the Federal Register."
+        },
+        {
+          "name": "notice_url",
+          "type": "url",
+          "meaning": "The notice that added it."
+        },
+        {
+          "name": "removal_url",
+          "type": "url",
+          "meaning": "The notice that took it off."
+        },
+        {
+          "name": "note",
+          "type": "string",
+          "meaning": "How the day was found, where it is not the list’s."
+        }
+      ],
+      "note": "Names with an address in mainland China or Hong Kong, through Dec. 22, 2026. A name listed several times counts once. The mark for AI and chips is this site’s. Rows of kind address have no name and are not in the counts."
+    },
+    {
+      "name": "entity-list-china-years",
+      "title": "Entity List names in China by year",
+      "one_row_is": "One year of additions to and removals from the Entity List.",
+      "page": "analysis/entity-list-by-year",
+      "path": "data/tables/entity-list-china-years.csv",
+      "about": "data/tables/entity-list-china-years.md",
+      "rows": 30,
+      "bytes": 2047,
+      "sha256": "023e16f4c76a77fe166a18ccf899a0eb9bff1c73c6f884070ee969b327d268e8",
+      "key": [
+        "year"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "year",
+          "type": "id",
+          "meaning": "Calendar year of the listing."
+        },
+        {
+          "name": "names_added",
+          "type": "integer",
+          "meaning": "Names added in the year."
+        },
+        {
+          "name": "ai_chip_names",
+          "type": "integer",
+          "meaning": "AI and chip names among them."
+        },
+        {
+          "name": "other_names",
+          "type": "integer",
+          "meaning": "All others among them."
+        },
+        {
+          "name": "of_them_removed_since",
+          "type": "integer",
+          "meaning": "Names added in the year and taken off later."
+        },
+        {
+          "name": "names_removed",
+          "type": "integer",
+          "meaning": "Names taken off in the year."
+        },
+        {
+          "name": "bare_addresses",
+          "type": "integer",
+          "meaning": "Bare addresses added, not in the counts."
+        },
+        {
+          "name": "names_elsewhere",
+          "type": "integer",
+          "meaning": "Names without an address in China or Hong Kong added in the year and still listed."
+        },
+        {
+          "name": "year_note",
+          "type": "string",
+          "meaning": "A rule or a check of the year that the counts depend on."
+        },
+        {
+          "name": "year_note_url",
+          "type": "url",
+          "meaning": "The notice the note rests on."
+        }
+      ],
+      "note": "Names with an address in mainland China or Hong Kong, through Dec. 22, 2026. A name listed several times counts once. The mark for AI and chips is this site’s. names_elsewhere counts only names still listed."
+    },
+    {
+      "name": "entity-list-china-days",
+      "title": "Entity List names in China by day",
+      "one_row_is": "One day on which names in China or Hong Kong went on the Entity List.",
+      "page": "analysis/entity-list-by-year",
+      "path": "data/tables/entity-list-china-days.csv",
+      "about": "data/tables/entity-list-china-days.md",
+      "rows": 86,
+      "bytes": 24586,
+      "sha256": "749fa60e65a1883f076676e6ef7d625b331ad6a5c4567f4c4a8e8c22e734ef7f",
+      "key": [
+        "day"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "day",
+          "type": "date",
+          "meaning": "Day the listing took effect."
+        },
+        {
+          "name": "names_added",
+          "type": "integer",
+          "meaning": "Names added on the day."
+        },
+        {
+          "name": "ai_chip_names",
+          "type": "integer",
+          "meaning": "AI and chip names among them."
+        },
+        {
+          "name": "notices",
+          "type": "integer",
+          "meaning": "Number of notices."
+        },
+        {
+          "name": "main_notice",
+          "type": "id",
+          "meaning": "Number of the notice with the most names."
+        },
+        {
+          "name": "citation",
+          "type": "string",
+          "meaning": "Its place in the Federal Register."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the main notice."
+        },
+        {
+          "name": "notice_url",
+          "type": "url",
+          "meaning": "Address of the main notice."
+        }
+      ],
+      "note": "Names with an address in mainland China or Hong Kong, through Dec. 22, 2026. A name listed several times counts once. The mark for AI and chips is this site’s. The day is the day the notice took effect."
+    },
+    {
       "name": "outside-committees",
       "title": "Outside committees",
       "one_row_is": "One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action.",
@@ -35849,10 +40177,11 @@
       "directory-analysis-3.html",
       "directory-cards.html",
       "directory-pages.html",
-      "directory-tables.html"
+      "directory-tables.html",
+      "directory-tables-2.html"
     ],
     "sha256": {
-      "directory.html": "aeea771e5ee3b3fb21c30f346a60666e0cd803b288c6f0824c8d65f9f8fd2bf7",
+      "directory.html": "fc5a7de5eddb6759d760f243ba5d92972e01392a1a648812b83371de652f8b73",
       "directory-members.html": "9edff944acb0b5685213c73de3c246422fc216c52cf2c2c2defdfea192cdea89",
       "directory-members-2.html": "2fee47854dffa52c5b0d6121ff83b02b467d157664558c96da5a84903bc78dd1",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -35891,11 +40220,12 @@
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
       "directory-analysis.html": "20933fc0661465095f48e1b907ff9470e1c482af3316cc45bdb662028767d26b",
-      "directory-analysis-2.html": "419704e20b8dcde2af35032d879e7bb16c1b4c03690a5bfd78bdf7144cc6ddd5",
-      "directory-analysis-3.html": "72d85d9cc38097a039ad1395e8c04f2e077c01ec5408298b4a9638c257b45b8a",
+      "directory-analysis-2.html": "a0217366ca72315243d47188a05a1e26330eae50559cdba1e98defd618c42f8d",
+      "directory-analysis-3.html": "7349bbae8a56991d49b352fe57d26c192f7dfeb07f9d540e272930e2f5933bf3",
       "directory-cards.html": "26ce40bd5c188571ad251b7239da7327ae9abe37669efe251a0e7f8ffe62ba0a",
       "directory-pages.html": "25929b95b0973360766b85c1f0c21246b3a2aab7782d86e03ecfc726ce997920",
-      "directory-tables.html": "e3dd66cc3dba8959bda3f0c3c1d43c9eb2c801c6c2c89bf10858f545c4b47eee"
+      "directory-tables.html": "0ac39e10baf816a9f8e9544005bc273e50d48a3d8091f9f149bccb0a03501fbc",
+      "directory-tables-2.html": "494213c80eee8c1bb7647110f515e3fc0e91663abfe9ffd6f6f71df0f7257155"
     }
   },
   "profiles": {
@@ -36383,7 +40713,7 @@
   },
   "subject_guides": {
     "count": 8,
-    "note": "One guide for each subject of the short analyses: every analysis by headline and, under it, each table it shows with its row count, addresses and what one row is. The tables named here are the ones listed in that guide; llms.txt lists the others.",
+    "note": "One guide for each subject of the short analyses: every analysis by headline and, under it, each table it shows with its row count, addresses and what one row is. The tables named here are the ones that guide describes first; table_guide lists every table.",
     "files": [
       {
         "subject": "elections",
@@ -36417,7 +40747,10 @@
           "analysis/bores-race-money.html",
           "analysis/reid-hoffman-giving.html",
           "analysis/ai-company-pac-reach.html",
-          "analysis/gifts-and-ads-in-one-race.html"
+          "analysis/gifts-and-ads-in-one-race.html",
+          "analysis/campaigns-buy-ai.html",
+          "analysis/company-money-in-california.html",
+          "analysis/company-money-in-other-states.html"
         ],
         "tables": [
           "lutnick-hearing",
@@ -36452,10 +40785,16 @@
           "reid-hoffman-recipients",
           "ai-company-pac-reach",
           "race-gifts-by-employer",
-          "race-gifts-and-ads"
+          "race-gifts-and-ads",
+          "campaign-ai-buyers",
+          "california-company-committees",
+          "company-committee-spending",
+          "board-member-california-gifts",
+          "company-state-gifts-by-state",
+          "company-state-gifts"
         ],
-        "bytes": 23586,
-        "sha256": "70df6c2e1717fd19f48816dc935616f450f962cebff30b10f6ffc53d28563bf0"
+        "bytes": 26714,
+        "sha256": "fdeb186275b568ca515e253d0d86cfd2f49da8374ea2adbcb0eae8d1f566222f"
       },
       {
         "subject": "lobbying",
@@ -36474,7 +40813,11 @@
           "analysis/ai-company-event-payments.html",
           "analysis/ai-company-library-gifts.html",
           "analysis/california-ai-lobbying.html",
-          "analysis/state-ai-safety-bill-lobbying.html"
+          "analysis/state-ai-safety-bill-lobbying.html",
+          "analysis/data-center-lobbying.html",
+          "analysis/anthropics-lobbyists-other-clients.html",
+          "analysis/chinese-tech-lobbying.html",
+          "analysis/offices-ai-companies-lobby.html"
         ],
         "tables": [
           "cotton-bill-mentions",
@@ -36493,10 +40836,18 @@
           "state-ai-lobbying-years",
           "state-ai-lobbying-payees",
           "state-ai-lobbying",
-          "state-ai-lobbying-bills"
+          "state-ai-lobbying-bills",
+          "data-center-lobbying-by-year",
+          "data-center-lobbying",
+          "anthropic-firms-technology-clients",
+          "outside-lobbyist-client-counts",
+          "anthropic-outside-lobbyists",
+          "anthropic-lobbyist-clients",
+          "foreign-technology-lobbying",
+          "ai-company-offices-by-year"
         ],
-        "bytes": 10875,
-        "sha256": "f6ffd2d25106f9df8b250ae832a195adeebcc81f3a50e2fd3657dece77fe6e87"
+        "bytes": 14953,
+        "sha256": "e059510a68876d3552ddd35c43a7a5774e1478d4b4267cba58a59cc1b5f71c59"
       },
       {
         "subject": "congress",
@@ -36523,7 +40874,9 @@
           "analysis/ai-hearings-by-year.html",
           "analysis/who-testifies-on-ai.html",
           "analysis/how-congress-voted-on-ai.html",
-          "analysis/ai-votes-by-party.html"
+          "analysis/ai-votes-by-party.html",
+          "analysis/house-offices-buy-ai.html",
+          "analysis/data-center-bills.html"
         ],
         "tables": [
           "hearings",
@@ -36548,10 +40901,13 @@
           "ai-roll-call-votes",
           "ai-measures-passed-without-names",
           "house-shortcut-votes-by-party",
-          "ai-member-votes"
+          "ai-member-votes",
+          "house-ai-by-quarter",
+          "house-ai-offices",
+          "data-center-bills"
         ],
-        "bytes": 15765,
-        "sha256": "ac0ba8d837721d7e38393d8f06a2b83f62e2808c73aeaf1bb8417cd6f286f8ef"
+        "bytes": 17408,
+        "sha256": "aaa1d8a714e373cab506f0264757ab160bfef501235378e9d725f8c56c132935"
       },
       {
         "subject": "chips",
@@ -36569,7 +40925,8 @@
           "analysis/bis-funding-vote.html",
           "analysis/entity-list-vote-rule.html",
           "analysis/nvidia-ecosystem-warning.html",
-          "analysis/chip-bill-in-committee.html"
+          "analysis/chip-bill-in-committee.html",
+          "analysis/entity-list-by-year.html"
         ],
         "tables": [
           "h200-licence-applications",
@@ -36583,10 +40940,13 @@
           "entity-list-november-additions",
           "nvidia-ecosystem-warning",
           "chip-bill-in-committee",
-          "chip-bill-dates"
+          "chip-bill-dates",
+          "entity-list-china-years",
+          "entity-list-china-days",
+          "entity-list-china-names"
         ],
-        "bytes": 8744,
-        "sha256": "ac51b9ba3a082ad899d3c20ba21d3d2993cb93520b8b6763f905e5810f9f57f8"
+        "bytes": 10149,
+        "sha256": "491e45b75e11561326519bc94140f8c519e57a9ec524935f8886ebbf05e80d3f"
       },
       {
         "subject": "government",
@@ -36603,7 +40963,8 @@
           "analysis/who-answers-ai-rules.html",
           "analysis/white-house-ai-visits.html",
           "analysis/agency-ai-use-cases.html",
-          "analysis/claude-in-later-lists.html"
+          "analysis/claude-in-later-lists.html",
+          "analysis/data-center-tax-breaks.html"
         ],
         "tables": [
           "biden-officials-destinations",
@@ -36619,10 +40980,14 @@
           "agency-ai-names-by-year",
           "agency-ai-inventories",
           "claude-order-and-list-dates",
-          "claude-entries-in-later-lists"
+          "claude-entries-in-later-lists",
+          "oregon-data-center-tax-breaks",
+          "oregon-tax-break-totals",
+          "prince-william-data-center-status",
+          "prince-william-data-centers"
         ],
-        "bytes": 9241,
-        "sha256": "2ab28fda68b1105fd4cbf703cb223287943c60a9cf5fbf94accf78d83b2ecafa"
+        "bytes": 11039,
+        "sha256": "c7a98101d3b3dec2bd49a4afc5b3e5ef90adf130d1d6b91a173d4cc5dfa5d732"
       },
       {
         "subject": "safety",
@@ -36667,8 +41032,8 @@
           "safety-group-pay-compared",
           "safety-group-pay"
         ],
-        "bytes": 15327,
-        "sha256": "990a6da8035f91354948e305ea6363502a45951336cd904dd281dc0057b61c0e"
+        "bytes": 15478,
+        "sha256": "35a197a29e0d1399ee4778290d734c227f290e92993f724f220c2bdac83fdb48"
       },
       {
         "subject": "companies",
@@ -36687,7 +41052,11 @@
           "analysis/anthropic-access-cases.html",
           "analysis/anthropic-account-reports.html",
           "analysis/anthropic-own-rules.html",
-          "analysis/lab-shareholders.html"
+          "analysis/lab-shareholders.html",
+          "analysis/nvidia-insider-sales.html",
+          "analysis/public-pensions-holding-nvidia.html",
+          "analysis/big-tech-building-spending.html",
+          "analysis/pools-named-after-ai-labs.html"
         ],
         "tables": [
           "anthropic-share-classes",
@@ -36700,10 +41069,19 @@
           "anthropic-access-cases",
           "anthropic-account-reports",
           "anthropic-own-rules",
-          "lab-shareholders"
+          "lab-shareholders",
+          "nvidia-insiders",
+          "nvidia-insider-years",
+          "nvidia-insider-sales",
+          "nvidia-public-funds",
+          "big-tech-spending-by-company",
+          "big-tech-spending-reports",
+          "ai-lab-pools-by-lab",
+          "ai-lab-pools-by-month",
+          "ai-lab-named-pools"
         ],
-        "bytes": 8614,
-        "sha256": "e353a13d8fe8e5ef78d60c2881ed62b8339944ef421ba53fdeab7850b4d14ff9"
+        "bytes": 12912,
+        "sha256": "7121b567b82bb4fda7d741ec843d3df88c103c6f9e8fc8b9b6009d469506bbe3"
       },
       {
         "subject": "press",
@@ -36728,8 +41106,399 @@
           "times-headline-and-text",
           "tarbell-by-newsroom"
         ],
-        "bytes": 5528,
-        "sha256": "7e32a91a2c010322e36e5361aa5610b74d83f882e27ad8d48e421a7ba2874cb2"
+        "bytes": 5614,
+        "sha256": "bbb59a20125d9e5502096bc82b447273f278cb7d24ee1b750eed232a0ded6bba"
+      }
+    ]
+  },
+  "table_guide": {
+    "count": 329,
+    "note": "Every table once, under the section of the site that shows it, with what one row is, its row count and addresses. A section is the first part of a table’s page; the empty name holds the study tables shown inside analysis pages.",
+    "files": [
+      {
+        "label": "Every table by section",
+        "part": 1,
+        "parts": 2,
+        "path": "guides/tables.md",
+        "sections": [
+          "analysis"
+        ],
+        "tables": [
+          "times-spy-claim-statements",
+          "times-attributions-by-kind",
+          "h200-licence-applications",
+          "huang-claims-by-day",
+          "huang-claims-stance-check",
+          "lutnick-hearing",
+          "lutnick-comparison",
+          "anthropic-testimony",
+          "hearings",
+          "times-influence-claims",
+          "times-headline-and-text",
+          "anthropic-access-cases",
+          "anthropic-account-reports",
+          "safe-ai-draft-402",
+          "safe-ai-draft-documents",
+          "frontier-act-statement-groups",
+          "beijing-chip-records",
+          "megaspeed-unshown",
+          "rogue-ai-witnesses",
+          "ai-american-dream-witnesses",
+          "house-ai-arms-race-witnesses",
+          "winning-ai-race-witnesses",
+          "pause-bills-by-party",
+          "members-reached-by-date",
+          "committee-leaders-gifts",
+          "tao-lin-by-category",
+          "house-intelligence-gifts",
+          "house-intelligence-session-record",
+          "pentagon-dispute-hearings",
+          "political-money-parts",
+          "house-china-huang-interview",
+          "house-china-huang-interview-record",
+          "frontier-act-provisions",
+          "anthropic-holders",
+          "anthropic-share-classes",
+          "pfa-ads",
+          "tarbell-by-newsroom",
+          "september-gift-revision",
+          "blunt-rochester-campaign-lines",
+          "cotton-bill-mentions",
+          "claude-development-limits",
+          "posting-by-gift-size",
+          "chip-bill-versions",
+          "slotkin-ai-committee",
+          "employee-share-plan",
+          "mcguire-checks",
+          "biden-officials-destinations",
+          "anthropic-trust-funding",
+          "anthropic-own-rules",
+          "anthropic-customer-terms",
+          "anthropic-product-safeguards",
+          "funder-awards-by-year",
+          "first-money-by-group",
+          "ftx-grantees-next-funder",
+          "ai-journalism-grants",
+          "funder-fields-compared",
+          "safety-nonprofits-record",
+          "ai-lobbying-growth",
+          "ai-lobbying-ai-share",
+          "ai-lobbyists-former-posts",
+          "ai-lobbyist-offices",
+          "ai-lobbying-quarters",
+          "ai-lobbying-filings",
+          "ai-lobbying-firms",
+          "ai-lobbying-issues",
+          "ai-lobbyists",
+          "ai-lobbying-bills",
+          "ai-political-committees",
+          "ai-committee-donors",
+          "ai-committee-transfers",
+          "ai-committee-sources",
+          "ai-committee-money-by-race",
+          "lab-shareholders",
+          "people-moves",
+          "government-ai-posts",
+          "grant-seats",
+          "ai-federal-contracts",
+          "ai-contracts-by-agency",
+          "ai-onegov-offers",
+          "ai-hearings-all",
+          "ai-hearing-witnesses",
+          "ai-witness-kinds",
+          "ai-witness-organizations",
+          "ai-hearings-by-committee",
+          "ai-hearing-titles-checked",
+          "employee-and-pac-gifts",
+          "first-gifts-by-member",
+          "lutnick-statements-and-records",
+          "bis-funding-vote",
+          "bis-funding-amounts",
+          "entity-list-vote-rule",
+          "entity-list-november-additions",
+          "pause-bill-text",
+          "nvidia-ecosystem-warning",
+          "chip-bill-in-committee",
+          "chip-bill-dates",
+          "model-testing-bills-gifts",
+          "model-testing-gift-groups",
+          "model-testing-bills",
+          "s6088-senators",
+          "s6088-counting-rules",
+          "posts-in-48-hours",
+          "posts-in-48-hours-list",
+          "posts-in-48-hours-comparison",
+          "bores-race-money",
+          "bores-gifts-by-employer",
+          "anthropic-outside-firms",
+          "anthropic-lobbyists-by-quarter",
+          "reid-hoffman-giving",
+          "reid-hoffman-recipients",
+          "metr-published-record",
+          "metr-review-roles",
+          "member-ai-trades",
+          "member-ai-trades-by-member",
+          "member-ai-trades-by-company",
+          "member-trade-reports-not-read",
+          "employer-gifts-by-member",
+          "employer-gifts-by-recipient-kind",
+          "members-by-employers",
+          "employers-member-reach",
+          "safety-group-returns",
+          "safety-group-pay",
+          "safety-group-pay-compared",
+          "safety-groups-without-returns",
+          "ai-company-pac-payments",
+          "ai-company-pac-reach",
+          "ai-company-contribution-lines",
+          "ai-company-contribution-reports",
+          "ai-company-event-payments",
+          "ai-company-event-totals",
+          "ai-company-event-payees",
+          "ai-company-event-members",
+          "ai-company-inaugural-gifts",
+          "ai-company-library-gifts",
+          "ai-roll-call-votes",
+          "ai-member-votes",
+          "ai-measures-passed-without-names",
+          "ai-bills-floor-summary",
+          "house-shortcut-votes-by-party",
+          "agency-ai-use-cases",
+          "agency-ai-inventories",
+          "agency-ai-names-by-year",
+          "claude-entries-in-later-lists",
+          "claude-order-and-list-dates",
+          "ai-rule-comments",
+          "ai-rule-requests",
+          "ai-rule-commenters",
+          "state-ai-lobbying",
+          "state-ai-lobbying-years",
+          "state-ai-lobbying-bills",
+          "state-ai-lobbying-firms",
+          "state-ai-lobbying-payees",
+          "wh-ai-visits",
+          "wh-ai-visits-by-organization",
+          "wh-ai-visits-by-person-visited",
+          "wh-visitor-log-files",
+          "race-gifts-and-ads",
+          "race-gifts-by-employer",
+          "house-ai-subscriptions",
+          "house-ai-offices",
+          "house-ai-by-quarter",
+          "campaign-ai-purchases",
+          "campaign-ai-buyers",
+          "ai-names-in-spending-records",
+          "company-state-gifts",
+          "company-state-gifts-by-state",
+          "california-company-committees",
+          "company-committee-spending",
+          "board-member-california-gifts",
+          "nvidia-insider-sales",
+          "nvidia-insiders",
+          "nvidia-insider-years",
+          "nvidia-public-funds",
+          "data-center-lobbying",
+          "data-center-lobbying-by-year",
+          "data-center-lobbying-subjects",
+          "data-center-bills",
+          "oregon-data-center-tax-breaks",
+          "oregon-tax-break-totals",
+          "prince-william-data-centers",
+          "prince-william-data-center-status",
+          "anthropic-outside-lobbyists",
+          "anthropic-lobbyist-clients",
+          "anthropic-firms-technology-clients",
+          "outside-lobbyist-client-counts",
+          "foreign-technology-lobbying",
+          "foreign-technology-lobbying-years",
+          "foreign-technology-lobbying-reports",
+          "ai-company-offices-by-year",
+          "ai-company-offices-as-printed",
+          "big-tech-spending-reports",
+          "big-tech-spending-by-company",
+          "ai-lab-named-pools",
+          "ai-lab-pools-by-lab"
+        ],
+        "bytes": 59937,
+        "sha256": "082b42ac6c1a55afc3b4f4edd0017f2eda0d37d48e898b0e3fbe5dc52d37f4b9"
+      },
+      {
+        "label": "Every table by section",
+        "part": 2,
+        "parts": 2,
+        "path": "guides/tables-2.md",
+        "sections": [
+          "analysis",
+          "bills",
+          "chips",
+          "committees",
+          "donors",
+          "federal",
+          "federal?view=periods",
+          "funds",
+          "government",
+          "industry",
+          "kinds",
+          "ledger",
+          "letters",
+          "member",
+          "members",
+          "methodology",
+          "network",
+          "organizations",
+          "outside",
+          "patterns",
+          "patterns?view=spending",
+          "patterns?view=spending-lines",
+          "patterns?view=spending-method",
+          "people",
+          "recipients",
+          "release",
+          "safety",
+          "staff",
+          "statements",
+          "travel",
+          ""
+        ],
+        "tables": [
+          "ai-lab-pools-by-month",
+          "entity-list-china-names",
+          "entity-list-china-years",
+          "entity-list-china-days",
+          "bills",
+          "bill-roles",
+          "reports-by-bill",
+          "ai-bills",
+          "ai-bill-sponsors",
+          "chips-events",
+          "chips-studies",
+          "panels",
+          "seats",
+          "donors",
+          "giving-lines",
+          "giving-recipients",
+          "giving-givers",
+          "giving-giver-ranks",
+          "giving-candidates",
+          "anthropac-by-recipient-type",
+          "anthropac-other-payments",
+          "committee-period-totals",
+          "outside-committees",
+          "former-officials",
+          "advisory-council",
+          "biden-ai-officials",
+          "lobbying-reports",
+          "lobbyists-by-company",
+          "government-timeline",
+          "inaugural-gifts",
+          "giving-by-employer",
+          "giving-by-employer-facts",
+          "money-by-month",
+          "average-per-donor",
+          "two-companies-by-member",
+          "records-in-full",
+          "contributions",
+          "joint-letters",
+          "letter-signers",
+          "first-filed-then-amended",
+          "members",
+          "ld-checks",
+          "ld-evidence",
+          "refund-checks",
+          "refund-pools",
+          "refund-lines",
+          "actblue-checks",
+          "conduit-periods",
+          "network-index",
+          "network-records",
+          "organizations",
+          "super",
+          "pledge",
+          "nonprofit",
+          "expense",
+          "money-and-actions",
+          "signals-chain",
+          "signals-races",
+          "signals-committees",
+          "signals-coverage",
+          "independent-spending-by-candidate",
+          "independent-spending-lines",
+          "independent-spending-joins",
+          "people",
+          "people-roles",
+          "recipients",
+          "release-cells",
+          "release-open",
+          "release-notread",
+          "ai-safety-grants",
+          "sff-grants",
+          "ea-funds-grants",
+          "manifund-grants",
+          "schmidt-listings",
+          "safety-funder-records",
+          "testing-groups-paid",
+          "funder-and-anthropic",
+          "groups-led-by-trustees",
+          "people-on-both-sides",
+          "officials-at-funded-groups",
+          "metr-payments",
+          "metr-companies",
+          "metr-unknown",
+          "metr-commitments",
+          "staff-moves",
+          "statements",
+          "funded-travel",
+          "giving-by-category",
+          "giving-by-donor",
+          "giving-refunds",
+          "posted-cards",
+          "posted-compare",
+          "posted-gifts",
+          "posted-timeline",
+          "posted-range",
+          "posted-reach",
+          "posted-channels",
+          "posted-employers",
+          "posted-funders",
+          "posted-ads",
+          "posted-california",
+          "posted-public-first",
+          "published-money-facts",
+          "employer-comparison",
+          "posting-comparison",
+          "background",
+          "service",
+          "registrations",
+          "banking-hearing",
+          "banking-comparison",
+          "house-appearances",
+          "same-day",
+          "committee-actions",
+          "chip-bills",
+          "frontier-companies",
+          "frontier-filings",
+          "energy-members",
+          "ai-referrals",
+          "lobbyists",
+          "advisers",
+          "policy-overlap",
+          "data-centers",
+          "chip-group",
+          "ai-clients",
+          "ai-measures",
+          "state-gifts",
+          "signers",
+          "policy-funding",
+          "advocacy",
+          "time-credits",
+          "reporting",
+          "company-matrix",
+          "search-results",
+          "anthropic-routes",
+          "evaluation-records"
+        ],
+        "bytes": 40683,
+        "sha256": "a2bcc348e06897cafe5d83a5b25e361ab0d505f686c7ad5ce7b3c6d949b6453e"
       }
     ]
   },
@@ -36737,8 +41506,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 55736658,
-    "sha256": "815502257d6cdda2caaa568438a082c9b850bd9be917716ca34f733df3b197c5",
+    "bytes": 60253112,
+    "sha256": "2c0ac8d5d2e665634cb7a0cc54ac6eb9aea35121aeaf458d03e3027a701db1b6",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

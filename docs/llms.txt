@@ -12,13 +12,13 @@ Read the site without a browser. Relative links start at https://kevinnbass.gith
 
 A guide gives every short analysis of its subject by headline and, under it, the tables behind it: what one row is, the number of rows and the addresses.
 
-- [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) (25 analyses, 33 tables): Gifts, refunds and ads in campaign records, and who received the money.
-- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) (10 analyses, 17 tables): Bills and subjects named in lobbying reports.
-- [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) (18 analyses, 23 tables): Who testified, what the bills say and who sponsored them.
-- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) (9 analyses, 12 tables): Licences, bills and claims about AI chips sold abroad.
-- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) (8 analyses, 14 tables): What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
+- [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) (28 analyses, 39 tables): Gifts, refunds and ads in campaign records, and who received the money.
+- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) (14 analyses, 25 tables): Bills and subjects named in lobbying reports.
+- [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) (20 analyses, 26 tables): Who testified, what the bills say and who sponsored them.
+- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) (10 analyses, 15 tables): Licences, bills and claims about AI chips sold abroad.
+- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) (9 analyses, 18 tables): What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
 - [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) (17 analyses, 15 tables): Grants for work on AI safety, by funder and recipient.
-- [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) (10 analyses, 11 tables): Company policies, customer terms, share classes and the payments they report.
+- [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) (14 analyses, 20 tables): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md) (5 analyses, 7 tables): What news reports and public statements say, and the sources they give.
 
 ## If you can only fetch pages
@@ -26,23 +26,33 @@ A guide gives every short analysis of its subject by headline and, under it, the
 - [Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
 - Read the [methods](https://kevinnbass.github.io/frontier-ledger/methodology.html), browse [candidates by FEC ID](https://kevinnbass.github.io/frontier-ledger/candidates/index.html) or find [independent spending by race](https://kevinnbass.github.io/frontier-ledger/races/index.html). A seat and a named candidate can have different spending records.
 - [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 33 profiles continue at {member_key}-2.html and onward.
-- #/company/{key} is one entry in [AI companies](directory-companies.html). Tabs of #/industry are tables below.
+- #/company/{key} is one entry in [AI companies](directory-companies.html). Tabs of #/industry are tables of the section industry.
 - data/tables/{name}.md gives row definitions and counts, cautions, keys, join matches and misses, columns and rows. Pages over 90,000 characters show the first 20 rows.
-- Read the [guide to joins and limits](data/README.md) before summing or joining.
 - [Text directory](directory.html) by topic and state. [All tables](directory-tables.html) links to the field notes and CSV for each table. [Sitemap](sitemap.xml).
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (55736658 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (68362240 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 289 tables.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (60253112 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (73773056 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 329 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 52 tables).
+
+## Joining and adding up
+
+- Read the [guide to joins and limits](data/README.md) before summing or joining. Each table page gives its joins, with the rows that match and the rows that do not.
+- `bioguide` joins 46 tables to [members](data/tables/members.md).
+- `organization_id` joins 35 tables to [organizations](data/tables/organizations.md).
+- `person_id` joins 10 tables to [people](data/tables/people.md).
+- `congress` and `bill` together join 9 tables to [ai-bills](data/tables/ai-bills.md).
+- `member_key` joins 9 tables to [members](data/tables/members.md).
+- `company` joins 6 tables to [ai-lobbying-growth](data/tables/ai-lobbying-growth.md).
+- The federal giving lines, member ledger and employer comparisons cover overlapping groups under different rules. Keep personal gifts, PAC payments and independent spending separate.
 
 ## Start here
 
-Each section below links to the table pages and CSV files.
+The main tables. Each link opens a page that explains the columns and leads to the CSV.
 
 - [members](data/tables/members.md)
 - [contributions](data/tables/contributions.md)
@@ -59,369 +69,40 @@ Each section below links to the table pages and CSV files.
 
 ## Every table, by the section of the site that shows it
 
-### analysis (`#/analysis`)
+The guide to all tables, [guides/tables.md](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) and [guides/tables-2.md](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md), gives each table with what one row is, its number of rows and its addresses. It has these sections:
 
-The subject guides above list the 132 tables of this section that a short analysis shows. The others:
-
-- [lutnick-comparison](data/tables/lutnick-comparison.md) (76 rows)
-- [safe-ai-draft-documents](data/tables/safe-ai-draft-documents.md) (2 rows)
-- [posting-by-gift-size](data/tables/posting-by-gift-size.md) (4 rows)
-- [ai-lobbying-quarters](data/tables/ai-lobbying-quarters.md) (690 rows)
-- [ai-lobbying-filings](data/tables/ai-lobbying-filings.md) (4916 rows)
-- [ai-lobbying-firms](data/tables/ai-lobbying-firms.md) (360 rows)
-- [ai-lobbying-issues](data/tables/ai-lobbying-issues.md) (13812 rows)
-- [ai-lobbyists](data/tables/ai-lobbyists.md) (1883 rows)
-- [ai-committee-transfers](data/tables/ai-committee-transfers.md) (24 rows)
-- [ai-hearing-witnesses](data/tables/ai-hearing-witnesses.md) (667 rows)
-- [ai-hearing-titles-checked](data/tables/ai-hearing-titles-checked.md) (351 rows)
-- [model-testing-gift-groups](data/tables/model-testing-gift-groups.md) (7 rows)
-- [posts-in-48-hours-list](data/tables/posts-in-48-hours-list.md) (94 rows)
-- [member-ai-trades](data/tables/member-ai-trades.md) (4528 rows)
-- [member-trade-reports-not-read](data/tables/member-trade-reports-not-read.md) (150 rows)
-- [employer-gifts-by-member](data/tables/employer-gifts-by-member.md) (3996 rows)
-- [employer-gifts-by-recipient-kind](data/tables/employer-gifts-by-recipient-kind.md) (189 rows)
-- [ai-company-pac-payments](data/tables/ai-company-pac-payments.md) (4802 rows)
-- [ai-company-contribution-lines](data/tables/ai-company-contribution-lines.md) (11134 rows)
-- [ai-company-contribution-reports](data/tables/ai-company-contribution-reports.md) (1835 rows)
-- [ai-company-event-payments](data/tables/ai-company-event-payments.md) (219 rows)
-- [ai-bills-floor-summary](data/tables/ai-bills-floor-summary.md) (11 rows)
-- [agency-ai-use-cases](data/tables/agency-ai-use-cases.md) (947 rows)
-- [state-ai-lobbying-firms](data/tables/state-ai-lobbying-firms.md) (135 rows)
-- [wh-ai-visits-by-person-visited](data/tables/wh-ai-visits-by-person-visited.md) (83 rows)
-- [wh-visitor-log-files](data/tables/wh-visitor-log-files.md) (33 rows)
-
-### bills (`#/bills`)
-
-- [bills](data/tables/bills.md) (41 rows)
-- [bill-roles](data/tables/bill-roles.md) (506 rows)
-- [reports-by-bill](data/tables/reports-by-bill.md) (83 rows)
-- [ai-bills](data/tables/ai-bills.md) (601 rows)
-- [ai-bill-sponsors](data/tables/ai-bill-sponsors.md) (3645 rows)
-
-### chips (`#/chips`)
-
-- [chips-events](data/tables/chips-events.md) (66 rows)
-- [chips-studies](data/tables/chips-studies.md) (12 rows)
-
-### committees (`#/committees`)
-
-- [panels](data/tables/panels.md) (279 rows)
-- [seats](data/tables/seats.md) (5190 rows)
-
-### donors (`#/donors`)
-
-- [donors](data/tables/donors.md) (130 rows)
-
-### federal (`#/federal`)
-
-- [giving-lines](data/tables/giving-lines.md) (3398 rows)
-- [giving-recipients](data/tables/giving-recipients.md) (550 rows)
-- [giving-givers](data/tables/giving-givers.md) (345 rows)
-- [giving-giver-ranks](data/tables/giving-giver-ranks.md) (345 rows)
-- [giving-candidates](data/tables/giving-candidates.md) (331 rows)
-- [anthropac-by-recipient-type](data/tables/anthropac-by-recipient-type.md) (533 rows)
-- [anthropac-other-payments](data/tables/anthropac-other-payments.md) (11 rows)
-
-### federal?view=periods (`#/federal?view=periods`)
-
-- [committee-period-totals](data/tables/committee-period-totals.md) (6267 rows)
-
-### funds (`#/funds`)
-
-- [outside-committees](data/tables/outside-committees.md) (13 rows)
-
-### government (`#/government`)
-
-- [former-officials](data/tables/former-officials.md) (58 rows)
-- [advisory-council](data/tables/advisory-council.md) (14 rows)
-- [biden-ai-officials](data/tables/biden-ai-officials.md) (27 rows)
-- [lobbying-reports](data/tables/lobbying-reports.md) (68 rows)
-- [lobbyists-by-company](data/tables/lobbyists-by-company.md) (6 rows)
-- [government-timeline](data/tables/government-timeline.md) (47 rows)
-
-### industry (`#/industry`)
-
-- [inaugural-gifts](data/tables/inaugural-gifts.md) (12 rows)
-- [giving-by-employer](data/tables/giving-by-employer.md) (231 rows)
-- [giving-by-employer-facts](data/tables/giving-by-employer-facts.md) (107 rows)
-- [money-by-month](data/tables/money-by-month.md) (131 rows)
-- [average-per-donor](data/tables/average-per-donor.md) (28 rows)
-- [two-companies-by-member](data/tables/two-companies-by-member.md) (533 rows)
-
-### kinds (`#/kinds`)
-
-- [records-in-full](data/tables/records-in-full.md) (1888 rows)
-
-### ledger (`#/ledger`)
-
-- [contributions](data/tables/contributions.md) (2100 rows)
-
-### letters (`#/letters`)
-
-- [joint-letters](data/tables/joint-letters.md) (22 rows)
-- [letter-signers](data/tables/letter-signers.md) (348 rows)
-
-### member (`#/member`)
-
-- [first-filed-then-amended](data/tables/first-filed-then-amended.md) (12 rows)
-
-### members (`#/members`)
-
-- [members](data/tables/members.md) (533 rows)
-
-### methodology (`#/methodology`)
-
-- [ld-checks](data/tables/ld-checks.md) (135 rows)
-- [ld-evidence](data/tables/ld-evidence.md) (433 rows)
-- [refund-checks](data/tables/refund-checks.md) (19 rows)
-- [refund-pools](data/tables/refund-pools.md) (18 rows)
-- [refund-lines](data/tables/refund-lines.md) (70 rows)
-- [actblue-checks](data/tables/actblue-checks.md) (298 rows)
-- [conduit-periods](data/tables/conduit-periods.md) (42 rows)
-
-### network (`#/network`)
-
-- [network-index](data/tables/network-index.md) (1085 rows)
-- [network-records](data/tables/network-records.md) (10532 rows)
-
-### organizations (`#/organizations`)
-
-- [organizations](data/tables/organizations.md) (140 rows)
-
-### outside (`#/outside`)
-
-- [super](data/tables/super.md) (23 rows)
-- [pledge](data/tables/pledge.md) (2 rows)
-- [nonprofit](data/tables/nonprofit.md) (25 rows)
-- [expense](data/tables/expense.md) (7 rows)
-
-### patterns (`#/patterns`)
-
-- [money-and-actions](data/tables/money-and-actions.md) (535 rows)
-- [signals-chain](data/tables/signals-chain.md) (9 rows)
-- [signals-races](data/tables/signals-races.md) (53 rows)
-- [signals-committees](data/tables/signals-committees.md) (7 rows)
-- [signals-coverage](data/tables/signals-coverage.md) (8 rows)
-
-### patterns?view=spending (`#/patterns?view=spending`)
-
-- [independent-spending-by-candidate](data/tables/independent-spending-by-candidate.md) (49 rows)
-
-### patterns?view=spending-lines (`#/patterns?view=spending-lines`)
-
-- [independent-spending-lines](data/tables/independent-spending-lines.md) (411 rows)
-
-### patterns?view=spending-method (`#/patterns?view=spending-method`)
-
-- [independent-spending-joins](data/tables/independent-spending-joins.md) (53 rows)
-
-### people (`#/people`)
-
-- [people](data/tables/people.md) (215 rows)
-- [people-roles](data/tables/people-roles.md) (469 rows)
-
-### recipients (`#/recipients`)
-
-- [recipients](data/tables/recipients.md) (752 rows)
-
-### release (`#/release`)
-
-- [release-cells](data/tables/release-cells.md) (137 rows)
-- [release-open](data/tables/release-open.md) (6 rows)
-- [release-notread](data/tables/release-notread.md) (1 rows)
-
-### safety (`#/safety`)
-
-- [ai-safety-grants](data/tables/ai-safety-grants.md) (639 rows)
-- [sff-grants](data/tables/sff-grants.md) (736 rows)
-- [ea-funds-grants](data/tables/ea-funds-grants.md) (1694 rows)
-- [manifund-grants](data/tables/manifund-grants.md) (3660 rows)
-- [schmidt-listings](data/tables/schmidt-listings.md) (175 rows)
-- [safety-funder-records](data/tables/safety-funder-records.md) (3538 rows)
-- [testing-groups-paid](data/tables/testing-groups-paid.md) (16 rows)
-- [funder-and-anthropic](data/tables/funder-and-anthropic.md) (9 rows)
-- [groups-led-by-trustees](data/tables/groups-led-by-trustees.md) (8 rows)
-- [people-on-both-sides](data/tables/people-on-both-sides.md) (92 rows)
-- [officials-at-funded-groups](data/tables/officials-at-funded-groups.md) (21 rows)
-- [metr-payments](data/tables/metr-payments.md) (71 rows)
-- [metr-companies](data/tables/metr-companies.md) (13 rows)
-- [metr-unknown](data/tables/metr-unknown.md) (22 rows)
-- [metr-commitments](data/tables/metr-commitments.md) (6 rows)
-
-### staff (`#/staff`)
-
-- [staff-moves](data/tables/staff-moves.md) (42 rows)
-
-### statements (`#/statements`)
-
-- [statements](data/tables/statements.md) (158 rows)
-
-### travel (`#/travel`)
-
-- [funded-travel](data/tables/funded-travel.md) (35 rows)
-
-### Study tables shown inside analysis pages
-
-- [giving-by-category](data/tables/giving-by-category.md) (10 rows)
-- [giving-by-donor](data/tables/giving-by-donor.md) (531 rows)
-- [giving-refunds](data/tables/giving-refunds.md) (45 rows)
-- [posted-cards](data/tables/posted-cards.md) (45 rows)
-- [posted-compare](data/tables/posted-compare.md) (603 rows)
-- [posted-gifts](data/tables/posted-gifts.md) (228 rows)
-- [posted-timeline](data/tables/posted-timeline.md) (91 rows)
-- [posted-range](data/tables/posted-range.md) (36 rows)
-- [posted-reach](data/tables/posted-reach.md) (17 rows)
-- [posted-channels](data/tables/posted-channels.md) (14 rows)
-- [posted-employers](data/tables/posted-employers.md) (105 rows)
-- [posted-funders](data/tables/posted-funders.md) (293 rows)
-- [posted-ads](data/tables/posted-ads.md) (4645 rows)
-- [posted-california](data/tables/posted-california.md) (15 rows)
-- [posted-public-first](data/tables/posted-public-first.md) (25 rows)
-- [published-money-facts](data/tables/published-money-facts.md) (35 rows)
-- [employer-comparison](data/tables/employer-comparison.md) (533 rows)
-- [posting-comparison](data/tables/posting-comparison.md) (9 rows)
-- [background](data/tables/background.md) (1085 rows)
-- [service](data/tables/service.md) (3485 rows)
-- [registrations](data/tables/registrations.md) (759 rows)
-- [banking-hearing](data/tables/banking-hearing.md) (24 rows)
-- [banking-comparison](data/tables/banking-comparison.md) (76 rows)
-- [house-appearances](data/tables/house-appearances.md) (3 rows)
-- [same-day](data/tables/same-day.md) (42 rows)
-- [committee-actions](data/tables/committee-actions.md) (59 rows)
-- [chip-bills](data/tables/chip-bills.md) (9 rows)
-- [frontier-companies](data/tables/frontier-companies.md) (10 rows)
-- [frontier-filings](data/tables/frontier-filings.md) (26 rows)
-- [energy-members](data/tables/energy-members.md) (431 rows)
-- [ai-referrals](data/tables/ai-referrals.md) (31 rows)
-- [lobbyists](data/tables/lobbyists.md) (49 rows)
-- [advisers](data/tables/advisers.md) (11 rows)
-- [policy-overlap](data/tables/policy-overlap.md) (13 rows)
-- [data-centers](data/tables/data-centers.md) (42 rows)
-- [chip-group](data/tables/chip-group.md) (124 rows)
-- [ai-clients](data/tables/ai-clients.md) (10 rows)
-- [ai-measures](data/tables/ai-measures.md) (8 rows)
-- [state-gifts](data/tables/state-gifts.md) (572 rows)
-- [signers](data/tables/signers.md) (15 rows)
-- [policy-funding](data/tables/policy-funding.md) (51 rows)
-- [advocacy](data/tables/advocacy.md) (75 rows)
-- [time-credits](data/tables/time-credits.md) (95 rows)
-- [reporting](data/tables/reporting.md) (9 rows)
-- [company-matrix](data/tables/company-matrix.md) (258 rows)
-- [search-results](data/tables/search-results.md) (860 rows)
-- [anthropic-routes](data/tables/anthropic-routes.md) (43 rows)
-- [evaluation-records](data/tables/evaluation-records.md) (413 rows)
+- analysis (`#/analysis`): 198 tables, [list, part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [list, part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- bills (`#/bills`): 5 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- chips (`#/chips`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- committees (`#/committees`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- donors (`#/donors`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- federal (`#/federal`): 7 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- federal?view=periods (`#/federal?view=periods`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- funds (`#/funds`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- government (`#/government`): 6 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- industry (`#/industry`): 6 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- kinds (`#/kinds`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- ledger (`#/ledger`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- letters (`#/letters`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- member (`#/member`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- members (`#/members`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- methodology (`#/methodology`): 7 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- network (`#/network`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- organizations (`#/organizations`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- outside (`#/outside`): 4 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- patterns (`#/patterns`): 5 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- patterns?view=spending (`#/patterns?view=spending`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- patterns?view=spending-lines (`#/patterns?view=spending-lines`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- patterns?view=spending-method (`#/patterns?view=spending-method`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- people (`#/people`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- recipients (`#/recipients`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- release (`#/release`): 3 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- safety (`#/safety`): 15 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- staff (`#/staff`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- statements (`#/statements`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- travel (`#/travel`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
+- Study tables shown inside analysis pages: 48 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md)
 
 ## Short analyses
 
-[Index](analysis/index.html). Read #/analysis/{slug} at analysis/{slug}.html. See [calculations](data/briefs.js).
-
-### Money in elections
-- [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](analysis/tim-scott-victory-fund.html)
-- [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](analysis/lutnick-hearing.html)
-- [Donors linked to OpenAI led in federal giving, followed by Anthropic](analysis/giving-by-employer.html)
-- [Donors listing Anthropic gave to committees linked to 217 members, up from 16](analysis/members-reached.html)
-- [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders](analysis/eight-leaders.html)
-- [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](analysis/tao-lin.html)
-- [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](analysis/house-intelligence-session.html)
-- [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](analysis/network-money-counted.html)
-- [A study puts 14 of 18 transcribed ads in its “keep going” category](analysis/public-first-action-ads.html)
-- [A roster change moved Mark R. Warner from No. 4 to No. 3 in the September study](analysis/september-gift-revision.html)
-- [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](analysis/house-china-huang-interview.html)
-- [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](analysis/blunt-rochester-refunds.html)
-- [AI political committees took in $121.7 million from outside donors, counted once](analysis/ai-committees-counted-once.html)
-- [People who name Anthropic as employer gave 64.2% of the Public First super PAC’s money](analysis/ai-committees-by-source.html)
-- [AI committees got $36.7 million from three nonprofits whose donors their reports do not name](analysis/ai-committees-undisclosed.html)
-- [AI committees put $23.5 million into a New York primary, for and against Alex Bores](analysis/ai-committee-money-by-race.html)
-- [Google’s people gave $1,000 or more to 168 members of Congress, Anthropic’s to 161, Amazon’s to 104](analysis/employers-by-member.html)
-- [74 of 87 members paid by AnthroPAC also drew $1,000 or more from Anthropic employees](analysis/employee-and-pac-gifts.html)
-- [10 of 12 backers of six AI testing bills had gifts from Anthropic employees. So did most other senators](analysis/model-testing-bills-gifts.html)
-- [Chip bill senators: Anthropic employees gave $289,500 with joint fundraisers counted, $46,000 without](analysis/s6088-senators.html)
-- [79% of members who posted on AI, chips or China had gifts from Anthropic’s side, 53% of others did](analysis/posts-in-48-hours.html)
-- [Outside groups spent $21.1 million for Alex Bores and $8.2 million against. Bores lost the primary](analysis/bores-race-money.html)
-- [Public filings show about $146.4 million in political gifts by Reid Hoffman, 91% to the Democratic side](analysis/reid-hoffman-giving.html)
-- [Since it began giving June 29, Anthropic’s PAC paid committees of 87 members of Congress; Google’s paid 111](analysis/ai-company-pac-reach.html)
-- [In 28 of 41 races AI committees spent only for candidates people at Anthropic gave to, or against their rivals](analysis/gifts-and-ads-in-one-race.html)
-### Lobbying
-- [Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor](analysis/cotton-three-listed-bills.html)
-- [Anthropic’s lobbying spending is 12 times its 2024 level. Meta’s and Amazon’s barely moved](analysis/ai-lobbying-growth.html)
-- [AI is named in 39% of the lines in Google’s 2026 lobbying reports, up from 6% in 2021](analysis/ai-lobbying-ai-share.html)
-- [966 of the 1,220 lobbyists named for AI and tech companies list a past government post](analysis/ai-lobbyists-former-posts.html)
-- [Tax and defense bills lead AI and tech lobbying reports: 14 of 26 name the One Big Beautiful Bill Act](analysis/ai-lobbying-bills.html)
-- [Lobbying reports for Anthropic named 42 people in the latest quarter, 7 at the start of 2025](analysis/anthropic-outside-firms.html)
-- [Amazon, Meta and Google reported 90% of the $22.5 million that AI and tech companies listed for events honoring officials and for related groups](analysis/ai-company-event-payments.html)
-- [AI and tech companies reported $11.9 million for presidential foundations, nearly all from Apple and Palantir](analysis/ai-company-library-gifts.html)
-- [OpenAI reported $1.8 million for California lobbying in 2026 through September, Anthropic $161,110.36](analysis/california-ai-lobbying.html)
-- [100 organizations reported lobbying on California’s SB 1047, an AI safety bill](analysis/state-ai-safety-bill-lobbying.html)
-### Hearings, bills and votes
-- [The index covers 37 congressional hearings and meetings from Sept. 29, 2022 to Dec. 17, 2026](analysis/hearings-in-the-record.html)
-- [Witnesses from Anthropic testified at six congressional hearings in this record, 2022 to 2025](analysis/anthropic-testimony.html)
-- [Two of five witnesses at a Senate hearing on rogue AI came from testing groups](analysis/rogue-ai-hearing.html)
-- [Senate Banking listed four witnesses for its hearing on AI and the American Dream](analysis/ai-american-dream-hearing.html)
-- [House Foreign Affairs listed three witnesses for a hearing the day before the H200 rule](analysis/house-ai-arms-race-hearing.html)
-- [Four company leaders testified at a Senate Commerce hearing on AI](analysis/winning-ai-race-hearing.html)
-- [21 of 259 Democrats and 1 of 271 Republicans sponsored or cosponsored a data center pause bill](analysis/pause-bills-by-party.html)
-- [SAFE AI Act discussion draft would put “Resident examination teams” at each covered developer](analysis/section-402-resident-examiners.html)
-- [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html)
-- [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html)
-- [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](analysis/slotkin-ai-committee.html)
-- [What Lutnick told senators, set beside public documents](analysis/lutnick-statements-and-records.html)
-- [A bill to pause advanced AI sets no end date and has zero Senate cosponsors](analysis/pause-bill-text.html)
-- [At least 102 of 533 members of Congress reported trades in AI and chip companies](analysis/member-ai-trades.html)
-- [143 of 170 congressional hearings on AI or chips since 2019 came in 2023 or later](analysis/ai-hearings-by-year.html)
-- [Companies had 175 of 664 witness places at hearings on AI or chips, think tanks and nonprofits 154](analysis/who-testifies-on-ai.html)
-- [Only seven AI or chip export bills had their own recorded vote in the full House or Senate, and all passed](analysis/how-congress-voted-on-ai.html)
-- [On seven AI and chip export bills, 92% of Republican votes and more than 99% of Democratic votes were yes](analysis/ai-votes-by-party.html)
-### Chips and export rules
-- [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](analysis/approved-not-shipped.html)
-- [The study classifies 25 of 62 dated records as “Beijing holds Nvidia back”](analysis/beijing-chip-policy.html)
-- [The account found no document showing that chips sold to Megaspeed reached mainland China](analysis/megaspeed-record.html)
-- [The House defense bill would allow alternatives to chip location checks](analysis/chip-bill-versions.html)
-- [How Kevin Bass checked Chris McGuire’s chip claims](analysis/mcguire-checks.html)
-- [20 of 24 Banking senators voted for the law that set the export control bureau’s $235 million](analysis/bis-funding-vote.html)
-- [The panel that put seven firms on the export control list can take them off only by unanimous vote](analysis/entity-list-vote-rule.html)
-- [Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence](analysis/nvidia-ecosystem-warning.html)
-- [11 of 24 Senate Banking members cosponsor the chip location bill sent to them on May 8, 2025](analysis/chip-bill-in-committee.html)
-### The government and AI
-- [Anthropic was the main destination listed for three of 27 Biden officials](analysis/biden-officials-destinations.html)
-- [Two of seven US AI Safety Institute leaders had earlier roles at AI labs, funders or testing groups](analysis/government-ai-posts.html)
-- [Palantir and Anduril account for 96% of $8.65 billion in federal contracts with 11 AI companies](analysis/ai-federal-contracts.html)
-- [31 federal awards name ChatGPT or OpenAI, 18 name Copilot and 11 name Claude or Anthropic](analysis/ai-tools-bought-by-name.html)
-- [IBM, Google and Microsoft each answered more than half of 27 federal requests on AI and chips](analysis/who-answers-ai-rules.html)
-- [White House logs show at least 175 meetings with people from 22 AI companies, funders and policy groups](analysis/white-house-ai-visits.html)
-- [In their 2025 AI lists, 42 federal agencies name Copilot, 26 ChatGPT or OpenAI and 12 Claude](analysis/agency-ai-use-cases.html)
-- [At least six agencies updated their 2025 AI lists in 2026. Their 15 mentions of Claude are unchanged](analysis/claude-in-later-lists.html)
-### AI safety funding
-- [Coefficient Giving has awarded $474.2 million to 16 groups that test AI models](analysis/testing-group-grants.html)
-- [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](analysis/coefficient-awards-traced.html)
-- [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](analysis/ai-grants-by-year.html) [Part 2](analysis/ai-grants-by-year-part-2.html) [Part 3](analysis/ai-grants-by-year-part-3.html)
-- [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](analysis/cset-three-records.html)
-- [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](analysis/frontier-supporters-funding.html)
-- [Coefficient Giving lists $1.5 billion in awards to 50 groups in and around AI safety](analysis/funder-awards-network.html)
-- [Public records show who gave the first outside money to only 2 of 68 groups](analysis/first-money.html)
-- [22 of 24 groups on FTX Future Fund lists were later awarded or recommended money, 19 by Coefficient Giving](analysis/after-ftx.html)
-- [88% of Coefficient Giving’s AI journalism money went to the Tarbell Center: $22.1 million of $25.2 million](analysis/ai-journalism-money.html)
-- [No difference could be shown between AI groups and other groups with the same funder, but the groups are few](analysis/funder-fields-compared.html)
-- [10 names have half of the $1.17 billion that Coefficient Giving has committed to AI](analysis/safety-nonprofits-record.html)
-- [Dated records show 96 of 236 people moving between labs, funders, policy groups, companies and government](analysis/people-moves.html)
-- [At least 16 grants had the same person in office at both the funder and the recipient](analysis/both-sides-of-a-grant.html)
-- [METR says Anthropic’s AI agents carried out all the experiments in its alignment report on Anthropic’s models](analysis/metr-published-record.html)
-- [Of 27 AI nonprofits with returns for both years, 10 took in over $10 million for 2025, up from four for 2024](analysis/safety-group-income.html)
-- [22 of 39 AI nonprofits held less than two years of spending](analysis/safety-group-reserves.html)
-- [For 2024, best-paid officers at AI charities had a median of $191,230; in the same state and size, $166,503](analysis/safety-group-pay.html)
-### The companies’ own rules and shares
-- [A single share carries 50.1% of Anthropic’s general voting power](analysis/anthropic-shares-and-votes.html)
-- [Anthropic said it limited Claude’s help with building advanced language models](analysis/claude-sabotage-documents.html)
-- [Anthropic paid the Trust $8,425,213 in nine months](analysis/anthropic-trust-funding.html)
-- [Who directs a donation of Anthropic shares?](analysis/employee-share-plan.html)
-- [Anthropic restricted model training in all 15 versions reviewed](analysis/anthropic-customer-terms.html)
-- [Anthropic planned to block work in five areas of AI research by default](analysis/anthropic-product-safeguards.html)
-- [Reports describe restored Claude access in three of seven selected cases](analysis/anthropic-access-cases.html)
-- [Anthropic reported 11.4 million banned accounts for January–June 2026](analysis/anthropic-account-reports.html)
-- [Anthropic’s promise to delay some AI releases depends on competitors](analysis/anthropic-own-rules.html)
-- [Public records name at least 234 holders of Anthropic stakes and 112 of OpenAI](analysis/lab-shareholders.html)
-### Press and public claims
-- [The Times attributed the spy claim 30 times in 11 reports, none on the record](analysis/times-spy-claim-sourcing.html)
-- [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](analysis/huang-spy-claim-stated.html)
-- [What supports 69 claims in a Times story on Nvidia?](analysis/times-influence-claims-checked.html)
-- [A study classifies a Times headline about Nvidia as a question](analysis/times-headline-and-text.html)
-- [Tarbell appeared on every story page read at two newsrooms and none at four](analysis/tarbell-by-newsroom.html)
+The subject guides above give all 117 short analyses by headline. [Index](analysis/index.html). Read #/analysis/{slug} at analysis/{slug}.html. See [calculations](data/briefs.js).

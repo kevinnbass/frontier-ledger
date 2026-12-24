@@ -2,7 +2,7 @@
 
 > Grants for work on AI safety, by funder and recipient.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 17 short analyses, each with the tables behind it. 15 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 17 short analyses, each with the tables behind it. This guide lists 15 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -12,13 +12,13 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 The sum covers 104 grants on any subject since 2017, $411.1 million of it for work on advanced AI; METR, another testing group, is not among the 16.
 
-- Shows [testing-groups-paid](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.csv), 16 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+- Shows [testing-groups-paid](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.csv), 16 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
 
 ### [Coefficient Giving awarded $521.0 million to 17 organizations this site tracks](https://kevinnbass.github.io/frontier-ledger/analysis/coefficient-awards-traced.html)
 
 The funder's own list shows 104 awards to them from March 1, 2015 to Aug. 20, 2026. These are the organizations the study traced that have awards on this list. Other grantees are outside the table.
 
-- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
 
 ### [Coefficient Giving has awarded $1.12 billion for work on advanced AI since 2015](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html)
 
@@ -26,14 +26,14 @@ Coefficient Giving lists 639 grants; the largest year is 2025, at $362.1 million
 
 The table goes on in [Part 2](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-2.html) [Part 3](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-3.html).
 
-- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
 
 ### [Good Ventures paid Georgetown $105.25 million, marked for CSET or a Walsh School center](https://kevinnbass.github.io/frontier-ledger/analysis/cset-three-records.html)
 
 Coefficient Giving's lists show $107.75 million in awards to CSET on all subjects and $104.42 million for advanced AI, under titles that also stand on the longer list. The three figures can cover the same grants and are not added.
 
-- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
-- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
+- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
 
 ### [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](https://kevinnbass.github.io/frontier-ledger/analysis/frontier-supporters-funding.html)
 
@@ -126,4 +126,4 @@ That compares pay at 20 AI charities with pay at others of their size in their o
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

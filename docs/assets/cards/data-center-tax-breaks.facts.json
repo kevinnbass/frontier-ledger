@@ -1,0 +1,214 @@
+{
+ "card": "data-center-tax-breaks",
+ "files_read": {
+  "data/tables/oregon-tax-break-totals.csv": "c26af4630c33aeb1557ab52c288348f322db1a71a5b1c154b0d93264feb078c5",
+  "data/tables/oregon-data-center-tax-breaks.csv": "d78d0cb37468fdbd127bf529156e7bd5c8a63511dbd010cd052b3718d1987768"
+ },
+ "texts": [
+  "Tax breaks for data centers",
+  "Oregon spared Amazon, Meta, Google and Apple local property tax on rural data centers",
+  "$314.1 million",
+  "in estimated tax not charged, 14 list entries for rural data centers, tax year 2025–26",
+  "Local property tax not charged, by company",
+  "Amazon",
+  "$154.1 million",
+  "Meta",
+  "$107.0 million",
+  "Google",
+  "$33.6 million",
+  "Apple",
+  "$19.5 million",
+  "Business Oregon’s list of rural sites.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "sites": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "oregon-tax-break-totals",
+   "rows": [
+    "re77-krua"
+   ],
+   "arithmetic": "sum of data_center_entries_with_tax over rows where {\"list_key\": \"re77-krua\"}"
+  },
+  "big": {
+   "value": 314097144.0,
+   "format": "m1",
+   "shown": "$314.1 million",
+   "source": "oregon-tax-break-totals",
+   "rows": [
+    "re77-krua"
+   ],
+   "arithmetic": "sum of data_center_usd over rows where {\"list_key\": \"re77-krua\"}"
+  },
+  "year": {
+   "value": "2025–26",
+   "format": "raw",
+   "shown": "2025–26",
+   "source": "oregon-tax-break-totals",
+   "rows": [
+    "re77-krua"
+   ],
+   "arithmetic": "the one value of tax_year over rows where {\"list_key\": \"re77-krua\"}"
+  },
+  "a": {
+   "value": 154058356.0,
+   "format": "m1",
+   "shown": "$154.1 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-14",
+    "re77-krua-12",
+    "re77-krua-9",
+    "re77-krua-16",
+    "re77-krua-17",
+    "re77-krua-19",
+    "re77-krua-18"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Amazon data centers\", \"taxed\": \"yes\"}"
+  },
+  "m": {
+   "value": 106951798.0,
+   "format": "m1",
+   "shown": "$107.0 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-10",
+    "re77-krua-2",
+    "re77-krua-7"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Meta\", \"taxed\": \"yes\"}"
+  },
+  "go": {
+   "value": 33604158.0,
+   "format": "m1",
+   "shown": "$33.6 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-8",
+    "re77-krua-5"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Google\", \"taxed\": \"yes\"}"
+  },
+  "ap": {
+   "value": 19482832.0,
+   "format": "m1",
+   "shown": "$19.5 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-3",
+    "re77-krua-6"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Apple\", \"taxed\": \"yes\"}"
+  },
+  "bar1.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-14",
+    "re77-krua-12",
+    "re77-krua-9",
+    "re77-krua-16",
+    "re77-krua-17",
+    "re77-krua-19",
+    "re77-krua-18"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"program\": \"Long-term rural\", \"company\": \"Amazon data centers\", \"taxed\": \"yes\"}"
+  },
+  "bar1.value": {
+   "value": 154058356.0,
+   "format": "m1",
+   "shown": "$154.1 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-14",
+    "re77-krua-12",
+    "re77-krua-9",
+    "re77-krua-16",
+    "re77-krua-17",
+    "re77-krua-19",
+    "re77-krua-18"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Amazon data centers\", \"taxed\": \"yes\"}"
+  },
+  "bar2.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-10",
+    "re77-krua-2",
+    "re77-krua-7"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"program\": \"Long-term rural\", \"company\": \"Meta\", \"taxed\": \"yes\"}"
+  },
+  "bar2.value": {
+   "value": 106951798.0,
+   "format": "m1",
+   "shown": "$107.0 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-10",
+    "re77-krua-2",
+    "re77-krua-7"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Meta\", \"taxed\": \"yes\"}"
+  },
+  "bar3.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-8",
+    "re77-krua-5"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"program\": \"Long-term rural\", \"company\": \"Google\", \"taxed\": \"yes\"}"
+  },
+  "bar3.value": {
+   "value": 33604158.0,
+   "format": "m1",
+   "shown": "$33.6 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-8",
+    "re77-krua-5"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Google\", \"taxed\": \"yes\"}"
+  },
+  "bar4.label": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-3",
+    "re77-krua-6"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"program\": \"Long-term rural\", \"company\": \"Apple\", \"taxed\": \"yes\"}"
+  },
+  "bar4.value": {
+   "value": 19482832.0,
+   "format": "m1",
+   "shown": "$19.5 million",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [
+    "re77-krua-3",
+    "re77-krua-6"
+   ],
+   "arithmetic": "sum of tax_not_charged_usd over rows where {\"program\": \"Long-term rural\", \"company\": \"Apple\", \"taxed\": \"yes\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "oregon-data-center-tax-breaks",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

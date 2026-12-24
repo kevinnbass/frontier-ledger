@@ -1,0 +1,246 @@
+{
+ "card": "big-tech-building-spending",
+ "files_read": {
+  "data/tables/big-tech-spending-by-company.csv": "207da2ea59537c3bed95716d8241bfa3469b103d8efb8e2a71b9069de5dd9c88",
+  "data/tables/big-tech-spending-reports.csv": "a1cf139b0674b5fa72bba84802bc91f1756f7e93d4a4a2a82db9e431ab6bc2ce"
+ },
+ "texts": [
+  "Big tech’s spending",
+  "Five tech giants spent $709.8 billion on buildings and machines in twelve months",
+  "$709.8 billion",
+  "for property and equipment, for AI and everything else, up from $127.1 billion in fiscal 2021",
+  "Latest twelve months reported. Together the five spent about $81 million an hour.",
+  "Amazon",
+  "$215.2 billion",
+  "Alphabet (Google)",
+  "$159.8 billion",
+  "Microsoft",
+  "$135.9 billion",
+  "Meta",
+  "$104.4 billion",
+  "Oracle",
+  "$94.5 billion",
+  "15 company reports to the Securities and Exchange Commission.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "reports": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724",
+    "1652044",
+    "789019",
+    "1326801",
+    "1341439"
+   ],
+   "arithmetic": "sum of reports_used"
+  },
+  "hour": {
+   "value": 81028197,
+   "format": "m0",
+   "shown": "$81 million",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724",
+    "1652044",
+    "789019",
+    "1326801",
+    "1341439"
+   ],
+   "arithmetic": "sum of per_hour_usd"
+  },
+  "total": {
+   "value": 709807000000,
+   "format": "b1",
+   "shown": "$709.8 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724",
+    "1652044",
+    "789019",
+    "1326801",
+    "1341439"
+   ],
+   "arithmetic": "sum of twelve_months_usd"
+  },
+  "first_total": {
+   "value": 127140000000,
+   "format": "b1",
+   "shown": "$127.1 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724",
+    "1652044",
+    "789019",
+    "1326801",
+    "1341439"
+   ],
+   "arithmetic": "sum of fiscal_2021_usd"
+  },
+  "total25": {
+   "value": 378723000000,
+   "format": "b1",
+   "shown": "$378.7 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724",
+    "1652044",
+    "789019",
+    "1326801",
+    "1341439"
+   ],
+   "arithmetic": "sum of fiscal_2025_usd"
+  },
+  "y21": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "big-tech-spending-reports",
+   "rows": [
+    "1018724-2021"
+   ],
+   "arithmetic": "the one value of fiscal_year over rows where {\"spend_key\": \"1018724-2021\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "big-tech-spending-reports",
+   "rows": [
+    "1018724-2025"
+   ],
+   "arithmetic": "the one value of fiscal_year over rows where {\"spend_key\": \"1018724-2025\"}"
+  },
+  "end": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724"
+   ],
+   "arithmetic": "the one value of twelve_months_end over rows where {\"company\": \"Amazon\"}"
+  },
+  "top_usd": {
+   "value": 215192000000,
+   "format": "b1",
+   "shown": "$215.2 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724"
+   ],
+   "arithmetic": "sum of twelve_months_usd over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar1.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Amazon\"}"
+  },
+  "bar1.value": {
+   "value": 215192000000,
+   "format": "b1",
+   "shown": "$215.2 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1018724"
+   ],
+   "arithmetic": "sum of twelve_months_usd over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar2.label": {
+   "value": "Alphabet (Google)",
+   "format": "raw",
+   "shown": "Alphabet (Google)",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1652044"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Alphabet (Google)\"}"
+  },
+  "bar2.value": {
+   "value": 159804000000,
+   "format": "b1",
+   "shown": "$159.8 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1652044"
+   ],
+   "arithmetic": "sum of twelve_months_usd over rows where {\"company\": \"Alphabet (Google)\"}"
+  },
+  "bar3.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "789019"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar3.value": {
+   "value": 135921000000,
+   "format": "b1",
+   "shown": "$135.9 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "789019"
+   ],
+   "arithmetic": "sum of twelve_months_usd over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar4.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1326801"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Meta\"}"
+  },
+  "bar4.value": {
+   "value": 104438000000,
+   "format": "b1",
+   "shown": "$104.4 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1326801"
+   ],
+   "arithmetic": "sum of twelve_months_usd over rows where {\"company\": \"Meta\"}"
+  },
+  "bar5.label": {
+   "value": "Oracle",
+   "format": "raw",
+   "shown": "Oracle",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1341439"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Oracle\"}"
+  },
+  "bar5.value": {
+   "value": 94452000000,
+   "format": "b1",
+   "shown": "$94.5 billion",
+   "source": "big-tech-spending-by-company",
+   "rows": [
+    "1341439"
+   ],
+   "arithmetic": "sum of twelve_months_usd over rows where {\"company\": \"Oracle\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "big-tech-spending-by-company",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -2,7 +2,7 @@
 
 > Bills and subjects named in lobbying reports.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 10 short analyses, each with the tables behind it. 17 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 14 short analyses, each with the tables behind it. This guide lists 25 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -75,6 +75,34 @@ Another California bill, SB 53, was named by 59, and New York’s RAISE Act by 4
 
 - [state-ai-lobbying-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-bills.md): One company or group that reported lobbying on SB 1047, SB 53 or New York’s RAISE Act. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-bills.csv), 201 rows)
 
+### [At least 209 clients named data centers in lobbying reports from January to September 2026, up from 16 in 2023](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-lobbying.html)
+
+A client is whoever pays for lobbying in Washington. The subjects must be reported every three months. Naming data centers does not show which side a client is on.
+
+- [data-center-lobbying-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying-by-year.md): One year of lobbying reports that named data centers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying-by-year.csv), 11 rows)
+- [data-center-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying.md): One client whose quarterly lobbying reports named data centers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying.csv), 260 rows)
+
+### [All 33 of Anthropic’s outside lobbyists have other clients, and so do all 80 of Google’s](https://kevinnbass.github.io/frontier-ledger/analysis/anthropics-lobbyists-other-clients.html)
+
+The typical outside lobbyist for Anthropic has 21 other clients, for Google 19 and for Amazon 20. Among all outside lobbyists three in four have other clients, and the typical number is 4.
+
+- [anthropic-firms-technology-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-firms-technology-clients.md): One technology company and one lobbying firm that also works for Anthropic, or a company that shares neither. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-firms-technology-clients.csv), 33 rows)
+- [outside-lobbyist-client-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/outside-lobbyist-client-counts.md): One company, with the number of other clients its outside lobbyists have. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/outside-lobbyist-client-counts.csv), 23 rows)
+- [anthropic-outside-lobbyists](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-outside-lobbyists.md): One person an outside firm named as lobbyist for Anthropic since 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-outside-lobbyists.csv), 36 rows)
+- [anthropic-lobbyist-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-lobbyist-clients.md): One other client for which the same firm named one of Anthropic’s outside lobbyists. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-lobbyist-clients.csv), 1399 rows)
+
+### [Chinese technology companies reported spending $20.6 million on their own federal lobbying in 2025](https://kevinnbass.github.io/frontier-ledger/analysis/chinese-tech-lobbying.html)
+
+TikTok’s owner ByteDance accounts for $8.3 million of it. The law lets foreign companies lobby Congress and federal agencies, but they must report what they spend every quarter.
+
+- [foreign-technology-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying.md): One Chinese technology company, chip maker abroad or joint venture that reports federal lobbying. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying.csv), 29 rows)
+
+### [12 of 30 lobbying reports for Anthropic in 2026 name a White House office. For OpenAI it is 7 of 15](https://kevinnbass.github.io/frontier-ledger/analysis/offices-ai-companies-lobby.html)
+
+Every lobbying report must list the offices that were contacted. Most name Congress. This page counts how often AI companies’ reports name the White House and the departments.
+
+- [ai-company-offices-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.md): One AI company in one year, with the number of lobbying reports that name each group of offices. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.csv), 117 rows)
+
 ## Other subjects
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md): Gifts, refunds and ads in campaign records, and who received the money.
@@ -85,4 +113,4 @@ Another California bill, SB 53, was named by 59, and New York’s RAISE Act by 4
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

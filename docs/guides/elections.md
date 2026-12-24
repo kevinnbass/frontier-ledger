@@ -2,7 +2,7 @@
 
 > Gifts, refunds and ads in campaign records, and who received the money.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 25 short analyses, each with the tables behind it. 33 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 28 short analyses, each with the tables behind it. This guide lists 39 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -12,8 +12,8 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 People who name Anthropic as their employer gave nine gifts to Tim Scott's joint fundraising committee from July 13, 2026 to Aug. 10, 2026. Five came on the first day.
 
-- Shows [contributions](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.csv), 2100 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
-- Shows [reports-by-bill](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.csv), 83 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+- Shows [contributions](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.csv), 2100 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
+- Shows [reports-by-bill](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.csv), 83 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
 
 ### [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](https://kevinnbass.github.io/frontier-ledger/analysis/lutnick-hearing.html)
 
@@ -25,7 +25,7 @@ All 24 members of the committee spoke when Howard Lutnick testified on Dec. 17, 
 
 In a comparison of 21 employers, donors linked to OpenAI gave $26,564,391.02. Those linked to Anthropic gave $17,496,687.13 and those linked to Google gave $10,325,654.10. Each total reflects personal gifts after matched refunds.
 
-- Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+- Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
 
 ### [Donors listing Anthropic gave to committees linked to 217 members, up from 16](https://kevinnbass.github.io/frontier-ledger/analysis/members-reached.html)
 
@@ -171,6 +171,27 @@ These people gave to a candidate in 59% of the House and Senate races where the 
 - [race-gifts-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-by-employer.md): One employer, with the number of races where people who name it gave to a candidate and AI committees spent money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-by-employer.csv), 4 rows)
 - [race-gifts-and-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-and-ads.md): One candidate in one 2026 race for Congress where both a listed AI committee spent money and people who name Anthropic as employer gave to a candidate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-and-ads.csv), 62 rows)
 
+### [All six national Democratic and Republican committees paid Anthropic; at least 160 committees bought AI tools](https://kevinnbass.github.io/frontier-ledger/analysis/campaigns-buy-ai.html)
+
+Federal political committees reported $181,534.20 in payments to five AI companies, among them Anthropic and OpenAI, from Jan. 1, 2025 to Nov. 23, 2026. These are purchases of software, not gifts to or from the companies.
+
+- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 161 rows)
+
+### [Six tech companies gave $60.2 million to California politics since 2025, up from $3.9 million in 2023 and 2024](https://kevinnbass.github.io/frontier-ledger/analysis/company-money-in-california.html)
+
+Federal law bars companies from giving to candidates for Congress or president. California lets them give to its own candidates up to a limit, and to ballot measure committees without one.
+
+- [california-company-committees](https://kevinnbass.github.io/frontier-ledger/data/tables/california-company-committees.md): One candidate, party or committee that a tech company gave to in California since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/california-company-committees.csv), 216 rows)
+- [company-committee-spending](https://kevinnbass.github.io/frontier-ledger/data/tables/company-committee-spending.md): One candidate, firm or group that one of three committees spent money on. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-committee-spending.csv), 25 rows)
+- [board-member-california-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/board-member-california-gifts.md): One candidate or committee in California that Reed Hastings gave to since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/board-member-california-gifts.csv), 104 rows)
+
+### [Microsoft gave $7.6 million to Washington State politics since 2025, most of it in two payments](https://kevinnbass.github.io/frontier-ledger/analysis/company-money-in-other-states.html)
+
+This is the company’s own money, which candidates for Congress may not take. The page sets eight tech companies side by side in Washington, Texas, Florida, New York and Illinois.
+
+- [company-state-gifts-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.md): One tech company, with its gifts in six states since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.csv), 8 rows)
+- [company-state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.md): One gift from a tech company’s own funds to a candidate, party or committee in one of six states. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.csv), 3383 rows)
+
 ## Other subjects
 
 - [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md): Bills and subjects named in lobbying reports.
@@ -181,4 +202,4 @@ These people gave to a candidate in 59% of the House and Senate races where the 
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

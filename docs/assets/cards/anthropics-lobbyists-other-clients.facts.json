@@ -1,0 +1,321 @@
+{
+ "card": "anthropics-lobbyists-other-clients",
+ "files_read": {
+  "data/tables/outside-lobbyist-client-counts.csv": "04b20fde7a01e46fbf7cb00afcca7477e9d5da7b099f072e823150c51fa8f670"
+ },
+ "texts": [
+  "Anthropic’s lobbyists",
+  "Anthropic’s outside lobbyists also work for others. That is usual in Washington",
+  "33 of 33",
+  "outside lobbyists named for Anthropic in 2026 Q3 also have other clients. Among all outside lobbyists it is 4,313 of 5,755",
+  "Other clients of the typical outside lobbyist",
+  "Meta",
+  "32.5",
+  "Nvidia",
+  "26",
+  "Anthropic",
+  "21",
+  "Amazon",
+  "20",
+  "Google",
+  "19",
+  "OpenAI",
+  "16.5",
+  "Microsoft",
+  "12",
+  "All outside lobbyists",
+  "4",
+  "Quarterly reports in the federal lobbying register.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "now": {
+   "value": 33,
+   "format": "int",
+   "shown": "33",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of outside_lobbyists over rows where {\"company\": \"Anthropic\"}"
+  },
+  "others": {
+   "value": 33,
+   "format": "int",
+   "shown": "33",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of with_other_clients over rows where {\"company\": \"Anthropic\"}"
+  },
+  "last": {
+   "value": "2026 Q3",
+   "format": "raw",
+   "shown": "2026 Q3",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "the one value of quarter over rows where {\"company\": \"Anthropic\"}"
+  },
+  "every": {
+   "value": 5755,
+   "format": "int",
+   "shown": "5,755",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "All outside lobbyists"
+   ],
+   "arithmetic": "sum of outside_lobbyists over rows where {\"company\": \"All outside lobbyists\"}"
+  },
+  "every_o": {
+   "value": 4313,
+   "format": "int",
+   "shown": "4,313",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "All outside lobbyists"
+   ],
+   "arithmetic": "sum of with_other_clients over rows where {\"company\": \"All outside lobbyists\"}"
+  },
+  "mid": {
+   "value": 21,
+   "format": "raw",
+   "shown": "21",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Anthropic\"}"
+  },
+  "goog": {
+   "value": 19,
+   "format": "raw",
+   "shown": "19",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Google\"}"
+  },
+  "amzn": {
+   "value": 20,
+   "format": "raw",
+   "shown": "20",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Amazon\"}"
+  },
+  "oai": {
+   "value": 16.5,
+   "format": "raw",
+   "shown": "16.5",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"OpenAI\"}"
+  },
+  "meta": {
+   "value": 32.5,
+   "format": "raw",
+   "shown": "32.5",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Meta\"}"
+  },
+  "msft": {
+   "value": 12,
+   "format": "raw",
+   "shown": "12",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Microsoft\"}"
+  },
+  "every_mid": {
+   "value": 4,
+   "format": "raw",
+   "shown": "4",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "All outside lobbyists"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"All outside lobbyists\"}"
+  },
+  "bar1.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Meta\"}"
+  },
+  "bar1.value": {
+   "value": 32.5,
+   "format": "raw",
+   "shown": "32.5",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Meta\"}"
+  },
+  "bar2.label": {
+   "value": "Nvidia",
+   "format": "raw",
+   "shown": "Nvidia",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Nvidia"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Nvidia\"}"
+  },
+  "bar2.value": {
+   "value": 26,
+   "format": "raw",
+   "shown": "26",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Nvidia"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Nvidia\"}"
+  },
+  "bar3.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar3.value": {
+   "value": 21,
+   "format": "raw",
+   "shown": "21",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar4.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Amazon\"}"
+  },
+  "bar4.value": {
+   "value": 20,
+   "format": "raw",
+   "shown": "20",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar5.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Google\"}"
+  },
+  "bar5.value": {
+   "value": 19,
+   "format": "raw",
+   "shown": "19",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Google\"}"
+  },
+  "bar6.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar6.value": {
+   "value": 16.5,
+   "format": "raw",
+   "shown": "16.5",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar7.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar7.value": {
+   "value": 12,
+   "format": "raw",
+   "shown": "12",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar8.label": {
+   "value": "All outside lobbyists",
+   "format": "raw",
+   "shown": "All outside lobbyists",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "All outside lobbyists"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company\": \"All outside lobbyists\"}"
+  },
+  "bar8.value": {
+   "value": 4,
+   "format": "raw",
+   "shown": "4",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [
+    "All outside lobbyists"
+   ],
+   "arithmetic": "sum of median_other_clients over rows where {\"company\": \"All outside lobbyists\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "outside-lobbyist-client-counts",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

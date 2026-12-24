@@ -320,4 +320,57 @@ ANALYSES_SHEETS.push(
 ANALYSES_SHEETS.push(
   ["race-gifts-and-ads", "Gifts and AI committees’ spending in one race", "One candidate in one 2026 race for Congress where both a listed AI committee spent money and people who name Anthropic as employer gave to a candidate."],
   ["race-gifts-by-employer", "Races with gifts and AI committees’ spending, by employer", "One employer, with the number of races where people who name it gave to a candidate and AI committees spent money."]);
+// AI tools bought by House offices and committees, from analyses_buyers45.py.
+ANALYSES_SHEETS.push(
+  ["house-ai-subscriptions", "AI payments by House offices", "One payment line in the House’s spending report that names an AI company or its product as the seller, or Copilot as the program."],
+  ["house-ai-offices", "House offices and the AI tools they bought", "One House office that paid for an AI tool."],
+  ["house-ai-by-quarter", "House spending on AI tools by quarter", "One quarter of the House’s spending report."],
+  ["campaign-ai-purchases", "AI payments by federal committees", "One payment line in a federal committee’s report whose payee is an AI company or its product."],
+  ["campaign-ai-buyers", "Federal committees that bought AI tools", "One federal committee that paid for an AI tool."],
+  ["ai-names-in-spending-records", "AI names searched in spending records", "One AI name searched in one set of spending records."]);
+// Company gifts in six states, in the order of tools/analyses_states45.py.
+ANALYSES_SHEETS.push(
+  ["company-state-gifts", "Company gifts in six states", "One gift from a tech company’s own funds to a candidate, party or committee in one of six states."],
+  ["company-state-gifts-by-state", "Company gifts by state", "One tech company, with its gifts in six states since January 2025."],
+  ["california-company-committees", "Who received the companies’ money in California", "One candidate, party or committee that a tech company gave to in California since January 2025."],
+  ["company-committee-spending", "What the companies’ committees paid for", "One candidate, firm or group that one of three committees spent money on."],
+  ["board-member-california-gifts", "Reed Hastings’s gifts in California", "One candidate or committee in California that Reed Hastings gave to since January 2025."]
+);
+// Nvidia stock sold by insiders and held by public funds, from analyses_nvidia45.py.
+ANALYSES_SHEETS.push(
+  ["nvidia-insider-sales", "Nvidia stock sold by insiders", "One day of stock sales by one Nvidia officer or director, as one SEC form reports it."],
+  ["nvidia-insiders", "Nvidia insiders who sold stock", "One officer or director who sold Nvidia stock."],
+  ["nvidia-insider-years", "Nvidia insider sales by year", "One year of stock sales by Nvidia’s officers and directors."],
+  ["nvidia-public-funds", "Public funds that held Nvidia", "One public pension fund, state fund or central bank that reported Nvidia shares."]);
+// Data centers in lobbying reports, bills and two places, from analyses_centers45.py.
+ANALYSES_SHEETS.push(
+  ["data-center-lobbying", "Clients that named data centers in lobbying reports", "One client whose quarterly lobbying reports named data centers."],
+  ["data-center-lobbying-by-year", "Data center lobbying by year", "One year of lobbying reports that named data centers."],
+  ["data-center-lobbying-subjects", "Data center lobbying by subject", "One subject heading of lobbying reports under which clients named data centers."],
+  ["data-center-bills", "Bills on data centers in this Congress", "One bill of the 119th Congress that names data centers in a title or official summary, from status files of Dec. 23, 2026."],
+  ["oregon-data-center-tax-breaks", "Data centers in Oregon’s tax break lists", "One entry of a data center company, or of a tech company whose property is not described, in an Oregon list of property tax exemptions."],
+  ["oregon-tax-break-totals", "Oregon’s tax break programs by year", "One yearly Oregon list of property tax exemptions."],
+  ["prince-william-data-centers", "Data center projects in Prince William County", "One data center project in Prince William County, Virginia."],
+  ["prince-william-data-center-status", "Data center buildings in Prince William County", "One status of data center buildings in Prince William County, Virginia."]);
+// Lobbying: other clients, companies abroad and offices, from analyses_lobbyists45.py.
+ANALYSES_SHEETS.push(
+  ["anthropic-outside-lobbyists", "Anthropic’s outside lobbyists", "One person an outside firm named as lobbyist for Anthropic since 2025."],
+  ["anthropic-lobbyist-clients", "Other clients of Anthropic’s lobbyists", "One other client for which the same firm named one of Anthropic’s outside lobbyists."],
+  ["anthropic-firms-technology-clients", "Technology companies at Anthropic’s firms", "One technology company and one lobbying firm that also works for Anthropic, or a company that shares neither."],
+  ["outside-lobbyist-client-counts", "Clients of outside lobbyists, by company", "One company, with the number of other clients its outside lobbyists have."],
+  ["foreign-technology-lobbying", "Lobbying by technology companies abroad", "One Chinese technology company, chip maker abroad or joint venture that reports federal lobbying."],
+  ["foreign-technology-lobbying-years", "Lobbying from abroad, by year", "One such company in one year."],
+  ["foreign-technology-lobbying-reports", "Lobbying from abroad, every report", "One quarterly lobbying report for such a company."],
+  ["ai-company-offices-by-year", "Offices AI companies name, by year", "One AI company in one year, with the number of lobbying reports that name each group of offices."],
+  ["ai-company-offices-as-printed", "Offices AI companies name, as printed", "One federal office named in one AI company’s lobbying reports of one year."]);
+// Tech spending, pools named after AI labs and the Entity List, from analyses_money45.py.
+ANALYSES_SHEETS.push(
+  ["big-tech-spending-reports", "Big tech spending on property, by report", "One amount a company reported for property and equipment: a fiscal year, or the months since."],
+  ["big-tech-spending-by-company", "Big tech spending on property, by company", "One of five technology companies, with its spending on property and equipment by fiscal year."],
+  ["ai-lab-named-pools", "Private pools named after AI labs", "One private pool with Anthropic, OpenAI or xAI in its name that filed a Form D notice."],
+  ["ai-lab-pools-by-lab", "AI lab pools by company named", "One AI company, with the private pools that carry its name."],
+  ["ai-lab-pools-by-month", "AI lab pools by month", "One month, with the pools whose first notice was filed in it."],
+  ["entity-list-china-names", "Names in China on the Entity List", "One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List."],
+  ["entity-list-china-years", "Entity List names in China by year", "One year of additions to and removals from the Entity List."],
+  ["entity-list-china-days", "Entity List names in China by day", "One day on which names in China or Hong Kong went on the Entity List."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

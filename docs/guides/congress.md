@@ -2,7 +2,7 @@
 
 > Who testified, what the bills say and who sponsored them.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 18 short analyses, each with the tables behind it. 23 tables are listed only here.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 20 short analyses, each with the tables behind it. This guide lists 26 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -122,6 +122,19 @@ All seven votes needed two-thirds to pass. Republicans cast 115 of the 122 no vo
 - [house-shortcut-votes-by-party](https://kevinnbass.github.io/frontier-ledger/data/tables/house-shortcut-votes-by-party.md): One party’s yes and no votes in House votes that used the two-thirds shortcut, on all subjects or on AI and chip export bills, over all days or in one period. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-shortcut-votes-by-party.csv), 18 rows)
 - [ai-member-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-member-votes.md): One member on one of the recorded votes in ai-roll-call-votes. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-member-votes.csv), 4422 rows)
 
+### [109 House members’ offices have bought ChatGPT, Claude or Grok; the House paid $2.9 million for Copilot](https://kevinnbass.github.io/frontier-ledger/analysis/house-offices-buy-ai.html)
+
+House offices of all kinds paid $235,006.35 for ChatGPT, Claude and Grok from April 1, 2023 to Sept. 30, 2026. The House’s computer office bought Microsoft’s Copilot separately. All of it is public money.
+
+- [house-ai-by-quarter](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-by-quarter.md): One quarter of the House’s spending report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-by-quarter.csv), 14 rows)
+- [house-ai-offices](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-offices.md): One House office that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-offices.csv), 135 rows)
+
+### [67 bills in this Congress have data centers in the title, and 65 of them came in 2026](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-bills.html)
+
+None of them has become law, and two have been approved by a committee. Data centers also stand in the official summaries of 12 other bills. One of those is now law.
+
+- [data-center-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-bills.md): One bill of the 119th Congress that names data centers in a title or official summary, from status files of Dec. 23, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-bills.csv), 79 rows)
+
 ## Other subjects
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md): Gifts, refunds and ads in campaign records, and who received the money.
@@ -132,4 +145,4 @@ All seven votes needed two-thirds to pass. Republicans cast 115 of the 122 no vo
 - [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
-All other tables, the member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
+All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).
