@@ -12,7 +12,8 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 
 - [Key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) gives totals, rankings, dates and limits. Member gifts and federal categories overlap. Only the study’s recorded adjustments are included.
 - Read the [methods](https://kevinnbass.github.io/frontier-ledger/methodology.html), browse [candidates by FEC ID](https://kevinnbass.github.io/frontier-ledger/candidates/index.html) or find [independent spending by race](https://kevinnbass.github.io/frontier-ledger/races/index.html). A seat and a named candidate can have different spending records.
-- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 12 profiles continue at {member_key}-2.html and onward.
+- [Roster](members/index.html) links to 533 members. For #/member/{member_key}, read members/{member_key}.html. 22 profiles continue at {member_key}-2.html and onward.
+- #/company/{key} is one entry in [AI companies](directory-companies.html). Tabs of #/industry are tables below.
 - data/tables/{name}.md gives row definitions and counts, cautions, keys, join matches and misses, columns and rows. Pages over 90,000 characters show the first 20 rows.
 - Read the [guide to joins and limits](data/README.md) before summing or joining.
 - [Text directory](directory.html) by topic and state. [All tables](directory-tables.html) links to the field notes and CSV for each table. [Sitemap](sitemap.xml).
@@ -21,10 +22,10 @@ This expands [llms.txt](llms.txt) with a definition of each row. [Catalog](data/
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (41373469 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (50991104 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 207 tables.
-- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 38 tables).
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (45362170 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (55824384 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 251 tables.
+- data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 50 tables).
 
 ## Start here
 
@@ -101,7 +102,7 @@ Each section below links to the table pages and CSV files.
 - [funder-awards-by-year](data/tables/funder-awards-by-year.md): One organization in one award year on Coefficient Giving’s list of grants, all subjects. ([CSV](data/tables/funder-awards-by-year.csv), 206 rows)
 - [first-money-by-group](data/tables/first-money-by-group.md): One group and the first outside money that a public record shows for it. ([CSV](data/tables/first-money-by-group.csv), 68 rows)
 - [ftx-grantees-next-funder](data/tables/ftx-grantees-next-funder.md): One organization on the FTX Future Fund’s grant lists and the money it got after the fund collapsed. ([CSV](data/tables/ftx-grantees-next-funder.csv), 24 rows)
-- [ai-journalism-grants](data/tables/ai-journalism-grants.md): One grant, payment, pledge or gift for journalism about AI. ([CSV](data/tables/ai-journalism-grants.csv), 26 rows)
+- [ai-journalism-grants](data/tables/ai-journalism-grants.md): One grant, payment, pledge or gift for journalism about AI. ([CSV](data/tables/ai-journalism-grants.csv), 31 rows)
 - [funder-fields-compared](data/tables/funder-fields-compared.md): One of four fields in which Coefficient Giving, formerly Open Philanthropy, makes grants, with two measures of the groups it funds. ([CSV](data/tables/funder-fields-compared.csv), 4 rows)
 - [safety-nonprofits-record](data/tables/safety-nonprofits-record.md): One name on Coefficient Giving’s list of AI grants, as a public repository read it on Dec. 21, 2026. ([CSV](data/tables/safety-nonprofits-record.csv), 291 rows)
 - [ai-lobbying-growth](data/tables/ai-lobbying-growth.md): One company or advocacy body, with its own lobbying expenses for January to September of 2024, 2025 and 2026. ([CSV](data/tables/ai-lobbying-growth.csv), 30 rows)
@@ -119,10 +120,54 @@ Each section below links to the table pages and CSV files.
 - [ai-committee-transfers](data/tables/ai-committee-transfers.md): One payment from one listed committee to another, as the receiving committee reported it. ([CSV](data/tables/ai-committee-transfers.csv), 24 rows)
 - [ai-committee-sources](data/tables/ai-committee-sources.md): One listed committee with its receipts divided by kind of source. ([CSV](data/tables/ai-committee-sources.csv), 11 rows)
 - [ai-committee-money-by-race](data/tables/ai-committee-money-by-race.md): One candidate in one federal race with the listed committees’ independent spending for and against that candidate. ([CSV](data/tables/ai-committee-money-by-race.csv), 79 rows)
-- [lab-shareholders](data/tables/lab-shareholders.md): One holder of a stake in Anthropic or OpenAI, as a public record names it. ([CSV](data/tables/lab-shareholders.csv), 259 rows)
+- [lab-shareholders](data/tables/lab-shareholders.md): One holder of a stake in Anthropic or OpenAI, as a public record names it. ([CSV](data/tables/lab-shareholders.csv), 350 rows)
 - [people-moves](data/tables/people-moves.md): One role held by one person, with the dates its records give. ([CSV](data/tables/people-moves.csv), 722 rows)
 - [government-ai-posts](data/tables/government-ai-posts.md): One person on one of three dated lists of government AI posts. ([CSV](data/tables/government-ai-posts.csv), 79 rows)
-- [grant-seats](data/tables/grant-seats.md): One person and one award, with the offices that tax returns and other records list on both sides. ([CSV](data/tables/grant-seats.csv), 27 rows)
+- [grant-seats](data/tables/grant-seats.md): One person and one award, with the offices that tax returns and other records list on both sides. ([CSV](data/tables/grant-seats.csv), 34 rows)
+- [ai-federal-contracts](data/tables/ai-federal-contracts.md): One federal award: a contract with an AI company, or an order from another seller that names an AI product. ([CSV](data/tables/ai-federal-contracts.csv), 840 rows)
+- [ai-contracts-by-agency](data/tables/ai-contracts-by-agency.md): One company and one agency, or one company and all agencies together. ([CSV](data/tables/ai-contracts-by-agency.csv), 56 rows)
+- [ai-onegov-offers](data/tables/ai-onegov-offers.md): One AI offer for the whole government, announced by the General Services Administration. ([CSV](data/tables/ai-onegov-offers.csv), 10 rows)
+- [ai-hearings-all](data/tables/ai-hearings-all.md): One congressional hearing whose title names AI, chips or autonomous vehicles or vessels. ([CSV](data/tables/ai-hearings-all.csv), 175 rows)
+- [ai-hearing-witnesses](data/tables/ai-hearing-witnesses.md): One witness at one hearing in the table ai-hearings-all, as the committee lists them. ([CSV](data/tables/ai-hearing-witnesses.csv), 667 rows)
+- [ai-witness-kinds](data/tables/ai-witness-kinds.md): One kind of organization among the witnesses at hearings on AI or chips. ([CSV](data/tables/ai-witness-kinds.csv), 13 rows)
+- [ai-witness-organizations](data/tables/ai-witness-organizations.md): One organization listed for a witness at a hearing on AI or chips. ([CSV](data/tables/ai-witness-organizations.csv), 382 rows)
+- [ai-hearings-by-committee](data/tables/ai-hearings-by-committee.md): One committee, or two that sat together, with its hearings on AI or chips by year. ([CSV](data/tables/ai-hearings-by-committee.csv), 31 rows)
+- [ai-hearing-titles-checked](data/tables/ai-hearing-titles-checked.md): One title that names a listed word or comes close to one. ([CSV](data/tables/ai-hearing-titles-checked.csv), 351 rows)
+- [employee-and-pac-gifts](data/tables/employee-and-pac-gifts.md): One company, with the members its own PAC paid and how many of them also reached the gift line in personal gifts. ([CSV](data/tables/employee-and-pac-gifts.csv), 19 rows)
+- [first-gifts-by-member](data/tables/first-gifts-by-member.md): One member paid by AnthroPAC, with the first personal gift and the first PAC payment that stood. ([CSV](data/tables/first-gifts-by-member.csv), 87 rows)
+- [lutnick-statements-and-records](data/tables/lutnick-statements-and-records.md): One statement by the Commerce Secretary or a senator at the Dec. 17, 2026 hearing, beside an official record. ([CSV](data/tables/lutnick-statements-and-records.csv), 10 rows)
+- [bis-funding-vote](data/tables/bis-funding-vote.md): One member of the Senate Banking Committee, with the vote on passage of H.R. 6938. ([CSV](data/tables/bis-funding-vote.csv), 24 rows)
+- [bis-funding-amounts](data/tables/bis-funding-amounts.md): One amount for the Bureau of Industry and Security at one step of a fiscal year’s budget. ([CSV](data/tables/bis-funding-amounts.csv), 6 rows)
+- [entity-list-vote-rule](data/tables/entity-list-vote-rule.md): One step in how U.S. agencies decide who is on the Entity List. ([CSV](data/tables/entity-list-vote-rule.csv), 9 rows)
+- [entity-list-november-additions](data/tables/entity-list-november-additions.md): One entry added to the Entity List by the rule effective Nov. 23, 2026. ([CSV](data/tables/entity-list-november-additions.csv), 7 rows)
+- [pause-bill-text](data/tables/pause-bill-text.md): One provision of S. 5493, one cosponsor count from a dated file, or one senator’s post calling for a pause. ([CSV](data/tables/pause-bill-text.csv), 12 rows)
+- [nvidia-ecosystem-warning](data/tables/nvidia-ecosystem-warning.md): One passage in an Nvidia filing, or one press account, about export limits and competitors. ([CSV](data/tables/nvidia-ecosystem-warning.csv), 15 rows)
+- [chip-bill-in-committee](data/tables/chip-bill-in-committee.md): One senator on the study’s list of Dec. 7, 2026, with any role on S. 1705. ([CSV](data/tables/chip-bill-in-committee.csv), 100 rows)
+- [chip-bill-dates](data/tables/chip-bill-dates.md): One dated step for S. 1705, a related House bill or the export controls hearing. ([CSV](data/tables/chip-bill-dates.csv), 5 rows)
+- [model-testing-bills-gifts](data/tables/model-testing-bills-gifts.md): One sponsor or cosponsor of six bills that would have a government body test or evaluate an AI model. ([CSV](data/tables/model-testing-bills-gifts.csv), 12 rows)
+- [model-testing-gift-groups](data/tables/model-testing-gift-groups.md): One group of members, with how many had gifts from people who name Anthropic. ([CSV](data/tables/model-testing-gift-groups.csv), 7 rows)
+- [model-testing-bills](data/tables/model-testing-bills.md): One bill on AI developers: eight the study read in full, and two newer ones known by title only. ([CSV](data/tables/model-testing-bills.csv), 10 rows)
+- [s6088-senators](data/tables/s6088-senators.md): One of eight senators on S. 6088 or four Armed Services Committee leaders, with gifts since Jan. 1, 2025 by the employer the giver named. ([CSV](data/tables/s6088-senators.csv), 12 rows)
+- [s6088-counting-rules](data/tables/s6088-counting-rules.md): One way to count personal gifts to the eight senators on S. 6088. ([CSV](data/tables/s6088-counting-rules.csv), 8 rows)
+- [posts-in-48-hours](data/tables/posts-in-48-hours.md): One member of Congress found posting on the listed subjects from Dec. 17 to 19, 2026, with gifts from three kinds of giver. ([CSV](data/tables/posts-in-48-hours.csv), 62 rows)
+- [posts-in-48-hours-list](data/tables/posts-in-48-hours-list.md): One post on X by a member of Congress on AI, chips, Nvidia, the Commerce Secretary, China and technology, Big Tech or data centers. ([CSV](data/tables/posts-in-48-hours-list.csv), 94 rows)
+- [posts-in-48-hours-comparison](data/tables/posts-in-48-hours-comparison.md): One chamber and one kind of gift, for members found posting and for all other members. ([CSV](data/tables/posts-in-48-hours-comparison.csv), 12 rows)
+- [bores-race-money](data/tables/bores-race-money.md): One committee that spent on its own for or against Alex Bores in the 2026 primary. ([CSV](data/tables/bores-race-money.csv), 5 rows)
+- [bores-gifts-by-employer](data/tables/bores-gifts-by-employer.md): One employer named on the campaign’s first report, for late 2025, with $20,000 or more in gifts. ([CSV](data/tables/bores-gifts-by-employer.csv), 15 rows)
+- [anthropic-outside-firms](data/tables/anthropic-outside-firms.md): One outside firm that reported lobbying income from Anthropic in 2026. ([CSV](data/tables/anthropic-outside-firms.csv), 9 rows)
+- [anthropic-lobbyists-by-quarter](data/tables/anthropic-lobbyists-by-quarter.md): One quarter, with the people named as lobbyists on reports by or for Anthropic. ([CSV](data/tables/anthropic-lobbyists-by-quarter.csv), 7 rows)
+- [reid-hoffman-giving](data/tables/reid-hoffman-giving.md): One kind of political recipient, with the money the public filings carry in Reid Hoffman’s name. ([CSV](data/tables/reid-hoffman-giving.csv), 10 rows)
+- [reid-hoffman-recipients](data/tables/reid-hoffman-recipients.md): One recipient of political money in Reid Hoffman’s name, all election cycles added. ([CSV](data/tables/reid-hoffman-recipients.csv), 523 rows)
+- [metr-published-record](data/tables/metr-published-record.md): One passage from METR’s reports of Dec. 22, 2026 on who did the work, who checked it and what Anthropic could do. ([CSV](data/tables/metr-published-record.csv), 29 rows)
+- [metr-review-roles](data/tables/metr-review-roles.md): One question about who did part of METR’s review of Anthropic’s models, with the answer in METR’s report. ([CSV](data/tables/metr-review-roles.csv), 10 rows)
+- [member-ai-trades](data/tables/member-ai-trades.md): One trade in a listed AI or chip company that a sitting member of Congress reported. ([CSV](data/tables/member-ai-trades.csv), 4528 rows)
+- [member-ai-trades-by-member](data/tables/member-ai-trades-by-member.md): One sitting member who reported a trade in a listed AI or chip company. ([CSV](data/tables/member-ai-trades-by-member.csv), 102 rows)
+- [member-ai-trades-by-company](data/tables/member-ai-trades-by-company.md): One company on the fixed list of AI and chip companies, with its reported trades. ([CSV](data/tables/member-ai-trades-by-company.csv), 33 rows)
+- [member-trade-reports-not-read](data/tables/member-trade-reports-not-read.md): One trade report by a sitting member that this count could not read. ([CSV](data/tables/member-trade-reports-not-read.csv), 150 rows)
+- [employer-gifts-by-member](data/tables/employer-gifts-by-member.md): One employer and one member whose own committees received gifts from its people. One row an employer holds all gifts not assigned to a member. ([CSV](data/tables/employer-gifts-by-member.csv), 3996 rows)
+- [employer-gifts-by-recipient-kind](data/tables/employer-gifts-by-recipient-kind.md): One employer and one kind of receiving committee. ([CSV](data/tables/employer-gifts-by-recipient-kind.csv), 189 rows)
+- [members-by-employers](data/tables/members-by-employers.md): One member on the roster, with the number of the 21 employers whose people gave to the member’s own committees. ([CSV](data/tables/members-by-employers.csv), 533 rows)
+- [employers-member-reach](data/tables/employers-member-reach.md): One of the 21 employers, with the members its people reached at any amount and at $200, $1,000 and $3,500 or more. ([CSV](data/tables/employers-member-reach.csv), 21 rows)
 
 ### bills (`#/bills`)
 
@@ -334,7 +379,7 @@ Each section below links to the table pages and CSV files.
 - [chip-group](data/tables/chip-group.md): One member meeting the chip group's bill or public statement rule. ([CSV](data/tables/chip-group.csv), 124 rows)
 - [ai-clients](data/tables/ai-clients.md): One year with counts of AI lobbying clients and reports by two text rules. ([CSV](data/tables/ai-clients.csv), 10 rows)
 - [ai-measures](data/tables/ai-measures.md): One quarter with counts of AI bills and resolutions. ([CSV](data/tables/ai-measures.csv), 8 rows)
-- [state-gifts](data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](data/tables/state-gifts.csv), 545 rows)
+- [state-gifts](data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](data/tables/state-gifts.csv), 572 rows)
 - [signers](data/tables/signers.md): One signer of the November 18 letter, with printed role and funding classification. ([CSV](data/tables/signers.csv), 15 rows)
 - [policy-funding](data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](data/tables/policy-funding.csv), 51 rows)
 - [advocacy](data/tables/advocacy.md): One entry by one organization in the chip policy publication count (its own publication, a signature, a repost or a staff signature), or one of four alternative arguments outside that count (included is false). ([CSV](data/tables/advocacy.csv), 75 rows)
@@ -369,6 +414,13 @@ Gifts, refunds and ads in campaign records, and who received the money.
 - [People who name Anthropic as employer gave 64.2% of the Public First super PAC’s money](analysis/ai-committees-by-source.html): Where each AI committee’s money came from. Table [ai-committee-sources](data/tables/ai-committee-sources.md).
 - [AI committees got $36.7 million from three nonprofits whose donors their reports do not name](analysis/ai-committees-undisclosed.html): Nonprofit money in AI committees. Table [ai-committee-donors](data/tables/ai-committee-donors.md).
 - [AI committees put $23.5 million into a New York primary, for and against Alex Bores](analysis/ai-committee-money-by-race.html): AI committees’ spending in federal races. Table [ai-committee-money-by-race](data/tables/ai-committee-money-by-race.md).
+- [Google’s people gave $1,000 or more to 168 members of Congress, Anthropic’s to 161, Amazon’s to 104](analysis/employers-by-member.html): Giving by employer and member. Table [employers-member-reach](data/tables/employers-member-reach.md).
+- [74 of 87 members paid by AnthroPAC also drew $1,000 or more from Anthropic employees](analysis/employee-and-pac-gifts.html): Employee gifts and company PACs. Table [employee-and-pac-gifts](data/tables/employee-and-pac-gifts.md).
+- [10 of 12 backers of six AI testing bills had gifts from Anthropic employees. So did most other senators](analysis/model-testing-bills-gifts.html): Gifts and AI testing bills. Table [model-testing-bills-gifts](data/tables/model-testing-bills-gifts.md).
+- [Chip bill senators: Anthropic employees gave $289,500 with joint fundraisers counted, $46,000 without](analysis/s6088-senators.html): Gifts and the chip export bill. Table [s6088-counting-rules](data/tables/s6088-counting-rules.md).
+- [79% of members who posted on AI, chips or China had gifts from Anthropic’s side, 53% of others did](analysis/posts-in-48-hours.html): Posts by members of Congress. Table [posts-in-48-hours-comparison](data/tables/posts-in-48-hours-comparison.md).
+- [Outside groups spent $21.1 million for Alex Bores and $8.2 million against. Bores lost the primary](analysis/bores-race-money.html): A New York primary. Table [bores-race-money](data/tables/bores-race-money.md).
+- [Public filings show about $146.4 million in political gifts by Reid Hoffman, 91% to the Democratic side](analysis/reid-hoffman-giving.html): Political giving. Table [reid-hoffman-giving](data/tables/reid-hoffman-giving.md).
 
 ### Lobbying
 
@@ -379,6 +431,7 @@ Bills and subjects named in lobbying reports.
 - [AI is named in 39% of the lines in Google’s 2026 lobbying reports, up from 6% in 2021](analysis/ai-lobbying-ai-share.html): What lobbying reports name. Table [ai-lobbying-ai-share](data/tables/ai-lobbying-ai-share.md).
 - [966 of the 1,220 lobbyists named for AI and tech companies list a past government post](analysis/ai-lobbyists-former-posts.html): Past government posts. Table [ai-lobbyists-former-posts](data/tables/ai-lobbyists-former-posts.md).
 - [Tax and defense bills lead AI and tech lobbying reports: 14 of 26 name the One Big Beautiful Bill Act](analysis/ai-lobbying-bills.html): Bills in lobbying reports. Table [ai-lobbying-bills](data/tables/ai-lobbying-bills.md).
+- [Lobbying reports for Anthropic named 42 people in the latest quarter, 7 at the start of 2025](analysis/anthropic-outside-firms.html): Anthropic’s lobbyists. Table [anthropic-outside-firms](data/tables/anthropic-outside-firms.md).
 
 ### Hearings, bills and votes
 
@@ -395,6 +448,11 @@ Who testified, what the bills say and who sponsored them.
 - [Senators raised federal restrictions on Anthropic in six hearing records](analysis/pentagon-dispute-hearings.html): Senate hearings. Table [pentagon-dispute-hearings](data/tables/pentagon-dispute-hearings.md).
 - [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](analysis/frontier-act-beside-framework.html): The FRONTIER Act and Anthropic’s framework. Table [frontier-act-provisions](data/tables/frontier-act-provisions.md).
 - [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](analysis/slotkin-ai-committee.html): AI oversight in Congress. Table [slotkin-ai-committee](data/tables/slotkin-ai-committee.md).
+- [What Lutnick told senators, set beside public documents](analysis/lutnick-statements-and-records.html): Lutnick hearing. Table [lutnick-statements-and-records](data/tables/lutnick-statements-and-records.md).
+- [A bill to pause advanced AI sets no end date and has zero Senate cosponsors](analysis/pause-bill-text.html): AI pause bill. Table [pause-bill-text](data/tables/pause-bill-text.md).
+- [At least 102 of 533 members of Congress reported trades in AI and chip companies](analysis/member-ai-trades.html): Trades reported by members of Congress. Table [member-ai-trades-by-company](data/tables/member-ai-trades-by-company.md).
+- [143 of 170 congressional hearings on AI or chips since 2019 came in 2023 or later](analysis/ai-hearings-by-year.html): AI hearings in Congress. Table [ai-hearings-by-committee](data/tables/ai-hearings-by-committee.md).
+- [Companies had 175 of 664 witness places at hearings on AI or chips, think tanks and nonprofits 154](analysis/who-testifies-on-ai.html): Witnesses on AI. Table [ai-witness-kinds](data/tables/ai-witness-kinds.md).
 
 ### Chips and export rules
 
@@ -405,13 +463,19 @@ Licences, bills and claims about AI chips sold abroad.
 - [The account found no document showing that chips sold to Megaspeed reached mainland China](analysis/megaspeed-record.html): The Megaspeed story • Through Nov. 26, 2026. Table [megaspeed-unshown](data/tables/megaspeed-unshown.md).
 - [The House defense bill would allow alternatives to chip location checks](analysis/chip-bill-versions.html): Chip export bills. Table [chip-bill-versions](data/tables/chip-bill-versions.md).
 - [How Kevin Bass checked Chris McGuire’s chip claims](analysis/mcguire-checks.html): Chip exports. Table [mcguire-checks](data/tables/mcguire-checks.md).
+- [20 of 24 Banking senators voted for the law that set the export control bureau’s $235 million](analysis/bis-funding-vote.html): Export control budget. Table [bis-funding-vote](data/tables/bis-funding-vote.md).
+- [The panel that put seven firms on the export control list can take them off only by unanimous vote](analysis/entity-list-vote-rule.html): Entity List. Table [entity-list-vote-rule](data/tables/entity-list-vote-rule.md).
+- [Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence](analysis/nvidia-ecosystem-warning.html): Nvidia filings. Table [nvidia-ecosystem-warning](data/tables/nvidia-ecosystem-warning.md).
+- [11 of 24 Senate Banking members cosponsor the chip location bill sent to them on May 8, 2025](analysis/chip-bill-in-committee.html): Chip Security Act. Table [chip-bill-in-committee](data/tables/chip-bill-in-committee.md).
 
-### Government jobs
+### Government jobs and contracts
 
-Where officials worked before and after their posts.
+Where officials worked before and after their posts, and what agencies bought.
 
 - [Anthropic was the main destination listed for three of 27 Biden officials](analysis/biden-officials-destinations.html): Biden administration · AI policy. Table [biden-officials-destinations](data/tables/biden-officials-destinations.md).
 - [Two of seven US AI Safety Institute leaders had earlier roles at AI labs, funders or testing groups](analysis/government-ai-posts.html): Government AI posts. Table [government-ai-posts](data/tables/government-ai-posts.md).
+- [Palantir and Anduril account for 96% of $8.65 billion in federal contracts with 11 AI companies](analysis/ai-federal-contracts.html): Federal contracts. Table [ai-contracts-by-agency](data/tables/ai-contracts-by-agency.md).
+- [31 federal awards name ChatGPT or OpenAI, 18 name Copilot and 11 name Claude or Anthropic](analysis/ai-tools-bought-by-name.html): Federal contracts. Table [ai-federal-contracts](data/tables/ai-federal-contracts.md).
 
 ### AI safety funding
 
@@ -429,7 +493,8 @@ Grants for work on AI safety, by funder and recipient.
 - [No difference could be shown between AI groups and other groups with the same funder, but the groups are few](analysis/funder-fields-compared.html): AI safety funding. Table [funder-fields-compared](data/tables/funder-fields-compared.md).
 - [10 names have half of the $1.17 billion that Coefficient Giving has committed to AI](analysis/safety-nonprofits-record.html): AI safety funding. Table [safety-nonprofits-record](data/tables/safety-nonprofits-record.md).
 - [Dated records show 96 of 236 people moving between labs, funders, policy groups, companies and government](analysis/people-moves.html): Jobs across labs, funders, groups and government. Table [people-moves](data/tables/people-moves.md).
-- [Tax returns list Holden Karnofsky at both Open Philanthropy and Redwood Research around a June 2023 grant](analysis/both-sides-of-a-grant.html): Officers at a funder and at a group it funded. Table [grant-seats](data/tables/grant-seats.md).
+- [At least 16 grants had the same person in office at both the funder and the recipient](analysis/both-sides-of-a-grant.html): Officers at a funder and at a group it funded. Table [grant-seats](data/tables/grant-seats.md).
+- [METR says Anthropic’s AI agents carried out all the experiments in its alignment report on Anthropic’s models](analysis/metr-published-record.html): AI safety testing. Table [metr-review-roles](data/tables/metr-review-roles.md).
 
 ### The companies’ own rules and shares
 
@@ -444,7 +509,7 @@ Company policies, customer terms, share classes and the payments they report.
 - [Reports describe restored Claude access in three of seven selected cases](analysis/anthropic-access-cases.html): Access to Claude. Table [anthropic-access-cases](data/tables/anthropic-access-cases.md).
 - [Anthropic reported 11.4 million banned accounts for January–June 2026](analysis/anthropic-account-reports.html): Account enforcement. Table [anthropic-account-reports](data/tables/anthropic-account-reports.md).
 - [Anthropic’s promise to delay some AI releases depends on competitors](analysis/anthropic-own-rules.html): Responsible Scaling Policy across nine versions. Table [anthropic-own-rules](data/tables/anthropic-own-rules.md).
-- [Public records name at least 168 holders of Anthropic stakes and 87 of OpenAI](analysis/lab-shareholders.html): Who holds stakes in the AI labs. Table [lab-shareholders](data/tables/lab-shareholders.md).
+- [Public records name at least 234 holders of Anthropic stakes and 112 of OpenAI](analysis/lab-shareholders.html): Who holds stakes in the AI labs. Table [lab-shareholders](data/tables/lab-shareholders.md).
 
 ### Press and public claims
 

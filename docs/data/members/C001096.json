@@ -136,6 +136,46 @@
         "date": "2025-06-11"
       }
     ],
+    "bis-funding-vote": [
+      {
+        "member_key": "cramer",
+        "member": "Kevin Cramer",
+        "bioguide": "C001096",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "roster_order": "11",
+        "vote": "Yea",
+        "appropriations": "no",
+        "commerce_subcommittee": "no",
+        "senate_yeas": "82",
+        "senate_nays": "15",
+        "vote_date": "2026-01-15",
+        "roll_call": "11",
+        "bill": "H.R. 6938",
+        "congress": "119",
+        "vote_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.htm"
+      }
+    ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "cramer",
+        "member": "Kevin Cramer",
+        "bioguide": "C001096",
+        "state": "ND",
+        "party": "R",
+        "on_banking": "yes",
+        "committee_order": "11",
+        "role_on_bill": "Cosponsor",
+        "cosponsored": "2026-02-26",
+        "cosponsored_label": "Feb. 26, 2026",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "C001096",
@@ -521,6 +561,149 @@
         "amazon_pac_usd": "2500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "OpenAI",
+        "employer_key": "openai",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "7000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-27",
+        "last_gift": "2025-06-27"
+      },
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "7000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-27",
+        "last_gift": "2025-06-27"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "77.48",
+        "leadership_usd": "0.00",
+        "gifts": "13",
+        "givers": "4",
+        "first_gift": "2025-05-01",
+        "last_gift": "2026-10-08"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "112.56",
+        "leadership_usd": "0.00",
+        "gifts": "13",
+        "givers": "3",
+        "first_gift": "2025-04-29",
+        "last_gift": "2025-06-17"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "412.90",
+        "leadership_usd": "0.00",
+        "gifts": "95",
+        "givers": "19",
+        "first_gift": "2025-01-18",
+        "last_gift": "2026-11-19"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "25.16",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2025-05-01",
+        "last_gift": "2025-08-22"
+      },
+      {
+        "employer": "Qualcomm",
+        "employer_key": "qualcomm",
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "475.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-16",
+        "last_gift": "2025-01-16"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "cramer",
+        "member": "Kevin Cramer",
+        "bioguide": "C001096",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "first_personal_date": "2025-06-27",
+        "first_personal_label": "June 27, 2025",
+        "first_personal_committee": "CRAMER FOR SENATE",
+        "first_personal_filing": "FEC-1918855",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00504704/1918855/",
+        "first_pac_date": "2026-07-07",
+        "first_pac_committee": "CRAMER FOR SENATE",
+        "first_pac_filing": "FEC-2007147",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2007147/",
+        "days_personal_before_pac": "375",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2025-06-27",
+        "corrected_days": "375",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "June 27, 2025",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00504704/1918855/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "true",
+        "first_reported_pac_date": "2026-07-07"
+      }
+    ],
     "giving-candidates": [
       {
         "candidate_id": "S8ND00120",
@@ -869,6 +1052,25 @@
         "lobbyist_table_ends": "2026-06-30"
       }
     ],
+    "members-by-employers": [
+      {
+        "member_key": "cramer",
+        "bioguide": "C001096",
+        "member": "Kevin Cramer",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "employers": "7",
+        "employers_200": "4",
+        "employers_1000": "2",
+        "committees_usd": "15103.10",
+        "campaign_usd": "15103.10",
+        "leadership_usd": "0.00",
+        "gifts": "127",
+        "largest_employer": "OpenAI",
+        "largest_employer_usd": "7000.00"
+      }
+    ],
     "network-index": [
       {
         "id": "C001096",
@@ -883,6 +1085,25 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "cramer",
+        "member": "Kevin Cramer",
+        "bioguide": "C001096",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "posts": "2",
+        "subjects": "AI | chips and export controls | Lutnick | Dec 17 hearing | China and technology",
+        "on_ai_chips_china": "true",
+        "any_gift": "true",
+        "categories": "3",
+        "employee_usd": "57000.00",
+        "pac_usd": "1000.00",
+        "lobbyist_usd": "1000.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [

@@ -1,0 +1,296 @@
+{
+ "card": "bis-funding-vote",
+ "files_read": {
+  "data/tables/bis-funding-vote.csv": "e21797c47a7a0bcb09a6b0a5b9375792d5990194b3c3520fffba176613b74ac5",
+  "data/tables/bis-funding-amounts.csv": "8bb212aa7e324ae16efbd39a41695ba9db4aadcdf582dbc5c199998f3e5e470c"
+ },
+ "texts": [
+  "Export control budget",
+  "20 of 24 Banking senators voted for the law setting the Bureau’s $235 million",
+  "20 of 24",
+  "Senate Banking members voted yes on H.R. 6938, a package of three spending bills, Jan. 15, 2026",
+  "Money for the Bureau of Industry and Security",
+  "Enacted for the year before",
+  "Fiscal 2025 · Enacted",
+  "$191,000,000",
+  "Senate Appropriations Committee bill",
+  "Fiscal 2026 · Proposed",
+  "$211,000,000",
+  "Public Law 119-74",
+  "Fiscal 2026 · Enacted",
+  "$235,000,000",
+  "President’s budget request",
+  "Fiscal 2026 · Requested",
+  "$303,000,000",
+  "Senate roll call, public law, Senate report and the President’s budget.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "members": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "bis-funding-vote",
+   "rows": [
+    "S001184",
+    "C000880",
+    "R000605",
+    "T000476",
+    "K000393",
+    "H000601",
+    "L000571",
+    "B001319",
+    "R000618",
+    "B001299",
+    "C001096",
+    "M001242",
+    "M001243",
+    "W000817",
+    "R000122",
+    "W000805",
+    "V000128",
+    "C001113",
+    "S001203",
+    "W000790",
+    "K000394",
+    "G000574",
+    "B001303",
+    "A000382"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "yea": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "bis-funding-vote",
+   "rows": [
+    "S001184",
+    "C000880",
+    "R000605",
+    "T000476",
+    "K000393",
+    "B001319",
+    "R000618",
+    "B001299",
+    "C001096",
+    "M001242",
+    "M001243",
+    "R000122",
+    "W000805",
+    "V000128",
+    "C001113",
+    "S001203",
+    "W000790",
+    "G000574",
+    "B001303",
+    "A000382"
+   ],
+   "arithmetic": "count of rows over rows where {\"vote\": \"Yea\"}"
+  },
+  "bill": {
+   "value": "H.R. 6938",
+   "format": "raw",
+   "shown": "H.R. 6938",
+   "source": "bis-funding-vote",
+   "rows": [
+    "S001184",
+    "C000880",
+    "R000605",
+    "T000476",
+    "K000393",
+    "H000601",
+    "L000571",
+    "B001319",
+    "R000618",
+    "B001299",
+    "C001096",
+    "M001242",
+    "M001243",
+    "W000817",
+    "R000122",
+    "W000805",
+    "V000128",
+    "C001113",
+    "S001203",
+    "W000790",
+    "K000394",
+    "G000574",
+    "B001303",
+    "A000382"
+   ],
+   "arithmetic": "the one value of bill"
+  },
+  "day": {
+   "value": "2026-01-15",
+   "format": "date",
+   "shown": "Jan. 15, 2026",
+   "source": "bis-funding-vote",
+   "rows": [
+    "S001184",
+    "C000880",
+    "R000605",
+    "T000476",
+    "K000393",
+    "H000601",
+    "L000571",
+    "B001319",
+    "R000618",
+    "B001299",
+    "C001096",
+    "M001242",
+    "M001243",
+    "W000817",
+    "R000122",
+    "W000805",
+    "V000128",
+    "C001113",
+    "S001203",
+    "W000790",
+    "K000394",
+    "G000574",
+    "B001303",
+    "A000382"
+   ],
+   "arithmetic": "the one value of vote_date"
+  },
+  "amt": {
+   "value": 235000000,
+   "format": "m0",
+   "shown": "$235 million",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F4"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"step_id\": \"F4\"}"
+  },
+  "bar1.label": {
+   "value": "Enacted for the year before",
+   "format": "raw",
+   "shown": "Enacted for the year before",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F1"
+   ],
+   "arithmetic": "column step"
+  },
+  "bar1.value": {
+   "value": 191000000,
+   "format": "cash",
+   "shown": "$191,000,000",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F1"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"step_id\": \"F1\"}"
+  },
+  "bar1.sub": {
+   "value": "Fiscal 2025 · Enacted",
+   "format": "raw",
+   "shown": "Fiscal 2025 · Enacted",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F1"
+   ],
+   "arithmetic": "column bar_label"
+  },
+  "bar2.label": {
+   "value": "Senate Appropriations Committee bill",
+   "format": "raw",
+   "shown": "Senate Appropriations Committee bill",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F3"
+   ],
+   "arithmetic": "column step"
+  },
+  "bar2.value": {
+   "value": 211000000,
+   "format": "cash",
+   "shown": "$211,000,000",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F3"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"step_id\": \"F3\"}"
+  },
+  "bar2.sub": {
+   "value": "Fiscal 2026 · Proposed",
+   "format": "raw",
+   "shown": "Fiscal 2026 · Proposed",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F3"
+   ],
+   "arithmetic": "column bar_label"
+  },
+  "bar3.label": {
+   "value": "Public Law 119-74",
+   "format": "raw",
+   "shown": "Public Law 119-74",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F4"
+   ],
+   "arithmetic": "column step"
+  },
+  "bar3.value": {
+   "value": 235000000,
+   "format": "cash",
+   "shown": "$235,000,000",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F4"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"step_id\": \"F4\"}"
+  },
+  "bar3.sub": {
+   "value": "Fiscal 2026 · Enacted",
+   "format": "raw",
+   "shown": "Fiscal 2026 · Enacted",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F4"
+   ],
+   "arithmetic": "column bar_label"
+  },
+  "bar4.label": {
+   "value": "President’s budget request",
+   "format": "raw",
+   "shown": "President’s budget request",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F2"
+   ],
+   "arithmetic": "column step"
+  },
+  "bar4.value": {
+   "value": 303000000,
+   "format": "cash",
+   "shown": "$303,000,000",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F2"
+   ],
+   "arithmetic": "sum of amount_usd over rows where {\"step_id\": \"F2\"}"
+  },
+  "bar4.sub": {
+   "value": "Fiscal 2026 · Requested",
+   "format": "raw",
+   "shown": "Fiscal 2026 · Requested",
+   "source": "bis-funding-amounts",
+   "rows": [
+    "F2"
+   ],
+   "arithmetic": "column bar_label"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "bis-funding-amounts",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -309,6 +309,88 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "jack",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "chamber": "House",
+        "state": "GA",
+        "party": "R",
+        "campaign_usd": "53.02",
+        "leadership_usd": "0.00",
+        "gifts": "12",
+        "givers": "5",
+        "first_gift": "2025-05-12",
+        "last_gift": "2026-09-24"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "jack",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "chamber": "House",
+        "state": "GA",
+        "party": "R",
+        "campaign_usd": "262.52",
+        "leadership_usd": "0.00",
+        "gifts": "17",
+        "givers": "8",
+        "first_gift": "2025-01-06",
+        "last_gift": "2026-11-12"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "jack",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "chamber": "House",
+        "state": "GA",
+        "party": "R",
+        "campaign_usd": "300.69",
+        "leadership_usd": "0.00",
+        "gifts": "32",
+        "givers": "10",
+        "first_gift": "2025-02-14",
+        "last_gift": "2026-10-11"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "jack",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "chamber": "House",
+        "state": "GA",
+        "party": "R",
+        "campaign_usd": "23.75",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-25",
+        "last_gift": "2025-06-25"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "jack",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "chamber": "House",
+        "state": "GA",
+        "party": "R",
+        "campaign_usd": "1041.02",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-08-20",
+        "last_gift": "2025-08-20"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "J000311",
@@ -351,6 +433,25 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-5ce73444-33f9-4a02-bb93-fabf087b3886-001-J000311"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "jack",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "chamber": "House",
+        "state": "GA",
+        "party": "R",
+        "employers": "5",
+        "employers_200": "3",
+        "employers_1000": "1",
+        "committees_usd": "1681.00",
+        "campaign_usd": "1681.00",
+        "leadership_usd": "0.00",
+        "gifts": "63",
+        "largest_employer": "Comcast",
+        "largest_employer_usd": "1041.02"
       }
     ],
     "network-index": [

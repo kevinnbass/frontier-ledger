@@ -1,0 +1,154 @@
+{
+ "card": "posts-in-48-hours",
+ "files_read": {
+  "data/tables/posts-in-48-hours-comparison.csv": "cf687c6e609d09ee230165dec8ecc7213a34da363a04bbd09d30a49f2a33fd76"
+ },
+ "texts": [
+  "Posts on AI, chips and China",
+  "79% of members who posted had gifts from Anthropic’s side, 53% of others",
+  "39",
+  "of them had gifts from Anthropic employees",
+  "31",
+  "had gifts from its lobbyists",
+  "49 of 62",
+  "79.0%",
+  "members found posting in two days of December",
+  "250 of 471",
+  "53.1%",
+  "all other members of Congress",
+  "The gifts study, from posts on X, Federal Election Commission filings and lobbyists’ reports.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "emp": {
+   "value": 39,
+   "format": "int",
+   "shown": "39",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-employees"
+   ],
+   "arithmetic": "sum of posted_with_gift over rows where {\"row_id\": \"all-employees\"}"
+  },
+  "pac": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-anthropac"
+   ],
+   "arithmetic": "sum of posted_with_gift over rows where {\"row_id\": \"all-anthropac\"}"
+  },
+  "lob": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-lobbyists"
+   ],
+   "arithmetic": "sum of posted_with_gift over rows where {\"row_id\": \"all-lobbyists\"}"
+  },
+  "sen_a": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "senate-any"
+   ],
+   "arithmetic": "sum of posted_with_gift over rows where {\"row_id\": \"senate-any\"}"
+  },
+  "hou_a": {
+   "value": 25,
+   "format": "int",
+   "shown": "25",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "house-any"
+   ],
+   "arithmetic": "sum of posted_with_gift over rows where {\"row_id\": \"house-any\"}"
+  },
+  "any_share": {
+   "value": 0.790323,
+   "format": "pct0",
+   "shown": "79%",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "sum of posted_share over rows where {\"row_id\": \"all-any\"}"
+  },
+  "others_share": {
+   "value": 0.530786,
+   "format": "pct0",
+   "shown": "53%",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "sum of not_found_share over rows where {\"row_id\": \"all-any\"}"
+  },
+  "posted.of": {
+   "value": 62,
+   "format": "int",
+   "shown": "62",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "sum of columns posted of the row where {\"row_id\": \"all-any\"}"
+  },
+  "posted.n": {
+   "value": 49,
+   "format": "int",
+   "shown": "49",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "sum of columns posted_with_gift of that row"
+  },
+  "posted.share": {
+   "value": 0.7903225806451613,
+   "format": "pct1",
+   "shown": "79.0%",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "posted.n / posted.of"
+  },
+  "others.of": {
+   "value": 471,
+   "format": "int",
+   "shown": "471",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "sum of columns not_found of the row where {\"row_id\": \"all-any\"}"
+  },
+  "others.n": {
+   "value": 250,
+   "format": "int",
+   "shown": "250",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "sum of columns not_found_with_gift of that row"
+  },
+  "others.share": {
+   "value": 0.5307855626326964,
+   "format": "pct1",
+   "shown": "53.1%",
+   "source": "posts-in-48-hours-comparison",
+   "rows": [
+    "all-any"
+   ],
+   "arithmetic": "others.n / others.of"
+  }
+ }
+}

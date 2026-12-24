@@ -288,6 +288,23 @@
         "date": "2025-07-31"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "durbin",
+        "member": "Richard J. Durbin",
+        "bioguide": "D000563",
+        "state": "IL",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-06-29",
@@ -339,6 +356,56 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "durbin",
+        "bioguide": "D000563",
+        "member": "Richard J. Durbin",
+        "chamber": "Senate",
+        "state": "IL",
+        "party": "D",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-04-02",
+        "last_gift": "2025-04-02"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "durbin",
+        "bioguide": "D000563",
+        "member": "Richard J. Durbin",
+        "chamber": "Senate",
+        "state": "IL",
+        "party": "D",
+        "campaign_usd": "1.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-03-28",
+        "last_gift": "2025-03-28"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "durbin",
+        "bioguide": "D000563",
+        "member": "Richard J. Durbin",
+        "chamber": "Senate",
+        "state": "IL",
+        "party": "D",
+        "campaign_usd": "76.09",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "givers": "2",
+        "first_gift": "2025-01-30",
+        "last_gift": "2025-04-01"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "D000563",
@@ -349,6 +416,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "1500",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "durbin",
+        "bioguide": "D000563",
+        "member": "Richard J. Durbin",
+        "chamber": "Senate",
+        "state": "IL",
+        "party": "D",
+        "employers": "3",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "87.09",
+        "campaign_usd": "87.09",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "largest_employer": "AT&T",
+        "largest_employer_usd": "76.09"
       }
     ],
     "network-index": [

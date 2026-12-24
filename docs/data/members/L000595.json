@@ -374,6 +374,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "100.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2026-09-01",
+        "last_gift": "2026-09-13"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "151.05",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "2",
+        "first_gift": "2026-04-29",
+        "last_gift": "2026-05-29"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "7.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2026-07-28",
+        "last_gift": "2026-10-17"
+      },
+      {
+        "employer": "Goldman Sachs",
+        "employer_key": "goldman_sachs",
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-11-03",
+        "last_gift": "2026-11-03"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "89.97",
+        "leadership_usd": "0.00",
+        "gifts": "33",
+        "givers": "8",
+        "first_gift": "2025-01-11",
+        "last_gift": "2026-11-22"
+      },
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "2.50",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-20",
+        "last_gift": "2026-10-20"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "L000595",
@@ -381,6 +479,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "36000.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "bioguide": "L000595",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "first_personal_date": "2026-10-01",
+        "first_personal_label": "Oct. 1, 2026",
+        "first_personal_committee": "LETLOW VICTORY FUND",
+        "first_personal_filing": "FEC-2038826",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00816058/2038826/",
+        "first_pac_date": "2026-08-06",
+        "first_pac_committee": "JULIA LETLOW FOR CONGRESS",
+        "first_pac_filing": "FEC-2013792",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2013792/",
+        "days_personal_before_pac": "-56",
+        "came_first": "AnthroPAC",
+        "corrected_first_personal_date": "2026-10-01",
+        "corrected_days": "-56",
+        "corrected_came_first": "AnthroPAC",
+        "corrected_first_personal_label": "Oct. 1, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00816058/2038826/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-08-06"
       }
     ],
     "giving-candidates": [
@@ -580,6 +707,51 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-96699f26-76be-4d92-b4e8-e60f0da600c8-003-L000595"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "party": "R",
+        "state": "LA",
+        "trades": "45",
+        "companies": "13",
+        "company_names": "Microsoft; Salesforce; Apple; Meta; Broadcom; Micron; TSMC; Amazon; AMD; IBM; Nvidia; Alphabet; Intel",
+        "first_trade": "2024-10-23",
+        "last_trade": "2026-02-12",
+        "purchases": "26",
+        "sales": "19",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "45",
+        "reports": "2",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "letlow",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "chamber": "House",
+        "state": "LA",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "3850.52",
+        "campaign_usd": "3850.52",
+        "leadership_usd": "0.00",
+        "gifts": "42",
+        "largest_employer": "Goldman Sachs",
+        "largest_employer_usd": "3500.00"
       }
     ],
     "network-index": [

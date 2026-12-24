@@ -161,6 +161,23 @@
         "date": "2025-05-14"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "thune",
+        "member": "John Thune",
+        "bioguide": "T000250",
+        "state": "SD",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2025-12-31",
@@ -441,6 +458,136 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "8000.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2026-03-01",
+        "last_gift": "2026-08-10"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "0.10",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-07-21",
+        "last_gift": "2026-07-21"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "50.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-01-20",
+        "last_gift": "2026-01-20"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "0.59",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-05-23",
+        "last_gift": "2026-05-23"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "67.52",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "3",
+        "first_gift": "2025-02-27",
+        "last_gift": "2025-11-26"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "6.79",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "5",
+        "first_gift": "2025-02-24",
+        "last_gift": "2026-06-21"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "521.15",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-09-28",
+        "last_gift": "2026-09-28"
+      },
+      {
+        "employer": "Micron",
+        "employer_key": "micron",
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "campaign_usd": "0.85",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-07-06",
+        "last_gift": "2026-07-06"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "231",
@@ -627,6 +774,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "2000",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "thune",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "chamber": "Senate",
+        "state": "SD",
+        "party": "R",
+        "employers": "8",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "8647.00",
+        "campaign_usd": "125.85",
+        "leadership_usd": "8521.15",
+        "gifts": "18",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "8000.00"
       }
     ],
     "network-index": [

@@ -107,6 +107,56 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "doggett",
+        "bioguide": "D000399",
+        "member": "Lloyd Doggett",
+        "chamber": "House",
+        "state": "TX",
+        "party": "D",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-03-06",
+        "last_gift": "2025-03-06"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "doggett",
+        "bioguide": "D000399",
+        "member": "Lloyd Doggett",
+        "chamber": "House",
+        "state": "TX",
+        "party": "D",
+        "campaign_usd": "500.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-05-22",
+        "last_gift": "2025-06-12"
+      },
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "doggett",
+        "bioguide": "D000399",
+        "member": "Lloyd Doggett",
+        "chamber": "House",
+        "state": "TX",
+        "party": "D",
+        "campaign_usd": "500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-08-07",
+        "last_gift": "2025-08-07"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "D000399",
@@ -114,6 +164,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "D000399",
+        "member_key": "doggett",
+        "member": "Lloyd Doggett",
+        "chamber": "House",
+        "party": "D",
+        "state": "TX",
+        "trades": "15",
+        "companies": "1",
+        "company_names": "IBM",
+        "first_trade": "2022-12-13",
+        "last_trade": "2026-09-10",
+        "purchases": "15",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "15",
+        "reports": "15",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "doggett",
+        "bioguide": "D000399",
+        "member": "Lloyd Doggett",
+        "chamber": "House",
+        "state": "TX",
+        "party": "D",
+        "employers": "3",
+        "employers_200": "2",
+        "employers_1000": "0",
+        "committees_usd": "1010.00",
+        "campaign_usd": "1010.00",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "largest_employer": "Apple",
+        "largest_employer_usd": "500.00"
       }
     ],
     "network-index": [

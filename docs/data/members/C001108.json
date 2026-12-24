@@ -119,6 +119,72 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "comer",
+        "bioguide": "C001108",
+        "member": "James Comer",
+        "chamber": "House",
+        "state": "KY",
+        "party": "R",
+        "campaign_usd": "493.00",
+        "leadership_usd": "0.00",
+        "gifts": "22",
+        "givers": "3",
+        "first_gift": "2025-01-10",
+        "last_gift": "2026-08-10"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "comer",
+        "bioguide": "C001108",
+        "member": "James Comer",
+        "chamber": "House",
+        "state": "KY",
+        "party": "R",
+        "campaign_usd": "6600.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-04-26",
+        "last_gift": "2026-04-26"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "comer",
+        "bioguide": "C001108",
+        "member": "James Comer",
+        "chamber": "House",
+        "state": "KY",
+        "party": "R",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-02",
+        "last_gift": "2025-02-02"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "comer",
+        "bioguide": "C001108",
+        "member": "James Comer",
+        "chamber": "House",
+        "state": "KY",
+        "party": "R",
+        "campaign_usd": "62.04",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "givers": "4",
+        "first_gift": "2025-03-26",
+        "last_gift": "2026-03-24"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "C001108",
@@ -126,6 +192,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "C001108",
+        "member_key": "comer",
+        "member": "James Comer",
+        "chamber": "House",
+        "party": "R",
+        "state": "KY",
+        "trades": "13",
+        "companies": "9",
+        "company_names": "Amazon; Arista; Broadcom; Salesforce; Alphabet; Apple; Microsoft; Nvidia; Palantir",
+        "first_trade": "2025-01-02",
+        "last_trade": "2025-07-03",
+        "purchases": "10",
+        "sales": "3",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "13",
+        "reports": "3",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "comer",
+        "bioguide": "C001108",
+        "member": "James Comer",
+        "chamber": "House",
+        "state": "KY",
+        "party": "R",
+        "employers": "4",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "7160.04",
+        "campaign_usd": "7160.04",
+        "leadership_usd": "0.00",
+        "gifts": "28",
+        "largest_employer": "Microsoft",
+        "largest_employer_usd": "6600.00"
       }
     ],
     "network-index": [

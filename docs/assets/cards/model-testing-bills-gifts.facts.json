@@ -1,0 +1,345 @@
+{
+ "card": "model-testing-bills-gifts",
+ "files_read": {
+  "data/tables/model-testing-gift-groups.csv": "0a66cbc2441ddd5351f885f8290cfc062aaab998782785ba57538aa3a307cd3d"
+ },
+ "texts": [
+  "Gifts and AI testing bills",
+  "10 of 12 backers of AI testing bills had gifts from Anthropic employees",
+  "6 of 7",
+  "Senate backers had such a gift. So did 57 of 93 other senators",
+  "4 of 5",
+  "House backers did. So did 147 of 428 other House members",
+  "Members with gifts from people who name Anthropic as employer, since Jan. 1, 2025",
+  "Senate backers",
+  "6 of 7",
+  "Other senators",
+  "57 of 93",
+  "House backers",
+  "4 of 5",
+  "Other House members",
+  "147 of 428",
+  "The gifts study, from Federal Election Commission filings and the bills’ official files.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "sa": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"senate-backers\"}"
+  },
+  "sn": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"senate-backers\"}"
+  },
+  "sc": {
+   "value": 57,
+   "format": "int",
+   "shown": "57",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"senate-others\"}"
+  },
+  "sd": {
+   "value": 93,
+   "format": "int",
+   "shown": "93",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"senate-others\"}"
+  },
+  "ha": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"house-backers\"}"
+  },
+  "hn": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"house-backers\"}"
+  },
+  "hc": {
+   "value": 147,
+   "format": "int",
+   "shown": "147",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"house-others\"}"
+  },
+  "hd": {
+   "value": 428,
+   "format": "int",
+   "shown": "428",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"house-others\"}"
+  },
+  "backers": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "backers"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"backers\"}"
+  },
+  "with": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "backers"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"backers\"}"
+  },
+  "since": {
+   "value": "2025-01-01",
+   "format": "date",
+   "shown": "Jan. 1, 2025",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "backers"
+   ],
+   "arithmetic": "the one value of gifts_from over rows where {\"group_id\": \"backers\"}"
+  },
+  "bar1.n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"senate-backers\"}"
+  },
+  "bar1.of": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"senate-backers\"}"
+  },
+  "bar1.share": {
+   "value": 0.8571428571428571,
+   "format": "pct1",
+   "shown": "85.7%",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Senate backers",
+   "format": "raw",
+   "shown": "Senate backers",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "column group"
+  },
+  "bar1.value": {
+   "value": "6 of 7",
+   "format": "raw",
+   "shown": "6 of 7",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-backers"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 57,
+   "format": "int",
+   "shown": "57",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"senate-others\"}"
+  },
+  "bar2.of": {
+   "value": 93,
+   "format": "int",
+   "shown": "93",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"senate-others\"}"
+  },
+  "bar2.share": {
+   "value": 0.6129032258064516,
+   "format": "pct1",
+   "shown": "61.3%",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "Other senators",
+   "format": "raw",
+   "shown": "Other senators",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "column group"
+  },
+  "bar2.value": {
+   "value": "57 of 93",
+   "format": "raw",
+   "shown": "57 of 93",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "senate-others"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"house-backers\"}"
+  },
+  "bar3.of": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"house-backers\"}"
+  },
+  "bar3.share": {
+   "value": 0.8,
+   "format": "pct1",
+   "shown": "80.0%",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "House backers",
+   "format": "raw",
+   "shown": "House backers",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "column group"
+  },
+  "bar3.value": {
+   "value": "4 of 5",
+   "format": "raw",
+   "shown": "4 of 5",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-backers"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 147,
+   "format": "int",
+   "shown": "147",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "sum of with_gift over rows where {\"group_id\": \"house-others\"}"
+  },
+  "bar4.of": {
+   "value": 428,
+   "format": "int",
+   "shown": "428",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "sum of members over rows where {\"group_id\": \"house-others\"}"
+  },
+  "bar4.share": {
+   "value": 0.34345794392523366,
+   "format": "pct1",
+   "shown": "34.3%",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Other House members",
+   "format": "raw",
+   "shown": "Other House members",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "column group"
+  },
+  "bar4.value": {
+   "value": "147 of 428",
+   "format": "raw",
+   "shown": "147 of 428",
+   "source": "model-testing-gift-groups",
+   "rows": [
+    "house-others"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "model-testing-gift-groups",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

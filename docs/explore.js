@@ -247,7 +247,7 @@ function memberPage(m){
   else if(view==='public')html=memberPublic(m);
   else if(view==='sources')html=memberSources(m);
   else if(view==='records')html=band('Contribution records')+(m.n?giftTable(m.items,{path:'member/'+m.key,extras,file:'member-'+m.key,member:m}):noMoney(m));
-  else html=career(m)+memberSummary(m);
+  else html=career(m)+memberTrades(m)+memberSummary(m);
   return container(main+html+
     `<aside class="endcap"><div>${stamp('Separate dataset')}<h3>Wider network history</h3>${caption('Earlier research covers a broader set of donors and outside spending. Its records overlap with this profile.')}</div>
     ${link('network/'+m.id,'Explore the network','btn subtle')}</aside>`);

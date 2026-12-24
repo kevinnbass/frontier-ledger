@@ -1,0 +1,194 @@
+{
+ "card": "s6088-senators",
+ "files_read": {
+  "data/tables/s6088-senators.csv": "beef25eec6d19235d427339340c36381db9e7196e82fefd606cf1dfdd338c294",
+  "data/tables/s6088-counting-rules.csv": "65355a0c9cb5c244d49ceea4825196f7f776ee01ab7c70e37340de8c2e359616"
+ },
+ "texts": [
+  "Gifts and the chip export bill",
+  "Anthropic employees gave chip bill senators $289,500 with joint fundraisers, $46,000 without",
+  "$96,980",
+  "from people at thirteen other firms, with joint fundraisers",
+  "$77,432",
+  "from people at those firms, without joint fundraisers",
+  "Gifts to the eight senators by employer named, Jan. 1, 2025 to their newest reports",
+  "Direct gifts · Anthropic",
+  "$46,000",
+  "Direct gifts · thirteen other firms",
+  "$77,432",
+  "With joint shares · Anthropic",
+  "$289,500",
+  "With joint shares · thirteen other firms",
+  "$96,980",
+  "The gifts study, from Federal Election Commission filings.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "people": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "s6088-senators",
+   "rows": [
+    "C001095",
+    "R000618",
+    "B001299",
+    "K000393",
+    "M001243",
+    "S000148",
+    "W000817",
+    "K000394"
+   ],
+   "arithmetic": "count of rows over rows where {\"group\": \"Sponsor or cosponsor\"}"
+  },
+  "both": {
+   "value": 289500.0,
+   "format": "dollars0",
+   "shown": "$289,500",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "both"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"rule_id\": \"both\"}"
+  },
+  "other": {
+   "value": 96979.97,
+   "format": "dollars0",
+   "shown": "$96,980",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "both"
+   ],
+   "arithmetic": "sum of other_firms_usd over rows where {\"rule_id\": \"both\"}"
+  },
+  "direct": {
+   "value": 46000.0,
+   "format": "dollars0",
+   "shown": "$46,000",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "direct"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"rule_id\": \"direct\"}"
+  },
+  "other_direct": {
+   "value": 77432.47,
+   "format": "dollars0",
+   "shown": "$77,432",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "direct"
+   ],
+   "arithmetic": "sum of other_firms_usd over rows where {\"rule_id\": \"direct\"}"
+  },
+  "since": {
+   "value": "2025-01-01",
+   "format": "date",
+   "shown": "Jan. 1, 2025",
+   "source": "s6088-senators",
+   "rows": [
+    "C001095",
+    "R000618",
+    "B001299",
+    "K000393",
+    "M001243",
+    "S000148",
+    "W000817",
+    "K000394",
+    "W000437",
+    "R000122",
+    "R000575",
+    "S000510"
+   ],
+   "arithmetic": "the one value of period_from"
+  },
+  "bar1.label": {
+   "value": "Direct gifts · Anthropic",
+   "format": "raw",
+   "shown": "Direct gifts · Anthropic",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "direct"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"rule_id\": \"direct\"}"
+  },
+  "bar1.value": {
+   "value": 46000.0,
+   "format": "dollars0",
+   "shown": "$46,000",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "direct"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"rule_id\": \"direct\"}"
+  },
+  "bar2.label": {
+   "value": "Direct gifts · thirteen other firms",
+   "format": "raw",
+   "shown": "Direct gifts · thirteen other firms",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "direct"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"rule_id\": \"direct\"}"
+  },
+  "bar2.value": {
+   "value": 77432.47,
+   "format": "dollars0",
+   "shown": "$77,432",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "direct"
+   ],
+   "arithmetic": "sum of other_firms_usd over rows where {\"rule_id\": \"direct\"}"
+  },
+  "bar3.label": {
+   "value": "With joint shares · Anthropic",
+   "format": "raw",
+   "shown": "With joint shares · Anthropic",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "both"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"rule_id\": \"both\"}"
+  },
+  "bar3.value": {
+   "value": 289500.0,
+   "format": "dollars0",
+   "shown": "$289,500",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "both"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"rule_id\": \"both\"}"
+  },
+  "bar4.label": {
+   "value": "With joint shares · thirteen other firms",
+   "format": "raw",
+   "shown": "With joint shares · thirteen other firms",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "both"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"rule_id\": \"both\"}"
+  },
+  "bar4.value": {
+   "value": 96979.97,
+   "format": "dollars0",
+   "shown": "$96,980",
+   "source": "s6088-counting-rules",
+   "rows": [
+    "both"
+   ],
+   "arithmetic": "sum of other_firms_usd over rows where {\"rule_id\": \"both\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "s6088-counting-rules",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

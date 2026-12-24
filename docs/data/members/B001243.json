@@ -443,6 +443,23 @@
         "date": "2025-05-14"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "blackburn",
+        "member": "Marsha Blackburn",
+        "bioguide": "B001243",
+        "state": "TN",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "B001243",
@@ -464,6 +481,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "50.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-06",
+        "last_gift": "2026-03-06"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "20.53",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-01-18",
+        "last_gift": "2025-07-12"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "2.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-05-16",
+        "last_gift": "2025-05-16"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "14.25",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-05-17",
+        "last_gift": "2025-05-17"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "0.95",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-04-02",
+        "last_gift": "2025-04-02"
+      },
+      {
+        "employer": "Meta",
+        "employer_key": "meta",
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "4.00",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "givers": "1",
+        "first_gift": "2025-01-18",
+        "last_gift": "2025-04-19"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "B001243",
@@ -474,6 +589,41 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "blackburn",
+        "bioguide": "B001243",
+        "member": "Marsha Blackburn",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "91.73",
+        "campaign_usd": "91.73",
+        "leadership_usd": "0.00",
+        "gifts": "12",
+        "largest_employer": "Boeing",
+        "largest_employer_usd": "50.00"
+      }
+    ],
+    "model-testing-bills-gifts": [
+      {
+        "member_key": "blackburn",
+        "member": "Marsha Blackburn",
+        "bioguide": "B001243",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "R",
+        "bills": "S. 2938",
+        "power": "Can block a release",
+        "employee_usd": "0.00",
+        "employee_gifts": "0",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "0.00"
       }
     ],
     "network-index": [

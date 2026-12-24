@@ -169,6 +169,56 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "crenshaw",
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "chamber": "House",
+        "state": "TX",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-02-12",
+        "last_gift": "2026-02-12"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "crenshaw",
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "chamber": "House",
+        "state": "TX",
+        "party": "R",
+        "campaign_usd": "70.00",
+        "leadership_usd": "0.00",
+        "gifts": "14",
+        "givers": "1",
+        "first_gift": "2025-01-29",
+        "last_gift": "2026-02-28"
+      },
+      {
+        "employer": "Goldman Sachs",
+        "employer_key": "goldman_sachs",
+        "member_key": "crenshaw",
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "chamber": "House",
+        "state": "TX",
+        "party": "R",
+        "campaign_usd": "1875.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-01-07",
+        "last_gift": "2026-01-07"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "C001120",
@@ -344,6 +394,51 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-e4dffe2a-dc68-487a-8527-63c698ed6b46-010-C001120"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "C001120",
+        "member_key": "crenshaw",
+        "member": "Dan Crenshaw",
+        "chamber": "House",
+        "party": "R",
+        "state": "TX",
+        "trades": "6",
+        "companies": "4",
+        "company_names": "Meta; Alphabet; Amazon; Apple",
+        "first_trade": "2026-04-28",
+        "last_trade": "2026-06-01",
+        "purchases": "1",
+        "sales": "5",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "6",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "crenshaw",
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "chamber": "House",
+        "state": "TX",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "2",
+        "employers_1000": "2",
+        "committees_usd": "5445.00",
+        "campaign_usd": "5445.00",
+        "leadership_usd": "0.00",
+        "gifts": "16",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "3500.00"
       }
     ],
     "network-index": [

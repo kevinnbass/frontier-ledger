@@ -108,6 +108,72 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "hamadeh",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "chamber": "House",
+        "state": "AZ",
+        "party": "R",
+        "campaign_usd": "3.03",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-07-07",
+        "last_gift": "2026-08-20"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "hamadeh",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "chamber": "House",
+        "state": "AZ",
+        "party": "R",
+        "campaign_usd": "100.53",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "5",
+        "first_gift": "2025-04-17",
+        "last_gift": "2026-10-13"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "hamadeh",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "chamber": "House",
+        "state": "AZ",
+        "party": "R",
+        "campaign_usd": "115.76",
+        "leadership_usd": "0.00",
+        "gifts": "12",
+        "givers": "9",
+        "first_gift": "2025-02-13",
+        "last_gift": "2026-06-17"
+      },
+      {
+        "employer": "Intel",
+        "employer_key": "intel",
+        "member_key": "hamadeh",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "chamber": "House",
+        "state": "AZ",
+        "party": "R",
+        "campaign_usd": "85.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2026-10-11",
+        "last_gift": "2026-10-11"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "H001098",
@@ -115,6 +181,25 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "hamadeh",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "chamber": "House",
+        "state": "AZ",
+        "party": "R",
+        "employers": "4",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "304.32",
+        "campaign_usd": "304.32",
+        "leadership_usd": "0.00",
+        "gifts": "24",
+        "largest_employer": "Walmart",
+        "largest_employer_usd": "115.76"
       }
     ],
     "network-index": [
@@ -151,6 +236,25 @@
         "sponsor_as_named": "PAID FOR BY PUBLIC FIRST ACTION",
         "saved_file_sha256": "4a7fa3fe6256a4dc69584b3c28de5697293f1cd68a2a05cd12c67b9d9ae8e040",
         "record": "https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/PF1-public-first-actions-ads-the-members-named-and-the-asks/tables/ads.tsv#L15"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "bioguide": "H001098",
+        "chamber": "House",
+        "state": "AZ",
+        "party": "R",
+        "posts": "1",
+        "subjects": "AI | chips and export controls",
+        "on_ai_chips_china": "true",
+        "any_gift": "false",
+        "categories": "0",
+        "employee_usd": "0.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "0.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [

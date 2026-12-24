@@ -196,6 +196,24 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "evans",
+        "bioguide": "E000296",
+        "member": "Dwight Evans",
+        "chamber": "House",
+        "state": "PA",
+        "party": "D",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-05-06",
+        "last_gift": "2025-05-06"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "E000296",
@@ -217,6 +235,51 @@
         "chamber": "House",
         "party": "D",
         "november_roster": "true"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "E000296",
+        "member_key": "evans",
+        "member": "Dwight Evans",
+        "chamber": "House",
+        "party": "D",
+        "state": "PA",
+        "trades": "15",
+        "companies": "9",
+        "company_names": "Intel; Alphabet; Amazon; Micron; Nvidia; IBM; Microsoft; Salesforce; Tesla",
+        "first_trade": "2023-02-28",
+        "last_trade": "2026-06-10",
+        "purchases": "7",
+        "sales": "8",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "15",
+        "reports": "9",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "evans",
+        "bioguide": "E000296",
+        "member": "Dwight Evans",
+        "chamber": "House",
+        "state": "PA",
+        "party": "D",
+        "employers": "1",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "1000.00",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "largest_employer": "JPMorgan Chase",
+        "largest_employer_usd": "1000.00"
       }
     ],
     "network-index": [

@@ -9,7 +9,7 @@ Note: The site copies selected rows from WG2's limits_facts.tsv and study_facts_
 - Rows: 107
 - CSV: [giving-by-employer-facts.csv](giving-by-employer-facts.csv)
 - Key: `fact`
-- Shown on the site at: `#/industry`
+- Shown on the site at: `#/industry/giving`
 - All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins

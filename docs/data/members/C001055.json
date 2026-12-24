@@ -182,6 +182,24 @@
         "amazon_pac_usd": "3000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "case",
+        "bioguide": "C001055",
+        "member": "Ed Case",
+        "chamber": "House",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "305.00",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "1",
+        "first_gift": "2026-04-20",
+        "last_gift": "2026-11-11"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "C001055",
@@ -189,6 +207,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "C001055",
+        "member_key": "case",
+        "member": "Ed Case",
+        "chamber": "House",
+        "party": "D",
+        "state": "HI",
+        "trades": "11",
+        "companies": "1",
+        "company_names": "Apple",
+        "first_trade": "2024-05-16",
+        "last_trade": "2026-11-16",
+        "purchases": "11",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "11",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "5",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "case",
+        "bioguide": "C001055",
+        "member": "Ed Case",
+        "chamber": "House",
+        "state": "HI",
+        "party": "D",
+        "employers": "1",
+        "employers_200": "1",
+        "employers_1000": "0",
+        "committees_usd": "305.00",
+        "campaign_usd": "305.00",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "largest_employer": "Google",
+        "largest_employer_usd": "305.00"
       }
     ],
     "network-index": [

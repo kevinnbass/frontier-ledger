@@ -1,0 +1,45 @@
+/* The AI industry side (industry.js): tiles, bars, small multiples, tables and company pages. */
+.ind-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);margin:26px 0 0}
+.ind-tile{display:flex;flex-direction:column;gap:5px;padding:20px 22px 22px 0;border-bottom:1px solid var(--line)}
+.ind-tile strong{font:500 clamp(29px,3vw,42px)/1.08 var(--serif);letter-spacing:-.03em;font-variant-numeric:lining-nums}
+.ind-tile span{line-height:1.45;color:var(--body);max-width:32ch}
+.ind-tile small{font-size:14px;color:var(--muted)}
+.ind-tile:hover strong{color:var(--accent)}
+.ind-more{margin:20px 0 0}
+.ind-figure{margin:30px 0 0}
+.ind-figure .em-bars,.ind-block .em-bars{max-width:860px;margin-top:16px}
+.ind-bars li{margin-bottom:11px;font-size:16px}
+.ind-bars small{color:var(--muted);font-size:14px}
+.ind-point{font-size:18px;line-height:1.5;max-width:62ch;margin-top:6px}
+.ind-point strong{font-weight:620}
+.ind-multiples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 28px;margin:16px 0}
+.ind-multiples>div{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:baseline;font-size:15px;font-variant-numeric:tabular-nums}
+.ind-columns{grid-column:1/-1;display:block;width:100%;height:74px;color:var(--orange);border-bottom:1px solid var(--ink)}
+.ind-one{max-width:860px;margin:12px 0 20px}.ind-one .ind-columns{height:110px}.ind-one figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.ind-table-block{margin-top:40px}
+.ind-total{margin:0 0 14px;color:var(--body)}
+.ind-table th small,.ind-table td small{display:block;color:var(--muted);font-weight:400;font-size:13px;margin-top:2px}
+.ind-table .ind-title{width:46%}
+@media(min-width:731px){.ind-table .moneycol small{white-space:normal;max-width:15em;margin-left:auto}.ind-tile small{max-width:40ch}}
+.ind-block .note+.linkset{margin-top:8px}
+@media(min-width:1001px){.ind-table .ind-range{white-space:nowrap}}
+@media(min-width:1251px){.ind-table-block .select{max-width:230px}}
+.ind-table-block .select select{width:100%;text-overflow:ellipsis}
+.ind-witnesses{font-weight:400;margin-top:5px;font-size:14px}.ind-witnesses summary{color:var(--accent)}
+.ind-witnesses ul{padding-left:18px;margin-top:6px;line-height:1.5}.ind-witnesses li+li{margin-top:5px}
+.ind-block{margin-top:40px}.ind-none{color:var(--body);max-width:70ch}
+.ind-member{margin:26px 0}.ind-member p{line-height:1.55}
+.footer-main.footer-sections{grid-template-columns:1.5fr repeat(5,minmax(0,1fr))}
+@media(max-width:1000px){.footer-main.footer-sections{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.ind-multiples{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:730px){
+  .footer-main.footer-sections{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ind-tiles{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px}
+  .ind-tile{padding:16px 0}.ind-tile strong{font-size:27px}.ind-tile span{font-size:15px}
+  .ind-point{font-size:17px}
+  .ind-multiples{gap:18px 20px}.ind-multiples>div{font-size:14px;grid-template-columns:1fr}
+  .directory.ind-table tbody tr{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+  .ind-table .ind-title,.ind-table tbody .ind-text{grid-column:1/-1;width:auto}
+  .ind-table tbody td{font-size:15px;overflow-wrap:break-word}
+}
+@media(max-width:350px){.ind-tiles{grid-template-columns:1fr}}

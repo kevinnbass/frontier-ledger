@@ -552,6 +552,24 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "maloy",
+        "bioguide": "M001228",
+        "member": "Celeste Maloy",
+        "chamber": "House",
+        "state": "UT",
+        "party": "R",
+        "campaign_usd": "35000.00",
+        "leadership_usd": "0.00",
+        "gifts": "10",
+        "givers": "10",
+        "first_gift": "2026-06-10",
+        "last_gift": "2026-06-18"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "M001228",
@@ -1007,6 +1025,41 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875069954",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00842765/1993380/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00842765"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "maloy",
+        "bioguide": "M001228",
+        "member": "Celeste Maloy",
+        "chamber": "House",
+        "state": "UT",
+        "party": "R",
+        "employers": "1",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "35000.00",
+        "campaign_usd": "35000.00",
+        "leadership_usd": "0.00",
+        "gifts": "10",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "35000.00"
+      }
+    ],
+    "model-testing-bills-gifts": [
+      {
+        "member_key": "maloy",
+        "member": "Celeste Maloy",
+        "bioguide": "M001228",
+        "chamber": "House",
+        "state": "UT",
+        "party": "R",
+        "bills": "H.R. 9965",
+        "power": "Testing program only",
+        "employee_usd": "35000.00",
+        "employee_gifts": "10",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "0.00"
       }
     ],
     "network-index": [

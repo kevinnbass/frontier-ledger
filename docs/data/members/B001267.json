@@ -192,6 +192,23 @@
         "date": "2025-12-15"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "bennet",
+        "member": "Michael F. Bennet",
+        "bioguide": "B001267",
+        "state": "CO",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "B001267",
@@ -213,6 +230,72 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "bennet",
+        "bioguide": "B001267",
+        "member": "Michael F. Bennet",
+        "chamber": "Senate",
+        "state": "CO",
+        "party": "D",
+        "campaign_usd": "3510.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-01-30",
+        "last_gift": "2025-12-31"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "bennet",
+        "bioguide": "B001267",
+        "member": "Michael F. Bennet",
+        "chamber": "Senate",
+        "state": "CO",
+        "party": "D",
+        "campaign_usd": "150.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "1",
+        "first_gift": "2025-01-26",
+        "last_gift": "2025-03-26"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "bennet",
+        "bioguide": "B001267",
+        "member": "Michael F. Bennet",
+        "chamber": "Senate",
+        "state": "CO",
+        "party": "D",
+        "campaign_usd": "90.00",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "2",
+        "first_gift": "2025-01-08",
+        "last_gift": "2025-04-08"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "bennet",
+        "bioguide": "B001267",
+        "member": "Michael F. Bennet",
+        "chamber": "Senate",
+        "state": "CO",
+        "party": "D",
+        "campaign_usd": "15.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-30",
+        "last_gift": "2025-01-30"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "B001267",
@@ -223,6 +306,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "bennet",
+        "bioguide": "B001267",
+        "member": "Michael F. Bennet",
+        "chamber": "Senate",
+        "state": "CO",
+        "party": "D",
+        "employers": "4",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "3765.00",
+        "campaign_usd": "3765.00",
+        "leadership_usd": "0.00",
+        "gifts": "11",
+        "largest_employer": "Google",
+        "largest_employer_usd": "3510.00"
       }
     ],
     "network-index": [

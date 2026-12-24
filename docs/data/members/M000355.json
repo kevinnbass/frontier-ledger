@@ -61,6 +61,23 @@
         "ld203": "0"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "mcconnell",
+        "member": "Mitch McConnell",
+        "bioguide": "M000355",
+        "state": "KY",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "M000355",
@@ -92,6 +109,67 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "4ab7f389-ca00-4a1e-b9e7-6eb91b8c3ebe",
+        "report_chamber": "Senate",
+        "bioguide": "M000355",
+        "member_key": "mcconnell",
+        "member": "Mitch McConnell",
+        "party": "R",
+        "state": "KY",
+        "report_date": "2024-03-19",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/4ab7f389-ca00-4a1e-b9e7-6eb91b8c3ebe/"
+      },
+      {
+        "report_id": "33379f87-4267-4484-baa7-1f48a4375f65",
+        "report_chamber": "Senate",
+        "bioguide": "M000355",
+        "member_key": "mcconnell",
+        "member": "Mitch McConnell",
+        "party": "R",
+        "state": "KY",
+        "report_date": "2024-06-13",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/33379f87-4267-4484-baa7-1f48a4375f65/"
+      },
+      {
+        "report_id": "53191e77-cbc8-4155-ad7f-3a720b83da89",
+        "report_chamber": "Senate",
+        "bioguide": "M000355",
+        "member_key": "mcconnell",
+        "member": "Mitch McConnell",
+        "party": "R",
+        "state": "KY",
+        "report_date": "2024-09-16",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/53191e77-cbc8-4155-ad7f-3a720b83da89/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "mcconnell",
+        "bioguide": "M000355",
+        "member": "Mitch McConnell",
+        "chamber": "Senate",
+        "state": "KY",
+        "party": "R",
+        "employers": "0",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "0.00",
+        "campaign_usd": "0.00",
+        "leadership_usd": "0.00",
+        "gifts": "0"
       }
     ],
     "network-index": [

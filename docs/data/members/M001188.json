@@ -342,6 +342,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "OpenAI",
+        "employer_key": "openai",
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "campaign_usd": "3700.00",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "3",
+        "first_gift": "2025-07-16",
+        "last_gift": "2026-06-22"
+      },
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "campaign_usd": "17000.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2025-03-11",
+        "last_gift": "2026-06-16"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "campaign_usd": "7000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-06-05",
+        "last_gift": "2026-06-05"
+      },
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "campaign_usd": "4500.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-09-24",
+        "last_gift": "2025-12-02"
+      },
+      {
+        "employer": "Goldman Sachs",
+        "employer_key": "goldman_sachs",
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "campaign_usd": "17750.00",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "3",
+        "first_gift": "2025-09-19",
+        "last_gift": "2026-11-06"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-26",
+        "last_gift": "2026-03-26"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "M001188",
@@ -635,6 +733,51 @@
         "chamber": "House",
         "party": "D",
         "november_roster": "true"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "M001188",
+        "member_key": "meng",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "party": "D",
+        "state": "NY",
+        "trades": "2",
+        "companies": "1",
+        "company_names": "Alphabet",
+        "first_trade": "2026-11-20",
+        "last_trade": "2026-11-20",
+        "purchases": "2",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "1",
+        "owner_joint": "1",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "meng",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "chamber": "House",
+        "state": "NY",
+        "party": "D",
+        "employers": "6",
+        "employers_200": "6",
+        "employers_1000": "6",
+        "committees_usd": "50950.00",
+        "campaign_usd": "50950.00",
+        "leadership_usd": "0.00",
+        "gifts": "18",
+        "largest_employer": "Goldman Sachs",
+        "largest_employer_usd": "17750.00"
       }
     ],
     "network-index": [

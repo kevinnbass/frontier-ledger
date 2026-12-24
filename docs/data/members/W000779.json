@@ -311,6 +311,23 @@
         "ld203": "0"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "wyden",
+        "member": "Ron Wyden",
+        "bioguide": "W000779",
+        "state": "OR",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "W000779",
@@ -753,6 +770,136 @@
         "microsoft_pac_usd": "5000.00",
         "goldman_sachs_pac_usd": "0.00",
         "amazon_pac_usd": "10000.00"
+      }
+    ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "19000.00",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "3",
+        "first_gift": "2026-07-16",
+        "last_gift": "2026-07-23"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "110.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-04-02",
+        "last_gift": "2025-09-10"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "7.50",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-10-01",
+        "last_gift": "2026-05-15"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "90.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "1",
+        "first_gift": "2025-02-07",
+        "last_gift": "2025-12-27"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "234.00",
+        "leadership_usd": "0.00",
+        "gifts": "26",
+        "givers": "2",
+        "first_gift": "2025-01-29",
+        "last_gift": "2026-10-13"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "2.94",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-02-07",
+        "last_gift": "2025-04-01"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "195.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-08-24",
+        "last_gift": "2025-08-24"
+      },
+      {
+        "employer": "Intel",
+        "employer_key": "intel",
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "campaign_usd": "382.00",
+        "leadership_usd": "0.00",
+        "gifts": "37",
+        "givers": "4",
+        "first_gift": "2025-01-08",
+        "last_gift": "2026-11-08"
       }
     ],
     "giving-candidates": [
@@ -1231,6 +1378,67 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "1"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "W000779",
+        "member_key": "wyden",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "party": "D",
+        "state": "OR",
+        "trades": "1",
+        "companies": "1",
+        "company_names": "Meta",
+        "first_trade": "2022-11-11",
+        "last_trade": "2022-11-11",
+        "purchases": "0",
+        "sales": "1",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "1",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "86d388af-9927-4890-ae41-6859521366be",
+        "report_chamber": "Senate",
+        "bioguide": "W000779",
+        "member_key": "wyden",
+        "member": "Ron Wyden",
+        "party": "D",
+        "state": "OR",
+        "report_date": "2024-04-12",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/86d388af-9927-4890-ae41-6859521366be/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "wyden",
+        "bioguide": "W000779",
+        "member": "Ron Wyden",
+        "chamber": "Senate",
+        "state": "OR",
+        "party": "D",
+        "employers": "8",
+        "employers_200": "3",
+        "employers_1000": "1",
+        "committees_usd": "20021.44",
+        "campaign_usd": "20021.44",
+        "leadership_usd": "0.00",
+        "gifts": "79",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "19000.00"
       }
     ],
     "network-index": [

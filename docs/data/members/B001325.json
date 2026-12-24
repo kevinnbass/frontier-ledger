@@ -138,6 +138,40 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "biggs-sc",
+        "bioguide": "B001325",
+        "member": "Sheri Biggs",
+        "chamber": "House",
+        "state": "SC",
+        "party": "R",
+        "campaign_usd": "0.06",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-07-07",
+        "last_gift": "2025-07-07"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "biggs-sc",
+        "bioguide": "B001325",
+        "member": "Sheri Biggs",
+        "chamber": "House",
+        "state": "SC",
+        "party": "R",
+        "campaign_usd": "0.48",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "givers": "4",
+        "first_gift": "2025-04-17",
+        "last_gift": "2026-08-11"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "B001325",
@@ -145,6 +179,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "B001325",
+        "member_key": "biggs-sc",
+        "member": "Sheri Biggs",
+        "chamber": "House",
+        "party": "R",
+        "state": "SC",
+        "trades": "3",
+        "companies": "3",
+        "company_names": "Apple; Microsoft; TSMC",
+        "first_trade": "2025-03-18",
+        "last_trade": "2025-03-19",
+        "purchases": "0",
+        "sales": "3",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "3",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "biggs-sc",
+        "bioguide": "B001325",
+        "member": "Sheri Biggs",
+        "chamber": "House",
+        "state": "SC",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "0.54",
+        "campaign_usd": "0.54",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "largest_employer": "Amazon",
+        "largest_employer_usd": "0.48"
       }
     ],
     "network-index": [

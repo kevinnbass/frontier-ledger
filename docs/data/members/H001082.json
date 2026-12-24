@@ -71,6 +71,23 @@
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2013792.fec"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "hern",
+        "member": "Kevin Hern",
+        "bioguide": "H001082",
+        "state": "OK",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2025-12-31",
@@ -300,6 +317,69 @@
         "amazon_pac_usd": "1000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "hern",
+        "bioguide": "H001082",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "state": "OK",
+        "party": "R",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-09-29",
+        "last_gift": "2026-09-29"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "hern",
+        "bioguide": "H001082",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "state": "OK",
+        "party": "R",
+        "campaign_usd": "66.40",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "5",
+        "first_gift": "2026-03-14",
+        "last_gift": "2026-11-01"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "hern",
+        "member": "Kevin Hern",
+        "bioguide": "H001082",
+        "chamber": "House",
+        "state": "OK",
+        "party": "R",
+        "first_personal_date": "2026-09-09",
+        "first_personal_label": "Sept. 9, 2026",
+        "first_personal_committee": "HERN VICTORY FUND",
+        "first_personal_filing": "FEC-2023059",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00736975/2023059/",
+        "first_pac_date": "2026-08-06",
+        "first_pac_committee": "HERN FOR SENATE",
+        "first_pac_filing": "FEC-2013792",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2013792/",
+        "days_personal_before_pac": "-34",
+        "came_first": "AnthroPAC",
+        "corrected_first_personal_date": "2026-09-09",
+        "corrected_days": "-34",
+        "corrected_came_first": "AnthroPAC",
+        "corrected_first_personal_label": "Sept. 9, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00736975/2023059/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-08-06"
+      }
+    ],
     "giving-candidates": [
       {
         "candidate_id": "S6OK04247",
@@ -426,6 +506,51 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908867776",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00736975/2023059/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00736975"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "H001082",
+        "member_key": "hern",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "party": "R",
+        "state": "OK",
+        "trades": "17",
+        "companies": "6",
+        "company_names": "Microsoft; Intel; ASML; Apple; Amazon; Salesforce",
+        "first_trade": "2022-12-01",
+        "last_trade": "2026-11-09",
+        "purchases": "3",
+        "sales": "14",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "2",
+        "owner_joint": "15",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "10",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "hern",
+        "bioguide": "H001082",
+        "member": "Kevin Hern",
+        "chamber": "House",
+        "state": "OK",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "71.40",
+        "campaign_usd": "71.40",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "largest_employer": "Walmart",
+        "largest_employer_usd": "66.40"
       }
     ],
     "network-index": [

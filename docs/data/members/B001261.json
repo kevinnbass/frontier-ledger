@@ -139,6 +139,23 @@
         "date": "2026-01-28"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "barrasso",
+        "member": "John Barrasso",
+        "bioguide": "B001261",
+        "state": "WY",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2023-03-31",
@@ -476,6 +493,56 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "barrasso",
+        "bioguide": "B001261",
+        "member": "John Barrasso",
+        "chamber": "Senate",
+        "state": "WY",
+        "party": "R",
+        "campaign_usd": "112.50",
+        "leadership_usd": "0.00",
+        "gifts": "14",
+        "givers": "2",
+        "first_gift": "2025-01-04",
+        "last_gift": "2026-01-04"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "barrasso",
+        "bioguide": "B001261",
+        "member": "John Barrasso",
+        "chamber": "Senate",
+        "state": "WY",
+        "party": "R",
+        "campaign_usd": "300.00",
+        "leadership_usd": "0.00",
+        "gifts": "15",
+        "givers": "1",
+        "first_gift": "2025-01-22",
+        "last_gift": "2026-06-20"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "barrasso",
+        "bioguide": "B001261",
+        "member": "John Barrasso",
+        "chamber": "Senate",
+        "state": "WY",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "1000.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-15",
+        "last_gift": "2025-02-15"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "95",
@@ -708,6 +775,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "7000",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "barrasso",
+        "bioguide": "B001261",
+        "member": "John Barrasso",
+        "chamber": "Senate",
+        "state": "WY",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "1412.50",
+        "campaign_usd": "412.50",
+        "leadership_usd": "1000.00",
+        "gifts": "30",
+        "largest_employer": "Apple",
+        "largest_employer_usd": "1000.00"
       }
     ],
     "network-index": [

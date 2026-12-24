@@ -571,6 +571,7 @@ function missing(kind='page',target=''){
   return container(empty('This '+kind+' is unavailable','Try a different entry or use site search.',link(target,target?'Back to the directory':'Return to the front page','btn primary')+' <button class="btn subtle" data-action="search">Search</button>','h1'));
 }
 // Until the new front page, '#/?by=pac' and '#/?map=pac' were tabs of the Congress overview. They still open it.
+const oldIndustry=(page,param,query)=>page==='industry'&&!param&&Boolean(query.q||query.sort||query.p);
 const oldOverview=(page,query)=>page===''&&Boolean(query.by||query.map);
 // A donor page merged into the page of the key the study counts it under (data.main.moved): its old address opens the kept page.
 const keptDonor=(page,param)=>page==='donor'&&Object.hasOwn(data.main.moved||{},param)?data.main.moved[param]:null;
@@ -581,7 +582,7 @@ const routes={
   funds:fundsPage,fund:()=>fundPage(fundIndex.get(param)),
   committees:committeesPage,committee:()=>panelPage(committees.get(param)),recipients:recipientsPage,
   recipient:()=>recipientPage(recipientMap.get(param)),donors:donorsPage,donor:()=>donorPage(donorMap.get(keptDonor('donor',param)||param)),
-  bills:billsPage,kinds:tiesPage,industry:industryPage,bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
+  bills:billsPage,kinds:tiesPage,industry:industryPage,companies:companiesPage,company:companyRoute,bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
   data:dataPage,analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):briefIs(param)?briefPage(briefOf(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
 };
 const main=$('#main'),drawer=$('#drawer'),searchBox=$('#searchbox');
@@ -625,6 +626,8 @@ function parseHash(){
   [page,param='']=path.split('/');
   query=Object.fromEntries(new URLSearchParams(search));
   if(oldOverview(page,query))page='congress';
+  // the member table of the old one-page AI industry front moved to the tab Employees’ giving; its addresses still open it
+  if(oldIndustry(page,param,query))param='giving';
   const kept=keptDonor(page,param);
   if(kept){param=kept;history.replaceState(history.state,'','#/donor/'+kept+(search?'?'+search:''));}
 }
@@ -779,6 +782,7 @@ function searchResults(input){
   const namedFormer=former.length&&norm(former[0].name)===norm(q);
   const sections=[
     namedOrg?orgHeading:'',
+    industryNamed(q)?industryFound(q):'',
     searchSection('Members',memberResults,m=>anchor(mlink(m),byline(m,38,`<small>${esc([m.chamber,partySeat(m),stateNames[m.state]].join(' · '))}</small>`),'result-link'),'members',q,5),
     namedFormer?networkHeading:'',
     searchSection('People',personResults,r=>found(href('person/'+r.id),r.name,clip(r.lead,90),'users'),'people',q,4),
@@ -787,6 +791,7 @@ function searchResults(input){
     searchSection('Bills',billResults,b=>found(href('bill/'+b.id),b.bill+' · '+clip(b.title,110),congressName(b.congress)+' · '+personOnBill(b.sponsor).name,'book'),'bills',q,3),
     searchSection('Outside committees',committeesOutside,t=>found(href('fund/'+t.id),t.name,t.id,'building'),'funds',q,4),
     namedOrg?'':orgHeading,
+    industryNamed(q)?'':industryFound(q),
     searchSection('Outside money & lobbying',outside,r=>found(href('outside',{by:r.source,record:r.id}),fmtReported(r.name)+' · '+cash(r.amount),(r.recipient?fmtReported(r.recipient):r.quarter)+' · '+otherTypes[r.source]+' · '+date(r.date),'receipt'),'',q,6),
     searchSection('Recipients',payeeResults,t=>found(rlink(t),t.name,payeeIntro(t),'receipt'),'recipients',q,3),
     federal.search(q),

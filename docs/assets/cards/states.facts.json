@@ -1,37 +1,37 @@
 {
  "card": "states",
  "files_read": {
-  "studies.js": "01e8c4088880bee115f3fff4fe8e2ea3648d1cf0561f68be5fdb37f369bde0f8",
-  "data/tables/state-gifts.csv": "6920563a240466b07dea4f73f32376badb5b63f6a1bbe82d23dff0fba2dd3430"
+  "studies.js": "35d8a3811ab295273b17eeba9a84abc2d054b1593e3fd8125e20ec25a3bff9e3",
+  "data/tables/state-gifts.csv": "b3d5d20b5a409159e0d565f4e4f068ec24071d9d8dafddda9e1b07b1e984c61f"
  },
  "texts": [
   "Beyond Congress",
-  "The Democratic and Republican governors associations each received $750,000 from Anthropic",
-  "$750,000",
-  "To each of the two governors associations, from the company",
-  "$7,342,862.77",
-  "All 233 company entries in the state records, March 23, 2026 to Nov. 17, 2026",
+  "Anthropic gave the Republican governors association $850,000 and the Democratic one $750,000",
+  "$850,000",
+  "To the Republican Governors Association, from the company",
+  "$7,867,262.77",
+  "All 260 company entries in the state records, March 23, 2026 to Dec. 18, 2026",
   "Company payments to six national groups in Section 527 records",
+  "Republican Governors Association",
+  "three entries",
+  "$850,000",
   "Democratic Governors Association",
   "three entries",
   "$750,000",
-  "Republican Governors Association",
+  "Democratic Legislative Campaign Committee",
   "two entries",
-  "$750,000",
+  "$500,000",
   "Republican Attorneys General Association",
   "two entries",
   "$300,000",
   "Democratic Attorneys General Association",
   "one entry",
   "$250,000",
-  "Democratic Legislative Campaign Committee",
-  "one entry",
-  "$250,000",
   "Republican State Leadership Committee",
   "four entries",
   "$200,000",
   "These totals cover company payments only. Personal gifts, the Texas PAC and congressional receipts have separate records.",
-  "State study, company entries from March 23, 2026 to Nov. 17, 2026. Search coverage and state rules differ.",
+  "State study and official registers, company entries from March 23, 2026 to Dec. 18, 2026. Search coverage and state rules differ.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -44,9 +44,9 @@
    "arithmetic": "the one match of /Section (\\d+) receipts in the company series/ in studies.js"
   },
   "co_total": {
-   "value": 7342862.77,
+   "value": 7867262.77,
    "format": "cash",
-   "shown": "$7,342,862.77",
+   "shown": "$7,867,262.77",
    "source": "state-gifts",
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L303",
@@ -281,14 +281,41 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L532",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L533",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L534",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#panhandle-prosperity-2026-08-17-second",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#republican-party-of-florida-2026-09-09-second",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110405768#21884797",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406937#21908459",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917169",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917170",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856665",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856666",
+    "https://campaignfinance.maryland.gov/#783c636a-f851-4057-acf3-363e163a8205",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726777",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726778",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726676",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728123",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406774#21905649",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406533#21900767",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406655#21903407",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406806#21906113",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728281",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728282",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729116",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729117",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
    ],
    "arithmetic": "sum of amount_usd over rows where {\"source\": \"Company\"}"
   },
   "co_n": {
-   "value": 233,
+   "value": 260,
    "format": "int",
-   "shown": "233",
+   "shown": "260",
    "source": "state-gifts",
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L303",
@@ -523,7 +550,34 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L532",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L533",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L534",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#panhandle-prosperity-2026-08-17-second",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#republican-party-of-florida-2026-09-09-second",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110405768#21884797",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406937#21908459",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917169",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917170",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856665",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856666",
+    "https://campaignfinance.maryland.gov/#783c636a-f851-4057-acf3-363e163a8205",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726777",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726778",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726676",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728123",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406774#21905649",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406533#21900767",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406655#21903407",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406806#21906113",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728281",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728282",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729116",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729117",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
    ],
    "arithmetic": "count of rows over rows where {\"source\": \"Company\"}"
   },
@@ -765,14 +819,41 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L532",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L533",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L534",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#panhandle-prosperity-2026-08-17-second",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#republican-party-of-florida-2026-09-09-second",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110405768#21884797",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406937#21908459",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917169",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917170",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856665",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856666",
+    "https://campaignfinance.maryland.gov/#783c636a-f851-4057-acf3-363e163a8205",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726777",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726778",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726676",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728123",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406774#21905649",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406533#21900767",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406655#21903407",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406806#21906113",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728281",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728282",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729116",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729117",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
    ],
    "arithmetic": "smallest of date over rows where {\"source\": \"Company\"}"
   },
   "co1": {
-   "value": "2026-11-17",
+   "value": "2026-12-18",
    "format": "date",
-   "shown": "Nov. 17, 2026",
+   "shown": "Dec. 18, 2026",
    "source": "state-gifts",
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L303",
@@ -1007,7 +1088,34 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L532",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L533",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L534",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L535",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#panhandle-prosperity-2026-08-17-second",
+    "https://dos.elections.myflorida.com/campaign-finance/contributions/#republican-party-of-florida-2026-09-09-second",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110405768#21884797",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406937#21908459",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917169",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110407352#21917170",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856665",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110404354#21856666",
+    "https://campaignfinance.maryland.gov/#783c636a-f851-4057-acf3-363e163a8205",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726777",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726778",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6726676",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728123",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406774#21905649",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406533#21900767",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406655#21903407",
+    "https://my.pdc.wa.gov/public/registrations/campaign-finance-report/110406806#21906113",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728281",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6728282",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729116",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729117",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
    ],
    "arithmetic": "largest of date over rows where {\"source\": \"Company\"}"
   },
@@ -1029,11 +1137,73 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L351",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L365"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L365",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
    ],
    "arithmetic": "count of distinct recipient"
   },
   "bar1.label": {
+   "value": "Republican Governors Association (EIN 113655877)",
+   "format": "raw",
+   "shown": "Republican Governors Association (EIN 113655877)",
+   "source": "state-gifts",
+   "rows": [
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350"
+   ],
+   "arithmetic": "value of recipient, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "Republican Governors Association",
+   "format": "raw",
+   "shown": "Republican Governors Association",
+   "source": "state-gifts",
+   "rows": [
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350"
+   ],
+   "arithmetic": "the words the spec gives recipient value Republican Governors Association (EIN 113655877)"
+  },
+  "bar1.value": {
+   "value": 850000.0,
+   "format": "cash",
+   "shown": "$850,000",
+   "source": "state-gifts",
+   "rows": [
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350"
+   ],
+   "arithmetic": "sum of amount_usd where recipient is Republican Governors Association (EIN 113655877)"
+  },
+  "bar1.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "state-gifts",
+   "rows": [
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350"
+   ],
+   "arithmetic": "count of rows where recipient is Republican Governors Association (EIN 113655877)"
+  },
+  "rga": {
+   "value": 850000.0,
+   "format": "cash",
+   "shown": "$850,000",
+   "source": "state-gifts",
+   "rows": [
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350"
+   ],
+   "arithmetic": "sum of amount_usd where recipient is Republican Governors Association (EIN 113655877)"
+  },
+  "bar2.label": {
    "value": "Democratic Governors Association (EIN 521304889)",
    "format": "raw",
    "shown": "Democratic Governors Association (EIN 521304889)",
@@ -1043,9 +1213,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L351",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L365"
    ],
-   "arithmetic": "value of recipient, rank 1 by size"
+   "arithmetic": "value of recipient, rank 2 by size"
   },
-  "bar1.words": {
+  "bar2.words": {
    "value": "Democratic Governors Association",
    "format": "raw",
    "shown": "Democratic Governors Association",
@@ -1057,7 +1227,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Democratic Governors Association (EIN 521304889)"
   },
-  "bar1.value": {
+  "bar2.value": {
    "value": 750000.0,
    "format": "cash",
    "shown": "$750,000",
@@ -1069,7 +1239,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Governors Association (EIN 521304889)"
   },
-  "bar1.count": {
+  "bar2.count": {
    "value": 3,
    "format": "int",
    "shown": "3",
@@ -1093,62 +1263,51 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Governors Association (EIN 521304889)"
   },
-  "bar2.label": {
-   "value": "Republican Governors Association (EIN 113655877)",
+  "bar3.label": {
+   "value": "Democratic Legislative Campaign Committee (EIN 521870839)",
    "format": "raw",
-   "shown": "Republican Governors Association (EIN 113655877)",
+   "shown": "Democratic Legislative Campaign Committee (EIN 521870839)",
    "source": "state-gifts",
    "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
    ],
-   "arithmetic": "value of recipient, rank 2 by size"
+   "arithmetic": "value of recipient, rank 3 by size"
   },
-  "bar2.words": {
-   "value": "Republican Governors Association",
+  "bar3.words": {
+   "value": "Democratic Legislative Campaign Committee",
    "format": "raw",
-   "shown": "Republican Governors Association",
+   "shown": "Democratic Legislative Campaign Committee",
    "source": "state-gifts",
    "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
    ],
-   "arithmetic": "the words the spec gives recipient value Republican Governors Association (EIN 113655877)"
+   "arithmetic": "the words the spec gives recipient value Democratic Legislative Campaign Committee (EIN 521870839)"
   },
-  "bar2.value": {
-   "value": 750000.0,
+  "bar3.value": {
+   "value": 500000.0,
    "format": "cash",
-   "shown": "$750,000",
+   "shown": "$500,000",
    "source": "state-gifts",
    "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
    ],
-   "arithmetic": "sum of amount_usd where recipient is Republican Governors Association (EIN 113655877)"
+   "arithmetic": "sum of amount_usd where recipient is Democratic Legislative Campaign Committee (EIN 521870839)"
   },
-  "bar2.count": {
+  "bar3.count": {
    "value": 2,
    "format": "int",
    "shown": "2",
    "source": "state-gifts",
    "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358"
+    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
    ],
-   "arithmetic": "count of rows where recipient is Republican Governors Association (EIN 113655877)"
+   "arithmetic": "count of rows where recipient is Democratic Legislative Campaign Committee (EIN 521870839)"
   },
-  "rga": {
-   "value": 750000.0,
-   "format": "cash",
-   "shown": "$750,000",
-   "source": "state-gifts",
-   "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L349",
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358"
-   ],
-   "arithmetic": "sum of amount_usd where recipient is Republican Governors Association (EIN 113655877)"
-  },
-  "bar3.label": {
+  "bar4.label": {
    "value": "Republican Attorneys General Association (EIN 464501717)",
    "format": "raw",
    "shown": "Republican Attorneys General Association (EIN 464501717)",
@@ -1157,9 +1316,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L305",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L317"
    ],
-   "arithmetic": "value of recipient, rank 3 by size"
+   "arithmetic": "value of recipient, rank 4 by size"
   },
-  "bar3.words": {
+  "bar4.words": {
    "value": "Republican Attorneys General Association",
    "format": "raw",
    "shown": "Republican Attorneys General Association",
@@ -1170,7 +1329,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Republican Attorneys General Association (EIN 464501717)"
   },
-  "bar3.value": {
+  "bar4.value": {
    "value": 300000.0,
    "format": "cash",
    "shown": "$300,000",
@@ -1181,7 +1340,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Republican Attorneys General Association (EIN 464501717)"
   },
-  "bar3.count": {
+  "bar4.count": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -1192,7 +1351,7 @@
    ],
    "arithmetic": "count of rows where recipient is Republican Attorneys General Association (EIN 464501717)"
   },
-  "bar4.label": {
+  "bar5.label": {
    "value": "Democratic Attorneys General Association, Inc. (EIN 134220019)",
    "format": "raw",
    "shown": "Democratic Attorneys General Association, Inc. (EIN 134220019)",
@@ -1200,9 +1359,9 @@
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L332"
    ],
-   "arithmetic": "value of recipient, rank 4 by size"
+   "arithmetic": "value of recipient, rank 5 by size"
   },
-  "bar4.words": {
+  "bar5.words": {
    "value": "Democratic Attorneys General Association",
    "format": "raw",
    "shown": "Democratic Attorneys General Association",
@@ -1212,7 +1371,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Democratic Attorneys General Association, Inc. (EIN 134220019)"
   },
-  "bar4.value": {
+  "bar5.value": {
    "value": 250000.0,
    "format": "cash",
    "shown": "$250,000",
@@ -1222,7 +1381,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Attorneys General Association, Inc. (EIN 134220019)"
   },
-  "bar4.count": {
+  "bar5.count": {
    "value": 1,
    "format": "int",
    "shown": "1",
@@ -1231,46 +1390,6 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L332"
    ],
    "arithmetic": "count of rows where recipient is Democratic Attorneys General Association, Inc. (EIN 134220019)"
-  },
-  "bar5.label": {
-   "value": "Democratic Legislative Campaign Committee (EIN 521870839)",
-   "format": "raw",
-   "shown": "Democratic Legislative Campaign Committee (EIN 521870839)",
-   "source": "state-gifts",
-   "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331"
-   ],
-   "arithmetic": "value of recipient, rank 5 by size"
-  },
-  "bar5.words": {
-   "value": "Democratic Legislative Campaign Committee",
-   "format": "raw",
-   "shown": "Democratic Legislative Campaign Committee",
-   "source": "state-gifts",
-   "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331"
-   ],
-   "arithmetic": "the words the spec gives recipient value Democratic Legislative Campaign Committee (EIN 521870839)"
-  },
-  "bar5.value": {
-   "value": 250000.0,
-   "format": "cash",
-   "shown": "$250,000",
-   "source": "state-gifts",
-   "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331"
-   ],
-   "arithmetic": "sum of amount_usd where recipient is Democratic Legislative Campaign Committee (EIN 521870839)"
-  },
-  "bar5.count": {
-   "value": 1,
-   "format": "int",
-   "shown": "1",
-   "source": "state-gifts",
-   "rows": [
-    "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331"
-   ],
-   "arithmetic": "count of rows where recipient is Democratic Legislative Campaign Committee (EIN 521870839)"
   },
   "bar6.label": {
    "value": "Republican State Leadership Committee - RSLC (EIN 050532524)",

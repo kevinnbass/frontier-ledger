@@ -61,6 +61,23 @@
         "ld203": "0"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "bioguide": "J000293",
+        "state": "WI",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "J000293",
@@ -82,6 +99,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "240.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-05-25",
+        "last_gift": "2026-10-27"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "10.43",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-08-25",
+        "last_gift": "2026-08-25"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "85.21",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2026-02-18",
+        "last_gift": "2026-11-23"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-08-20",
+        "last_gift": "2026-08-20"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "297.94",
+        "leadership_usd": "0.00",
+        "gifts": "23",
+        "givers": "5",
+        "first_gift": "2025-01-02",
+        "last_gift": "2026-07-13"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "208.20",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-01-23",
+        "last_gift": "2025-06-30"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "J000293",
@@ -92,6 +207,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "johnson",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "chamber": "Senate",
+        "state": "WI",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "3",
+        "employers_1000": "0",
+        "committees_usd": "846.78",
+        "campaign_usd": "846.78",
+        "leadership_usd": "0.00",
+        "gifts": "32",
+        "largest_employer": "Walmart",
+        "largest_employer_usd": "297.94"
       }
     ],
     "network-index": [

@@ -1,0 +1,378 @@
+{
+ "card": "employers-by-member",
+ "files_read": {
+  "briefs.js": "701a6a925fd8b7255c207f4b198e7bef3ecfda61da5188769bba4bb823f6ef1d",
+  "data/tables/employers-member-reach.csv": "dfb540ee0928c43728215fb79e9c0bb92f499435ee4bd29da33905af1c76553b",
+  "data/tables/giving-by-employer-facts.csv": "21a837c21ac7c67020f40366d629b34ba85c44f86c5f0a8f53cfbeddaf420b53"
+ },
+ "texts": [
+  "Giving by employer and member",
+  "Google’s people gave $1,000 or more to 168 members of Congress, Anthropic’s to 161",
+  "334",
+  "members reached by people at Amazon, counting any amount",
+  "170",
+  "by people at Anthropic, counting any amount",
+  "Members reached at $1,000 or more, first ten of 21 companies",
+  "Google",
+  "168",
+  "Anthropic",
+  "161",
+  "Microsoft",
+  "115",
+  "Amazon",
+  "104",
+  "AT&T",
+  "87",
+  "Apple",
+  "87",
+  "Meta",
+  "86",
+  "JPMorgan Chase",
+  "85",
+  "Comcast",
+  "75",
+  "Goldman Sachs",
+  "72",
+  "$1,000 or more in all since Jan. 1, 2025, after refunds.",
+  "Federal filings received through Dec. 9, 2026. Personal gifts, after refunds.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "line1000": {
+   "value": "$1,000",
+   "format": "raw",
+   "shown": "$1,000",
+   "source": "briefs.js",
+   "rows": [],
+   "arithmetic": "the one match of /the members its people reached at any amount and at \\$200, (\\$1,000) and \\$3,500 or more/ in briefs.js"
+  },
+  "goog_n1000": {
+   "value": 168,
+   "format": "int",
+   "shown": "168",
+   "source": "employers-member-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_1000 over rows where {\"employer_key\": \"google\"}"
+  },
+  "anth_n1000": {
+   "value": 161,
+   "format": "int",
+   "shown": "161",
+   "source": "employers-member-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_1000 over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "amzn_any": {
+   "value": 334,
+   "format": "int",
+   "shown": "334",
+   "source": "employers-member-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "sum of members_reached over rows where {\"employer_key\": \"amazon\"}"
+  },
+  "anth_any": {
+   "value": 170,
+   "format": "int",
+   "shown": "170",
+   "source": "employers-member-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_reached over rows where {\"employer_key\": \"anthropic\"}"
+  },
+  "employers": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "employers-member-reach",
+   "rows": [
+    "openai",
+    "anthropic",
+    "google",
+    "jpmorgan_chase",
+    "boeing",
+    "microsoft",
+    "lockheed_martin",
+    "amazon",
+    "goldman_sachs",
+    "walmart",
+    "att",
+    "apple",
+    "nvidia",
+    "meta",
+    "comcast",
+    "amd",
+    "pfizer",
+    "intel",
+    "broadcom",
+    "qualcomm",
+    "micron"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "period_from": {
+   "value": "Jan. 1, 2025",
+   "format": "raw",
+   "shown": "Jan. 1, 2025",
+   "source": "giving-by-employer-facts",
+   "rows": [
+    "period_from"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"period_from\"}"
+  },
+  "filings_to": {
+   "value": "Dec. 9, 2026",
+   "format": "raw",
+   "shown": "Dec. 9, 2026",
+   "source": "giving-by-employer-facts",
+   "rows": [
+    "filings_received_to"
+   ],
+   "arithmetic": "the one value of value over rows where {\"fact\": \"filings_received_to\"}"
+  },
+  "n": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "employers-member-reach",
+   "rows": [
+    "google",
+    "anthropic",
+    "microsoft",
+    "amazon",
+    "att",
+    "apple",
+    "meta",
+    "jpmorgan_chase",
+    "comcast",
+    "goldman_sachs"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 1040,
+   "format": "int",
+   "shown": "1,040",
+   "source": "employers-member-reach",
+   "rows": [
+    "google",
+    "anthropic",
+    "microsoft",
+    "amazon",
+    "att",
+    "apple",
+    "meta",
+    "jpmorgan_chase",
+    "comcast",
+    "goldman_sachs"
+   ],
+   "arithmetic": "sum of members_1000 over all rows"
+  },
+  "bar1.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "employers-member-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "column employer of rank 1 by members_1000, descending"
+  },
+  "bar1.value": {
+   "value": 168,
+   "format": "int",
+   "shown": "168",
+   "source": "employers-member-reach",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar2.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "employers-member-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "column employer of rank 2 by members_1000, descending"
+  },
+  "bar2.value": {
+   "value": 161,
+   "format": "int",
+   "shown": "161",
+   "source": "employers-member-reach",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar3.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "employers-member-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "column employer of rank 3 by members_1000, descending"
+  },
+  "bar3.value": {
+   "value": 115,
+   "format": "int",
+   "shown": "115",
+   "source": "employers-member-reach",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar4.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "employers-member-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "column employer of rank 4 by members_1000, descending"
+  },
+  "bar4.value": {
+   "value": 104,
+   "format": "int",
+   "shown": "104",
+   "source": "employers-member-reach",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar5.label": {
+   "value": "AT&T",
+   "format": "raw",
+   "shown": "AT&T",
+   "source": "employers-member-reach",
+   "rows": [
+    "att"
+   ],
+   "arithmetic": "column employer of rank 5 by members_1000, descending"
+  },
+  "bar5.value": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "employers-member-reach",
+   "rows": [
+    "att"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar6.label": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "employers-member-reach",
+   "rows": [
+    "apple"
+   ],
+   "arithmetic": "column employer of rank 6 by members_1000, descending"
+  },
+  "bar6.value": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "employers-member-reach",
+   "rows": [
+    "apple"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar7.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "employers-member-reach",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "column employer of rank 7 by members_1000, descending"
+  },
+  "bar7.value": {
+   "value": 86,
+   "format": "int",
+   "shown": "86",
+   "source": "employers-member-reach",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar8.label": {
+   "value": "JPMorgan Chase",
+   "format": "raw",
+   "shown": "JPMorgan Chase",
+   "source": "employers-member-reach",
+   "rows": [
+    "jpmorgan_chase"
+   ],
+   "arithmetic": "column employer of rank 8 by members_1000, descending"
+  },
+  "bar8.value": {
+   "value": 85,
+   "format": "int",
+   "shown": "85",
+   "source": "employers-member-reach",
+   "rows": [
+    "jpmorgan_chase"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar9.label": {
+   "value": "Comcast",
+   "format": "raw",
+   "shown": "Comcast",
+   "source": "employers-member-reach",
+   "rows": [
+    "comcast"
+   ],
+   "arithmetic": "column employer of rank 9 by members_1000, descending"
+  },
+  "bar9.value": {
+   "value": 75,
+   "format": "int",
+   "shown": "75",
+   "source": "employers-member-reach",
+   "rows": [
+    "comcast"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar10.label": {
+   "value": "Goldman Sachs",
+   "format": "raw",
+   "shown": "Goldman Sachs",
+   "source": "employers-member-reach",
+   "rows": [
+    "goldman_sachs"
+   ],
+   "arithmetic": "column employer of rank 10 by members_1000, descending"
+  },
+  "bar10.value": {
+   "value": 72,
+   "format": "int",
+   "shown": "72",
+   "source": "employers-member-reach",
+   "rows": [
+    "goldman_sachs"
+   ],
+   "arithmetic": "column members_1000"
+  }
+ }
+}

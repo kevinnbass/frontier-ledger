@@ -334,6 +334,23 @@
         "date": "2026-06-15"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "wicker",
+        "member": "Roger F. Wicker",
+        "bioguide": "W000437",
+        "state": "MS",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2024-09-23",
@@ -875,6 +892,56 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "wicker",
+        "bioguide": "W000437",
+        "member": "Roger F. Wicker",
+        "chamber": "Senate",
+        "state": "MS",
+        "party": "R",
+        "campaign_usd": "22000.00",
+        "leadership_usd": "15000.00",
+        "gifts": "10",
+        "givers": "4",
+        "first_gift": "2026-07-23",
+        "last_gift": "2026-07-23"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "wicker",
+        "bioguide": "W000437",
+        "member": "Roger F. Wicker",
+        "chamber": "Senate",
+        "state": "MS",
+        "party": "R",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-24",
+        "last_gift": "2026-03-24"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "wicker",
+        "bioguide": "W000437",
+        "member": "Roger F. Wicker",
+        "chamber": "Senate",
+        "state": "MS",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "49500.00",
+        "gifts": "47",
+        "givers": "44",
+        "first_gift": "2025-09-18",
+        "last_gift": "2025-11-19"
+      }
+    ],
     "giving-candidates": [
       {
         "candidate_id": "S8MS00196",
@@ -1408,6 +1475,25 @@
         "any_line": "1"
       }
     ],
+    "members-by-employers": [
+      {
+        "member_key": "wicker",
+        "bioguide": "W000437",
+        "member": "Roger F. Wicker",
+        "chamber": "Senate",
+        "state": "MS",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "3",
+        "employers_1000": "3",
+        "committees_usd": "87500.00",
+        "campaign_usd": "23000.00",
+        "leadership_usd": "64500.00",
+        "gifts": "58",
+        "largest_employer": "Lockheed Martin",
+        "largest_employer_usd": "49500.00"
+      }
+    ],
     "network-index": [
       {
         "id": "W000437",
@@ -1422,6 +1508,25 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "wicker",
+        "member": "Roger F. Wicker",
+        "bioguide": "W000437",
+        "chamber": "Senate",
+        "state": "MS",
+        "party": "R",
+        "posts": "1",
+        "subjects": "AI | chips and export controls | China and technology",
+        "on_ai_chips_china": "true",
+        "any_gift": "true",
+        "categories": "2",
+        "employee_usd": "112000.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "1000.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [
@@ -1520,6 +1625,33 @@
         "count": "1",
         "open": "#/member/wicker?view=public",
         "note": "1 of the 2 entries that link opens are of this kind"
+      }
+    ],
+    "s6088-senators": [
+      {
+        "member_key": "wicker",
+        "member": "Roger F. Wicker",
+        "bioguide": "W000437",
+        "chamber": "Senate",
+        "state": "MS",
+        "party": "R",
+        "group": "Armed Services leader",
+        "anthropic_direct_usd": "37000.00",
+        "anthropic_joint_usd": "5000.00",
+        "anthropic_usd": "42000.00",
+        "other_firms_direct_usd": "1000.00",
+        "other_firms_joint_usd": "0.00",
+        "other_firms_usd": "1000.00",
+        "anthropac_usd": "0.00",
+        "other_pacs_usd": "21500.00",
+        "period_from": "2025-01-01",
+        "campaign_reports_through": "2026-09-30",
+        "leadership_reports_through": "2026-11-23",
+        "bill": "S. 6088",
+        "passed_senate": "2026-12-20",
+        "passed_house": "2026-12-21",
+        "house_yeas": "331",
+        "house_nays": "0"
       }
     ],
     "seats": [

@@ -9,7 +9,7 @@ Note: Gifts dated Jan. 1, 2025 or later in filings received through Dec. 9, 2026
 - Rows: 533
 - CSV: [two-companies-by-member.csv](two-companies-by-member.csv)
 - Key: `member_key`
-- Shown on the site at: `#/industry`
+- Shown on the site at: `#/industry/giving`
 - All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins

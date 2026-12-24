@@ -97,6 +97,45 @@
         "supplementary_fec_usd": "0.00"
       }
     ],
+    "bis-funding-vote": [
+      {
+        "member_key": "smith-mn",
+        "member": "Tina Smith",
+        "bioguide": "S001203",
+        "chamber": "Senate",
+        "state": "MN",
+        "party": "D",
+        "roster_order": "19",
+        "vote": "Yea",
+        "appropriations": "no",
+        "commerce_subcommittee": "no",
+        "senate_yeas": "82",
+        "senate_nays": "15",
+        "vote_date": "2026-01-15",
+        "roll_call": "11",
+        "bill": "H.R. 6938",
+        "congress": "119",
+        "vote_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.htm"
+      }
+    ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "smith-mn",
+        "member": "Tina Smith",
+        "bioguide": "S001203",
+        "state": "MN",
+        "party": "D",
+        "on_banking": "yes",
+        "committee_order": "19",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-02-05",
@@ -148,6 +187,56 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "smith-mn",
+        "bioguide": "S001203",
+        "member": "Tina Smith",
+        "chamber": "Senate",
+        "state": "MN",
+        "party": "D",
+        "campaign_usd": "5.00",
+        "leadership_usd": "250.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-01-31",
+        "last_gift": "2025-05-12"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "smith-mn",
+        "bioguide": "S001203",
+        "member": "Tina Smith",
+        "chamber": "Senate",
+        "state": "MN",
+        "party": "D",
+        "campaign_usd": "20.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-01-03",
+        "last_gift": "2025-02-03"
+      },
+      {
+        "employer": "Broadcom",
+        "employer_key": "broadcom",
+        "member_key": "smith-mn",
+        "bioguide": "S001203",
+        "member": "Tina Smith",
+        "chamber": "Senate",
+        "state": "MN",
+        "party": "D",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-20",
+        "last_gift": "2025-01-20"
+      }
+    ],
     "lutnick-hearing": [
       {
         "bioguide": "S001203",
@@ -165,6 +254,55 @@
         "witness": "Howard Lutnick",
         "gifts_on_file": "2026-11-26",
         "lobbyist_table_ends": "2026-06-30"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "cf08c60c-6c0f-45ac-b8e9-3ca4c088e705",
+        "report_chamber": "Senate",
+        "bioguide": "S001203",
+        "member_key": "smith-mn",
+        "member": "Tina Smith",
+        "party": "D",
+        "state": "MN",
+        "report_date": "2024-04-19",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/cf08c60c-6c0f-45ac-b8e9-3ca4c088e705/"
+      },
+      {
+        "report_id": "c337b418-b154-457a-9fd1-147b2dbcb151",
+        "report_chamber": "Senate",
+        "bioguide": "S001203",
+        "member_key": "smith-mn",
+        "member": "Tina Smith",
+        "party": "D",
+        "state": "MN",
+        "report_date": "2024-11-21",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/c337b418-b154-457a-9fd1-147b2dbcb151/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "smith-mn",
+        "bioguide": "S001203",
+        "member": "Tina Smith",
+        "chamber": "Senate",
+        "state": "MN",
+        "party": "D",
+        "employers": "3",
+        "employers_200": "1",
+        "employers_1000": "0",
+        "committees_usd": "280.00",
+        "campaign_usd": "30.00",
+        "leadership_usd": "250.00",
+        "gifts": "5",
+        "largest_employer": "Amazon",
+        "largest_employer_usd": "255.00"
       }
     ],
     "network-index": [

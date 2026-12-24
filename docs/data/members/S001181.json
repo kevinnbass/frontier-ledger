@@ -284,6 +284,23 @@
         "date": "2026-08-07"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "shaheen",
+        "member": "Jeanne Shaheen",
+        "bioguide": "S001181",
+        "state": "NH",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "S001181",
@@ -312,6 +329,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "campaign_usd": "15.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "1",
+        "first_gift": "2025-01-07",
+        "last_gift": "2025-03-07"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "2000.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-10-01",
+        "last_gift": "2025-10-02"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "2000.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-10-21",
+        "last_gift": "2025-10-27"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "250.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-05-12",
+        "last_gift": "2025-05-12"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "500.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-07-18",
+        "last_gift": "2025-07-18"
+      },
+      {
+        "employer": "Intel",
+        "employer_key": "intel",
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "100.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-01",
+        "last_gift": "2026-10-01"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "S001181",
@@ -322,6 +437,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "shaheen",
+        "bioguide": "S001181",
+        "member": "Jeanne Shaheen",
+        "chamber": "Senate",
+        "state": "NH",
+        "party": "D",
+        "employers": "6",
+        "employers_200": "4",
+        "employers_1000": "2",
+        "committees_usd": "4865.00",
+        "campaign_usd": "15.00",
+        "leadership_usd": "4850.00",
+        "gifts": "10",
+        "largest_employer": "Microsoft",
+        "largest_employer_usd": "2000.00"
       }
     ],
     "network-index": [

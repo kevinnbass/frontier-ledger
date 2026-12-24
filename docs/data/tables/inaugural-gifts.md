@@ -9,7 +9,7 @@ Note: These are the companies' own donations. Employee and PAC gifts are separat
 - Rows: 12
 - CSV: [inaugural-gifts.csv](inaugural-gifts.csv)
 - Key: `file`, `transaction`
-- Shown on the site at: `#/industry`
+- Shown on the site at: `#/industry/giving`
 - All tables: [llms.txt](../../llms.txt). Field guide: [README.md](../README.md). Catalog: [catalog.json](../catalog.json).
 
 ## Joins

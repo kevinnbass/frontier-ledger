@@ -365,6 +365,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "2.50",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-11",
+        "last_gift": "2025-06-11"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "60.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "1",
+        "first_gift": "2026-08-17",
+        "last_gift": "2026-10-17"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "117.50",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "4",
+        "first_gift": "2025-03-19",
+        "last_gift": "2026-09-09"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "75.00",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "givers": "2",
+        "first_gift": "2025-05-11",
+        "last_gift": "2025-10-05"
+      },
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "950.00",
+        "leadership_usd": "0.00",
+        "gifts": "9",
+        "givers": "3",
+        "first_gift": "2025-02-18",
+        "last_gift": "2026-09-18"
+      },
+      {
+        "employer": "Qualcomm",
+        "employer_key": "qualcomm",
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "479.00",
+        "leadership_usd": "0.00",
+        "gifts": "23",
+        "givers": "5",
+        "first_gift": "2025-01-27",
+        "last_gift": "2026-11-06"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "J000305",
@@ -441,6 +539,67 @@
         "november_roster": "true"
       }
     ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "J000305",
+        "member_key": "jacobs",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "party": "D",
+        "state": "CA",
+        "trades": "2",
+        "companies": "1",
+        "company_names": "Qualcomm",
+        "first_trade": "2026-05-06",
+        "last_trade": "2026-05-07",
+        "purchases": "0",
+        "sales": "2",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "2",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "jacobs",
+        "bioguide": "J000305",
+        "member": "Sara Jacobs",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "employers": "6",
+        "employers_200": "2",
+        "employers_1000": "0",
+        "committees_usd": "1684.00",
+        "campaign_usd": "1684.00",
+        "leadership_usd": "0.00",
+        "gifts": "46",
+        "largest_employer": "Nvidia",
+        "largest_employer_usd": "950.00"
+      }
+    ],
+    "model-testing-bills-gifts": [
+      {
+        "member_key": "jacobs",
+        "member": "Sara Jacobs",
+        "bioguide": "J000305",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "bills": "H.R. 9965",
+        "power": "Testing program only",
+        "employee_usd": "0.00",
+        "employee_gifts": "0",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "0.00"
+      }
+    ],
     "network-index": [
       {
         "id": "J000305",
@@ -455,6 +614,25 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "jacobs",
+        "member": "Sara Jacobs",
+        "bioguide": "J000305",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "posts": "1",
+        "subjects": "AI | AI safety and safeguards",
+        "on_ai_chips_china": "true",
+        "any_gift": "false",
+        "categories": "0",
+        "employee_usd": "0.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "0.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [

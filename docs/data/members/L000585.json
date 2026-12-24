@@ -626,6 +626,72 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "OpenAI",
+        "employer_key": "openai",
+        "member_key": "lahood",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "campaign_usd": "10500.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2025-03-15",
+        "last_gift": "2025-03-18"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "lahood",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "campaign_usd": "2000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-08-05",
+        "last_gift": "2026-08-05"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "lahood",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "campaign_usd": "2500.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-03-27",
+        "last_gift": "2025-08-15"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "lahood",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "campaign_usd": "500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-04",
+        "last_gift": "2025-06-04"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "L000585",
@@ -633,6 +699,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "30500.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "lahood",
+        "member": "Darin LaHood",
+        "bioguide": "L000585",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "first_personal_date": "2026-07-16",
+        "first_personal_label": "July 16, 2026",
+        "first_personal_committee": "TEAM LAHOOD",
+        "first_personal_filing": "FEC-2025189",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00619486/2025189/",
+        "first_pac_date": "2026-09-30",
+        "first_pac_committee": "LAHOOD FOR CONGRESS",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "days_personal_before_pac": "76",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2026-07-16",
+        "corrected_days": "76",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "July 16, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00619486/2025189/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-09-30"
       }
     ],
     "funded-travel": [
@@ -1001,6 +1096,25 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-22bef294-0e38-43cd-88d8-3b75d8107302-026-L000585"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "lahood",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "chamber": "House",
+        "state": "IL",
+        "party": "R",
+        "employers": "4",
+        "employers_200": "4",
+        "employers_1000": "3",
+        "committees_usd": "15500.00",
+        "campaign_usd": "15500.00",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "largest_employer": "OpenAI",
+        "largest_employer_usd": "10500.00"
       }
     ],
     "network-index": [

@@ -1,0 +1,180 @@
+{
+ "card": "pause-bill-text",
+ "files_read": {
+  "data/tables/pause-bill-text.csv": "068f31c0a41a1034b958eae99bd252ebf04b87a74d8f15cf41e0f25a0895f0c0"
+ },
+ "texts": [
+  "AI pause bill · S. 5493",
+  "A bill to pause advanced AI sets no end date",
+  "0",
+  "Senate cosponsors in the file updated Oct. 14, 2026",
+  "13",
+  "House cosponsors of the identical bill, updated Dec. 1, 2026",
+  "The question",
+  "What the bill says",
+  "When the pause starts",
+  "The day the bill becomes law",
+  "What stops",
+  "Training, changing or tuning covered systems",
+  "When the pause ends",
+  "No fixed date. A new AI Secretary decides",
+  "After the pause",
+  "Federal approval before release",
+  "Other countries",
+  "Agreements are a goal, not a condition",
+  "S. 5493 as introduced and the House and Senate bill files.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "bill": {
+   "value": "S. 5493",
+   "format": "raw",
+   "shown": "S. 5493",
+   "source": "pause-bill-text",
+   "rows": [
+    "P1"
+   ],
+   "arithmetic": "the one value of bill over rows where {\"row_id\": \"P1\"}"
+  },
+  "senate": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "pause-bill-text",
+   "rows": [
+    "C1"
+   ],
+   "arithmetic": "sum of cosponsors over rows where {\"row_id\": \"C1\"}"
+  },
+  "house": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "pause-bill-text",
+   "rows": [
+    "C2"
+   ],
+   "arithmetic": "sum of cosponsors over rows where {\"row_id\": \"C2\"}"
+  },
+  "senate_day": {
+   "value": "2026-10-14",
+   "format": "date",
+   "shown": "Oct. 14, 2026",
+   "source": "pause-bill-text",
+   "rows": [
+    "C1"
+   ],
+   "arithmetic": "the one value of source_date over rows where {\"row_id\": \"C1\"}"
+  },
+  "house_day": {
+   "value": "2026-12-01",
+   "format": "date",
+   "shown": "Dec. 1, 2026",
+   "source": "pause-bill-text",
+   "rows": [
+    "C2"
+   ],
+   "arithmetic": "the one value of source_date over rows where {\"row_id\": \"C2\"}"
+  },
+  "r1.topic": {
+   "value": "When the pause starts",
+   "format": "raw",
+   "shown": "When the pause starts",
+   "source": "pause-bill-text",
+   "rows": [
+    "P1"
+   ],
+   "arithmetic": "column topic of row 1 in the table's order"
+  },
+  "r1.short_reading": {
+   "value": "The day the bill becomes law",
+   "format": "raw",
+   "shown": "The day the bill becomes law",
+   "source": "pause-bill-text",
+   "rows": [
+    "P1"
+   ],
+   "arithmetic": "column short_reading of row 1 in the table's order"
+  },
+  "r2.topic": {
+   "value": "What stops",
+   "format": "raw",
+   "shown": "What stops",
+   "source": "pause-bill-text",
+   "rows": [
+    "P2"
+   ],
+   "arithmetic": "column topic of row 2 in the table's order"
+  },
+  "r2.short_reading": {
+   "value": "Training, changing or tuning covered systems",
+   "format": "raw",
+   "shown": "Training, changing or tuning covered systems",
+   "source": "pause-bill-text",
+   "rows": [
+    "P2"
+   ],
+   "arithmetic": "column short_reading of row 2 in the table's order"
+  },
+  "r3.topic": {
+   "value": "When the pause ends",
+   "format": "raw",
+   "shown": "When the pause ends",
+   "source": "pause-bill-text",
+   "rows": [
+    "P4"
+   ],
+   "arithmetic": "column topic of row 3 in the table's order"
+  },
+  "r3.short_reading": {
+   "value": "No fixed date. A new AI Secretary decides",
+   "format": "raw",
+   "shown": "No fixed date. A new AI Secretary decides",
+   "source": "pause-bill-text",
+   "rows": [
+    "P4"
+   ],
+   "arithmetic": "column short_reading of row 3 in the table's order"
+  },
+  "r4.topic": {
+   "value": "After the pause",
+   "format": "raw",
+   "shown": "After the pause",
+   "source": "pause-bill-text",
+   "rows": [
+    "P5"
+   ],
+   "arithmetic": "column topic of row 4 in the table's order"
+  },
+  "r4.short_reading": {
+   "value": "Federal approval before release",
+   "format": "raw",
+   "shown": "Federal approval before release",
+   "source": "pause-bill-text",
+   "rows": [
+    "P5"
+   ],
+   "arithmetic": "column short_reading of row 4 in the table's order"
+  },
+  "r5.topic": {
+   "value": "Other countries",
+   "format": "raw",
+   "shown": "Other countries",
+   "source": "pause-bill-text",
+   "rows": [
+    "P7"
+   ],
+   "arithmetic": "column topic of row 5 in the table's order"
+  },
+  "r5.short_reading": {
+   "value": "Agreements are a goal, not a condition",
+   "format": "raw",
+   "shown": "Agreements are a goal, not a condition",
+   "source": "pause-bill-text",
+   "rows": [
+    "P7"
+   ],
+   "arithmetic": "column short_reading of row 5 in the table's order"
+  }
+ }
+}

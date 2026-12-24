@@ -491,6 +491,24 @@
         "date": "2025-10-09"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "hawley",
+        "member": "Josh Hawley",
+        "bioguide": "H001089",
+        "state": "MO",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Cosponsor",
+        "cosponsored": "2025-12-17",
+        "cosponsored_label": "Dec. 17, 2025",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "H001089",
@@ -636,6 +654,40 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "hawley",
+        "bioguide": "H001089",
+        "member": "Josh Hawley",
+        "chamber": "Senate",
+        "state": "MO",
+        "party": "R",
+        "campaign_usd": "50.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-10-29",
+        "last_gift": "2026-03-06"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "hawley",
+        "bioguide": "H001089",
+        "member": "Josh Hawley",
+        "chamber": "Senate",
+        "state": "MO",
+        "party": "R",
+        "campaign_usd": "30.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-01-28",
+        "last_gift": "2026-08-04"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "4",
@@ -716,6 +768,41 @@
         "any_line": "1"
       }
     ],
+    "members-by-employers": [
+      {
+        "member_key": "hawley",
+        "bioguide": "H001089",
+        "member": "Josh Hawley",
+        "chamber": "Senate",
+        "state": "MO",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "80.00",
+        "campaign_usd": "80.00",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "largest_employer": "Boeing",
+        "largest_employer_usd": "50.00"
+      }
+    ],
+    "model-testing-bills-gifts": [
+      {
+        "member_key": "hawley",
+        "member": "Josh Hawley",
+        "bioguide": "H001089",
+        "chamber": "Senate",
+        "state": "MO",
+        "party": "R",
+        "bills": "S. 2938",
+        "power": "Can block a release",
+        "employee_usd": "7000.00",
+        "employee_gifts": "1",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "1000.00"
+      }
+    ],
     "network-index": [
       {
         "id": "H001089",
@@ -767,6 +854,25 @@
         "type": "Post for a pause",
         "data_center_record": "2026-11-11 https://x.com/HawleyMO/status/2120540934287114356",
         "post": "https://x.com/HawleyMO/status/2120540934287114356"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "hawley",
+        "member": "Josh Hawley",
+        "bioguide": "H001089",
+        "chamber": "Senate",
+        "state": "MO",
+        "party": "R",
+        "posts": "1",
+        "subjects": "AI | AI safety and safeguards | Big Tech",
+        "on_ai_chips_china": "true",
+        "any_gift": "true",
+        "categories": "2",
+        "employee_usd": "7000.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "1000.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [

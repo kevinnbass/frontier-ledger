@@ -163,6 +163,46 @@
         "date": "2025-07-31"
       }
     ],
+    "bis-funding-vote": [
+      {
+        "member_key": "tillis",
+        "member": "Thom Tillis",
+        "bioguide": "T000476",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "roster_order": "4",
+        "vote": "Yea",
+        "appropriations": "no",
+        "commerce_subcommittee": "no",
+        "senate_yeas": "82",
+        "senate_nays": "15",
+        "vote_date": "2026-01-15",
+        "roll_call": "11",
+        "bill": "H.R. 6938",
+        "congress": "119",
+        "vote_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.htm"
+      }
+    ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "tillis",
+        "member": "Thom Tillis",
+        "bioguide": "T000476",
+        "state": "NC",
+        "party": "R",
+        "on_banking": "yes",
+        "committee_order": "4",
+        "role_on_bill": "Cosponsor",
+        "cosponsored": "2026-05-11",
+        "cosponsored_label": "May 11, 2026",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "T000476",
@@ -191,6 +231,104 @@
         "amazon_pac_usd": "5000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "OpenAI",
+        "employer_key": "openai",
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-03-18",
+        "last_gift": "2025-03-18"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "5.17",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-05-01",
+        "last_gift": "2025-05-01"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "198.96",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "givers": "4",
+        "first_gift": "2025-02-15",
+        "last_gift": "2025-05-02"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "10.41",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-24",
+        "last_gift": "2025-02-24"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "100.07",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-02-20",
+        "last_gift": "2025-06-29"
+      },
+      {
+        "employer": "Meta",
+        "employer_key": "meta",
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "7500.00",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "3",
+        "first_gift": "2025-02-11",
+        "last_gift": "2025-03-31"
+      }
+    ],
     "lutnick-hearing": [
       {
         "bioguide": "T000476",
@@ -208,6 +346,25 @@
         "witness": "Howard Lutnick",
         "gifts_on_file": "2026-11-26",
         "lobbyist_table_ends": "2026-06-30"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "tillis",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "2",
+        "employers_1000": "2",
+        "committees_usd": "11314.61",
+        "campaign_usd": "11314.61",
+        "leadership_usd": "0.00",
+        "gifts": "18",
+        "largest_employer": "Meta",
+        "largest_employer_usd": "7500.00"
       }
     ],
     "network-index": [

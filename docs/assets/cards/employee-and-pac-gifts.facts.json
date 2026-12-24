@@ -1,0 +1,443 @@
+{
+ "card": "employee-and-pac-gifts",
+ "files_read": {
+  "data/tables/employee-and-pac-gifts.csv": "b3f4325012fa48b727796eec146d511eb27a71d70f9ab8d4f028ce4521e7aa5b"
+ },
+ "texts": [
+  "Employee gifts and company PACs",
+  "74 of 87 members AnthroPAC paid drew $1,000 or more from Anthropic employees",
+  "85%",
+  "of AnthroPAC’s recipients reached $1,000 or more in employee gifts",
+  "30%",
+  "of members AnthroPAC had not paid reached it",
+  "Members paid by each PAC who also reached the line in employee gifts",
+  "Anthropic",
+  "74 of 87",
+  "Google",
+  "108 of 262",
+  "Microsoft",
+  "74 of 191",
+  "Meta",
+  "31 of 96",
+  "Qualcomm",
+  "8 of 28",
+  "Amazon",
+  "66 of 261",
+  "The highest shares among the 16 companies the study ranked. The line is a net total per member since Jan. 1, 2025.",
+  "The gifts study, from Federal Election Commission filings.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "paid": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "both": {
+   "value": 74,
+   "format": "int",
+   "shown": "74",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "line": {
+   "value": 1000,
+   "format": "cash",
+   "shown": "$1,000",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of gift_line_usd over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "share": {
+   "value": 0.850575,
+   "format": "pct0",
+   "shown": "85%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of pac_recipients_share over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "rest_share": {
+   "value": 0.300448,
+   "format": "pct0",
+   "shown": "30%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of other_members_share over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "ranked": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic",
+    "google",
+    "microsoft",
+    "meta",
+    "qualcomm",
+    "amazon",
+    "jpmorgan_chase",
+    "comcast",
+    "goldman_sachs",
+    "att",
+    "broadcom",
+    "intel",
+    "lockheed_martin",
+    "boeing",
+    "walmart",
+    "pfizer"
+   ],
+   "arithmetic": "count of rows over rows where {\"ranked\": \"true\"}"
+  },
+  "since": {
+   "value": "2025-01-01",
+   "format": "date",
+   "shown": "Jan. 1, 2025",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic",
+    "google",
+    "microsoft",
+    "meta",
+    "qualcomm",
+    "amazon",
+    "jpmorgan_chase",
+    "comcast",
+    "goldman_sachs",
+    "att",
+    "broadcom",
+    "intel",
+    "lockheed_martin",
+    "boeing",
+    "walmart",
+    "pfizer",
+    "amd",
+    "micron",
+    "nvidia"
+   ],
+   "arithmetic": "the one value of gifts_from"
+  },
+  "bar1.n": {
+   "value": 74,
+   "format": "int",
+   "shown": "74",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "bar1.of": {
+   "value": 87,
+   "format": "int",
+   "shown": "87",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "bar1.share": {
+   "value": 0.8505747126436781,
+   "format": "pct1",
+   "shown": "85.1%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar1.value": {
+   "value": "74 of 87",
+   "format": "raw",
+   "shown": "74 of 87",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 108,
+   "format": "int",
+   "shown": "108",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"google\"}"
+  },
+  "bar2.of": {
+   "value": 262,
+   "format": "int",
+   "shown": "262",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"google\"}"
+  },
+  "bar2.share": {
+   "value": 0.4122137404580153,
+   "format": "pct1",
+   "shown": "41.2%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar2.value": {
+   "value": "108 of 262",
+   "format": "raw",
+   "shown": "108 of 262",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 74,
+   "format": "int",
+   "shown": "74",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"microsoft\"}"
+  },
+  "bar3.of": {
+   "value": 191,
+   "format": "int",
+   "shown": "191",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"microsoft\"}"
+  },
+  "bar3.share": {
+   "value": 0.387434554973822,
+   "format": "pct1",
+   "shown": "38.7%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar3.value": {
+   "value": "74 of 191",
+   "format": "raw",
+   "shown": "74 of 191",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "microsoft"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"meta\"}"
+  },
+  "bar4.of": {
+   "value": 96,
+   "format": "int",
+   "shown": "96",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"meta\"}"
+  },
+  "bar4.share": {
+   "value": 0.3229166666666667,
+   "format": "pct1",
+   "shown": "32.3%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar4.value": {
+   "value": "31 of 96",
+   "format": "raw",
+   "shown": "31 of 96",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar5.n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "qualcomm"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"qualcomm\"}"
+  },
+  "bar5.of": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "qualcomm"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"qualcomm\"}"
+  },
+  "bar5.share": {
+   "value": 0.2857142857142857,
+   "format": "pct1",
+   "shown": "28.6%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "qualcomm"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "Qualcomm",
+   "format": "raw",
+   "shown": "Qualcomm",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "qualcomm"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar5.value": {
+   "value": "8 of 28",
+   "format": "raw",
+   "shown": "8 of 28",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "qualcomm"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar6.n": {
+   "value": 66,
+   "format": "int",
+   "shown": "66",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "sum of pac_recipients_1000 over rows where {\"company_key\": \"amazon\"}"
+  },
+  "bar6.of": {
+   "value": 261,
+   "format": "int",
+   "shown": "261",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "sum of pac_recipients over rows where {\"company_key\": \"amazon\"}"
+  },
+  "bar6.share": {
+   "value": 0.25287356321839083,
+   "format": "pct1",
+   "shown": "25.3%",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar6.value": {
+   "value": "66 of 261",
+   "format": "raw",
+   "shown": "66 of 261",
+   "source": "employee-and-pac-gifts",
+   "rows": [
+    "amazon"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "employee-and-pac-gifts",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

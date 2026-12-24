@@ -1291,6 +1291,104 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "21000.00",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "3",
+        "first_gift": "2026-05-20",
+        "last_gift": "2026-05-27"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "10.36",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "4",
+        "first_gift": "2025-06-20",
+        "last_gift": "2026-05-18"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "0.41",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2026-08-29",
+        "last_gift": "2026-09-26"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "11.29",
+        "leadership_usd": "0.00",
+        "gifts": "18",
+        "givers": "6",
+        "first_gift": "2025-02-03",
+        "last_gift": "2026-05-25"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "201.15",
+        "leadership_usd": "0.00",
+        "gifts": "38",
+        "givers": "12",
+        "first_gift": "2025-06-22",
+        "last_gift": "2026-10-08"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "40.08",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2026-03-09",
+        "last_gift": "2026-07-19"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "H001058",
@@ -1298,6 +1396,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "30000.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "huizenga",
+        "member": "Bill Huizenga",
+        "bioguide": "H001058",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "first_personal_date": "2026-05-20",
+        "first_personal_label": "May 20, 2026",
+        "first_personal_committee": "HUIZENGA FOR CONGRESS",
+        "first_personal_filing": "FEC-2023784",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00459297/2023784/",
+        "first_pac_date": "2026-06-29",
+        "first_pac_committee": "HUIZENGA FOR CONGRESS",
+        "first_pac_filing": "FEC-1999114",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/1999114/",
+        "days_personal_before_pac": "40",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2026-05-20",
+        "corrected_days": "40",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "May 20, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00459297/2023784/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-06-29"
       }
     ],
     "giving-candidates": [
@@ -1657,6 +1784,25 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-3278b72e-4fd8-49ca-8496-e510e7db82a8-010-H001058"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "huizenga",
+        "bioguide": "H001058",
+        "member": "Bill Huizenga",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "21263.29",
+        "campaign_usd": "21263.29",
+        "leadership_usd": "0.00",
+        "gifts": "75",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "21000.00"
       }
     ],
     "network-index": [

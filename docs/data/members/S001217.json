@@ -388,6 +388,24 @@
         "date": "2025-07-31"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "bioguide": "S001217",
+        "state": "FL",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Cosponsor",
+        "cosponsored": "2026-06-23",
+        "cosponsored_label": "June 23, 2026",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "S001217",
@@ -517,6 +535,77 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "scott-fl",
+        "bioguide": "S001217",
+        "member": "Rick Scott",
+        "chamber": "Senate",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "210.00",
+        "leadership_usd": "0.00",
+        "gifts": "14",
+        "givers": "1",
+        "first_gift": "2025-01-18",
+        "last_gift": "2026-02-18"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "scott-fl",
+        "bioguide": "S001217",
+        "member": "Rick Scott",
+        "chamber": "Senate",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "16.70",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "3",
+        "first_gift": "2025-04-13",
+        "last_gift": "2026-02-22"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "scott-fl",
+        "bioguide": "S001217",
+        "member": "Rick Scott",
+        "chamber": "Senate",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "79.65",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "4",
+        "first_gift": "2025-03-11",
+        "last_gift": "2026-04-13"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "bioguide": "S001217",
+        "chamber": "Senate",
+        "state": "FL",
+        "party": "R",
+        "first_personal_label": "None on file",
+        "first_pac_date": "2026-09-25",
+        "first_pac_committee": "RICK SCOTT FOR FLORIDA",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "came_first": "No personal gift on file",
+        "corrected_came_first": "No personal gift on file",
+        "corrected_first_personal_label": "None on file",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-09-25"
+      }
+    ],
     "giving-candidates": [
       {
         "candidate_id": "S8FL00273",
@@ -573,6 +662,167 @@
         "pac_usd": "2500",
         "lobbyist_usd": "0",
         "any_line": "1"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "68e19861-e82e-4994-966f-a48ff53e73f3",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-01-19",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/68e19861-e82e-4994-966f-a48ff53e73f3/"
+      },
+      {
+        "report_id": "43a6c37c-44f6-4749-9232-1e9725258b41",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-03-15",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/43a6c37c-44f6-4749-9232-1e9725258b41/"
+      },
+      {
+        "report_id": "173139f7-fce3-4058-8b88-94dcbb7be692",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-04-12",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/173139f7-fce3-4058-8b88-94dcbb7be692/"
+      },
+      {
+        "report_id": "a33e00ac-46fe-4e2f-b8ed-d8be0e4ebe33",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-05-10",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/a33e00ac-46fe-4e2f-b8ed-d8be0e4ebe33/"
+      },
+      {
+        "report_id": "88c3e137-fe24-42c9-a65e-1370f6d2ca6f",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-06-09",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/88c3e137-fe24-42c9-a65e-1370f6d2ca6f/"
+      },
+      {
+        "report_id": "909566de-2b97-434a-aff2-decc117f92e7",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-07-06",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/909566de-2b97-434a-aff2-decc117f92e7/"
+      },
+      {
+        "report_id": "73a99931-0e4a-4ca0-bf62-305fc0386998",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-08-13",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/73a99931-0e4a-4ca0-bf62-305fc0386998/"
+      },
+      {
+        "report_id": "a7daa704-b0e4-4069-8ee4-d2dd854a4d33",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-10-23",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/a7daa704-b0e4-4069-8ee4-d2dd854a4d33/"
+      },
+      {
+        "report_id": "b16a2be7-815a-4451-a4a7-dce671fb5e8d",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-11-20",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/b16a2be7-815a-4451-a4a7-dce671fb5e8d/"
+      },
+      {
+        "report_id": "d9c3a185-c62f-410b-96b7-ae662334ee39",
+        "report_chamber": "Senate",
+        "bioguide": "S001217",
+        "member_key": "scott-fl",
+        "member": "Rick Scott",
+        "party": "R",
+        "state": "FL",
+        "report_date": "2024-12-20",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/d9c3a185-c62f-410b-96b7-ae662334ee39/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "scott-fl",
+        "bioguide": "S001217",
+        "member": "Rick Scott",
+        "chamber": "Senate",
+        "state": "FL",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "1",
+        "employers_1000": "0",
+        "committees_usd": "306.35",
+        "campaign_usd": "306.35",
+        "leadership_usd": "0.00",
+        "gifts": "28",
+        "largest_employer": "Lockheed Martin",
+        "largest_employer_usd": "210.00"
       }
     ],
     "network-index": [

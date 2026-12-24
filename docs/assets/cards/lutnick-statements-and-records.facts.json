@@ -1,0 +1,323 @@
+{
+ "card": "lutnick-statements-and-records",
+ "files_read": {
+  "data/tables/lutnick-statements-and-records.csv": "88265fce563b14784d2888d254ba8cbf3c799c084b453fe7518de0f661657be7"
+ },
+ "texts": [
+  "Lutnick hearing",
+  "What Lutnick told senators, set beside public documents",
+  "Dec. 17, 2026",
+  "Commerce Secretary Howard Lutnick before the Senate Banking Committee",
+  "The Secretary said",
+  "The record gives",
+  "Document",
+  "Penalties grew 20-fold from 2024 to 2025",
+  "18-fold",
+  "Agency report",
+  "The Pentagon also approved the H200 licenses",
+  "No document",
+  "Testimony only",
+  "Blocked the H20 chip in April",
+  "April 9, 2025",
+  "Company filing",
+  "The H20 limits cost Nvidia $4.5 billion",
+  "$4.5 billion",
+  "Company filing",
+  "Tried to double the budget",
+  "147% more asked for enforcement",
+  "Written testimony",
+  "Senators gave $235 million",
+  "$235 million",
+  "Public law",
+  "Commerce wrote the affiliates rule",
+  "Sept. 29, 2025",
+  "Federal Register",
+  "The study chose these seven statements and found no document for one. Six are paraphrased from a machine reading of the webcast that no person has checked.",
+  "Written testimony, federal records and company filings, as matched by the gifts study.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "hearing": {
+   "value": "2026-12-17",
+   "format": "date",
+   "shown": "Dec. 17, 2026",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "arithmetic": "the one value of hearing_date"
+  },
+  "n": {
+   "value": 7,
+   "format": "words",
+   "shown": "seven",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "arithmetic": "count of rows over rows where {\"speaker_role\": \"Secretary of Commerce\"}"
+  },
+  "none": {
+   "value": 1,
+   "format": "words",
+   "shown": "one",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S2"
+   ],
+   "arithmetic": "count of rows over rows where {\"public_document\": \"false\", \"speaker_role\": \"Secretary of Commerce\"}"
+  },
+  "claims": {
+   "value": 3,
+   "format": "words",
+   "shown": "three",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "arithmetic": "count of rows over rows where {\"speaker_role\": \"Senator\"}"
+  },
+  "para": {
+   "value": 6,
+   "format": "cwords",
+   "shown": "Six",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "arithmetic": "count of rows over rows where {\"speaker_role\": \"Secretary of Commerce\", \"statement_basis\": \"Paraphrase from the study\\u2019s reading of the webcast\"}"
+  },
+  "r1.short_statement": {
+   "value": "Penalties grew 20-fold from 2024 to 2025",
+   "format": "raw",
+   "shown": "Penalties grew 20-fold from 2024 to 2025",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S1"
+   ],
+   "arithmetic": "column short_statement of row 1 in the table's order"
+  },
+  "r1.record_figure": {
+   "value": "18-fold",
+   "format": "raw",
+   "shown": "18-fold",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S1"
+   ],
+   "arithmetic": "column record_figure of row 1 in the table's order"
+  },
+  "r1.record_kind": {
+   "value": "Agency report",
+   "format": "raw",
+   "shown": "Agency report",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S1"
+   ],
+   "arithmetic": "column record_kind of row 1 in the table's order"
+  },
+  "r2.short_statement": {
+   "value": "The Pentagon also approved the H200 licenses",
+   "format": "raw",
+   "shown": "The Pentagon also approved the H200 licenses",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S2"
+   ],
+   "arithmetic": "column short_statement of row 2 in the table's order"
+  },
+  "r2.record_figure": {
+   "value": "No document",
+   "format": "raw",
+   "shown": "No document",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S2"
+   ],
+   "arithmetic": "column record_figure of row 2 in the table's order"
+  },
+  "r2.record_kind": {
+   "value": "Testimony only",
+   "format": "raw",
+   "shown": "Testimony only",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S2"
+   ],
+   "arithmetic": "column record_kind of row 2 in the table's order"
+  },
+  "r3.short_statement": {
+   "value": "Blocked the H20 chip in April",
+   "format": "raw",
+   "shown": "Blocked the H20 chip in April",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S3"
+   ],
+   "arithmetic": "column short_statement of row 3 in the table's order"
+  },
+  "r3.record_figure": {
+   "value": "April 9, 2025",
+   "format": "raw",
+   "shown": "April 9, 2025",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S3"
+   ],
+   "arithmetic": "column record_figure of row 3 in the table's order"
+  },
+  "r3.record_kind": {
+   "value": "Company filing",
+   "format": "raw",
+   "shown": "Company filing",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S3"
+   ],
+   "arithmetic": "column record_kind of row 3 in the table's order"
+  },
+  "r4.short_statement": {
+   "value": "The H20 limits cost Nvidia $4.5 billion",
+   "format": "raw",
+   "shown": "The H20 limits cost Nvidia $4.5 billion",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S4"
+   ],
+   "arithmetic": "column short_statement of row 4 in the table's order"
+  },
+  "r4.record_figure": {
+   "value": "$4.5 billion",
+   "format": "raw",
+   "shown": "$4.5 billion",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S4"
+   ],
+   "arithmetic": "column record_figure of row 4 in the table's order"
+  },
+  "r4.record_kind": {
+   "value": "Company filing",
+   "format": "raw",
+   "shown": "Company filing",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S4"
+   ],
+   "arithmetic": "column record_kind of row 4 in the table's order"
+  },
+  "r5.short_statement": {
+   "value": "Tried to double the budget",
+   "format": "raw",
+   "shown": "Tried to double the budget",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S5"
+   ],
+   "arithmetic": "column short_statement of row 5 in the table's order"
+  },
+  "r5.record_figure": {
+   "value": "147% more asked for enforcement",
+   "format": "raw",
+   "shown": "147% more asked for enforcement",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S5"
+   ],
+   "arithmetic": "column record_figure of row 5 in the table's order"
+  },
+  "r5.record_kind": {
+   "value": "Written testimony",
+   "format": "raw",
+   "shown": "Written testimony",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S5"
+   ],
+   "arithmetic": "column record_kind of row 5 in the table's order"
+  },
+  "r6.short_statement": {
+   "value": "Senators gave $235 million",
+   "format": "raw",
+   "shown": "Senators gave $235 million",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S6"
+   ],
+   "arithmetic": "column short_statement of row 6 in the table's order"
+  },
+  "r6.record_figure": {
+   "value": "$235 million",
+   "format": "raw",
+   "shown": "$235 million",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S6"
+   ],
+   "arithmetic": "column record_figure of row 6 in the table's order"
+  },
+  "r6.record_kind": {
+   "value": "Public law",
+   "format": "raw",
+   "shown": "Public law",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S6"
+   ],
+   "arithmetic": "column record_kind of row 6 in the table's order"
+  },
+  "r7.short_statement": {
+   "value": "Commerce wrote the affiliates rule",
+   "format": "raw",
+   "shown": "Commerce wrote the affiliates rule",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S7"
+   ],
+   "arithmetic": "column short_statement of row 7 in the table's order"
+  },
+  "r7.record_figure": {
+   "value": "Sept. 29, 2025",
+   "format": "raw",
+   "shown": "Sept. 29, 2025",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S7"
+   ],
+   "arithmetic": "column record_figure of row 7 in the table's order"
+  },
+  "r7.record_kind": {
+   "value": "Federal Register",
+   "format": "raw",
+   "shown": "Federal Register",
+   "source": "lutnick-statements-and-records",
+   "rows": [
+    "S7"
+   ],
+   "arithmetic": "column record_kind of row 7 in the table's order"
+  }
+ }
+}

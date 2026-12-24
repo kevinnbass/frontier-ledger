@@ -250,6 +250,13 @@ function recordUrl(r){return update({record:typeof r==='string'?r:r.id});}
 // The sections of the site, in menu order (DESIGN.md). This one table draws the top bar, the panel under each top item, the tab row under
 // each title, the phone menu and the footer. A section: its address, its name in the menu, its name above the title, the routes it holds
 // (its profile pages too) and its tabs. A tab: address, label, one line on what the page holds, the routes it stands for, and a second row.
+// The AI industry tabs. To hold one back put its name here ('committees','lobbying','contracts','trades','hearings' or 'companies'); a tab whose
+// tables are not on the site is held back by itself.
+const INDUSTRY_HOLD=[];
+const INDUSTRY_NEEDS={committees:['ai-political-committees','ai-committee-donors'],lobbying:['ai-lobbying-quarters','ai-lobbying-firms'],
+  contracts:['ai-federal-contracts','ai-contracts-by-agency'],trades:['member-ai-trades','member-ai-trades-by-company'],hearings:['ai-hearings-all','ai-hearing-witnesses'],companies:[],giving:[]};
+const industryTable=name=>Object.hasOwn(data.analyses?.tables||{},name);
+const industryOn=key=>Object.hasOwn(INDUSTRY_NEEDS,key)&&!INDUSTRY_HOLD.includes(key)&&INDUSTRY_NEEDS[key].every(industryTable);
 const sections=[
   {path:'congress',label:'Congress',name:'Capitol Ledger',scope:['network'],owns:'congress members member compare patterns kinds committees committee bills bill ledger federal giver receiving gift donors donor recipients recipient funds fund outside network statements letters staff travel',tabs:[
     {path:'congress',label:'Overview',line:()=>'Money from Anthropic’s people, by source and by state'},
@@ -275,8 +282,15 @@ const sections=[
     {path:'safety/funders',label:'Other funders',line:()=>'Recommendations and project records'},
     {path:'safety/people',label:'People on both sides',line:()=>count(safePeople.length)+' people'},
     {path:'safety/metr',label:'METR',line:()=>'Who pays for METR'}]},
-  {path:'release',label:'Rules',scope:['industry'],alias:true,owns:'release'},
+  {path:'industry',label:'Washington',scope:['industry'],scoped:true,owns:'industry',tabs:[
+    {path:'industry',label:'Overview',line:()=>'The main figures and two charts'},
+    ...[['committees','Political committees','Who pays the committees active on AI'],['lobbying','Lobbying','What companies spend, quarter by quarter'],
+      ['contracts','Contracts','Federal money committed to AI companies'],['trades','Members’ trades','Trades members of Congress reported'],
+      ['hearings','Hearings','Hearings on AI and chips, with witnesses'],['giving','Employees’ giving','Personal gifts and company gifts']]
+      .filter(([k])=>industryOn(k)).map(([k,label,line])=>({path:'industry/'+k,label,line:()=>line}))]},
+  ...(industryOn('companies')?[{path:'companies',label:'Companies',scope:['industry'],scoped:true,owns:'companies company'}]:[]),
   {path:'chips',label:'Chips',scope:['industry'],owns:'chips'},
+  {path:'release',label:'Rules',scope:['industry'],alias:true,owns:'release'},
   {path:'bills',label:'Bills in Congress',scope:['industry'],alias:true,owns:'bills bill'},
   {path:'people',label:'People',scope:['network'],owns:'people person'},{path:'organizations',label:'Organizations',scope:['network'],owns:'organizations organization'},
   {path:'analysis',label:'Analysis',scope:['network','industry'],owns:'analysis release'},{path:'methodology',label:'Methodology',scope:['network','industry'],owns:'methodology'}];
@@ -300,7 +314,8 @@ function pageScope(p=page,was=siteScope){
   if(owners.some(s=>s.scope.includes(was)))return was;
   return owners[0].scope[0];
 }
-const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):siteSections();
+// The two industry sections (scoped) stand in the bar of their scope and in the footer. With the switch off the bar leaves them out; their pages still open.
+const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):siteSections().filter(s=>!s.scoped);
 const sectionOf=(p=page)=>{const own=s=>s.owns.split(' ').includes(p);return navSections().find(own)||siteSections().find(own);};
 const sectionNamed=path=>sections.find(s=>s.path===path);
 const tabHere=t=>(t.routes||[t.path]).includes(param?page+'/'+param:page);

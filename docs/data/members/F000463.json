@@ -158,6 +158,23 @@
         "date": "2026-09-28"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "fischer",
+        "member": "Deb Fischer",
+        "bioguide": "F000463",
+        "state": "NE",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-03-31",
@@ -419,6 +436,40 @@
         "amazon_pac_usd": "2500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "fischer",
+        "bioguide": "F000463",
+        "member": "Deb Fischer",
+        "chamber": "Senate",
+        "state": "NE",
+        "party": "R",
+        "campaign_usd": "1.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2026-02-25",
+        "last_gift": "2026-02-28"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "fischer",
+        "bioguide": "F000463",
+        "member": "Deb Fischer",
+        "chamber": "Senate",
+        "state": "NE",
+        "party": "R",
+        "campaign_usd": "500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-02",
+        "last_gift": "2025-06-02"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "971",
@@ -631,6 +682,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "2500",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "fischer",
+        "bioguide": "F000463",
+        "member": "Deb Fischer",
+        "chamber": "Senate",
+        "state": "NE",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "1",
+        "employers_1000": "0",
+        "committees_usd": "501.00",
+        "campaign_usd": "501.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "largest_employer": "Comcast",
+        "largest_employer_usd": "500.00"
       }
     ],
     "network-index": [

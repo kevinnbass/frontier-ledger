@@ -1,0 +1,231 @@
+{
+ "card": "anthropic-outside-firms",
+ "files_read": {
+  "data/tables/anthropic-lobbyists-by-quarter.csv": "adf90c6d56fca9191b9aac00112154e84ef326afed2925a8ed87046d04855642"
+ },
+ "texts": [
+  "Anthropic’s lobbyists",
+  "Lobbying reports for Anthropic named 42 people last quarter, 7 in early 2025",
+  "33",
+  "at outside firms, latest quarter",
+  "9",
+  "on Anthropic’s own report",
+  "People named as lobbyists on reports by or for Anthropic",
+  "2025 Q1",
+  "7",
+  "2025 Q2",
+  "11",
+  "2025 Q3",
+  "11",
+  "2025 Q4",
+  "22",
+  "2026 Q1",
+  "37",
+  "2026 Q2",
+  "40",
+  "2026 Q3",
+  "42",
+  "Quarterly lobbying reports to Congress, counted by the study.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "a": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q1"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2025 Q1\"}"
+  },
+  "b": {
+   "value": 42,
+   "format": "int",
+   "shown": "42",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q3"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2026 Q3\"}"
+  },
+  "first": {
+   "value": "2025 Q1",
+   "format": "raw",
+   "shown": "2025 Q1",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q1"
+   ],
+   "arithmetic": "the one value of quarter over rows where {\"quarter\": \"2025 Q1\"}"
+  },
+  "out": {
+   "value": 33,
+   "format": "int",
+   "shown": "33",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q3"
+   ],
+   "arithmetic": "sum of at_outside_firms over rows where {\"quarter\": \"2026 Q3\"}"
+  },
+  "inside": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q3"
+   ],
+   "arithmetic": "sum of at_anthropic over rows where {\"quarter\": \"2026 Q3\"}"
+  },
+  "bar1.label": {
+   "value": "2025 Q1",
+   "format": "raw",
+   "shown": "2025 Q1",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q1"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar1.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q1"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2025 Q1\"}"
+  },
+  "bar2.label": {
+   "value": "2025 Q2",
+   "format": "raw",
+   "shown": "2025 Q2",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q2"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar2.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q2"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2025 Q2\"}"
+  },
+  "bar3.label": {
+   "value": "2025 Q3",
+   "format": "raw",
+   "shown": "2025 Q3",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q3"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar3.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q3"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2025 Q3\"}"
+  },
+  "bar4.label": {
+   "value": "2025 Q4",
+   "format": "raw",
+   "shown": "2025 Q4",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q4"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar4.value": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2025 Q4"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2025 Q4\"}"
+  },
+  "bar5.label": {
+   "value": "2026 Q1",
+   "format": "raw",
+   "shown": "2026 Q1",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q1"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar5.value": {
+   "value": 37,
+   "format": "int",
+   "shown": "37",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q1"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2026 Q1\"}"
+  },
+  "bar6.label": {
+   "value": "2026 Q2",
+   "format": "raw",
+   "shown": "2026 Q2",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q2"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar6.value": {
+   "value": 40,
+   "format": "int",
+   "shown": "40",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q2"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2026 Q2\"}"
+  },
+  "bar7.label": {
+   "value": "2026 Q3",
+   "format": "raw",
+   "shown": "2026 Q3",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q3"
+   ],
+   "arithmetic": "column quarter"
+  },
+  "bar7.value": {
+   "value": 42,
+   "format": "int",
+   "shown": "42",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [
+    "2026 Q3"
+   ],
+   "arithmetic": "sum of lobbyists over rows where {\"quarter\": \"2026 Q3\"}"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "anthropic-lobbyists-by-quarter",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

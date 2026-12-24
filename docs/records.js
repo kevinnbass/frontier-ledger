@@ -272,7 +272,7 @@ function outsidePage(){
   return container(headline('Money','Other money','Explore super PAC receipts, company announcements, nonprofit transfers, lobbying reports and Anthropic’s own gift to the inaugural committee separately. None goes into the member contribution balances.',[shared()])+
     filterbar([select('by','Record category',otherTypes,k),filter('Search filings'),fyear(base)])+
     `<section class="record-stat">${stamp(otherTypes[k])}<h2>${cash(sum(rows))} ${isAnnouncement?'announced':isExpense?'in expenses':isGift?'given':'in receipts'}</h2>${note(outsideNotes[k])}
-    ${links(isGift?[link('industry','Every company’s gift, on the AI industry page','textlink')]:[link('analysis/'+(isExpense?'lobbying':'public-first'),'Read the analysis','textlink'),isExpense?'':link('funds','Browse outside committees','textlink')])}</section>`+
+    ${links(isGift?[link('industry/giving','Every company’s gift, on the AI industry pages','textlink')]:[link('analysis/'+(isExpense?'lobbying':'public-first'),'Read the analysis','textlink'),isExpense?'':link('funds','Browse outside committees','textlink')])}</section>`+
     resultbar(rows.length,'of '+base.length+' records',(hasFilters(['q','year'])?resetLink('outside',{by:k}):'')+resultOrder(sortDates,'recent')+exportButton(k,rows,isGift?inaugCsv:otherCsv))+
     (rows.length?table(head,body,'records outside-table'):noResults('outside',{by:k})));
 }

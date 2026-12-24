@@ -1,0 +1,246 @@
+{
+ "card": "bores-race-money",
+ "files_read": {
+  "data/tables/bores-race-money.csv": "e4b645c00a64d92f28d4b5facecf35121a7dd640c8606368ccdd02834164e2f4",
+  "data/tables/bores-gifts-by-employer.csv": "b2365f82c756876de0f6468ed12b4532353943f2c89b716330395cb713594ed1"
+ },
+ "texts": [
+  "A New York primary",
+  "Outside groups spent $21.1 million for Alex Bores, $8.2 million against. Bores lost",
+  "$21.1 million",
+  "spent for Bores",
+  "$8.2 million",
+  "spent against Bores",
+  "Independent spending that names Bores, by committee",
+  "Jobs and Democracy PAC",
+  "For",
+  "$15,034,048",
+  "Think Big",
+  "Against",
+  "$8,155,898",
+  "You Can Push Back",
+  "For",
+  "$3,338,530",
+  "Dream NYC",
+  "For",
+  "$2,482,688",
+  "Guardrails Alliance",
+  "For",
+  "$284,975",
+  "The gifts study, from the committees’ reports to the Federal Election Commission.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "for": {
+   "value": 21140240.830000002,
+   "format": "m1",
+   "shown": "$21.1 million",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928374",
+    "C00946830",
+    "C00928069",
+    "C00949487"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"side\": \"For\"}"
+  },
+  "against": {
+   "value": 8155897.68,
+   "format": "m1",
+   "shown": "$8.2 million",
+   "source": "bores-race-money",
+   "rows": [
+    "C00923417"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"side\": \"Against\"}"
+  },
+  "top_usd": {
+   "value": 15034048.24,
+   "format": "m1",
+   "shown": "$15.0 million",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928374"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"committee_id\": \"C00928374\"}"
+  },
+  "big_usd": {
+   "value": 24500000.0,
+   "format": "m1",
+   "shown": "$24.5 million",
+   "source": "bores-race-money",
+   "rows": [
+    "C00923417"
+   ],
+   "arithmetic": "sum of largest_funder_usd over rows where {\"side\": \"Against\"}"
+  },
+  "emp": {
+   "value": 168500.0,
+   "format": "cash",
+   "shown": "$168,500",
+   "source": "bores-gifts-by-employer",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of usd over rows where {\"employer\": \"Anthropic\"}"
+  },
+  "bar1.label": {
+   "value": "Jobs and Democracy PAC",
+   "format": "raw",
+   "shown": "Jobs and Democracy PAC",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928374"
+   ],
+   "arithmetic": "column committee"
+  },
+  "bar1.value": {
+   "value": 15034048.24,
+   "format": "dollars0",
+   "shown": "$15,034,048",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928374"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"committee_id\": \"C00928374\"}"
+  },
+  "bar1.sub": {
+   "value": "For",
+   "format": "raw",
+   "shown": "For",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928374"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar2.label": {
+   "value": "Think Big",
+   "format": "raw",
+   "shown": "Think Big",
+   "source": "bores-race-money",
+   "rows": [
+    "C00923417"
+   ],
+   "arithmetic": "column committee"
+  },
+  "bar2.value": {
+   "value": 8155897.68,
+   "format": "dollars0",
+   "shown": "$8,155,898",
+   "source": "bores-race-money",
+   "rows": [
+    "C00923417"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"committee_id\": \"C00923417\"}"
+  },
+  "bar2.sub": {
+   "value": "Against",
+   "format": "raw",
+   "shown": "Against",
+   "source": "bores-race-money",
+   "rows": [
+    "C00923417"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar3.label": {
+   "value": "You Can Push Back",
+   "format": "raw",
+   "shown": "You Can Push Back",
+   "source": "bores-race-money",
+   "rows": [
+    "C00946830"
+   ],
+   "arithmetic": "column committee"
+  },
+  "bar3.value": {
+   "value": 3338530.0,
+   "format": "dollars0",
+   "shown": "$3,338,530",
+   "source": "bores-race-money",
+   "rows": [
+    "C00946830"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"committee_id\": \"C00946830\"}"
+  },
+  "bar3.sub": {
+   "value": "For",
+   "format": "raw",
+   "shown": "For",
+   "source": "bores-race-money",
+   "rows": [
+    "C00946830"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar4.label": {
+   "value": "Dream NYC",
+   "format": "raw",
+   "shown": "Dream NYC",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928069"
+   ],
+   "arithmetic": "column committee"
+  },
+  "bar4.value": {
+   "value": 2482687.65,
+   "format": "dollars0",
+   "shown": "$2,482,688",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928069"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"committee_id\": \"C00928069\"}"
+  },
+  "bar4.sub": {
+   "value": "For",
+   "format": "raw",
+   "shown": "For",
+   "source": "bores-race-money",
+   "rows": [
+    "C00928069"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar5.label": {
+   "value": "Guardrails Alliance",
+   "format": "raw",
+   "shown": "Guardrails Alliance",
+   "source": "bores-race-money",
+   "rows": [
+    "C00949487"
+   ],
+   "arithmetic": "column committee"
+  },
+  "bar5.value": {
+   "value": 284974.94,
+   "format": "dollars0",
+   "shown": "$284,975",
+   "source": "bores-race-money",
+   "rows": [
+    "C00949487"
+   ],
+   "arithmetic": "sum of spent_usd over rows where {\"committee_id\": \"C00949487\"}"
+  },
+  "bar5.sub": {
+   "value": "For",
+   "format": "raw",
+   "shown": "For",
+   "source": "bores-race-money",
+   "rows": [
+    "C00949487"
+   ],
+   "arithmetic": "column side"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "bores-race-money",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

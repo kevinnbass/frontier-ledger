@@ -168,6 +168,24 @@
         "date": "2026-09-14"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "bioguide": "T000278",
+        "state": "AL",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Cosponsor",
+        "cosponsored": "2026-05-14",
+        "cosponsored_label": "May 14, 2026",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "T000278",
@@ -226,6 +244,56 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "tuberville",
+        "bioguide": "T000278",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "1.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-16",
+        "last_gift": "2025-02-16"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "tuberville",
+        "bioguide": "T000278",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "1.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-15",
+        "last_gift": "2025-02-15"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "tuberville",
+        "bioguide": "T000278",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-20",
+        "last_gift": "2025-01-20"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-f83aee02-b0cb-4560-8e19-72c291db95ec-009-T000278",
@@ -270,6 +338,165 @@
         "pac_usd": "0",
         "lobbyist_usd": "1000",
         "any_line": "1"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "party": "R",
+        "state": "AL",
+        "trades": "62",
+        "companies": "15",
+        "company_names": "Qualcomm; Apple; Intel; Microsoft; Tesla; Applied Materials; Alphabet; Meta; ASML; Arista; Broadcom; KLA; Nvidia; Oracle; TSMC",
+        "first_trade": "2022-12-01",
+        "last_trade": "2025-12-17",
+        "purchases": "19",
+        "sales": "43",
+        "exchanges": "0",
+        "owner_self": "5",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "57",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "18",
+        "kind_not_legible": "0"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "99b8e5a1-b98a-4083-a6c8-8cd634a14378",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-01-12",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/99b8e5a1-b98a-4083-a6c8-8cd634a14378/"
+      },
+      {
+        "report_id": "3dabcae6-b7fd-4dd0-9ece-e936d07def11",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-02-14",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/3dabcae6-b7fd-4dd0-9ece-e936d07def11/"
+      },
+      {
+        "report_id": "2fc8e17b-0db3-404a-b617-b180804063c6",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-03-15",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/2fc8e17b-0db3-404a-b617-b180804063c6/"
+      },
+      {
+        "report_id": "35ffbe5d-3eb2-475c-a18b-68ebedb5bc3b",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-04-15",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/35ffbe5d-3eb2-475c-a18b-68ebedb5bc3b/"
+      },
+      {
+        "report_id": "dda61a64-82ed-4cc8-87e7-ef1d256c6565",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-05-15",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/dda61a64-82ed-4cc8-87e7-ef1d256c6565/"
+      },
+      {
+        "report_id": "b5272e54-0ad8-462c-97f5-9af1ea47b1f1",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-06-14",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/b5272e54-0ad8-462c-97f5-9af1ea47b1f1/"
+      },
+      {
+        "report_id": "ff447117-d7c4-47fd-83c7-a34d39192b71",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-09-13",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/ff447117-d7c4-47fd-83c7-a34d39192b71/"
+      },
+      {
+        "report_id": "fb8e7c07-ad6c-48e0-a6af-de9bf58827d6",
+        "report_chamber": "Senate",
+        "bioguide": "T000278",
+        "member_key": "tuberville",
+        "member": "Tommy Tuberville",
+        "party": "R",
+        "state": "AL",
+        "report_date": "2024-11-15",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/fb8e7c07-ad6c-48e0-a6af-de9bf58827d6/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "tuberville",
+        "bioguide": "T000278",
+        "member": "Tommy Tuberville",
+        "chamber": "Senate",
+        "state": "AL",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "12.00",
+        "campaign_usd": "12.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "largest_employer": "Apple",
+        "largest_employer_usd": "10.00"
       }
     ],
     "network-index": [

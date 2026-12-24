@@ -138,6 +138,40 @@
         "amazon_pac_usd": "5000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "newhouse",
+        "bioguide": "N000189",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "campaign_usd": "300.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-05-03",
+        "last_gift": "2025-05-03"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "newhouse",
+        "bioguide": "N000189",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "campaign_usd": "1500.00",
+        "leadership_usd": "250.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-05-06",
+        "last_gift": "2025-08-15"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "N000189",
@@ -169,6 +203,51 @@
         "other_usd": "0.00",
         "untraced_usd": "0.00",
         "records": "0"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "N000189",
+        "member_key": "newhouse",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "party": "R",
+        "state": "WA",
+        "trades": "40",
+        "companies": "15",
+        "company_names": "Nvidia; Broadcom; Alphabet; AMD; Apple; Applied Materials; Microsoft; Salesforce; Amazon; Tesla; Arista; Dell; Micron; Qualcomm; Vertiv",
+        "first_trade": "2021-11-02",
+        "last_trade": "2026-12-11",
+        "purchases": "20",
+        "sales": "20",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "30",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "10",
+        "reports": "7",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "newhouse",
+        "bioguide": "N000189",
+        "member": "Dan Newhouse",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "2050.00",
+        "campaign_usd": "1800.00",
+        "leadership_usd": "250.00",
+        "gifts": "3",
+        "largest_employer": "Amazon",
+        "largest_employer_usd": "1750.00"
       }
     ],
     "network-index": [

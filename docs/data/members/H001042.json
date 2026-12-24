@@ -238,6 +238,23 @@
         "date": "2025-10-09"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "hirono",
+        "member": "Mazie K. Hirono",
+        "bioguide": "H001042",
+        "state": "HI",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "H001042",
@@ -259,6 +276,40 @@
         "amazon_pac_usd": "5000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "hirono",
+        "bioguide": "H001042",
+        "member": "Mazie K. Hirono",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "250.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-12-31",
+        "last_gift": "2025-12-31"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "hirono",
+        "bioguide": "H001042",
+        "member": "Mazie K. Hirono",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "5000.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-02-19",
+        "last_gift": "2026-02-19"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "H001042",
@@ -269,6 +320,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "hirono",
+        "bioguide": "H001042",
+        "member": "Mazie K. Hirono",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "employers": "2",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "5250.00",
+        "campaign_usd": "250.00",
+        "leadership_usd": "5000.00",
+        "gifts": "3",
+        "largest_employer": "Comcast",
+        "largest_employer_usd": "5000.00"
       }
     ],
     "network-index": [

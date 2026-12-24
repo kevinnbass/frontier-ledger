@@ -182,6 +182,23 @@
         "date": "2025-10-09"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "king",
+        "member": "Angus S. King, Jr.",
+        "bioguide": "K000383",
+        "state": "ME",
+        "party": "I",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2024-07-31",
@@ -303,6 +320,40 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "king",
+        "bioguide": "K000383",
+        "member": "Angus S. King, Jr.",
+        "chamber": "Senate",
+        "state": "ME",
+        "party": "I",
+        "campaign_usd": "0.00",
+        "leadership_usd": "5000.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-02-18",
+        "last_gift": "2026-02-18"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "king",
+        "bioguide": "K000383",
+        "member": "Angus S. King, Jr.",
+        "chamber": "Senate",
+        "state": "ME",
+        "party": "I",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-09-28",
+        "last_gift": "2026-09-28"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "227",
@@ -422,6 +473,95 @@
         "pac_usd": "0",
         "lobbyist_usd": "1500",
         "any_line": "1"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "K000383",
+        "member_key": "king",
+        "member": "Angus S. King, Jr.",
+        "chamber": "Senate",
+        "party": "I",
+        "state": "ME",
+        "trades": "10",
+        "companies": "8",
+        "company_names": "Meta; Microsoft; AMD; Alphabet; Applied Materials; Arista; Nvidia; Vertiv",
+        "first_trade": "2025-07-21",
+        "last_trade": "2026-02-13",
+        "purchases": "8",
+        "sales": "2",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "10",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "2",
+        "kind_not_legible": "0"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "02954bb2-1254-4cb1-b369-7a9f82a41dd0",
+        "report_chamber": "Senate",
+        "bioguide": "K000383",
+        "member_key": "king",
+        "member": "Angus S. King, Jr.",
+        "party": "I",
+        "state": "ME",
+        "report_date": "2024-01-02",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/02954bb2-1254-4cb1-b369-7a9f82a41dd0/"
+      },
+      {
+        "report_id": "750f4fe2-9632-4d95-b6e2-2248e29983d8",
+        "report_chamber": "Senate",
+        "bioguide": "K000383",
+        "member_key": "king",
+        "member": "Angus S. King, Jr.",
+        "party": "I",
+        "state": "ME",
+        "report_date": "2024-01-16",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/750f4fe2-9632-4d95-b6e2-2248e29983d8/"
+      },
+      {
+        "report_id": "6b0c6fa8-5f02-4b79-92da-1cb309377091",
+        "report_chamber": "Senate",
+        "bioguide": "K000383",
+        "member_key": "king",
+        "member": "Angus S. King, Jr.",
+        "party": "I",
+        "state": "ME",
+        "report_date": "2024-04-17",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/6b0c6fa8-5f02-4b79-92da-1cb309377091/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "king",
+        "bioguide": "K000383",
+        "member": "Angus S. King, Jr.",
+        "chamber": "Senate",
+        "state": "ME",
+        "party": "I",
+        "employers": "2",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "5010.00",
+        "campaign_usd": "10.00",
+        "leadership_usd": "5000.00",
+        "gifts": "2",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "5000.00"
       }
     ],
     "network-index": [

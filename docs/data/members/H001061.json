@@ -125,6 +125,23 @@
         "date": "2026-09-22"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "hoeven",
+        "member": "John Hoeven",
+        "bioguide": "H001061",
+        "state": "ND",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "H001061",
@@ -146,6 +163,40 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "hoeven",
+        "bioguide": "H001061",
+        "member": "John Hoeven",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "6000.00",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "6",
+        "first_gift": "2025-09-20",
+        "last_gift": "2025-09-26"
+      },
+      {
+        "employer": "Pfizer",
+        "employer_key": "pfizer",
+        "member_key": "hoeven",
+        "bioguide": "H001061",
+        "member": "John Hoeven",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "campaign_usd": "1200.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-07-21",
+        "last_gift": "2026-07-21"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "H001061",
@@ -156,6 +207,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "hoeven",
+        "bioguide": "H001061",
+        "member": "John Hoeven",
+        "chamber": "Senate",
+        "state": "ND",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "2",
+        "employers_1000": "2",
+        "committees_usd": "7200.00",
+        "campaign_usd": "7200.00",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "largest_employer": "Lockheed Martin",
+        "largest_employer_usd": "6000.00"
       }
     ],
     "network-index": [

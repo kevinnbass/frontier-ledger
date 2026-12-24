@@ -127,6 +127,72 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "james",
+        "bioguide": "J000307",
+        "member": "John James",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "3.55",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2025-02-22",
+        "last_gift": "2025-05-14"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "james",
+        "bioguide": "J000307",
+        "member": "John James",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "8.43",
+        "leadership_usd": "0.00",
+        "gifts": "15",
+        "givers": "3",
+        "first_gift": "2025-01-16",
+        "last_gift": "2025-05-09"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "james",
+        "bioguide": "J000307",
+        "member": "John James",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "2.67",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "5",
+        "first_gift": "2025-01-05",
+        "last_gift": "2025-03-13"
+      },
+      {
+        "employer": "Broadcom",
+        "employer_key": "broadcom",
+        "member_key": "james",
+        "bioguide": "J000307",
+        "member": "John James",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "campaign_usd": "15.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-05-27",
+        "last_gift": "2025-05-27"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "J000307",
@@ -134,6 +200,51 @@
         "group": "Energy and Commerce",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "chamber": "House",
+        "party": "R",
+        "state": "MI",
+        "trades": "35",
+        "companies": "15",
+        "company_names": "Alphabet; Nvidia; KLA; Lam Research; AMD; Amazon; Apple; Applied Materials; Broadcom; IBM; Meta; Micron; Microsoft; Anthropic; SpaceX",
+        "first_trade": "2023-11-10",
+        "last_trade": "2026-11-19",
+        "purchases": "18",
+        "sales": "17",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "2",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "33",
+        "owner_not_stated": "0",
+        "reports": "4",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "james",
+        "bioguide": "J000307",
+        "member": "John James",
+        "chamber": "House",
+        "state": "MI",
+        "party": "R",
+        "employers": "4",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "29.65",
+        "campaign_usd": "29.65",
+        "leadership_usd": "0.00",
+        "gifts": "24",
+        "largest_employer": "Broadcom",
+        "largest_employer_usd": "15.00"
       }
     ],
     "network-index": [

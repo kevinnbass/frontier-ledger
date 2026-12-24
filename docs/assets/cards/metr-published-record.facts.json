@@ -1,0 +1,313 @@
+{
+ "card": "metr-published-record",
+ "files_read": {
+  "data/tables/metr-published-record.csv": "34aadcaa152a22dfe289f64acaf1405f08cde85510e2021307c54a0c6111dd4c",
+  "data/tables/metr-review-roles.csv": "d1cd283f05c75282dd33078f4d28bf4dae2d933e08f33bcbdda9089e58af3650"
+ },
+ "texts": [
+  "AI safety testing",
+  "METR says Anthropic’s AI agents ran all the experiments in its alignment report",
+  "75 days",
+  "inside Anthropic, Sept. 28, 2026 to Dec. 11, 2026",
+  "In the review",
+  "Who",
+  "Whose models were reviewed",
+  "Anthropic’s",
+  "Who directed the AI agents",
+  "METR",
+  "Who carried out the experiments in this report",
+  "Anthropic’s AI agents",
+  "And in the second report, on monitoring",
+  "The agents did most",
+  "Who paid METR for it",
+  "No one",
+  "Whose models did METR use, at what cost",
+  "Anthropic’s, about $100 million at public prices",
+  "METR’s two reports of Dec. 22, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "days": {
+   "value": 75,
+   "format": "int",
+   "shown": "75",
+   "source": "metr-published-record",
+   "rows": [
+    "M01"
+   ],
+   "arithmetic": "sum of review_days over rows where {\"passage_id\": \"M01\"}"
+  },
+  "day": {
+   "value": "2026-12-22",
+   "format": "date",
+   "shown": "Dec. 22, 2026",
+   "source": "metr-published-record",
+   "rows": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29"
+   ],
+   "arithmetic": "the one value of report_date"
+  },
+  "passages": {
+   "value": 29,
+   "format": "int",
+   "shown": "29",
+   "source": "metr-published-record",
+   "rows": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "from": {
+   "value": "2026-09-28",
+   "format": "date",
+   "shown": "Sept. 28, 2026",
+   "source": "metr-published-record",
+   "rows": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29"
+   ],
+   "arithmetic": "the one value of review_from"
+  },
+  "to": {
+   "value": "2026-12-11",
+   "format": "date",
+   "shown": "Dec. 11, 2026",
+   "source": "metr-published-record",
+   "rows": [
+    "M01",
+    "M02",
+    "M03",
+    "M04",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M09",
+    "M10",
+    "M11",
+    "M12",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20",
+    "M21",
+    "M22",
+    "M23",
+    "M24",
+    "M25",
+    "M26",
+    "M27",
+    "M28",
+    "M29"
+   ],
+   "arithmetic": "the one value of review_through"
+  },
+  "r1.question": {
+   "value": "Whose models were reviewed",
+   "format": "raw",
+   "shown": "Whose models were reviewed",
+   "source": "metr-review-roles",
+   "rows": [
+    "models"
+   ],
+   "arithmetic": "column question of row 1 in the table's order"
+  },
+  "r1.answer": {
+   "value": "Anthropic’s",
+   "format": "raw",
+   "shown": "Anthropic’s",
+   "source": "metr-review-roles",
+   "rows": [
+    "models"
+   ],
+   "arithmetic": "column answer of row 1 in the table's order"
+  },
+  "r2.question": {
+   "value": "Who directed the AI agents",
+   "format": "raw",
+   "shown": "Who directed the AI agents",
+   "source": "metr-review-roles",
+   "rows": [
+    "direction"
+   ],
+   "arithmetic": "column question of row 2 in the table's order"
+  },
+  "r2.answer": {
+   "value": "METR",
+   "format": "raw",
+   "shown": "METR",
+   "source": "metr-review-roles",
+   "rows": [
+    "direction"
+   ],
+   "arithmetic": "column answer of row 2 in the table's order"
+  },
+  "r3.question": {
+   "value": "Who carried out the experiments in this report",
+   "format": "raw",
+   "shown": "Who carried out the experiments in this report",
+   "source": "metr-review-roles",
+   "rows": [
+    "experiments"
+   ],
+   "arithmetic": "column question of row 3 in the table's order"
+  },
+  "r3.answer": {
+   "value": "Anthropic’s AI agents",
+   "format": "raw",
+   "shown": "Anthropic’s AI agents",
+   "source": "metr-review-roles",
+   "rows": [
+    "experiments"
+   ],
+   "arithmetic": "column answer of row 3 in the table's order"
+  },
+  "r4.question": {
+   "value": "And in the second report, on monitoring",
+   "format": "raw",
+   "shown": "And in the second report, on monitoring",
+   "source": "metr-review-roles",
+   "rows": [
+    "second"
+   ],
+   "arithmetic": "column question of row 4 in the table's order"
+  },
+  "r4.answer": {
+   "value": "The agents did most",
+   "format": "raw",
+   "shown": "The agents did most",
+   "source": "metr-review-roles",
+   "rows": [
+    "second"
+   ],
+   "arithmetic": "column answer of row 4 in the table's order"
+  },
+  "r5.question": {
+   "value": "Who paid METR for it",
+   "format": "raw",
+   "shown": "Who paid METR for it",
+   "source": "metr-review-roles",
+   "rows": [
+    "pay"
+   ],
+   "arithmetic": "column question of row 5 in the table's order"
+  },
+  "r5.answer": {
+   "value": "No one",
+   "format": "raw",
+   "shown": "No one",
+   "source": "metr-review-roles",
+   "rows": [
+    "pay"
+   ],
+   "arithmetic": "column answer of row 5 in the table's order"
+  },
+  "r6.question": {
+   "value": "Whose models did METR use, at what cost",
+   "format": "raw",
+   "shown": "Whose models did METR use, at what cost",
+   "source": "metr-review-roles",
+   "rows": [
+    "models-used"
+   ],
+   "arithmetic": "column question of row 6 in the table's order"
+  },
+  "r6.answer": {
+   "value": "Anthropic’s, about $100 million at public prices",
+   "format": "raw",
+   "shown": "Anthropic’s, about $100 million at public prices",
+   "source": "metr-review-roles",
+   "rows": [
+    "models-used"
+   ],
+   "arithmetic": "column answer of row 6 in the table's order"
+  }
+ }
+}

@@ -395,6 +395,40 @@
         "amazon_pac_usd": "8000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "himes",
+        "bioguide": "H001047",
+        "member": "James A. Himes",
+        "chamber": "House",
+        "state": "CT",
+        "party": "D",
+        "campaign_usd": "14000.00",
+        "leadership_usd": "15000.00",
+        "gifts": "6",
+        "givers": "3",
+        "first_gift": "2025-08-28",
+        "last_gift": "2026-07-20"
+      },
+      {
+        "employer": "Pfizer",
+        "employer_key": "pfizer",
+        "member_key": "himes",
+        "bioguide": "H001047",
+        "member": "James A. Himes",
+        "chamber": "House",
+        "state": "CT",
+        "party": "D",
+        "campaign_usd": "50.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-07-20",
+        "last_gift": "2025-07-20"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "H001047",
@@ -402,6 +436,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "29000.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "himes",
+        "member": "James A. Himes",
+        "bioguide": "H001047",
+        "chamber": "House",
+        "state": "CT",
+        "party": "D",
+        "first_personal_date": "2025-08-28",
+        "first_personal_label": "Aug. 28, 2025",
+        "first_personal_committee": "HIMES FOR CONGRESS",
+        "first_personal_filing": "FEC-1920779",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00434191/1920779/",
+        "first_pac_date": "2026-09-25",
+        "first_pac_committee": "HIMES FOR CONGRESS",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "days_personal_before_pac": "393",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2025-08-28",
+        "corrected_days": "393",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "Aug. 28, 2025",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00434191/1920779/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "true",
+        "first_reported_pac_date": "2026-09-25"
       }
     ],
     "giving-candidates": [
@@ -720,6 +783,25 @@
         "chamber": "House",
         "party": "D",
         "november_roster": "true"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "himes",
+        "bioguide": "H001047",
+        "member": "James A. Himes",
+        "chamber": "House",
+        "state": "CT",
+        "party": "D",
+        "employers": "2",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "29050.00",
+        "campaign_usd": "14050.00",
+        "leadership_usd": "15000.00",
+        "gifts": "7",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "29000.00"
       }
     ],
     "network-index": [

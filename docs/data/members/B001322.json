@@ -919,6 +919,56 @@
         "amazon_pac_usd": "2000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "baumgartner",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "campaign_usd": "0.06",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-07-07",
+        "last_gift": "2025-07-07"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "baumgartner",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "campaign_usd": "7250.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-01-21",
+        "last_gift": "2026-03-26"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "baumgartner",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "campaign_usd": "1042.46",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "5",
+        "first_gift": "2025-04-17",
+        "last_gift": "2026-10-15"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "B001322",
@@ -926,6 +976,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "baumgartner",
+        "member": "Michael Baumgartner",
+        "bioguide": "B001322",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "first_personal_label": "None on file",
+        "first_pac_date": "2026-09-30",
+        "first_pac_committee": "VOTE BAUMGARTNER FOR CONGRESS",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "came_first": "No personal gift on file",
+        "corrected_came_first": "No personal gift on file",
+        "corrected_first_personal_label": "None on file",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-09-30"
       }
     ],
     "giving-candidates": [
@@ -972,6 +1043,25 @@
         "linkage_ids": "261504",
         "candidate_url": "https://www.fec.gov/data/candidate/H4WA05234/",
         "committee_url": "https://www.fec.gov/data/committee/C00870758/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "baumgartner",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "chamber": "House",
+        "state": "WA",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "2",
+        "employers_1000": "2",
+        "committees_usd": "8292.52",
+        "campaign_usd": "8292.52",
+        "leadership_usd": "0.00",
+        "gifts": "11",
+        "largest_employer": "Microsoft",
+        "largest_employer_usd": "7250.00"
       }
     ],
     "network-index": [

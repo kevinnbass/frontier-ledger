@@ -2,7 +2,7 @@
  "card": "ai-journalism-money",
  "files_read": {
   "data/tables/ai-safety-grants.md": "83f0e00e7628aca58dfcf58f61cc483150e14e4ef5b280db65110f61d77d6bf1",
-  "data/tables/ai-journalism-grants.csv": "5062b33f8a6c7d3da778a6e7cea9cda4fe015425078ac9cfa18ebdc9ff3d3b59"
+  "data/tables/ai-journalism-grants.csv": "4f4866c914e136102af0c6b6c16977bfc45034767a4f6052e194189c465e9776"
  },
  "texts": [
   "AI safety funding",
@@ -16,7 +16,7 @@
   "$3.0 million",
   "Mordechai Rorvig",
   "$0.1 million",
-  "Coefficient Giving’s list of grants.",
+  "Coefficient Giving’s list of grants, as saved on Dec. 18, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -75,6 +75,21 @@
     "6"
    ],
    "arithmetic": "sum of amount_usd over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\", \"kind\": \"awarded\", \"recipient\": \"Mordechai Rorvig\"}"
+  },
+  "list_day": {
+   "value": "2026-12-18",
+   "format": "date",
+   "shown": "Dec. 18, 2026",
+   "source": "ai-journalism-grants",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "arithmetic": "the one value of list_saved_on over rows where {\"funder\": \"Coefficient Giving (formerly Open Philanthropy)\"}"
   },
   "bar1.label": {
    "value": "Tarbell Center for AI Journalism",

@@ -390,6 +390,23 @@
         "date": "2026-06-03"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "budd",
+        "member": "Ted Budd",
+        "bioguide": "B001305",
+        "state": "NC",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-03-06",
@@ -768,6 +785,133 @@
         "amazon_pac_usd": "7500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "23287.12",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "7",
+        "first_gift": "2026-01-31",
+        "last_gift": "2026-02-20"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "66.56",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "givers": "5",
+        "first_gift": "2025-05-13",
+        "last_gift": "2026-10-30"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "22.98",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "3",
+        "first_gift": "2025-02-17",
+        "last_gift": "2026-10-09"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "108.60",
+        "leadership_usd": "0.00",
+        "gifts": "17",
+        "givers": "12",
+        "first_gift": "2025-02-13",
+        "last_gift": "2026-10-29"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "4520.82",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "4",
+        "first_gift": "2025-05-05",
+        "last_gift": "2026-03-04"
+      },
+      {
+        "employer": "Meta",
+        "employer_key": "meta",
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "campaign_usd": "2602.54",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-31",
+        "last_gift": "2026-03-31"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "budd",
+        "member": "Ted Budd",
+        "bioguide": "B001305",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "first_personal_date": "2026-06-01",
+        "first_personal_label": "June 1, 2026",
+        "first_personal_committee": "TED BUDD MAJORITY COMMITTEE 2028",
+        "first_personal_filing": "FEC-1993599",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00869719/1993599/",
+        "first_pac_date": "2026-09-25",
+        "first_pac_committee": "TED BUDD FOR SENATE",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "days_personal_before_pac": "116",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2026-06-01",
+        "corrected_days": "116",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "June 1, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00869719/1993599/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-09-25"
+      }
+    ],
     "funded-travel": [
       {
         "trip": "A biosecurity trip to the Bay Area",
@@ -1125,6 +1269,25 @@
         "any_line": "1"
       }
     ],
+    "members-by-employers": [
+      {
+        "member_key": "budd",
+        "bioguide": "B001305",
+        "member": "Ted Budd",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "3",
+        "employers_1000": "3",
+        "committees_usd": "30608.62",
+        "campaign_usd": "30608.62",
+        "leadership_usd": "0.00",
+        "gifts": "42",
+        "largest_employer": "Google",
+        "largest_employer_usd": "23287.12"
+      }
+    ],
     "network-index": [
       {
         "id": "B001305",
@@ -1139,6 +1302,25 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "11585912.45",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "budd",
+        "member": "Ted Budd",
+        "bioguide": "B001305",
+        "chamber": "Senate",
+        "state": "NC",
+        "party": "R",
+        "posts": "1",
+        "subjects": "AI",
+        "on_ai_chips_china": "true",
+        "any_gift": "true",
+        "categories": "3",
+        "employee_usd": "86000.00",
+        "pac_usd": "2500.00",
+        "lobbyist_usd": "500.00",
+        "accounts_checked": "Some"
       }
     ],
     "records-in-full": [

@@ -108,6 +108,24 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "morrison",
+        "bioguide": "M001234",
+        "member": "Kelly Morrison",
+        "chamber": "House",
+        "state": "MN",
+        "party": "D",
+        "campaign_usd": "250.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-02",
+        "last_gift": "2026-10-02"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "M001234",
@@ -141,6 +159,51 @@
         "chamber": "House",
         "party": "D",
         "november_roster": "true"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "chamber": "House",
+        "party": "D",
+        "state": "MN",
+        "trades": "9",
+        "companies": "2",
+        "company_names": "Meta; Broadcom",
+        "first_trade": "2025-03-21",
+        "last_trade": "2025-04-11",
+        "purchases": "9",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "9",
+        "owner_not_stated": "0",
+        "reports": "2",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "morrison",
+        "bioguide": "M001234",
+        "member": "Kelly Morrison",
+        "chamber": "House",
+        "state": "MN",
+        "party": "D",
+        "employers": "1",
+        "employers_200": "1",
+        "employers_1000": "0",
+        "committees_usd": "250.00",
+        "campaign_usd": "250.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "largest_employer": "JPMorgan Chase",
+        "largest_employer_usd": "250.00"
       }
     ],
     "network-index": [

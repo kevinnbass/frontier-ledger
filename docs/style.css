@@ -1742,3 +1742,6 @@ html{scroll-padding-top:110px}
 .em-figures+.em-figures{margin-top:32px;padding-top:32px;border-top:1px solid var(--line)}
 .em-figures h3{margin-top:4px}
 @media(max-width:820px){.em-pair{grid-template-columns:minmax(0,1fr);gap:20px}.em-figures figure{order:2}.em-bars{font-size:16px}.employers-giving .band{margin-top:28px}}
+.briefs-top{margin:24px 0 18px}.briefs-top>p{margin:0 0 8px;font-size:14px;color:var(--muted)}.briefs-top .briefs-subjects{margin-top:0}
+/* On a phone a row with exactly four numbers stands two by two: three large sums side by side run out of the screen. */
+@media(max-width:730px){.directory.brief-table tbody tr:has(>td.amount:nth-of-type(4):last-of-type):not(:has(>td:not(.amount))){grid-template-columns:repeat(2,minmax(min-content,1fr))}}

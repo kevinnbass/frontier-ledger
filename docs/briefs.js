@@ -61,6 +61,10 @@ function briefsShown(){
   const list=all.filter(b=>(!topic||(briefSubject(b)||{}).topic===topic)&&matches(briefSearch(b),query.q||''));
   return {all,list,groups:briefSubjects().map(s=>({...s,pages:list.filter(b=>b.subject===s.key)})).filter(g=>g.pages.length)};
 }
+function briefsTop(){
+  const {groups}=briefsShown();
+  return groups.length?`<nav class="briefs-top" aria-label="Short analyses by subject"><p>Short analyses by subject</p><div class="briefs-subjects">${groups.map(g=>anchor(update({section:g.key}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</div></nav>`:'';
+}
 function briefsGroup(){
   const {all,list,groups}=briefsShown();
   if(!all.length)return '';
@@ -198,4 +202,62 @@ ANALYSES_SHEETS.push(
   ["government-ai-posts", "Government AI posts", "One person on one of three dated lists of government AI posts."],
   ["grant-seats", "Offices around a grant", "One person and one award, with the offices that tax returns and other records list on both sides."]
 );
+// Federal contracts, in the order of tools/analyses_contracts41.py.
+ANALYSES_SHEETS.push(
+  ["ai-federal-contracts", "Federal contracts and AI companies", "One federal award: a contract with an AI company, or an order from another seller that names an AI product."],
+  ["ai-contracts-by-agency", "Contract money by company and agency", "One company and one agency, or one company and all agencies together."],
+  ["ai-onegov-offers", "GSA’s AI offers for the government", "One AI offer for the whole government, announced by the General Services Administration."]
+);
+// Hearings on AI and chips from analyses_witness41.py.
+ANALYSES_SHEETS.push(
+  ["ai-hearings-all", "Hearings on AI and chips", "One congressional hearing whose title names AI, chips or autonomous vehicles or vessels."],
+  ["ai-hearing-witnesses", "Witnesses at AI and chip hearings", "One witness at one hearing in the table ai-hearings-all, as the committee lists them."],
+  ["ai-witness-kinds", "Kinds of witnesses at AI and chip hearings", "One kind of organization among the witnesses at hearings on AI or chips."],
+  ["ai-witness-organizations", "Organizations of witnesses at AI and chip hearings", "One organization listed for a witness at a hearing on AI or chips."],
+  ["ai-hearings-by-committee", "AI and chip hearings by committee", "One committee, or two that sat together, with its hearings on AI or chips by year."],
+  ["ai-hearing-titles-checked", "Hearing titles checked for AI and chips", "One title that names a listed word or comes close to one."]
+);
+// Seven later entries of the gifts study, in the order of analyses_studya41.py.
+ANALYSES_SHEETS.push(
+  ["employee-and-pac-gifts", "Employee gifts beside each company’s PAC", "One company, with the members its own PAC paid and how many of them also reached the gift line in personal gifts."],
+  ["first-gifts-by-member", "First personal gift and first AnthroPAC payment", "One member paid by AnthroPAC, with the first personal gift and the first PAC payment that stood."],
+  ["lutnick-statements-and-records", "Statements at the export controls hearing and the record", "One statement by the Commerce Secretary or a senator at the Dec. 17, 2026 hearing, beside an official record."],
+  ["bis-funding-vote", "Banking senators on the fiscal 2026 spending law", "One member of the Senate Banking Committee, with the vote on passage of H.R. 6938."],
+  ["bis-funding-amounts", "Money asked for and given to the export control bureau", "One amount for the Bureau of Industry and Security at one step of a fiscal year’s budget."],
+  ["entity-list-vote-rule", "How the Entity List committee votes", "One step in how U.S. agencies decide who is on the Entity List."],
+  ["entity-list-november-additions", "The November 2026 additions to the Entity List", "One entry added to the Entity List by the rule effective Nov. 23, 2026."],
+  ["pause-bill-text", "The bill to pause advanced AI", "One provision of S. 5493, one cosponsor count from a dated file, or one senator’s post calling for a pause."],
+  ["nvidia-ecosystem-warning", "What Nvidia said about rivals and China", "One passage in an Nvidia filing, or one press account, about export limits and competitors."],
+  ["chip-bill-in-committee", "Senators and the Chip Security Act", "One senator on the study’s list of Dec. 7, 2026, with any role on S. 1705."],
+  ["chip-bill-dates", "Dates in the Chip Security Act’s path", "One dated step for S. 1705, a related House bill or the export controls hearing."]);
+// Short analyses of eight public studies, in the order of analyses_studyb41.py.
+ANALYSES_SHEETS.push(
+  ["model-testing-bills-gifts", "Backers of bills for a government check of AI models", "One sponsor or cosponsor of six bills that would have a government body test or evaluate an AI model."],
+  ["model-testing-gift-groups", "Backers of the six bills beside all other members", "One group of members, with how many had gifts from people who name Anthropic."],
+  ["model-testing-bills", "Ten AI bills and what each asks of a developer", "One bill on AI developers: eight the study read in full, and two newer ones known by title only."],
+  ["s6088-senators", "Gifts to the senators on S. 6088 and four committee leaders", "One of eight senators on S. 6088 or four Armed Services Committee leaders, with gifts since Jan. 1, 2025 by the employer the giver named."],
+  ["s6088-counting-rules", "The same comparison under eight counting rules", "One way to count personal gifts to the eight senators on S. 6088."],
+  ["posts-in-48-hours", "Members who posted on AI, chips or China in 48 hours", "One member of Congress found posting on the listed subjects from Dec. 17 to 19, 2026, with gifts from three kinds of giver."],
+  ["posts-in-48-hours-list", "The posts found in those 48 hours", "One post on X by a member of Congress on AI, chips, Nvidia, the Commerce Secretary, China and technology, Big Tech or data centers."],
+  ["posts-in-48-hours-comparison", "Members who posted beside everyone else, by chamber", "One chamber and one kind of gift, for members found posting and for all other members."],
+  ["bores-race-money", "Outside spending in New York’s 12th District primary", "One committee that spent on its own for or against Alex Bores in the 2026 primary."],
+  ["bores-gifts-by-employer", "Employers named by givers to the Bores campaign", "One employer named on the campaign’s first report, for late 2025, with $20,000 or more in gifts."],
+  ["anthropic-outside-firms", "Anthropic’s outside lobbying firms in 2026", "One outside firm that reported lobbying income from Anthropic in 2026."],
+  ["anthropic-lobbyists-by-quarter", "Lobbyists named for Anthropic, by quarter", "One quarter, with the people named as lobbyists on reports by or for Anthropic."],
+  ["reid-hoffman-giving", "Reid Hoffman’s political money by kind of recipient", "One kind of political recipient, with the money the public filings carry in Reid Hoffman’s name."],
+  ["reid-hoffman-recipients", "Every recipient of Reid Hoffman’s political money in the count", "One recipient of political money in Reid Hoffman’s name, all election cycles added."],
+  ["metr-published-record", "METR on how it reviewed Anthropic’s models", "One passage from METR’s reports of Dec. 22, 2026 on who did the work, who checked it and what Anthropic could do."],
+  ["metr-review-roles", "Who did what in METR’s review", "One question about who did part of METR’s review of Anthropic’s models, with the answer in METR’s report."]);
+// Reported trades from analyses_trades42.py.
+ANALYSES_SHEETS.push(
+  ["member-ai-trades", "Reported trades in AI and chip companies", "One trade in a listed AI or chip company that a sitting member of Congress reported."],
+  ["member-ai-trades-by-member", "Reported trades by member", "One sitting member who reported a trade in a listed AI or chip company."],
+  ["member-ai-trades-by-company", "Reported trades by company", "One company on the fixed list of AI and chip companies, with its reported trades."],
+  ["member-trade-reports-not-read", "Trade reports not read", "One trade report by a sitting member that this count could not read."]);
+// Gifts by employer and member, from analyses_employers41.py.
+ANALYSES_SHEETS.push(
+  ["employer-gifts-by-member", "Gifts by employer and member", "One employer and one member whose own committees received gifts from its people. One row an employer holds all gifts not assigned to a member."],
+  ["employer-gifts-by-recipient-kind", "Gifts by employer and kind of committee", "One employer and one kind of receiving committee."],
+  ["members-by-employers", "Members by number of employers", "One member on the roster, with the number of the 21 employers whose people gave to the member’s own committees."],
+  ["employers-member-reach", "How far each employer’s people reached", "One of the 21 employers, with the members its people reached at any amount and at $200, $1,000 and $3,500 or more."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

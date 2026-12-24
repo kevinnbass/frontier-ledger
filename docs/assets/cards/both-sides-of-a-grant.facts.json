@@ -1,74 +1,151 @@
 {
  "card": "both-sides-of-a-grant",
  "files_read": {
-  "data/tables/grant-seats.csv": "0a1fdc732c3c158bcc2d80ed927a162d23eb02bba43623235cc79f458ac0e406"
+  "data/tables/grant-seats.csv": "7cd1b3d73bdb79d434a1bf6b7bd73b2b1fb5fbb9115c20189ffe24ecbaa13a9f"
  },
  "texts": [
   "Officers at a funder and at a group it funded",
-  "Around a June 2023 grant, tax returns list Holden Karnofsky at funder and recipient",
-  "$5,300,000",
-  "grant to Redwood Research, dated June 6, 2023",
-  "Award",
-  "Title at the funder",
-  "Title at Redwood",
-  "Nov. 22, 2021",
-  "CO-CEO/DIRECTOR",
-  "TREASURER",
-  "Aug. 4, 2022",
-  "CO-CEO/DIRECTOR",
-  "TREASURER/CFO",
-  "June 6, 2023",
-  "DIRECTOR (CO-CEO THRU 7/23/23)",
-  "DIRECTOR (THRU 11/23)",
-  "Titles as printed in the tax returns for the years of the three awards.",
-  "Tax returns and the funder’s own list of awards.",
+  "At least 16 grants had one person in office at both funder and recipient",
+  "16",
+  "grants in records found by Dec. 23, 2026: 11 listed by Open Philanthropy, 5 by the FTX Future Fund",
+  "Grants by recipient",
+  "GiveWell, where Open Philanthropy began",
+  "6",
+  "Effective Ventures’ projects",
+  "5",
+  "Redwood Research",
+  "3",
+  "Alignment Research Center",
+  "2",
+  "Funders’ lists of grants, tax returns, a company register and the groups’ own pages.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
-  "karnofsky": {
-   "value": "Holden Karnofsky",
-   "format": "raw",
-   "shown": "Holden Karnofsky",
-   "source": "grant-seats",
-   "rows": [
-    "redwood-2023-06-06-karnofsky"
-   ],
-   "arithmetic": "the one value of person over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
-  },
-  "when": {
-   "value": "June 2023",
-   "format": "raw",
-   "shown": "June 2023",
-   "source": "grant-seats",
-   "rows": [
-    "redwood-2023-06-06-karnofsky"
-   ],
-   "arithmetic": "the one value of award_month over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
-  },
-  "a3": {
-   "value": 5300000,
-   "format": "cash",
-   "shown": "$5,300,000",
-   "source": "grant-seats",
-   "rows": [
-    "redwood-2023-06-06-karnofsky"
-   ],
-   "arithmetic": "sum of awarded_usd over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
-  },
-  "d3": {
-   "value": "2023-06-06",
-   "format": "date",
-   "shown": "June 6, 2023",
-   "source": "grant-seats",
-   "rows": [
-    "redwood-2023-06-06-karnofsky"
-   ],
-   "arithmetic": "the one value of award_date over rows where {\"comparison_id\": \"redwood-2023-06-06-karnofsky\"}"
-  },
   "grants": {
-   "value": 12,
+   "value": 16,
    "format": "int",
-   "shown": "12",
+   "shown": "16",
+   "source": "grant-seats",
+   "rows": [
+    "givewell-2020-01-tuna",
+    "givewell-2020-01-karnofsky",
+    "givewell-2020-10-29-tuna",
+    "givewell-2020-10-29-karnofsky",
+    "givewell-2021-10-21-tuna",
+    "givewell-2021-10-21-hassenfeld",
+    "givewell-2021-10-21-karnofsky",
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
+    "givewell-2022-12-07-tuna",
+    "givewell-2022-12-07-hassenfeld",
+    "givewell-2022-12-07-karnofsky",
+    "redwood-2023-06-06-karnofsky",
+    "givewell-2023-12-08-tuna",
+    "givewell-2023-12-08-hassenfeld",
+    "givewell-2024-12-18-tuna",
+    "givewell-2024-12-18-hassenfeld",
+    "ftx-longview-2022-02-beckstead",
+    "ftx-centre-for-effective-altruism-2022-03-beckstead",
+    "arc-2022-03-01-karnofsky",
+    "ftx-giving-what-we-can-2022-05-beckstead",
+    "ftx-long-term-future-fund-2022-06-beckstead",
+    "ftx-longview-philanthropy-2022-08-beckstead",
+    "arc-2022-11-18-karnofsky"
+   ],
+   "arithmetic": "distinct grant_key over rows where {\"counted\": \"Yes\"}"
+  },
+  "op_n": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "grant-seats",
+   "rows": [
+    "givewell-2020-01-tuna",
+    "givewell-2020-01-karnofsky",
+    "givewell-2020-10-29-tuna",
+    "givewell-2020-10-29-karnofsky",
+    "givewell-2021-10-21-tuna",
+    "givewell-2021-10-21-hassenfeld",
+    "givewell-2021-10-21-karnofsky",
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
+    "givewell-2022-12-07-tuna",
+    "givewell-2022-12-07-hassenfeld",
+    "givewell-2022-12-07-karnofsky",
+    "redwood-2023-06-06-karnofsky",
+    "givewell-2023-12-08-tuna",
+    "givewell-2023-12-08-hassenfeld",
+    "givewell-2024-12-18-tuna",
+    "givewell-2024-12-18-hassenfeld",
+    "arc-2022-03-01-karnofsky",
+    "arc-2022-11-18-karnofsky"
+   ],
+   "arithmetic": "distinct grant_key over rows where {\"counted\": \"Yes\", \"funder\": \"Coefficient Giving\"}"
+  },
+  "ftx_n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "grant-seats",
+   "rows": [
+    "ftx-longview-2022-02-beckstead",
+    "ftx-centre-for-effective-altruism-2022-03-beckstead",
+    "ftx-giving-what-we-can-2022-05-beckstead",
+    "ftx-long-term-future-fund-2022-06-beckstead",
+    "ftx-longview-philanthropy-2022-08-beckstead"
+   ],
+   "arithmetic": "distinct grant_key over rows where {\"counted\": \"Yes\", \"funder\": \"FTX Future Fund\"}"
+  },
+  "gw_n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "grant-seats",
+   "rows": [
+    "givewell-2020-01-tuna",
+    "givewell-2020-01-karnofsky",
+    "givewell-2020-10-29-tuna",
+    "givewell-2020-10-29-karnofsky",
+    "givewell-2021-10-21-tuna",
+    "givewell-2021-10-21-hassenfeld",
+    "givewell-2021-10-21-karnofsky",
+    "givewell-2022-12-07-tuna",
+    "givewell-2022-12-07-hassenfeld",
+    "givewell-2022-12-07-karnofsky",
+    "givewell-2023-12-08-tuna",
+    "givewell-2023-12-08-hassenfeld",
+    "givewell-2024-12-18-tuna",
+    "givewell-2024-12-18-hassenfeld"
+   ],
+   "arithmetic": "distinct grant_key over rows where {\"counted\": \"Yes\", \"recipient\": \"GiveWell\"}"
+  },
+  "rw_n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "grant-seats",
+   "rows": [
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
+    "redwood-2023-06-06-karnofsky"
+   ],
+   "arithmetic": "distinct grant_key over rows where {\"counted\": \"Yes\", \"recipient\": \"Redwood Research\"}"
+  },
+  "arc_n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "grant-seats",
+   "rows": [
+    "arc-2022-03-01-karnofsky",
+    "arc-2022-11-18-karnofsky"
+   ],
+   "arithmetic": "distinct grant_key over rows where {\"counted\": \"Yes\", \"recipient\": \"Alignment Research Center\"}"
+  },
+  "search_day": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
    "source": "grant-seats",
    "rows": [
     "givewell-2017-10-03-tuna",
@@ -97,157 +174,128 @@
     "givewell-2024-12-tuna",
     "givewell-2024-12-hassenfeld",
     "givewell-2024-12-18-tuna",
-    "givewell-2024-12-18-hassenfeld"
+    "givewell-2024-12-18-hassenfeld",
+    "ftx-longview-2022-02-beckstead",
+    "ftx-centre-for-effective-altruism-2022-03-beckstead",
+    "arc-2022-03-01-karnofsky",
+    "ftx-giving-what-we-can-2022-05-beckstead",
+    "ftx-long-term-future-fund-2022-06-beckstead",
+    "ftx-longview-philanthropy-2022-08-beckstead",
+    "arc-2022-11-18-karnofsky"
    ],
-   "arithmetic": "distinct grant_key"
+   "arithmetic": "the one value of searched_through"
   },
-  "n": {
-   "value": 27,
-   "format": "int",
-   "shown": "27",
+  "bar1.label": {
+   "value": "GiveWell, where Open Philanthropy began",
+   "format": "raw",
+   "shown": "GiveWell, where Open Philanthropy began",
    "source": "grant-seats",
    "rows": [
-    "givewell-2017-10-03-tuna",
-    "givewell-2017-10-03-hassenfeld",
-    "givewell-2017-10-03-karnofsky",
-    "givewell-2018-06-26-tuna",
-    "givewell-2018-06-26-hassenfeld",
-    "givewell-2018-06-26-karnofsky",
-    "givewell-2020-01-tuna",
-    "givewell-2020-01-hassenfeld",
-    "givewell-2020-01-karnofsky",
-    "givewell-2020-10-29-tuna",
-    "givewell-2020-10-29-hassenfeld",
-    "givewell-2020-10-29-karnofsky",
-    "givewell-2021-10-21-tuna",
-    "givewell-2021-10-21-hassenfeld",
-    "givewell-2021-10-21-karnofsky",
-    "redwood-2021-11-22-karnofsky",
-    "redwood-2022-08-04-karnofsky",
-    "givewell-2022-12-07-tuna",
-    "givewell-2022-12-07-hassenfeld",
-    "givewell-2022-12-07-karnofsky",
-    "redwood-2023-06-06-karnofsky",
-    "givewell-2023-12-08-tuna",
-    "givewell-2023-12-08-hassenfeld",
-    "givewell-2024-12-tuna",
-    "givewell-2024-12-hassenfeld",
-    "givewell-2024-12-18-tuna",
-    "givewell-2024-12-18-hassenfeld"
-   ],
-   "arithmetic": "count of rows"
-  },
-  "ret": {
-   "value": 13,
-   "format": "int",
-   "shown": "13",
-   "source": "grant-seats",
-   "rows": [
-    "givewell-2017-10-03-tuna",
-    "givewell-2018-06-26-tuna",
     "givewell-2020-01-tuna",
     "givewell-2020-10-29-tuna",
     "givewell-2021-10-21-tuna",
-    "redwood-2021-11-22-karnofsky",
-    "redwood-2022-08-04-karnofsky",
     "givewell-2022-12-07-tuna",
-    "givewell-2022-12-07-karnofsky",
-    "redwood-2023-06-06-karnofsky",
     "givewell-2023-12-08-tuna",
-    "givewell-2024-12-tuna",
     "givewell-2024-12-18-tuna"
    ],
-   "arithmetic": "count of rows over rows where {\"returns_list_both\": \"Yes\"}"
+   "arithmetic": "the label the spec gives rows where {\"grant_row\": \"1\", \"recipient\": \"GiveWell\"}"
   },
-  "r1.award_label": {
-   "value": "Nov. 22, 2021",
-   "format": "raw",
-   "shown": "Nov. 22, 2021",
+  "bar1.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
    "source": "grant-seats",
    "rows": [
-    "redwood-2021-11-22-karnofsky"
+    "givewell-2020-01-tuna",
+    "givewell-2020-10-29-tuna",
+    "givewell-2021-10-21-tuna",
+    "givewell-2022-12-07-tuna",
+    "givewell-2023-12-08-tuna",
+    "givewell-2024-12-18-tuna"
    ],
-   "arithmetic": "column award_label of row 1 in the table's order"
+   "arithmetic": "sum of grant_row over rows where {\"grant_row\": \"1\", \"recipient\": \"GiveWell\"}"
   },
-  "r1.funder_return_title": {
-   "value": "CO-CEO/DIRECTOR",
+  "bar2.label": {
+   "value": "Effective Ventures’ projects",
    "format": "raw",
-   "shown": "CO-CEO/DIRECTOR",
+   "shown": "Effective Ventures’ projects",
    "source": "grant-seats",
    "rows": [
-    "redwood-2021-11-22-karnofsky"
+    "ftx-longview-2022-02-beckstead",
+    "ftx-centre-for-effective-altruism-2022-03-beckstead",
+    "ftx-giving-what-we-can-2022-05-beckstead",
+    "ftx-long-term-future-fund-2022-06-beckstead",
+    "ftx-longview-philanthropy-2022-08-beckstead"
    ],
-   "arithmetic": "column funder_return_title of row 1 in the table's order"
+   "arithmetic": "the label the spec gives rows where {\"grant_row\": \"1\", \"funder\": \"FTX Future Fund\"}"
   },
-  "r1.recipient_return_title": {
-   "value": "TREASURER",
-   "format": "raw",
-   "shown": "TREASURER",
+  "bar2.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
    "source": "grant-seats",
    "rows": [
-    "redwood-2021-11-22-karnofsky"
+    "ftx-longview-2022-02-beckstead",
+    "ftx-centre-for-effective-altruism-2022-03-beckstead",
+    "ftx-giving-what-we-can-2022-05-beckstead",
+    "ftx-long-term-future-fund-2022-06-beckstead",
+    "ftx-longview-philanthropy-2022-08-beckstead"
    ],
-   "arithmetic": "column recipient_return_title of row 1 in the table's order"
+   "arithmetic": "sum of grant_row over rows where {\"grant_row\": \"1\", \"funder\": \"FTX Future Fund\"}"
   },
-  "r2.award_label": {
-   "value": "Aug. 4, 2022",
+  "bar3.label": {
+   "value": "Redwood Research",
    "format": "raw",
-   "shown": "Aug. 4, 2022",
+   "shown": "Redwood Research",
    "source": "grant-seats",
    "rows": [
-    "redwood-2022-08-04-karnofsky"
-   ],
-   "arithmetic": "column award_label of row 2 in the table's order"
-  },
-  "r2.funder_return_title": {
-   "value": "CO-CEO/DIRECTOR",
-   "format": "raw",
-   "shown": "CO-CEO/DIRECTOR",
-   "source": "grant-seats",
-   "rows": [
-    "redwood-2022-08-04-karnofsky"
-   ],
-   "arithmetic": "column funder_return_title of row 2 in the table's order"
-  },
-  "r2.recipient_return_title": {
-   "value": "TREASURER/CFO",
-   "format": "raw",
-   "shown": "TREASURER/CFO",
-   "source": "grant-seats",
-   "rows": [
-    "redwood-2022-08-04-karnofsky"
-   ],
-   "arithmetic": "column recipient_return_title of row 2 in the table's order"
-  },
-  "r3.award_label": {
-   "value": "June 6, 2023",
-   "format": "raw",
-   "shown": "June 6, 2023",
-   "source": "grant-seats",
-   "rows": [
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
     "redwood-2023-06-06-karnofsky"
    ],
-   "arithmetic": "column award_label of row 3 in the table's order"
+   "arithmetic": "the label the spec gives rows where {\"grant_row\": \"1\", \"recipient\": \"Redwood Research\"}"
   },
-  "r3.funder_return_title": {
-   "value": "DIRECTOR (CO-CEO THRU 7/23/23)",
-   "format": "raw",
-   "shown": "DIRECTOR (CO-CEO THRU 7/23/23)",
+  "bar3.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
    "source": "grant-seats",
    "rows": [
+    "redwood-2021-11-22-karnofsky",
+    "redwood-2022-08-04-karnofsky",
     "redwood-2023-06-06-karnofsky"
    ],
-   "arithmetic": "column funder_return_title of row 3 in the table's order"
+   "arithmetic": "sum of grant_row over rows where {\"grant_row\": \"1\", \"recipient\": \"Redwood Research\"}"
   },
-  "r3.recipient_return_title": {
-   "value": "DIRECTOR (THRU 11/23)",
+  "bar4.label": {
+   "value": "Alignment Research Center",
    "format": "raw",
-   "shown": "DIRECTOR (THRU 11/23)",
+   "shown": "Alignment Research Center",
    "source": "grant-seats",
    "rows": [
-    "redwood-2023-06-06-karnofsky"
+    "arc-2022-03-01-karnofsky",
+    "arc-2022-11-18-karnofsky"
    ],
-   "arithmetic": "column recipient_return_title of row 3 in the table's order"
+   "arithmetic": "the label the spec gives rows where {\"grant_row\": \"1\", \"recipient\": \"Alignment Research Center\"}"
+  },
+  "bar4.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "grant-seats",
+   "rows": [
+    "arc-2022-03-01-karnofsky",
+    "arc-2022-11-18-karnofsky"
+   ],
+   "arithmetic": "sum of grant_row over rows where {\"grant_row\": \"1\", \"recipient\": \"Alignment Research Center\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "grant-seats",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
   }
  }
 }

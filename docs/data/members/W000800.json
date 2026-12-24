@@ -545,6 +545,23 @@
         "date": "2025-07-16"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "welch",
+        "member": "Peter Welch",
+        "bioguide": "W000800",
+        "state": "VT",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-03-06",
@@ -610,6 +627,72 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "welch",
+        "bioguide": "W000800",
+        "member": "Peter Welch",
+        "chamber": "Senate",
+        "state": "VT",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "5000.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-06",
+        "last_gift": "2026-03-06"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "welch",
+        "bioguide": "W000800",
+        "member": "Peter Welch",
+        "chamber": "Senate",
+        "state": "VT",
+        "party": "D",
+        "campaign_usd": "10.00",
+        "leadership_usd": "1000.00",
+        "gifts": "3",
+        "givers": "2",
+        "first_gift": "2025-04-02",
+        "last_gift": "2026-06-23"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "welch",
+        "bioguide": "W000800",
+        "member": "Peter Welch",
+        "chamber": "Senate",
+        "state": "VT",
+        "party": "D",
+        "campaign_usd": "1.09",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-04-01",
+        "last_gift": "2025-04-01"
+      },
+      {
+        "employer": "Meta",
+        "employer_key": "meta",
+        "member_key": "welch",
+        "bioguide": "W000800",
+        "member": "Peter Welch",
+        "chamber": "Senate",
+        "state": "VT",
+        "party": "D",
+        "campaign_usd": "0.00",
+        "leadership_usd": "5000.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-03-14",
+        "last_gift": "2026-04-06"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "240",
@@ -662,6 +745,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "welch",
+        "bioguide": "W000800",
+        "member": "Peter Welch",
+        "chamber": "Senate",
+        "state": "VT",
+        "party": "D",
+        "employers": "4",
+        "employers_200": "3",
+        "employers_1000": "3",
+        "committees_usd": "11011.09",
+        "campaign_usd": "11.09",
+        "leadership_usd": "11000.00",
+        "gifts": "7",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "5000.00"
       }
     ],
     "network-index": [

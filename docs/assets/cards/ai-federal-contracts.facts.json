@@ -1,0 +1,323 @@
+{
+ "card": "ai-federal-contracts",
+ "files_read": {
+  "data/tables/ai-contracts-by-agency.md": "0c427ffe04f69bdaec6b4424cf0a803f91d8eb5c3f91d4f0b64c50081331321b",
+  "data/tables/ai-contracts-by-agency.csv": "b7274bf825969e799b39f9fb0843cc0202fa3ac9ce5e56a75164edd404cfac79"
+ },
+ "texts": [
+  "Federal contracts",
+  "Palantir and Anduril hold most of the federal contract money of 11 AI companies",
+  "$8.65 billion",
+  "committed by federal agencies to 11 AI companies since October 2020",
+  "$9,132,960",
+  "to Anthropic",
+  "Money committed, by company",
+  "Palantir",
+  "$5,184,282,439",
+  "Anduril",
+  "$3,147,032,918",
+  "Scale AI",
+  "$119,139,183",
+  "Shield AI",
+  "$105,155,432",
+  "Databricks",
+  "$85,096,777",
+  "Anthropic",
+  "$9,132,960",
+  "Perplexity",
+  "$1,613,750",
+  "C3.ai",
+  "$1,127,500",
+  "OpenAI",
+  "$30,000",
+  "OpenAI’s one contract came to $30,000.",
+  "USAspending.gov, contract actions since October 2020.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "since_year": {
+   "value": "2020",
+   "format": "raw",
+   "shown": "2020",
+   "source": "data/tables/ai-contracts-by-agency.md",
+   "rows": [],
+   "arithmetic": "the one match of /from Oct\\. \\d+, (\\d{4}) through/ in data/tables/ai-contracts-by-agency.md"
+  },
+  "first": {
+   "value": "Palantir",
+   "format": "raw",
+   "shown": "Palantir",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Palantir|All agencies"
+   ],
+   "arithmetic": "the one value of company over rows where {\"company\": \"Palantir\", \"agency\": \"All agencies\"}"
+  },
+  "second": {
+   "value": "Anduril",
+   "format": "raw",
+   "shown": "Anduril",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anduril|All agencies"
+   ],
+   "arithmetic": "the one value of company over rows where {\"company\": \"Anduril\", \"agency\": \"All agencies\"}"
+  },
+  "anth": {
+   "value": 9132960.0,
+   "format": "cash",
+   "shown": "$9,132,960",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anthropic|All agencies"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"company\": \"Anthropic\", \"agency\": \"All agencies\"}"
+  },
+  "oai": {
+   "value": 30000.0,
+   "format": "cash",
+   "shown": "$30,000",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "OpenAI|All agencies"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"company\": \"OpenAI\", \"agency\": \"All agencies\"}"
+  },
+  "firms": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anduril|All agencies",
+    "Anthropic|All agencies",
+    "C3.ai|All agencies",
+    "Cohere|All agencies",
+    "Databricks|All agencies",
+    "OpenAI|All agencies",
+    "Palantir|All agencies",
+    "Perplexity|All agencies",
+    "Scale AI|All agencies",
+    "Shield AI|All agencies",
+    "xAI|All agencies"
+   ],
+   "arithmetic": "count of rows over rows where {\"scope\": \"AI-first company\", \"agency\": \"All agencies\"}"
+  },
+  "n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Palantir|All agencies",
+    "Anduril|All agencies",
+    "Scale AI|All agencies",
+    "Shield AI|All agencies",
+    "Databricks|All agencies",
+    "Anthropic|All agencies",
+    "Perplexity|All agencies",
+    "C3.ai|All agencies",
+    "OpenAI|All agencies"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 8652610959.05,
+   "format": "b2",
+   "shown": "$8.65 billion",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Palantir|All agencies",
+    "Anduril|All agencies",
+    "Scale AI|All agencies",
+    "Shield AI|All agencies",
+    "Databricks|All agencies",
+    "Anthropic|All agencies",
+    "Perplexity|All agencies",
+    "C3.ai|All agencies",
+    "OpenAI|All agencies"
+   ],
+   "arithmetic": "sum of total_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "Palantir",
+   "format": "raw",
+   "shown": "Palantir",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Palantir|All agencies"
+   ],
+   "arithmetic": "column company of rank 1 by total_usd, descending"
+  },
+  "bar1.value": {
+   "value": 5184282438.58,
+   "format": "dollars0",
+   "shown": "$5,184,282,439",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Palantir|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar2.label": {
+   "value": "Anduril",
+   "format": "raw",
+   "shown": "Anduril",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anduril|All agencies"
+   ],
+   "arithmetic": "column company of rank 2 by total_usd, descending"
+  },
+  "bar2.value": {
+   "value": 3147032918.23,
+   "format": "dollars0",
+   "shown": "$3,147,032,918",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anduril|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar3.label": {
+   "value": "Scale AI",
+   "format": "raw",
+   "shown": "Scale AI",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Scale AI|All agencies"
+   ],
+   "arithmetic": "column company of rank 3 by total_usd, descending"
+  },
+  "bar3.value": {
+   "value": 119139183.1,
+   "format": "dollars0",
+   "shown": "$119,139,183",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Scale AI|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar4.label": {
+   "value": "Shield AI",
+   "format": "raw",
+   "shown": "Shield AI",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Shield AI|All agencies"
+   ],
+   "arithmetic": "column company of rank 4 by total_usd, descending"
+  },
+  "bar4.value": {
+   "value": 105155431.97,
+   "format": "dollars0",
+   "shown": "$105,155,432",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Shield AI|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar5.label": {
+   "value": "Databricks",
+   "format": "raw",
+   "shown": "Databricks",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Databricks|All agencies"
+   ],
+   "arithmetic": "column company of rank 5 by total_usd, descending"
+  },
+  "bar5.value": {
+   "value": 85096777.17,
+   "format": "dollars0",
+   "shown": "$85,096,777",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Databricks|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar6.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anthropic|All agencies"
+   ],
+   "arithmetic": "column company of rank 6 by total_usd, descending"
+  },
+  "bar6.value": {
+   "value": 9132960.0,
+   "format": "dollars0",
+   "shown": "$9,132,960",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Anthropic|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar7.label": {
+   "value": "Perplexity",
+   "format": "raw",
+   "shown": "Perplexity",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Perplexity|All agencies"
+   ],
+   "arithmetic": "column company of rank 7 by total_usd, descending"
+  },
+  "bar7.value": {
+   "value": 1613750.0,
+   "format": "dollars0",
+   "shown": "$1,613,750",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "Perplexity|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar8.label": {
+   "value": "C3.ai",
+   "format": "raw",
+   "shown": "C3.ai",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "C3.ai|All agencies"
+   ],
+   "arithmetic": "column company of rank 8 by total_usd, descending"
+  },
+  "bar8.value": {
+   "value": 1127500.0,
+   "format": "dollars0",
+   "shown": "$1,127,500",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "C3.ai|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  },
+  "bar9.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "OpenAI|All agencies"
+   ],
+   "arithmetic": "column company of rank 9 by total_usd, descending"
+  },
+  "bar9.value": {
+   "value": 30000.0,
+   "format": "dollars0",
+   "shown": "$30,000",
+   "source": "ai-contracts-by-agency",
+   "rows": [
+    "OpenAI|All agencies"
+   ],
+   "arithmetic": "column total_usd"
+  }
+ }
+}

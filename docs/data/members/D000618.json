@@ -95,6 +95,23 @@
         "date": "2025-06-11"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "daines",
+        "member": "Steve Daines",
+        "bioguide": "D000618",
+        "state": "MT",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "D000618",
@@ -116,6 +133,72 @@
         "amazon_pac_usd": "2500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "daines",
+        "bioguide": "D000618",
+        "member": "Steve Daines",
+        "chamber": "Senate",
+        "state": "MT",
+        "party": "R",
+        "campaign_usd": "180.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-11-25",
+        "last_gift": "2025-11-25"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "daines",
+        "bioguide": "D000618",
+        "member": "Steve Daines",
+        "chamber": "Senate",
+        "state": "MT",
+        "party": "R",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "1",
+        "first_gift": "2025-01-17",
+        "last_gift": "2025-05-17"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "daines",
+        "bioguide": "D000618",
+        "member": "Steve Daines",
+        "chamber": "Senate",
+        "state": "MT",
+        "party": "R",
+        "campaign_usd": "1.10",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-02-16",
+        "last_gift": "2026-02-18"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "daines",
+        "bioguide": "D000618",
+        "member": "Steve Daines",
+        "chamber": "Senate",
+        "state": "MT",
+        "party": "R",
+        "campaign_usd": "14.28",
+        "leadership_usd": "0.00",
+        "gifts": "22",
+        "givers": "2",
+        "first_gift": "2025-01-20",
+        "last_gift": "2026-02-20"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "D000618",
@@ -126,6 +209,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "daines",
+        "bioguide": "D000618",
+        "member": "Steve Daines",
+        "chamber": "Senate",
+        "state": "MT",
+        "party": "R",
+        "employers": "4",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "205.38",
+        "campaign_usd": "205.38",
+        "leadership_usd": "0.00",
+        "gifts": "30",
+        "largest_employer": "JPMorgan Chase",
+        "largest_employer_usd": "180.00"
       }
     ],
     "network-index": [

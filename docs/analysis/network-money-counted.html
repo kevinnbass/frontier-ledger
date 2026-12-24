@@ -41,6 +41,7 @@
 </tbody></table>
 </section>
 <section><h2>What this record does not show</h2>
+<p>The $7,342,862.77 the study counts for the company’s own state gifts is as published. This site’s state entries now stand at $7,867,262.77. They add two Florida payments the study had joined to equal ones, and other register entries the study’s table lacks.</p>
 <p>People who listed Anthropic as employer and lobbyists it hired gave personal funds. Some member-linked gifts use an employer named on another entry. Lobbyists count for gifts linked to members in quarters when filings named those lobbyists. State coverage is incomplete.</p>
 <p>The study counts outlays by AnthroPAC and the Texas PAC in Anthropic’s name. It excludes gifts into those PACs from the personal total. The $310,000 for AnthroPAC is net of voids and recipient refunds.</p>
 <p>The study’s separate Dec. 8, 2026 network tally of $916 million in grants includes $48.6 million in recommendations without a payment record. The study flags a $750,000 repeat award and $11.79 million in possible repeats still in that figure.</p>
@@ -65,6 +66,8 @@
 <li><a href="index.html#elections">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
+<dt>state_now</dt><dd>$7,867,262.77: sum of amount_usd where source is Company (state-gifts, 260 rows)</dd>
+<dt>state_twice</dt><dd>two: count of rows where added is Second of two equal payments in the register (state-gifts, 2 rows)</dd>
 <dt>total_exact</dt><dd>$76,756,649: value of the one row where fact is money_total (published-money-facts, 1 row)</dd>
 <dt>total_m</dt><dd>$76.8 million: value of the one row where fact is money_total (published-money-facts, 1 row)</dd>
 <dt>n_givers</dt><dd>four: the distinct values of giver (political-money-parts, 7 rows)</dd>

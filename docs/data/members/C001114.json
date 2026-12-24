@@ -319,6 +319,23 @@
         "date": "2025-07-31"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "curtis",
+        "member": "John R. Curtis",
+        "bioguide": "C001114",
+        "state": "UT",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "C001114",
@@ -340,6 +357,24 @@
         "amazon_pac_usd": "5500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "curtis",
+        "bioguide": "C001114",
+        "member": "John R. Curtis",
+        "chamber": "Senate",
+        "state": "UT",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "6250.00",
+        "gifts": "9",
+        "givers": "2",
+        "first_gift": "2025-05-06",
+        "last_gift": "2026-11-06"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "C001114",
@@ -350,6 +385,51 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "C001114",
+        "member_key": "curtis",
+        "member": "John R. Curtis",
+        "chamber": "Senate",
+        "party": "R",
+        "state": "UT",
+        "trades": "24",
+        "companies": "11",
+        "company_names": "Microsoft; AMD; Nvidia; Alphabet; Amazon; Apple; Applied Materials; Lam Research; Meta; KLA; Salesforce",
+        "first_trade": "2022-12-20",
+        "last_trade": "2023-12-04",
+        "purchases": "1",
+        "sales": "23",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "24",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "6",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "curtis",
+        "bioguide": "C001114",
+        "member": "John R. Curtis",
+        "chamber": "Senate",
+        "state": "UT",
+        "party": "R",
+        "employers": "1",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "6250.00",
+        "campaign_usd": "0.00",
+        "leadership_usd": "6250.00",
+        "gifts": "9",
+        "largest_employer": "Comcast",
+        "largest_employer_usd": "6250.00"
       }
     ],
     "network-index": [
@@ -366,6 +446,25 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "curtis",
+        "member": "John R. Curtis",
+        "bioguide": "C001114",
+        "chamber": "Senate",
+        "state": "UT",
+        "party": "R",
+        "posts": "1",
+        "subjects": "AI | AI safety and safeguards",
+        "on_ai_chips_china": "true",
+        "any_gift": "false",
+        "categories": "0",
+        "employee_usd": "0.00",
+        "pac_usd": "0.00",
+        "lobbyist_usd": "0.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [

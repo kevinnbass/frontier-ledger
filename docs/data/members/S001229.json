@@ -225,6 +225,56 @@
         "amazon_pac_usd": "2000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "shreve",
+        "bioguide": "S001229",
+        "member": "Jefferson Shreve",
+        "chamber": "House",
+        "state": "IN",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-09-25",
+        "last_gift": "2026-09-25"
+      },
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "shreve",
+        "bioguide": "S001229",
+        "member": "Jefferson Shreve",
+        "chamber": "House",
+        "state": "IN",
+        "party": "R",
+        "campaign_usd": "0.06",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-07-07",
+        "last_gift": "2025-07-07"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "shreve",
+        "bioguide": "S001229",
+        "member": "Jefferson Shreve",
+        "chamber": "House",
+        "state": "IN",
+        "party": "R",
+        "campaign_usd": "0.50",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "givers": "4",
+        "first_gift": "2025-04-17",
+        "last_gift": "2026-08-11"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "S001229",
@@ -320,6 +370,51 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908835462",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00870949/2022660/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00870949"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "S001229",
+        "member_key": "shreve",
+        "member": "Jefferson Shreve",
+        "chamber": "House",
+        "party": "R",
+        "state": "IN",
+        "trades": "57",
+        "companies": "20",
+        "company_names": "AMD; Applied Materials; Nvidia; Oracle; Apple; Broadcom; Lam Research; Microsoft; Arista; Meta; Salesforce; Alphabet; Intel; Qualcomm; Amazon; IBM; Micron; Palantir; Snowflake; Tesla",
+        "first_trade": "2025-02-24",
+        "last_trade": "2025-05-12",
+        "purchases": "21",
+        "sales": "36",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "57",
+        "owner_not_stated": "0",
+        "reports": "4",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "shreve",
+        "bioguide": "S001229",
+        "member": "Jefferson Shreve",
+        "chamber": "House",
+        "state": "IN",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "3500.56",
+        "campaign_usd": "3500.56",
+        "leadership_usd": "0.00",
+        "gifts": "9",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "3500.00"
       }
     ],
     "network-index": [

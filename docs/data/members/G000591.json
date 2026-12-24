@@ -127,6 +127,40 @@
         "amazon_pac_usd": "4500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "guest",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "chamber": "House",
+        "state": "MS",
+        "party": "R",
+        "campaign_usd": "750.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-09-30",
+        "last_gift": "2025-09-30"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "guest",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "chamber": "House",
+        "state": "MS",
+        "party": "R",
+        "campaign_usd": "2250.00",
+        "leadership_usd": "0.00",
+        "gifts": "5",
+        "givers": "5",
+        "first_gift": "2025-09-10",
+        "last_gift": "2025-10-09"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "G000591",
@@ -134,6 +168,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "chamber": "House",
+        "party": "R",
+        "state": "MS",
+        "trades": "10",
+        "companies": "7",
+        "company_names": "Amazon; Nvidia; Tesla; Apple; Arista; Microsoft; Oracle",
+        "first_trade": "2023-08-07",
+        "last_trade": "2024-11-08",
+        "purchases": "10",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "8",
+        "owner_dependent_child": "2",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "4",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "guest",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "chamber": "House",
+        "state": "MS",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "3000.00",
+        "campaign_usd": "3000.00",
+        "leadership_usd": "0.00",
+        "gifts": "6",
+        "largest_employer": "Amazon",
+        "largest_employer_usd": "2250.00"
       }
     ],
     "network-index": [

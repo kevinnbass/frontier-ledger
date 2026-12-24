@@ -571,6 +571,24 @@
         "date": "2025-06-11"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "schatz",
+        "member": "Brian Schatz",
+        "bioguide": "S001194",
+        "state": "HI",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Cosponsor",
+        "cosponsored": "2025-06-16",
+        "cosponsored_label": "June 16, 2025",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "S001194",
@@ -1446,6 +1464,165 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "57500.00",
+        "leadership_usd": "5000.00",
+        "gifts": "17",
+        "givers": "10",
+        "first_gift": "2025-08-28",
+        "last_gift": "2026-07-08"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "100.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-03",
+        "last_gift": "2025-02-03"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "1375.00",
+        "leadership_usd": "8000.00",
+        "gifts": "7",
+        "givers": "7",
+        "first_gift": "2025-01-01",
+        "last_gift": "2026-03-24"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "150.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-02-03",
+        "last_gift": "2025-02-04"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "710.00",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "givers": "4",
+        "first_gift": "2025-02-03",
+        "last_gift": "2026-06-22"
+      },
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "7.70",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-04",
+        "last_gift": "2025-02-04"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "21250.00",
+        "leadership_usd": "2500.00",
+        "gifts": "23",
+        "givers": "20",
+        "first_gift": "2025-02-22",
+        "last_gift": "2026-03-23"
+      },
+      {
+        "employer": "Intel",
+        "employer_key": "intel",
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-05",
+        "last_gift": "2026-10-05"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "schatz",
+        "member": "Brian Schatz",
+        "bioguide": "S001194",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "first_personal_date": "2025-08-28",
+        "first_personal_label": "Aug. 28, 2025",
+        "first_personal_committee": "SCHATZ FOR SENATE",
+        "first_personal_filing": "FEC-1920399",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00540732/1920399/",
+        "first_pac_date": "2026-08-06",
+        "first_pac_committee": "SCHATZ FOR SENATE",
+        "first_pac_filing": "FEC-2013792",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2013792/",
+        "days_personal_before_pac": "343",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2025-08-28",
+        "corrected_days": "343",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "Aug. 28, 2025",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00540732/1920399/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "true",
+        "first_reported_pac_date": "2026-08-06"
+      }
+    ],
     "giving-candidates": [
       {
         "candidate_id": "S4HI00136",
@@ -2225,6 +2402,41 @@
         "pac_usd": "3500",
         "lobbyist_usd": "1500",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "schatz",
+        "bioguide": "S001194",
+        "member": "Brian Schatz",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "employers": "8",
+        "employers_200": "5",
+        "employers_1000": "4",
+        "committees_usd": "97592.70",
+        "campaign_usd": "82092.70",
+        "leadership_usd": "15500.00",
+        "gifts": "56",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "62500.00"
+      }
+    ],
+    "model-testing-bills-gifts": [
+      {
+        "member_key": "schatz",
+        "member": "Brian Schatz",
+        "bioguide": "S001194",
+        "chamber": "Senate",
+        "state": "HI",
+        "party": "D",
+        "bills": "S. 5576",
+        "power": "Access before release",
+        "employee_usd": "62500.00",
+        "employee_gifts": "18",
+        "pac_usd": "3500.00",
+        "lobbyist_usd": "1500.00"
       }
     ],
     "network-index": [

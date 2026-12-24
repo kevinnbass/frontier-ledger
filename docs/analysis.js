@@ -109,7 +109,7 @@ function featureLink(story,full=false){
 function analysisPage(){
   setTitle('Analysis');
   return container(headline('Stories from the filings','Analysis','Explore the patterns behind the totals. Each story links to the members, records and methods used in the comparison.',inIndustry()?'':[link('ledger','Explore the filings','btn primary')])+
-    releaseLine()+gallery()+briefsGroup()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
+    briefsTop()+releaseLine()+gallery()+briefsGroup()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
 }
 const prose=(...para)=>`<div class="prose">${para.map(t=>`<p>${t}</p>`).join('')}</div>`;
 const subhead=title=>`<h2 class="story-heading">${esc(title)}</h2>`;

@@ -118,6 +118,40 @@
         "amazon_pac_usd": "2000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "meuser",
+        "bioguide": "M001204",
+        "member": "Daniel Meuser",
+        "chamber": "House",
+        "state": "PA",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-11-19",
+        "last_gift": "2025-11-19"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "meuser",
+        "bioguide": "M001204",
+        "member": "Daniel Meuser",
+        "chamber": "House",
+        "state": "PA",
+        "party": "R",
+        "campaign_usd": "20.82",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-06",
+        "last_gift": "2026-10-06"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "M001204",
@@ -125,6 +159,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "M001204",
+        "member_key": "meuser",
+        "member": "Daniel Meuser",
+        "chamber": "House",
+        "party": "R",
+        "state": "PA",
+        "trades": "25",
+        "companies": "6",
+        "company_names": "Nvidia; Alphabet; Apple; Microsoft; Qualcomm; SpaceX",
+        "first_trade": "2023-05-05",
+        "last_trade": "2026-10-27",
+        "purchases": "1",
+        "sales": "24",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "20",
+        "owner_dependent_child": "5",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "14",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "meuser",
+        "bioguide": "M001204",
+        "member": "Daniel Meuser",
+        "chamber": "House",
+        "state": "PA",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "3520.82",
+        "campaign_usd": "3520.82",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "largest_employer": "Google",
+        "largest_employer_usd": "3500.00"
       }
     ],
     "network-index": [

@@ -225,6 +225,56 @@
         "amazon_pac_usd": "2000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "fleischmann",
+        "bioguide": "F000459",
+        "member": "Charles J. \"Chuck\" Fleischmann",
+        "chamber": "House",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-06-09",
+        "last_gift": "2026-06-09"
+      },
+      {
+        "employer": "Goldman Sachs",
+        "employer_key": "goldman_sachs",
+        "member_key": "fleischmann",
+        "bioguide": "F000459",
+        "member": "Charles J. \"Chuck\" Fleischmann",
+        "chamber": "House",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "1875.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-17",
+        "last_gift": "2025-01-17"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "fleischmann",
+        "bioguide": "F000459",
+        "member": "Charles J. \"Chuck\" Fleischmann",
+        "chamber": "House",
+        "state": "TN",
+        "party": "R",
+        "campaign_usd": "25.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-10-19",
+        "last_gift": "2025-10-19"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "F000459",
@@ -320,6 +370,51 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607219894391648",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00461822/2000966/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00461822"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "F000459",
+        "member_key": "fleischmann",
+        "member": "Charles J. \"Chuck\" Fleischmann",
+        "chamber": "House",
+        "party": "R",
+        "state": "TN",
+        "trades": "1",
+        "companies": "1",
+        "company_names": "Snowflake",
+        "first_trade": "2024-07-09",
+        "last_trade": "2024-07-09",
+        "purchases": "1",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "1",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "fleischmann",
+        "bioguide": "F000459",
+        "member": "Charles J. \"Chuck\" Fleischmann",
+        "chamber": "House",
+        "state": "TN",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "2",
+        "employers_1000": "2",
+        "committees_usd": "5400.00",
+        "campaign_usd": "5400.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "3500.00"
       }
     ],
     "network-index": [

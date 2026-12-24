@@ -108,6 +108,40 @@
         "amazon_pac_usd": "1000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "wied",
+        "bioguide": "W000829",
+        "member": "Tony Wied",
+        "chamber": "House",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "18.75",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2026-03-17",
+        "last_gift": "2026-07-17"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "wied",
+        "bioguide": "W000829",
+        "member": "Tony Wied",
+        "chamber": "House",
+        "state": "WI",
+        "party": "R",
+        "campaign_usd": "23.75",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-10-30",
+        "last_gift": "2025-10-30"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "W000829",
@@ -115,6 +149,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "chamber": "House",
+        "party": "R",
+        "state": "WI",
+        "trades": "22",
+        "companies": "8",
+        "company_names": "Salesforce; Lam Research; AMD; Arista; Amazon; Broadcom; Microsoft; Micron",
+        "first_trade": "2025-02-28",
+        "last_trade": "2026-11-09",
+        "purchases": "7",
+        "sales": "15",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "22",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "10",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "wied",
+        "bioguide": "W000829",
+        "member": "Tony Wied",
+        "chamber": "House",
+        "state": "WI",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "42.50",
+        "campaign_usd": "42.50",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "largest_employer": "AT&T",
+        "largest_employer_usd": "23.75"
       }
     ],
     "network-index": [

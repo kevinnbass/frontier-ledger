@@ -169,6 +169,23 @@
         "date": "2025-07-16"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "lankford",
+        "member": "James Lankford",
+        "bioguide": "L000575",
+        "state": "OK",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-03-25",
@@ -262,6 +279,56 @@
         "amazon_pac_usd": "8500.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "lankford",
+        "bioguide": "L000575",
+        "member": "James Lankford",
+        "chamber": "Senate",
+        "state": "OK",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "3000.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-25",
+        "last_gift": "2026-03-25"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "lankford",
+        "bioguide": "L000575",
+        "member": "James Lankford",
+        "chamber": "Senate",
+        "state": "OK",
+        "party": "R",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-04-02",
+        "last_gift": "2025-04-02"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "lankford",
+        "bioguide": "L000575",
+        "member": "James Lankford",
+        "chamber": "Senate",
+        "state": "OK",
+        "party": "R",
+        "campaign_usd": "2.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-03-25",
+        "last_gift": "2025-03-25"
+      }
+    ],
     "giving-lines": [
       {
         "line_no": "255",
@@ -314,6 +381,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "2500",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "lankford",
+        "bioguide": "L000575",
+        "member": "James Lankford",
+        "chamber": "Senate",
+        "state": "OK",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "2",
+        "employers_1000": "2",
+        "committees_usd": "4002.00",
+        "campaign_usd": "1002.00",
+        "leadership_usd": "3000.00",
+        "gifts": "4",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "3000.00"
       }
     ],
     "network-index": [

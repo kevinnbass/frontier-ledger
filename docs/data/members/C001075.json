@@ -234,6 +234,23 @@
         "date": "2025-10-09"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "cassidy",
+        "member": "Bill Cassidy",
+        "bioguide": "C001075",
+        "state": "LA",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-03-14",
@@ -297,6 +314,136 @@
         "microsoft_pac_usd": "0.00",
         "goldman_sachs_pac_usd": "0.00",
         "amazon_pac_usd": "2500.00"
+      }
+    ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-03-14",
+        "last_gift": "2026-03-14"
+      },
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "0.50",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-05-01",
+        "last_gift": "2026-05-01"
+      },
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "2969.70",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-05-02",
+        "last_gift": "2025-05-07"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "1500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-03-07",
+        "last_gift": "2025-03-07"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "15.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-02-16",
+        "last_gift": "2025-11-04"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "1.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-15",
+        "last_gift": "2025-02-15"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "0.25",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-21",
+        "last_gift": "2025-01-21"
+      },
+      {
+        "employer": "Pfizer",
+        "employer_key": "pfizer",
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "campaign_usd": "7000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-04-04",
+        "last_gift": "2025-04-04"
       }
     ],
     "giving-candidates": [
@@ -411,6 +558,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "cassidy",
+        "bioguide": "C001075",
+        "member": "Bill Cassidy",
+        "chamber": "Senate",
+        "state": "LA",
+        "party": "R",
+        "employers": "8",
+        "employers_200": "4",
+        "employers_1000": "4",
+        "committees_usd": "14986.45",
+        "campaign_usd": "14986.45",
+        "leadership_usd": "0.00",
+        "gifts": "10",
+        "largest_employer": "Pfizer",
+        "largest_employer_usd": "7000.00"
       }
     ],
     "network-index": [

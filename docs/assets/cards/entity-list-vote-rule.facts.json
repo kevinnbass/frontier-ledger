@@ -1,0 +1,162 @@
+{
+ "card": "entity-list-vote-rule",
+ "files_read": {
+  "data/tables/entity-list-november-additions.csv": "60a66f85e83eb484d4d15fdc0de1020c61f3292397c48df59c1f13da2b5c668a",
+  "data/tables/entity-list-vote-rule.csv": "38b2c3f5b669b6e46f0e3a951bf434d2e08ee29c692e6463ae792cd456675681"
+ },
+ "texts": [
+  "Entity List",
+  "Adding a firm takes a majority vote. Removing it takes a unanimous one",
+  "7",
+  "firms added to the export control list, effective Nov. 23, 2026",
+  "To do this",
+  "The committee vote must be",
+  "Add an entry",
+  "Majority",
+  "Remove an entry",
+  "Unanimous",
+  "Change an entry",
+  "Unanimous",
+  "Commerce leads the committee. State, Defense and Energy vote too, and Treasury where appropriate. An agency that disagrees can appeal, up to the President.",
+  "Federal Register notice and export control regulations.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "entity-list-november-additions",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "eff": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "entity-list-november-additions",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "arithmetic": "the one value of effective"
+  },
+  "printed": {
+   "value": "2026-11-25",
+   "format": "date",
+   "shown": "Nov. 25, 2026",
+   "source": "entity-list-november-additions",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "arithmetic": "the one value of source_date"
+  },
+  "mega": {
+   "value": 3,
+   "format": "cwords",
+   "shown": "Three",
+   "source": "entity-list-november-additions",
+   "rows": [
+    "2",
+    "5",
+    "7"
+   ],
+   "arithmetic": "count of rows over rows where {\"megaspeed_in_name\": \"true\"}"
+  },
+  "notice": {
+   "value": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+   "format": "raw",
+   "shown": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/pdf/2026-23999.pdf",
+   "source": "entity-list-november-additions",
+   "rows": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "arithmetic": "the one value of source_url"
+  },
+  "r1.step": {
+   "value": "Add an entry",
+   "format": "raw",
+   "shown": "Add an entry",
+   "source": "entity-list-vote-rule",
+   "rows": [
+    "V4"
+   ],
+   "arithmetic": "column step of row 1 in the table's order"
+  },
+  "r1.vote_needed": {
+   "value": "Majority",
+   "format": "raw",
+   "shown": "Majority",
+   "source": "entity-list-vote-rule",
+   "rows": [
+    "V4"
+   ],
+   "arithmetic": "column vote_needed of row 1 in the table's order"
+  },
+  "r2.step": {
+   "value": "Remove an entry",
+   "format": "raw",
+   "shown": "Remove an entry",
+   "source": "entity-list-vote-rule",
+   "rows": [
+    "V5"
+   ],
+   "arithmetic": "column step of row 2 in the table's order"
+  },
+  "r2.vote_needed": {
+   "value": "Unanimous",
+   "format": "raw",
+   "shown": "Unanimous",
+   "source": "entity-list-vote-rule",
+   "rows": [
+    "V5"
+   ],
+   "arithmetic": "column vote_needed of row 2 in the table's order"
+  },
+  "r3.step": {
+   "value": "Change an entry",
+   "format": "raw",
+   "shown": "Change an entry",
+   "source": "entity-list-vote-rule",
+   "rows": [
+    "V6"
+   ],
+   "arithmetic": "column step of row 3 in the table's order"
+  },
+  "r3.vote_needed": {
+   "value": "Unanimous",
+   "format": "raw",
+   "shown": "Unanimous",
+   "source": "entity-list-vote-rule",
+   "rows": [
+    "V6"
+   ],
+   "arithmetic": "column vote_needed of row 3 in the table's order"
+  }
+ }
+}

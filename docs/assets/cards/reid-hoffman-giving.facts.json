@@ -1,0 +1,368 @@
+{
+ "card": "reid-hoffman-giving",
+ "files_read": {
+  "data/tables/reid-hoffman-giving.csv": "9e7ac5cd36c7e3299976bb8567c02fe4a505eb32cbd46eae078b2fd021c19a8a"
+ },
+ "texts": [
+  "Political giving",
+  "Public filings show about $146.4 million in political gifts by Reid Hoffman",
+  "$133.0 million",
+  "to the Democratic side",
+  "$970,304",
+  "to the Republican side",
+  "Gifts on public record by kind of recipient, election cycles 2008 to 2026",
+  "To the Democratic side",
+  "To others",
+  "Super PACs",
+  "$59.8 million",
+  "Hybrid PACs",
+  "$36.8 million",
+  "State and local committees",
+  "$32.1 million",
+  "Joint fundraising committees",
+  "$6.9 million",
+  "Groups that report to the IRS",
+  "$5.1 million",
+  "Other kinds of recipient",
+  "$5.7 million",
+  "A public study of federal, state and IRS filings.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "given": {
+   "value": 146422412.29,
+   "format": "m1",
+   "shown": "$146.4 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of usd over rows where {\"money\": \"Given\"}"
+  },
+  "dem": {
+   "value": 133011582.88,
+   "format": "m1",
+   "shown": "$133.0 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of democratic_usd over rows where {\"money\": \"Given\"}"
+  },
+  "rep": {
+   "value": 970304.41,
+   "format": "dollars0",
+   "shown": "$970,304",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of republican_usd over rows where {\"money\": \"Given\"}"
+  },
+  "from": {
+   "value": "2008",
+   "format": "raw",
+   "shown": "2008",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs",
+    "Own campaign spending"
+   ],
+   "arithmetic": "the one value of first_cycle"
+  },
+  "to": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs",
+    "Own campaign spending"
+   ],
+   "arithmetic": "the one value of last_cycle"
+  },
+  "n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 146422412.29,
+   "format": "m1",
+   "shown": "$146.4 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of usd over all rows"
+  },
+  "part_total": {
+   "value": 133011582.88,
+   "format": "m1",
+   "shown": "$133.0 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs",
+    "Hybrid PACs",
+    "State and local committees",
+    "Joint fundraising committees",
+    "Groups that report to the IRS",
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of democratic_usd over all rows"
+  },
+  "bar1.label": {
+   "value": "Super PACs",
+   "format": "raw",
+   "shown": "Super PACs",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs"
+   ],
+   "arithmetic": "column kind of rank 1 by usd, descending"
+  },
+  "bar1.value": {
+   "value": 59806385.0,
+   "format": "m1",
+   "shown": "$59.8 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs"
+   ],
+   "arithmetic": "column usd"
+  },
+  "bar1.part": {
+   "value": 54131385.0,
+   "format": "m1",
+   "shown": "$54.1 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Super PACs"
+   ],
+   "arithmetic": "column democratic_usd"
+  },
+  "bar2.label": {
+   "value": "Hybrid PACs",
+   "format": "raw",
+   "shown": "Hybrid PACs",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Hybrid PACs"
+   ],
+   "arithmetic": "column kind of rank 2 by usd, descending"
+  },
+  "bar2.value": {
+   "value": 36826623.86,
+   "format": "m1",
+   "shown": "$36.8 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Hybrid PACs"
+   ],
+   "arithmetic": "column usd"
+  },
+  "bar2.part": {
+   "value": 36536623.86,
+   "format": "m1",
+   "shown": "$36.5 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Hybrid PACs"
+   ],
+   "arithmetic": "column democratic_usd"
+  },
+  "bar3.label": {
+   "value": "State and local committees",
+   "format": "raw",
+   "shown": "State and local committees",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "State and local committees"
+   ],
+   "arithmetic": "column kind of rank 3 by usd, descending"
+  },
+  "bar3.value": {
+   "value": 32064034.97,
+   "format": "m1",
+   "shown": "$32.1 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "State and local committees"
+   ],
+   "arithmetic": "column usd"
+  },
+  "bar3.part": {
+   "value": 28766005.56,
+   "format": "m1",
+   "shown": "$28.8 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "State and local committees"
+   ],
+   "arithmetic": "column democratic_usd"
+  },
+  "bar4.label": {
+   "value": "Joint fundraising committees",
+   "format": "raw",
+   "shown": "Joint fundraising committees",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Joint fundraising committees"
+   ],
+   "arithmetic": "column kind of rank 4 by usd, descending"
+  },
+  "bar4.value": {
+   "value": 6904171.62,
+   "format": "m1",
+   "shown": "$6.9 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Joint fundraising committees"
+   ],
+   "arithmetic": "column usd"
+  },
+  "bar4.part": {
+   "value": 6884171.62,
+   "format": "m1",
+   "shown": "$6.9 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Joint fundraising committees"
+   ],
+   "arithmetic": "column democratic_usd"
+  },
+  "bar5.label": {
+   "value": "Groups that report to the IRS",
+   "format": "raw",
+   "shown": "Groups that report to the IRS",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Groups that report to the IRS"
+   ],
+   "arithmetic": "column kind of rank 5 by usd, descending"
+  },
+  "bar5.value": {
+   "value": 5110399.0,
+   "format": "m1",
+   "shown": "$5.1 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Groups that report to the IRS"
+   ],
+   "arithmetic": "column usd"
+  },
+  "bar5.part": {
+   "value": 1559999.0,
+   "format": "m1",
+   "shown": "$1.6 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Groups that report to the IRS"
+   ],
+   "arithmetic": "column democratic_usd"
+  },
+  "others.n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "count of rows ranked below 5"
+  },
+  "others.value": {
+   "value": 5710797.84,
+   "format": "m1",
+   "shown": "$5.7 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of usd over rows ranked below 5"
+  },
+  "others.part": {
+   "value": 5133397.84,
+   "format": "m1",
+   "shown": "$5.1 million",
+   "source": "reid-hoffman-giving",
+   "rows": [
+    "Party committees",
+    "Federal candidates",
+    "Other federal committees",
+    "Other PACs"
+   ],
+   "arithmetic": "sum of democratic_usd over rows ranked below 5"
+  }
+ }
+}

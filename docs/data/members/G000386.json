@@ -140,6 +140,23 @@
         "date": "2025-07-08"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "grassley",
+        "member": "Chuck Grassley",
+        "bioguide": "G000386",
+        "state": "IA",
+        "party": "R",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2025-07-12",
@@ -245,6 +262,120 @@
         "microsoft_pac_usd": "0.00",
         "goldman_sachs_pac_usd": "0.00",
         "amazon_pac_usd": "0.00"
+      }
+    ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "0.00",
+        "leadership_usd": "10000.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-07-12",
+        "last_gift": "2025-07-17"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "72.75",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-10",
+        "last_gift": "2026-10-10"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "0.10",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-12-29",
+        "last_gift": "2025-12-29"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "7.08",
+        "leadership_usd": "0.00",
+        "gifts": "11",
+        "givers": "4",
+        "first_gift": "2025-04-13",
+        "last_gift": "2026-11-03"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "245.41",
+        "leadership_usd": "0.00",
+        "gifts": "14",
+        "givers": "7",
+        "first_gift": "2025-03-28",
+        "last_gift": "2026-09-30"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-02",
+        "last_gift": "2025-06-02"
+      },
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "campaign_usd": "20.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-11-26",
+        "last_gift": "2025-11-26"
       }
     ],
     "giving-lines": [
@@ -353,6 +484,25 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "1"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "grassley",
+        "bioguide": "G000386",
+        "member": "Chuck Grassley",
+        "chamber": "Senate",
+        "state": "IA",
+        "party": "R",
+        "employers": "7",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "10350.34",
+        "campaign_usd": "350.34",
+        "leadership_usd": "10000.00",
+        "gifts": "31",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "10000.00"
       }
     ],
     "network-index": [

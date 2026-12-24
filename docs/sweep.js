@@ -218,16 +218,7 @@ function tiesPage(){
     links([link('','The chamber of dots','textlink'),link('patterns','Money and actions','textlink'),link('network','Wider network','textlink')]));
 }
 const tiesSheets=sheet=>sheet('Records in full','One row per member per kind of record, both views of the chamber of dots.','records-in-full',tieRows(),tieCsv);
-// The industry front page: what the AI industry scope holds today.
-function industryPage(){
-  setTitle('The AI industry');
-  const story=id=>storyMap.get(id)?anchor(href('analysis/'+id),`<strong>${esc(storyMap.get(id).title)}</strong><small>${esc(storyMap.get(id).topic)}</small>`):'';
-  return container(headline('AI industry','The rules and the field',
-      'Compare personal gifts linked to '+numberWord(empAll().length)+' employers and see what companies gave to the 2025 inaugural committee.')+
-    `<nav class="deep-links front-sections" aria-label="AI industry pages">${[anchor(href('release'),'<strong>Rules</strong><small>Could a first release be stopped?</small>'),anchor(href('chips'),'<strong>Chips</strong><small>Exports to China</small>'),
-      anchor(href('bills'),'<strong>Bills in Congress</strong><small>'+esc(wordCount(laws.length,'bill'))+'</small>'),story('frontier'),story('evaluators'),anchor(href('methodology'),'<strong>Methodology</strong><small>How it is counted</small>')].join('')}</nav>`+
-    employersSection()+twoCompaniesSection()+inaugSection()+note('The scope switch at the top left returns to Anthropic and its network.'));
-}
+// The AI industry pages are drawn in industry.js; the blocks below stand on its tab Employees’ giving.
 // The two published employee series have one rule and their own period.
 // Each row stores two independent amounts in integer cents, with no ranking.
 const twoCompaniesTable='two-companies-by-member';
@@ -307,8 +298,6 @@ const empPicture=(file,alt)=>{
 const empTable=(name,label)=>external(briefData().base+'data/tables/'+name+'.md',label,'textlink');
 function employersSection(){
   const E=empData(),all=empAll(),first=all[0],second=all[1];
-  const m=E.byMonth,sum=(side)=>m.filter(r=>r.side===side).reduce((a,r)=>a+Math.round(Number(r.dollars_usd)*100),0)/100;
-  const lastQuarter=m.filter(r=>r.picture_row==='r3').map(r=>r.period).sort().at(-1);
   const common=E.perDonor.filter(r=>r.basis==='second'),a=common.find(r=>r.company==='Anthropic'),pool=common.find(r=>r.company.startsWith('pooled'));
   const largest=all.slice(0,3).map(r=>`<li><span>${esc(r.employer)}</span><b>${esc(empUsd(r.dollars_usd))}</b><span aria-hidden="true" class="em-track"><i style="width:${Number(r.dollars_usd)*100/Number(first.dollars_usd)}%"></i></span></li>`).join('');
   const fact=k=>esc(empFact(k));
@@ -336,7 +325,14 @@ function employersSection(){
     </div>
     <p class="em-detail">The study counted gifts dated ${fact('em13_period_from')} or later that filers itemized. It included campaign committees, leadership PACs and joint fundraisers tied to the ${fact('em13_members')} members serving on ${fact('em13_roster')}. The ${fact('em13_archive')} archive includes conduit reports through ${fact('em13_conduit')}. Other committees’ cutoff dates vary.</p>
     ${note('The comparison applies the same filing corrections across employers. Employer matching and refund checks varied. A name counts once per employer when its net total is positive. Shared names can merge people, and spelling differences can split them. '+empTable('average-per-donor','Download definitions and both published calculations')+' · '+external(empBlob('EM13/LIMITS.md'),'How the study counts donors','textlink'))}
-    ${band('Personal giving and company lobbying')}
+    </section>`;
+}
+// The two charts of the study as posted, on the AI industry overview
+function industryCharts(){
+  const E=empData(),fact=k=>esc(empFact(k));
+  const m=E.byMonth,sum=(side)=>m.filter(r=>r.side===side).reduce((a,r)=>a+Math.round(Number(r.dollars_usd)*100),0)/100;
+  const lastQuarter=m.filter(r=>r.picture_row==='r3').map(r=>r.period).sort().at(-1);
+  return `<section class="employers-giving" id="industry-charts">${band('Personal giving and company lobbying')}
     <div class="em-pair em-figures">
       ${empPicture('em12-money-by-month.png',empFact('em12_headline'))}
       <div><h3>Where the money went</h3>

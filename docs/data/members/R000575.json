@@ -819,6 +819,88 @@
         "amazon_pac_usd": "6000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "OpenAI",
+        "employer_key": "openai",
+        "member_key": "rogers",
+        "bioguide": "R000575",
+        "member": "Mike Rogers",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "6500.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2026-06-18",
+        "last_gift": "2026-09-29"
+      },
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "rogers",
+        "bioguide": "R000575",
+        "member": "Mike Rogers",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "35000.00",
+        "leadership_usd": "10000.00",
+        "gifts": "12",
+        "givers": "9",
+        "first_gift": "2026-05-18",
+        "last_gift": "2026-09-21"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "rogers",
+        "bioguide": "R000575",
+        "member": "Mike Rogers",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "1500.00",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "3",
+        "first_gift": "2026-04-29",
+        "last_gift": "2026-04-30"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "rogers",
+        "bioguide": "R000575",
+        "member": "Mike Rogers",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "5500.00",
+        "leadership_usd": "5750.00",
+        "gifts": "15",
+        "givers": "11",
+        "first_gift": "2025-02-18",
+        "last_gift": "2026-07-06"
+      },
+      {
+        "employer": "Goldman Sachs",
+        "employer_key": "goldman_sachs",
+        "member_key": "rogers",
+        "bioguide": "R000575",
+        "member": "Mike Rogers",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "campaign_usd": "1400.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-07-08",
+        "last_gift": "2025-08-12"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "R000575",
@@ -826,6 +908,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "55000.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "rogers",
+        "member": "Mike Rogers",
+        "bioguide": "R000575",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "first_personal_date": "2026-05-18",
+        "first_personal_label": "May 18, 2026",
+        "first_personal_committee": "MIKE ROGERS FOR CONGRESS",
+        "first_personal_filing": "FEC-1997075",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00367862/1997075/",
+        "first_pac_date": "2026-07-07",
+        "first_pac_committee": "MIKE ROGERS FOR CONGRESS",
+        "first_pac_filing": "FEC-2007147",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2007147/",
+        "days_personal_before_pac": "50",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2026-05-18",
+        "corrected_days": "50",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "May 18, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00367862/1997075/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-07-07"
       }
     ],
     "giving-candidates": [
@@ -1357,6 +1468,25 @@
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00367862"
       }
     ],
+    "members-by-employers": [
+      {
+        "member_key": "rogers",
+        "bioguide": "R000575",
+        "member": "Mike Rogers",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "employers": "5",
+        "employers_200": "5",
+        "employers_1000": "5",
+        "committees_usd": "65650.00",
+        "campaign_usd": "49900.00",
+        "leadership_usd": "15750.00",
+        "gifts": "34",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "45000.00"
+      }
+    ],
     "network-index": [
       {
         "id": "R000575",
@@ -1462,6 +1592,33 @@
         "records": "Bills in Anthropic’s lobbying reports",
         "count": "2",
         "open": "#/member/rogers?view=bills"
+      }
+    ],
+    "s6088-senators": [
+      {
+        "member_key": "rogers",
+        "member": "Mike Rogers",
+        "bioguide": "R000575",
+        "chamber": "House",
+        "state": "AL",
+        "party": "R",
+        "group": "Armed Services leader",
+        "anthropic_direct_usd": "45000.00",
+        "anthropic_joint_usd": "0.00",
+        "anthropic_usd": "45000.00",
+        "other_firms_direct_usd": "13500.00",
+        "other_firms_joint_usd": "0.00",
+        "other_firms_usd": "13500.00",
+        "anthropac_usd": "6500.00",
+        "other_pacs_usd": "7000.00",
+        "period_from": "2025-01-01",
+        "campaign_reports_through": "2026-11-23",
+        "leadership_reports_through": "2026-11-23",
+        "bill": "S. 6088",
+        "passed_senate": "2026-12-20",
+        "passed_house": "2026-12-21",
+        "house_yeas": "331",
+        "house_nays": "0"
       }
     ],
     "seats": [

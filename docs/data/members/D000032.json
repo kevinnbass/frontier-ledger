@@ -73,6 +73,56 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "donalds",
+        "bioguide": "D000032",
+        "member": "Byron Donalds",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "121.75",
+        "leadership_usd": "0.00",
+        "gifts": "14",
+        "givers": "2",
+        "first_gift": "2025-01-06",
+        "last_gift": "2025-08-20"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "donalds",
+        "bioguide": "D000032",
+        "member": "Byron Donalds",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "70.87",
+        "leadership_usd": "0.00",
+        "gifts": "16",
+        "givers": "6",
+        "first_gift": "2025-01-24",
+        "last_gift": "2025-02-28"
+      },
+      {
+        "employer": "Micron",
+        "employer_key": "micron",
+        "member_key": "donalds",
+        "bioguide": "D000032",
+        "member": "Byron Donalds",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "0.47",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-02-24",
+        "last_gift": "2025-02-24"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "D000032",
@@ -80,6 +130,51 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "D000032",
+        "member_key": "donalds",
+        "member": "Byron Donalds",
+        "chamber": "House",
+        "party": "R",
+        "state": "FL",
+        "trades": "17",
+        "companies": "8",
+        "company_names": "Alphabet; Amazon; Arista; Broadcom; Lam Research; Meta; Microsoft; Nvidia",
+        "first_trade": "2023-07-05",
+        "last_trade": "2025-08-07",
+        "purchases": "17",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "12",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "5",
+        "reports": "3",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "donalds",
+        "bioguide": "D000032",
+        "member": "Byron Donalds",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "employers": "3",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "193.09",
+        "campaign_usd": "193.09",
+        "leadership_usd": "0.00",
+        "gifts": "31",
+        "largest_employer": "Amazon",
+        "largest_employer_usd": "121.75"
       }
     ],
     "network-index": [

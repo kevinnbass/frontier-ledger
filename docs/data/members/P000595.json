@@ -550,6 +550,23 @@
         "date": "2025-07-31"
       }
     ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "peters-mi",
+        "member": "Gary C. Peters",
+        "bioguide": "P000595",
+        "state": "MI",
+        "party": "D",
+        "on_banking": "no",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2023-11-02",
@@ -601,6 +618,72 @@
         "amazon_pac_usd": "-5000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Google",
+        "employer_key": "google",
+        "member_key": "peters-mi",
+        "bioguide": "P000595",
+        "member": "Gary C. Peters",
+        "chamber": "Senate",
+        "state": "MI",
+        "party": "D",
+        "campaign_usd": "3.13",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-15",
+        "last_gift": "2025-01-15"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "peters-mi",
+        "bioguide": "P000595",
+        "member": "Gary C. Peters",
+        "chamber": "Senate",
+        "state": "MI",
+        "party": "D",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-17",
+        "last_gift": "2025-01-17"
+      },
+      {
+        "employer": "Lockheed Martin",
+        "employer_key": "lockheed_martin",
+        "member_key": "peters-mi",
+        "bioguide": "P000595",
+        "member": "Gary C. Peters",
+        "chamber": "Senate",
+        "state": "MI",
+        "party": "D",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-13",
+        "last_gift": "2025-01-13"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "peters-mi",
+        "bioguide": "P000595",
+        "member": "Gary C. Peters",
+        "chamber": "Senate",
+        "state": "MI",
+        "party": "D",
+        "campaign_usd": "15.00",
+        "leadership_usd": "2500.00",
+        "gifts": "3",
+        "givers": "2",
+        "first_gift": "2025-01-12",
+        "last_gift": "2025-04-10"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-748fa506-dd2a-4ef0-8f54-dcd19537defb-008-P000595",
@@ -646,6 +729,109 @@
         "pac_usd": "0",
         "lobbyist_usd": "550",
         "any_line": "1"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "P000595",
+        "member_key": "peters-mi",
+        "member": "Gary C. Peters",
+        "chamber": "Senate",
+        "party": "D",
+        "state": "MI",
+        "trades": "1",
+        "companies": "1",
+        "company_names": "Intel",
+        "first_trade": "2025-12-12",
+        "last_trade": "2025-12-12",
+        "purchases": "0",
+        "sales": "1",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "1",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "member-trade-reports-not-read": [
+      {
+        "report_id": "a801ab6e-6491-4775-8318-3ead166fd778",
+        "report_chamber": "Senate",
+        "bioguide": "P000595",
+        "member_key": "peters-mi",
+        "member": "Gary C. Peters",
+        "party": "D",
+        "state": "MI",
+        "report_date": "2024-01-25",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/a801ab6e-6491-4775-8318-3ead166fd778/"
+      },
+      {
+        "report_id": "1f48b3e2-dafe-4f0a-ab51-32cb30c9337b",
+        "report_chamber": "Senate",
+        "bioguide": "P000595",
+        "member_key": "peters-mi",
+        "member": "Gary C. Peters",
+        "party": "D",
+        "state": "MI",
+        "report_date": "2024-05-23",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/1f48b3e2-dafe-4f0a-ab51-32cb30c9337b/"
+      },
+      {
+        "report_id": "af3e4dec-0e1e-4833-9620-4f6c61523cfc",
+        "report_chamber": "Senate",
+        "bioguide": "P000595",
+        "member_key": "peters-mi",
+        "member": "Gary C. Peters",
+        "party": "D",
+        "state": "MI",
+        "report_date": "2024-08-05",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/af3e4dec-0e1e-4833-9620-4f6c61523cfc/"
+      },
+      {
+        "report_id": "f107eca1-7edb-4f5a-b81e-f4134df3b21b",
+        "report_chamber": "Senate",
+        "bioguide": "P000595",
+        "member_key": "peters-mi",
+        "member": "Gary C. Peters",
+        "party": "D",
+        "state": "MI",
+        "report_date": "2024-11-14",
+        "reason": "no trades in the source copy",
+        "period_from": "2023-01-01",
+        "coverage_to": "2026-09-09",
+        "report_url": "https://efdsearch.senate.gov/search/view/ptr/f107eca1-7edb-4f5a-b81e-f4134df3b21b/"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "peters-mi",
+        "bioguide": "P000595",
+        "member": "Gary C. Peters",
+        "chamber": "Senate",
+        "state": "MI",
+        "party": "D",
+        "employers": "4",
+        "employers_200": "1",
+        "employers_1000": "1",
+        "committees_usd": "2533.13",
+        "campaign_usd": "33.13",
+        "leadership_usd": "2500.00",
+        "gifts": "6",
+        "largest_employer": "Comcast",
+        "largest_employer_usd": "2515.00"
       }
     ],
     "network-index": [

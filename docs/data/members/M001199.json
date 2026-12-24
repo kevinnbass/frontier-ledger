@@ -644,6 +644,104 @@
         "amazon_pac_usd": "2000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "OpenAI",
+        "employer_key": "openai",
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "3500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-16",
+        "last_gift": "2026-10-16"
+      },
+      {
+        "employer": "Anthropic",
+        "employer_key": "anthropic",
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "40000.00",
+        "leadership_usd": "0.00",
+        "gifts": "8",
+        "givers": "6",
+        "first_gift": "2025-10-06",
+        "last_gift": "2026-05-11"
+      },
+      {
+        "employer": "JPMorgan Chase",
+        "employer_key": "jpmorgan_chase",
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "1000.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-10-17",
+        "last_gift": "2025-10-17"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "6650.00",
+        "leadership_usd": "100.00",
+        "gifts": "3",
+        "givers": "2",
+        "first_gift": "2025-07-23",
+        "last_gift": "2026-03-26"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "151.61",
+        "leadership_usd": "0.00",
+        "gifts": "4",
+        "givers": "3",
+        "first_gift": "2025-10-17",
+        "last_gift": "2026-09-28"
+      },
+      {
+        "employer": "AMD",
+        "employer_key": "amd",
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "campaign_usd": "1560.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-12-31",
+        "last_gift": "2025-12-31"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "M001199",
@@ -651,6 +749,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "57000.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "bioguide": "M001199",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "first_personal_date": "2025-10-06",
+        "first_personal_label": "Oct. 6, 2025",
+        "first_personal_committee": "MAST FOR CONGRESS",
+        "first_personal_filing": "FEC-1932456",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00632257/1932456/",
+        "first_pac_date": "2026-07-07",
+        "first_pac_committee": "MAST FOR CONGRESS",
+        "first_pac_filing": "FEC-2007147",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2007147/",
+        "days_personal_before_pac": "274",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2025-10-06",
+        "corrected_days": "274",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "Oct. 6, 2025",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00632257/1932456/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "true",
+        "first_reported_pac_date": "2026-07-07"
       }
     ],
     "giving-candidates": [
@@ -1111,6 +1238,51 @@
         "date": "2025-03-11",
         "context": "Brian Mast hosted a closed committee roundtable with Anthropic CEO Dario Amodei on DeepSeek, export controls and competition in AI. The House recap lists topics without giving a transcript.",
         "source": "https://www.majorityleader.gov/news/documentsingle.aspx?DocumentID=4453"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "party": "R",
+        "state": "FL",
+        "trades": "1",
+        "companies": "1",
+        "company_names": "Amazon",
+        "first_trade": "2024-03-04",
+        "last_trade": "2024-03-04",
+        "purchases": "1",
+        "sales": "0",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "1",
+        "owner_joint": "0",
+        "owner_trust": "0",
+        "owner_not_stated": "0",
+        "reports": "1",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "mast",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "employers": "6",
+        "employers_200": "5",
+        "employers_1000": "5",
+        "committees_usd": "52961.61",
+        "campaign_usd": "52861.61",
+        "leadership_usd": "100.00",
+        "gifts": "19",
+        "largest_employer": "Anthropic",
+        "largest_employer_usd": "40000.00"
       }
     ],
     "network-index": [

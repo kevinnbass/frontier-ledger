@@ -138,6 +138,72 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "gomez",
+        "bioguide": "G000585",
+        "member": "Jimmy Gomez",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "25.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-06-08",
+        "last_gift": "2025-06-08"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "gomez",
+        "bioguide": "G000585",
+        "member": "Jimmy Gomez",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "3001.85",
+        "leadership_usd": "0.00",
+        "gifts": "3",
+        "givers": "2",
+        "first_gift": "2025-02-07",
+        "last_gift": "2026-10-26"
+      },
+      {
+        "employer": "Apple",
+        "employer_key": "apple",
+        "member_key": "gomez",
+        "bioguide": "G000585",
+        "member": "Jimmy Gomez",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "550.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "2",
+        "first_gift": "2025-05-14",
+        "last_gift": "2025-12-18"
+      },
+      {
+        "employer": "Comcast",
+        "employer_key": "comcast",
+        "member_key": "gomez",
+        "bioguide": "G000585",
+        "member": "Jimmy Gomez",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "campaign_usd": "50.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-07-07",
+        "last_gift": "2025-07-07"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-9d59897f-3b63-4925-a25a-04c00cca62b8-010-G000585",
@@ -172,6 +238,25 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-9d59897f-3b63-4925-a25a-04c00cca62b8-010-G000585"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "gomez",
+        "bioguide": "G000585",
+        "member": "Jimmy Gomez",
+        "chamber": "House",
+        "state": "CA",
+        "party": "D",
+        "employers": "4",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "3626.85",
+        "campaign_usd": "3626.85",
+        "leadership_usd": "0.00",
+        "gifts": "7",
+        "largest_employer": "AT&T",
+        "largest_employer_usd": "3001.85"
       }
     ],
     "network-index": [

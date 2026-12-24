@@ -115,6 +115,45 @@
         "date": "2025-10-09"
       }
     ],
+    "bis-funding-vote": [
+      {
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "bioguide": "M001242",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "roster_order": "12",
+        "vote": "Yea",
+        "appropriations": "no",
+        "commerce_subcommittee": "no",
+        "senate_yeas": "82",
+        "senate_nays": "15",
+        "vote_date": "2026-01-15",
+        "roll_call": "11",
+        "bill": "H.R. 6938",
+        "congress": "119",
+        "vote_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.htm"
+      }
+    ],
+    "chip-bill-in-committee": [
+      {
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "bioguide": "M001242",
+        "state": "OH",
+        "party": "R",
+        "on_banking": "yes",
+        "committee_order": "12",
+        "role_on_bill": "Not listed",
+        "cosponsored_label": "Not a cosponsor",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bill_file_date": "2026-11-17",
+        "file_checked": "2026-12-23",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
+      }
+    ],
     "contributions": [
       {
         "date": "2026-01-25",
@@ -307,6 +346,144 @@
         "amazon_pac_usd": "0.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "9.18",
+        "leadership_usd": "0.00",
+        "gifts": "9",
+        "givers": "5",
+        "first_gift": "2025-01-09",
+        "last_gift": "2026-02-18"
+      },
+      {
+        "employer": "Microsoft",
+        "employer_key": "microsoft",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "10.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "givers": "1",
+        "first_gift": "2025-01-18",
+        "last_gift": "2025-02-18"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "75.64",
+        "leadership_usd": "0.00",
+        "gifts": "10",
+        "givers": "4",
+        "first_gift": "2025-11-21",
+        "last_gift": "2026-06-09"
+      },
+      {
+        "employer": "Walmart",
+        "employer_key": "walmart",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "79.66",
+        "leadership_usd": "0.00",
+        "gifts": "49",
+        "givers": "16",
+        "first_gift": "2025-01-02",
+        "last_gift": "2026-11-18"
+      },
+      {
+        "employer": "AT&T",
+        "employer_key": "att",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-04-28",
+        "last_gift": "2026-04-28"
+      },
+      {
+        "employer": "Nvidia",
+        "employer_key": "nvidia",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "25.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-05-12",
+        "last_gift": "2026-05-12"
+      },
+      {
+        "employer": "Qualcomm",
+        "employer_key": "qualcomm",
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "campaign_usd": "5.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-01-16",
+        "last_gift": "2025-01-16"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "bioguide": "M001242",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "first_personal_label": "None on file",
+        "first_pac_date": "2026-09-25",
+        "first_pac_committee": "BERNIE MORENO FOR SENATE",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "came_first": "No personal gift on file",
+        "corrected_first_personal_date": "2026-11-10",
+        "corrected_days": "-46",
+        "corrected_came_first": "AnthroPAC",
+        "corrected_first_personal_label": "Nov. 10, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00867010/2056716/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-09-25"
+      }
+    ],
     "giving-candidates": [
       {
         "candidate_id": "S4OH00192",
@@ -444,6 +621,25 @@
         "lobbyist_table_ends": "2026-06-30"
       }
     ],
+    "members-by-employers": [
+      {
+        "member_key": "moreno",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "employers": "7",
+        "employers_200": "0",
+        "employers_1000": "0",
+        "committees_usd": "209.48",
+        "campaign_usd": "209.48",
+        "leadership_usd": "0.00",
+        "gifts": "73",
+        "largest_employer": "Walmart",
+        "largest_employer_usd": "79.66"
+      }
+    ],
     "network-index": [
       {
         "id": "M001242",
@@ -458,6 +654,25 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "675304.24",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "posts-in-48-hours": [
+      {
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "bioguide": "M001242",
+        "chamber": "Senate",
+        "state": "OH",
+        "party": "R",
+        "posts": "1",
+        "subjects": "China and technology",
+        "on_ai_chips_china": "true",
+        "any_gift": "true",
+        "categories": "3",
+        "employee_usd": "16000.00",
+        "pac_usd": "3500.00",
+        "lobbyist_usd": "5000.00",
+        "accounts_checked": "All"
       }
     ],
     "records-in-full": [

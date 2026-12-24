@@ -583,6 +583,40 @@
         "amazon_pac_usd": "10000.00"
       }
     ],
+    "employer-gifts-by-member": [
+      {
+        "employer": "Boeing",
+        "employer_key": "boeing",
+        "member_key": "hill",
+        "bioguide": "H001072",
+        "member": "J. French Hill",
+        "chamber": "House",
+        "state": "AR",
+        "party": "R",
+        "campaign_usd": "250.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2026-10-20",
+        "last_gift": "2026-10-20"
+      },
+      {
+        "employer": "Amazon",
+        "employer_key": "amazon",
+        "member_key": "hill",
+        "bioguide": "H001072",
+        "member": "J. French Hill",
+        "chamber": "House",
+        "state": "AR",
+        "party": "R",
+        "campaign_usd": "1500.00",
+        "leadership_usd": "0.00",
+        "gifts": "1",
+        "givers": "1",
+        "first_gift": "2025-08-15",
+        "last_gift": "2025-08-15"
+      }
+    ],
     "energy-members": [
       {
         "bioguide": "H001072",
@@ -590,6 +624,35 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "34000.00"
+      }
+    ],
+    "first-gifts-by-member": [
+      {
+        "member_key": "hill",
+        "member": "J. French Hill",
+        "bioguide": "H001072",
+        "chamber": "House",
+        "state": "AR",
+        "party": "R",
+        "first_personal_date": "2026-09-10",
+        "first_personal_label": "Sept. 10, 2026",
+        "first_personal_committee": "TEAM HILL",
+        "first_personal_filing": "FEC-2026645",
+        "first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00773903/2026645/",
+        "first_pac_date": "2026-09-30",
+        "first_pac_committee": "IN THE ARENA PAC",
+        "first_pac_filing": "FEC-2031402",
+        "first_pac_url": "https://docquery.fec.gov/cgi-bin/forms/C00946111/2031402/",
+        "days_personal_before_pac": "20",
+        "came_first": "Personal gift",
+        "corrected_first_personal_date": "2026-09-10",
+        "corrected_days": "20",
+        "corrected_came_first": "Personal gift",
+        "corrected_first_personal_label": "Sept. 10, 2026",
+        "corrected_first_personal_url": "https://docquery.fec.gov/cgi-bin/forms/C00773903/2026645/",
+        "pac_registered": "2026-04-03",
+        "gift_before_registration": "false",
+        "first_reported_pac_date": "2026-09-30"
       }
     ],
     "giving-lines": [
@@ -865,6 +928,51 @@
         "additional_deduction_usd": "0.00",
         "methodology_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns",
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-3278b72e-4fd8-49ca-8496-e510e7db82a8-007-H001072"
+      }
+    ],
+    "member-ai-trades-by-member": [
+      {
+        "bioguide": "H001072",
+        "member_key": "hill",
+        "member": "J. French Hill",
+        "chamber": "House",
+        "party": "R",
+        "state": "AR",
+        "trades": "2",
+        "companies": "1",
+        "company_names": "Intel",
+        "first_trade": "2023-11-22",
+        "last_trade": "2025-06-23",
+        "purchases": "1",
+        "sales": "1",
+        "exchanges": "0",
+        "owner_self": "0",
+        "owner_spouse": "0",
+        "owner_dependent_child": "0",
+        "owner_joint": "0",
+        "owner_trust": "2",
+        "owner_not_stated": "0",
+        "reports": "2",
+        "kind_not_legible": "0"
+      }
+    ],
+    "members-by-employers": [
+      {
+        "member_key": "hill",
+        "bioguide": "H001072",
+        "member": "J. French Hill",
+        "chamber": "House",
+        "state": "AR",
+        "party": "R",
+        "employers": "2",
+        "employers_200": "2",
+        "employers_1000": "1",
+        "committees_usd": "1750.00",
+        "campaign_usd": "1750.00",
+        "leadership_usd": "0.00",
+        "gifts": "2",
+        "largest_employer": "Amazon",
+        "largest_employer_usd": "1500.00"
       }
     ],
     "network-index": [

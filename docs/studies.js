@@ -13,7 +13,7 @@ const studyDetails=[
   ['advisers','Government service','Who represented Anthropic in Washington?','Lobbying reports give a partial picture of government experience. An advisory council announced in 2025 is a separate roster.','Reports through Sep 2026'],
   ['pauses','Two policy debates','Who backed chip limits and called for data center restrictions?',`${titleLead(atlas.overlap.length)} members appear in the records on chip export limits and in a separate search for proposed limits on data centers. The evidence ranges from bill sponsorship to a local request.`,'Records through Dec 2026'],
   ['activity','AI legislation','How often did AI show up in Washington?','A decade of lobbying reports shows growing use of AI language. Another count follows AI measures introduced in the 119th Congress.','2016–25 filings · 2025–26 bills'],
-  ['states','Beyond Congress','Where the state money went',`The Democratic and Republican governors associations each received ${cash(atlas.associations.find(r=>r.name==='Democratic Governors Association').amount)} from Anthropic. Separate records cover employees’ personal giving and the Texas PAC.`,'Oct 2023 – Nov 2026'],
+  ['states','Beyond Congress','Where the state money went',`Anthropic gave ${cash(atlas.associations.find(r=>r.name==='Republican Governors Association').amount)} to the Republican Governors Association and ${cash(atlas.associations.find(r=>r.name==='Democratic Governors Association').amount)} to the Democratic one. Separate records cover employees’ personal giving and the Texas PAC.`,'Oct 2023 – Dec 2026'],
   ['letter','Public advocacy',`The ${atlas.signers.length} signatures on the Nvidia letter`,'A letter asked the Justice Department to examine Nvidia’s practices. See the signers’ stated affiliations and how the count changes with the definition of a funding connection.','Nov 18, 2026'],
   ['advocacy','Policy advocacy',`What ${titleNumber(unique(atlas.advocacy.filter(a=>a.kind!=='alternative').map(a=>a.org)).length)} groups published on chip controls`,`The source search found ${atlas.advocacy.filter(a=>a.kind!=='alternative').length} entries, from original articles to multiple signatures on a single letter. See how the comparison changes when you count only original pieces.`,'Oct 2023 – Dec 2026'],
   ['journalism','Reporting and grants','What a byline can tell us',`Two writers who held Tarbell fellowships earned credits on ${atlas.timePages.filter(p=>p.selected).length} of TIME’s ${atlas.timePages.length} profile pages. A second set of records tracks fellowships, newsroom grants and coverage of Nvidia.`,'Aug – Nov 2026'],
@@ -322,7 +322,18 @@ const stateKinds={state:'State politics',ballot:'Ballot measures',g527:'Section 
 const stateJump=(payer,q,title)=>link('analysis/states',title,'textlink',{payer,q,section:'entries'});
 const stateInput='data/inputs/congress/research/money-trace-20261126/';
 const alaskaStatement='https://elections.alaska.gov/doc/oep/2026/KREISS-TOMKINS,%20JONATHAN%20S.%20JKT_Gov_Eng_06.26.26-PWeb.pdf';
-const stateSource=r=>r.detail?repoPath(assoc,stateInput+(r.payer==='people'?'donor_state.tsv':'outside/company_read.tsv'))+'#L'+r.detail:repoPath(assoc,'tables/state_lines.tsv')+'#L'+r.row;
+// Register lines the study's table lacks, added by this site (tools/state_additions.py).
+const stateAdded={joined:'Second of two equal payments in the register',late:'Payment the study’s table lacks',refund:'Refund of a payment in the study’s table, under that payment’s date',new:'Payment after the study’s last date'};
+const stateNote=()=>{
+  const own=atlas.stateLines.filter(r=>r.payer==='company'), more=own.filter(r=>r.added), of=k=>more.filter(r=>r.added===k);
+  const twice=of('joined'), rest=more.filter(r=>r.added!=='joined'), days=rest.map(r=>r.date).sort(), before=sum(own.filter(r=>!r.added));
+  const was=name=>cash(sum(own.filter(r=>!r.added&&r.recipient.startsWith(name))));
+  return `<b>Corrected on Dec. 23, 2026.</b> Florida’s register lists ${titleNumber(twice.length*2)} payments of ${cash(twice[0].amount)} that the study’s table had joined into ${titleNumber(twice.length)}: `+
+    twice.map(r=>titleNumber(2)+' to '+(r.recipient.startsWith('Republican Party')?'the ':'')+esc(r.recipient)+' on '+date(r.date)).join(' and ')+`. This page now counts each one, so the company’s Florida total goes from ${cash(atlas.floridaGifts.before)} to ${cash(atlas.floridaGifts.after)}. `+
+    `It also adds ${count(rest.length)} entries the table lacks, dated ${date(days[0])} to ${date(days[days.length-1])}, for ${cash(sum(rest))} after ${titleNumber(of('refund').length)} refunds. The company total goes from ${cash(before)} to ${cash(sum(own))}. The added Washington entries link to the report itself. The others link to the register’s search or download page.</p><p>Entries after Nov. 17, 2026 come from Illinois and Washington. Other registers were not all searched to the same date. The study’s own table still shows ${was('Republican Governors Association')} for the Republican Governors Association and ${was('Democratic Legislative Campaign Committee')} for the Democratic Legislative Campaign Committee.`;
+};
+const stateOpen=()=>`<b>Not counted.</b> GOPAC, a national Republican group, reports ${cash(atlas.stateOpen.gopac)} in 2026 from a contributor named Anthropic at an address in Tallahassee, Fla. The six national groups on this page list the company at San Francisco addresses. ActBlue’s nonfederal committee reports ${cash(atlas.stateOpen.actblue)} on ${date(atlas.stateOpen.actblueDate)} under the company’s name and San Francisco address. ActBlue passes gifts on to other groups, and its report does not name the final recipient.`;
+const stateSource=r=>r.source?r.source:r.detail?repoPath(assoc,stateInput+(r.payer==='people'?'donor_state.tsv':'outside/company_read.tsv'))+'#L'+r.detail:repoPath(assoc,'tables/state_lines.tsv')+'#L'+r.row;
 const stateSearch=r=>norm([r.recipient,r.date,r.giver,r.area,r.transfer,r.governor?'Governor':''].join(' '));
 const stateNamesFiled=Array.from(groupBy(atlas.stateLines,r=>r.payer+'|'+r.recipient),([_,rs])=>({name:rs[0].recipient,payer:rs[0].payer,n:rs.length,search:norm(rs[0].recipient)}));
 const namedCampaigns={'BLACKBURN, MARSHA':'B001243','Klobuchar, Amy Gov Committee':'K000367','Becerra for Governor 2026':'B000287','Katie Porter for Governor 2026':'P000618','BENNET FOR GOVERNOR':'B001267','Re-Elect Scott Wiener for State Senate 2024':'CAND:H8CA11116'};
@@ -332,7 +343,7 @@ function statesStudy(){
   const rows=base.filter(r=>(!query.type||r.kind===query.type||query.type==='governor'&&r.governor)&&matches(stateSearch(r),query.q));
   const pg=pagination(rows.length,14);
   const lines=pg.take(sorted(rows,r=>r.date)).map(r=>{
-    const extra=r.giver?[r.giver,r.area.split(';').join(' / '),r.governor?'Governor campaign':''].filter(Boolean).join(' · '):r.transfer?'Into the company’s own PAC in '+r.transfer:'';
+    const extra=r.giver?[r.giver,r.area.split(';').join(' / '),r.governor?'Governor campaign':''].filter(Boolean).join(' · '):r.transfer?'Into the company’s own PAC in '+r.transfer:r.added?stateAdded[r.added]+' · Added Dec. 23, 2026':'';
     return [(r.org?orgLink(r.org):esc(r.recipient))+(extra?caption(esc(extra)):''),external(stateSource(r),date(r.date)),cash(r.amount)];
   });
   const governors=Array.from(groupBy(atlas.stateLines.filter(r=>r.governor),'recipient'),([name,entries])=>({name,sub:fullNames[entries[0].area]+' · '+wordCount(entries.length,'entry','entries'),href:href('analysis/states',{payer:'people',q:name,section:'entries'}),n:sum(entries)}));
@@ -344,6 +355,7 @@ function statesStudy(){
       const tx=atlas.stateLines.filter(x=>x.payer===key);
       return entry(title,cash(sum(tx)),wordCount(tx.length,'entry','entries'));
     }),'state-sums')+
+    note(stateNote())+note(stateOpen())+
     note('The company column includes $530,000 to its own Tennessee PAC and $82,000 to its Georgia PAC. The study counts those transfers once. For Texas it counts the PAC’s payments and leaves out personal transfers into that PAC. Keep these figures separate from the congressional total.')+
     articleView('Company money to six national groups',rankRows(graph,{c:'lobbyist'}),'Section 527 receipts in the company series, grouped by recipient. Open a group for its tax identifier and the contribution dates.')+
     articleView('Individual gifts to campaigns for governor',rankRows(descending(governors,r=>r.n)),
@@ -360,7 +372,7 @@ function statesStudy(){
     (rows.length?stats([entry('Selected amount',cash(sum(rows)),statePayers[k]),entry('Recipient names',count(top.length),'Separate spellings')])+
       (top.length>1?details('Largest recipient names in this selection',rankRows(descending(top,r=>r.n).slice(0,8))):'')+
       labeledRows(lines,['Recipient','Source date','Amount'],'three-list state-list')+pg.html:noResults('analysis/states'))+
-    note('Each row keeps the name in the published table. Variants can refer to the same entity. Negative rows reduce the net amount. An employer field cannot establish that a company directed a gift.')+
+    note('Each row keeps the name in the published table or, for an added entry, in the register. Variants can refer to the same entity. Negative rows reduce the net amount. An employer field cannot establish that a company directed a gift.')+
     sourceLinks([ref(assoc,'All state entries','tables/state_lines.tsv'),ref(assoc,'Section 527 groups','tables/company_527.tsv'),ref(assoc,'Individual filings',stateInput+'donor_state.tsv'),ref(assoc,'State coverage',stateInput+'donor_state_searchable.tsv'),ref(assoc,'Company and PAC records',stateInput+'outside/company_read.tsv'),ref(assoc,'Counting rules','docs/METHOD.md'),storyLink('public-first','Public First Action'),orgLink('anthropac')]);
 }
 
@@ -534,7 +546,7 @@ const lobbyCsv=r=>({lobbyist_id:r.id,name:r.name,organization_id:r.org,registran
 const crossRows=rows=>rows.flatMap(r=>r.evidence.map(t=>({bioguide:r.b,member:members.get(r.b).name,chip_record:r.chip,type:pauseLabels[t.kind],data_center_record:t.record,post:t.source})));
 const yearCsv=r=>({year:r.year,clients_either:r.clients,reports_either:r.reports,clients_phrase:r.clients_by_the_two_words,reports_phrase:r.reports_by_the_two_words});
 const quarterCsv=r=>({quarter:r.quarter,all_measures:r.total,ai_titles:r.ai,democratic:r.d,republican:r.r,independent:r.i,partial_through:r.quarter==='2026-Q4'?'2026-12-04':''});
-const stateCsv=r=>({date:r.date,source:statePayers[r.payer],category:stateKinds[r.kind],recipient:r.recipient,amount_usd:amountText(r.amount),organization_id:r.org,giver_as_filed:r.giver,employer_as_filed:r.employer,register:r.area,governor_campaign:r.governor,company_to_own_pac:r.transfer,office:r.office,election:r.race,detail:stateSource(r),row:repoPath(assoc,'tables/state_lines.tsv')+'#L'+r.row});
+const stateCsv=r=>({date:r.date,source:statePayers[r.payer],category:stateKinds[r.kind],recipient:r.recipient,amount_usd:amountText(r.amount),organization_id:r.org,giver_as_filed:r.giver,employer_as_filed:r.employer,register:r.area,governor_campaign:r.governor,company_to_own_pac:r.transfer,office:r.office,election:r.race,detail:stateSource(r),row:r.source||repoPath(assoc,'tables/state_lines.tsv')+'#L'+r.row,added:r.added?stateAdded[r.added]:''});
 const signerCsv=r=>({name:r.name,role:r.title,as_printed:r.group,organization_id:r.org,classification:signatureLabels[r.scope],letter:atlas.letterUrl});
 const actionCsv=r=>({organization_id:r.org,organization:orgMap.get(r.org).name,date:r.date,type:actionTypes[r.kind],included:r.kind!=='alternative',title:r.title,url:r.link});
 const timeCsv=r=>({date:r.date,title:r.title,writers:arrText(r.authors),booth_or_pillay:r.selected,url:r.link});

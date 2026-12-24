@@ -1,0 +1,261 @@
+{
+ "card": "nvidia-ecosystem-warning",
+ "files_read": {
+  "data/tables/nvidia-ecosystem-warning.csv": "49e77c3e40becadcae2398ab71f010dbc08dae9e2b81bfb96a8828be62632b94"
+ },
+ "texts": [
+  "Nvidia filings",
+  "Nvidia wrote that losing China “helped” rivals. Its newest report drops the sentence",
+  "“will help”",
+  "competitors, in the report dated Nov. 19, 2025",
+  "“helped”",
+  "competitors, in the report dated Feb. 25, 2026",
+  "Filing dated",
+  "Subject",
+  "Nvidia’s words",
+  "Nov. 19, 2025",
+  "Rivals and their networks",
+  "will help",
+  "Feb. 25, 2026",
+  "Rivals and their networks",
+  "helped",
+  "May 20, 2026",
+  "Rivals and their networks",
+  "helped",
+  "Aug. 26, 2026",
+  "Rivals and their networks",
+  "helped",
+  "Dec. 9, 2026",
+  "The sentence is not in this report",
+  "may accelerate adoption of competing technologies",
+  "The first four are about being shut out of China’s market for data center chips. The last is about limits on access to Nvidia’s products.",
+  "Nvidia’s filings with the Securities and Exchange Commission.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "passages": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N1",
+    "N2",
+    "N3",
+    "N4",
+    "N5",
+    "N6",
+    "N7",
+    "N8",
+    "N11",
+    "N9",
+    "N10",
+    "N12",
+    "N13",
+    "N14",
+    "N15"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "will": {
+   "value": "will help",
+   "format": "raw",
+   "shown": "will help",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N6"
+   ],
+   "arithmetic": "the one value of wording over rows where {\"passage_id\": \"N6\"}"
+  },
+  "did": {
+   "value": "helped",
+   "format": "raw",
+   "shown": "helped",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N8"
+   ],
+   "arithmetic": "the one value of wording over rows where {\"passage_id\": \"N8\"}"
+  },
+  "first_day": {
+   "value": "2025-11-19",
+   "format": "date",
+   "shown": "Nov. 19, 2025",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N6"
+   ],
+   "arithmetic": "the one value of date over rows where {\"passage_id\": \"N6\"}"
+  },
+  "second_day": {
+   "value": "2026-02-25",
+   "format": "date",
+   "shown": "Feb. 25, 2026",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N8"
+   ],
+   "arithmetic": "the one value of date over rows where {\"passage_id\": \"N8\"}"
+  },
+  "new_day": {
+   "value": "2026-12-09",
+   "format": "date",
+   "shown": "Dec. 9, 2026",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N12"
+   ],
+   "arithmetic": "the one value of date over rows where {\"passage_id\": \"N12\"}"
+  },
+  "r1.date_label": {
+   "value": "Nov. 19, 2025",
+   "format": "raw",
+   "shown": "Nov. 19, 2025",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N6"
+   ],
+   "arithmetic": "column date_label of row 1 in the table's order"
+  },
+  "r1.topic": {
+   "value": "Rivals and their networks",
+   "format": "raw",
+   "shown": "Rivals and their networks",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N6"
+   ],
+   "arithmetic": "column topic of row 1 in the table's order"
+  },
+  "r1.wording": {
+   "value": "will help",
+   "format": "raw",
+   "shown": "will help",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N6"
+   ],
+   "arithmetic": "column wording of row 1 in the table's order"
+  },
+  "r2.date_label": {
+   "value": "Feb. 25, 2026",
+   "format": "raw",
+   "shown": "Feb. 25, 2026",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N8"
+   ],
+   "arithmetic": "column date_label of row 2 in the table's order"
+  },
+  "r2.topic": {
+   "value": "Rivals and their networks",
+   "format": "raw",
+   "shown": "Rivals and their networks",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N8"
+   ],
+   "arithmetic": "column topic of row 2 in the table's order"
+  },
+  "r2.wording": {
+   "value": "helped",
+   "format": "raw",
+   "shown": "helped",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N8"
+   ],
+   "arithmetic": "column wording of row 2 in the table's order"
+  },
+  "r3.date_label": {
+   "value": "May 20, 2026",
+   "format": "raw",
+   "shown": "May 20, 2026",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N11"
+   ],
+   "arithmetic": "column date_label of row 3 in the table's order"
+  },
+  "r3.topic": {
+   "value": "Rivals and their networks",
+   "format": "raw",
+   "shown": "Rivals and their networks",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N11"
+   ],
+   "arithmetic": "column topic of row 3 in the table's order"
+  },
+  "r3.wording": {
+   "value": "helped",
+   "format": "raw",
+   "shown": "helped",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N11"
+   ],
+   "arithmetic": "column wording of row 3 in the table's order"
+  },
+  "r4.date_label": {
+   "value": "Aug. 26, 2026",
+   "format": "raw",
+   "shown": "Aug. 26, 2026",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N9"
+   ],
+   "arithmetic": "column date_label of row 4 in the table's order"
+  },
+  "r4.topic": {
+   "value": "Rivals and their networks",
+   "format": "raw",
+   "shown": "Rivals and their networks",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N9"
+   ],
+   "arithmetic": "column topic of row 4 in the table's order"
+  },
+  "r4.wording": {
+   "value": "helped",
+   "format": "raw",
+   "shown": "helped",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N9"
+   ],
+   "arithmetic": "column wording of row 4 in the table's order"
+  },
+  "r5.date_label": {
+   "value": "Dec. 9, 2026",
+   "format": "raw",
+   "shown": "Dec. 9, 2026",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N12"
+   ],
+   "arithmetic": "column date_label of row 5 in the table's order"
+  },
+  "r5.topic": {
+   "value": "The sentence is not in this report",
+   "format": "raw",
+   "shown": "The sentence is not in this report",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N12"
+   ],
+   "arithmetic": "column topic of row 5 in the table's order"
+  },
+  "r5.wording": {
+   "value": "may accelerate adoption of competing technologies",
+   "format": "raw",
+   "shown": "may accelerate adoption of competing technologies",
+   "source": "nvidia-ecosystem-warning",
+   "rows": [
+    "N12"
+   ],
+   "arithmetic": "column wording of row 5 in the table's order"
+  }
+ }
+}
