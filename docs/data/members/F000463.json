@@ -76,6 +76,23 @@
         "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/5043"
       }
     ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-S5043",
+        "congress": "116",
+        "bill": "S. 5043",
+        "title": "American COMPETE Act of 2020",
+        "sponsor_id": "F000463",
+        "sponsor": "Sen. Fischer, Deb [R-NE]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "inside_law": "H.R. 133, Public Law 116-260",
+        "inside_law_percent": "61",
+        "inside_law_of": "Its own Congress",
+        "inside_law_day": "2020-12-27",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/5043"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "F000463",
@@ -94,6 +111,29 @@
         "export_signed": "3",
         "first_signed": "2020-09-17",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-commerce-science-and-transportation",
+        "bioguide": "F000463",
+        "member": "Deb Fischer",
+        "next": "stays",
+        "seat_id": "senate-commerce-science-and-transportation/F000463"
+      },
+      {
+        "committee_id": "senate-armed-services",
+        "bioguide": "F000463",
+        "member": "Deb Fischer",
+        "next": "stays",
+        "seat_id": "senate-armed-services/F000463"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "F000463",
+        "member": "Deb Fischer",
+        "next": "stays",
+        "seat_id": "senate-appropriations/F000463"
       }
     ],
     "ai-company-pac-payments": [
@@ -328,7 +368,46 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-05-04-pt1-PgS1540-F000463",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2023-05-04",
+        "section": "Senate floor",
+        "bioguide": "F000463",
+        "member_key": "fischer",
+        "member": "Deb Fischer",
+        "party": "R",
+        "state": "NE",
+        "mentions": "3",
+        "subject": "Chinese technology and security",
+        "about": "removing Chinese network equipment",
+        "item_title": "DEFEND OUR NETWORKS",
+        "page": "S1540",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-04/html/CREC-2023-05-04-pt1-PgS1540.htm"
+      },
+      {
+        "speech_id": "CREC-2025-05-05-pt1-PgS2750-F000463",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-05-05",
+        "section": "Senate floor",
+        "bioguide": "F000463",
+        "member_key": "fischer",
+        "member": "Deb Fischer",
+        "party": "R",
+        "state": "NE",
+        "mentions": "12",
+        "subject": "Chinese technology and security",
+        "about": "naming telecom firms with Chinese owners",
+        "item_title": "FACT ACT",
+        "page": "S2750",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-05/html/CREC-2025-05-05-pt1-PgS2750.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -406,6 +485,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "F000463",
+        "group": "Member",
+        "name": "Deb Fischer",
+        "bioguide": "F000463",
+        "member_key": "fischer",
+        "party": "R",
+        "members": "1",
+        "total_usd": "60000.00",
+        "direct_usd": "0.00",
+        "joint_usd": "60000.00",
+        "own_committees_usd": "60000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

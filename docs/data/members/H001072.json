@@ -86,6 +86,156 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9309"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR3633",
+        "congress": "119",
+        "bill": "H.R. 3633",
+        "title": "Digital Asset Market Clarity Act",
+        "broad": "yes",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-05-29",
+        "last_act": "Motion by Senator Tillis to reconsider the vote by which cloture on the motion to proceed to the measure was not invoked (Record Vote No. 234) entered in Senate.",
+        "last_act_day": "2026-09-15",
+        "committee": "House Financial Services",
+        "sponsor_id": "H001072",
+        "sponsor": "Hill, J. French [R-AR-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3633",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3633.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4801",
+        "congress": "119",
+        "bill": "H.R. 4801",
+        "title": "Unleashing AI Innovation in Financial Services Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2025-07-29",
+        "last_act": "Placed on the Union Calendar, Calendar No. 619.",
+        "last_act_day": "2026-06-24",
+        "committee": "House Financial Services",
+        "sponsor_id": "H001072",
+        "sponsor": "Hill, J. French [R-AR-2]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 9309",
+        "earlier_id": "us-118-HR9309",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4801",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4801.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9309",
+        "congress": "118",
+        "bill": "H.R. 9309",
+        "title": "Unleashing AI Innovation in Financial Services Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-08-06",
+        "last_act": "Referred to the House Committee on Financial Services.",
+        "last_act_day": "2024-08-06",
+        "committee": "House Financial Services",
+        "sponsor_id": "H001072",
+        "sponsor": "Hill, J. French [R-AR-2]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 4801",
+        "came_back_id": "us-119-HR4801",
+        "shared_words": "46",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9309",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9309.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9309/119-HR4801",
+        "congress": "118",
+        "old_id": "us-118-HR9309",
+        "old_bill": "H.R. 9309",
+        "old_title": "Unleashing AI Innovation in Financial Services Act",
+        "old_sponsor_id": "H001072",
+        "old_sponsor": "Rep. Hill, J. French [R-AR-2]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-08-06",
+        "new_id": "us-119-HR4801",
+        "new_bill": "H.R. 4801",
+        "new_title": "Unleashing AI Innovation in Financial Services Act",
+        "new_sponsor_id": "H001072",
+        "new_sponsor": "Rep. Hill, J. French [R-AR-2]",
+        "new_result": "Cleared a committee",
+        "new_introduced": "2025-07-29",
+        "days_after": "207",
+        "found_by": "Same title",
+        "shared_percent": "62",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr9309",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9309",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/4801"
+      },
+      {
+        "pair_id": "118-S4951/119-HR4801",
+        "congress": "118",
+        "old_id": "us-118-S4951",
+        "old_bill": "S. 4951",
+        "old_title": "Unleashing AI Innovation in Financial Services Act",
+        "old_sponsor_id": "R000605",
+        "old_sponsor": "Sen. Rounds, Mike [R-SD]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-08-01",
+        "new_id": "us-119-HR4801",
+        "new_bill": "H.R. 4801",
+        "new_title": "Unleashing AI Innovation in Financial Services Act",
+        "new_sponsor_id": "H001072",
+        "new_sponsor": "Rep. Hill, J. French [R-AR-2]",
+        "new_result": "Cleared a committee",
+        "new_introduced": "2025-07-29",
+        "days_after": "207",
+        "found_by": "Same title",
+        "shared_percent": "61",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr9309",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4951",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/4801"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9309",
+        "congress": "118",
+        "bill": "H.R. 9309",
+        "title": "Unleashing AI Innovation in Financial Services Act",
+        "sponsor_id": "H001072",
+        "sponsor": "Rep. Hill, J. French [R-AR-2]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 4801",
+        "first_id": "us-119-HR4801",
+        "first_day": "2025-07-29",
+        "days_after": "207",
+        "same_sponsor_again": "yes",
+        "result_again": "Cleared a committee",
+        "than_before": "Further",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9309"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001072",
@@ -104,6 +254,48 @@
         "export_signed": "7",
         "first_signed": "2020-10-23",
         "rank_this_congress": "237"
+      }
+    ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "chamber": "House",
+        "committee": "Financial Services",
+        "ai_bills": "21",
+        "chair_id": "H001072",
+        "chair": "J. French Hill",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "W000187",
+        "new_chair": "Maxine Waters",
+        "new_party": "D",
+        "new_state": "CA",
+        "was_on_committee": "yes",
+        "ai_signed": "6",
+        "ai_sponsored": "1",
+        "chair_own_usd": "0.00",
+        "chair_joint_usd": "34000.00",
+        "chair_all_usd": "34000.00",
+        "new_own_usd": "0.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "0.00",
+        "seats": "54",
+        "seats_leaving": "17",
+        "seats_to_senate": "1",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-10",
+        "source_url": "https://newdemocratcoalition.house.gov/media-center/press-releases/new-dem-chair-elect-budzinski-congratulates-house-democratic-committee-chairs-for-the-120th-congress",
+        "name": "House Financial Services"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "H001072",
+        "member": "J. French Hill",
+        "next": "stays",
+        "seat_id": "house-financial-services/H001072"
       }
     ],
     "ai-company-pac-payments": [
@@ -290,7 +482,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -304,7 +497,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -318,7 +512,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -332,7 +527,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -346,7 +542,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -361,7 +558,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -376,7 +574,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -390,7 +589,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -404,7 +604,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -418,7 +619,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-05-22-pt1-PgH3472-H001072",
+        "name": "Google",
+        "kind": "company",
+        "date": "2024-05-22",
+        "section": "House floor",
+        "bioguide": "H001072",
+        "member_key": "hill",
+        "member": "J. French Hill",
+        "party": "R",
+        "state": "AR",
+        "mentions": "1",
+        "subject": "privacy and surveillance",
+        "about": "who owns personal data",
+        "item_title": "FINANCIAL FREEDOM IN AMERICA",
+        "page": "H3473",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-22/html/CREC-2024-05-22-pt1-PgH3472.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -523,6 +745,23 @@
         "last_item": "2026-09-30",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "H001072",
+        "group": "Member",
+        "name": "J. French Hill",
+        "bioguide": "H001072",
+        "member_key": "hill",
+        "party": "R",
+        "members": "1",
+        "total_usd": "34000.00",
+        "direct_usd": "0.00",
+        "joint_usd": "34000.00",
+        "own_committees_usd": "34000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -1229,6 +1468,29 @@
         "pac_usd": "1500.00",
         "lobbyists_usd": "11000.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001072",
+        "member_key": "hill",
+        "member": "J. French Hill",
+        "party": "R",
+        "state": "AR",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "2",
+        "company_names": "IBM; Intel",
+        "lines": "2",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Intelligence; Financial Services",
+        "report_id": "10076109",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076109.pdf"
       }
     ],
     "ld-checks": [

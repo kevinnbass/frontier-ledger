@@ -4,7 +4,7 @@ Table `ai-chip-bill-roles` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One member’s signature on one AI or export control bill, as sponsor or cosponsor.
 
-Note: Rows with a withdrawn date were taken back; leave them out when counting backers.
+Note: Rows with a withdrawn date were taken back; leave them out when counting backers. Twenty late bills, S. 5950 of December 2026 among them, are not listed yet. Some of them are in ai-bills.
 
 - Rows: 10499
 - CSV: [ai-chip-bill-roles.csv](ai-chip-bill-roles.csv)

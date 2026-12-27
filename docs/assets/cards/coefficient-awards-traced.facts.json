@@ -1,15 +1,15 @@
 {
  "card": "coefficient-awards-traced",
  "files_read": {
-  "data/tables/ai-safety-grants.md": "a533f90317ffb9199f41165b23b4ddaa511e5dc673fc7b47a3c42a146519b0c6",
-  "data/tables/policy-funding.md": "ffe41ec53998020f5afed97c96728c213da6f0666a96c04ed5acf3eef0927758",
-  "data/tables/policy-funding.csv": "bd38d5973ef938e54ba876d19ee3e428460326c8ac064cfb07477731b80d55a7"
+  "data/tables/ai-safety-grants.md": "9bb4b1da22f441fd958c74b8a56d345a34481b1ca1a7a721c579b5a17b49483a",
+  "data/tables/policy-funding.md": "8cbf1bd481ee3af42556f47a348fe1d37dc88d7b267618a2e99fbac8848b2a7f",
+  "data/tables/policy-funding.csv": "ac2b6a2f3732be67d392c962cc316bc57b22355262e49eea7a72bb1535bb281c"
  },
  "texts": [
   "AI safety funding",
-  "Coefficient Giving awarded $521.0 million to 17 organizations this site tracks",
-  "$521.0 million",
-  "awarded to 17 organizations, in 104 awards",
+  "Coefficient Giving awarded $521.3 million to 17 organizations this site tracks",
+  "$521.3 million",
+  "awarded to 17 organizations, in 105 awards",
   "CSET",
   "5 awards, Jan. 25, 2019 to April 2, 2026",
   "$107.8 million",
@@ -35,8 +35,8 @@
   "3 awards, Oct. 19, 2021 to July 13, 2026",
   "$21.5 million",
   "The other nine organizations",
-  "34 awards, March 1, 2015 to July 9, 2026",
-  "$61.4 million",
+  "35 awards, March 1, 2015 to Aug. 25, 2026",
+  "$61.8 million",
   "Awards on the funder’s list, for all purposes.",
   "Coefficient Giving’s grants list, in Frontier Ledger’s table of policy and reporting grants. Roster as of Nov. 26, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
@@ -85,9 +85,9 @@
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 520969551.0,
+   "value": 521305551.0,
    "format": "m1",
-   "shown": "$521.0 million",
+   "shown": "$521.3 million",
    "source": "policy-funding",
    "rows": [
     "line.cg.cset",
@@ -111,9 +111,9 @@
    "arithmetic": "sum of amount_usd over all rows"
   },
   "entries": {
-   "value": 104,
+   "value": 105,
    "format": "int",
-   "shown": "104",
+   "shown": "105",
    "source": "policy-funding",
    "rows": [
     "line.cg.cset",
@@ -555,9 +555,9 @@
    "arithmetic": "count of rows ranked below 8"
   },
   "others.value": {
-   "value": 61426702.0,
+   "value": 61762702.0,
    "format": "m1",
-   "shown": "$61.4 million",
+   "shown": "$61.8 million",
    "source": "policy-funding",
    "rows": [
     "line.cg.cnas",
@@ -573,9 +573,9 @@
    "arithmetic": "sum of amount_usd over rows ranked below 8"
   },
   "others.count": {
-   "value": 34,
+   "value": 35,
    "format": "int",
-   "shown": "34",
+   "shown": "35",
    "source": "policy-funding",
    "rows": [
     "line.cg.cnas",
@@ -609,9 +609,9 @@
    "arithmetic": "smallest first"
   },
   "others.last": {
-   "value": "2026-07-09",
+   "value": "2026-08-25",
    "format": "date",
-   "shown": "July 9, 2026",
+   "shown": "Aug. 25, 2026",
    "source": "policy-funding",
    "rows": [
     "line.cg.cnas",

@@ -96,6 +96,107 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9197"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR3679",
+        "congress": "119",
+        "bill": "H.R. 3679",
+        "title": "Small Business Artificial Intelligence Advancement Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-06-03",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "last_act_day": "2026-02-24",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "C001129",
+        "sponsor": "Collins, Mike [R-GA-10]",
+        "sponsor_next": "not in the next Congress",
+        "earlier_bill": "H.R. 9197",
+        "earlier_id": "us-118-HR9197",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3679",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3679.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9197",
+        "congress": "118",
+        "bill": "H.R. 9197",
+        "title": "Small Business Artificial Intelligence Advancement Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2024-07-30",
+        "last_act": "Ordered to be Reported (Amended) by Voice Vote.",
+        "last_act_day": "2024-09-11",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "C001129",
+        "sponsor": "Collins, Mike [R-GA-10]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 3679",
+        "came_back_id": "us-119-HR3679",
+        "shared_words": "72",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9197",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9197.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9197/119-HR3679",
+        "congress": "118",
+        "old_id": "us-118-HR9197",
+        "old_bill": "H.R. 9197",
+        "old_title": "Small Business Artificial Intelligence Advancement Act",
+        "old_sponsor_id": "C001129",
+        "old_sponsor": "Rep. Collins, Mike [R-GA-10]",
+        "old_result": "Cleared a committee",
+        "old_introduced": "2024-07-30",
+        "new_id": "us-119-HR3679",
+        "new_bill": "H.R. 3679",
+        "new_title": "Small Business Artificial Intelligence Advancement Act",
+        "new_sponsor_id": "C001129",
+        "new_sponsor": "Rep. Collins, Mike [R-GA-10]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2025-06-03",
+        "days_after": "151",
+        "found_by": "Official link",
+        "shared_percent": "94",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-118-hr9197",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9197",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/3679"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9197",
+        "congress": "118",
+        "bill": "H.R. 9197",
+        "title": "Small Business Artificial Intelligence Advancement Act",
+        "sponsor_id": "C001129",
+        "sponsor": "Rep. Collins, Mike [R-GA-10]",
+        "result": "Cleared a committee",
+        "came_back": "yes",
+        "first_as": "H.R. 3679",
+        "first_id": "us-119-HR3679",
+        "first_day": "2025-06-03",
+        "days_after": "151",
+        "same_sponsor_again": "yes",
+        "result_again": "Passed one chamber",
+        "than_before": "Further",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9197"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "C001129",
@@ -114,6 +215,15 @@
         "export_signed": "1",
         "first_signed": "2023-10-26",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "C001129",
+        "member": "Mike Collins",
+        "next": "not in the next Congress",
+        "seat_id": "house-science-space-and-technology/C001129"
       }
     ],
     "ai-company-pac-payments": [
@@ -228,7 +338,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -242,7 +353,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -256,7 +368,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -270,7 +383,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -284,7 +398,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -299,7 +414,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -314,7 +430,26 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "C001129",
+        "member_key": "collins-ga",
+        "member": "Mike Collins",
+        "party": "R",
+        "state": "GA",
+        "voted_no": "2",
+        "voted_yes": "3",
+        "votes_cast": "5",
+        "did_not_vote": "0",
+        "shortcut_no": "66",
+        "shortcut_votes_cast": "360",
+        "shortcut_no_pct": "18.3",
+        "no_on": "AI for Main Street Act; Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 5764; H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -625,6 +760,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "C001129",
+        "member_key": "collins-ga",
+        "member": "Mike Collins",
+        "party": "R",
+        "state": "GA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "report_id": "10081384",
+        "report_type": "annual report",
+        "report_date": "2026-08-04",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081384.pdf"
       }
     ],
     "members-by-employers": [

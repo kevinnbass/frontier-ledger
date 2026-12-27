@@ -6,7 +6,7 @@ One row is: One role held by one person, with the dates its records give.
 
 Note: Covers people with dated roles in two or more kinds of organization, from records read through Dec. 20, 2026. It covers jobs, not internships or student posts. Use person_row = Yes to count people. all_moves lists every dated move, and move_from and move_to only one for each person. A move is a dated job in one kind of organization after a job in another. Other work can lie between them. A page date is not a first or last day at work. The table gives no rate for the field.
 
-- Rows: 722
+- Rows: 723
 - CSV: [people-moves.csv](people-moves.csv)
 - Key: `role_id`
 - Shown on the site at: `#/analysis/people-moves`
@@ -16,8 +16,8 @@ Note: Covers people with dated roles in two or more kinds of organization, from 
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| person_id | people | person_id | 156 | 0 |
-| organization_id | organizations | organization_id | 225 | 0 |
+| person_id | people | person_id | 157 | 0 |
+| organization_id | organizations | organization_id | 226 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -51,7 +51,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 722 rows. The whole table is the CSV.
+First 20 of 723 rows. The whole table is the CSV.
 
 | role_id | study_person | person | organization | kind | role | dates_as_sourced | first_date | last_date | timing | person_row | move_from | move_to | all_moves | moved_to_ai_lab | moved_to_government | order_basis | part_in_moves | evidence | source | more_sources | person_id | organization_id |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

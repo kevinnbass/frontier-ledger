@@ -1,0 +1,185 @@
+{
+ "card": "how-many-us-firms-use-ai",
+ "files_read": {
+  "data/tables/firms-ai-use-by-round.csv": "d19deec1b9347c70f31d9a134fe130969290f9409828610ece389b83d2a98757",
+  "data/tables/firms-ai-effect-on-staff.csv": "dbea04599e3428e20d0492f8f1a2125c16fc77954403528af9ae06d158123fc6"
+ },
+ "texts": [
+  "AI in U.S. firms",
+  "24.7% of U.S. firms use AI. Of users, 2.5% report headcount cuts, 6.8% increases",
+  "24.7%",
+  "of firms with employees had used AI in the two weeks before they answered. About a year earlier: 17.3%",
+  "What firms that use AI say it did to their headcount in the last six months",
+  "Did not change it",
+  "87.9%",
+  "Raised it",
+  "6.8%",
+  "Cut it",
+  "2.5%",
+  "Do not know",
+  "2.8%",
+  "The survey asks a sample of firms. Each share could be off by about a point, sometimes more.",
+  "Census Bureau, Business Trends and Outlook Survey, Nov. 30, 2026 to Dec. 13, 2026. The question was reworded in October.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "use": {
+   "value": "24.7%",
+   "format": "raw",
+   "shown": "24.7%",
+   "source": "firms-ai-use-by-round",
+   "rows": [
+    "202625"
+   ],
+   "arithmetic": "the one value of use_label over rows where {\"round_id\": \"202625\"}"
+  },
+  "first": {
+   "value": "17.3%",
+   "format": "raw",
+   "shown": "17.3%",
+   "source": "firms-ai-use-by-round",
+   "rows": [
+    "202524"
+   ],
+   "arithmetic": "the one value of use_label over rows where {\"round_id\": \"202524\"}"
+  },
+  "start": {
+   "value": "2026-11-30",
+   "format": "date",
+   "shown": "Nov. 30, 2026",
+   "source": "firms-ai-use-by-round",
+   "rows": [
+    "202625"
+   ],
+   "arithmetic": "the one value of collected_from over rows where {\"round_id\": \"202625\"}"
+  },
+  "end": {
+   "value": "2026-12-13",
+   "format": "date",
+   "shown": "Dec. 13, 2026",
+   "source": "firms-ai-use-by-round",
+   "rows": [
+    "202625"
+   ],
+   "arithmetic": "the one value of collected_to over rows where {\"round_id\": \"202625\"}"
+  },
+  "cut": {
+   "value": "2.5%",
+   "format": "raw",
+   "shown": "2.5%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-2"
+   ],
+   "arithmetic": "the one value of label over rows where {\"row_id\": \"202625-headcount-all-2\"}"
+  },
+  "up": {
+   "value": "6.8%",
+   "format": "raw",
+   "shown": "6.8%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-1"
+   ],
+   "arithmetic": "the one value of label over rows where {\"row_id\": \"202625-headcount-all-1\"}"
+  },
+  "same": {
+   "value": "87.9%",
+   "format": "raw",
+   "shown": "87.9%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-3"
+   ],
+   "arithmetic": "the one value of label over rows where {\"row_id\": \"202625-headcount-all-3\"}"
+  },
+  "bar1.label": {
+   "value": "Did not change it",
+   "format": "raw",
+   "shown": "Did not change it",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-3"
+   ],
+   "arithmetic": "column answer_label"
+  },
+  "bar1.value": {
+   "value": 0.879,
+   "format": "pct1",
+   "shown": "87.9%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-3"
+   ],
+   "arithmetic": "sum of share over rows where {\"row_id\": \"202625-headcount-all-3\"}"
+  },
+  "bar2.label": {
+   "value": "Raised it",
+   "format": "raw",
+   "shown": "Raised it",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-1"
+   ],
+   "arithmetic": "column answer_label"
+  },
+  "bar2.value": {
+   "value": 0.068,
+   "format": "pct1",
+   "shown": "6.8%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-1"
+   ],
+   "arithmetic": "sum of share over rows where {\"row_id\": \"202625-headcount-all-1\"}"
+  },
+  "bar3.label": {
+   "value": "Cut it",
+   "format": "raw",
+   "shown": "Cut it",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-2"
+   ],
+   "arithmetic": "column answer_label"
+  },
+  "bar3.value": {
+   "value": 0.025,
+   "format": "pct1",
+   "shown": "2.5%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-2"
+   ],
+   "arithmetic": "sum of share over rows where {\"row_id\": \"202625-headcount-all-2\"}"
+  },
+  "bar4.label": {
+   "value": "Do not know",
+   "format": "raw",
+   "shown": "Do not know",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-4"
+   ],
+   "arithmetic": "column answer_label"
+  },
+  "bar4.value": {
+   "value": 0.028,
+   "format": "pct1",
+   "shown": "2.8%",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [
+    "202625-headcount-all-4"
+   ],
+   "arithmetic": "sum of share over rows where {\"row_id\": \"202625-headcount-all-4\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "firms-ai-effect-on-staff",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

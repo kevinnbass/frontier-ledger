@@ -206,6 +206,73 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8353"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11216",
+        "congress": "119",
+        "bill": "H.R. 11216",
+        "title": "WARP Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-12-03",
+        "last_act": "Referred to the House Committee on Armed Services.",
+        "last_act_day": "2026-12-03",
+        "committee": "House Armed Services",
+        "sponsor_id": "H001085",
+        "sponsor": "Houlahan, Chrissy [D-PA-6]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11216",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11216.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8353",
+        "congress": "118",
+        "bill": "H.R. 8353",
+        "title": "Preparing Election Administrators for AI Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-05-10",
+        "last_act": "Referred to the House Committee on House Administration.",
+        "last_act_day": "2024-05-10",
+        "committee": "House House Administration",
+        "sponsor_id": "H001085",
+        "sponsor": "Houlahan, Chrissy [D-PA-6]",
+        "came_back": "yes",
+        "came_back_as": "S. 2346",
+        "came_back_id": "us-119-S2346",
+        "shared_words": "53",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8353",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8353.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR8353",
+        "congress": "118",
+        "bill": "H.R. 8353",
+        "title": "Preparing Election Administrators for AI Act",
+        "sponsor_id": "H001085",
+        "sponsor": "Rep. Houlahan, Chrissy [D-PA-6]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "S. 2346",
+        "first_id": "us-119-S2346",
+        "first_day": "2025-07-17",
+        "days_after": "195",
+        "same_sponsor_again": "no",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8353"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001085",
@@ -224,6 +291,15 @@
         "export_signed": "4",
         "first_signed": "2019-09-26",
         "rank_this_congress": "128"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "H001085",
+        "member": "Chrissy Houlahan",
+        "next": "stays",
+        "seat_id": "house-armed-services/H001085"
       }
     ],
     "ai-company-pac-payments": [
@@ -457,7 +533,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -471,7 +548,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -485,7 +563,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -499,7 +578,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -513,7 +593,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -528,7 +609,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -543,7 +625,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -557,7 +640,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -571,7 +655,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -585,7 +670,32 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-682",
+        "project": "Center for Emerging Technology: Artificial Intelligence, Cybersecurity, Simulation, and eSports Innovation Labs",
+        "recipient": "Albright College",
+        "recipient_kind": "College or university",
+        "place": "Reading, PA",
+        "state": "PA",
+        "asked_by": "House",
+        "members": "Chrissy Houlahan",
+        "districts": "PA-06",
+        "bioguide": "H001085",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "2000000.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://houlahan.house.gov/priorities/community-project-funding.htm",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -842,6 +952,28 @@
         "pac_usd": "0.00",
         "lobbyists_usd": "0.00",
         "any_of_three": "no"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001085",
+        "member_key": "houlahan",
+        "member": "Chrissy Houlahan",
+        "party": "D",
+        "state": "PA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services; Intelligence",
+        "report_id": "10077226",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077226.pdf"
       }
     ],
     "letter-signers": [

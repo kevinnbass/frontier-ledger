@@ -138,6 +138,65 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7226"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR8623",
+        "congress": "119",
+        "bill": "H.R. 8623",
+        "title": "GUARD Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-04-30",
+        "last_act": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-04-30",
+        "committee": "House Judiciary",
+        "sponsor_id": "M001213",
+        "sponsor": "Moore, Blake D. [R-UT-1]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8623",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8623.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8382",
+        "congress": "119",
+        "bill": "H.R. 8382",
+        "title": "To prohibit the manufacture and conveyance of certain products for children that incorporate an artificial intelligence chatbot, and for other purposes.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-04-20",
+        "last_act": "Sponsor introductory remarks on measure. (CR H3000-3001)",
+        "last_act_day": "2026-04-21",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "M001213",
+        "sponsor": "Moore, Blake D. [R-UT-1]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8382",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8382.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7226",
+        "congress": "119",
+        "bill": "H.R. 7226",
+        "title": "Leveraging Artificial Intelligence to Streamline the Code of Federal Regulations Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-01-22",
+        "last_act": "Referred to the Committee on the Judiciary, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-01-22",
+        "committee": "House Judiciary",
+        "sponsor_id": "M001213",
+        "sponsor": "Moore, Blake D. [R-UT-1]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7226",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7226.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001213",
@@ -156,6 +215,15 @@
         "export_signed": "2",
         "first_signed": "2024-07-26",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-ways-and-means",
+        "bioguide": "M001213",
+        "member": "Blake D. Moore",
+        "next": "stays",
+        "seat_id": "house-ways-and-means/M001213"
       }
     ],
     "ai-company-pac-payments": [
@@ -461,7 +529,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -475,7 +544,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -489,7 +559,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -503,7 +574,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -517,7 +589,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -532,7 +605,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -547,7 +621,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -561,7 +636,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -575,7 +651,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -589,7 +666,83 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-04-21-pt1-PgH3000-3-M001213",
+        "name": "Anthropic",
+        "kind": "company",
+        "date": "2026-04-21",
+        "section": "House floor",
+        "bioguide": "M001213",
+        "member_key": "moore-ut",
+        "member": "Blake D. Moore",
+        "party": "R",
+        "state": "UT",
+        "mentions": "1",
+        "subject": "children online and chatbots",
+        "about": "children’s use of AI chatbots",
+        "quote": "“Nearly every AI service provider, such as OpenAI, Google, Perplexity AI, xAI, and Anthropic, have terms of service that state their products should not be used by unsupervised children under the age of 13.”",
+        "item_title": "GRAND DIVIDE",
+        "page": "H3001",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-04-21/html/CREC-2026-04-21-pt1-PgH3000-3.htm"
+      },
+      {
+        "speech_id": "CREC-2026-04-21-pt1-PgH3000-3-M001213",
+        "name": "Google",
+        "kind": "company",
+        "date": "2026-04-21",
+        "section": "House floor",
+        "bioguide": "M001213",
+        "member_key": "moore-ut",
+        "member": "Blake D. Moore",
+        "party": "R",
+        "state": "UT",
+        "mentions": "1",
+        "subject": "children online and chatbots",
+        "about": "children’s use of AI chatbots",
+        "item_title": "GRAND DIVIDE",
+        "page": "H3001",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-04-21/html/CREC-2026-04-21-pt1-PgH3000-3.htm"
+      },
+      {
+        "speech_id": "CREC-2026-04-21-pt1-PgH3000-3-M001213",
+        "name": "OpenAI",
+        "kind": "company",
+        "date": "2026-04-21",
+        "section": "House floor",
+        "bioguide": "M001213",
+        "member_key": "moore-ut",
+        "member": "Blake D. Moore",
+        "party": "R",
+        "state": "UT",
+        "mentions": "1",
+        "subject": "children online and chatbots",
+        "about": "children’s use of AI chatbots",
+        "item_title": "GRAND DIVIDE",
+        "page": "H3001",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-04-21/html/CREC-2026-04-21-pt1-PgH3000-3.htm"
+      },
+      {
+        "speech_id": "CREC-2026-04-21-pt1-PgH3000-3-M001213",
+        "name": "xAI",
+        "kind": "company",
+        "date": "2026-04-21",
+        "section": "House floor",
+        "bioguide": "M001213",
+        "member_key": "moore-ut",
+        "member": "Blake D. Moore",
+        "party": "R",
+        "state": "UT",
+        "mentions": "1",
+        "subject": "children online and chatbots",
+        "about": "children’s use of AI chatbots",
+        "item_title": "GRAND DIVIDE",
+        "page": "H3001",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-04-21/html/CREC-2026-04-21-pt1-PgH3000-3.htm"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -771,6 +924,27 @@
         "pac_registered": "2026-04-03",
         "gift_before_registration": "false",
         "first_reported_pac_date": "2026-06-29"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001213",
+        "member_key": "moore-ut",
+        "member": "Blake D. Moore",
+        "party": "R",
+        "state": "UT",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10074823",
+        "report_type": "annual report",
+        "report_date": "2026-08-07",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074823.pdf"
       }
     ],
     "ld-checks": [

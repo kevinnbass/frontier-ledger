@@ -85,6 +85,22 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/S001224"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/S001224"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1903931-3384",
@@ -365,7 +381,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -379,7 +396,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -393,7 +411,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -407,7 +426,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -421,7 +441,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -436,7 +457,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -451,7 +473,46 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-12-21-pt1-PgH8119-S001224",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-21",
+        "section": "House floor",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "mentions": "4",
+        "subject": "chips to China",
+        "about": "a bill on export controls",
+        "item_title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+        "page": "H8132",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "voted_no": "3",
+        "voted_yes": "2",
+        "votes_cast": "5",
+        "did_not_vote": "0",
+        "shortcut_no": "134",
+        "shortcut_votes_cast": "361",
+        "shortcut_no_pct": "37.1",
+        "no_on": "AI for Main Street Act; Remote Access Security Act; Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 5764; H.R. 2683; H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -740,6 +801,30 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "IBM",
+        "lines": "1",
+        "lines_spouse_or_child": "1",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Foreign Affairs",
+        "report_id": "9116401",
+        "report_type": "amendment",
+        "report_date": "2026-11-05",
+        "how_read": "picture",
+        "note": "The amendment of Nov. 5, 2026 lists IBM. The first report, filed June 30, 2026, also listed Nvidia.",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116401.pdf"
       }
     ],
     "member-ai-trades-by-member": [

@@ -6,10 +6,10 @@
 .ind-tile small{font-size:14px;color:var(--muted)}
 .ind-tile:hover strong{color:var(--accent)}
 .ind-more{margin:20px 0 0}
-.ind-figure{margin:30px 0 0}
-.ind-figure .em-bars,.ind-block .em-bars{max-width:860px;margin-top:16px}
-.ind-bars li{margin-bottom:11px;font-size:16px}
-.ind-bars small{color:var(--muted);font-size:14px}
+.ind-figure{margin:34px 0 0;max-width:890px;padding:16px 0 20px;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.ind-block .em-bars{max-width:890px;margin-top:16px}
+.state-bills .namecol{width:36%}
+.state-ways{margin:0 0 18px;font-size:16px}
 .ind-point{font-size:18px;line-height:1.5;max-width:62ch;margin-top:6px}
 .ind-point strong{font-weight:620}
 .ind-multiples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 28px;margin:16px 0}

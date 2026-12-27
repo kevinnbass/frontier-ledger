@@ -150,6 +150,84 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5315"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9279",
+        "congress": "119",
+        "bill": "H.R. 9279",
+        "title": "Preventing AI Censorship Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-06-11",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2026-06-11",
+        "committee": "House Judiciary",
+        "sponsor_id": "H001096",
+        "sponsor": "Hageman, Harriet M. [R-WY-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9279",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9279.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7997",
+        "congress": "119",
+        "bill": "H.R. 7997",
+        "title": "Research and Oversight of AI in Courts Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-03-19",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2026-03-19",
+        "committee": "House Judiciary",
+        "sponsor_id": "H001096",
+        "sponsor": "Hageman, Harriet M. [R-WY-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7997",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7997.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "title": "SAFE Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-02-12",
+        "last_act": "Referred to the Subcommittee on Highways and Transit.",
+        "last_act_day": "2026-02-13",
+        "committee": "House Transportation and Infrastructure",
+        "sponsor_id": "H001096",
+        "sponsor": "Hageman, Harriet M. [R-WY-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7539",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7539.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5315",
+        "congress": "119",
+        "bill": "H.R. 5315",
+        "title": "FAIR Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-09-11",
+        "last_act": "Referred to the House Committee on Oversight and Government Reform.",
+        "last_act_day": "2025-09-11",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "H001096",
+        "sponsor": "Hageman, Harriet M. [R-WY-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5315",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5315.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001096",
@@ -170,6 +248,15 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "H001096",
+        "member": "Harriet M. Hageman",
+        "next": "moves to the Senate",
+        "seat_id": "house-judiciary/H001096"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -183,7 +270,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -197,7 +285,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -211,7 +300,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -225,7 +315,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -239,7 +330,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -254,7 +346,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -269,7 +362,28 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-01-31-pt1-PgH560-H001096",
+        "name": "Google",
+        "kind": "company",
+        "date": "2023-01-31",
+        "section": "House floor",
+        "bioguide": "H001096",
+        "member_key": "hageman",
+        "member": "Harriet M. Hageman",
+        "party": "R",
+        "state": "WY",
+        "mentions": "1",
+        "subject": "posts on platforms",
+        "about": "which users platforms remove",
+        "item_title": "THREATS FACING CONSERVATIVE SPEECH",
+        "page": "H564",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-01-31/html/CREC-2023-01-31-pt1-PgH560.htm"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -303,6 +417,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "H001096",
+        "group": "Member",
+        "name": "Harriet M. Hageman",
+        "bioguide": "H001096",
+        "member_key": "hageman",
+        "party": "R",
+        "members": "1",
+        "total_usd": "39000.00",
+        "direct_usd": "0.00",
+        "joint_usd": "39000.00",
+        "own_committees_usd": "0.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "39000.00"
       }
     ],
     "bill-roles": [
@@ -788,6 +919,28 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00799817/2057276/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00799817"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001096",
+        "member_key": "hageman",
+        "member": "Harriet M. Hageman",
+        "party": "R",
+        "state": "WY",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "12",
+        "company_names": "Alphabet; Amazon; AMD; Apple; Broadcom; IBM; Meta; Microsoft; Nvidia; Oracle; Salesforce; Snowflake",
+        "lines": "16",
+        "lines_spouse_or_child": "16",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10076067",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076067.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

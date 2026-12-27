@@ -120,6 +120,143 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-HR6850",
+        "congress": "118",
+        "bill": "H.R. 6850",
+        "title": "Safe Landings Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-12-19",
+        "last_act": "Referred to the Subcommittee on Aviation.",
+        "last_act_day": "2024-01-02",
+        "committee": "House Transportation and Infrastructure",
+        "sponsor_id": "D000623",
+        "sponsor": "DeSaulnier, Mark [D-CA-10]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6850",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr6850.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "117-HR6976/118-HR6850",
+        "congress": "117",
+        "old_id": "us-117-HR6976",
+        "old_bill": "H.R. 6976",
+        "old_title": "Safe Landings Act",
+        "old_sponsor_id": "D000623",
+        "old_sponsor": "Rep. DeSaulnier, Mark [D-CA-11]",
+        "old_result": "No committee vote",
+        "old_introduced": "2022-03-08",
+        "new_id": "us-118-HR6850",
+        "new_bill": "H.R. 6850",
+        "new_title": "Safe Landings Act",
+        "new_sponsor_id": "D000623",
+        "new_sponsor": "Rep. DeSaulnier, Mark [D-CA-10]",
+        "new_result": "No committee vote",
+        "new_introduced": "2023-12-19",
+        "days_after": "350",
+        "found_by": "Same title",
+        "shared_percent": "66",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-116-hr4166",
+        "old_url": "https://www.congress.gov/bill/117th-congress/house-bill/6976",
+        "new_url": "https://www.congress.gov/bill/118th-congress/house-bill/6850"
+      },
+      {
+        "pair_id": "116-HR4166/117-HR6976",
+        "congress": "116",
+        "old_id": "us-116-HR4166",
+        "old_bill": "H.R. 4166",
+        "old_title": "Safe Landings Act",
+        "old_sponsor_id": "D000623",
+        "old_sponsor": "Rep. DeSaulnier, Mark [D-CA-11]",
+        "old_result": "No committee vote",
+        "old_introduced": "2019-08-06",
+        "new_id": "us-117-HR6976",
+        "new_bill": "H.R. 6976",
+        "new_title": "Safe Landings Act",
+        "new_sponsor_id": "D000623",
+        "new_sponsor": "Rep. DeSaulnier, Mark [D-CA-11]",
+        "new_result": "No committee vote",
+        "new_introduced": "2022-03-08",
+        "days_after": "429",
+        "found_by": "Same title",
+        "shared_percent": "92",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-116-hr4166",
+        "old_url": "https://www.congress.gov/bill/116th-congress/house-bill/4166",
+        "new_url": "https://www.congress.gov/bill/117th-congress/house-bill/6976"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR6850",
+        "congress": "118",
+        "bill": "H.R. 6850",
+        "title": "Safe Landings Act",
+        "sponsor_id": "D000623",
+        "sponsor": "Rep. DeSaulnier, Mark [D-CA-10]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6850"
+      },
+      {
+        "measure_id": "us-117-HR6976",
+        "congress": "117",
+        "bill": "H.R. 6976",
+        "title": "Safe Landings Act",
+        "sponsor_id": "D000623",
+        "sponsor": "Rep. DeSaulnier, Mark [D-CA-11]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 6850",
+        "first_id": "us-118-HR6850",
+        "first_day": "2023-12-19",
+        "days_after": "350",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/house-bill/6976"
+      },
+      {
+        "measure_id": "us-116-HR4166",
+        "congress": "116",
+        "bill": "H.R. 4166",
+        "title": "Safe Landings Act",
+        "sponsor_id": "D000623",
+        "sponsor": "Rep. DeSaulnier, Mark [D-CA-11]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 6976",
+        "first_id": "us-117-HR6976",
+        "first_day": "2022-03-08",
+        "days_after": "429",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/4166"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "D000623",
@@ -140,6 +277,15 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-education-and-workforce",
+        "bioguide": "D000623",
+        "member": "Mark DeSaulnier",
+        "next": "stays",
+        "seat_id": "house-education-and-workforce/D000623"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -153,7 +299,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -167,7 +314,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -181,7 +329,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -195,7 +344,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -209,7 +359,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -224,7 +375,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -239,7 +391,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -253,7 +406,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -267,7 +421,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -281,7 +436,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-02-06-pt1-PgH489-D000623",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2024-02-06",
+        "section": "House floor",
+        "bioguide": "D000623",
+        "member_key": "desaulnier",
+        "member": "Mark DeSaulnier",
+        "party": "D",
+        "state": "CA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "stock buybacks",
+        "item_title": "POVERTY AND INEQUALITY",
+        "page": "H492",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-02-06/html/CREC-2024-02-06-pt1-PgH489.htm"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -402,6 +578,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "D000623",
+        "member_key": "desaulnier",
+        "member": "Mark DeSaulnier",
+        "party": "D",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10078110",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078110.pdf"
       }
     ],
     "letter-signers": [

@@ -24,7 +24,7 @@ No joins are declared for this table.
 | status_kind | string | Status class: pending, enacted or replaced. |
 | date | string | Date of the status, written as month day, year. |
 | enacted | string | Whether the document is law, in the site's words: yes; no, a bill; signed, replaced by a later chapter; no official text found; or no, an executive order. |
-| applies_from | string | Date the law applies from, written as month day, year. |
+| applies_from | string | Date the law applies from, written as month day, year. Blank for bills, orders and replaced texts, and where a law names no day. For California’s SB 53, model-weights-in-law gives Jan. 1, 2026. |
 | question_number | string | Number of the question, 1 to 10, or all. |
 | question | string | The question asked of the text. |
 | verdict | string | Short verdict, such as Yes or No, where given. |

@@ -32,6 +32,137 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S4067",
+        "congress": "119",
+        "bill": "S. 4067",
+        "title": "Land Grant Research Prioritization Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-03-11",
+        "last_act": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+        "last_act_day": "2026-03-11",
+        "committee": "Senate Agriculture, Nutrition, and Forestry",
+        "sponsor_id": "O000174",
+        "sponsor": "Ossoff, Jon [D-GA]",
+        "sponsor_next": "stays",
+        "earlier_bill": "S. 2316",
+        "earlier_id": "us-118-S2316",
+        "words_in": "H.R. 11270",
+        "words_in_id": "us-119-HR11270",
+        "words_in_result": "Became law",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4067",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4067.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-S2073",
+        "congress": "118",
+        "bill": "S. 2073",
+        "title": "Kids Online Safety and Privacy Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed both chambers, not law",
+        "introduced": "2023-06-21",
+        "last_act": "Message on Senate action sent to the House.",
+        "last_act_day": "2024-07-31",
+        "committee": "Senate Homeland Security and Governmental Affairs",
+        "sponsor_id": "O000174",
+        "sponsor": "Ossoff, Jon [D-GA]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2073",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s2073.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR4162/119-S4067",
+        "congress": "118",
+        "old_id": "us-118-HR4162",
+        "old_bill": "H.R. 4162",
+        "old_title": "Land Grant Research Prioritization Act of 2023",
+        "old_sponsor_id": "F000472",
+        "old_sponsor": "Rep. Franklin, C. Scott [R-FL-18]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-06-15",
+        "new_id": "us-119-S4067",
+        "new_bill": "S. 4067",
+        "new_title": "Land Grant Research Prioritization Act of 2026",
+        "new_sponsor_id": "O000174",
+        "new_sponsor": "Sen. Ossoff, Jon [D-GA]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-03-11",
+        "days_after": "432",
+        "found_by": "Official link",
+        "shared_percent": "94",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr4162",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/4162",
+        "new_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4067"
+      },
+      {
+        "pair_id": "118-S2316/119-S4067",
+        "congress": "118",
+        "old_id": "us-118-S2316",
+        "old_bill": "S. 2316",
+        "old_title": "Land Grant Research Prioritization Act of 2023",
+        "old_sponsor_id": "R000595",
+        "old_sponsor": "Sen. Rubio, Marco [R-FL]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-07-13",
+        "new_id": "us-119-S4067",
+        "new_bill": "S. 4067",
+        "new_title": "Land Grant Research Prioritization Act of 2026",
+        "new_sponsor_id": "O000174",
+        "new_sponsor": "Sen. Ossoff, Jon [D-GA]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-03-11",
+        "days_after": "432",
+        "found_by": "Official link",
+        "shared_percent": "95",
+        "sponsor_link": "Cosponsor of the old bill",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr4162",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2316",
+        "new_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4067"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S2073",
+        "congress": "118",
+        "bill": "S. 2073",
+        "title": "Kids Online Safety and Privacy Act",
+        "sponsor_id": "O000174",
+        "sponsor": "Sen. Ossoff, Jon [D-GA]",
+        "result": "Passed one chamber",
+        "came_back": "yes",
+        "first_as": "S. 1748",
+        "first_id": "us-119-S1748",
+        "first_day": "2025-05-14",
+        "days_after": "131",
+        "same_sponsor_again": "no",
+        "result_again": "Cleared a committee",
+        "than_before": "Less far",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2073"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "O000174",
@@ -50,6 +181,15 @@
         "export_signed": "0",
         "first_signed": "2021-03-17",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "O000174",
+        "member": "Jon Ossoff",
+        "next": "stays",
+        "seat_id": "senate-appropriations/O000174"
       }
     ],
     "ai-company-pac-payments": [
@@ -117,7 +257,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -174,6 +315,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "O000174",
+        "group": "Member",
+        "name": "Jon Ossoff",
+        "bioguide": "O000174",
+        "member_key": "ossoff",
+        "party": "D",
+        "members": "1",
+        "total_usd": "218639.00",
+        "direct_usd": "5640.00",
+        "joint_usd": "212999.00",
+        "own_committees_usd": "86640.00",
+        "others_usd": "131999.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

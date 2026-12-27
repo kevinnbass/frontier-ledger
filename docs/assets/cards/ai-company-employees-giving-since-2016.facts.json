@@ -1,0 +1,230 @@
+{
+ "card": "ai-company-employees-giving-since-2016",
+ "files_read": {
+  "data/tables/employer-giving-by-election.md": "d48fa0eebb42c2fe2911f81de445b4a60b761361c33afd10b43bc385a7bea562",
+  "data/tables/employer-giving-by-election.csv": "f6ca57c30a2e3d08d52fbcb5d20a35fd6fbc93579b8a051ac904d30f240bd8f9"
+ },
+ "texts": [
+  "Giving by employer",
+  "Donors naming OpenAI or Anthropic gave $44.0 million, up from $0.6 million for 2024",
+  "$44.0 million",
+  "for the 2026 elections so far, $25.0 million of it from one person at OpenAI",
+  "Personal federal gifts, both companies",
+  "2016",
+  "$20,700",
+  "2018",
+  "$60,420",
+  "2020",
+  "$589,369",
+  "2022",
+  "$204,369",
+  "2024",
+  "$577,276",
+  "2026, not finished",
+  "$43,960,065",
+  "Federal Election Commission, reports received through Dec. 9, 2026. Refunds taken off.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "filed_day": {
+   "value": "2026-12-09",
+   "format": "date",
+   "shown": "Dec. 9, 2026",
+   "source": "data/tables/employer-giving-by-election.md",
+   "rows": [],
+   "arithmetic": "the one match of /from reports received through (Dec\\. \\d+, \\d{4})/ in data/tables/employer-giving-by-election.md, read as a date"
+  },
+  "sum_now": {
+   "value": 43960065,
+   "format": "m1",
+   "shown": "$44.0 million",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2026",
+    "anthropic-2026"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2026\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "sum_before": {
+   "value": 577276,
+   "format": "m1",
+   "shown": "$0.6 million",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2024",
+    "anthropic-2024"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2024\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "year_before": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2024"
+   ],
+   "arithmetic": "the one value of election over rows where {\"row_id\": \"openai-2024\"}"
+  },
+  "year_now": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2026"
+   ],
+   "arithmetic": "the one value of election over rows where {\"row_id\": \"openai-2026\"}"
+  },
+  "brock": {
+   "value": 25000000,
+   "format": "m1",
+   "shown": "$25.0 million",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2026"
+   ],
+   "arithmetic": "sum of largest_giver_usd over rows where {\"row_id\": \"openai-2026\"}"
+  },
+  "bar1.label": {
+   "value": "2016",
+   "format": "raw",
+   "shown": "2016",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2016",
+    "anthropic-2016"
+   ],
+   "arithmetic": "column election_label"
+  },
+  "bar1.value": {
+   "value": 20700,
+   "format": "dollars0",
+   "shown": "$20,700",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2016",
+    "anthropic-2016"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2016\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "bar2.label": {
+   "value": "2018",
+   "format": "raw",
+   "shown": "2018",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2018",
+    "anthropic-2018"
+   ],
+   "arithmetic": "column election_label"
+  },
+  "bar2.value": {
+   "value": 60420,
+   "format": "dollars0",
+   "shown": "$60,420",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2018",
+    "anthropic-2018"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2018\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "bar3.label": {
+   "value": "2020",
+   "format": "raw",
+   "shown": "2020",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2020",
+    "anthropic-2020"
+   ],
+   "arithmetic": "column election_label"
+  },
+  "bar3.value": {
+   "value": 589369,
+   "format": "dollars0",
+   "shown": "$589,369",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2020",
+    "anthropic-2020"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2020\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "bar4.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2022",
+    "anthropic-2022"
+   ],
+   "arithmetic": "column election_label"
+  },
+  "bar4.value": {
+   "value": 204369,
+   "format": "dollars0",
+   "shown": "$204,369",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2022",
+    "anthropic-2022"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2022\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "bar5.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2024",
+    "anthropic-2024"
+   ],
+   "arithmetic": "column election_label"
+  },
+  "bar5.value": {
+   "value": 577276,
+   "format": "dollars0",
+   "shown": "$577,276",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2024",
+    "anthropic-2024"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2024\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "bar6.label": {
+   "value": "2026, not finished",
+   "format": "raw",
+   "shown": "2026, not finished",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2026",
+    "anthropic-2026"
+   ],
+   "arithmetic": "column election_label"
+  },
+  "bar6.value": {
+   "value": 43960065,
+   "format": "dollars0",
+   "shown": "$43,960,065",
+   "source": "employer-giving-by-election",
+   "rows": [
+    "openai-2026",
+    "anthropic-2026"
+   ],
+   "arithmetic": "sum of usd over rows where {\"election\": \"2026\", \"company_key\": [\"openai\", \"anthropic\"]}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "employer-giving-by-election",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

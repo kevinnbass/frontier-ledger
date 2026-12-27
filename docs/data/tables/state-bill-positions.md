@@ -27,7 +27,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | row_key | id | State or country, session and bill, such as ca-20252026-SB53. |
 | state | string | Name of the state. |
 | bill | string | Number of the bill as the state writes it. |
-| title | string | Title of the bill, shortened where it is long. |
+| title | string | Title of the bill, shortened where it is long, as introduced. LB 1083 did not pass. Parts of LB 1185 went into LB 525, which was approved on April 14, 2026. |
 | anthropic | string | Word the register prints for Anthropic on this bill. Blank where it has no line. |
 | openai | string | Word the register prints for OpenAI on this bill. Blank where it has no line. |
 | google | string | Word the register prints for Google on this bill. Blank where it has no line. |

@@ -54,6 +54,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9780",
+        "congress": "119",
+        "bill": "H.R. 9780",
+        "title": "BRRRRT Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-20",
+        "last_act": "Referred to the Committee on Armed Services, and in addition to the Committee on Foreign Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-07-20",
+        "committee": "House Armed Services",
+        "sponsor_id": "H001098",
+        "sponsor": "Hamadeh, Abraham J. [R-AZ-8]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9780",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9780.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001098",
@@ -72,6 +93,15 @@
         "export_signed": "0",
         "first_signed": "2025-03-10",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "next": "stays",
+        "seat_id": "house-armed-services/H001098"
       }
     ],
     "ai-company-pac-payments": [
@@ -185,7 +215,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -199,7 +230,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -213,7 +245,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -227,7 +260,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -241,7 +275,26 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "voted_no": "1",
+        "voted_yes": "4",
+        "votes_cast": "5",
+        "did_not_vote": "0",
+        "shortcut_no": "12",
+        "shortcut_votes_cast": "127",
+        "shortcut_no_pct": "9.4",
+        "no_on": "Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -394,6 +447,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10074768",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074768.pdf"
       }
     ],
     "members-by-employers": [

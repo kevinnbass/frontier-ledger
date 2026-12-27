@@ -1,0 +1,452 @@
+{
+ "card": "what-congress-experts-write-on-ai",
+ "files_read": {
+  "data/tables/crs-ai-reports-by-year.csv": "d6db0b1ff5d9b2c7d286ad8859f763cca944415db9884bec094e7e30a3c9ae5d",
+  "data/tables/crs-ai-reports.csv": "3e5ec4df2a8984643af7ba8dc8f2c668a9ec4bf591ca8c81d9c660f73cf2dacd"
+ },
+ "texts": [
+  "Congress’s own experts",
+  "Congress’s researchers began 32 reports on AI, chips and data centers in 2026",
+  "32",
+  "began in 2026, up from 16 the year before",
+  "Reports by year of first version, through Dec. 23, 2026",
+  "Chips or data centers only",
+  "AI in the title",
+  "3",
+  "2",
+  "17",
+  "6",
+  "16",
+  "32",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026",
+  "Congressional Research Service, by title, from the public copy at everycrsreport.com. Updates are not counted.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "r26": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "crs-ai-reports-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of reports over rows where {\"year\": \"2026\"}"
+  },
+  "r25": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "crs-ai-reports-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of reports over rows where {\"year\": \"2025\"}"
+  },
+  "y26": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "crs-ai-reports-by-year",
+   "rows": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "largest of year"
+  },
+  "last": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "crs-ai-reports-by-year",
+   "rows": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "largest of through_day"
+  },
+  "y2021.year": {
+   "value": "2021",
+   "format": "year",
+   "shown": "2021",
+   "source": "crs-ai-reports",
+   "rows": [
+    "R46767",
+    "R46795",
+    "IF12000"
+   ],
+   "arithmetic": "year of first_day"
+  },
+  "y2021.n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "crs-ai-reports",
+   "rows": [
+    "R46767",
+    "R46795",
+    "IF12000"
+   ],
+   "arithmetic": "count of rows where first_day is in 2021"
+  },
+  "y2021.part": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "crs-ai-reports",
+   "rows": [
+    "R46795"
+   ],
+   "arithmetic": "count of those rows where {\"names_ai\": \"yes\"}"
+  },
+  "y2022.year": {
+   "value": "2022",
+   "format": "year",
+   "shown": "2022",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF12016",
+    "IN11923"
+   ],
+   "arithmetic": "year of first_day"
+  },
+  "y2022.n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF12016",
+    "IN11923"
+   ],
+   "arithmetic": "count of rows where first_day is in 2022"
+  },
+  "y2022.part": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "crs-ai-reports",
+   "rows": [],
+   "arithmetic": "count of those rows where {\"names_ai\": \"yes\"}"
+  },
+  "y2023.year": {
+   "value": "2023",
+   "format": "year",
+   "shown": "2023",
+   "source": "crs-ai-reports",
+   "rows": [
+    "LSB10922",
+    "R47508",
+    "R47523",
+    "IF12399",
+    "R47558",
+    "R47569",
+    "IF12426",
+    "IF12468",
+    "R47644",
+    "IN12222",
+    "IF12497",
+    "LSB11052",
+    "R47843",
+    "R47849",
+    "IN12286",
+    "IN12289",
+    "LSB11097"
+   ],
+   "arithmetic": "year of first_day"
+  },
+  "y2023.n": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "crs-ai-reports",
+   "rows": [
+    "LSB10922",
+    "R47508",
+    "R47523",
+    "IF12399",
+    "R47558",
+    "R47569",
+    "IF12426",
+    "IF12468",
+    "R47644",
+    "IN12222",
+    "IF12497",
+    "LSB11052",
+    "R47843",
+    "R47849",
+    "IN12286",
+    "IN12289",
+    "LSB11097"
+   ],
+   "arithmetic": "count of rows where first_day is in 2023"
+  },
+  "y2023.part": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "crs-ai-reports",
+   "rows": [
+    "LSB10922",
+    "IF12399",
+    "R47569",
+    "IF12426",
+    "IF12468",
+    "R47644",
+    "IN12222",
+    "IF12497",
+    "LSB11052",
+    "R47843",
+    "R47849",
+    "IN12286",
+    "IN12289",
+    "LSB11097"
+   ],
+   "arithmetic": "count of those rows where {\"names_ai\": \"yes\"}"
+  },
+  "y2024.year": {
+   "value": "2024",
+   "format": "year",
+   "shown": "2024",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IN12308",
+    "R47997",
+    "IF12762",
+    "IN12458",
+    "LSB11251",
+    "R48319"
+   ],
+   "arithmetic": "year of first_day"
+  },
+  "y2024.n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IN12308",
+    "R47997",
+    "IF12762",
+    "IN12458",
+    "LSB11251",
+    "R48319"
+   ],
+   "arithmetic": "count of rows where first_day is in 2024"
+  },
+  "y2024.part": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IN12308",
+    "R47997",
+    "IF12762",
+    "IN12458",
+    "LSB11251",
+    "R48319"
+   ],
+   "arithmetic": "count of those rows where {\"names_ai\": \"yes\"}"
+  },
+  "y2025.year": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF12899",
+    "IG10073",
+    "IN12537",
+    "IF12958",
+    "IF12968",
+    "IG10077",
+    "R48555",
+    "R48583",
+    "IF13051",
+    "IF13072",
+    "R48642",
+    "R48646",
+    "IF13103",
+    "IN12615",
+    "R48762",
+    "IF13135"
+   ],
+   "arithmetic": "year of first_day"
+  },
+  "y2025.n": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF12899",
+    "IG10073",
+    "IN12537",
+    "IF12958",
+    "IF12968",
+    "IG10077",
+    "R48555",
+    "R48583",
+    "IF13051",
+    "IF13072",
+    "R48642",
+    "R48646",
+    "IF13103",
+    "IN12615",
+    "R48762",
+    "IF13135"
+   ],
+   "arithmetic": "count of rows where first_day is in 2025"
+  },
+  "y2025.part": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF12899",
+    "IN12537",
+    "IF12968",
+    "IG10077",
+    "R48555",
+    "IF13051",
+    "IF13072",
+    "IF13103",
+    "IN12615",
+    "IF13135"
+   ],
+   "arithmetic": "count of those rows where {\"names_ai\": \"yes\"}"
+  },
+  "y2026.year": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF13151",
+    "IF13182",
+    "IN12669",
+    "LSB11409",
+    "IF13197",
+    "R48909",
+    "IF13217",
+    "LSB11429",
+    "IF13241",
+    "IF13245",
+    "IN12699",
+    "IF13268",
+    "R49031",
+    "IF13269",
+    "IN12715",
+    "R49057",
+    "LSB11467",
+    "R49189",
+    "IF13301",
+    "R49326",
+    "IF13306",
+    "LSB11485",
+    "LSB11487",
+    "IF13336",
+    "IF13346",
+    "IF13349",
+    "R49520",
+    "R49528",
+    "IF13373",
+    "IF13372",
+    "IF13379",
+    "IN12768"
+   ],
+   "arithmetic": "year of first_day"
+  },
+  "y2026.n": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF13151",
+    "IF13182",
+    "IN12669",
+    "LSB11409",
+    "IF13197",
+    "R48909",
+    "IF13217",
+    "LSB11429",
+    "IF13241",
+    "IF13245",
+    "IN12699",
+    "IF13268",
+    "R49031",
+    "IF13269",
+    "IN12715",
+    "R49057",
+    "LSB11467",
+    "R49189",
+    "IF13301",
+    "R49326",
+    "IF13306",
+    "LSB11485",
+    "LSB11487",
+    "IF13336",
+    "IF13346",
+    "IF13349",
+    "R49520",
+    "R49528",
+    "IF13373",
+    "IF13372",
+    "IF13379",
+    "IN12768"
+   ],
+   "arithmetic": "count of rows where first_day is in 2026"
+  },
+  "y2026.part": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "crs-ai-reports",
+   "rows": [
+    "IF13151",
+    "IF13182",
+    "IN12669",
+    "IF13197",
+    "R48909",
+    "IF13217",
+    "LSB11429",
+    "IF13241",
+    "IF13245",
+    "IN12699",
+    "IF13268",
+    "IF13269",
+    "IN12715",
+    "LSB11467",
+    "R49189",
+    "IF13301",
+    "LSB11485",
+    "LSB11487",
+    "IF13336",
+    "IF13346",
+    "IF13349",
+    "R49520",
+    "R49528",
+    "IF13373",
+    "IF13372",
+    "IF13379"
+   ],
+   "arithmetic": "count of those rows where {\"names_ai\": \"yes\"}"
+  }
+ }
+}

@@ -1,16 +1,16 @@
 {
  "card": "government-ai-posts",
  "files_read": {
-  "data/tables/government-ai-posts.csv": "e80379d9e64d0155005e5c66e1ac1c4330c9b779a11220f252c94d417eecf2a2"
+  "data/tables/government-ai-posts.csv": "ac94afad4d5e9b9255abcaeec8a37466a02a4b7f39eed0ba41ef0c7dbda91036"
  },
  "texts": [
   "Leaders of the US AI Safety Institute",
-  "Two of seven leaders had earlier roles at AI labs, funders or testing groups",
-  "2 of 7",
+  "Three of seven leaders had earlier roles in AI labs, funding, testing or policy",
+  "3 of 7",
   "leaders of the US institute listed in April 2024",
   "People who had worked at an AI lab, funder, testing or policy group, Google or Amazon",
   "US institute leaders, April 2024",
-  "2 of 7",
+  "3 of 7",
   "UK institute research directors, Feb. 2024",
   "2 of 3",
   "US agency AI chiefs, Jan. 2025",
@@ -232,13 +232,14 @@
    "arithmetic": "the one value of date_named over rows where {\"list_id\": \"us-agency-chiefs-2025\"}"
   },
   "us_core": {
-   "value": 2,
+   "value": 3,
    "format": "cwords",
-   "shown": "Two",
+   "shown": "Three",
    "source": "government-ai-posts",
    "rows": [
     "us-institute-2024-paul-christiano",
-    "us-institute-2024-rob-reich"
+    "us-institute-2024-rob-reich",
+    "us-institute-2024-mark-latonero"
    ],
    "arithmetic": "count of rows over rows where {\"list_id\": \"us-institute-2024\", \"ai_group_role\": \"Yes\"}"
   },
@@ -265,9 +266,9 @@
    "arithmetic": "count of rows over rows where {\"list_id\": \"uk-institute-2024\", \"ai_group_role\": \"Yes\"}"
   },
   "bar1.n": {
-   "value": 2,
+   "value": 3,
    "format": "int",
-   "shown": "2",
+   "shown": "3",
    "source": "government-ai-posts",
    "rows": [
     "us-institute-2024-elizabeth-kelly",
@@ -297,9 +298,9 @@
    "arithmetic": "sum of person_count over rows where {\"list_id\": \"us-institute-2024\"}"
   },
   "bar1.share": {
-   "value": 0.2857142857142857,
+   "value": 0.42857142857142855,
    "format": "pct1",
-   "shown": "28.6%",
+   "shown": "42.9%",
    "source": "government-ai-posts",
    "rows": [
     "us-institute-2024-elizabeth-kelly",
@@ -329,9 +330,9 @@
    "arithmetic": "the label the spec gives rows where {\"list_id\": \"us-institute-2024\"}"
   },
   "bar1.value": {
-   "value": "2 of 7",
+   "value": "3 of 7",
    "format": "raw",
-   "shown": "2 of 7",
+   "shown": "3 of 7",
    "source": "government-ai-posts",
    "rows": [
     "us-institute-2024-elizabeth-kelly",

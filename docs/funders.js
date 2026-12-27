@@ -1,4 +1,6 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
 // The publishers count different things. Keep the adapter rows untouched for every export.
 const safetyFunders=(()=>{
   const path='safety/funders', combined='safety-funder-records';
@@ -50,10 +52,13 @@ const safetyFunders=(()=>{
   }
   function search(q){
     if(!fold(q))return '';
+    rowsNeeded(lists().map(s=>s.rows));
     return lists().map(s=>searchSection(s.label+' · '+s.unit,matching(s,{q}),
       r=>found(position(s,r),name(r),wording([when(r),r.kind,amount(r)]),'receipt'),path,q,2,{source:s.key})).join('');
   }
+  // a list whose rows are not here says its numbers as the build counted them
   function number(s){
+    if(s.rows.held)return s.tally;
     const n=key=>count(new Set(s.rows.map(r=>r[key])).size);
     const lines=count(s.rows.length)+' '+s.unit;
     if(s.key==='schmidt')return count(s.rows.filter(r=>r.kind==='featured project').length)+' featured projects and '+count(s.rows.filter(r=>r.kind==='fellowship').length)+' fellows';
@@ -65,6 +70,7 @@ const safetyFunders=(()=>{
     return lines;
   }
   function coverage(s){
+    if(s.rows.held)return s.covered;
     if(s.key==='sff')return number(s)+'. Group amounts by listing ID. Several amounts can appear on one line.';
     if(s.key==='ea-funds')return number(s)+' across '+wordCount(new Set(s.rows.map(r=>r.program)).size,'fund label')+' and '+wordCount(new Set(s.rows.map(r=>r.round)).size,'round label')+'.';
     if(s.key==='manifund'){
@@ -221,7 +227,7 @@ const safetyFunders=(()=>{
   }
   function additional(){
     const shared=lists().filter(s=>s.table===combined);
-    const rows=shared.flatMap(s=>s.rows);
+    const rows=rowsJoined(shared.map(s=>s.rows));
     return '<section class="funder-source funder-shared" aria-label="Additional funders">'+
       '<h2>Additional funders</h2><p>The combined download contains the lists below. Choose a list for individual records, searches and the original sources.</p>'+
       '<p>Read each list on its own terms. Recommendations, commitments and payments can refer to the same award.</p>'+
@@ -234,20 +240,24 @@ const safetyFunders=(()=>{
     if(query.source==='additional')return additional();
     const s=query.source?lists().find(list=>list.key===query.source):lists()[0];
     if(!s)return empty('Unknown funding list','',link(path,'View funding lists','textlink'));
-    if(query.item){
+    const opening='Opening '+(s.rows.length===1?'the record':'the '+count(s.rows.length)+' records')+' of this list…';
+    if(query.item)return later(()=>{
       const r=s.rows.find(r=>r.id===query.item);
       return r?details(s,r):empty('Record unavailable','',link(path,'View '+s.label,'textlink',{source:s.key}));
-    }
+    },{say:opening,tall:600});
+    const shared=s.table===combined?link(path,'All lists in the combined download','textlink',{source:'additional'}):'';
+    return sources(s)+scope(s)+shared+later(()=>found20(s),{say:opening,tall:900});
+  }
+  function found20(s){
     const rows=matching(s,query),pg=pagination(rows.length,20);
     const clean=!Object.keys(query).some(k=>k!=='source'&&k!=='p'&&query[k]);
     const actions=(clean?'':resetLink(path,{source:s.key}))+exportButton(s.table,rows);
-    const shared=s.table===combined?link(path,'All lists in the combined download','textlink',{source:'additional'}):'';
-    return sources(s)+scope(s)+shared+controls(s)+resultbar(rows.length,'of '+count(s.rows.length)+' '+s.unit,actions)+
+    return controls(s)+resultbar(rows.length,'of '+count(s.rows.length)+' '+s.unit,actions)+
       (rows.length?`<section aria-label="${esc(s.title)} results" class="funder-rows">${pg.take(rows).map(r=>card(s,r)).join('')}</section>`+pg.html:noResults(path,{source:s.key}));
   }
   function sheets(sheet){
     const individual=lists().filter(s=>s.table!==combined);
-    const extra=lists().filter(s=>s.table===combined).flatMap(s=>s.rows);
+    const extra=rowsJoined(lists().filter(s=>s.table===combined).map(s=>s.rows));
     return individual.map(s=>sheet(s.title+' · '+s.unit,s.scope,s.table,s.rows)).join('')+
       (extra.length?sheet('Additional funders',lists().filter(s=>s.table===combined).map(s=>s.title).join(' · ')+'. One source record per row. Read each list’s coverage and terms separately.',combined,extra):'');
   }
@@ -256,5 +266,5 @@ const safetyFunders=(()=>{
       ...lists().flatMap(s=>['• '+s.table+' · '+s.title+' · '+s.span+' · captured '+s.captured+' UTC.',s.scope,coverage(s),...s.limits,
         ...s.links.map(([label,url])=>label+' · '+url)])];
   }
-  return {page:pageView,search,sheets,guide};
+  return {page:pageView,search,sheets,guide,number,coverage};
 })();

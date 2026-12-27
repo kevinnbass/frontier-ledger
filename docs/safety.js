@@ -1,4 +1,6 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
 // AI safety: one funder's grants, the testing groups it has awarded grants to, its ties to Anthropic, and people who worked on both sides.
 const safe=data.safety;
 // The tabs come from the one table of sections in core.js.
@@ -80,6 +82,7 @@ function safeOverview(){
 const safeOrders={date:'Newest first',usd:'Largest first',org:'Recipient A–Z'};
 function safeOtherAwards(){
   const source='coefficient', list=safe.funders.find(s=>s.key===source);
+  if(list.rows.held)return heldFacts().otherAwards;  // the finished sentence, without the list's rows
   const awards=list.rows.filter(r=>r.recipient==='MATS Research'&&r.date.startsWith('2025-')&&r.project.startsWith('AI Safety Fellowship'));
   const cite=r=>link('safety/funders',r.project+' ('+cash(Number(r.amount)*100)+', '+date(r.date)+')','textlink',{source,item:r.id});
   return 'Coefficient Giving lists '+link('safety/funders','other projects with AI or machine learning in their titles','textlink',{source})+

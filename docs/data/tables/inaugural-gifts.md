@@ -20,7 +20,7 @@ No joins are declared for this table.
 
 | name | type | meaning |
 | --- | --- | --- |
-| company | string | The company's display name in the inaugural selection. The employer comparison uses a separate roster. |
+| company | string | The company's display name in the inaugural selection. The employer comparison uses a separate roster. Outside the selection, C3.ai and Perplexity gave $1 million each. |
 | organization_id | id | The company's key in the organizations table; blank for a company listed only in the frontier-companies table. |
 | name_as_filed | string | The donor's name as the committee filed it. |
 | entry | string | donation (a Form 13 line F132) or refund (a line F133), as filed. |

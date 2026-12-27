@@ -170,6 +170,107 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8348"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10752",
+        "congress": "119",
+        "bill": "H.R. 10752",
+        "title": "CISA Securing AI Task Force Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-10-06",
+        "last_act": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
+        "last_act_day": "2026-10-07",
+        "committee": "House Homeland Security",
+        "sponsor_id": "C001125",
+        "sponsor": "Carter, Troy A. [D-LA-2]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 8348",
+        "earlier_id": "us-118-HR8348",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10752",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10752.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8348",
+        "congress": "118",
+        "bill": "H.R. 8348",
+        "title": "CISA Securing AI Task Force Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-05-10",
+        "last_act": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection.",
+        "last_act_day": "2024-05-10",
+        "committee": "House Homeland Security",
+        "sponsor_id": "C001125",
+        "sponsor": "Carter, Troy A. [D-LA-2]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 10752",
+        "came_back_id": "us-119-HR10752",
+        "shared_words": "70",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8348",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8348.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR8348/119-HR10752",
+        "congress": "118",
+        "old_id": "us-118-HR8348",
+        "old_bill": "H.R. 8348",
+        "old_title": "CISA Securing AI Task Force Act",
+        "old_sponsor_id": "C001125",
+        "old_sponsor": "Rep. Carter, Troy A. [D-LA-2]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-05-10",
+        "new_id": "us-119-HR10752",
+        "new_bill": "H.R. 10752",
+        "new_title": "CISA Securing AI Task Force Act",
+        "new_sponsor_id": "C001125",
+        "new_sponsor": "Rep. Carter, Troy A. [D-LA-2]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-10-06",
+        "days_after": "641",
+        "found_by": "Official link",
+        "shared_percent": "95",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr8348",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/8348",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/10752"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR8348",
+        "congress": "118",
+        "bill": "H.R. 8348",
+        "title": "CISA Securing AI Task Force Act",
+        "sponsor_id": "C001125",
+        "sponsor": "Rep. Carter, Troy A. [D-LA-2]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 10752",
+        "first_id": "us-119-HR10752",
+        "first_day": "2026-10-06",
+        "days_after": "641",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8348"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "C001125",
@@ -188,6 +289,22 @@
         "export_signed": "1",
         "first_signed": "2021-12-07",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "C001125",
+        "member": "Troy A. Carter",
+        "next": "stays",
+        "seat_id": "house-energy-and-commerce/C001125"
+      },
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "C001125",
+        "member": "Troy A. Carter",
+        "next": "stays",
+        "seat_id": "house-homeland-security/C001125"
       }
     ],
     "ai-company-pac-payments": [
@@ -735,7 +852,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -749,7 +867,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -763,7 +882,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -777,7 +897,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -791,7 +912,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -806,7 +928,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -821,7 +944,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -835,7 +959,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -849,7 +974,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -863,7 +989,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -926,6 +1053,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "C001125",
+        "group": "Member",
+        "name": "Troy A. Carter",
+        "bioguide": "C001125",
+        "member_key": "carter",
+        "party": "D",
+        "members": "1",
+        "total_usd": "44500.00",
+        "direct_usd": "10500.00",
+        "joint_usd": "34000.00",
+        "own_committees_usd": "10500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "34000.00"
       }
     ],
     "bill-roles": [
@@ -1778,6 +1922,29 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914618010",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00888156/2026536/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00888156"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "C001125",
+        "member_key": "carter",
+        "member": "Troy A. Carter",
+        "party": "D",
+        "state": "LA",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "Apple",
+        "lines": "1",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "9116155",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "picture",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116155.pdf"
       }
     ],
     "letter-signers": [

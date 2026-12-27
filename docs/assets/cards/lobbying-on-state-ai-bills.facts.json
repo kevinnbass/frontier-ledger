@@ -1,0 +1,314 @@
+{
+ "card": "lobbying-on-state-ai-bills",
+ "files_read": {
+  "data/tables/state-ai-bills-lobbied.csv": "ac8150c7345177622505ecdd163bf7a831ad3d2e8a25ccb3f7a9401cc0da927b",
+  "data/tables/state-ai-bill-clients.csv": "32fc582daa57252ae5ccccc846f1b59d060c0131665c6ff2c5ec14da88629211"
+ },
+ "texts": [
+  "State AI bills",
+  "293 clients lobbied on one California AI bill. It did not pass",
+  "293",
+  "companies and groups named AB 1018, on automated decisions about people",
+  "145",
+  "state AI bills named by TechNet, a tech trade group, the most of any client",
+  "Clients that named each bill: the top seven, and two on the largest AI models",
+  "Calif. AB 1018",
+  "293",
+  "Calif. AB 2930",
+  "176",
+  "Colo. SB25B-004",
+  "148",
+  "Calif. SB 947",
+  "147",
+  "Calif. AB 1883",
+  "145",
+  "Calif. SB 295",
+  "129",
+  "Calif. SB 7",
+  "129",
+  "Calif. SB 1047",
+  "101",
+  "Calif. SB 53",
+  "62",
+  "State lobbying registers that could be read.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "top": {
+   "value": 293,
+   "format": "int",
+   "shown": "293",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1018"
+   ],
+   "arithmetic": "sum of clients over rows where {\"bill_key\": \"ca-20252026-AB1018\"}"
+  },
+  "n2": {
+   "value": 176,
+   "format": "int",
+   "shown": "176",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20232024-AB2930"
+   ],
+   "arithmetic": "sum of clients over rows where {\"bill_key\": \"ca-20232024-AB2930\"}"
+  },
+  "s1047": {
+   "value": 101,
+   "format": "int",
+   "shown": "101",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20232024-SB1047"
+   ],
+   "arithmetic": "sum of clients over rows where {\"bill_key\": \"ca-20232024-SB1047\"}"
+  },
+  "s53": {
+   "value": 62,
+   "format": "int",
+   "shown": "62",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB53"
+   ],
+   "arithmetic": "sum of clients over rows where {\"bill_key\": \"ca-20252026-SB53\"}"
+  },
+  "tn": {
+   "value": 145,
+   "format": "int",
+   "shown": "145",
+   "source": "state-ai-bill-clients",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "sum of ai_bills over rows where {\"client\": \"TechNet\"}"
+  },
+  "ab": {
+   "value": "AB 1018",
+   "format": "raw",
+   "shown": "AB 1018",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1018"
+   ],
+   "arithmetic": "the one value of bill over rows where {\"bill_key\": \"ca-20252026-AB1018\"}"
+  },
+  "n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1018",
+    "ca-20232024-AB2930",
+    "co-2025s1-SB4",
+    "ca-20252026-SB947",
+    "ca-20252026-AB1883",
+    "ca-20252026-SB295",
+    "ca-20252026-SB7",
+    "ca-20232024-SB1047",
+    "ca-20252026-SB53"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 1330,
+   "format": "int",
+   "shown": "1,330",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1018",
+    "ca-20232024-AB2930",
+    "co-2025s1-SB4",
+    "ca-20252026-SB947",
+    "ca-20252026-AB1883",
+    "ca-20252026-SB295",
+    "ca-20252026-SB7",
+    "ca-20232024-SB1047",
+    "ca-20252026-SB53"
+   ],
+   "arithmetic": "sum of clients over all rows"
+  },
+  "bar1.label": {
+   "value": "Calif. AB 1018",
+   "format": "raw",
+   "shown": "Calif. AB 1018",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1018"
+   ],
+   "arithmetic": "column card_label of rank 1 by clients, descending"
+  },
+  "bar1.value": {
+   "value": 293,
+   "format": "int",
+   "shown": "293",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1018"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar2.label": {
+   "value": "Calif. AB 2930",
+   "format": "raw",
+   "shown": "Calif. AB 2930",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20232024-AB2930"
+   ],
+   "arithmetic": "column card_label of rank 2 by clients, descending"
+  },
+  "bar2.value": {
+   "value": 176,
+   "format": "int",
+   "shown": "176",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20232024-AB2930"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar3.label": {
+   "value": "Colo. SB25B-004",
+   "format": "raw",
+   "shown": "Colo. SB25B-004",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "co-2025s1-SB4"
+   ],
+   "arithmetic": "column card_label of rank 3 by clients, descending"
+  },
+  "bar3.value": {
+   "value": 148,
+   "format": "int",
+   "shown": "148",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "co-2025s1-SB4"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar4.label": {
+   "value": "Calif. SB 947",
+   "format": "raw",
+   "shown": "Calif. SB 947",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB947"
+   ],
+   "arithmetic": "column card_label of rank 4 by clients, descending"
+  },
+  "bar4.value": {
+   "value": 147,
+   "format": "int",
+   "shown": "147",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB947"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar5.label": {
+   "value": "Calif. AB 1883",
+   "format": "raw",
+   "shown": "Calif. AB 1883",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1883"
+   ],
+   "arithmetic": "column card_label of rank 5 by clients, descending"
+  },
+  "bar5.value": {
+   "value": 145,
+   "format": "int",
+   "shown": "145",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-AB1883"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar6.label": {
+   "value": "Calif. SB 295",
+   "format": "raw",
+   "shown": "Calif. SB 295",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB295"
+   ],
+   "arithmetic": "column card_label of rank 6 by clients, descending"
+  },
+  "bar6.value": {
+   "value": 129,
+   "format": "int",
+   "shown": "129",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB295"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar7.label": {
+   "value": "Calif. SB 7",
+   "format": "raw",
+   "shown": "Calif. SB 7",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB7"
+   ],
+   "arithmetic": "column card_label of rank 7 by clients, descending"
+  },
+  "bar7.value": {
+   "value": 129,
+   "format": "int",
+   "shown": "129",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB7"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar8.label": {
+   "value": "Calif. SB 1047",
+   "format": "raw",
+   "shown": "Calif. SB 1047",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20232024-SB1047"
+   ],
+   "arithmetic": "column card_label of rank 8 by clients, descending"
+  },
+  "bar8.value": {
+   "value": 101,
+   "format": "int",
+   "shown": "101",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20232024-SB1047"
+   ],
+   "arithmetic": "column clients"
+  },
+  "bar9.label": {
+   "value": "Calif. SB 53",
+   "format": "raw",
+   "shown": "Calif. SB 53",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB53"
+   ],
+   "arithmetic": "column card_label of rank 9 by clients, descending"
+  },
+  "bar9.value": {
+   "value": 62,
+   "format": "int",
+   "shown": "62",
+   "source": "state-ai-bills-lobbied",
+   "rows": [
+    "ca-20252026-SB53"
+   ],
+   "arithmetic": "column clients"
+  }
+ }
+}

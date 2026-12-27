@@ -222,7 +222,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -236,7 +237,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -250,7 +252,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -264,7 +267,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -278,7 +282,32 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-661",
+        "project": "Center for Applied Artificial Intelligence Research and Innovation",
+        "recipient": "Alabama State University",
+        "recipient_kind": "College or university",
+        "place": "Montgomery, AL",
+        "state": "AL",
+        "asked_by": "House",
+        "members": "Shomari Figures",
+        "districts": "AL-02",
+        "bioguide": "F000481",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "4000000.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://figures.house.gov/community-project-funding-requests-fy-2027",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -312,6 +341,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "F000481",
+        "group": "Member",
+        "name": "Shomari Figures",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "party": "D",
+        "members": "1",
+        "total_usd": "10111.12",
+        "direct_usd": "10111.12",
+        "joint_usd": "0.00",
+        "own_committees_usd": "10111.12",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -938,6 +984,27 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00856237/2035385/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00856237"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "party": "D",
+        "state": "AL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10081374",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081374.pdf"
       }
     ],
     "ld-checks": [

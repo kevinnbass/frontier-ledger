@@ -37,6 +37,22 @@
         "export_signed": "1"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "F000471",
+        "member": "Scott Fitzgerald",
+        "next": "stays",
+        "seat_id": "house-judiciary/F000471"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "F000471",
+        "member": "Scott Fitzgerald",
+        "next": "stays",
+        "seat_id": "house-financial-services/F000471"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2018",
@@ -461,7 +477,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -475,7 +492,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -489,7 +507,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -503,7 +522,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -517,7 +537,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -532,7 +553,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -547,7 +569,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -561,7 +584,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -575,7 +599,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -589,7 +614,82 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-05-15-pt1-PgH2321-F000471",
+        "name": "Google",
+        "kind": "company",
+        "date": "2023-05-15",
+        "section": "House floor",
+        "bioguide": "F000471",
+        "member_key": "fitzgerald",
+        "member": "Scott Fitzgerald",
+        "party": "R",
+        "state": "WI",
+        "mentions": "2",
+        "subject": "privacy and surveillance",
+        "about": "secrecy orders on demands for user data",
+        "item_title": "NDO FAIRNESS ACT",
+        "page": "H2322",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-15/html/CREC-2023-05-15-pt1-PgH2321.htm"
+      },
+      {
+        "speech_id": "CREC-2023-05-15-pt1-PgH2321-F000471",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2023-05-15",
+        "section": "House floor",
+        "bioguide": "F000471",
+        "member_key": "fitzgerald",
+        "member": "Scott Fitzgerald",
+        "party": "R",
+        "state": "WI",
+        "mentions": "2",
+        "subject": "privacy and surveillance",
+        "about": "secrecy orders on demands for user data",
+        "item_title": "NDO FAIRNESS ACT",
+        "page": "H2322",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-15/html/CREC-2023-05-15-pt1-PgH2321.htm"
+      },
+      {
+        "speech_id": "CREC-2026-08-31-pt1-PgH5266-3-F000471",
+        "name": "Google",
+        "kind": "company",
+        "date": "2026-08-31",
+        "section": "House floor",
+        "bioguide": "F000471",
+        "member_key": "fitzgerald",
+        "member": "Scott Fitzgerald",
+        "party": "R",
+        "state": "WI",
+        "mentions": "2",
+        "subject": "privacy and surveillance",
+        "about": "secrecy orders on demands for user data",
+        "item_title": "NDO FAIRNESS ACT OF 2025",
+        "page": "H5267",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-08-31/html/CREC-2026-08-31-pt1-PgH5266-3.htm"
+      },
+      {
+        "speech_id": "CREC-2026-08-31-pt1-PgH5266-3-F000471",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2026-08-31",
+        "section": "House floor",
+        "bioguide": "F000471",
+        "member_key": "fitzgerald",
+        "member": "Scott Fitzgerald",
+        "party": "R",
+        "state": "WI",
+        "mentions": "2",
+        "subject": "privacy and surveillance",
+        "about": "secrecy orders on demands for user data",
+        "item_title": "NDO FAIRNESS ACT OF 2025",
+        "page": "H5267",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-08-31/html/CREC-2026-08-31-pt1-PgH5266-3.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -646,6 +746,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "F000471",
+        "group": "Member",
+        "name": "Scott Fitzgerald",
+        "bioguide": "F000471",
+        "member_key": "fitzgerald",
+        "party": "R",
+        "members": "1",
+        "total_usd": "35280.99",
+        "direct_usd": "0.00",
+        "joint_usd": "35280.99",
+        "own_committees_usd": "35000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "280.99"
       }
     ],
     "contributions": [
@@ -1253,6 +1370,28 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915770361",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00888388/2027580/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00888388"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "F000471",
+        "member_key": "fitzgerald",
+        "member": "Scott Fitzgerald",
+        "party": "R",
+        "state": "WI",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10081309",
+        "report_type": "amendment",
+        "report_date": "2026-07-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081309.pdf"
       }
     ],
     "ld-checks": [

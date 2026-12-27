@@ -22,7 +22,7 @@ No joins are declared for this table.
 | --- | --- | --- |
 | as_of | date | Cut-off date: Dec. 31 of each year on file, and the last gift date in the ledger. Key. |
 | label | string | What the cut-off is: end of a year, or the last gift date on file. |
-| members_net_positive | integer | Members whose linked committees have positive net personal gifts on the Employees line through this date. |
+| members_net_positive | integer | Members on the roster of Nov. 26, 2026, whose linked committees have positive net personal gifts on the Employees line through this date. |
 | members_any_gift_line | integer | Members with at least one positive Employees entry at a linked committee through this date. |
 | usd_to_date | usd | Net dollars on the Employees line at linked committees through this date. |
 | usd_in_year | usd | Net dollars on the Employees line at linked committees since the start of the calendar year. |

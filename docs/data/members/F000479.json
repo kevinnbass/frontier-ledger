@@ -54,6 +54,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S3468",
+        "congress": "119",
+        "bill": "S. 3468",
+        "title": "National Programmable Cloud Laboratories Network Act of 2025",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2025-12-11",
+        "last_act": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 451.",
+        "last_act_day": "2026-07-13",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "sponsor_id": "F000479",
+        "sponsor": "Fetterman, John [D-PA]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3468",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3468.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "F000479",
@@ -72,6 +93,22 @@
         "export_signed": "0",
         "first_signed": "2023-02-02",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-commerce-science-and-transportation",
+        "bioguide": "F000479",
+        "member": "John Fetterman",
+        "next": "stays",
+        "seat_id": "senate-commerce-science-and-transportation/F000479"
+      },
+      {
+        "committee_id": "senate-homeland-security-and-governmental-affairs",
+        "bioguide": "F000479",
+        "member": "John Fetterman",
+        "next": "stays",
+        "seat_id": "senate-homeland-security-and-governmental-affairs/F000479"
       }
     ],
     "ai-company-pac-payments": [
@@ -114,7 +151,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [

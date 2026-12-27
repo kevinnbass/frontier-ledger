@@ -21,7 +21,7 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | class | id | Class of common stock in the prospectus. |
-| shares_after_offering | integer | Outstanding shares after the offering and private placement without the underwriters’ option. |
+| shares_after_offering | integer | Outstanding shares after the offering and private placement without the underwriters’ option. By the closing, announced on Nov. 20, 2026, the underwriters had bought all 147,000,000 optional shares. That makes 7,730,103,996 Class A shares and 13,366,642,276 shares in all, with 57.8% in Class A and 42.2% in Class N. |
 | shares_as_printed | string | Same share count with thousands separators retained for the display. |
 | votes_pct | number | Percentage of general voting power. A is a maximum and F is fixed. N has zero except as required by law. T and E have no general percentage stated. |
 | voting_terms | string | Brief rule for the class, including separate or conditional voting rights. |

@@ -98,6 +98,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10915",
+        "congress": "119",
+        "bill": "H.R. 10915",
+        "title": "Common-Sense Cloud Security Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-10-26",
+        "last_act": "Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-10-26",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "M001218",
+        "sponsor": "McCormick, Richard [R-GA-7]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10915",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10915.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001218",
@@ -116,6 +137,29 @@
         "export_signed": "8",
         "first_signed": "2023-10-26",
         "rank_this_congress": "86"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "M001218",
+        "member": "Richard McCormick",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/M001218"
+      },
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "M001218",
+        "member": "Richard McCormick",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/M001218"
+      },
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "M001218",
+        "member": "Richard McCormick",
+        "next": "stays",
+        "seat_id": "house-armed-services/M001218"
       }
     ],
     "ai-company-pac-payments": [
@@ -325,7 +369,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -339,7 +384,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -353,7 +399,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -367,7 +414,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -381,7 +429,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -396,7 +445,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -411,7 +461,46 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-03-19-pt1-PgH1203-M001218",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2024-03-19",
+        "section": "House floor",
+        "bioguide": "M001218",
+        "member_key": "mccormick-ga",
+        "member": "Richard McCormick",
+        "party": "R",
+        "state": "GA",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "export licenses for Huawei",
+        "item_title": "REVIEW OF INTERAGENCY DISPUTE RESOLUTION PROCESS",
+        "page": "H1203",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-19/html/CREC-2024-03-19-pt1-PgH1203.htm"
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "M001218",
+        "member_key": "mccormick-ga",
+        "member": "Richard McCormick",
+        "party": "R",
+        "state": "GA",
+        "voted_no": "1",
+        "voted_yes": "3",
+        "votes_cast": "4",
+        "did_not_vote": "1",
+        "shortcut_no": "59",
+        "shortcut_votes_cast": "365",
+        "shortcut_no_pct": "16.2",
+        "no_on": "Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -618,6 +707,29 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001218",
+        "member_key": "mccormick-ga",
+        "member": "Richard McCormick",
+        "party": "R",
+        "state": "GA",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "2",
+        "company_names": "Apple; Microsoft",
+        "lines": "4",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Armed Services",
+        "report_id": "10075846",
+        "report_type": "annual report",
+        "report_date": "2026-07-29",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075846.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

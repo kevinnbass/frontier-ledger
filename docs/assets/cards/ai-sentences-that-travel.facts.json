@@ -1,0 +1,285 @@
+{
+ "card": "ai-sentences-that-travel",
+ "files_read": {
+  "data/tables/ai-sentences-in-many-states.csv": "e340f8c8a4e88a9cc5a35aa41bf0f98c9e82ae2b99a132d50ce8daf746c08885",
+  "data/tables/ai-shared-sentence-totals.csv": "ac50aa0f183eb7b1b18abe1844a04150340b38d252902576dc3c3dec474981a7"
+ },
+ "texts": [
+  "Sentences that travel",
+  "Nearly the same definition of AI stands in bills of 21 states",
+  "30",
+  "laws hold it, word for word or nearly so, most of them in California",
+  "States with a bill that holds the sentence",
+  "AI as “a machine-based system,” as in federal law",
+  "23",
+  "AI as “an engineered or machine-based system”",
+  "21",
+  "What “synthetic media” means",
+  "19",
+  "Agreeing to general terms is not consent to AI in therapy",
+  "13",
+  "How a high-risk AI system was tested",
+  "12",
+  "What an AI companion does",
+  "12",
+  "What “artificial intelligence system” means",
+  "11",
+  "Profiling by machine alone",
+  "11",
+  "Bill texts of the states and Congress, the newest of Dec. 3, 2026. In all, 647 sentences on AI stand in bills of three states or more.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "d1": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ca-20232024-AB2355|ai-as-an-engineered-or-machine-based-sys"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"AI as \\u201can engineered or machine-based system\\u201d\"}"
+  },
+  "d1b": {
+   "value": 127,
+   "format": "int",
+   "shown": "127",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ca-20232024-AB2355|ai-as-an-engineered-or-machine-based-sys"
+   ],
+   "arithmetic": "sum of bills over rows where {\"about\": \"AI as \\u201can engineered or machine-based system\\u201d\"}"
+  },
+  "d1l": {
+   "value": 30,
+   "format": "int",
+   "shown": "30",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ca-20232024-AB2355|ai-as-an-engineered-or-machine-based-sys"
+   ],
+   "arithmetic": "sum of laws over rows where {\"about\": \"AI as \\u201can engineered or machine-based system\\u201d\"}"
+  },
+  "d2": {
+   "value": 23,
+   "format": "int",
+   "shown": "23",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "us-116-HR6216|ai-as-a-machine-based-system-as-in-feder"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"AI as \\u201ca machine-based system,\\u201d as in federal law\"}"
+  },
+  "w3": {
+   "value": 647,
+   "format": "int",
+   "shown": "647",
+   "source": "ai-shared-sentence-totals",
+   "rows": [
+    "Sentences found in three states or more"
+   ],
+   "arithmetic": "sum of count over rows where {\"measure\": \"Sentences found in three states or more\"}"
+  },
+  "newest": {
+   "value": "2026-12-03",
+   "format": "date",
+   "shown": "Dec. 3, 2026",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "us-116-HR6216|ai-as-a-machine-based-system-as-in-feder",
+    "ca-20232024-AB2355|ai-as-an-engineered-or-machine-based-sys",
+    "wa-20192020-SB6513|what-synthetic-media-means",
+    "il-20252026-HB1806|agreeing-to-general-terms-is-not-consent",
+    "vt-20232024-H710|how-a-high-risk-ai-system-was-tested",
+    "ny-20252026-A3008|what-an-ai-companion-does",
+    "ct-2024-SB2|what-artificial-intelligence-system-mean",
+    "ri-2023-HB5745|profiling-by-machine-alone",
+    "va-2024-HB747|one-impact-check-for-several-ai-systems",
+    "va-2024-HB747|data-used-to-customize-a-high-risk-ai-sy",
+    "ca-20252026-SB243|what-companion-chatbot-or-a-like-term-me",
+    "in-2024-HB1283|the-notice-manipulated-or-generated-by-a",
+    "ma-20232024-S2730|what-deceptive-or-fraudulent-deepfake-me",
+    "sc-20232024-H4660|a-candidate-shown-in-a-deepfake-can-go-t",
+    "co-2024-SB205|what-a-risk-program-for-ai-must-contain",
+    "us-115-HR5356|ai-as-a-set-of-techniques-including-mach",
+    "ma-20252026-H495|what-artificial-intelligence-model-means",
+    "pa-20212022-HB1942|when-news-programs-may-show-a-deepfake",
+    "fl-2024-HB757|ai-as-a-system-that-infers-its-outputs",
+    "ca-20232024-SB1120|ai-in-health-insurance-must-be-applied-f",
+    "ca-20232024-AB2602|a-contract-without-a-clear-description-o",
+    "co-2024-HB1057|what-algorithmic-device-or-a-like-term-m",
+    "ca-20232024-AB331|what-automated-decision-tool-means",
+    "wa-20252026-HB1170|what-generative-artificial-intelligence-"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "bar1.label": {
+   "value": "AI as “a machine-based system,” as in federal law",
+   "format": "raw",
+   "shown": "AI as “a machine-based system,” as in federal law",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "us-116-HR6216|ai-as-a-machine-based-system-as-in-feder"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar1.value": {
+   "value": 23,
+   "format": "int",
+   "shown": "23",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "us-116-HR6216|ai-as-a-machine-based-system-as-in-feder"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"AI as \\u201ca machine-based system,\\u201d as in federal law\"}"
+  },
+  "bar2.label": {
+   "value": "AI as “an engineered or machine-based system”",
+   "format": "raw",
+   "shown": "AI as “an engineered or machine-based system”",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ca-20232024-AB2355|ai-as-an-engineered-or-machine-based-sys"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar2.value": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ca-20232024-AB2355|ai-as-an-engineered-or-machine-based-sys"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"AI as \\u201can engineered or machine-based system\\u201d\"}"
+  },
+  "bar3.label": {
+   "value": "What “synthetic media” means",
+   "format": "raw",
+   "shown": "What “synthetic media” means",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "wa-20192020-SB6513|what-synthetic-media-means"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar3.value": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "wa-20192020-SB6513|what-synthetic-media-means"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"What \\u201csynthetic media\\u201d means\"}"
+  },
+  "bar4.label": {
+   "value": "Agreeing to general terms is not consent to AI in therapy",
+   "format": "raw",
+   "shown": "Agreeing to general terms is not consent to AI in therapy",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "il-20252026-HB1806|agreeing-to-general-terms-is-not-consent"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar4.value": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "il-20252026-HB1806|agreeing-to-general-terms-is-not-consent"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"Agreeing to general terms is not consent to AI in therapy\"}"
+  },
+  "bar5.label": {
+   "value": "How a high-risk AI system was tested",
+   "format": "raw",
+   "shown": "How a high-risk AI system was tested",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "vt-20232024-H710|how-a-high-risk-ai-system-was-tested"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar5.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "vt-20232024-H710|how-a-high-risk-ai-system-was-tested"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"How a high-risk AI system was tested\"}"
+  },
+  "bar6.label": {
+   "value": "What an AI companion does",
+   "format": "raw",
+   "shown": "What an AI companion does",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ny-20252026-A3008|what-an-ai-companion-does"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar6.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ny-20252026-A3008|what-an-ai-companion-does"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"What an AI companion does\"}"
+  },
+  "bar7.label": {
+   "value": "What “artificial intelligence system” means",
+   "format": "raw",
+   "shown": "What “artificial intelligence system” means",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ct-2024-SB2|what-artificial-intelligence-system-mean"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar7.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ct-2024-SB2|what-artificial-intelligence-system-mean"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"What \\u201cartificial intelligence system\\u201d means\"}"
+  },
+  "bar8.label": {
+   "value": "Profiling by machine alone",
+   "format": "raw",
+   "shown": "Profiling by machine alone",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ri-2023-HB5745|profiling-by-machine-alone"
+   ],
+   "arithmetic": "column about"
+  },
+  "bar8.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-sentences-in-many-states",
+   "rows": [
+    "ri-2023-HB5745|profiling-by-machine-alone"
+   ],
+   "arithmetic": "sum of states over rows where {\"about\": \"Profiling by machine alone\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-sentences-in-many-states",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -241,6 +241,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9939"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9939",
+        "congress": "119",
+        "bill": "H.R. 9939",
+        "title": "No AI Data Centers on Federal Lands Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-23",
+        "last_act": "Referred to the House Committee on Natural Resources.",
+        "last_act_day": "2026-07-23",
+        "committee": "House Natural Resources",
+        "sponsor_id": "T000481",
+        "sponsor": "Tlaib, Rashida [D-MI-12]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9939",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9939.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "T000481",
@@ -261,6 +282,22 @@
         "rank_this_congress": "13"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "T000481",
+        "member": "Rashida Tlaib",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/T000481"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "T000481",
+        "member": "Rashida Tlaib",
+        "next": "stays",
+        "seat_id": "house-financial-services/T000481"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -274,7 +311,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -288,7 +326,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -302,7 +341,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -316,7 +356,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -330,7 +371,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -345,7 +387,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -360,7 +403,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -374,7 +418,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -388,7 +433,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -402,7 +448,46 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-09-16-pt1-PgH5962-3-T000481",
+        "name": "OpenAI",
+        "kind": "company",
+        "date": "2026-09-16",
+        "section": "House floor",
+        "bioguide": "T000481",
+        "member_key": "tlaib",
+        "member": "Rashida Tlaib",
+        "party": "D",
+        "state": "MI",
+        "mentions": "1",
+        "subject": "data centers and power",
+        "about": "data centers on federal land",
+        "item_title": "CALLING FOR REAL PROTECTIONS FROM DATA CENTERS",
+        "page": "H5962",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-16/html/CREC-2026-09-16-pt1-PgH5962-3.htm"
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "T000481",
+        "member_key": "tlaib",
+        "member": "Rashida Tlaib",
+        "party": "D",
+        "state": "MI",
+        "voted_no": "1",
+        "voted_yes": "4",
+        "votes_cast": "5",
+        "did_not_vote": "2",
+        "shortcut_no": "84",
+        "shortcut_votes_cast": "660",
+        "shortcut_no_pct": "12.7",
+        "no_on": "AI for Main Street Act",
+        "no_on_bills": "H.R. 5764"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -459,6 +544,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "T000481",
+        "group": "Member",
+        "name": "Rashida Tlaib",
+        "bioguide": "T000481",
+        "member_key": "tlaib",
+        "party": "D",
+        "members": "1",
+        "total_usd": "3500.00",
+        "direct_usd": "3500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "3500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -933,6 +1035,28 @@
         "fec_image_url": "https://docquery.fec.gov/pdf/985/202610229944871985/202610229944871985.pdf",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00668608/2039279/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00668608"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "T000481",
+        "member_key": "tlaib",
+        "member": "Rashida Tlaib",
+        "party": "D",
+        "state": "MI",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10082722",
+        "report_type": "amendment",
+        "report_date": "2026-08-20",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082722.pdf"
       }
     ],
     "letter-signers": [

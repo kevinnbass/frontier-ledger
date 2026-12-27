@@ -1,0 +1,227 @@
+{
+ "card": "data-centers-in-congress-speeches",
+ "files_read": {
+  "data/tables/data-center-speeches-by-year.csv": "991b6818181573ebfea1359a207c6cefaed8a6380608912ae70da772add755a8"
+ },
+ "texts": [
+  "Data centers in floor speeches",
+  "Members of Congress spoke of data centers in 143 floor speeches in 2026",
+  "143",
+  "floor speeches in 2026, up from 70 in 2025. Democrats gave 84 of them, Republicans 53.",
+  "Floor speeches in the House and Senate that speak of data centers",
+  "2023",
+  "1",
+  "2024",
+  "15",
+  "2025",
+  "70",
+  "2026",
+  "143",
+  "Congressional Record, 2023 to Dec. 21, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n26": {
+   "value": 143,
+   "format": "int",
+   "shown": "143",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of floor_speeches over rows where {\"year\": \"2026\"}"
+  },
+  "n25": {
+   "value": 70,
+   "format": "int",
+   "shown": "70",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of floor_speeches over rows where {\"year\": \"2025\"}"
+  },
+  "n24": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of floor_speeches over rows where {\"year\": \"2024\"}"
+  },
+  "y26": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2026\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2025\"}"
+  },
+  "y23": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "smallest of year"
+  },
+  "d26": {
+   "value": 84,
+   "format": "int",
+   "shown": "84",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of by_democrats over rows where {\"year\": \"2026\"}"
+  },
+  "r26": {
+   "value": 53,
+   "format": "int",
+   "shown": "53",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of by_republicans over rows where {\"year\": \"2026\"}"
+  },
+  "read_to": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 229,
+   "format": "int",
+   "shown": "229",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "sum of floor_speeches over all rows"
+  },
+  "bar1.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column year of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column floor_speeches"
+  },
+  "bar2.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column year of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column floor_speeches"
+  },
+  "bar3.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column year of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 70,
+   "format": "int",
+   "shown": "70",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column floor_speeches"
+  },
+  "bar4.label": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "column year of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 143,
+   "format": "int",
+   "shown": "143",
+   "source": "data-center-speeches-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "column floor_speeches"
+  }
+ }
+}

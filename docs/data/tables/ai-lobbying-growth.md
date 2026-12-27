@@ -4,7 +4,7 @@ Table `ai-lobbying-growth` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One company or advocacy body, with its own lobbying expenses for January to September of 2024, 2025 and 2026.
 
-Note: A company’s own figure already includes what it paid outside firms. Never add firms_2026_usd to it. Microsoft, Nvidia and Oracle report under a tax-code method, marked C, which can count more than method A.
+Note: All amounts are for January to September. For a full year add the four quarters in ai-lobbying-quarters. A company’s own figure already includes what it paid outside firms. Never add firms_2026_usd to it. Microsoft, Nvidia and Oracle report under a tax-code method, marked C, which can count more than method A.
 
 - Rows: 30
 - CSV: [ai-lobbying-growth.csv](ai-lobbying-growth.csv)

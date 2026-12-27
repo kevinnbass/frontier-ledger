@@ -1,0 +1,207 @@
+{
+ "card": "ai-lobbying-in-new-york-city",
+ "files_read": {
+  "data/tables/nyc-ai-lobbying-years.csv": "77fa24f636268361412412d9aba165dbda6e7d0c5df695bd04f4b87af7fd744d"
+ },
+ "texts": [
+  "New York City lobbying",
+  "AI and tech companies’ pay to lobby New York City nearly tripled since 2021",
+  "$2.65 million",
+  "reported by 13 companies for January to October 2026, on all subjects; $0.90 million in the same months of 2021",
+  "Pay for lobbying the city, January to October of each year",
+  "2021",
+  "$0.90 million",
+  "2022",
+  "$1.27 million",
+  "2023",
+  "$1.26 million",
+  "2024",
+  "$1.65 million",
+  "2025",
+  "$1.93 million",
+  "2026",
+  "$2.65 million",
+  "New York City Clerk, lobbyists’ reports every two months. One report for 2026 is missing.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "p26": {
+   "value": 2648690.52,
+   "format": "m2",
+   "shown": "$2.65 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2026\"}"
+  },
+  "p21": {
+   "value": 900382.95,
+   "format": "m2",
+   "shown": "$0.90 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2021\"}"
+  },
+  "y21": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2021\"}"
+  },
+  "y26": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2026\"}"
+  },
+  "co": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of companies_paid over rows where {\"year\": \"2026\"}"
+  },
+  "bar1.label": {
+   "value": "2021",
+   "format": "raw",
+   "shown": "2021",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar1.value": {
+   "value": 900382.95,
+   "format": "m2",
+   "shown": "$0.90 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2021"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2021\"}"
+  },
+  "bar2.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar2.value": {
+   "value": 1272078.82,
+   "format": "m2",
+   "shown": "$1.27 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2022\"}"
+  },
+  "bar3.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar3.value": {
+   "value": 1262000.73,
+   "format": "m2",
+   "shown": "$1.26 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2023\"}"
+  },
+  "bar4.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar4.value": {
+   "value": 1645412.63,
+   "format": "m2",
+   "shown": "$1.65 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2024\"}"
+  },
+  "bar5.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar5.value": {
+   "value": 1932919.31,
+   "format": "m2",
+   "shown": "$1.93 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2025\"}"
+  },
+  "bar6.label": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar6.value": {
+   "value": 2648690.52,
+   "format": "m2",
+   "shown": "$2.65 million",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of pay_ten_months_usd over rows where {\"year\": \"2026\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "nyc-ai-lobbying-years",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

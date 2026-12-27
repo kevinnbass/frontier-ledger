@@ -65,6 +65,112 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR7433",
+        "congress": "119",
+        "bill": "H.R. 7433",
+        "title": "Kids Off Social Media Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-02-09",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2026-02-09",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "L000596",
+        "sponsor": "Luna, Anna Paulina [R-FL-13]",
+        "sponsor_next": "stays",
+        "earlier_bill": "S. 4213",
+        "earlier_id": "us-118-S4213",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7433",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7433.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7399",
+        "congress": "119",
+        "bill": "H.R. 7399",
+        "title": "Kids Off Social Media Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-02-05",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2026-02-05",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "L000596",
+        "sponsor": "Luna, Anna Paulina [R-FL-13]",
+        "sponsor_next": "stays",
+        "earlier_bill": "S. 4213",
+        "earlier_id": "us-118-S4213",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7399",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7399.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-S4213/119-HR7399",
+        "congress": "118",
+        "old_id": "us-118-S4213",
+        "old_bill": "S. 4213",
+        "old_title": "Kids Off Social Media Act",
+        "old_sponsor_id": "S001194",
+        "old_sponsor": "Sen. Schatz, Brian [D-HI]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-04-30",
+        "new_id": "us-119-HR7399",
+        "new_bill": "H.R. 7399",
+        "new_title": "Kids Off Social Media Act",
+        "new_sponsor_id": "L000596",
+        "new_sponsor": "Rep. Luna, Anna Paulina [R-FL-13]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-02-05",
+        "days_after": "398",
+        "found_by": "Same title",
+        "shared_percent": "88",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "3",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-s4213",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4213",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/7399"
+      },
+      {
+        "pair_id": "118-S4213/119-HR7433",
+        "congress": "118",
+        "old_id": "us-118-S4213",
+        "old_bill": "S. 4213",
+        "old_title": "Kids Off Social Media Act",
+        "old_sponsor_id": "S001194",
+        "old_sponsor": "Sen. Schatz, Brian [D-HI]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-04-30",
+        "new_id": "us-119-HR7433",
+        "new_bill": "H.R. 7433",
+        "new_title": "Kids Off Social Media Act",
+        "new_sponsor_id": "L000596",
+        "new_sponsor": "Rep. Luna, Anna Paulina [R-FL-13]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-02-09",
+        "days_after": "402",
+        "found_by": "Same title",
+        "shared_percent": "88",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "3",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-s4213",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4213",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/7433"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000596",
@@ -83,6 +189,22 @@
         "export_signed": "0",
         "first_signed": "2024-03-06",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "L000596",
+        "member": "Anna Paulina Luna",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/L000596"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "L000596",
+        "member": "Anna Paulina Luna",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/L000596"
       }
     ],
     "ai-company-pac-payments": [
@@ -148,7 +270,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -162,7 +285,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -176,7 +300,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -190,7 +315,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -204,7 +330,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -219,7 +346,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -234,7 +362,26 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "L000596",
+        "member_key": "luna",
+        "member": "Anna Paulina Luna",
+        "party": "R",
+        "state": "FL",
+        "voted_no": "1",
+        "voted_yes": "3",
+        "votes_cast": "4",
+        "did_not_vote": "1",
+        "shortcut_no": "52",
+        "shortcut_votes_cast": "303",
+        "shortcut_no_pct": "17.2",
+        "no_on": "Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -291,6 +438,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "L000596",
+        "group": "Member",
+        "name": "Anna Paulina Luna",
+        "bioguide": "L000596",
+        "member_key": "luna",
+        "party": "R",
+        "members": "1",
+        "total_usd": "5357.14",
+        "direct_usd": "3500.00",
+        "joint_usd": "1857.14",
+        "own_committees_usd": "5357.14",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -712,6 +876,28 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909394408",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00718239/2025006/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00718239"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000596",
+        "member_key": "luna",
+        "member": "Anna Paulina Luna",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs",
+        "report_id": "10076371",
+        "report_type": "annual report",
+        "report_date": "2026-05-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076371.pdf"
       }
     ],
     "members-by-employers": [

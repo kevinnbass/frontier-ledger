@@ -139,6 +139,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3919"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11305",
+        "congress": "119",
+        "bill": "H.R. 11305",
+        "title": "ASSIST Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-12-09",
+        "last_act": "Referred to the House Permanent Select Committee on Intelligence.",
+        "last_act_day": "2026-12-09",
+        "committee": "House Permanent Select Committee on Intelligence",
+        "sponsor_id": "L000585",
+        "sponsor": "LaHood, Darin [R-IL-16]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11305",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11305.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR3919",
+        "congress": "119",
+        "bill": "H.R. 3919",
+        "title": "Advanced AI Security Readiness Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-06-11",
+        "last_act": "Referred to the House Committee on Intelligence (Permanent Select).",
+        "last_act_day": "2025-06-11",
+        "committee": "House Intelligence",
+        "sponsor_id": "L000585",
+        "sponsor": "LaHood, Darin [R-IL-16]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3919",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3919.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000585",
@@ -157,6 +197,15 @@
         "export_signed": "7",
         "first_signed": "2020-10-20",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-ways-and-means",
+        "bioguide": "L000585",
+        "member": "Darin LaHood",
+        "next": "stays",
+        "seat_id": "house-ways-and-means/L000585"
       }
     ],
     "ai-company-pac-payments": [
@@ -703,7 +752,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -717,7 +767,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -731,7 +782,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -745,7 +797,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -759,7 +812,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -774,7 +828,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -789,7 +844,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -803,7 +859,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -817,7 +874,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -831,7 +889,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -915,6 +974,23 @@
         "last_item": "2026-09-30",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "L000585",
+        "group": "Member",
+        "name": "Darin LaHood",
+        "bioguide": "L000585",
+        "member_key": "lahood",
+        "party": "R",
+        "members": "1",
+        "total_usd": "30500.00",
+        "direct_usd": "0.00",
+        "joint_usd": "30500.00",
+        "own_committees_usd": "30500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1730,6 +1806,58 @@
         "pac_usd": "1500.00",
         "lobbyists_usd": "9500.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000585",
+        "member_key": "lahood",
+        "member": "Darin LaHood",
+        "party": "R",
+        "state": "IL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Intelligence; Select Committee on China",
+        "report_id": "10076177",
+        "report_type": "annual report",
+        "report_date": "2026-05-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076177.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031239",
+        "traveler": "Darin LaHood",
+        "traveler_role": "member",
+        "office": "Darin Lahood",
+        "state": "IL",
+        "district": "16",
+        "bioguide": "L000585",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-24",
+        "end": "2025-05-31",
+        "days": "8",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "6767.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "8988.00",
+        "family_usd": "7274.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031239.pdf"
       }
     ],
     "ld-checks": [

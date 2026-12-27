@@ -66,6 +66,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6875"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR5300",
+        "congress": "119",
+        "bill": "H.R. 5300",
+        "title": "Department of State Policy Provisions Act",
+        "broad": "yes",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2025-09-11",
+        "last_act": "Ordered to be Reported (Amended) by the Yeas and Nays: 27 - 24.",
+        "last_act_day": "2025-09-18",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "M001199",
+        "sponsor": "Mast, Brian J. [R-FL-21]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5300",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5300.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001199",
@@ -84,6 +105,48 @@
         "export_signed": "5",
         "first_signed": "2020-03-11",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "house-foreign-affairs",
+        "chamber": "House",
+        "committee": "Foreign Affairs",
+        "ai_bills": "26",
+        "chair_id": "M001199",
+        "chair": "Brian J. Mast",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "M001137",
+        "new_chair": "Gregory W. Meeks",
+        "new_party": "D",
+        "new_state": "NY",
+        "was_on_committee": "yes",
+        "ai_signed": "3",
+        "ai_sponsored": "0",
+        "chair_own_usd": "40000.00",
+        "chair_joint_usd": "17000.00",
+        "chair_all_usd": "57000.00",
+        "new_own_usd": "28000.00",
+        "new_joint_usd": "25000.00",
+        "new_all_usd": "53000.00",
+        "seats": "51",
+        "seats_leaving": "13",
+        "seats_to_senate": "1",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-10",
+        "source_url": "https://newdemocratcoalition.house.gov/media-center/press-releases/new-dem-chair-elect-budzinski-congratulates-house-democratic-committee-chairs-for-the-120th-congress",
+        "name": "House Foreign Affairs"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "M001199",
+        "member": "Brian J. Mast",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/M001199"
       }
     ],
     "ai-company-pac-payments": [
@@ -631,7 +694,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -645,7 +709,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -659,7 +724,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -673,7 +739,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -687,7 +754,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -702,7 +770,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -717,7 +786,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -731,7 +801,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -745,7 +816,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -759,7 +831,138 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-04-17-pt1-PgH1733-M001199",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2023-04-17",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "4",
+        "subject": "Chinese technology and security",
+        "about": "Chinese telecom equipment abroad",
+        "item_title": "COUNTERING UNTRUSTED TELECOMMUNICATIONS ABROAD ACT",
+        "page": "H1734",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-17/html/CREC-2023-04-17-pt1-PgH1733.htm"
+      },
+      {
+        "speech_id": "CREC-2025-05-05-pt1-PgH1834-M001199",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-05-05",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "2",
+        "subject": "Chinese technology and security",
+        "about": "export licenses for Huawei",
+        "item_title": "MAINTAINING AMERICAN SUPERIORITY BY IMPROVING EXPORT CONTROL TRANSPARENCY ACT",
+        "page": "H1835",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-05-05/html/CREC-2025-05-05-pt1-PgH1834.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-16-pt1-PgH7266-6-M001199",
+        "name": "Anthropic",
+        "kind": "company",
+        "date": "2026-12-16",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "the yearly defense bill, with rules on AI models and China",
+        "quote": "“We stop China from stealing the best AI models from companies like Anthropic and OpenAI and using them against us.”",
+        "item_title": "MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+        "page": "H7270",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7266-6.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-16-pt1-PgH7266-6-M001199",
+        "name": "OpenAI",
+        "kind": "company",
+        "date": "2026-12-16",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "the yearly defense bill, with rules on AI models and China",
+        "item_title": "MICHAEL D. ROGERS NATIONAL DEFENSE AUTHORIZATION ACT FOR FISCAL YEAR 2027",
+        "page": "H7270",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7266-6.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-21-pt1-PgH8119-M001199",
+        "name": "Anthropic",
+        "kind": "company",
+        "date": "2026-12-21",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "1",
+        "subject": "chips to China",
+        "about": "a bill on export controls",
+        "quote": "“Whether it is Anthropic, Nvidia, OpenAI, or any other ones, I thank God that they are American companies that are keeping us in the lead.”",
+        "item_title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+        "page": "H8129",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-21-pt1-PgH8119-M001199",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-21",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "1",
+        "subject": "chips to China",
+        "about": "a bill on export controls",
+        "item_title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+        "page": "H8129",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-21-pt1-PgH8119-M001199",
+        "name": "OpenAI",
+        "kind": "company",
+        "date": "2026-12-21",
+        "section": "House floor",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "mentions": "1",
+        "subject": "chips to China",
+        "about": "a bill on export controls",
+        "item_title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+        "page": "H8129",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -822,6 +1025,23 @@
         "last_item": "2026-07-07",
         "files": "2007147",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2007147.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001199",
+        "group": "Member",
+        "name": "Brian J. Mast",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "party": "R",
+        "members": "1",
+        "total_usd": "57000.00",
+        "direct_usd": "40000.00",
+        "joint_usd": "17000.00",
+        "own_committees_usd": "54000.00",
+        "others_usd": "3000.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1986,6 +2206,28 @@
         "source": "https://www.majorityleader.gov/news/documentsingle.aspx?DocumentID=4453"
       }
     ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs",
+        "report_id": "10076430",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076430.pdf"
+      }
+    ],
     "member-ai-trades-by-member": [
       {
         "bioguide": "M001199",
@@ -2135,6 +2377,19 @@
         "count": "1",
         "open": "#/member/mast?view=bills",
         "note": "1 of the 2 bills that link opens are of this kind"
+      },
+      {
+        "view": "Anthropic alone",
+        "member": "Brian J. Mast",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "chamber": "House",
+        "state": "FL",
+        "party": "R",
+        "kind": "Words on record",
+        "records": "Statements naming Anthropic",
+        "count": "2",
+        "open": "#/member/mast?view=public"
       }
     ],
     "seats": [
@@ -2223,6 +2478,36 @@
         "member": "Brian J. Mast",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "statements": [
+      {
+        "statement_id": "MS9453",
+        "date": "2026-12-21",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "state": "FL",
+        "seat": "FL-21",
+        "chamber": "House",
+        "party": "R",
+        "where": "Floor speech",
+        "quote": "Whether it is Anthropic, Nvidia, OpenAI, or any other ones, I thank God that they are American companies that are keeping us in the lead.",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
+      },
+      {
+        "statement_id": "MS9452",
+        "date": "2026-12-16",
+        "bioguide": "M001199",
+        "member_key": "mast",
+        "member": "Brian J. Mast",
+        "state": "FL",
+        "seat": "FL-21",
+        "chamber": "House",
+        "party": "R",
+        "where": "Floor speech",
+        "quote": "We stop China from stealing the best AI models from companies like Anthropic and OpenAI and using them against us.",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7266-6.htm"
       }
     ],
     "two-companies-by-member": [

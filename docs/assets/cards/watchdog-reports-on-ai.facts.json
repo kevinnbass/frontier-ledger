@@ -1,0 +1,329 @@
+{
+ "card": "watchdog-reports-on-ai",
+ "files_read": {
+  "data/tables/ai-watchdog-follow-up.csv": "578ca7236383d7d57aef9828e5bedd5daa1a5618248cc3f17e485e415ec2a79f"
+ },
+ "texts": [
+  "Watchdogs on AI in government",
+  "At least 70 recommendations on AI, biometrics and automation were open at last report",
+  "70",
+  "of 111 were open when the government’s watchdogs last listed them",
+  "Told to",
+  "Followed up",
+  "Still open",
+  "State on",
+  "19 agencies together",
+  "35",
+  "31",
+  "July 2025",
+  "Homeland Security",
+  "50",
+  "34",
+  "March 31, 2026",
+  "Veterans Affairs",
+  "12",
+  "4",
+  "Dec. 24, 2026",
+  "Treasury (IRS)",
+  "5",
+  "0",
+  "Sept. 30, 2026",
+  "Justice",
+  "5",
+  "1",
+  "Aug. 31, 2026",
+  "NASA",
+  "4",
+  "0",
+  "Nov. 15, 2026",
+  "Government Accountability Office and inspectors general.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "all": {
+   "value": 111,
+   "format": "int",
+   "shown": "111",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen",
+    "homeland",
+    "veterans",
+    "treasury",
+    "justice",
+    "nasa"
+   ],
+   "arithmetic": "sum of followed"
+  },
+  "open": {
+   "value": 70,
+   "format": "int",
+   "shown": "70",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen",
+    "homeland",
+    "veterans",
+    "treasury",
+    "justice",
+    "nasa"
+   ],
+   "arithmetic": "sum of still_open"
+  },
+  "r1.told": {
+   "value": "19 agencies together",
+   "format": "raw",
+   "shown": "19 agencies together",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen"
+   ],
+   "arithmetic": "column told of row 1 in the table's order"
+  },
+  "r1.followed": {
+   "value": "35",
+   "format": "raw",
+   "shown": "35",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen"
+   ],
+   "arithmetic": "column followed of row 1 in the table's order"
+  },
+  "r1.still_open": {
+   "value": "31",
+   "format": "raw",
+   "shown": "31",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen"
+   ],
+   "arithmetic": "column still_open of row 1 in the table's order"
+  },
+  "r1.state_day_in_words": {
+   "value": "July 2025",
+   "format": "raw",
+   "shown": "July 2025",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen"
+   ],
+   "arithmetic": "column state_day_in_words of row 1 in the table's order"
+  },
+  "r2.told": {
+   "value": "Homeland Security",
+   "format": "raw",
+   "shown": "Homeland Security",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "homeland"
+   ],
+   "arithmetic": "column told of row 2 in the table's order"
+  },
+  "r2.followed": {
+   "value": "50",
+   "format": "raw",
+   "shown": "50",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "homeland"
+   ],
+   "arithmetic": "column followed of row 2 in the table's order"
+  },
+  "r2.still_open": {
+   "value": "34",
+   "format": "raw",
+   "shown": "34",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "homeland"
+   ],
+   "arithmetic": "column still_open of row 2 in the table's order"
+  },
+  "r2.state_day_in_words": {
+   "value": "March 31, 2026",
+   "format": "raw",
+   "shown": "March 31, 2026",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "homeland"
+   ],
+   "arithmetic": "column state_day_in_words of row 2 in the table's order"
+  },
+  "r3.told": {
+   "value": "Veterans Affairs",
+   "format": "raw",
+   "shown": "Veterans Affairs",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "veterans"
+   ],
+   "arithmetic": "column told of row 3 in the table's order"
+  },
+  "r3.followed": {
+   "value": "12",
+   "format": "raw",
+   "shown": "12",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "veterans"
+   ],
+   "arithmetic": "column followed of row 3 in the table's order"
+  },
+  "r3.still_open": {
+   "value": "4",
+   "format": "raw",
+   "shown": "4",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "veterans"
+   ],
+   "arithmetic": "column still_open of row 3 in the table's order"
+  },
+  "r3.state_day_in_words": {
+   "value": "Dec. 24, 2026",
+   "format": "raw",
+   "shown": "Dec. 24, 2026",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "veterans"
+   ],
+   "arithmetic": "column state_day_in_words of row 3 in the table's order"
+  },
+  "r4.told": {
+   "value": "Treasury (IRS)",
+   "format": "raw",
+   "shown": "Treasury (IRS)",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "treasury"
+   ],
+   "arithmetic": "column told of row 4 in the table's order"
+  },
+  "r4.followed": {
+   "value": "5",
+   "format": "raw",
+   "shown": "5",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "treasury"
+   ],
+   "arithmetic": "column followed of row 4 in the table's order"
+  },
+  "r4.still_open": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "treasury"
+   ],
+   "arithmetic": "column still_open of row 4 in the table's order"
+  },
+  "r4.state_day_in_words": {
+   "value": "Sept. 30, 2026",
+   "format": "raw",
+   "shown": "Sept. 30, 2026",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "treasury"
+   ],
+   "arithmetic": "column state_day_in_words of row 4 in the table's order"
+  },
+  "r5.told": {
+   "value": "Justice",
+   "format": "raw",
+   "shown": "Justice",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "justice"
+   ],
+   "arithmetic": "column told of row 5 in the table's order"
+  },
+  "r5.followed": {
+   "value": "5",
+   "format": "raw",
+   "shown": "5",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "justice"
+   ],
+   "arithmetic": "column followed of row 5 in the table's order"
+  },
+  "r5.still_open": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "justice"
+   ],
+   "arithmetic": "column still_open of row 5 in the table's order"
+  },
+  "r5.state_day_in_words": {
+   "value": "Aug. 31, 2026",
+   "format": "raw",
+   "shown": "Aug. 31, 2026",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "justice"
+   ],
+   "arithmetic": "column state_day_in_words of row 5 in the table's order"
+  },
+  "r6.told": {
+   "value": "NASA",
+   "format": "raw",
+   "shown": "NASA",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nasa"
+   ],
+   "arithmetic": "column told of row 6 in the table's order"
+  },
+  "r6.followed": {
+   "value": "4",
+   "format": "raw",
+   "shown": "4",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nasa"
+   ],
+   "arithmetic": "column followed of row 6 in the table's order"
+  },
+  "r6.still_open": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nasa"
+   ],
+   "arithmetic": "column still_open of row 6 in the table's order"
+  },
+  "r6.state_day_in_words": {
+   "value": "Nov. 15, 2026",
+   "format": "raw",
+   "shown": "Nov. 15, 2026",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nasa"
+   ],
+   "arithmetic": "column state_day_in_words of row 6 in the table's order"
+  },
+  "marked": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-watchdog-follow-up",
+   "rows": [
+    "nineteen",
+    "homeland",
+    "veterans",
+    "treasury",
+    "justice",
+    "nasa"
+   ],
+   "arithmetic": "count of rows whose group_id is a group_id of ai-watchdog-follow-up where {\"group_id\": \"homeland\"}"
+  }
+ }
+}

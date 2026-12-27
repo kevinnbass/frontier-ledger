@@ -41,7 +41,7 @@ No joins are declared for this table.
 | export_and_ai | integer | Of the export control bills, those also on AI. |
 | export_laws | integer | Export control bills that became law with such a provision. |
 | last_introduced | date | Day the latest of the listed bills was introduced. |
-| status_read | date | Day the official status files of bills that had passed both chambers were last read. Blank for earlier Congresses. |
+| status_read | date | Last day covered when the bills that had passed both chambers were last read. Blank for earlier Congresses. |
 
 ## Rows
 
@@ -55,4 +55,4 @@ All 7 rows.
 | 116 | 2019–20 | 16601 | 86 | 0.52 | 30 | 53 | 33 | 0 | 66 | 41 | 31 | 4 | 2 | 347 | 36 | 10 | 26 | 7 | 4 | 2020-12-17 |  |
 | 117 | 2021–22 | 17817 | 112 | 0.63 | 24 | 88 | 23 | 1 | 88 | 47 | 40 | 7 | 5 | 420 | 29 | 10 | 19 | 6 | 1 | 2022-12-21 |  |
 | 118 | 2023–24 | 19315 | 268 | 1.39 | 134 | 169 | 98 | 1 | 211 | 137 | 69 | 4 | 2 | 420 | 40 | 11 | 29 | 5 | 1 | 2024-12-24 |  |
-| 119 | 2025–26 | 21004 | 515 | 2.45 | 299 | 258 | 254 | 3 | 396 | 258 | 87 | 6 | 3 | 514 | 68 | 35 | 33 | 10 | 1 | 2026-12-20 | 2026-12-23 |
+| 119 | 2025–26 | 21004 | 515 | 2.45 | 299 | 258 | 254 | 3 | 396 | 258 | 90 | 7 | 3 | 514 | 68 | 35 | 33 | 10 | 1 | 2026-12-20 | 2026-12-24 |

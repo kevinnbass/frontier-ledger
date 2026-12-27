@@ -4,6 +4,8 @@ Table `funded-travel` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One traveler on one of three privately sponsored programs, with the travel form.
 
+Note: Three programs only, not all trips. Who paid: the Aspen Institute for its conference in Spain, with a grant from the charity tied to Americans for Responsible Innovation; Stanford University for its workshop, with funding from Good Ventures; the Institute for Progress for the Bay Area trip. Trips that technology sponsors paid for since 2023 are in house-technology-trips.
+
 - Rows: 35
 - CSV: [funded-travel.csv](funded-travel.csv)
 - Key: `trip`, `traveler`

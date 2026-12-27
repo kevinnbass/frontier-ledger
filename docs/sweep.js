@@ -1,13 +1,16 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
+bringGained('core.js');
 // The chamber of dots, the ties in full and the industry front page. One dot a seat, divided by the kinds of record the member has.
 // Two views: "Anthropic and its network" (the story series' current cover, read from data/story.js, which tools/network454.py builds from a
 // pinned table and stops unless the counts the current story build prints hold, then joins the site's own gift records of the three money channels:
 // employees, AnthroPAC, lobbyists; a member the join changes keeps the story's own groups in `story` and its channels in `joined`) and "Anthropic alone" (four families computed from data/signals.js and the site's own data).
 // No number is typed here.
 const SWEEP_LAYOUT='split'; // 'split': the dot is divided evenly among the kinds present; 'quarters': each kind owns a fixed quarter
-// The colours of employees, AnthroPAC and lobbyists (style.css), and one new muted tone (--olive).
-const sweepColours=['#cf4d2b','#365877','#31736b','#8a7a52'];
-const sweepFaint='#ccd0cd';
+// The four colours of the figures, in their fixed order (style.css, :root).
+const sweepColours=['var(--orange)','var(--blue)','var(--teal)','var(--ochre)'];
+const sweepFaint='var(--pale)';
 const storyData=data.story||null;
 const storyById=storyData?new Map(storyData.members.map(x=>[x.b,x])):new Map();
 // Seats run left to right by party, as members sit in the chamber, then by state and name.
@@ -299,7 +302,7 @@ const empTable=(name,label)=>external(briefData().base+'data/tables/'+name+'.md'
 function employersSection(){
   const E=empData(),all=empAll(),first=all[0],second=all[1];
   const common=E.perDonor.filter(r=>r.basis==='second'),a=common.find(r=>r.company==='Anthropic'),pool=common.find(r=>r.company.startsWith('pooled'));
-  const largest=all.slice(0,3).map(r=>`<li><span>${esc(r.employer)}</span><b>${esc(empUsd(r.dollars_usd))}</b><span aria-hidden="true" class="em-track"><i style="width:${Number(r.dollars_usd)*100/Number(first.dollars_usd)}%"></i></span></li>`).join('');
+  const largest=all.slice(0,3).map(r=>`<li class="rank-row"><span class="rank-label">${esc(r.employer)}</span>${barMark(Number(r.counted_once_usd),Number(first.counted_once_usd),esc(empUsd(r.counted_once_usd)))}</li>`).join('');
   const fact=k=>esc(empFact(k));
   return `<section class="employers-giving" id="giving-by-employer">${band('Giving by employer',caption(esc(wordCount(all.length,'employer'))))}
     <div class="em-pair">
@@ -307,12 +310,12 @@ function employersSection(){
         <p>Donors linked to ${esc(first.employer)} gave the most, followed by those linked to ${esc(second.employer)}. The study matched company names in the employer or occupation field. It counted gifts dated ${fact('period_from')} or later in filings received through ${fact('filings_received_to')}.</p>
         <p>${link('analysis/giving-by-employer','See all '+numberWord(all.length)+' employers and the original chart','textlink')}</p>
       </div>
-      <div><ol class="em-bars" aria-label="Highest totals after matched refunds">${largest}</ol>
+      <div><ol class="rank-rows em-bars" style="--v:16ch" aria-label="Highest totals after matched refunds">${largest}</ol>
         ${caption('Personal contributions after matched refunds. These amounts exclude corporate gifts.')}
       </div>
     </div>
     <p class="em-detail">The order turns on ${esc(numberWord(Number(empFact('first_two_lines_count'))))} receipts for ${esc(empUsd(empFact('first_two_lines_amount')))} each from ${fact('first_two_lines_giver')}. The study counts both as filed. Counting one would put the ${esc(first.employer)} group below the ${esc(second.employer)} group. ${external(empBlob('WG2/tables/largest_lines.tsv'),'Largest gifts','textlink')}</p>
-    ${note('Names, refunds and duplicate records can affect the totals. The separate Anthropic ledger treats some amendments and refunds differently. '+external(empBlob('WG2/LIMITS.md')+'#L62-L71','How the study reconciled the counts','textlink')+' · '+empTable('giving-by-employer','Gifts by category and employer')+' · '+empTable('giving-by-employer-facts','Sources for the figures'))}
+    ${note('A gift that two reports list under different employers counts once here. The study counts it under both. Names, refunds and duplicate records can affect the totals. The separate Anthropic ledger treats some amendments and refunds differently. '+external(empBlob('WG2/LIMITS.md')+'#L62-L71','How the study reconciled the counts','textlink')+' · '+empTable('giving-by-employer','Gifts by category and employer')+' · '+empTable('giving-by-employer-facts','Sources for the figures'))}
     ${band('Average gift total per donor',caption(esc(wordCount(common.length-1,'employer'))))}
     <div class="em-pair">
       <div><h3>Gifts to committees tied to members of Congress</h3>
@@ -327,14 +330,17 @@ function employersSection(){
     ${note('The comparison applies the same filing corrections across employers. Employer matching and refund checks varied. A name counts once per employer when its net total is positive. Shared names can merge people, and spelling differences can split them. '+empTable('average-per-donor','Download definitions and both published calculations')+' · '+external(empBlob('EM13/LIMITS.md'),'How the study counts donors','textlink'))}
     </section>`;
 }
-// The two charts of the study as posted, on the AI industry overview
+// A picture of the study drawn anew from the entry's own tables (tools/figures.py, data/study.js); the published picture stays one link away.
+const empDrawn=(id,fact)=>{const h=(data.study||{})[id];
+  return h?h.replace('</p></figcaption>',` · <a href="${esc(localAsset('study/'+id+'.png'))}" target="_blank" rel="noopener" class="textlink">The picture as published</a> · ${external(empBlob('EM12/LIMITS.md'),'How to read the chart','textlink')}</p></figcaption>`):empPicture(id+'.png',fact);};
+// The two charts of the study, on the AI industry overview
 function industryCharts(){
   const E=empData(),fact=k=>esc(empFact(k));
   const m=E.byMonth,sum=(side)=>m.filter(r=>r.side===side).reduce((a,r)=>a+Math.round(Number(r.dollars_usd)*100),0)/100;
   const lastQuarter=m.filter(r=>r.picture_row==='r3').map(r=>r.period).sort().at(-1);
   return `<section class="employers-giving" id="industry-charts">${band('Personal giving and company lobbying')}
     <div class="em-pair em-figures">
-      ${empPicture('em12-money-by-month.png',empFact('em12_headline'))}
+      ${empDrawn('em12-money-by-month',empFact('em12_headline'))}
       <div><h3>Where the money went</h3>
       <p>The first chart compares people who listed Anthropic with those who listed Google, Microsoft, Goldman Sachs or Amazon. It uses the earlier ${link('analysis/employers','five-employer study','textlink')} for gifts to committees tied to members of Congress. ${fact('em12_last_months_note')}.</p>
       <p>The next set of bars tracks personal gifts to super PACs through ${fact('em12_pac_end')}. It excludes hybrid PACs.</p>
@@ -342,7 +348,7 @@ function industryCharts(){
       </div>
     </div>
     <div class="em-pair em-figures">
-      ${empPicture('em12-public-first.png',empFact('em12_headline_b'))}
+      ${empDrawn('em12-public-first',empFact('em12_headline_b'))}
       <div><h3>Public First Action and Public First</h3>
       <p>Anthropic announced ${esc(empUsd(sum('announced')))} for the nonprofit Public First Action. Anthropic said both gifts were restricted to public education and policy. The outlined bars mark announcements. The filings here do not establish the payment dates or trace those funds to a candidate or super PAC.</p>
       <p>The solid bars show ${esc(empUsd(sum('filed')))} in personal gifts that the super PAC Public First reported from people listing Anthropic as their employer. Those receipts already appear in the super PAC total above.</p>

@@ -39,6 +39,15 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "A000371",
+        "member": "Pete Aguilar",
+        "next": "stays",
+        "seat_id": "house-appropriations/A000371"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2003",
@@ -894,7 +903,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -908,7 +918,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -922,7 +933,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -936,7 +948,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -950,7 +963,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -965,7 +979,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -980,7 +995,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -994,7 +1010,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -1008,7 +1025,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -1022,7 +1040,101 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-599",
+        "project": "AI-Enhanced Geospatial and Architectural Modeling Lab for Community Hazard Resilience",
+        "recipient": "University of Redlands",
+        "recipient_kind": "College or university",
+        "place": "Redlands, CA",
+        "state": "CA",
+        "asked_by": "House",
+        "members": "Pete Aguilar",
+        "districts": "CA-33",
+        "bioguide": "A000371",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "tool",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1248600.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://aguilar.house.gov/community-project-funding/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
+      },
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-597",
+        "project": "Health Workforce Training Center: AI-Powered Language Proficiency Program",
+        "recipient": "California University of Science and Medicine",
+        "recipient_kind": "College or university",
+        "place": "Colton, CA",
+        "state": "CA",
+        "asked_by": "House",
+        "members": "Pete Aguilar",
+        "districts": "CA-33",
+        "bioguide": "A000371",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "tool",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1000000.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://aguilar.house.gov/community-project-funding/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
+      },
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-1",
+        "project": "Artificial Intelligence (AI) and Virtual Reality (VR) Research and Retraining Center",
+        "recipient": "California State University of San Bernardino (CSUSB)",
+        "recipient_kind": "College or university",
+        "place": "San Bernardino, CA",
+        "state": "CA",
+        "asked_by": "House",
+        "members": "Pete Aguilar",
+        "districts": "CA-33",
+        "bioguide": "A000371",
+        "party": "Democrat",
+        "senators": "Schiff",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1250000.00",
+        "house_bill_usd": "1031000.00",
+        "law_usd": "1031000.00",
+        "member_url": "https://aguilar.house.gov/community-project-funding/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
+      },
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-2",
+        "project": "Artificial Intelligence Innovation Lab",
+        "recipient": "Hope Through Housing Foundation",
+        "recipient_kind": "Other nonprofit",
+        "place": "San Bernardino County, CA",
+        "state": "CA",
+        "asked_by": "House",
+        "members": "Pete Aguilar",
+        "districts": "CA-33",
+        "bioguide": "A000371",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "3000000.00",
+        "house_bill_usd": "1031000.00",
+        "law_usd": "1031000.00",
+        "member_url": "https://aguilar.house.gov/community-project-funding/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -1062,6 +1174,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "A000371",
+        "group": "Member",
+        "name": "Pete Aguilar",
+        "bioguide": "A000371",
+        "member_key": "aguilar",
+        "party": "D",
+        "members": "1",
+        "total_usd": "30000.00",
+        "direct_usd": "5000.00",
+        "joint_usd": "25000.00",
+        "own_committees_usd": "29500.00",
+        "others_usd": "500.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -2067,6 +2196,57 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908858512",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00747840/2022925/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00747840"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "A000371",
+        "member_key": "aguilar",
+        "member": "Pete Aguilar",
+        "party": "D",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10076409",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076409.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031283",
+        "traveler": "Pete Aguilar",
+        "traveler_role": "member",
+        "office": "Peter Aguilar",
+        "state": "CA",
+        "district": "33",
+        "bioguide": "A000371",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-26",
+        "end": "2025-05-31",
+        "days": "6",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "7544.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "9765.00",
+        "family_usd": "8051.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031283.pdf"
       }
     ],
     "ld-checks": [

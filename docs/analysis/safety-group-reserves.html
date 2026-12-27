@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://kevinnbass.github.io/frontier-ledger/analysis/safety-group-reserves.html">
 <meta property="og:image" content="https://kevinnbass.github.io/frontier-ledger/assets/cards/safety-group-reserves.png">
 <meta property="og:image:width" content="2400">
-<meta property="og:image:height" content="2160">
+<meta property="og:image:height" content="2624">
 <meta property="og:image:alt" content="Tax returns of AI nonprofits. 22 of 39 AI nonprofits held less than two years of spending. 22 of 39 held less than two years of spending in what they own less what they owe. AI nonprofits by years of spending held. Less than one year, 12. One to two years, 10. Two to four years, 10. Four years or more, 7. Each nonprofit’s newest full-year tax return, as published by the IRS.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="22 of 39 AI nonprofits held less than two years of spending">
@@ -23,11 +23,14 @@
 <p class="note">Tax returns of AI nonprofits</p>
 <h1>22 of 39 AI nonprofits held less than two years of spending</h1>
 <p>These are nonprofits whose main work is AI safety, AI policy or AI journalism. The measure is what a group owned at the end of its year, less what it owed, divided by what it spent that year. It comes from each group’s newest tax return.</p>
-<p><img src="../assets/cards/safety-group-reserves.png" width="2400" height="2160" alt="Tax returns of AI nonprofits. 22 of 39 AI nonprofits held less than two years of spending. 22 of 39 held less than two years of spending in what they own less what they owe. AI nonprofits by years of spending held. Less than one year, 12. One to two years, 10. Two to four years, 10. Four years or more, 7. Each nonprofit’s newest full-year tax return, as published by the IRS." style="max-width:100%;height:auto"></p>
+<section id="figure"><h2>AI nonprofits by years of spending held</h2>
+<p><strong>22 of 39</strong>: held less than two years of spending in what they own less what they owe</p>
+<table data-figure="safety-group-reserves"><tbody><tr><th scope="row">Less than one year</th><td>12</td></tr><tr><th scope="row">One to two years</th><td>10</td></tr><tr><th scope="row">Two to four years</th><td>10</td></tr><tr><th scope="row">Four years or more</th><td>7</td></tr></tbody></table>
+<p class="note">Each nonprofit’s newest full-year tax return, as published by the IRS. · <a href="../assets/cards/safety-group-reserves.png">Picture for sharing</a></p></section>
 <p>12 of the 39 groups held less than one year of spending, 10 held one to two years and 10 held two to four. Seven held four years or more. Leaving out money that donors tied to set uses or times, 27 of the 39 are below two years.</p>
 <p>FAR.AI held the most, $53.3 million, or 5.2 years at its last yearly spending. Donors had tied $39.3 million of it, and $23.2 million was promised but not yet paid. The two sums can overlap. Without the tied money it held 1.4 years. Horizon Institute for Public Service came next in dollars with $31.5 million (4.5 years), then MATS with $25.9 million (2.3 years).</p>
 <p>Ought stands far outside the range. It held $10.1 million and spent $43,510 in the year to Feb. 28, 2025. Its income that year was almost all a gain on investments.</p>
-<p>A reserve can also move. The Future of Life Institute held $537.1 million at the end of 2021 and $11.6 million a year later. For 2022 it reported $372.9 million in grants paid, of which $370.9 million went to four organizations that its return names as related to it: its European body ($180,297,079), the Lightcone Foundation ($162,587,667), the Future of Life Foundation ($25,025,000) and the Improve the News Foundation ($2,950,000).</p>
+<p>A reserve can also move. The Future of Life Institute held $537.1 million at the end of 2021 and $11.6 million a year later. Its investments lost money, so its income for 2022 was -$85.6 million. The return also shows further losses on investments it still held. For 2022 it reported $372.9 million in grants paid, of which $370.9 million went to four organizations that its return names as related to it: its European body ($180,297,079), the Lightcone Foundation ($162,587,667), the Future of Life Foundation ($25,025,000) and the Improve the News Foundation ($2,950,000).</p>
 <p>The largest funder is on another scale. Good Ventures Foundation held $9.93 billion on June 30, 2025, or 26.9 years of its spending.</p>
 <section><h2>Years of spending held by each AI group</h2>
 <p class="note">From the table <a href="../data/tables/safety-group-returns.md">safety-group-returns</a> (<a href="../data/tables/safety-group-returns.csv">CSV</a>), rows for full-year newest returns with net assets above zero.</p>
@@ -117,8 +120,9 @@
 </ul></section>
 <section><h2>More on this subject</h2><ul>
 <li><a href="safety-group-pay.html">For 2024, best-paid officers at AI charities had a median of $191,230; in the same state and size, $166,503</a></li>
-<li><a href="anonymous-giving-to-ai-groups.html">Donor-advised funds gave 30 AI groups $160.8 million in 2020 to 2025; $47.4 million matches public award lists</a></li>
-<li><a href="rand-and-think-tanks-federal-money.html">RAND was awarded $1.7 billion in federal money for all its research, mostly defense, in fiscal 2021 to 2026</a></li>
+<li><a href="people-moves.html">Dated records show 128 of 236 people moving between labs, funders, policy groups, companies and government</a></li>
+<li><a href="both-sides-of-a-grant.html">At least 16 grants had the same person in office at both the funder and the recipient</a></li>
+<li><a href="index.html#safety-accounts">What the groups earn, hold and pay</a></li>
 <li><a href="index.html#safety">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
@@ -145,6 +149,7 @@
 <dt>fli</dt><dd>Future of Life Institute: group of the 11 rows (all the same) where group is Future of Life Institute (safety-group-returns, 11 rows)</dd>
 <dt>fli21</dt><dd>$537.1 million: net_assets_usd of the 1 row where group is Future of Life Institute and fiscal_year is 2021 (safety-group-returns, 1 row)</dd>
 <dt>fli22</dt><dd>$11.6 million: net_assets_usd of the 1 row where group is Future of Life Institute and fiscal_year is 2022 (safety-group-returns, 1 row)</dd>
+<dt>fli_inc</dt><dd>-$85.6 million: income_usd of the 1 row where group is Future of Life Institute and fiscal_year is 2022 (safety-group-returns, 1 row)</dd>
 <dt>fli_paid</dt><dd>$372.9 million: grants_paid_usd of the 1 row where group is Future of Life Institute and fiscal_year is 2022 (safety-group-returns, 1 row)</dd>
 <dt>y21</dt><dd>2021: fiscal_year of the 35 rows (all the same) where fiscal_year is 2021 (safety-group-returns, 35 rows)</dd>
 <dt>y22</dt><dd>2022: fiscal_year of the 49 rows (all the same) where fiscal_year is 2022 (safety-group-returns, 49 rows)</dd>

@@ -95,6 +95,15 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "F000482",
+        "member": "Julie Fedorchak",
+        "next": "stays",
+        "seat_id": "house-energy-and-commerce/F000482"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4610",
@@ -375,7 +384,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -389,7 +399,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -403,7 +414,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -417,7 +429,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -431,7 +444,46 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-02-13-pt1-PgH700-F000482",
+        "name": "DeepSeek",
+        "kind": "company",
+        "date": "2025-02-13",
+        "section": "House floor",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "mentions": "1",
+        "subject": "data centers and power",
+        "about": "the power that AI needs",
+        "item_title": "GRID RELIABILITY",
+        "page": "H703",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-13/html/CREC-2025-02-13-pt1-PgH700.htm"
+      },
+      {
+        "speech_id": "CREC-2025-02-13-pt1-PgH700-F000482",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2025-02-13",
+        "section": "House floor",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "mentions": "1",
+        "subject": "data centers and power",
+        "about": "the power that AI needs",
+        "item_title": "GRID RELIABILITY",
+        "page": "H702",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-13/html/CREC-2025-02-13-pt1-PgH700.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -647,6 +699,28 @@
         "group": "Energy and Commerce",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "10077206",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077206.pdf"
       }
     ],
     "letter-signers": [

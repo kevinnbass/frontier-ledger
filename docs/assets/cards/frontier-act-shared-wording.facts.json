@@ -1,0 +1,226 @@
+{
+ "card": "frontier-act-shared-wording",
+ "files_read": {
+  "data/tables/frontier-act-shared-wording.csv": "d3a5b9c90c7adb2aa1c2f4b89c78d0fa7ce9d59fa4984370003dacf19d9ba4d9"
+ },
+ "texts": [
+  "The FRONTIER Act’s wording",
+  "A June draft holds 24% of the FRONTIER Act’s eight-word phrases",
+  "24%",
+  "of the act’s eight-word phrases are in Rep. Obernolte’s discussion draft",
+  "Percent of the act’s eight-word phrases also found in",
+  "June discussion draft",
+  "24.17",
+  "Yearly defense bill",
+  "1.52",
+  "Highest of 143 long bills",
+  "0.93",
+  "Anthropic’s framework",
+  "0.16",
+  "Anthropic’s transparency proposal",
+  "0.00",
+  "The act has 10,574 different eight-word phrases. The draft shares 2,556, Anthropic’s framework 17.",
+  "Government Publishing Office, Rep. Trahan’s site, Anthropic.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "f8": {
+   "value": "0.16%",
+   "format": "raw",
+   "shown": "0.16%",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "framework-8"
+   ],
+   "arithmetic": "the one value of share over rows where {\"comparison_id\": \"framework-8\"}"
+  },
+  "n8": {
+   "value": 10574,
+   "format": "int",
+   "shown": "10,574",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8"
+   ],
+   "arithmetic": "sum of act_sequences over rows where {\"comparison_id\": \"draft-8\"}"
+  },
+  "s8": {
+   "value": 2556,
+   "format": "int",
+   "shown": "2,556",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8"
+   ],
+   "arithmetic": "sum of shared over rows where {\"comparison_id\": \"draft-8\"}"
+  },
+  "nd8": {
+   "value": "1.52%",
+   "format": "raw",
+   "shown": "1.52%",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "hr11244-8"
+   ],
+   "arithmetic": "the one value of share over rows where {\"comparison_id\": \"hr11244-8\"}"
+  },
+  "fs": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "framework-8"
+   ],
+   "arithmetic": "sum of shared over rows where {\"comparison_id\": \"framework-8\"}"
+  },
+  "p0": {
+   "value": "24%",
+   "format": "raw",
+   "shown": "24%",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8"
+   ],
+   "arithmetic": "the one value of share_rounded over rows where {\"comparison_id\": \"draft-8\"}"
+  },
+  "w8": {
+   "value": 8,
+   "format": "words",
+   "shown": "eight",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8"
+   ],
+   "arithmetic": "sum of words_in_a_row over rows where {\"comparison_id\": \"draft-8\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8",
+    "hr11244-8",
+    "hr1768-8",
+    "framework-8",
+    "transparency-8"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 26.78,
+   "format": "p2",
+   "shown": "26.78",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8",
+    "hr11244-8",
+    "hr1768-8",
+    "framework-8",
+    "transparency-8"
+   ],
+   "arithmetic": "sum of share_percent over all rows"
+  },
+  "bar1.label": {
+   "value": "June discussion draft",
+   "format": "raw",
+   "shown": "June discussion draft",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8"
+   ],
+   "arithmetic": "column card_label of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 24.17,
+   "format": "p2",
+   "shown": "24.17",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "draft-8"
+   ],
+   "arithmetic": "column share_percent"
+  },
+  "bar2.label": {
+   "value": "Yearly defense bill",
+   "format": "raw",
+   "shown": "Yearly defense bill",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "hr11244-8"
+   ],
+   "arithmetic": "column card_label of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 1.52,
+   "format": "p2",
+   "shown": "1.52",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "hr11244-8"
+   ],
+   "arithmetic": "column share_percent"
+  },
+  "bar3.label": {
+   "value": "Highest of 143 long bills",
+   "format": "raw",
+   "shown": "Highest of 143 long bills",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "hr1768-8"
+   ],
+   "arithmetic": "column card_label of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 0.93,
+   "format": "p2",
+   "shown": "0.93",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "hr1768-8"
+   ],
+   "arithmetic": "column share_percent"
+  },
+  "bar4.label": {
+   "value": "Anthropic’s framework",
+   "format": "raw",
+   "shown": "Anthropic’s framework",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "framework-8"
+   ],
+   "arithmetic": "column card_label of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 0.16,
+   "format": "p2",
+   "shown": "0.16",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "framework-8"
+   ],
+   "arithmetic": "column share_percent"
+  },
+  "bar5.label": {
+   "value": "Anthropic’s transparency proposal",
+   "format": "raw",
+   "shown": "Anthropic’s transparency proposal",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "transparency-8"
+   ],
+   "arithmetic": "column card_label of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 0.0,
+   "format": "p2",
+   "shown": "0.00",
+   "source": "frontier-act-shared-wording",
+   "rows": [
+    "transparency-8"
+   ],
+   "arithmetic": "column share_percent"
+  }
+ }
+}

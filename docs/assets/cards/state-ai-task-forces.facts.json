@@ -1,0 +1,418 @@
+{
+ "card": "state-ai-task-forces",
+ "files_read": {
+  "data/tables/state-ai-bodies.csv": "d9e5c10aba0f3a529b812b9da85805e3c1e07c7e8dffbdc4f25820710fad16cc",
+  "data/tables/state-ai-seat-kinds.csv": "e88e1ecdf1599fc9e1c0b5a0ca4976471bfce2a91d782aaef437d93cf74569f8"
+ },
+ "texts": [
+  "State task forces on AI",
+  "At least 45 state groups: 10 must include the tech industry, 11 labor",
+  "10",
+  "of 45 must have a member from the tech or AI industry, 11 labor, six consumers",
+  "Groups made since 2019 that must have such a member (some kinds)",
+  "State office",
+  "35",
+  "College or university",
+  "22",
+  "State lawmaker",
+  "21",
+  "Civil rights or community group",
+  "12",
+  "Worker or union",
+  "11",
+  "Technology or AI industry",
+  "10",
+  "Other business",
+  "10",
+  "Consumers",
+  "6",
+  "The states’ laws and governors’ orders, the newest of Sept. 30, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "tech": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "state-ai-bodies",
+   "rows": [
+    "ca26a",
+    "co24",
+    "ct23",
+    "ct26",
+    "in24",
+    "md25",
+    "vt26",
+    "va25",
+    "wa24",
+    "wv24"
+   ],
+   "arithmetic": "count of rows over rows where {\"tech_seat\": \"Must\"}"
+  },
+  "work": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "state-ai-bodies",
+   "rows": [
+    "ca25",
+    "ca26b",
+    "co24",
+    "ct26",
+    "il23",
+    "me24",
+    "md25",
+    "md26",
+    "ma24",
+    "vt26",
+    "wa24"
+   ],
+   "arithmetic": "count of rows over rows where {\"worker_seat\": \"Must\"}"
+  },
+  "cons": {
+   "value": 6,
+   "format": "words",
+   "shown": "six",
+   "source": "state-ai-bodies",
+   "rows": [
+    "co22",
+    "co24",
+    "me24",
+    "md25",
+    "nc25",
+    "or24"
+   ],
+   "arithmetic": "count of rows over rows where {\"consumer_seat\": \"Must\"}"
+  },
+  "groups": {
+   "value": 45,
+   "format": "int",
+   "shown": "45",
+   "source": "state-ai-bodies",
+   "rows": [
+    "al21",
+    "al24",
+    "ca24",
+    "ca25",
+    "ca26a",
+    "ca26b",
+    "co22",
+    "co24",
+    "ct23",
+    "ct26",
+    "de24",
+    "fl24",
+    "il23",
+    "il26",
+    "in24",
+    "ky22",
+    "ky25",
+    "me24",
+    "md24",
+    "md25",
+    "md26",
+    "ma20",
+    "ma24",
+    "ms25",
+    "nj23",
+    "ny19",
+    "nc25",
+    "ok23",
+    "or23",
+    "or24",
+    "pa23",
+    "ri24",
+    "tn24",
+    "tx23",
+    "tx25a",
+    "tx25b",
+    "vt22",
+    "vt26",
+    "va24",
+    "va25",
+    "va26",
+    "wa21",
+    "wa24",
+    "wv24",
+    "wi23"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "first_law_day": {
+   "value": "2019-07-24",
+   "format": "year",
+   "shown": "2019",
+   "source": "state-ai-bodies",
+   "rows": [
+    "al21",
+    "al24",
+    "ca24",
+    "ca25",
+    "ca26a",
+    "ca26b",
+    "co22",
+    "co24",
+    "ct23",
+    "ct26",
+    "de24",
+    "fl24",
+    "il23",
+    "il26",
+    "in24",
+    "ky22",
+    "ky25",
+    "me24",
+    "md24",
+    "md25",
+    "md26",
+    "ma20",
+    "ma24",
+    "ms25",
+    "nj23",
+    "ny19",
+    "nc25",
+    "ok23",
+    "or23",
+    "or24",
+    "pa23",
+    "ri24",
+    "tn24",
+    "tx23",
+    "tx25a",
+    "tx25b",
+    "vt22",
+    "vt26",
+    "va24",
+    "va25",
+    "va26",
+    "wa21",
+    "wa24",
+    "wv24",
+    "wi23"
+   ],
+   "arithmetic": "smallest of made_on"
+  },
+  "newest": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "state-ai-bodies",
+   "rows": [
+    "al21",
+    "al24",
+    "ca24",
+    "ca25",
+    "ca26a",
+    "ca26b",
+    "co22",
+    "co24",
+    "ct23",
+    "ct26",
+    "de24",
+    "fl24",
+    "il23",
+    "il26",
+    "in24",
+    "ky22",
+    "ky25",
+    "me24",
+    "md24",
+    "md25",
+    "md26",
+    "ma20",
+    "ma24",
+    "ms25",
+    "nj23",
+    "ny19",
+    "nc25",
+    "ok23",
+    "or23",
+    "or24",
+    "pa23",
+    "ri24",
+    "tn24",
+    "tx23",
+    "tx25a",
+    "tx25b",
+    "vt22",
+    "vt26",
+    "va24",
+    "va25",
+    "va26",
+    "wa21",
+    "wa24",
+    "wv24",
+    "wi23"
+   ],
+   "arithmetic": "largest of made_on"
+  },
+  "bar1.label": {
+   "value": "State office",
+   "format": "raw",
+   "shown": "State office",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "State office"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"State office\"}"
+  },
+  "bar1.value": {
+   "value": 35,
+   "format": "int",
+   "shown": "35",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "State office"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"State office\"}"
+  },
+  "bar2.label": {
+   "value": "College or university",
+   "format": "raw",
+   "shown": "College or university",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "College or university"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"College or university\"}"
+  },
+  "bar2.value": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "College or university"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"College or university\"}"
+  },
+  "bar3.label": {
+   "value": "State lawmaker",
+   "format": "raw",
+   "shown": "State lawmaker",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "State legislator"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"State legislator\"}"
+  },
+  "bar3.value": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "State legislator"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"State legislator\"}"
+  },
+  "bar4.label": {
+   "value": "Civil rights or community group",
+   "format": "raw",
+   "shown": "Civil rights or community group",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Civil rights, privacy or community group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"Civil rights, privacy or community group\"}"
+  },
+  "bar4.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Civil rights, privacy or community group"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"Civil rights, privacy or community group\"}"
+  },
+  "bar5.label": {
+   "value": "Worker or union",
+   "format": "raw",
+   "shown": "Worker or union",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Worker or union"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"Worker or union\"}"
+  },
+  "bar5.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Worker or union"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"Worker or union\"}"
+  },
+  "bar6.label": {
+   "value": "Technology or AI industry",
+   "format": "raw",
+   "shown": "Technology or AI industry",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Technology or AI industry"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"Technology or AI industry\"}"
+  },
+  "bar6.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Technology or AI industry"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"Technology or AI industry\"}"
+  },
+  "bar7.label": {
+   "value": "Other business",
+   "format": "raw",
+   "shown": "Other business",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Other business"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"Other business\"}"
+  },
+  "bar7.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Other business"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"Other business\"}"
+  },
+  "bar8.label": {
+   "value": "Consumers",
+   "format": "raw",
+   "shown": "Consumers",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Consumer group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"Consumer group\"}"
+  },
+  "bar8.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "Consumer group"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"Consumer group\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "state-ai-seat-kinds",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

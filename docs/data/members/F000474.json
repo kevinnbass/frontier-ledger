@@ -65,6 +65,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR8671",
+        "congress": "119",
+        "bill": "H.R. 8671",
+        "title": "Bank Fraud Technology Advancement Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2026-05-07",
+        "last_act": "Placed on the Union Calendar, Calendar No. 612.",
+        "last_act_day": "2026-06-18",
+        "committee": "House Financial Services",
+        "sponsor_id": "F000474",
+        "sponsor": "Flood, Mike [R-NE-1]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8671",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8671.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "F000474",
@@ -83,6 +104,15 @@
         "export_signed": "0",
         "first_signed": "2023-09-28",
         "rank_this_congress": "237"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "F000474",
+        "member": "Mike Flood",
+        "next": "stays",
+        "seat_id": "house-financial-services/F000474"
       }
     ],
     "ai-company-pac-payments": [
@@ -124,7 +154,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -138,7 +169,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -152,7 +184,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -166,7 +199,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -180,7 +214,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -195,7 +230,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -210,7 +246,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -224,7 +261,46 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-04-09-pt1-PgH1514-2-F000474",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2025-04-09",
+        "section": "House floor",
+        "bioguide": "F000474",
+        "member_key": "flood",
+        "member": "Mike Flood",
+        "party": "R",
+        "state": "NE",
+        "mentions": "1",
+        "subject": "market power",
+        "about": "oversight of payment apps",
+        "item_title": "DISAPPROVING THE RULE SUBMITTED BY THE BUREAU OF CONSUMER FINANCIAL PROTECTION RELATING TO \"DEFINING LARGER PARTICIPANTS OF A MARKET FOR GENERAL-USE DIGITAL CONSUMER PAYMENT APPLICATIONS\"",
+        "page": "H1516",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-04-09/html/CREC-2025-04-09-pt1-PgH1514-2.htm"
+      },
+      {
+        "speech_id": "CREC-2026-01-13-pt1-PgH664-2-F000474",
+        "name": "Google",
+        "kind": "company",
+        "date": "2026-01-13",
+        "section": "House floor",
+        "bioguide": "F000474",
+        "member_key": "flood",
+        "member": "Mike Flood",
+        "party": "R",
+        "state": "NE",
+        "mentions": "1",
+        "subject": "other",
+        "about": "tribute to a mayor",
+        "item_title": "RECOGNIZING MAYOR DAVID BLACK",
+        "page": "H665",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-13/html/CREC-2026-01-13-pt1-PgH664-2.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -332,6 +408,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "F000474",
+        "member_key": "flood",
+        "member": "Mike Flood",
+        "party": "R",
+        "state": "NE",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10077878",
+        "report_type": "annual report",
+        "report_date": "2026-08-11",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077878.pdf"
       }
     ],
     "members-by-employers": [

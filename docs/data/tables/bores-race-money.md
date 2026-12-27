@@ -23,7 +23,7 @@ No joins are declared for this table.
 | committee_id | id | FEC committee ID. |
 | committee | string | Name of the committee. |
 | side | string | For or against Bores. |
-| spent_usd | usd | Independent spending that names Bores. |
+| spent_usd | usd | Independent spending that names Bores. No row here: two committees that named only the winner, Micah Lasher. Stand for New York PAC reported $10.8 million for Lasher, and Nuestro PAC reported $3.0 million against Lasher. By their own reports, Stand for New York PAC received $11.2 million, $11.0 million of it from Michael R. Bloomberg (March 5, May 14 and June 11, 2026). Nuestro PAC received $4.2 million for all its races of 2025 and 2026, $2.4 million of it from Somos PAC (May 28 and June 4, 2026) and $750,000 from UnidosUS Action Fund (June 17, 2026). |
 | payments | integer | Number of payments that name the candidate. |
 | first_payment | date | Date of the first payment. |
 | last_payment | date | Date of the last payment. |

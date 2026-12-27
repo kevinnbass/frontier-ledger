@@ -65,6 +65,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR5079",
+        "congress": "119",
+        "bill": "H.R. 5079",
+        "title": "Widespread Information Management for the Welfare of Infrastructure and Government Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2025-09-02",
+        "last_act": "Ordered to be Reported (Amended) by the Yeas and Nays: 25 - 0.",
+        "last_act_day": "2025-09-03",
+        "committee": "House Homeland Security",
+        "sponsor_id": "G000597",
+        "sponsor": "Garbarino, Andrew R. [R-NY-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5079",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5079.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "G000597",
@@ -83,6 +104,55 @@
         "export_signed": "4",
         "first_signed": "2022-02-15",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "house-homeland-security",
+        "chamber": "House",
+        "committee": "Homeland Security",
+        "ai_bills": "22",
+        "chair_id": "G000597",
+        "chair": "Andrew R. Garbarino",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "T000193",
+        "new_chair": "Bennie G. Thompson",
+        "new_party": "D",
+        "new_state": "MS",
+        "was_on_committee": "yes",
+        "ai_signed": "8",
+        "ai_sponsored": "0",
+        "chair_own_usd": "17000.00",
+        "chair_joint_usd": "30000.00",
+        "chair_all_usd": "47000.00",
+        "new_own_usd": "0.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "0.00",
+        "seats": "31",
+        "seats_leaving": "10",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-10",
+        "source_url": "https://newdemocratcoalition.house.gov/media-center/press-releases/new-dem-chair-elect-budzinski-congratulates-house-democratic-committee-chairs-for-the-120th-congress",
+        "name": "House Homeland Security"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "G000597",
+        "member": "Andrew R. Garbarino",
+        "next": "stays",
+        "seat_id": "house-homeland-security/G000597"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "G000597",
+        "member": "Andrew R. Garbarino",
+        "next": "stays",
+        "seat_id": "house-financial-services/G000597"
       }
     ],
     "ai-company-pac-payments": [
@@ -629,7 +699,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -643,7 +714,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -657,7 +729,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -671,7 +744,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -685,7 +759,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -700,7 +775,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -715,7 +791,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -729,7 +806,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -743,7 +821,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -757,7 +836,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -814,6 +894,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "G000597",
+        "group": "Member",
+        "name": "Andrew R. Garbarino",
+        "bioguide": "G000597",
+        "member_key": "garbarino",
+        "party": "R",
+        "members": "1",
+        "total_usd": "47000.00",
+        "direct_usd": "17000.00",
+        "joint_usd": "30000.00",
+        "own_committees_usd": "17000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "30000.00"
       }
     ],
     "contributions": [
@@ -1756,6 +1853,29 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915271807",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00773416/2026987/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00773416"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "G000597",
+        "member_key": "garbarino",
+        "member": "Andrew R. Garbarino",
+        "party": "R",
+        "state": "NY",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "Intel",
+        "lines": "1",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10076832",
+        "report_type": "annual report",
+        "report_date": "2026-08-06",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076832.pdf"
       }
     ],
     "ld-checks": [

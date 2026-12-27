@@ -446,6 +446,87 @@
         "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/1558"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-S2714",
+        "congress": "118",
+        "bill": "S. 2714",
+        "title": "CREATE AI Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2023-07-27",
+        "last_act": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 721.",
+        "last_act_day": "2024-12-17",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "sponsor_id": "H001046",
+        "sponsor": "Heinrich, Martin [D-NM]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 2385",
+        "came_back_id": "us-119-HR2385",
+        "shared_words": "81",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2714",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s2714.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S2714",
+        "congress": "118",
+        "bill": "S. 2714",
+        "title": "CREATE AI Act of 2024",
+        "sponsor_id": "H001046",
+        "sponsor": "Sen. Heinrich, Martin [D-NM]",
+        "result": "Cleared a committee",
+        "came_back": "yes",
+        "first_as": "H.R. 2385",
+        "first_id": "us-119-HR2385",
+        "first_day": "2025-03-26",
+        "days_after": "82",
+        "same_sponsor_again": "no",
+        "result_again": "Passed one chamber",
+        "than_before": "Further",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2714"
+      },
+      {
+        "measure_id": "us-117-S1705",
+        "congress": "117",
+        "bill": "S. 1705",
+        "title": "AICT Act of 2021",
+        "sponsor_id": "H001046",
+        "sponsor": "Sen. Heinrich, Martin [D-NM]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/senate-bill/1705"
+      },
+      {
+        "measure_id": "us-116-S1558",
+        "congress": "116",
+        "bill": "S. 1558",
+        "title": "AI–IA",
+        "sponsor_id": "H001046",
+        "sponsor": "Sen. Heinrich, Martin [D-NM]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/1558"
+      },
+      {
+        "measure_id": "us-116-S3965",
+        "congress": "116",
+        "bill": "S. 3965",
+        "title": "Artificial Intelligence for the Armed Forces Act of 2020",
+        "sponsor_id": "H001046",
+        "sponsor": "Sen. Heinrich, Martin [D-NM]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/3965"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001046",
@@ -464,6 +545,15 @@
         "export_signed": "3",
         "first_signed": "2018-11-26",
         "rank_this_congress": "55"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "H001046",
+        "member": "Martin Heinrich",
+        "next": "stays",
+        "seat_id": "senate-appropriations/H001046"
       }
     ],
     "ai-company-pac-payments": [
@@ -986,7 +1076,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -1049,6 +1140,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "H001046",
+        "group": "Member",
+        "name": "Martin Heinrich",
+        "bioguide": "H001046",
+        "member_key": "heinrich",
+        "party": "D",
+        "members": "1",
+        "total_usd": "7500.00",
+        "direct_usd": "7500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "7500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

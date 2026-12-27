@@ -1,0 +1,578 @@
+{
+ "card": "ai-bills-written-after-the-election",
+ "files_read": {
+  "data/tables/ai-bills-after-the-election.csv": "c56f7657ba06c52eb016f44f9e9ca145071ade44fb0794431aa9c7116e9473fe",
+  "data/tables/ai-bills-after-the-election-by-congress.csv": "c405a3a88e2174fb1654c3a0090d1d21774a707e6509f30dea03ac4adba89ce7"
+ },
+ "texts": [
+  "AI bills late in a Congress",
+  "At least 44 AI bills and resolutions followed the 2026 election. 41 are unfinished",
+  "44",
+  "AI bills and resolutions introduced after Nov. 3, 2026. What is unfinished on Jan. 3, 2027 is dead",
+  "What the 44 are about",
+  "AI models and their makers",
+  "8",
+  "Data centers and chips",
+  "7",
+  "Defense and intelligence",
+  "7",
+  "Deepfakes, harm and copyright",
+  "6",
+  "AI in health, police, animal care",
+  "4",
+  "Cybersecurity",
+  "4",
+  "Money, investors and AI firms",
+  "4",
+  "Other and broad bills",
+  "4",
+  "Bill status files, Government Publishing Office, through Dec. 24, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "late": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S6088",
+    "us-119-HR11568",
+    "us-119-HR11554",
+    "us-119-HR11537",
+    "us-119-HR11497",
+    "us-119-S5962",
+    "us-119-HR11466",
+    "us-119-HR11462",
+    "us-119-HR11453",
+    "us-119-S5953",
+    "us-119-HR11406",
+    "us-119-S5932",
+    "us-119-S5928",
+    "us-119-SRES995",
+    "us-119-S5927",
+    "us-119-S5918",
+    "us-119-S5896",
+    "us-119-S5894",
+    "us-119-HRES1694",
+    "us-119-HR11337",
+    "us-119-HR11336",
+    "us-119-S5889",
+    "us-119-S5886",
+    "us-119-HRES1689",
+    "us-119-HR11312",
+    "us-119-HR11305",
+    "us-119-HR11301",
+    "us-119-HR11270",
+    "us-119-HR11244",
+    "us-119-S5856",
+    "us-119-HR11216",
+    "us-119-HR11193",
+    "us-119-S5824",
+    "us-119-HR11159",
+    "us-119-HR11157",
+    "us-119-S5785",
+    "us-119-HR11090",
+    "us-119-S5766",
+    "us-119-HR11076",
+    "us-119-HR11069",
+    "us-119-HR11055",
+    "us-119-HR11048",
+    "us-119-HR11046",
+    "us-119-HR10981"
+   ],
+   "arithmetic": "count of rows over rows where {\"congress\": \"119\"}"
+  },
+  "open": {
+   "value": 41,
+   "format": "int",
+   "shown": "41",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11568",
+    "us-119-HR11554",
+    "us-119-HR11537",
+    "us-119-HR11497",
+    "us-119-S5962",
+    "us-119-HR11466",
+    "us-119-HR11462",
+    "us-119-HR11453",
+    "us-119-S5953",
+    "us-119-HR11406",
+    "us-119-S5932",
+    "us-119-S5928",
+    "us-119-SRES995",
+    "us-119-S5927",
+    "us-119-S5918",
+    "us-119-S5896",
+    "us-119-S5894",
+    "us-119-HRES1694",
+    "us-119-HR11337",
+    "us-119-HR11336",
+    "us-119-S5889",
+    "us-119-S5886",
+    "us-119-HR11312",
+    "us-119-HR11305",
+    "us-119-HR11301",
+    "us-119-HR11244",
+    "us-119-S5856",
+    "us-119-HR11216",
+    "us-119-HR11193",
+    "us-119-S5824",
+    "us-119-HR11159",
+    "us-119-HR11157",
+    "us-119-S5785",
+    "us-119-HR11090",
+    "us-119-S5766",
+    "us-119-HR11076",
+    "us-119-HR11069",
+    "us-119-HR11055",
+    "us-119-HR11048",
+    "us-119-HR11046",
+    "us-119-HR10981"
+   ],
+   "arithmetic": "count of rows over rows where {\"congress\": \"119\", \"unfinished\": \"yes\"}"
+  },
+  "asof": {
+   "value": "2026-12-24",
+   "format": "date",
+   "shown": "Dec. 24, 2026",
+   "source": "ai-bills-after-the-election-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of as_of over rows where {\"congress\": \"119\"}"
+  },
+  "el": {
+   "value": "2026-11-03",
+   "format": "date",
+   "shown": "Nov. 3, 2026",
+   "source": "ai-bills-after-the-election-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of election_day over rows where {\"congress\": \"119\"}"
+  },
+  "year": {
+   "value": "2026-11-03",
+   "format": "year",
+   "shown": "2026",
+   "source": "ai-bills-after-the-election-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of election_day over rows where {\"congress\": \"119\"}"
+  },
+  "ends": {
+   "value": "2027-01-03",
+   "format": "date",
+   "shown": "Jan. 3, 2027",
+   "source": "ai-bills-after-the-election-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of ends_on over rows where {\"congress\": \"119\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S6088",
+    "us-119-HR11568",
+    "us-119-HR11554",
+    "us-119-HR11537",
+    "us-119-HR11497",
+    "us-119-S5962",
+    "us-119-HR11466",
+    "us-119-HR11462",
+    "us-119-HR11453",
+    "us-119-S5953",
+    "us-119-HR11406",
+    "us-119-S5932",
+    "us-119-S5928",
+    "us-119-SRES995",
+    "us-119-S5927",
+    "us-119-S5918",
+    "us-119-S5896",
+    "us-119-S5894",
+    "us-119-HRES1694",
+    "us-119-HR11337",
+    "us-119-HR11336",
+    "us-119-S5889",
+    "us-119-S5886",
+    "us-119-HRES1689",
+    "us-119-HR11312",
+    "us-119-HR11305",
+    "us-119-HR11301",
+    "us-119-HR11270",
+    "us-119-HR11244",
+    "us-119-S5856",
+    "us-119-HR11216",
+    "us-119-HR11193",
+    "us-119-S5824",
+    "us-119-HR11159",
+    "us-119-HR11157",
+    "us-119-S5785",
+    "us-119-HR11090",
+    "us-119-S5766",
+    "us-119-HR11076",
+    "us-119-HR11069",
+    "us-119-HR11055",
+    "us-119-HR11048",
+    "us-119-HR11046",
+    "us-119-HR10981"
+   ],
+   "arithmetic": "count of distinct subject"
+  },
+  "bar1.label": {
+   "value": "AI models and their makers",
+   "format": "raw",
+   "shown": "AI models and their makers",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11497",
+    "us-119-HR11453",
+    "us-119-S5953",
+    "us-119-HR11406",
+    "us-119-HR11301",
+    "us-119-S5856",
+    "us-119-HR11157",
+    "us-119-HR10981"
+   ],
+   "arithmetic": "value of subject, rank 1 by size"
+  },
+  "bar1.value": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11497",
+    "us-119-HR11453",
+    "us-119-S5953",
+    "us-119-HR11406",
+    "us-119-HR11301",
+    "us-119-S5856",
+    "us-119-HR11157",
+    "us-119-HR10981"
+   ],
+   "arithmetic": "count of rows where subject is AI models and their makers"
+  },
+  "bar1.count": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11497",
+    "us-119-HR11453",
+    "us-119-S5953",
+    "us-119-HR11406",
+    "us-119-HR11301",
+    "us-119-S5856",
+    "us-119-HR11157",
+    "us-119-HR10981"
+   ],
+   "arithmetic": "count of rows where subject is AI models and their makers"
+  },
+  "bar2.label": {
+   "value": "Data centers and chips",
+   "format": "raw",
+   "shown": "Data centers and chips",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S6088",
+    "us-119-HR11568",
+    "us-119-HR11554",
+    "us-119-S5962",
+    "us-119-HR11466",
+    "us-119-HR11462",
+    "us-119-S5889"
+   ],
+   "arithmetic": "value of subject, rank 2 by size"
+  },
+  "bar2.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S6088",
+    "us-119-HR11568",
+    "us-119-HR11554",
+    "us-119-S5962",
+    "us-119-HR11466",
+    "us-119-HR11462",
+    "us-119-S5889"
+   ],
+   "arithmetic": "count of rows where subject is Data centers and chips"
+  },
+  "bar2.count": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S6088",
+    "us-119-HR11568",
+    "us-119-HR11554",
+    "us-119-S5962",
+    "us-119-HR11466",
+    "us-119-HR11462",
+    "us-119-S5889"
+   ],
+   "arithmetic": "count of rows where subject is Data centers and chips"
+  },
+  "bar3.label": {
+   "value": "Defense and intelligence",
+   "format": "raw",
+   "shown": "Defense and intelligence",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5894",
+    "us-119-HR11305",
+    "us-119-HR11244",
+    "us-119-HR11216",
+    "us-119-S5824",
+    "us-119-HR11159",
+    "us-119-HR11048"
+   ],
+   "arithmetic": "value of subject, rank 3 by size"
+  },
+  "bar3.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5894",
+    "us-119-HR11305",
+    "us-119-HR11244",
+    "us-119-HR11216",
+    "us-119-S5824",
+    "us-119-HR11159",
+    "us-119-HR11048"
+   ],
+   "arithmetic": "count of rows where subject is Defense and intelligence"
+  },
+  "bar3.count": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5894",
+    "us-119-HR11305",
+    "us-119-HR11244",
+    "us-119-HR11216",
+    "us-119-S5824",
+    "us-119-HR11159",
+    "us-119-HR11048"
+   ],
+   "arithmetic": "count of rows where subject is Defense and intelligence"
+  },
+  "bar4.label": {
+   "value": "Deepfakes, harm and copyright",
+   "format": "raw",
+   "shown": "Deepfakes, harm and copyright",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5928",
+    "us-119-S5927",
+    "us-119-HR11337",
+    "us-119-S5886",
+    "us-119-HR11312",
+    "us-119-S5766"
+   ],
+   "arithmetic": "value of subject, rank 4 by size"
+  },
+  "bar4.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5928",
+    "us-119-S5927",
+    "us-119-HR11337",
+    "us-119-S5886",
+    "us-119-HR11312",
+    "us-119-S5766"
+   ],
+   "arithmetic": "count of rows where subject is Deepfakes, harm and copyright"
+  },
+  "bar4.count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5928",
+    "us-119-S5927",
+    "us-119-HR11337",
+    "us-119-S5886",
+    "us-119-HR11312",
+    "us-119-S5766"
+   ],
+   "arithmetic": "count of rows where subject is Deepfakes, harm and copyright"
+  },
+  "bar5.label": {
+   "value": "AI in health, police, animal care",
+   "format": "raw",
+   "shown": "AI in health, police, animal care",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11537",
+    "us-119-S5918",
+    "us-119-HR11336",
+    "us-119-HR11193"
+   ],
+   "arithmetic": "value of subject, rank 5 by size"
+  },
+  "bar5.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11537",
+    "us-119-S5918",
+    "us-119-HR11336",
+    "us-119-HR11193"
+   ],
+   "arithmetic": "count of rows where subject is AI in health, police, animal care"
+  },
+  "bar5.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11537",
+    "us-119-S5918",
+    "us-119-HR11336",
+    "us-119-HR11193"
+   ],
+   "arithmetic": "count of rows where subject is AI in health, police, animal care"
+  },
+  "bar6.label": {
+   "value": "Cybersecurity",
+   "format": "raw",
+   "shown": "Cybersecurity",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11076",
+    "us-119-HR11069",
+    "us-119-HR11055",
+    "us-119-HR11046"
+   ],
+   "arithmetic": "value of subject, rank 6 by size"
+  },
+  "bar6.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11076",
+    "us-119-HR11069",
+    "us-119-HR11055",
+    "us-119-HR11046"
+   ],
+   "arithmetic": "count of rows where subject is Cybersecurity"
+  },
+  "bar6.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-HR11076",
+    "us-119-HR11069",
+    "us-119-HR11055",
+    "us-119-HR11046"
+   ],
+   "arithmetic": "count of rows where subject is Cybersecurity"
+  },
+  "bar7.label": {
+   "value": "Money, investors and AI firms",
+   "format": "raw",
+   "shown": "Money, investors and AI firms",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-SRES995",
+    "us-119-S5896",
+    "us-119-HRES1694",
+    "us-119-S5785"
+   ],
+   "arithmetic": "value of subject, rank 7 by size"
+  },
+  "bar7.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-SRES995",
+    "us-119-S5896",
+    "us-119-HRES1694",
+    "us-119-S5785"
+   ],
+   "arithmetic": "count of rows where subject is Money, investors and AI firms"
+  },
+  "bar7.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-SRES995",
+    "us-119-S5896",
+    "us-119-HRES1694",
+    "us-119-S5785"
+   ],
+   "arithmetic": "count of rows where subject is Money, investors and AI firms"
+  },
+  "bar8.label": {
+   "value": "Other and broad bills",
+   "format": "raw",
+   "shown": "Other and broad bills",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5932",
+    "us-119-HRES1689",
+    "us-119-HR11270",
+    "us-119-HR11090"
+   ],
+   "arithmetic": "value of subject, rank 8 by size"
+  },
+  "bar8.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5932",
+    "us-119-HRES1689",
+    "us-119-HR11270",
+    "us-119-HR11090"
+   ],
+   "arithmetic": "count of rows where subject is Other and broad bills"
+  },
+  "bar8.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-bills-after-the-election",
+   "rows": [
+    "us-119-S5932",
+    "us-119-HRES1689",
+    "us-119-HR11270",
+    "us-119-HR11090"
+   ],
+   "arithmetic": "count of rows where subject is Other and broad bills"
+  }
+ }
+}

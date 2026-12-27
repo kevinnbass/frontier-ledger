@@ -8,16 +8,16 @@ const studyDetails=[
   ['chairs','House committees',`${titleLead(unique(atlas.chairEvents.map(e=>e.b)).length)} chairs, ${titleNumber(unique(atlas.chairEvents.map(e=>e.b)).length)} committee records`,`${titleLead(unique(atlas.chairEvents.map(e=>e.b)).length)} House chairs asked Nvidia’s Jensen Huang to appear. Their committees’ records include a closed roundtable, testimony from an Anthropic co-founder and a witness who disclosed advisory work.`,'Mar 2025 – Dec 2026'],
   ['same-day','Giving patterns','When colleagues give on the same day',`At ${unique(atlas.sameDay.map(r=>r.employer)).length} employers, how often did two people give to the same member on the same date? Compare what the filings show with what happens when you reshuffle the dates.`,'Gifts since Jan 2025'],
   ['chips','Export controls',`${titleLead(sum(atlas.chip,r=>r.versions.length))} chip bills and one defense proposal`,`${titleLead(atlas.chip.filter(r=>r.match!=='Not by name').length)} of ${titleNumber(atlas.chip.length)} legislative proposals appear by title or in modified form in the December 8 defense text. The fifth leaves a narrower trace.`,'Dec 8, 2026 text'],
-  ['frontier','Lobbying disclosures','Who named the FRONTIER Act?',`${titleLead(atlas.forum.filter(r=>r.forum&&r.named==='yes').length)} of ${titleNumber(atlas.forum.filter(r=>r.forum).length)} companies on the Frontier Model Forum’s membership list named H.R. 9925 in the quarter’s reports. The wider set of filings reveals how rarely a report spells out a position.`,'Third quarter of 2026'],
+  ['frontier','Lobbying disclosures','Who named the FRONTIER Act?',`${titleLead(atlas.forum.filter(r=>r.forum&&r.named==='yes').length)} of ${titleNumber(atlas.forum.filter(r=>r.forum).length)} companies on the Frontier Model Forum’s membership list of December 8 named H.R. 9925 in the quarter’s reports. The wider set of filings reveals how rarely a report spells out a position.`,'Third quarter of 2026'],
   ['commerce','Committee referrals','Where the House sent its AI bills',`Energy and Commerce received ${atlas.byCommittee.find(r=>r.panel==='IF00').n} of 284 measures in an early count. Compare employee gifts to members of the committee with gifts to the rest of the matched House.`,'Nov 23, 2026 snapshot'],
   ['advisers','Government service','Who represented Anthropic in Washington?','Lobbying reports give a partial picture of government experience. An advisory council announced in 2025 is a separate roster.','Reports through Sep 2026'],
-  ['pauses','Two policy debates','Who backed chip limits and called for data center restrictions?',`${titleLead(atlas.overlap.length)} members appear in the records on chip export limits and in a separate search for proposed limits on data centers. The evidence ranges from bill sponsorship to a local request.`,'Records through Dec 2026'],
+  ['pauses','Two policy debates','Who backed chip limits and called for data center restrictions?',`${titleLead(atlas.overlap.length)} members appear in the records on chip export limits and in a separate search for proposed limits on data centers. The evidence ranges from bill sponsorship to a local request.`,'Records of Nov–Dec 2026'],
   ['activity','AI legislation','How often did AI show up in Washington?','A decade of lobbying reports shows growing use of AI language. Another count follows AI measures introduced in the 119th Congress.','2016–25 filings · 2025–26 bills'],
   ['states','Beyond Congress','Where the state money went',`Anthropic gave ${cash(atlas.associations.find(r=>r.name==='Republican Governors Association').amount)} to the Republican Governors Association and ${cash(atlas.associations.find(r=>r.name==='Democratic Governors Association').amount)} to the Democratic one. Separate records cover employees’ personal giving and the Texas PAC.`,'Oct 2023 – Dec 2026'],
-  ['letter','Public advocacy',`The ${atlas.signers.length} signatures on the Nvidia letter`,'A letter asked the Justice Department to examine Nvidia’s practices. See the signers’ stated affiliations and how the count changes with the definition of a funding connection.','Nov 18, 2026'],
+  ['letter','Public advocacy',`The ${atlas.signers.length} signatures on the Nvidia letter`,'A letter asked the Justice Department to investigate what Nvidia knew about chip smuggling and how it responded. See the signers’ stated affiliations and how the count changes with the definition of a funding connection.','Nov 18, 2026'],
   ['advocacy','Policy advocacy',`What ${titleNumber(unique(atlas.advocacy.filter(a=>a.kind!=='alternative').map(a=>a.org)).length)} groups published on chip controls`,`The source search found ${atlas.advocacy.filter(a=>a.kind!=='alternative').length} entries, from original articles to multiple signatures on a single letter. See how the comparison changes when you count only original pieces.`,'Oct 2023 – Dec 2026'],
   ['journalism','Reporting and grants','What a byline can tell us',`Two writers who held Tarbell fellowships earned credits on ${atlas.timePages.filter(p=>p.selected).length} of TIME’s ${atlas.timePages.length} profile pages. A second set of records tracks fellowships, newsroom grants and coverage of Nvidia.`,'Aug – Nov 2026'],
-  ['evaluators','Testing AI systems',`Who could evaluate the ${titleNumber(Object.keys(signatories).length)} companies?`,`The same organizations appear across the AI testing field. Compare ${Object.keys(atlas.accord).length} potential evaluators, public bodies and service providers with the ${titleNumber(Object.keys(signatories).length)} companies that signed the September accord.`,'Oct 9, 2026'],
+  ['evaluators','Testing AI systems',`Who could evaluate the ${titleNumber(Object.keys(signatories).length)} companies?`,`The same organizations appear across the AI testing field. Compare ${Object.keys(atlas.accord).length} potential evaluators, public bodies and service providers with the ${titleNumber(Object.keys(signatories).length)} companies that signed the accord in September. Two more were announced in December.`,'Oct 9, 2026'],
   ['routes','Research funding',`${titleLead(Object.keys(broaderRoutes).length)} ways to trace a link to Anthropic`,'The direct relationship is only one question. Widen the definition to include shared funders, investors and personnel, and the pattern changes.','Oct 2026'],
   ['metr','Research funding',`Inside METR’s $${atlas.metr.total/100000000} million announcement`,'METR described new funding commitments over six months. Public grant records answer a different question. Here is how far they can take the reconstruction.','Aug 14, 2026 announcement']
 ];
@@ -57,10 +57,10 @@ function gallery(){
   const list=scopeStories(), names=Object.fromEntries(Object.entries(topicNames).filter(([k])=>k==='all'||list.some(s=>topics[k].includes(s.id))));
   const view=pick(names,query.topic,'all');
   const needle=query.q||'';
-  const match=list.filter(s=>(view==='all'||topics[view].includes(s.id))&&matches(s.search,needle));
+  const match=list.filter(s=>(view==='all'||topics[view].includes(s.id))&&finds(s.search,needle));
   return filterbar([filter('Find a topic or title'),select('topic','Subject',names,view)])+
-    resultbar(match.length,'of '+list.length+' analyses',view!=='all'||needle?resetLink():'')+
-    (match.length?`<div class="story-grid">${match.map(s=>featureLink(s,true)).join('')}</div>`:noResults());
+    (needle?foundLine(match.length):resultbar(match.length,'of '+list.length+' analyses',view!=='all'?resetLink():''))+
+    (match.length?`<div class="story-grid">${match.map(s=>featureLink(s,true)).join('')}</div>`:needle?'':noResults());
 }
 function coverArt(id,draw){
   const {dark,accent,faint,teal,blue,paper}=palette;
@@ -111,7 +111,7 @@ function hearingStudy(){
   const roll=hearingRoll(), key=pick(hearingCounts,query.by,'any');
   const rows=Object.entries(roll).map(([k,v])=>{
     const pos=seatsWith(v,key);
-    return {name:hearingRosters[k],n:pos/v.length,text:pct(pos,v.length,1),sub:pos+' of '+v.length,cls:k==='other'?'lobbyist':k==='all'?'pac':''};
+    return {name:hearingRosters[k],n:pos/v.length,text:pct(pos,v.length,1),sub:pos+' of '+v.length,cls:k==='other'||k==='all'?'rest':''};
   });
   const captioned=roll.matched;
   const balance=stats(channelOrder.map(c=>entry(hearingCounts[c],cash(sum(captioned,t=>t[c])),wordCount(seatsWith(captioned,c),'senator')+' of 23',c)));
@@ -149,9 +149,9 @@ function chairsStudy(){
       <p>${esc(e.text)}</p>${external(e.link,contact==='Roundtable'?'House recap':'Written statement')}${extra}</section>`;
   }).join('');
   const grp=roster.map(m=>committees.get(chairProfiles[m.id]));
-  return prose('In November, the chairs of Foreign Affairs, Intelligence and the Select Committee on China asked for closed interviews. A November 23 announcement put Jensen Huang on December 1 and Nvidia general counsel Tim Teter on December 2. These are the scheduled dates. The announcement supplies no interview transcript.')+
+  return prose('In November, the chairs of Foreign Affairs, Intelligence and the Select Committee on China asked for closed interviews. A November 23 announcement put Jensen Huang on December 1 and Nvidia general counsel Tim Teter on December 2. Both interviews took place on those days. The chairs of Foreign Affairs and the China panel released the transcripts on '+external('https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview','December 4')+' and '+external('https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview','December 7')+'.')+
     articleView('The chairs’ campaign records',tabs(chan,'by',c,'study-switch')+
-      rankRows(descending(roster,m=>m.totals[c]).map(m=>({name:m.name,n:m.totals[c],sub:committees.get(chairProfiles[m.id]).label,href:mlink(m)})),{c}),
+      rankRows(descending(roster,m=>m.totals[c]).map(m=>({name:m.name,n:m.totals[c],sub:committees.get(chairProfiles[m.id]).label+' · '+shortSeat(m),href:mlink(m)})),{c}),
       'All three profiles use the main congressional ledger. The lobbyist amounts require an individual match to Anthropic’s disclosures in the relevant quarter.')+
     subhead('How the committees compare')+rankRows(grp.map(p=>({name:p.label,sub:nActive(p.voters,c)+' of '+p.voters.length+' matched members',n:nActive(p.voters,c)/p.voters.length,text:pct(nActive(p.voters,c),p.voters.length,1),href:plink(p)})),{c,max:1})+
     note('Share with positive '+fullChan[c].toLowerCase()+' on the December 7 rosters. Some members serve on more than one committee. '+legislatorLink('K000389')+' was the ranking member of the China panel.')+
@@ -205,11 +205,11 @@ function chipsStudy(){
     subhead('Follow each proposal')+
     filterbar([select('match','How the text matches',chipModes,mode)])+resultbar(rows.length,'of 5 proposals',exportButton('chip-bills',chipRows(rows)))+
     `<div class="bill-tracks">${paths}</div>`+note('Each date is the bill’s introduction. Open the bill number for sponsors, referrals and lobbying reports. A mention in a filing alone cannot establish a lobbyist’s position.')+
-    readNote('What the House voted on','On December 10 the House rejected H.Res. 1691, the rule for considering the defense measure, 197–224. This comparison stops at that procedural vote. It makes no claim that the provisions became law.',links([external(defenseText,'December 8 text'),external('https://clerk.house.gov/Votes/2026351','House roll call 351')]))+
+    readNote('What the House voted on','On December 10 the House rejected H.Res. 1691, the rule for considering the defense measure, 197–224. On December 16 it voted down H.R. 11244, a defense bill with rules on chip exports, 205–216; the bill needed two thirds. S. 6088, a separate bill on chip exports, then passed the Senate on December 20 and the House on December 21, 331–0, and went to the President. This comparison covers the text of December 8 only.',links([...(briefIs('how-the-chip-bill-passed')?[link('analysis/how-the-chip-bill-passed','How the chip bill passed','textlink')]:[]),external(defenseText,'December 8 text'),external('https://clerk.house.gov/Votes/2026351','House roll call 351')]))+
     sourceLinks([figRef('MB1','Nine bill histories','record/bills.tsv'),figRef('MB7','Five text comparisons','record/acts.tsv'),studyDetailsLink('How the provisions were matched','MB7'),storyLink('hearing','The Senate hearing'),storyLink('pauses','Related data center proposals')]);
 }
 function frontierStudy(){
-  const named=atlas.frontier;
+  const named=atlas.frontier, odd=named.filter(r=>!r.words.includes('9925'));
   const scope=pick({six:1,all:1},query.group,'six');
   const firms=atlas.forum.filter(r=>scope==='all'||r.forum);
   const cols=firms.map(r=>{
@@ -219,16 +219,16 @@ function frontierStudy(){
   const chosen=pick({all:1,stated:1,none:1},query.position,'all');
   const rows=named.filter(r=>(chosen==='all'||(chosen==='stated'?!!r.position:!r.position))&&matches(norm(r.name+' '+r.firm+' '+r.words),query.q));
   const pg=pagination(rows.length,8);
-  return prose('The study started with the six companies on the Frontier Model Forum membership page on December 8. It then searched third-quarter filings by those companies and their outside firms for the number of '+link('bill/119-hr9925','H.R. 9925','textlink')+'.')+
-    articleView('Which companies named the bill?',tabs({six:'Forum members',all:'Four more companies included'},'group',scope,'study-switch')+
+  return prose('The study started with the six companies on the Frontier Model Forum membership page on December 8. It then searched third-quarter filings by those companies and their outside firms for the number of '+link('bill/119-hr9925','H.R. 9925','textlink')+'. Nvidia and SpaceXSI joined the forum '+external('https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/','on December 21')+' and are not in this comparison.')+
+    articleView('Which companies named the bill?',tabs({six:'Forum members on December 8',all:'Four more companies included'},'group',scope,'study-switch')+
       labeledRows(cols,['Company','Reports read','H.R. 9925 named'],'three-list'),
       'The study groups Google with Alphabet. OpenAI named the Secure Frontier AI Act, a different title. The expanded list keeps xAI and X Corp. separate. A filing can discuss the subject without naming the bill.')+
     subhead('What the filings actually say')+
-    prose('Across all clients the study found 26 reports naming the bill. Two stated opposition and two sought changes or particular provisions. The other 22, including Anthropic’s, name the bill without stating a position.')+
+    prose('Across all clients the study found 26 reports naming the bill.'+(odd.length===1?' One of them, by '+esc(titleName(odd[0].name).replace(/ Inc$/,''))+', gives the bill’s name with another number.':'')+' Two stated opposition and two sought changes or particular provisions. The other 22, including Anthropic’s, name the bill without stating a position.')+
     filterbar([filter('Client, firm or words in a report'),select('position','Statement',{all:'All reports',stated:'Explicit position',none:'No position stated'},chosen)])+
     resultbar(rows.length,'of 26 reports',exportButton('frontier-filings',rows,frontierCsv))+
     (rows.length?frontierCards(pg.take(rows))+pg.html:noResults('analysis/frontier'))+
-    sourceLinks([figRef('ME3','Company list','record/companies.tsv'),figRef('ME3','Reports','record/clients_naming.tsv'),figRef('ME3','Position wording','record/positions.tsv'),studyDetailsLink('Search and exclusions','ME3'),link('bill/119-hr9925','FRONTIER Act','textlink')]);
+    sourceLinks([figRef('ME3','Company list','record/companies.tsv'),figRef('ME3','Reports','record/clients_naming.tsv'),figRef('ME3','Position wording','record/positions.tsv'),studyDetailsLink('Search and exclusions','ME3'),link('bill/119-hr9925','FRONTIER Act','textlink'),...(briefIs('who-lobbied-on-the-frontier-act')?[link('analysis/who-lobbied-on-the-frontier-act','Every report on the bill, by title or number','textlink')]:[])]);
 }
 const energyLabel=seat=>seat?'Energy and Commerce':'Other matched House members';
 const reconciliationLabels={figure:'Published chart',pair_two:'First two pairs of entries',pair_three:'Three pairs of entries',plus_memos:'With memo entries reconciled',published_matching:'Published matching method'};
@@ -236,10 +236,10 @@ function commerceStudy(){
   const key=pick({mean:1,positive:1,total:1},query.value,'mean');
   const comparison=atlas.comparison.map(({total,positive,n},i)=>{
     const rate=key==='positive',v=rate?positive/n:key==='total'?total:Math.round(total/n);
-    return {name:energyLabel(i===0),n:v,text:rate?pct(positive,n,1):cash(v),sub:positive+' positive · '+n+' members',cls:i?'pac':''};
+    return {name:energyLabel(i===0),n:v,text:rate?pct(positive,n,1):cash(v),sub:positive+' positive · '+n+' members',cls:i?'rest':''};
   });
   const all=query.list==='all';
-  const table=atlas.byCommittee.slice(0,all?undefined:7).map(r=>({name:committees.get(r.panel).label,href:plink(committees.get(r.panel)),n:r.n,text:count(r.n),cls:r.panel==='IF00'?'employee':'pac'}));
+  const table=atlas.byCommittee.slice(0,all?undefined:7).map(r=>({name:committees.get(r.panel).label,href:plink(committees.get(r.panel)),n:r.n,text:count(r.n),cls:r.panel==='IF00'?'employee':'rest'}));
   const check=atlas.energyChecks.map(r=>[esc(reconciliationLabels[r.test]),cash(Math.round(r.group/54)),cash(Math.round(r.other/377)),r.ratio.toFixed(3)+'×']);
   const filterSet=atlas.energyMembers.filter(r=>matches(members.get(r.b).search,query.q));
   const pg=pagination(filterSet.length,12);
@@ -261,11 +261,11 @@ function commerceStudy(){
 }
 function lobbyStudy(){
   const all=atlas.lobbyists, byFirm=Array.from(groupBy(all,'org'),([id,rs])=>({id,rs}));
-  const graph=descending(byFirm,r=>r.rs.length).map(({id,rs})=>({name:orgName(orgMap.get(id)),n:rs.length,sub:rs.filter(r=>r.job).length+' with a covered position entered',text:''+rs.length,href:href('organization/'+id),cls:id==='anthropic'?'employee':'lobbyist'}));
+  const graph=descending(byFirm,r=>r.rs.length).map(({id,rs})=>({name:orgName(orgMap.get(id)),n:rs.length,sub:rs.filter(r=>r.job).length+' with a covered position entered',text:''+rs.length,href:href('organization/'+id),cls:id==='anthropic'?'employee':'rest'}));
   const role=pick({all:1,prior:1,inside:1,outside:1,gifts:1},query.role,'all');
   const rows=all.filter(r=>({all:true,prior:!!r.job,inside:r.inside,outside:!r.inside,gifts:donorMap.has('l-'+r.id)})[role]&&matches(norm(r.name+' '+r.firm+' '+r.job),query.q));
   const pg=pagination(rows.length,10);
-  return prose('Federal lobbying reports list 49 lobbyist IDs for Anthropic from 2023 through the third quarter of 2026. Of those, 39 had a covered government position entered on a filing. An ID is the unit here. A person can hold more than one.')+
+  return prose('Federal lobbying reports and registrations list 49 lobbyist IDs for Anthropic from 2023 through the third quarter of 2026. Of those, 39 had a covered government position entered on a filing. An ID is the unit here. A person can hold more than one.')+
     articleView('Lobbyists by registrant',rankRows(graph),'The company listed ten in-house IDs. The remainder appeared at nine outside firms. The counts concern federal lobbying disclosures. They do not measure time, spending or work on a particular bill.')+
     subhead('Read the prior positions')+
     prose('The text comes from the latest nonempty covered-position field for each ID. Its filing date can be earlier than the last quarter the person appeared. Missing entries leave the employment history open.')+
@@ -287,11 +287,11 @@ function pausesStudy(){
   const billOnly=unique(atlas.allRight.filter(r=>r.kind==='a').map(r=>r.b));
   const both=billOnly.filter(k=>atlas.chipGroup.includes(k));
   const other=billOnly.filter(k=>!atlas.chipGroup.includes(k));
-  const graph=[{name:'Chip group',n:both.length/124,sub:both.length+' of 124',text:pct(both.length,124,1)}, {name:'Other members',n:other.length/409,sub:other.length+' of 409',text:pct(other.length,409,1),cls:'pac'}];
+  const graph=[{name:'Chip group',n:both.length/124,sub:both.length+' of 124',text:pct(both.length,124,1)}, {name:'Other members',n:other.length/409,sub:other.length+' of 409',text:pct(other.length,409,1),cls:'rest'}];
   const selectors=tabs(pauseSides,'test',k,'study-switch');
   const bothSides=rows.map(r=>`<section><div class="pair-title"><h3>${legislatorLink(r.b)}</h3>${subline(members.get(r.b))}</div>${details('Chip export record',note(esc(simplifyQuote(r.chip))))}
     ${r.evidence.map(t=>`<div class="decision">${stamp(pauseLabels[t.kind])}<p>${esc(simplifyQuote(t.record))}</p>${t.source?external(t.source,'Original post'):''}</div>`).join('')}</section>`).join('');
-  return prose('Of the 124 members in the chip group, 117 sponsored or cosponsored legislation in five chip export bill families. Seven more qualified through their own posts. The data center search included pause bills, posts, other statements and the words “rein in.”')+
+  return prose('Of the 124 members in the chip group, 117 sponsored or cosponsored legislation in five chip export bill families, in the bill records of mid-November 2026. Members who joined such a bill later are not counted. Seven more qualified through their own posts. The data center search included pause bills, posts, other statements and the words “rein in.”')+
     articleView('Who also backed a pause bill?',rankRows(graph),'These are sponsors or cosponsors of S. 4214, H.R. 9442 or S. 5889 in the records read December 11. The denominator is 533 members. A pause bill was less common in the chip group.')+
     details('The 20 sponsors and cosponsors outside the chip group',peopleLinks(sorted(other.map(k=>members.get(k)),m=>m.name)))+
     subhead('Change the definition')+prose('“Explicit pause” keeps conditional and local pauses but drops records based only on the phrase “rein in.” “Bills only” requires sponsorship or cosponsorship for the data center side.')+
@@ -304,7 +304,7 @@ function pausesStudy(){
 function activityStudy(){
   const strict=query.terms==='phrase',rate=query.scale==='share';
   const lobby=atlas.byYear.map(r=>({name:String(r.year),n:strict?r.clients_by_the_two_words:r.clients,sub:count(strict?r.reports_by_the_two_words:r.reports)+' reports',text:count(strict?r.clients_by_the_two_words:r.clients)}));
-  const series=atlas.activity.map(r=>({name:r.quarter.replace('-',' '),n:rate?r.ai/r.total:r.ai,text:rate?pct(r.ai,r.total,2):count(r.ai),sub:(r.quarter==='2026-Q4'?'Through Dec 4 · ':'')+count(r.total)+' measures',cls:r.quarter==='2026-Q4'?'pac':'employee'}));
+  const series=atlas.activity.map(r=>({name:r.quarter.replace('-',' '),n:rate?r.ai/r.total:r.ai,text:rate?pct(r.ai,r.total,2):count(r.ai),sub:(r.quarter==='2026-Q4'?'Through Dec 4 · ':'')+count(r.total)+' measures',cls:r.quarter==='2026-Q4'?'rest':'employee'}));
   return prose('In 2016, seven distinct lobbying clients had reports naming artificial intelligence or using the abbreviation AI. In 2022 the count was 197. In 2025 it was 994. The result depends on the words you count.')+
     articleView('Clients naming AI, by year',tabs({either:'AI or full phrase',phrase:'Full phrase only'},'terms',strict?'phrase':'either','study-switch')+rankRows(lobby),
       'The stricter rule requires “artificial intelligence” in the issue text. The other also counts AI as a standalone term. Each bar uses the latest quarterly reports in a register snapshot from April 2026. A client can appear in multiple years.',
@@ -314,7 +314,7 @@ function activityStudy(){
     articleView('AI measures introduced',tabs({count:'Number',share:'Share of all measures'},'scale',rate?'share':'count','study-switch')+rankRows(series),
       'The denominator for each share includes all bills and joint resolutions introduced in that quarter. The count ends December 4, 2026. Measures that address AI only in their text or summary can fall outside this rule.',exportButton('ai-measures',atlas.activity,quarterCsv))+
     stats([entry('Democratic sponsors','147','AI measures'),entry('Republican sponsors','138','AI measures'),entry('Independent sponsors','3','AI measures')])+
-    note('These counts measure introductions. Seven of the 288 passed the House in the saved record. The lobbying and legislative time series use different units and dates. They cannot show that one drove the other.')+
+    note('These counts measure introductions. Seven of the 288 had passed the House in the record saved on December 8. Two more, '+link('bill/119-hr2385','H.R. 2385','textlink')+' and '+link('bill/119-hr5584','H.R. 5584','textlink')+', passed it on December 14. The lobbying and legislative time series use different units and dates. They cannot show that one drove the other.')+
     sourceLinks([figRef('AL1','Annual client table','record/bars.tsv'),studyDetailsLink('Search terms and false positives','AL1'),figRef('AB1','Quarterly table','record/quarters.tsv'),studyDetailsLink('Bill selection','AB1'),storyLink('commerce','Committee referrals')]);
 }
 const statePayers={company:'Company',people:'Individuals',pac:'Texas PAC'};
@@ -347,7 +347,8 @@ function statesStudy(){
     return [(r.org?orgLink(r.org):esc(r.recipient))+(extra?caption(esc(extra)):''),external(stateSource(r),date(r.date)),cash(r.amount)];
   });
   const governors=Array.from(groupBy(atlas.stateLines.filter(r=>r.governor),'recipient'),([name,entries])=>({name,sub:fullNames[entries[0].area]+' · '+wordCount(entries.length,'entry','entries'),href:href('analysis/states',{payer:'people',q:name,section:'entries'}),n:sum(entries)}));
-  const graph=atlas.associations.map(r=>({name:orgName(orgMap.get(r.org)),href:href('organization/'+r.org),n:r.amount,cls:'lobbyist'}));
+  const ofCompany=atlas.stateLines.filter(r=>r.payer==='company'),companyDays=ofCompany.map(r=>r.date).sort();
+  const graph=atlas.associations.map(r=>({name:orgName(orgMap.get(r.org)),href:href('organization/'+r.org),n:r.amount,sub:wordCount(ofCompany.filter(x=>x.org===r.org).length,'entry','entries')}));
   const labels=Object.keys(namedCampaigns);
   const top=Array.from(groupBy(rows,'recipient'),([name,entries])=>({name,n:sum(entries),sub:wordCount(entries.length,'entry','entries'),href:update({q:name,p:null,section:'entries'})}));
   return prose('The state study separates payments by the company from personal gifts by people who listed it as their employer. A Texas PAC in the company’s name filed its own reports. The state table also includes ballot committees and national political organizations.')+
@@ -357,7 +358,7 @@ function statesStudy(){
     }),'state-sums')+
     note(stateNote())+note(stateOpen())+
     note('The company column includes $530,000 to its own Tennessee PAC and $82,000 to its Georgia PAC. The study counts those transfers once. For Texas it counts the PAC’s payments and leaves out personal transfers into that PAC. Keep these figures separate from the congressional total.')+
-    articleView('Company money to six national groups',rankRows(graph,{c:'lobbyist'}),'Section 527 receipts in the company series, grouped by recipient. Open a group for its tax identifier and the contribution dates.')+
+    articleView('Company money to six national groups',rankRows(graph),`Company entries from ${date(companyDays[0])} to ${date(companyDays.at(-1))}. `+'Section 527 receipts in the company series, grouped by recipient. Open a group for its tax identifier and the contribution dates.')+
     articleView('Individual gifts to campaigns for governor',rankRows(descending(governors,r=>r.n)),
       'The published study marks 80 entries across ten campaigns for governor. Select a campaign to see the individual filings, including adjustments. The comparison covers the records found in each state. Search coverage and state rules differ.')+
     subhead('California and Alaska')+
@@ -397,7 +398,7 @@ function letterStudy(){
     return `<div class="signer ${t?'match':''}"><span class="status-tag">${t?'Included':'Outside'}</span><div><strong>${who}</strong>${caption(esc(r.title))}${r.scope==='role_only'||r.name==='Brad Carson'?caption(personLink('signers',r.name,'All roles','textlink')):''}</div><div>${linkGroup}${caption(esc(signatureLabels[r.scope]))}</div></div>`;
   }).join('');
   const chart=`<div class="rule-count"><strong>${n}<span> / 15</span></strong><div class="letter-dots" aria-hidden="true">${list.map((r,i)=>`<i class="${i<n?'in':''}"></i>`).join('')}</div></div>`;
-  return prose('On November 18, 2026, 15 people signed a '+external(atlas.letterUrl,'letter to the Justice Department')+' about the diversion of chips to China. They asked for closer scrutiny of Nvidia’s practices and acknowledged that investigations into smuggling alone did not establish wrongdoing by Nvidia.',
+  return prose('On November 18, 2026, 15 people signed a '+external(atlas.letterUrl,'letter to the Justice Department')+' about the diversion of chips to China. They urged the department to investigate what Nvidia knew about chip smuggling and how it responded. They acknowledged that the smuggling cases alone did not establish that Nvidia broke the law.',
     'The funding study started with investors named in Anthropic’s financing announcements. It traced public records for organizations connected to Dustin Moskovitz, Jaan Tallinn and Eric Schmidt. Investments in Anthropic and grants to policy groups are separate transactions.')+
     articleView('How many signatures qualify?',filterbar([select('rule','Definition',signatureWays,k)])+chart+
       prose(signatureExtra[k]),letterCredit,exportButton('signers-'+k,list,r=>({...signerCsv(r),definition:signatureWays[k],included:signatureTier(r,k)})))+
@@ -439,7 +440,7 @@ function journalismStudy(){
   const pages=atlas.timePages;
   const writers=unique(pages.flatMap(r=>r.authors));
   const counts=descending(writers.map(w=>({name:w,n:pages.filter(p=>p.authors.includes(w)).length})),r=>r.n);
-  const plot=counts.slice(0,query.authors==='all'?counts.length:6).map(a=>({...a,text:String(a.n),cls:timeWriters.includes(a.name)?'employee':'pac',href:update({q:a.name,scope:'all',p:null})}));
+  const plot=counts.slice(0,query.authors==='all'?counts.length:6).map(a=>({...a,text:String(a.n),cls:timeWriters.includes(a.name)?'employee':'rest',href:update({q:a.name,scope:'all',p:null})}));
   const subset=pick({all:1,two:1,rest:1},query.scope,'all');
   const results=pages.filter(p=>(subset==='all'||(subset==='two'?p.selected:!p.selected))&&matches(norm(p.title+' '+p.authors.join(' ')),query.q));
   const pg=pagination(results.length,8);
@@ -456,7 +457,7 @@ function journalismStudy(){
     (results.length?`<div class="fact-list">${sampled}</div>`+pg.html:noResults('analysis/journalism'))+
     subhead('Grants to Tarbell')+prose(fundingLimit)+grantRecords(atlas.funding.filter(r=>r.org==='tarbell'))+
     subhead('Grants from Tarbell')+prose('Tarbell separately announced '+cash(atlas.pressGrants[0].amount)+' for '+orgLink('npr','NPR’s Power and Influence team')+' and '+cash(atlas.pressGrants[1].amount)+' for '+orgLink('machine-gods')+'. A fellowship, a grant to a reporting team and a byline are three different records.')+
-    articleView('Nvidia coverage across nine outlets',rankRows(sizes,{c:'lobbyist'}),
+    articleView('Nvidia coverage across nine outlets',rankRows(sizes),
       'The November 9–24 search counted 33 distinct pieces by current or recent former fellows with a saved article page, excluding 15 headline-only items. It groups NPR work published on the KQED and OPB sites under NPR. An outlet’s appearance here does not establish that it received a grant or that any grant funded a story.')+
     note('The search did not count all stories about Nvidia. It cannot give the share of coverage written by fellows.')+
     sourceLinks([external('https://www.tarbellcenter.org/fellows','Fellowship roster'),ref(chipRepo,'All TIME profiles',timeFolder+'record/time100_ai_2026_profiles.tsv'),ref(chipRepo,'The 25-page check',timeFolder+'record/two_reporter_profiles.tsv'),ref(letterRepo,'Nvidia coverage',letterFolder+'inputs/fellow_pieces.tsv'),ref(letterRepo,'Funding sources',letterFolder+'record.tsv'),orgLink('tarbell')]);
@@ -472,11 +473,11 @@ const matrixLegend=()=>caption('Number · supporting rows in the study   ○ ·
 function testingStudy(){
   const keys=Object.keys(signatories);
   const selected=pick(signatories,query.lab);
-  const counts=keys.map(lab=>({name:signatories[lab],n:auditedKeys.filter(id=>documented(atlas.accord[id][lab])).length,href:href('organization/'+lab),cls:lab==='anthropic'?'employee':'pac'}));
+  const counts=keys.map(lab=>({name:signatories[lab],n:auditedKeys.filter(id=>documented(atlas.accord[id][lab])).length,href:href('organization/'+lab),cls:lab==='anthropic'?'employee':'rest'}));
   const rows=auditedKeys.filter(id=>fieldFilter(id)&&(!selected||documented(atlas.accord[id][selected])));
   const labels=keys.map(k=>`<span>${esc(signatories[k])}</span>`).join('');
   const matrix=rows.map(id=>`<div class="tie-row">${orgLink(id)}<div>${keys.map(k=>testResult(atlas.accord[id][k],signatories[k]+' · '+directLabel(atlas.accord[id][k]))).join('')}</div></div>`).join('');
-  return prose('Six companies signed the White House Accord on Super Intelligence on September 29, 2026. It called for each to choose an independent external auditor or evaluator. The research mapped 37 potential evaluators, three testing service providers and three public bodies.')+
+  return prose('Six companies signed the White House Accord on Super Intelligence on September 29, 2026. It called for each to choose an independent external auditor or evaluator. On '+external('https://www.washingtonexaminer.com/news/white-house/4837113/trump-amazon-microsoft-sign-white-house-ai-accord/','December 16')+' the President announced that Amazon and Microsoft would sign too. They are not in this comparison. The research mapped 37 potential evaluators, three testing service providers and three public bodies.')+
     articleView('Documented connections by company',rankRows(counts.map(r=>({...r,text:r.n+' of 43'})),{max:43}),
       'The four categories cover paid or in-kind support, work together, people with roles at both organizations, and investments. Google includes Alphabet and Google DeepMind. A company’s other investors and funders fall outside this comparison.')+
     stats([entry('Four or more companies','27','Including the eight with all six'),entry('All six','8','At least one link to each'),entry('None documented','4','Within the study’s coverage')])+
@@ -494,20 +495,20 @@ function routesStudy(){
   const ids=auditedKeys.filter(id=>fieldFilter(id)&&(!via||atlas.routes[id].includes(via)));
   const rows=descending(ids,id=>atlas.routes[id].length);
   const n=[4,3,2,1,0].map(i=>auditedKeys.filter(id=>atlas.routes[id].length===i).length);
-  const plot=n.map((q,i)=>({name:wordCount(4-i,'route'),n:q,text:String(q),cls:i>1?'pac':''}));
+  const plot=n.map((q,i)=>({name:wordCount(4-i,'route'),n:q,text:String(q),cls:i>1?'rest':''}));
   const list=rows.map(id=>{
     const routes=atlas.routes[id];
     return `<div class="route-record"><div><h3>${orgLink(id)}</h3>${caption(routes.length?routes.map(k=>broaderRoutes[k]).join(' · '):'No documented route under this test')}</div>
        <div class="route-lights" aria-hidden="true">${Object.keys(broaderRoutes).map(k=>`<i class="${routes.includes(k)?'active':''}"></i>`).join('')}</div></div>`;
   }).join('');
   return prose('A narrower test asks whether a company and an evaluator had a direct connection. The second published analysis also followed specific sources of funding, shared investors and people with a role at Coefficient Giving.')+
-    articleView('How many routes per organization?',rankRows(plot,{max:Math.max(...n)}),'The unit is an organization. Each route counts at most once. Of the same 43 organizations, 21 had three or four routes in the study.')+
+    articleView('How many routes per organization?',rankRows(plot,{max:Math.max(...n)}),'The unit is an organization. Each route counts at most once. Of the same 43 organizations, '+(n[0]+n[1])+' had three or four routes.')+
     subhead('What each route means')+fieldList([
       ['Linked funding source','A record involving Coefficient Giving or Good Ventures, Jaan Tallinn or SFF, or one of three named intermediaries tied to Anthropic through investment or support.'],
       ['Shared investor','Documentation identifies an investor in the organization who also invested in Anthropic.'],
       ['Direct work','An evaluation, client relationship or partnership involving Anthropic.'],
       ['Shared personnel','A person had a documented role at the organization and at Anthropic or Coefficient Giving.']
-    ])+note('The three intermediaries are the Center for Emerging Risk Research, Macroscopic Ventures and the Frontier Model Forum’s AI Safety Fund. A shared funder does not establish that money flowed from Anthropic.')+
+    ])+note('The three intermediaries are the Center for Emerging Risk Research, Macroscopic Ventures and the Frontier Model Forum’s AI Safety Fund. A shared funder does not establish that money flowed from Anthropic. The study first counted Anthropic staff named on an article of '+orgLink('openmined')+' as shared personnel. The article marks them as Anthropic’s only, so that route is not counted here.')+
     subhead('Trace an organization')+
     fieldControls([select('via','Route',choices,via)])+
     resultbar(rows.length,'of 43 organizations',(hasFilters(['area','via','q'])?resetLink('analysis/routes'):'')+exportButton('anthropic-routes',rows,routeCsv))+
@@ -523,10 +524,11 @@ function metrStudy(){
     <div><strong>${cash(m.compatible)}</strong><small>Compatible listing · about ${pct(m.compatible,m.total,1)}</small></div>
     <div><strong>≈ ${compact(m.total-m.compatible)}</strong><small>Unassigned even if included</small></div></div></div>`;
   const rows=m.examples.map(r=>`<div><div class="pair-title"><h3>${external(r.link,r.name)}</h3><strong>${cash(r.amount)}</strong></div>${caption(types[r.kind]+' · '+esc(r.date))}<p>${esc(pr[r.kind])}</p></div>`).join('');
-  return prose('On August 14, 2026, '+orgLink('metr')+' reported raising about $71 million in new commitments during the preceding six months. An independent reconstruction searched for records that fit the currency, type of support and time window.')+
+  return prose('On August 14, 2026, '+orgLink('metr')+' reported raising about $71 million in new commitments during the preceding six months. A study by this site’s author searched for records that fit the currency, type of support and time window.')+
     articleView('How much could the public records explain?',graph,'The orange segment is a possible match. The announcement rounds the total, so any remainder is approximate.')+
-    prose('The only compatible item in that reconstruction was a $350,000 grant from the David and Lucile Packard Foundation. The listing is dated July 6, 2026. It gives the award year without the exact commitment date. The grant could fall in the window, but METR did not identify it as part of the $71 million.')+
-    readNote('What remains unknown','The reconstruction did not identify who made the remaining commitments. An unnamed donor cannot be assigned to an investor, a foundation or a company by matching amounts or dates.')+
+    prose('The only compatible item in that reconstruction was a $350,000 grant from the David and Lucile Packard Foundation. The listing is dated July 6, 2026. It gives the award year without the exact commitment date. The grant could fall in the window, but METR did not identify it as part of the $71 million.',
+      'On AI companies METR wrote: “We have not accepted funding from these companies, and we do not accept donations made by or at the direction of their staff. However, frontier AI companies currently provide a significant amount of free tokens for our evaluations, research, and engineering.”')+
+    readNote('What remains unknown','The study did not identify who made the remaining commitments. An unnamed donor cannot be assigned to an investor, a foundation or a company by matching amounts or dates.')+
     subhead('Four amounts that stay outside')+`<div class="record-cards">${rows}</div>`+
     note('A recommendation, a commitment and a transfer describe different events. Donor-advised fund records can identify the sponsor while leaving the original donor unknown. The archived study was compiled in September 2026.')+
     sourceLinks([external(m.source,'METR announcement'),external(m.foundation,'Packard Foundation listing'),ref('metr-deep','Commitment reconciliation','research/commitment_reconciliation.csv'),ref('metr-deep','Source study'),orgLink('metr','METR profile')]);

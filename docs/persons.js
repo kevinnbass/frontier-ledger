@@ -54,7 +54,7 @@ const prsWhen=(when,u)=>{const m=when.match(/^(.*) \((page|list) date\)$/);retur
 const prsLabel=(u,d)=>prsPublisher(u)+(d?', '+date(d):'');
 // Rule 4 (findings 8, 9): a lobbyist named only on a registration is said to be so; the link is labelled with its kind and date.
 const prsFilingLabel=l=>l.registered?'Registration, '+date(l.registered):'Disclosure';
-const prsQuarters=l=>l.registered?'Named on the firm’s registration for this client and on no quarterly report':l.quarters;
+const prsQuarters=l=>l.registered?'Named on the firm’s registration for this client, and on no quarterly report as someone who lobbied':l.quarters;
 // Rule F and E: every role line starts with a capital; a leading "a" goes; "advisor" that a source prints in lower case is spelled "adviser".
 const prsRole=s=>{s=s.replace(/^(a|an) (?=[a-z])/,'').replace(/\badvisor\b/g,'adviser');return s&&s[0].toUpperCase()+s.slice(1);};
 // Rule B: a line whose words and numbers another line of the same row holds is dropped; the pairs that no rule joins are merged by merges.tsv.
@@ -137,7 +137,9 @@ function prsBuild(p){
     ...trustees.map(r=>['Trustee, '+r.when,r.sources.filter(x=>prsLinkGoes(p,'trustees',x[1],'mine',()=>'both',r.org)),'trustees']),...both.filter(r=>r.side==='anthropic').map(r=>[r.other,bothUrls(r,'mine'),'both']),
     ...officials.filter(r=>r.kind==='anthropic').map(r=>[capital(r.role),[[prsLabel(r.url,r.date),r.url]],'officials'])]);
   if(anth){const a=row('anthropic','Anthropic',0);put(a,anth[0],[...anth[1],...circle.flatMap(r=>(r.more||[]).filter(x=>moreGoes(x,'mine')))]);a.from=anth[2];}
-  if(council.length){const a=row('anthropic','Anthropic',0);put(a,'Member of its national security and public sector advisory council',[['Announcement',councilPage]]);}
+  if(council.length){const a=row('anthropic','Anthropic',0),left=gov.council.some(r=>r.name===council[0].name&&r.first&&!r.now);
+    // the council's page of December 2026 no longer lists everyone the August 2025 announcement named
+    put(a,left?'Named to its national security and public sector advisory council in August 2025. Not on the council’s page in December 2026':'Member of its national security and public sector advisory council',[['Announcement',councilPage],...(left?[['Council page','https://www.anthropic.com/national-security-and-public-sector-advisory-council']]:[])]);}
   const fund=firstOf([...ties.map(r=>[r.funder,prsTieSources(r,'coefficient'),'ties']),...[...bios,...both].filter(r=>r.side==='coefficient').map(r=>[r.other,bothUrls(r,'mine'),'both'])]);
   if(fund){const c=row('coefficient','Coefficient Giving',2);put(c,fund[0],fund[1]);c.from=fund[2];}
   // The government: posts as each table prints them. A lobbyist's posts that the filing already prints, as the Lobbying block shows it, are left out here.

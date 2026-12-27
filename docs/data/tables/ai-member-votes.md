@@ -38,30 +38,31 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | amendment | string | Amendment number. Blank for whole bills. |
 | vote | string | yes, no, present or not voting. |
 | vote_as_printed | string | Word on the roll: Yea or Aye, Nay or No, Present or Not Voting. |
+| yes_meant | string | What a yes vote did, in plain words, as in ai-roll-call-votes. A yes on an amendment can take a section out of a bill. |
 
 ## Rows
 
 First 20 of 4422 rows. The whole table is the CSV.
 
-| vote_id | bioguide | member_key | member | party | state | chamber | vote_date | scope | bill | amendment | vote | vote_as_printed |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| house-2026-382 | B001323 | begich | Nicholas J. Begich III | R | AK | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | M001212 | moore | Barry Moore | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | S001220 | strong | Dale W. Strong | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | P000609 | palmer | Gary J. Palmer | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | R000575 | rogers | Mike Rogers | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | A000055 | aderholt | Robert B. Aderholt | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | F000481 | figures | Shomari Figures | D | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | S001185 | sewell | Terri A. Sewell | D | AL | House | 2026-12-21 | main | S. 6088 |  | not voting | Not Voting |
-| house-2026-382 | W000821 | westerman | Bruce Westerman | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | C001087 | crawford | Eric A. "Rick" Crawford | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | H001072 | hill | J. French Hill | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | W000809 | womack | Steve Womack | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | H001098 | hamadeh | Abraham J. Hamadeh | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | G000606 | grijalva | Adelita S. Grijalva | D | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | B001302 | biggs | Andy Biggs | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | S001183 | schweikert | David Schweikert | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | C001132 | crane | Elijah Crane | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | S001211 | stanton | Greg Stanton | D | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | C001133 | ciscomani | Juan Ciscomani | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
-| house-2026-382 | G000565 | gosar | Paul A. Gosar | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea |
+| vote_id | bioguide | member_key | member | party | state | chamber | vote_date | scope | bill | amendment | vote | vote_as_printed | yes_meant |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| house-2026-382 | B001323 | begich | Nicholas J. Begich III | R | AK | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | M001212 | moore | Barry Moore | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | S001220 | strong | Dale W. Strong | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | P000609 | palmer | Gary J. Palmer | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | R000575 | rogers | Mike Rogers | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | A000055 | aderholt | Robert B. Aderholt | R | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | F000481 | figures | Shomari Figures | D | AL | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | S001185 | sewell | Terri A. Sewell | D | AL | House | 2026-12-21 | main | S. 6088 |  | not voting | Not Voting | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | W000821 | westerman | Bruce Westerman | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | C001087 | crawford | Eric A. "Rick" Crawford | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | H001072 | hill | J. French Hill | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | W000809 | womack | Steve Womack | R | AR | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | H001098 | hamadeh | Abraham J. Hamadeh | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | G000606 | grijalva | Adelita S. Grijalva | D | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | B001302 | biggs | Andy Biggs | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | S001183 | schweikert | David Schweikert | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | C001132 | crane | Elijah Crane | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | S001211 | stanton | Greg Stanton | D | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | C001133 | ciscomani | Juan Ciscomani | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |
+| house-2026-382 | G000565 | gosar | Paul A. Gosar | R | AZ | House | 2026-12-21 | main | S. 6088 |  | yes | Yea | Require a license to export certain advanced computer chips to countries of concern. |

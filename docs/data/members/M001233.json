@@ -32,6 +32,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR4107",
+        "congress": "119",
+        "bill": "H.R. 4107",
+        "title": "GOLDEN DOME Act of 2025",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-06-24",
+        "last_act": "Referred to the Committee on Armed Services, and in addition to the Committees on Foreign Affairs, the Judiciary, and Transportation and Infrastructure, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2025-06-24",
+        "committee": "House Armed Services",
+        "sponsor_id": "M001233",
+        "sponsor": "Messmer, Mark B. [R-IN-8]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4107",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4107.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001233",
@@ -50,6 +71,22 @@
         "export_signed": "2",
         "first_signed": "2025-06-20",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-education-and-workforce",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "next": "stays",
+        "seat_id": "house-education-and-workforce/M001233"
+      },
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "next": "stays",
+        "seat_id": "house-armed-services/M001233"
       }
     ],
     "ai-company-pac-payments": [
@@ -187,7 +224,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -201,7 +239,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -215,7 +254,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -229,7 +269,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -243,7 +284,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -394,6 +436,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "party": "R",
+        "state": "IN",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10077191",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077191.pdf"
       }
     ],
     "members-by-employers": [

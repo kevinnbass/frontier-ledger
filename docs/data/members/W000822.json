@@ -219,6 +219,107 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR3664",
+        "congress": "119",
+        "bill": "H.R. 3664",
+        "title": "PAID Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-05-29",
+        "last_act": "Referred to the Committee on Financial Services, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2025-05-29",
+        "committee": "House Financial Services",
+        "sponsor_id": "W000822",
+        "sponsor": "Watson Coleman, Bonnie [D-NJ-12]",
+        "sponsor_next": "not in the next Congress",
+        "earlier_bill": "H.R. 3880",
+        "earlier_id": "us-118-HR3880",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3664",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3664.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR3880",
+        "congress": "118",
+        "bill": "H.R. 3880",
+        "title": "PAID Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-06-06",
+        "last_act": "Referred to the Subcommittee on Innovation, Data, and Commerce.",
+        "last_act_day": "2023-06-09",
+        "committee": "House Financial Services",
+        "sponsor_id": "W000822",
+        "sponsor": "Watson Coleman, Bonnie [D-NJ-12]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 3664",
+        "came_back_id": "us-119-HR3664",
+        "shared_words": "85",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/3880",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr3880.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR3880/119-HR3664",
+        "congress": "118",
+        "old_id": "us-118-HR3880",
+        "old_bill": "H.R. 3880",
+        "old_title": "PAID Act",
+        "old_sponsor_id": "W000822",
+        "old_sponsor": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-06-06",
+        "new_id": "us-119-HR3664",
+        "new_bill": "H.R. 3664",
+        "new_title": "PAID Act",
+        "new_sponsor_id": "W000822",
+        "new_sponsor": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-05-29",
+        "days_after": "146",
+        "found_by": "Same title",
+        "shared_percent": "99",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr3880",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/3880",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/3664"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR3880",
+        "congress": "118",
+        "bill": "H.R. 3880",
+        "title": "PAID Act",
+        "sponsor_id": "W000822",
+        "sponsor": "Rep. Watson Coleman, Bonnie [D-NJ-12]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 3664",
+        "first_id": "us-119-HR3664",
+        "first_day": "2025-05-29",
+        "days_after": "146",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/3880"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "W000822",
@@ -239,6 +340,15 @@
         "rank_this_congress": "43"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "W000822",
+        "member": "Bonnie Watson Coleman",
+        "next": "not in the next Congress",
+        "seat_id": "house-appropriations/W000822"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -252,7 +362,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -266,7 +377,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -280,7 +392,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -294,7 +407,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -308,7 +422,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -323,7 +438,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -338,7 +454,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -352,7 +469,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -366,7 +484,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -380,7 +499,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -535,6 +655,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "W000822",
+        "member_key": "coleman",
+        "member": "Bonnie Watson Coleman",
+        "party": "D",
+        "state": "NJ",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "9116156",
+        "report_type": "annual report",
+        "report_date": "2026-06-09",
+        "how_read": "picture",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116156.pdf"
       }
     ],
     "members-by-employers": [

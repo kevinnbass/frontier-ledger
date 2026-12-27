@@ -1,0 +1,353 @@
+{
+ "card": "tech-layoff-notices-in-california",
+ "files_read": {
+  "data/tables/california-layoff-companies.csv": "269a05812ba1cb46f12af073992c713470ecf988d8f53ddc6d9fbf8cde05652e",
+  "data/tables/california-layoff-by-year.csv": "01c931a2f33d80703deb7db2a369ca463f54153c428f4f94816b1e9156cf8e82"
+ },
+ "texts": [
+  "Layoff notices in California",
+  "California layoff notices since July 2022: 9,616 workers at Meta, 9,366 at Amazon",
+  "9,616",
+  "workers in Meta’s notices since July 2022, the most of 33 AI, chip and big tech companies. 16 of the 33 have no notice on the list",
+  "Workers in notices filed under the company’s own name, eight highest",
+  "Meta",
+  "9,616",
+  "Amazon",
+  "9,366",
+  "Intel",
+  "4,668",
+  "Tesla",
+  "4,231",
+  "Qualcomm",
+  "2,887",
+  "Google",
+  "2,141",
+  "Oracle",
+  "1,957",
+  "Salesforce",
+  "1,828",
+  "California Employment Development Department, July 2022 to Dec. 21, 2026. A notice is a plan. Intel may include repeats: 3,258 if newer notices replaced older ones.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "meta": {
+   "value": 9616,
+   "format": "int",
+   "shown": "9,616",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of workers over rows where {\"company\": \"Meta\"}"
+  },
+  "amz": {
+   "value": 9366,
+   "format": "int",
+   "shown": "9,366",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of workers over rows where {\"company\": \"Amazon\"}"
+  },
+  "no": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Anthropic",
+    "Arista",
+    "Arm",
+    "ASML",
+    "CoreWeave",
+    "Dell",
+    "Micron",
+    "Nvidia",
+    "OpenAI",
+    "Palantir",
+    "Snowflake",
+    "SpaceX",
+    "Super Micro",
+    "TSMC",
+    "Vertiv",
+    "xAI"
+   ],
+   "arithmetic": "count of rows over rows where {\"on_list\": \"None\"}"
+  },
+  "of": {
+   "value": 33,
+   "format": "int",
+   "shown": "33",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Meta",
+    "Amazon",
+    "Intel",
+    "Tesla",
+    "Qualcomm",
+    "Google",
+    "Oracle",
+    "Salesforce",
+    "Broadcom",
+    "Apple",
+    "Lam Research",
+    "Applied Materials",
+    "Microsoft",
+    "IBM",
+    "KLA",
+    "Scale AI",
+    "AMD",
+    "Anthropic",
+    "Arista",
+    "Arm",
+    "ASML",
+    "CoreWeave",
+    "Dell",
+    "Micron",
+    "Nvidia",
+    "OpenAI",
+    "Palantir",
+    "Snowflake",
+    "SpaceX",
+    "Super Micro",
+    "TSMC",
+    "Vertiv",
+    "xAI"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "first": {
+   "value": "2022-07-08",
+   "format": "monthyear",
+   "shown": "July 2022",
+   "source": "california-layoff-by-year",
+   "rows": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "smallest of first_day"
+  },
+  "last": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "california-layoff-by-year",
+   "rows": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "low": {
+   "value": 3258,
+   "format": "int",
+   "shown": "3,258",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Intel"
+   ],
+   "arithmetic": "sum of workers_if_newer_replaces over rows where {\"company\": \"Intel\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Meta",
+    "Amazon",
+    "Intel",
+    "Tesla",
+    "Qualcomm",
+    "Google",
+    "Oracle",
+    "Salesforce"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 36694,
+   "format": "int",
+   "shown": "36,694",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Meta",
+    "Amazon",
+    "Intel",
+    "Tesla",
+    "Qualcomm",
+    "Google",
+    "Oracle",
+    "Salesforce"
+   ],
+   "arithmetic": "sum of workers over all rows"
+  },
+  "bar1.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company of rank 1 by workers, descending"
+  },
+  "bar1.value": {
+   "value": 9616,
+   "format": "int",
+   "shown": "9,616",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar2.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column company of rank 2 by workers, descending"
+  },
+  "bar2.value": {
+   "value": 9366,
+   "format": "int",
+   "shown": "9,366",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar3.label": {
+   "value": "Intel",
+   "format": "raw",
+   "shown": "Intel",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Intel"
+   ],
+   "arithmetic": "column company of rank 3 by workers, descending"
+  },
+  "bar3.value": {
+   "value": 4668,
+   "format": "int",
+   "shown": "4,668",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Intel"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar4.label": {
+   "value": "Tesla",
+   "format": "raw",
+   "shown": "Tesla",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Tesla"
+   ],
+   "arithmetic": "column company of rank 4 by workers, descending"
+  },
+  "bar4.value": {
+   "value": 4231,
+   "format": "int",
+   "shown": "4,231",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Tesla"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar5.label": {
+   "value": "Qualcomm",
+   "format": "raw",
+   "shown": "Qualcomm",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Qualcomm"
+   ],
+   "arithmetic": "column company of rank 5 by workers, descending"
+  },
+  "bar5.value": {
+   "value": 2887,
+   "format": "int",
+   "shown": "2,887",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Qualcomm"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar6.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company of rank 6 by workers, descending"
+  },
+  "bar6.value": {
+   "value": 2141,
+   "format": "int",
+   "shown": "2,141",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar7.label": {
+   "value": "Oracle",
+   "format": "raw",
+   "shown": "Oracle",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Oracle"
+   ],
+   "arithmetic": "column company of rank 7 by workers, descending"
+  },
+  "bar7.value": {
+   "value": 1957,
+   "format": "int",
+   "shown": "1,957",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Oracle"
+   ],
+   "arithmetic": "column workers"
+  },
+  "bar8.label": {
+   "value": "Salesforce",
+   "format": "raw",
+   "shown": "Salesforce",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Salesforce"
+   ],
+   "arithmetic": "column company of rank 8 by workers, descending"
+  },
+  "bar8.value": {
+   "value": 1828,
+   "format": "int",
+   "shown": "1,828",
+   "source": "california-layoff-companies",
+   "rows": [
+    "Salesforce"
+   ],
+   "arithmetic": "column workers"
+  }
+ }
+}

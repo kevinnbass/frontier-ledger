@@ -1,6 +1,7 @@
 {
  "card": "frontier",
  "files_read": {
+  "studies.js": "a032d96034d227ca8a2197295c1134407ac75dd4afb8eeacee997be32be43691",
   "data/tables/frontier-companies.csv": "4980885a613b75ad56410c38cf844a1e774bf9d1d22f7c0813ee67d17cf5a491",
   "data/tables/frontier-filings.csv": "1e4c01bb76ca4dd23230061aa1ede4332078815366d9e2ec69c2b51f32d00097"
  },
@@ -8,19 +9,27 @@
   "Lobbying disclosures",
   "Of six Frontier Model Forum companies, only Anthropic’s third-quarter reports named the FRONTIER Act",
   "1 of 6",
-  "companies on the forum’s membership list whose third-quarter reports name the bill",
+  "companies on the forum’s membership list of December 8 whose third-quarter reports name the bill",
   "4 of 26",
   "reports by any client naming the bill that state a position: two opposed, two sought changes; Anthropic’s states none",
-  "Did the company’s third-quarter reports name the bill? The six companies on the forum’s list",
+  "Did the company’s third-quarter reports name the bill? The six companies on the forum’s list of December 8",
   "Did not name the bill",
   "5",
   "Named the bill",
   "1",
   "A report that names a bill states no position unless it says so.",
-  "Source: third-quarter lobbying reports naming the bill, filed Oct. 13, 2026 to Oct. 23, 2026, and the forum’s membership page as the study read it. A report can cover a bill without its number.",
+  "Source: third-quarter lobbying reports naming the bill, filed Oct. 13, 2026 to Oct. 23, 2026, and the forum’s membership page on December 8; two companies joined later that month. A report can cover a bill without its number.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
+  "listday": {
+   "value": "December 8",
+   "format": "raw",
+   "shown": "December 8",
+   "source": "studies.js",
+   "rows": [],
+   "arithmetic": "the one match of /Frontier Model Forum membership page on ([A-Z][a-z]+ \\d{1,2})\\./ in studies.js"
+  },
   "forum": {
    "value": 6,
    "format": "int",

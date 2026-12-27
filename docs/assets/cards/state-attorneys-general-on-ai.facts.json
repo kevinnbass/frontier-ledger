@@ -1,0 +1,493 @@
+{
+ "card": "state-attorneys-general-on-ai",
+ "files_read": {
+  "data/tables/attorney-general-ai-states.csv": "8f1a9f2d0cd45f3fbe8e41d09e87585d3327273ca6b2cff4a12b331451d24846",
+  "data/tables/attorney-general-ai-acts.csv": "3e7973dfe6a69d03bec96e80c89e7ce0b502aa050ddf0c930c84b940b212e06c",
+  "data/tables/attorney-general-ai-companies.csv": "30ca6b0cb295ac8f14ff2c19ee7725b0e7cf5845c86797a83113c710a10ce041"
+ },
+ "texts": [
+  "State attorneys general",
+  "At least 18 states have sued over AI; 12 of 20 suits name OpenAI",
+  "18",
+  "states that sued over AI products since 2023",
+  "12",
+  "of 20 suits found name OpenAI",
+  "Suits, letters, demands and agreements that name the company",
+  "OpenAI",
+  "24",
+  "Meta",
+  "10",
+  "xAI and SpaceX",
+  "10",
+  "Character.AI",
+  "9",
+  "Google",
+  "8",
+  "Microsoft",
+  "6",
+  "Anthropic",
+  "4",
+  "Apple",
+  "4",
+  "Releases, letters and court papers of state attorneys general, 65 acts to Dec. 22, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "st": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "attorney-general-ai-states",
+   "rows": [
+    "Arkansas",
+    "Oregon",
+    "New Mexico",
+    "Kentucky",
+    "West Virginia",
+    "California",
+    "Utah",
+    "Vermont",
+    "Arizona",
+    "Rhode Island",
+    "Virginia",
+    "Idaho",
+    "New Hampshire",
+    "Kansas",
+    "Iowa",
+    "Montana",
+    "Texas",
+    "Nebraska"
+   ],
+   "arithmetic": "count of rows over rows where {\"place\": \"state\", \"sued\": \"yes\"}"
+  },
+  "suits": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "attorney-general-ai-acts",
+   "rows": [
+    "vermont-clearview",
+    "utah-snap",
+    "kentucky-character",
+    "arkansas-snap",
+    "arizona-openai",
+    "arkansas-openai",
+    "idaho-openai",
+    "iowa-openai",
+    "kansas-openai",
+    "montana-openai",
+    "nebraska-openai",
+    "west-virginia-openai",
+    "texas-openai",
+    "west-virginia-snap",
+    "california-openai",
+    "oregon-openai",
+    "oregon-grok",
+    "virginia-grok",
+    "new-mexico-grok",
+    "four-states-nine"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"Lawsuit\"}"
+  },
+  "oa_s": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of lawsuit over rows where {\"company\": \"OpenAI\"}"
+  },
+  "first_act_day": {
+   "value": "2023-06-12",
+   "format": "year",
+   "shown": "2023",
+   "source": "attorney-general-ai-acts",
+   "rows": [
+    "ntia-2023",
+    "children-2023",
+    "calls-2024",
+    "order-2024",
+    "biden-voice-2024",
+    "montana-gemini",
+    "massachusetts-guidance",
+    "california-election-2024",
+    "texas-pieces",
+    "texas-character",
+    "oregon-guidance",
+    "new-jersey-guidance",
+    "california-guidance",
+    "texas-deepseek",
+    "deepseek-2025",
+    "vermont-clearview",
+    "state-laws-may-2025",
+    "meta-roleplay-2025",
+    "pennsylvania-home365",
+    "utah-snap",
+    "missouri-chatbots",
+    "massachusetts-earnest",
+    "texas-meta-character",
+    "deepfakes-2025",
+    "chatbots-aug-2025",
+    "openai-children-2025",
+    "openai-structure-2025",
+    "state-laws-nov-2025",
+    "chatbots-dec-2025",
+    "kansas-chatbots",
+    "fcc-2025",
+    "meta-ads-2025",
+    "kentucky-character",
+    "california-grok",
+    "arizona-grok",
+    "grok-2026",
+    "openai-stock-2026",
+    "pennsylvania-geico",
+    "arkansas-snap",
+    "ftc-accuracy-2026",
+    "openai-breach-2026",
+    "montana-openai-papers",
+    "alabama-openai",
+    "congress-rules-2026",
+    "california-openai-papers",
+    "arizona-openai",
+    "arkansas-openai",
+    "character-notice-2026",
+    "idaho-openai",
+    "iowa-openai",
+    "kansas-openai",
+    "montana-openai",
+    "nebraska-openai",
+    "west-virginia-openai",
+    "texas-openai",
+    "west-virginia-snap",
+    "california-openai",
+    "oregon-openai",
+    "character-objection-2026",
+    "montana-muse",
+    "oregon-grok",
+    "virginia-grok",
+    "new-mexico-grok",
+    "four-states-nine",
+    "character-order-2026"
+   ],
+   "arithmetic": "smallest of date"
+  },
+  "last": {
+   "value": "2026-12-22",
+   "format": "date",
+   "shown": "Dec. 22, 2026",
+   "source": "attorney-general-ai-acts",
+   "rows": [
+    "ntia-2023",
+    "children-2023",
+    "calls-2024",
+    "order-2024",
+    "biden-voice-2024",
+    "montana-gemini",
+    "massachusetts-guidance",
+    "california-election-2024",
+    "texas-pieces",
+    "texas-character",
+    "oregon-guidance",
+    "new-jersey-guidance",
+    "california-guidance",
+    "texas-deepseek",
+    "deepseek-2025",
+    "vermont-clearview",
+    "state-laws-may-2025",
+    "meta-roleplay-2025",
+    "pennsylvania-home365",
+    "utah-snap",
+    "missouri-chatbots",
+    "massachusetts-earnest",
+    "texas-meta-character",
+    "deepfakes-2025",
+    "chatbots-aug-2025",
+    "openai-children-2025",
+    "openai-structure-2025",
+    "state-laws-nov-2025",
+    "chatbots-dec-2025",
+    "kansas-chatbots",
+    "fcc-2025",
+    "meta-ads-2025",
+    "kentucky-character",
+    "california-grok",
+    "arizona-grok",
+    "grok-2026",
+    "openai-stock-2026",
+    "pennsylvania-geico",
+    "arkansas-snap",
+    "ftc-accuracy-2026",
+    "openai-breach-2026",
+    "montana-openai-papers",
+    "alabama-openai",
+    "congress-rules-2026",
+    "california-openai-papers",
+    "arizona-openai",
+    "arkansas-openai",
+    "character-notice-2026",
+    "idaho-openai",
+    "iowa-openai",
+    "kansas-openai",
+    "montana-openai",
+    "nebraska-openai",
+    "west-virginia-openai",
+    "texas-openai",
+    "west-virginia-snap",
+    "california-openai",
+    "oregon-openai",
+    "character-objection-2026",
+    "montana-muse",
+    "oregon-grok",
+    "virginia-grok",
+    "new-mexico-grok",
+    "four-states-nine",
+    "character-order-2026"
+   ],
+   "arithmetic": "largest of date"
+  },
+  "acts_n": {
+   "value": 65,
+   "format": "int",
+   "shown": "65",
+   "source": "attorney-general-ai-acts",
+   "rows": [
+    "ntia-2023",
+    "children-2023",
+    "calls-2024",
+    "order-2024",
+    "biden-voice-2024",
+    "montana-gemini",
+    "massachusetts-guidance",
+    "california-election-2024",
+    "texas-pieces",
+    "texas-character",
+    "oregon-guidance",
+    "new-jersey-guidance",
+    "california-guidance",
+    "texas-deepseek",
+    "deepseek-2025",
+    "vermont-clearview",
+    "state-laws-may-2025",
+    "meta-roleplay-2025",
+    "pennsylvania-home365",
+    "utah-snap",
+    "missouri-chatbots",
+    "massachusetts-earnest",
+    "texas-meta-character",
+    "deepfakes-2025",
+    "chatbots-aug-2025",
+    "openai-children-2025",
+    "openai-structure-2025",
+    "state-laws-nov-2025",
+    "chatbots-dec-2025",
+    "kansas-chatbots",
+    "fcc-2025",
+    "meta-ads-2025",
+    "kentucky-character",
+    "california-grok",
+    "arizona-grok",
+    "grok-2026",
+    "openai-stock-2026",
+    "pennsylvania-geico",
+    "arkansas-snap",
+    "ftc-accuracy-2026",
+    "openai-breach-2026",
+    "montana-openai-papers",
+    "alabama-openai",
+    "congress-rules-2026",
+    "california-openai-papers",
+    "arizona-openai",
+    "arkansas-openai",
+    "character-notice-2026",
+    "idaho-openai",
+    "iowa-openai",
+    "kansas-openai",
+    "montana-openai",
+    "nebraska-openai",
+    "west-virginia-openai",
+    "texas-openai",
+    "west-virginia-snap",
+    "california-openai",
+    "oregon-openai",
+    "character-objection-2026",
+    "montana-muse",
+    "oregon-grok",
+    "virginia-grok",
+    "new-mexico-grok",
+    "four-states-nine",
+    "character-order-2026"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar1.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar1.value": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar2.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar2.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Meta\"}"
+  },
+  "bar3.label": {
+   "value": "xAI and SpaceX",
+   "format": "raw",
+   "shown": "xAI and SpaceX",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "xAI and SpaceX"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar3.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "xAI and SpaceX"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"xAI and SpaceX\"}"
+  },
+  "bar4.label": {
+   "value": "Character.AI",
+   "format": "raw",
+   "shown": "Character.AI",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Character.AI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar4.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Character.AI"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Character.AI\"}"
+  },
+  "bar5.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar5.value": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Google\"}"
+  },
+  "bar6.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar6.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar7.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar7.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar8.label": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar8.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Apple\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "attorney-general-ai-companies",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

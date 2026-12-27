@@ -4,6 +4,8 @@ Table `ai-measures` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One quarter with counts of AI bills and resolutions.
 
+Note: Counts titles only, without simple and concurrent resolutions, through Dec. 4, 2026. ai-chip-bills-by-congress counts every bill with a provision on AI and gives more.
+
 - Rows: 8
 - CSV: [ai-measures.csv](ai-measures.csv)
 - Key: `quarter`

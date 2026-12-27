@@ -1,0 +1,509 @@
+{
+ "card": "blacklisted-over-ai-chips",
+ "files_read": {
+  "data/tables/ai-chip-blacklist-names.csv": "882958fcab4c635d58b868180ff68a43716281f756edacfa287dfe41c2be0468",
+  "data/tables/ai-chip-blacklist-places.csv": "bcabb0ab95dfef6d3034ec12ff0d09e1ac4fb968647bb630e716f32919bfbcd2"
+ },
+ "texts": [
+  "The export blacklist",
+  "50 names blacklisted over AI chip diversion or its risk, three with China addresses",
+  "32",
+  "names the rules call involved in diversion",
+  "18",
+  "names listed for a significant risk of it",
+  "Listings by place; three names have two. Brazil, France and South Korea have one each.",
+  "Singapore",
+  "16",
+  "Malaysia",
+  "12",
+  "Taiwan",
+  "12",
+  "China",
+  "3",
+  "Japan",
+  "3",
+  "Indonesia",
+  "2",
+  "Thailand",
+  "2",
+  "Commerce Department rules in effect Nov. 23, 2026 and Dec. 18, 2026. For 19 names, wherever listed, the December rule cites a risk of diversion for China’s work on super intelligence.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "names": {
+   "value": 50,
+   "format": "int",
+   "shown": "50",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "novagate-cloud-brazil-ltda-brazil",
+    "alprotek-technology-limited-china",
+    "global-chip-limited-china",
+    "wild-bidder-limited-china",
+    "novagate-cloud-france",
+    "pt-megaspeed-international-indonesia-indonesia",
+    "pt-novagate-cloud-indonesia-indonesia",
+    "nhp-solution-co-ltd-japan",
+    "ubitus-kk-japan",
+    "visual-technology-inc-japan",
+    "aolani-cloud-sdn-bhd-malaysia",
+    "chk-trading-sdn-bhd-malaysia",
+    "cosmos-international-consultancy-malaysia",
+    "fusion-digital-sdn-bhd-malaysia",
+    "gamma-ilham-sdn-bhd-malaysia",
+    "greaterheat-pte-ltd-malaysia",
+    "novagate-cloud-sdn-bhd-malaysia",
+    "titan-ai-tech-pte-ltd-malaysia",
+    "zdata-computility-malaysia",
+    "a-speed-infotech-pte-ltd-singapore",
+    "aolani-cloud-pte-ltd-singapore",
+    "aperia-international-pte-ltd-singapore",
+    "aurica-pte-ltd-singapore",
+    "dspa-asia-pte-ltd-singapore",
+    "icool-pte-ltd-singapore",
+    "ip-management-service-pte-ltd-singapore",
+    "metacarbon-pte-ltd-singapore",
+    "novagate-cloud-pte-ltd-singapore",
+    "pilot-cloud-pte-ltd-singapore",
+    "zdata-cloud-technology-pte-ltd-singapore",
+    "mind-sj-corporation-south-korea",
+    "air-tiger-express-logistics-taiwan-co-ltd-taiwan",
+    "flying-tiger-technology-co-ltd-taiwan",
+    "fortune-global-logistics-co-taiwan",
+    "long-wins-ltd-taiwan",
+    "peng-zhilong-taiwan",
+    "redstone-auto-electrics-co-ltd-taiwan",
+    "shang-fu-co-ltd-taiwan",
+    "skardin-industrial-corporation-taiwan",
+    "super-pendl-technology-co-ltd-taiwan",
+    "ubitus-taiwan-limited-taiwan",
+    "wang-kai-ping-taiwan",
+    "novagate-cloud-company-limited-thailand",
+    "msfusion-sdn-bhd-malaysia",
+    "pt-megaspeed-international-malaysia",
+    "speedmatrix-sdn-bhd-malaysia",
+    "apex-enterprise-solutions-singapore-private-limited-singapore",
+    "megaspeed-international-pte-ltd-singapore",
+    "swiftdata-pte-ltd-singapore",
+    "megaspeed-thailand-co-ltd-thailand"
+   ],
+   "arithmetic": "count of rows over rows where {\"reason_group\": \"diversion\", \"first_listing\": \"yes\"}"
+  },
+  "china": {
+   "value": 3,
+   "format": "words",
+   "shown": "three",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "alprotek-technology-limited-china",
+    "global-chip-limited-china",
+    "wild-bidder-limited-china"
+   ],
+   "arithmetic": "count of rows over rows where {\"reason_group\": \"diversion\", \"place\": \"China\"}"
+  },
+  "involved": {
+   "value": 32,
+   "format": "int",
+   "shown": "32",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "alprotek-technology-limited-china",
+    "global-chip-limited-china",
+    "wild-bidder-limited-china",
+    "nhp-solution-co-ltd-japan",
+    "ubitus-kk-japan",
+    "visual-technology-inc-japan",
+    "chk-trading-sdn-bhd-malaysia",
+    "cosmos-international-consultancy-malaysia",
+    "fusion-digital-sdn-bhd-malaysia",
+    "gamma-ilham-sdn-bhd-malaysia",
+    "greaterheat-pte-ltd-malaysia",
+    "titan-ai-tech-pte-ltd-malaysia",
+    "a-speed-infotech-pte-ltd-singapore",
+    "aperia-international-pte-ltd-singapore",
+    "aurica-pte-ltd-singapore",
+    "dspa-asia-pte-ltd-singapore",
+    "icool-pte-ltd-singapore",
+    "ip-management-service-pte-ltd-singapore",
+    "metacarbon-pte-ltd-singapore",
+    "pilot-cloud-pte-ltd-singapore",
+    "mind-sj-corporation-south-korea",
+    "air-tiger-express-logistics-taiwan-co-ltd-taiwan",
+    "flying-tiger-technology-co-ltd-taiwan",
+    "fortune-global-logistics-co-taiwan",
+    "long-wins-ltd-taiwan",
+    "peng-zhilong-taiwan",
+    "redstone-auto-electrics-co-ltd-taiwan",
+    "shang-fu-co-ltd-taiwan",
+    "skardin-industrial-corporation-taiwan",
+    "super-pendl-technology-co-ltd-taiwan",
+    "ubitus-taiwan-limited-taiwan",
+    "wang-kai-ping-taiwan"
+   ],
+   "arithmetic": "count of rows over rows where {\"reason_group\": \"diversion\", \"first_listing\": \"yes\", \"rule_says\": \"named as involved\"}"
+  },
+  "risk": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "novagate-cloud-brazil-ltda-brazil",
+    "novagate-cloud-france",
+    "pt-megaspeed-international-indonesia-indonesia",
+    "pt-novagate-cloud-indonesia-indonesia",
+    "aolani-cloud-sdn-bhd-malaysia",
+    "novagate-cloud-sdn-bhd-malaysia",
+    "zdata-computility-malaysia",
+    "aolani-cloud-pte-ltd-singapore",
+    "novagate-cloud-pte-ltd-singapore",
+    "zdata-cloud-technology-pte-ltd-singapore",
+    "novagate-cloud-company-limited-thailand",
+    "msfusion-sdn-bhd-malaysia",
+    "pt-megaspeed-international-malaysia",
+    "speedmatrix-sdn-bhd-malaysia",
+    "apex-enterprise-solutions-singapore-private-limited-singapore",
+    "megaspeed-international-pte-ltd-singapore",
+    "swiftdata-pte-ltd-singapore",
+    "megaspeed-thailand-co-ltd-thailand"
+   ],
+   "arithmetic": "count of rows over rows where {\"reason_group\": \"diversion\", \"first_listing\": \"yes\", \"rule_says\": \"named as a risk\"}"
+  },
+  "twice": {
+   "value": 3,
+   "format": "words",
+   "shown": "three",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "greaterheat-pte-ltd-singapore",
+    "titan-ai-tech-pte-ltd-singapore",
+    "alprotek-technology-limited-taiwan"
+   ],
+   "arithmetic": "count of rows over rows where {\"reason_group\": \"diversion\", \"first_listing\": \"no\"}"
+  },
+  "checks": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "alprotek-technology-limited-china",
+    "global-chip-limited-china",
+    "wild-bidder-limited-china",
+    "chk-trading-sdn-bhd-malaysia",
+    "cosmos-international-consultancy-malaysia",
+    "fusion-digital-sdn-bhd-malaysia",
+    "gamma-ilham-sdn-bhd-malaysia",
+    "greaterheat-pte-ltd-malaysia",
+    "titan-ai-tech-pte-ltd-malaysia",
+    "a-speed-infotech-pte-ltd-singapore",
+    "aperia-international-pte-ltd-singapore",
+    "aurica-pte-ltd-singapore",
+    "dspa-asia-pte-ltd-singapore",
+    "icool-pte-ltd-singapore",
+    "ip-management-service-pte-ltd-singapore",
+    "metacarbon-pte-ltd-singapore",
+    "pilot-cloud-pte-ltd-singapore",
+    "mind-sj-corporation-south-korea",
+    "redstone-auto-electrics-co-ltd-taiwan"
+   ],
+   "arithmetic": "count of rows over rows where {\"reason_id\": \"dec-2026-checks\", \"first_listing\": \"yes\"}"
+  },
+  "nov": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "novagate-cloud-brazil-ltda-brazil",
+    "alprotek-technology-limited-china",
+    "global-chip-limited-china",
+    "wild-bidder-limited-china",
+    "novagate-cloud-france",
+    "pt-megaspeed-international-indonesia-indonesia",
+    "pt-novagate-cloud-indonesia-indonesia",
+    "nhp-solution-co-ltd-japan",
+    "ubitus-kk-japan",
+    "visual-technology-inc-japan",
+    "aolani-cloud-sdn-bhd-malaysia",
+    "chk-trading-sdn-bhd-malaysia",
+    "cosmos-international-consultancy-malaysia",
+    "fusion-digital-sdn-bhd-malaysia",
+    "gamma-ilham-sdn-bhd-malaysia",
+    "greaterheat-pte-ltd-malaysia",
+    "novagate-cloud-sdn-bhd-malaysia",
+    "titan-ai-tech-pte-ltd-malaysia",
+    "zdata-computility-malaysia",
+    "a-speed-infotech-pte-ltd-singapore",
+    "aolani-cloud-pte-ltd-singapore",
+    "aperia-international-pte-ltd-singapore",
+    "aurica-pte-ltd-singapore",
+    "dspa-asia-pte-ltd-singapore",
+    "greaterheat-pte-ltd-singapore",
+    "icool-pte-ltd-singapore",
+    "ip-management-service-pte-ltd-singapore",
+    "metacarbon-pte-ltd-singapore",
+    "novagate-cloud-pte-ltd-singapore",
+    "pilot-cloud-pte-ltd-singapore",
+    "titan-ai-tech-pte-ltd-singapore",
+    "zdata-cloud-technology-pte-ltd-singapore",
+    "mind-sj-corporation-south-korea",
+    "air-tiger-express-logistics-taiwan-co-ltd-taiwan",
+    "alprotek-technology-limited-taiwan",
+    "flying-tiger-technology-co-ltd-taiwan",
+    "fortune-global-logistics-co-taiwan",
+    "long-wins-ltd-taiwan",
+    "peng-zhilong-taiwan",
+    "redstone-auto-electrics-co-ltd-taiwan",
+    "shang-fu-co-ltd-taiwan",
+    "skardin-industrial-corporation-taiwan",
+    "super-pendl-technology-co-ltd-taiwan",
+    "ubitus-taiwan-limited-taiwan",
+    "wang-kai-ping-taiwan",
+    "novagate-cloud-company-limited-thailand",
+    "msfusion-sdn-bhd-malaysia",
+    "pt-megaspeed-international-malaysia",
+    "speedmatrix-sdn-bhd-malaysia",
+    "apex-enterprise-solutions-singapore-private-limited-singapore",
+    "megaspeed-international-pte-ltd-singapore",
+    "swiftdata-pte-ltd-singapore",
+    "megaspeed-thailand-co-ltd-thailand"
+   ],
+   "arithmetic": "smallest of effective over rows where {\"reason_group\": \"diversion\"}"
+  },
+  "dec": {
+   "value": "2026-12-18",
+   "format": "date",
+   "shown": "Dec. 18, 2026",
+   "source": "ai-chip-blacklist-names",
+   "rows": [
+    "novagate-cloud-brazil-ltda-brazil",
+    "alprotek-technology-limited-china",
+    "global-chip-limited-china",
+    "wild-bidder-limited-china",
+    "novagate-cloud-france",
+    "pt-megaspeed-international-indonesia-indonesia",
+    "pt-novagate-cloud-indonesia-indonesia",
+    "nhp-solution-co-ltd-japan",
+    "ubitus-kk-japan",
+    "visual-technology-inc-japan",
+    "aolani-cloud-sdn-bhd-malaysia",
+    "chk-trading-sdn-bhd-malaysia",
+    "cosmos-international-consultancy-malaysia",
+    "fusion-digital-sdn-bhd-malaysia",
+    "gamma-ilham-sdn-bhd-malaysia",
+    "greaterheat-pte-ltd-malaysia",
+    "novagate-cloud-sdn-bhd-malaysia",
+    "titan-ai-tech-pte-ltd-malaysia",
+    "zdata-computility-malaysia",
+    "a-speed-infotech-pte-ltd-singapore",
+    "aolani-cloud-pte-ltd-singapore",
+    "aperia-international-pte-ltd-singapore",
+    "aurica-pte-ltd-singapore",
+    "dspa-asia-pte-ltd-singapore",
+    "greaterheat-pte-ltd-singapore",
+    "icool-pte-ltd-singapore",
+    "ip-management-service-pte-ltd-singapore",
+    "metacarbon-pte-ltd-singapore",
+    "novagate-cloud-pte-ltd-singapore",
+    "pilot-cloud-pte-ltd-singapore",
+    "titan-ai-tech-pte-ltd-singapore",
+    "zdata-cloud-technology-pte-ltd-singapore",
+    "mind-sj-corporation-south-korea",
+    "air-tiger-express-logistics-taiwan-co-ltd-taiwan",
+    "alprotek-technology-limited-taiwan",
+    "flying-tiger-technology-co-ltd-taiwan",
+    "fortune-global-logistics-co-taiwan",
+    "long-wins-ltd-taiwan",
+    "peng-zhilong-taiwan",
+    "redstone-auto-electrics-co-ltd-taiwan",
+    "shang-fu-co-ltd-taiwan",
+    "skardin-industrial-corporation-taiwan",
+    "super-pendl-technology-co-ltd-taiwan",
+    "ubitus-taiwan-limited-taiwan",
+    "wang-kai-ping-taiwan",
+    "novagate-cloud-company-limited-thailand",
+    "msfusion-sdn-bhd-malaysia",
+    "pt-megaspeed-international-malaysia",
+    "speedmatrix-sdn-bhd-malaysia",
+    "apex-enterprise-solutions-singapore-private-limited-singapore",
+    "megaspeed-international-pte-ltd-singapore",
+    "swiftdata-pte-ltd-singapore",
+    "megaspeed-thailand-co-ltd-thailand"
+   ],
+   "arithmetic": "largest of effective over rows where {\"reason_group\": \"diversion\"}"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Singapore",
+    "Malaysia",
+    "Taiwan",
+    "China",
+    "Japan",
+    "Indonesia",
+    "Thailand"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 50,
+   "format": "int",
+   "shown": "50",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Singapore",
+    "Malaysia",
+    "Taiwan",
+    "China",
+    "Japan",
+    "Indonesia",
+    "Thailand"
+   ],
+   "arithmetic": "sum of listings over all rows"
+  },
+  "bar1.label": {
+   "value": "Singapore",
+   "format": "raw",
+   "shown": "Singapore",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Singapore"
+   ],
+   "arithmetic": "column place of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Singapore"
+   ],
+   "arithmetic": "column listings"
+  },
+  "bar2.label": {
+   "value": "Malaysia",
+   "format": "raw",
+   "shown": "Malaysia",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Malaysia"
+   ],
+   "arithmetic": "column place of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Malaysia"
+   ],
+   "arithmetic": "column listings"
+  },
+  "bar3.label": {
+   "value": "Taiwan",
+   "format": "raw",
+   "shown": "Taiwan",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Taiwan"
+   ],
+   "arithmetic": "column place of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Taiwan"
+   ],
+   "arithmetic": "column listings"
+  },
+  "bar4.label": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "China"
+   ],
+   "arithmetic": "column place of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "China"
+   ],
+   "arithmetic": "column listings"
+  },
+  "bar5.label": {
+   "value": "Japan",
+   "format": "raw",
+   "shown": "Japan",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Japan"
+   ],
+   "arithmetic": "column place of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Japan"
+   ],
+   "arithmetic": "column listings"
+  },
+  "bar6.label": {
+   "value": "Indonesia",
+   "format": "raw",
+   "shown": "Indonesia",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Indonesia"
+   ],
+   "arithmetic": "column place of rank 6 in the order the spec gives"
+  },
+  "bar6.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Indonesia"
+   ],
+   "arithmetic": "column listings"
+  },
+  "bar7.label": {
+   "value": "Thailand",
+   "format": "raw",
+   "shown": "Thailand",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Thailand"
+   ],
+   "arithmetic": "column place of rank 7 in the order the spec gives"
+  },
+  "bar7.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-chip-blacklist-places",
+   "rows": [
+    "Thailand"
+   ],
+   "arithmetic": "column listings"
+  }
+ }
+}

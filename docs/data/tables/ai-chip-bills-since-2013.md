@@ -4,7 +4,7 @@ Table `ai-chip-bills-since-2013` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One bill or resolution in Congress since 2013 with a provision on AI or on export controls.
 
-Note: Use on_ai for AI bills and names_chip to find export bills that name a chip. Large defense and spending bills are included. The same proposal in both chambers is two rows. The older table ai-bills goes by titles.
+Note: Use on_ai for AI bills and names_chip to find export bills that name a chip. Large defense and spending bills are included. The same proposal in both chambers is two rows. The older table ai-bills goes by titles. Twenty late bills, S. 5950 of December 2026 among them, are not listed yet. Some of them are in ai-bills.
 
 - Rows: 1188
 - CSV: [ai-chip-bills-since-2013.csv](ai-chip-bills-since-2013.csv)
@@ -42,7 +42,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | both_parties | string | yes where at least one Democrat and one Republican signed the bill. |
 | status | string | Furthest step reached by the bill, such as Introduced or Passed House. |
 | status_date | date | Day the bill reached that step. |
-| public_law | string | Public law number, where the bill became law. |
+| public_law | string | Public law number, where the bill became law. Number not yet published: signed, but no number was in print on the day of reading. |
 | ai_in_law | string | For a law: yes where its final text has a provision on AI, no where not. The aviation law of 2018 (Public Law 115-254) is not listed: AI stands there in a sense of Congress and in one item of a review. |
 | ai_sections | string | Sections of the final text with the provisions on AI; examples in large laws. |
 | export_in_law | string | For a law: yes where its final text has a provision on export controls, no where not. |

@@ -128,6 +128,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9307"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11076",
+        "congress": "119",
+        "bill": "H.R. 11076",
+        "title": "AI INSIGHT Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-11-18",
+        "last_act": "Referred to the Committee on Homeland Security, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-11-18",
+        "committee": "House Homeland Security",
+        "sponsor_id": "V000139",
+        "sponsor": "Van Epps, Matt [R-TN-7]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11076",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11076.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9307",
+        "congress": "119",
+        "bill": "H.R. 9307",
+        "title": "Web of Biological Data Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-06-11",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-06-11",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "V000139",
+        "sponsor": "Van Epps, Matt [R-TN-7]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9307",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9307.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "V000139",
@@ -146,6 +186,22 @@
         "export_signed": "2",
         "first_signed": "2026-01-30",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/V000139"
+      },
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "next": "stays",
+        "seat_id": "house-homeland-security/V000139"
       }
     ],
     "ai-company-pac-payments": [
@@ -259,7 +315,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -273,7 +330,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -287,7 +345,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -539,6 +598,21 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology"
       }
     ],
     "member-ai-trades-by-member": [

@@ -76,6 +76,105 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR4141",
+        "congress": "119",
+        "bill": "H.R. 4141",
+        "title": "Advanced Weather Model Computing Development Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-06-25",
+        "last_act": "Referred to the Committee on Natural Resources, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2025-06-25",
+        "committee": "House Natural Resources",
+        "sponsor_id": "M001222",
+        "sponsor": "Miller, Max L. [R-OH-7]",
+        "sponsor_next": "not in the next Congress",
+        "words_in": "S. 3923",
+        "words_in_id": "us-119-S3923",
+        "words_in_result": "Waits for a signature",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4141",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4141.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR1715",
+        "congress": "118",
+        "bill": "H.R. 1715",
+        "title": "Advanced Weather Model Computing Development Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2023-03-22",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "last_act_day": "2023-05-10",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "M001222",
+        "sponsor": "Miller, Max L. [R-OH-7]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/1715",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr1715.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR1715/119-HR4141",
+        "congress": "118",
+        "old_id": "us-118-HR1715",
+        "old_bill": "H.R. 1715",
+        "old_title": "Advanced Weather Model Computing Development Act",
+        "old_sponsor_id": "M001222",
+        "old_sponsor": "Rep. Miller, Max L. [R-OH-7]",
+        "old_result": "Passed one chamber",
+        "old_introduced": "2023-03-22",
+        "new_id": "us-119-HR4141",
+        "new_bill": "H.R. 4141",
+        "new_title": "Advanced Weather Model Computing Development Act",
+        "new_sponsor_id": "M001222",
+        "new_sponsor": "Rep. Miller, Max L. [R-OH-7]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-06-25",
+        "days_after": "173",
+        "found_by": "Same title",
+        "shared_percent": "1",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr1715",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/1715",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/4141"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR1715",
+        "congress": "118",
+        "bill": "H.R. 1715",
+        "title": "Advanced Weather Model Computing Development Act",
+        "sponsor_id": "M001222",
+        "sponsor": "Rep. Miller, Max L. [R-OH-7]",
+        "result": "Passed one chamber",
+        "came_back": "yes",
+        "first_as": "H.R. 4141",
+        "first_id": "us-119-HR4141",
+        "first_day": "2025-06-25",
+        "days_after": "173",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Less far",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/1715"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001222",
@@ -94,6 +193,22 @@
         "export_signed": "4",
         "first_signed": "2023-03-22",
         "rank_this_congress": "128"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-ways-and-means",
+        "bioguide": "M001222",
+        "member": "Max L. Miller",
+        "next": "not in the next Congress",
+        "seat_id": "house-ways-and-means/M001222"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "M001222",
+        "member": "Max L. Miller",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/M001222"
       }
     ],
     "ai-company-pac-payments": [
@@ -183,7 +298,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -197,7 +313,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -211,7 +328,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -225,7 +343,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -239,7 +358,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -254,7 +374,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -269,7 +390,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -494,6 +616,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001222",
+        "member_key": "miller-oh",
+        "member": "Max L. Miller",
+        "party": "R",
+        "state": "OH",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs",
+        "report_id": "10076162",
+        "report_type": "annual report",
+        "report_date": "2026-08-10",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076162.pdf"
       }
     ],
     "members-by-employers": [

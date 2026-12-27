@@ -65,6 +65,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR8486",
+        "congress": "119",
+        "bill": "H.R. 8486",
+        "title": "Data Driven Suicide Prevention and Outreach Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-04-23",
+        "last_act": "Referred to the House Committee on Veterans' Affairs.",
+        "last_act_day": "2026-04-23",
+        "committee": "House Veterans' Affairs",
+        "sponsor_id": "M001230",
+        "sponsor": "Mackenzie, Ryan [R-PA-7]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8486",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8486.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001230",
@@ -83,6 +104,29 @@
         "export_signed": "1",
         "first_signed": "2025-04-09",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-education-and-workforce",
+        "bioguide": "M001230",
+        "member": "Ryan Mackenzie",
+        "next": "not in the next Congress",
+        "seat_id": "house-education-and-workforce/M001230"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "M001230",
+        "member": "Ryan Mackenzie",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/M001230"
+      },
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "M001230",
+        "member": "Ryan Mackenzie",
+        "next": "not in the next Congress",
+        "seat_id": "house-homeland-security/M001230"
       }
     ],
     "ai-company-pac-payments": [
@@ -292,7 +336,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -306,7 +351,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -320,7 +366,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -334,7 +381,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -348,7 +396,28 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-12-01-pt1-PgH6388-M001230",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-01",
+        "section": "House floor",
+        "bioguide": "M001230",
+        "member_key": "mackenzie",
+        "member": "Ryan Mackenzie",
+        "party": "R",
+        "state": "PA",
+        "mentions": "2",
+        "subject": "other",
+        "about": "stock trades by members and the President",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 11142, STOP INSIDER TRADING ACT; PROVIDING FOR CONSIDERATION OF H.R. 3495, DIRECT SELLER AND REAL ESTATE AGENT HARMONIZATION ACT; PROVIDING FOR CONSIDERATION OF...",
+        "page": "H6393",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6388.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -405,6 +474,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001230",
+        "group": "Member",
+        "name": "Ryan Mackenzie",
+        "bioguide": "M001230",
+        "member_key": "mackenzie",
+        "party": "R",
+        "members": "1",
+        "total_usd": "1857.14",
+        "direct_usd": "0.00",
+        "joint_usd": "1857.14",
+        "own_committees_usd": "1857.14",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -836,6 +922,28 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875542676",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00846501/1995251/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00846501"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001230",
+        "member_key": "mackenzie",
+        "member": "Ryan Mackenzie",
+        "party": "R",
+        "state": "PA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs",
+        "report_id": "10076997",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076997.pdf"
       }
     ],
     "members-by-employers": [

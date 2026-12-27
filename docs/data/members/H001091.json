@@ -85,6 +85,15 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "H001091",
+        "member": "Ashley Hinson",
+        "next": "not in the next Congress",
+        "seat_id": "house-appropriations/H001091"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1940586-81",
@@ -364,7 +373,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -378,7 +388,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -392,7 +403,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -406,7 +418,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -420,7 +433,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -435,7 +449,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -450,7 +465,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -464,7 +480,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -478,7 +495,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -492,7 +510,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -549,6 +568,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "H001091",
+        "group": "Member",
+        "name": "Ashley Hinson",
+        "bioguide": "H001091",
+        "member_key": "hinson",
+        "party": "R",
+        "members": "1",
+        "total_usd": "7000.00",
+        "direct_usd": "7000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "7000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -1270,6 +1306,29 @@
         "other_usd": "0.00",
         "untraced_usd": "0.00",
         "records": "10"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001091",
+        "member_key": "hinson",
+        "member": "Ashley Hinson",
+        "party": "R",
+        "state": "IA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Select Committee on China",
+        "report_id": "10076278",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "note": "Lists stock of a private company, which does not count as shares of a publicly traded company.",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076278.pdf"
       }
     ],
     "ld-checks": [

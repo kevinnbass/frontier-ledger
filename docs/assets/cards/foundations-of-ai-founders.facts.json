@@ -1,0 +1,258 @@
+{
+ "card": "foundations-of-ai-founders",
+ "files_read": {
+  "data/tables/founder-foundations.csv": "dc5e2d509340b67a3cf0e89e6147f4a40fd44fd5c758d28efc43d1bcf6f9bbe3"
+ },
+ "texts": [
+  "Tech leaders’ foundations",
+  "Five of 15 tech leaders’ foundations gave mostly to donor-advised funds or related groups",
+  "Five",
+  "of 15 foundations sent most of the newest year’s money to such a fund or group. Together the 15 paid $9.5 billion",
+  "Share of the year’s money paid to either, the six highest. Newest years on file, to Dec. 31, 2025",
+  "Ben and Felicia Horowitz",
+  "97.7%",
+  "Larry Page",
+  "84.3%",
+  "Elon Musk",
+  "83.1%",
+  "Mark Zuckerberg",
+  "78.4%",
+  "Sundar Pichai",
+  "66.8%",
+  "Bill Gates",
+  "3.6%",
+  "A donor-advised fund is an account at a charity. The donor advises later which groups get the money.",
+  "Foundations’ yearly tax returns, released by the Internal Revenue Service.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "five_l": {
+   "value": 5,
+   "format": "words",
+   "shown": "five",
+   "source": "founder-foundations",
+   "rows": [
+    "zuckerberg",
+    "musk",
+    "page",
+    "horowitz",
+    "pichai"
+   ],
+   "arithmetic": "count of rows over rows where {\"status\": \"gave\", \"over_half\": \"yes\"}"
+  },
+  "five": {
+   "value": 5,
+   "format": "cwords",
+   "shown": "Five",
+   "source": "founder-foundations",
+   "rows": [
+    "zuckerberg",
+    "musk",
+    "page",
+    "horowitz",
+    "pichai"
+   ],
+   "arithmetic": "count of rows over rows where {\"status\": \"gave\", \"over_half\": \"yes\"}"
+  },
+  "all": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "founder-foundations",
+   "rows": [
+    "gates",
+    "brin",
+    "zuckerberg",
+    "musk",
+    "page",
+    "moskovitz",
+    "horowitz",
+    "ellison",
+    "priem",
+    "huang",
+    "malachowsky",
+    "pichai",
+    "thiel",
+    "tan",
+    "luckey"
+   ],
+   "arithmetic": "count of rows over rows where {\"status\": \"gave\"}"
+  },
+  "last": {
+   "value": "2025-12-31",
+   "format": "date",
+   "shown": "Dec. 31, 2025",
+   "source": "founder-foundations",
+   "rows": [
+    "gates",
+    "brin",
+    "zuckerberg",
+    "musk",
+    "page",
+    "moskovitz",
+    "horowitz",
+    "ellison",
+    "priem",
+    "huang",
+    "malachowsky",
+    "pichai",
+    "thiel",
+    "tan",
+    "luckey"
+   ],
+   "arithmetic": "largest of year_end over rows where {\"status\": \"gave\"}"
+  },
+  "total": {
+   "value": 9506429200,
+   "format": "b1",
+   "shown": "$9.5 billion",
+   "source": "founder-foundations",
+   "rows": [
+    "gates",
+    "brin",
+    "zuckerberg",
+    "musk",
+    "page",
+    "moskovitz",
+    "horowitz",
+    "ellison",
+    "priem",
+    "huang",
+    "malachowsky",
+    "pichai",
+    "thiel",
+    "tan",
+    "luckey"
+   ],
+   "arithmetic": "sum of paid_usd over rows where {\"status\": \"gave\"}"
+  },
+  "bar1.label": {
+   "value": "Ben and Felicia Horowitz",
+   "format": "raw",
+   "shown": "Ben and Felicia Horowitz",
+   "source": "founder-foundations",
+   "rows": [
+    "horowitz"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"foundation_id\": \"horowitz\"}"
+  },
+  "bar1.value": {
+   "value": 0.976978,
+   "format": "pct1",
+   "shown": "97.7%",
+   "source": "founder-foundations",
+   "rows": [
+    "horowitz"
+   ],
+   "arithmetic": "sum of either_share over rows where {\"foundation_id\": \"horowitz\"}"
+  },
+  "bar2.label": {
+   "value": "Larry Page",
+   "format": "raw",
+   "shown": "Larry Page",
+   "source": "founder-foundations",
+   "rows": [
+    "page"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"foundation_id\": \"page\"}"
+  },
+  "bar2.value": {
+   "value": 0.843278,
+   "format": "pct1",
+   "shown": "84.3%",
+   "source": "founder-foundations",
+   "rows": [
+    "page"
+   ],
+   "arithmetic": "sum of either_share over rows where {\"foundation_id\": \"page\"}"
+  },
+  "bar3.label": {
+   "value": "Elon Musk",
+   "format": "raw",
+   "shown": "Elon Musk",
+   "source": "founder-foundations",
+   "rows": [
+    "musk"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"foundation_id\": \"musk\"}"
+  },
+  "bar3.value": {
+   "value": 0.831093,
+   "format": "pct1",
+   "shown": "83.1%",
+   "source": "founder-foundations",
+   "rows": [
+    "musk"
+   ],
+   "arithmetic": "sum of either_share over rows where {\"foundation_id\": \"musk\"}"
+  },
+  "bar4.label": {
+   "value": "Mark Zuckerberg",
+   "format": "raw",
+   "shown": "Mark Zuckerberg",
+   "source": "founder-foundations",
+   "rows": [
+    "zuckerberg"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"foundation_id\": \"zuckerberg\"}"
+  },
+  "bar4.value": {
+   "value": 0.784087,
+   "format": "pct1",
+   "shown": "78.4%",
+   "source": "founder-foundations",
+   "rows": [
+    "zuckerberg"
+   ],
+   "arithmetic": "sum of either_share over rows where {\"foundation_id\": \"zuckerberg\"}"
+  },
+  "bar5.label": {
+   "value": "Sundar Pichai",
+   "format": "raw",
+   "shown": "Sundar Pichai",
+   "source": "founder-foundations",
+   "rows": [
+    "pichai"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"foundation_id\": \"pichai\"}"
+  },
+  "bar5.value": {
+   "value": 0.667782,
+   "format": "pct1",
+   "shown": "66.8%",
+   "source": "founder-foundations",
+   "rows": [
+    "pichai"
+   ],
+   "arithmetic": "sum of either_share over rows where {\"foundation_id\": \"pichai\"}"
+  },
+  "bar6.label": {
+   "value": "Bill Gates",
+   "format": "raw",
+   "shown": "Bill Gates",
+   "source": "founder-foundations",
+   "rows": [
+    "gates"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"foundation_id\": \"gates\"}"
+  },
+  "bar6.value": {
+   "value": 0.036497,
+   "format": "pct1",
+   "shown": "3.6%",
+   "source": "founder-foundations",
+   "rows": [
+    "gates"
+   ],
+   "arithmetic": "sum of either_share over rows where {\"foundation_id\": \"gates\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "founder-foundations",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

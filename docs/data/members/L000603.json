@@ -53,6 +53,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11046"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11046",
+        "congress": "119",
+        "bill": "H.R. 11046",
+        "title": "To amend the Homeland Security Act of 2002 to establish within the Cybersecurity and Infrastructure Security Agency the National Cyber and AI Investigations Board to investigate significant cyber incidents, cyber incidents involving terrorism, and cyber incidents involving artificial intelligence, to determine root causes and develop recommendations to prevent similar incidents and address terrorism threats to the United States, including threats relating to the malicious use of information systems or artificial intelligence by covered foreign adversaries, including terrorist organizations, and for other purposes.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-11-17",
+        "last_act": "Referred to the House Committee on Homeland Security.",
+        "last_act_day": "2026-11-17",
+        "committee": "House Homeland Security",
+        "sponsor_id": "L000603",
+        "sponsor": "Luttrell, Morgan [R-TX-8]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11046",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11046.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000603",
@@ -71,6 +92,22 @@
         "export_signed": "0",
         "first_signed": "2024-03-29",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "L000603",
+        "member": "Morgan Luttrell",
+        "next": "not in the next Congress",
+        "seat_id": "house-armed-services/L000603"
+      },
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "L000603",
+        "member": "Morgan Luttrell",
+        "next": "not in the next Congress",
+        "seat_id": "house-homeland-security/L000603"
       }
     ],
     "ai-company-pac-payments": [
@@ -185,7 +222,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -199,7 +237,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -213,7 +252,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -227,7 +267,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -241,7 +282,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -256,7 +298,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -271,7 +314,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -582,6 +626,29 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000603",
+        "member_key": "luttrell",
+        "member": "Morgan Luttrell",
+        "party": "R",
+        "state": "TX",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "Alphabet",
+        "lines": "1",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10081366",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081366.pdf"
       }
     ],
     "ld-checks": [

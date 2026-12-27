@@ -327,6 +327,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5288"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR6909",
+        "congress": "119",
+        "bill": "H.R. 6909",
+        "title": "China AI Threat Assessment Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-12-18",
+        "last_act": "Referred to the House Permanent Select Committee on Intelligence.",
+        "last_act_day": "2025-12-18",
+        "committee": "House Permanent Select Committee on Intelligence",
+        "sponsor_id": "V000138",
+        "sponsor": "Vindman, Eugene Simon [D-VA-7]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6909",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6909.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5288",
+        "congress": "119",
+        "bill": "H.R. 5288",
+        "title": "AI Sovereignty Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-09-10",
+        "last_act": "Referred to the Committee on Foreign Affairs, and in addition to the Committees on Energy and Commerce, and Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2025-09-10",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "V000138",
+        "sponsor": "Vindman, Eugene Simon [D-VA-7]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5288",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5288.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "V000138",
@@ -345,6 +385,15 @@
         "export_signed": "1",
         "first_signed": "2025-02-24",
         "rank_this_congress": "3"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "V000138",
+        "member": "Eugene Simon Vindman",
+        "next": "stays",
+        "seat_id": "house-armed-services/V000138"
       }
     ],
     "ai-company-pac-payments": [
@@ -554,7 +603,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -568,7 +618,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -582,7 +633,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -596,7 +648,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -610,7 +663,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -667,6 +721,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "V000138",
+        "group": "Member",
+        "name": "Eugene Simon Vindman",
+        "bioguide": "V000138",
+        "member_key": "vindman",
+        "party": "D",
+        "members": "1",
+        "total_usd": "6500.00",
+        "direct_usd": "6500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "6500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1316,6 +1387,28 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00856955/2029103/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00856955"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "V000138",
+        "member_key": "vindman",
+        "member": "Eugene Simon Vindman",
+        "party": "D",
+        "state": "VA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10074947",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074947.pdf"
       }
     ],
     "letter-signers": [

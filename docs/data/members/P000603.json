@@ -37,6 +37,55 @@
         "export_signed": "3"
       }
     ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "senate-homeland-security-and-governmental-affairs",
+        "chamber": "Senate",
+        "committee": "Homeland Security and Governmental Affairs",
+        "ai_bills": "17",
+        "chair_id": "P000603",
+        "chair": "Rand Paul",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "H001076",
+        "new_chair": "Margaret Wood Hassan",
+        "new_party": "D",
+        "new_state": "NH",
+        "was_on_committee": "yes",
+        "ai_signed": "8",
+        "ai_sponsored": "2",
+        "chair_own_usd": "0.00",
+        "chair_joint_usd": "0.00",
+        "chair_all_usd": "0.00",
+        "new_own_usd": "64500.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "64500.00",
+        "seats": "15",
+        "seats_leaving": "2",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-16",
+        "source_url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress",
+        "name": "Senate Homeland Security and Governmental Affairs"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/P000603"
+      },
+      {
+        "committee_id": "senate-homeland-security-and-governmental-affairs",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "next": "stays",
+        "seat_id": "senate-homeland-security-and-governmental-affairs/P000603"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1929440-856",
@@ -101,7 +150,46 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-03-29-pt1-PgS1028-P000603",
+        "name": "Google",
+        "kind": "company",
+        "date": "2023-03-29",
+        "section": "Senate floor",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "mentions": "1",
+        "subject": "privacy and surveillance",
+        "about": "data that tech firms hand to the government",
+        "item_title": "RELATING TO A NATIONAL EMERGENCY DECLARED BY THE PRESIDENT ON MARCH 13, 2020",
+        "page": "S1034",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-29/html/CREC-2023-03-29-pt1-PgS1028.htm"
+      },
+      {
+        "speech_id": "CREC-2023-03-29-pt1-PgS1028-P000603",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2023-03-29",
+        "section": "Senate floor",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "mentions": "1",
+        "subject": "privacy and surveillance",
+        "about": "data that tech firms hand to the government",
+        "item_title": "RELATING TO A NATIONAL EMERGENCY DECLARED BY THE PRESIDENT ON MARCH 13, 2020",
+        "page": "S1034",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-29/html/CREC-2023-03-29-pt1-PgS1028.htm"
       }
     ],
     "ai-stock-trades-by-seat": [

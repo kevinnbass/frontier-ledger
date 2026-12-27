@@ -2,9 +2,9 @@
 
 Table `lobbyists-by-company` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One of six companies, with counts of the people named on its lobbying reports and the past posts they list.
+One row is: One of six companies, with counts of the people named on its lobbying reports and registrations and the past posts they list.
 
-Note: The posts in lobbyists-by-company overlap. One person can have served in several places.
+Note: The posts in lobbyists-by-company overlap. One person can have served in several places. ai-lobbyists-former-posts counts people on quarterly reports alone, from 2021 on, so its numbers differ.
 
 - Rows: 6
 - CSV: [lobbyists-by-company.csv](lobbyists-by-company.csv)
@@ -21,7 +21,7 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | company | string | The company whose lobbyists are counted. |
-| lobbyists_named | integer | Number of people named as lobbyists on its reports. |
+| lobbyists_named | integer | Number of people named as lobbyists on its reports and registrations, from 2023 through the third quarter of 2026. |
 | in_house | integer | Number of those who are its own staff. |
 | past_post_listed | integer | Number who list a past government post. |
 | white_house | integer | Number who list a White House post. |

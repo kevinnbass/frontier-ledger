@@ -65,6 +65,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4873"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR4873",
+        "congress": "119",
+        "bill": "H.R. 4873",
+        "title": "To codify Executive Order 14319 (relating to preventing woke AI in the Federal Government).",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-08-05",
+        "last_act": "Referred to the House Committee on Oversight and Government Reform.",
+        "last_act_day": "2025-08-05",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "P000622",
+        "sponsor": "Patronis, Jimmy [R-FL-1]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4873",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4873.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "P000622",
@@ -98,7 +119,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -112,7 +134,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -126,7 +149,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -140,7 +164,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -154,7 +179,26 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "P000622",
+        "member_key": "patronis",
+        "member": "Jimmy Patronis",
+        "party": "R",
+        "state": "FL",
+        "voted_no": "1",
+        "voted_yes": "4",
+        "votes_cast": "5",
+        "did_not_vote": "0",
+        "shortcut_no": "9",
+        "shortcut_votes_cast": "99",
+        "shortcut_no_pct": "9.1",
+        "no_on": "Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 1770"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -394,6 +438,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "P000622",
+        "member_key": "patronis",
+        "member": "Jimmy Patronis",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "10",
+        "company_names": "Alphabet; Amazon; Apple; Dell; Intel; Meta; Microsoft; Nvidia; Oracle; Tesla",
+        "lines": "23",
+        "lines_spouse_or_child": "12",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10076284",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076284.pdf"
       }
     ],
     "members-by-employers": [

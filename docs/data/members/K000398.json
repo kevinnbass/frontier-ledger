@@ -312,6 +312,167 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6466"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR5584",
+        "congress": "119",
+        "bill": "H.R. 5584",
+        "title": "LIFT AI Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-09-26",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "last_act_day": "2026-12-15",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "K000398",
+        "sponsor": "Kean, Thomas H. [R-NJ-7]",
+        "sponsor_next": "not in the next Congress",
+        "earlier_bill": "H.R. 9211",
+        "earlier_id": "us-118-HR9211",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5584.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10567",
+        "congress": "119",
+        "bill": "H.R. 10567",
+        "title": "AI Emergency Button Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-24",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-09-24",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "K000398",
+        "sponsor": "Kean, Thomas H. [R-NJ-7]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10567",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10567.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9211",
+        "congress": "118",
+        "bill": "H.R. 9211",
+        "title": "LIFT AI Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2024-07-30",
+        "last_act": "Ordered to be Reported (Amended) by Voice Vote.",
+        "last_act_day": "2024-09-11",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "K000398",
+        "sponsor": "Kean, Thomas H. [R-NJ-7]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 5584",
+        "came_back_id": "us-119-HR5584",
+        "shared_words": "45",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9211",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9211.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6466",
+        "congress": "118",
+        "bill": "H.R. 6466",
+        "title": "AI Labeling Act of 2023",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-11-21",
+        "last_act": "Referred to the Subcommittee on Innovation, Data, and Commerce.",
+        "last_act_day": "2023-11-24",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "K000398",
+        "sponsor": "Kean, Thomas H. [R-NJ-7]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6466",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr6466.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9211/119-HR5584",
+        "congress": "118",
+        "old_id": "us-118-HR9211",
+        "old_bill": "H.R. 9211",
+        "old_title": "LIFT AI Act",
+        "old_sponsor_id": "K000398",
+        "old_sponsor": "Rep. Kean, Thomas H. [R-NJ-7]",
+        "old_result": "Cleared a committee",
+        "old_introduced": "2024-07-30",
+        "new_id": "us-119-HR5584",
+        "new_bill": "H.R. 5584",
+        "new_title": "LIFT AI Act",
+        "new_sponsor_id": "K000398",
+        "new_sponsor": "Rep. Kean, Thomas H. [R-NJ-7]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2025-09-26",
+        "days_after": "266",
+        "found_by": "Same title",
+        "shared_percent": "64",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-118-hr9211",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9211",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/5584"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9211",
+        "congress": "118",
+        "bill": "H.R. 9211",
+        "title": "LIFT AI Act",
+        "sponsor_id": "K000398",
+        "sponsor": "Rep. Kean, Thomas H. [R-NJ-7]",
+        "result": "Cleared a committee",
+        "came_back": "yes",
+        "first_as": "H.R. 5584",
+        "first_id": "us-119-HR5584",
+        "first_day": "2025-09-26",
+        "days_after": "266",
+        "same_sponsor_again": "yes",
+        "result_again": "Passed one chamber",
+        "than_before": "Further",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9211"
+      },
+      {
+        "measure_id": "us-118-HR6466",
+        "congress": "118",
+        "bill": "H.R. 6466",
+        "title": "AI Labeling Act of 2023",
+        "sponsor_id": "K000398",
+        "sponsor": "Rep. Kean, Thomas H. [R-NJ-7]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "S. 4915",
+        "first_id": "us-119-S4915",
+        "first_day": "2026-06-24",
+        "days_after": "537",
+        "same_sponsor_again": "no",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6466"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "K000398",
@@ -330,6 +491,22 @@
         "export_signed": "9",
         "first_signed": "2023-06-09",
         "rank_this_congress": "63"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "K000398",
+        "member": "Thomas H. Kean, Jr.",
+        "next": "not in the next Congress",
+        "seat_id": "house-energy-and-commerce/K000398"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "K000398",
+        "member": "Thomas H. Kean, Jr.",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/K000398"
       }
     ],
     "ai-company-pac-payments": [
@@ -563,7 +740,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -577,7 +755,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -591,7 +770,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -605,7 +785,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -619,7 +800,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -634,7 +816,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -649,7 +832,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -748,6 +932,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "K000398",
+        "group": "Member",
+        "name": "Thomas H. Kean, Jr.",
+        "bioguide": "K000398",
+        "member_key": "kean",
+        "party": "R",
+        "members": "1",
+        "total_usd": "1857.15",
+        "direct_usd": "0.00",
+        "joint_usd": "1857.15",
+        "own_committees_usd": "1857.15",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1323,6 +1524,29 @@
         "fec_image_url": "https://docquery.fec.gov/pdf/230/202611139945409230/202611139945409230.pdf",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00703058/2047503/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00703058"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "K000398",
+        "member_key": "kean",
+        "member": "Thomas H. Kean, Jr.",
+        "party": "R",
+        "state": "NJ",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "8",
+        "company_names": "Alphabet; Amazon; Apple; IBM; Intel; Microsoft; Oracle; Qualcomm",
+        "lines": "12",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce; Foreign Affairs",
+        "report_id": "10075136",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075136.pdf"
       }
     ],
     "member-ai-trades-by-member": [

@@ -63,6 +63,15 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "H001095",
+        "member": "Wesley Hunt",
+        "next": "not in the next Congress",
+        "seat_id": "house-judiciary/H001095"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1889524-425",
@@ -102,7 +111,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -116,7 +126,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -130,7 +141,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -144,7 +156,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -158,7 +171,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -173,7 +187,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -188,7 +203,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -430,6 +446,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "party": "R",
+        "state": "TX",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "2",
+        "company_names": "Apple; Meta",
+        "lines": "2",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10081489",
+        "report_type": "amendment",
+        "report_date": "2026-08-06",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081489.pdf"
       }
     ],
     "members-by-employers": [

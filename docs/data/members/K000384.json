@@ -107,6 +107,22 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "K000384",
+        "member": "Tim Kaine",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/K000384"
+      },
+      {
+        "committee_id": "senate-armed-services",
+        "bioguide": "K000384",
+        "member": "Tim Kaine",
+        "next": "stays",
+        "seat_id": "senate-armed-services/K000384"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4596",
@@ -315,7 +331,46 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-12-18-pt1-PgS8884-2-K000384",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-12-18",
+        "section": "Senate floor",
+        "bioguide": "K000384",
+        "member_key": "kaine",
+        "member": "Tim Kaine",
+        "party": "D",
+        "state": "VA",
+        "mentions": "1",
+        "subject": "chips to China",
+        "about": "sales of Nvidia’s H200 chip to China",
+        "item_title": "Nvidia (Executive Session)",
+        "page": "S8885",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-12-18/html/CREC-2025-12-18-pt1-PgS8884-2.htm"
+      },
+      {
+        "speech_id": "CREC-2025-12-18-pt1-PgS8884-2-K000384",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2025-12-18",
+        "section": "Senate floor",
+        "bioguide": "K000384",
+        "member_key": "kaine",
+        "member": "Tim Kaine",
+        "party": "D",
+        "state": "VA",
+        "mentions": "8",
+        "subject": "chips to China",
+        "about": "sales of Nvidia’s H200 chip to China",
+        "item_title": "Nvidia (Executive Session)",
+        "page": "S8884",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-12-18/html/CREC-2025-12-18-pt1-PgS8884-2.htm"
       }
     ],
     "ai-stock-trades-by-seat": [

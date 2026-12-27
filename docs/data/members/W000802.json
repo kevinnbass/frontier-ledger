@@ -107,6 +107,48 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "senate-judiciary",
+        "chamber": "Senate",
+        "committee": "Judiciary",
+        "ai_bills": "27",
+        "chair_id": "G000386",
+        "chair": "Chuck Grassley",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "W000802",
+        "new_chair": "Sheldon Whitehouse",
+        "new_party": "D",
+        "new_state": "RI",
+        "was_on_committee": "yes",
+        "ai_signed": "5",
+        "ai_sponsored": "0",
+        "chair_own_usd": "10000.00",
+        "chair_joint_usd": "0.00",
+        "chair_all_usd": "10000.00",
+        "new_own_usd": "0.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "0.00",
+        "seats": "22",
+        "seats_leaving": "4",
+        "seats_to_senate": "0",
+        "seats_governor": "2",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-16",
+        "source_url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress",
+        "name": "Senate Judiciary"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-judiciary",
+        "bioguide": "W000802",
+        "member": "Sheldon Whitehouse",
+        "next": "stays",
+        "seat_id": "senate-judiciary/W000802"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "senate-2025-363",
@@ -121,7 +163,28 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-02-26-pt1-PgS1402-5-W000802",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-02-26",
+        "section": "Senate floor",
+        "bioguide": "W000802",
+        "member_key": "whitehouse",
+        "member": "Sheldon Whitehouse",
+        "party": "D",
+        "state": "RI",
+        "mentions": "1",
+        "subject": "other",
+        "about": "a methane leak seen on Google Earth",
+        "item_title": "CLIMATE CHANGE",
+        "page": "S1403",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-26/html/CREC-2025-02-26-pt1-PgS1402-5.htm"
       }
     ],
     "anthropac-by-recipient-type": [

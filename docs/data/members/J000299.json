@@ -484,7 +484,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -498,7 +499,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2025-104",
@@ -512,7 +514,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2022-464",
@@ -526,7 +529,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -540,7 +544,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -554,7 +559,46 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-01-25-pt1-PgH315-4-J000299",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2023-01-25",
+        "section": "House floor",
+        "bioguide": "J000299",
+        "member_key": "johnson-la",
+        "member": "Mike Johnson",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "introducing a new member who worked on a case against Huawei",
+        "item_title": "INTRODUCING FRESHMAN REPUBLICAN MEMBERS",
+        "page": "H319",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-01-25/html/CREC-2023-01-25-pt1-PgH315-4.htm"
+      },
+      {
+        "speech_id": "CREC-2023-09-13-pt1-PgH4278-5-J000299",
+        "name": "Google",
+        "kind": "company",
+        "date": "2023-09-13",
+        "section": "House floor",
+        "bioguide": "J000299",
+        "member_key": "johnson-la",
+        "member": "Mike Johnson",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "posts on platforms",
+        "about": "FBI contacts with platforms",
+        "item_title": "IMPEACHMENT INQUIRY NEEDED TO COMPLETE INVESTIGATIONS",
+        "page": "H4279",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-09-13/html/CREC-2023-09-13-pt1-PgH4278-5.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -611,6 +655,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "J000299",
+        "group": "Member",
+        "name": "Mike Johnson",
+        "bioguide": "J000299",
+        "member_key": "johnson-la",
+        "party": "R",
+        "members": "1",
+        "total_usd": "22000.00",
+        "direct_usd": "0.00",
+        "joint_usd": "22000.00",
+        "own_committees_usd": "22000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -1826,6 +1887,27 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309795081077",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00639229/1940466/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00639229"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "J000299",
+        "member_key": "johnson-la",
+        "member": "Mike Johnson",
+        "party": "R",
+        "state": "LA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10081199",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081199.pdf"
       }
     ],
     "members-by-employers": [

@@ -422,6 +422,65 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8152"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9086",
+        "congress": "119",
+        "bill": "H.R. 9086",
+        "title": "Foreign Service Modernization Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2026-06-02",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
+        "last_act_day": "2026-09-17",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "L000599",
+        "sponsor": "Lawler, Michael [R-NY-17]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9086",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9086.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9285",
+        "congress": "119",
+        "bill": "H.R. 9285",
+        "title": "Heat Emergency Assessment and Tracking using AI Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-06-11",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2026-06-11",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "L000599",
+        "sponsor": "Lawler, Michael [R-NY-17]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9285",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9285.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7218",
+        "congress": "119",
+        "bill": "H.R. 7218",
+        "title": "CHAT Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-01-22",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2026-01-22",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "L000599",
+        "sponsor": "Lawler, Michael [R-NY-17]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7218",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7218.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000599",
@@ -440,6 +499,22 @@
         "export_signed": "35",
         "first_signed": "2023-09-14",
         "rank_this_congress": "13"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "L000599",
+        "member": "Michael Lawler",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/L000599"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "L000599",
+        "member": "Michael Lawler",
+        "next": "not in the next Congress",
+        "seat_id": "house-financial-services/L000599"
       }
     ],
     "ai-company-pac-payments": [
@@ -650,7 +725,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -664,7 +740,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -678,7 +755,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -692,7 +770,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -706,7 +785,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -721,7 +801,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -736,7 +817,46 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-03-06-pt1-PgH972-2-L000599",
+        "name": "Google",
+        "kind": "company",
+        "date": "2024-03-06",
+        "section": "House floor",
+        "bioguide": "L000599",
+        "member_key": "lawler",
+        "member": "Michael Lawler",
+        "party": "R",
+        "state": "NY",
+        "mentions": "1",
+        "subject": "other",
+        "about": "early investors in start-ups",
+        "item_title": "EXPANDING ACCESS TO CAPITAL ACT OF 2023",
+        "page": "H981",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-06/html/CREC-2024-03-06-pt1-PgH972-2.htm"
+      },
+      {
+        "speech_id": "CREC-2025-06-23-pt1-PgH2866-L000599",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-06-23",
+        "section": "House floor",
+        "bioguide": "L000599",
+        "member_key": "lawler",
+        "member": "Michael Lawler",
+        "party": "R",
+        "state": "NY",
+        "mentions": "1",
+        "subject": "other",
+        "about": "early investors in start-ups",
+        "item_title": "HELPING ANGELS LEAD OUR STARTUPS ACT OF 2025",
+        "page": "H2867",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-06-23/html/CREC-2025-06-23-pt1-PgH2866.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -814,6 +934,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "L000599",
+        "group": "Member",
+        "name": "Michael Lawler",
+        "bioguide": "L000599",
+        "member_key": "lawler",
+        "party": "R",
+        "members": "1",
+        "total_usd": "60357.14",
+        "direct_usd": "0.00",
+        "joint_usd": "60357.14",
+        "own_committees_usd": "40857.14",
+        "others_usd": "1500.00",
+        "not_traced_usd": "18000.00"
       }
     ],
     "bill-roles": [
@@ -1971,6 +2108,28 @@
         "fec_image_url": "https://docquery.fec.gov/pdf/700/202611259945517700/202611259945517700.pdf",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00817379/2049769/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00817379"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000599",
+        "member_key": "lawler",
+        "member": "Michael Lawler",
+        "party": "R",
+        "state": "NY",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs; Financial Services",
+        "report_id": "10078077",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078077.pdf"
       }
     ],
     "ld-checks": [

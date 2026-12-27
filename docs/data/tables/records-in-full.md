@@ -6,7 +6,7 @@ One row is: One member and one kind of record, in one of the two views of the ch
 
 Note: Read the view column first. Rows of the view Anthropic and its network count the wider network study's records (people, PACs and lobbyists of the wider network, and committees they fund), over that study's own period; they are not the member's amounts in the contribution ledger and must not be added to them or to the rows of the other view. Exception: a row whose joined column begins 'added' counts the member's own contribution ledger rows of the channels it names, which the site joins to the story's table.
 
-- Rows: 1888
+- Rows: 1891
 - CSV: [records-in-full.csv](records-in-full.csv)
 - Key: `view`, `bioguide`, `kind`, `records`
 - Shown on the site at: `#/kinds`
@@ -16,7 +16,7 @@ Note: Read the view column first. Rows of the view Anthropic and its network cou
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bioguide | members | bioguide | 1888 | 0 |
+| bioguide | members | bioguide | 1891 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -41,7 +41,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 1888 rows. The whole table is the CSV.
+First 20 of 1891 rows. The whole table is the CSV.
 
 | view | member | bioguide | member_key | chamber | state | party | kind | records | count | usd | open | note | joined |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

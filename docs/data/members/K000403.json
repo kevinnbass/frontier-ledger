@@ -43,6 +43,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR6266",
+        "congress": "119",
+        "bill": "H.R. 6266",
+        "title": "Algorithm Accountability Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-11-21",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2025-11-21",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "K000403",
+        "sponsor": "Kennedy, Mike [R-UT-3]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6266",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6266.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "K000403",
@@ -61,6 +82,15 @@
         "export_signed": "0",
         "first_signed": "2025-11-21",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "K000403",
+        "member": "Mike Kennedy",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/K000403"
       }
     ],
     "ai-company-pac-payments": [
@@ -174,7 +204,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -188,7 +219,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -202,7 +234,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -216,7 +249,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -230,7 +264,28 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-08-31-pt1-PgH5349-K000403",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2026-08-31",
+        "section": "House floor",
+        "bioguide": "K000403",
+        "member_key": "kennedy-ut",
+        "member": "Mike Kennedy",
+        "party": "R",
+        "state": "UT",
+        "mentions": "1",
+        "subject": "children online and chatbots",
+        "about": "a settlement by Meta over young users",
+        "item_title": "IT IS TIME FOR CONGRESS TO ACT",
+        "page": "H5349",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-08-31/html/CREC-2026-08-31-pt1-PgH5349.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -287,6 +342,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "K000403",
+        "group": "Member",
+        "name": "Mike Kennedy",
+        "bioguide": "K000403",
+        "member_key": "kennedy-ut",
+        "party": "R",
+        "members": "1",
+        "total_usd": "2500.00",
+        "direct_usd": "2500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "2500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -501,6 +573,29 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607039874759676",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00864488/1987821/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00864488"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "K000403",
+        "member_key": "kennedy-ut",
+        "member": "Mike Kennedy",
+        "party": "R",
+        "state": "UT",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "4",
+        "company_names": "Apple; ASML; Microsoft; Tesla",
+        "lines": "4",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "report_id": "10074834",
+        "report_type": "annual report",
+        "report_date": "2026-08-10",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074834.pdf"
       }
     ],
     "members-by-employers": [

@@ -39,6 +39,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "S001220",
+        "member": "Dale W. Strong",
+        "next": "stays",
+        "seat_id": "house-homeland-security/S001220"
+      },
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "S001220",
+        "member": "Dale W. Strong",
+        "next": "stays",
+        "seat_id": "house-appropriations/S001220"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4598",
@@ -174,7 +190,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -188,7 +205,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -202,7 +220,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -216,7 +235,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -230,7 +250,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -245,7 +266,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -260,7 +282,33 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-14",
+        "project": "AI Research Facility for Space and Defense",
+        "recipient": "The University of Alabama in Huntsville",
+        "recipient_kind": "College or university",
+        "place": "Huntsville, AL",
+        "state": "AL",
+        "asked_by": "House",
+        "members": "Dale Strong",
+        "districts": "AL-05",
+        "bioguide": "S001220",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "5000000.00",
+        "house_bill_usd": "4200000.00",
+        "law_usd": "4200000.00",
+        "member_url": "https://strong.house.gov/services/fy-2026-community-project-funding",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -450,6 +498,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "party": "R",
+        "state": "AL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10074989",
+        "report_type": "annual report",
+        "report_date": "2026-08-11",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074989.pdf"
       }
     ],
     "members-by-employers": [

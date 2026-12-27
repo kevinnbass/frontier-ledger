@@ -217,6 +217,15 @@
         "rank_this_congress": "9"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-education-and-workforce",
+        "bioguide": "G000606",
+        "member": "Adelita S. Grijalva",
+        "next": "stays",
+        "seat_id": "house-education-and-workforce/G000606"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -230,7 +239,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -244,7 +254,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -258,7 +269,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -292,6 +304,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "G000606",
+        "group": "Member",
+        "name": "Adelita S. Grijalva",
+        "bioguide": "G000606",
+        "member_key": "grijalva",
+        "party": "D",
+        "members": "1",
+        "total_usd": "7000.00",
+        "direct_usd": "7000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "7000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -602,6 +631,21 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00768887/2053516/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00768887"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "G000606",
+        "member_key": "grijalva",
+        "member": "Adelita S. Grijalva",
+        "party": "D",
+        "state": "AZ",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "no",
+        "note": "The index has a new member’s report for 2025, which is not counted."
       }
     ],
     "letter-signers": [

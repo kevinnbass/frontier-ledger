@@ -1,8 +1,8 @@
 {
  "card": "metr-published-record",
  "files_read": {
-  "data/tables/metr-published-record.csv": "34aadcaa152a22dfe289f64acaf1405f08cde85510e2021307c54a0c6111dd4c",
-  "data/tables/metr-review-roles.csv": "d1cd283f05c75282dd33078f4d28bf4dae2d933e08f33bcbdda9089e58af3650"
+  "data/tables/metr-published-record.csv": "cbce7fa0bc50f32214e98096cd76c80e739a549717a89bddab19d9d2b17733d0",
+  "data/tables/metr-review-roles.csv": "b2031e109b672789e43b62a5cea7f63890af6fb4532898d38dee90e5009cf269"
  },
  "texts": [
   "AI safety testing",
@@ -20,7 +20,7 @@
   "And in the second report, on monitoring",
   "The agents did most",
   "Who paid METR for it",
-  "No one",
+  "No company, METR says",
   "Whose models did METR use, at what cost",
   "Anthropic’s, about $100 million at public prices",
   "METR’s two reports of Dec. 22, 2026.",
@@ -60,6 +60,7 @@
     "M15",
     "M16",
     "M17",
+    "M30",
     "M18",
     "M19",
     "M20",
@@ -76,9 +77,9 @@
    "arithmetic": "the one value of report_date"
   },
   "passages": {
-   "value": 29,
+   "value": 30,
    "format": "int",
-   "shown": "29",
+   "shown": "30",
    "source": "metr-published-record",
    "rows": [
     "M01",
@@ -98,6 +99,7 @@
     "M15",
     "M16",
     "M17",
+    "M30",
     "M18",
     "M19",
     "M20",
@@ -136,6 +138,7 @@
     "M15",
     "M16",
     "M17",
+    "M30",
     "M18",
     "M19",
     "M20",
@@ -174,6 +177,7 @@
     "M15",
     "M16",
     "M17",
+    "M30",
     "M18",
     "M19",
     "M20",
@@ -280,9 +284,9 @@
    "arithmetic": "column question of row 5 in the table's order"
   },
   "r5.answer": {
-   "value": "No one",
+   "value": "No company, METR says",
    "format": "raw",
-   "shown": "No one",
+   "shown": "No company, METR says",
    "source": "metr-review-roles",
    "rows": [
     "pay"

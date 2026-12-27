@@ -85,6 +85,48 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "chamber": "House",
+        "committee": "Armed Services",
+        "ai_bills": "29",
+        "chair_id": "R000575",
+        "chair": "Mike Rogers",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "S000510",
+        "new_chair": "Adam Smith",
+        "new_party": "D",
+        "new_state": "WA",
+        "was_on_committee": "yes",
+        "ai_signed": "5",
+        "ai_sponsored": "0",
+        "chair_own_usd": "45000.00",
+        "chair_joint_usd": "0.00",
+        "chair_all_usd": "45000.00",
+        "new_own_usd": "65000.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "65000.00",
+        "seats": "56",
+        "seats_leaving": "15",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-10",
+        "source_url": "https://newdemocratcoalition.house.gov/media-center/press-releases/new-dem-chair-elect-budzinski-congratulates-house-democratic-committee-chairs-for-the-120th-congress",
+        "name": "House Armed Services"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "S000510",
+        "member": "Adam Smith",
+        "next": "stays",
+        "seat_id": "house-armed-services/S000510"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-1861",
@@ -700,7 +742,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -714,7 +757,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -728,7 +772,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -742,7 +787,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -756,7 +802,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -771,7 +818,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -786,7 +834,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -800,7 +849,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -814,7 +864,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -828,7 +879,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-05-14-pt1-PgE488-5-S000510",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2024-05-14",
+        "section": "Extensions of Remarks",
+        "bioguide": "S000510",
+        "member_key": "smith",
+        "member": "Adam Smith",
+        "party": "D",
+        "state": "WA",
+        "mentions": "4",
+        "subject": "other",
+        "about": "tribute to a retiring Microsoft lobbyist",
+        "item_title": "RECOGNIZING STEPHANIE PETERS FOR 15 YEARS WITH MICROSOFT",
+        "page": "E488",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-05-14/html/CREC-2024-05-14-pt1-PgE488-5.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -891,6 +963,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "S000510",
+        "group": "Member",
+        "name": "Adam Smith",
+        "bioguide": "S000510",
+        "member_key": "smith",
+        "party": "D",
+        "members": "1",
+        "total_usd": "65000.00",
+        "direct_usd": "65000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "65000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -2757,6 +2846,59 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607229894416138",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00304709/2001287/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00304709"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S000510",
+        "member_key": "smith",
+        "member": "Adam Smith",
+        "party": "D",
+        "state": "WA",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "IBM",
+        "lines": "1",
+        "lines_spouse_or_child": "1",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10075631",
+        "report_type": "annual report",
+        "report_date": "2026-04-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075631.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031254",
+        "traveler": "Adam Smith",
+        "traveler_role": "member",
+        "office": "Adam Smith",
+        "state": "WA",
+        "district": "09",
+        "bioguide": "S000510",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-26",
+        "end": "2025-05-31",
+        "days": "6",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "7073.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "9294.00",
+        "family_usd": "7580.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031254.pdf"
       }
     ],
     "member-ai-trades-by-member": [

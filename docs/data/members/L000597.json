@@ -65,6 +65,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9915",
+        "congress": "119",
+        "bill": "H.R. 9915",
+        "title": "Stealth Bot Prohibition Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-23",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2026-07-23",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "L000597",
+        "sponsor": "Lee, Laurel M. [R-FL-15]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9915",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9915.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000597",
@@ -83,6 +104,22 @@
         "export_signed": "0",
         "first_signed": "2023-06-15",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "L000597",
+        "member": "Laurel M. Lee",
+        "next": "stays",
+        "seat_id": "house-energy-and-commerce/L000597"
+      },
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "L000597",
+        "member": "Laurel M. Lee",
+        "next": "stays",
+        "seat_id": "house-judiciary/L000597"
       }
     ],
     "ai-company-pac-payments": [
@@ -484,7 +521,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -498,7 +536,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -512,7 +551,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -526,7 +566,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -540,7 +581,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -555,7 +597,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -570,7 +613,55 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-1492",
+        "project": "University of South Florida Artificial Intelligence-Assisted Gust Wind Tunnel for Advanced Air Mobility",
+        "recipient": "University of South Florida",
+        "recipient_kind": "College or university",
+        "place": "Tampa, FL",
+        "state": "FL",
+        "asked_by": "House",
+        "members": "Laurel Lee; Daniel Webster",
+        "districts": "FL-15; FL-11",
+        "bioguide": "L000597",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "tool",
+        "ai_named_in": "request and bill",
+        "requests": "2",
+        "asked_usd": "5000000.00",
+        "house_bill_usd": "3150000.00",
+        "member_url": "https://laurellee.house.gov/services/community-projects",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
+      },
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-11",
+        "project": "USF Artificial Intelligence (AI)/Cyber Makerspace Equipment Acquisition and Installation",
+        "recipient": "University of South Florida",
+        "recipient_kind": "College or university",
+        "place": "Tampa, FL",
+        "state": "FL",
+        "asked_by": "House",
+        "members": "Laurel Lee",
+        "districts": "FL-15",
+        "bioguide": "L000597",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "4000000.00",
+        "house_bill_usd": "2000000.00",
+        "law_usd": "2000000.00",
+        "member_url": "https://laurellee.house.gov/services/community-projects",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -633,6 +724,23 @@
         "last_item": "2026-08-06",
         "files": "2013792",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2013792.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "L000597",
+        "group": "Member",
+        "name": "Laurel M. Lee",
+        "bioguide": "L000597",
+        "member_key": "lee-fl",
+        "party": "R",
+        "members": "1",
+        "total_usd": "47000.00",
+        "direct_usd": "12000.00",
+        "joint_usd": "35000.00",
+        "own_committees_usd": "29000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "18000.00"
       }
     ],
     "bill-roles": [
@@ -1355,6 +1463,29 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914427774",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00826230/2026064/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00826230"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000597",
+        "member_key": "lee-fl",
+        "member": "Laurel M. Lee",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "4",
+        "company_names": "Apple; Intel; Meta; Qualcomm",
+        "lines": "5",
+        "lines_spouse_or_child": "4",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "10081525",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081525.pdf"
       }
     ],
     "member-ai-trades-by-member": [

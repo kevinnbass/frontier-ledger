@@ -74,6 +74,15 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "S001205",
+        "member": "Mary Gay Scanlon",
+        "next": "stays",
+        "seat_id": "house-judiciary/S001205"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1903931-3383",
@@ -209,7 +218,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -223,7 +233,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -237,7 +248,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -251,7 +263,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -265,7 +278,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -280,7 +294,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -295,7 +310,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -309,7 +325,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -323,7 +340,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -337,7 +355,52 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-12-01-pt1-PgH6388-S001205",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-01",
+        "section": "House floor",
+        "bioguide": "S001205",
+        "member_key": "scanlon",
+        "member": "Mary Gay Scanlon",
+        "party": "D",
+        "state": "PA",
+        "mentions": "3",
+        "subject": "other",
+        "about": "stock trades by members and the President",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 11142, STOP INSIDER TRADING ACT; PROVIDING FOR CONSIDERATION OF H.R. 3495, DIRECT SELLER AND REAL ESTATE AGENT HARMONIZATION ACT; PROVIDING FOR CONSIDERATION OF...",
+        "page": "H6391",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6388.htm"
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-800",
+        "project": "Artificial Intelligence Instructional Equipment for Workforce Development Programs",
+        "recipient": "Eastern University",
+        "recipient_kind": "College or university",
+        "place": "St. Davids, PA",
+        "state": "PA",
+        "asked_by": "House",
+        "members": "Mary Gay Scanlon",
+        "districts": "PA-05",
+        "bioguide": "S001205",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1129484.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://scanlon.house.gov/legislation/community-project-funding-request.htm",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -467,6 +530,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S001205",
+        "member_key": "scanlon",
+        "member": "Mary Gay Scanlon",
+        "party": "D",
+        "state": "PA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10075774",
+        "report_type": "annual report",
+        "report_date": "2026-05-07",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075774.pdf"
       }
     ],
     "letter-signers": [

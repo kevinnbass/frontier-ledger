@@ -49,7 +49,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | payee | string | The receiving committee's name as reported on the filing. |
 | recipient_key | id | Key of the recipient in the recipients table: an FEC committee ID, or an ld- key for an LD-203 payee with no FEC ID. |
 | payee_id | id | FEC committee ID of the reported recipient, where known. |
-| type | string | Kind of receiving committee: campaign committee, joint fundraising committee, leadership PAC and similar. |
+| type | string | Kind of receiving committee: campaign committee, joint fundraising committee, leadership PAC and similar. To leave out gifts through joint fundraisers use attribution = direct, not this column: shares of joint gifts also stand under a member’s campaign committee or leadership PAC. |
 | attribution | string | For employee gifts, how the gift was routed to the member: direct or joint (through a joint fundraising committee). |
 | allocation | string | The study's allocation code for special employee cases, such as before2025, conduit or conduit_conflict. |
 | via | id | FEC ID of the joint fundraising committee or conduit a routed gift passed through. |

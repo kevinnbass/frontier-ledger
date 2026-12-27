@@ -1,13 +1,14 @@
 {
  "card": "ai-bills-since-2013",
  "files_read": {
-  "data/tables/ai-chip-bills-by-congress.csv": "790f653d8389f69d2197c83544176444fb4545febf7855c7c0af59fe01a0f7ba"
+  "data/tables/ai-chip-bills-by-congress.md": "3418e826fde751c83b5b8ce2c159f7b02be15af31393d93df2178241a7750115",
+  "data/tables/ai-chip-bills-by-congress.csv": "cf4aa42103f884a493fca2fa51223d54780afa47aaa46f9629c35e7e9a7b9c36"
  },
  "texts": [
   "AI bills in Congress",
   "AI bills in Congress: 22 in 2017–18, 515 now",
   "515",
-  "AI bills in the Congress of 2025–26. By Dec. 23, 2026, six had become law.",
+  "AI bills in the Congress of 2025–26. By Dec. 24, 2026, seven had become law.",
   "AI bills introduced in each two-year Congress",
   "2017–18",
   "22",
@@ -24,6 +25,14 @@
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
+  "counted": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "data/tables/ai-chip-bills-by-congress.md",
+   "rows": [],
+   "arithmetic": "the one match of /through (\\w+\\.? \\d+, \\d{4})/ in data/tables/ai-chip-bills-by-congress.md, read as a date"
+  },
   "a2": {
    "value": 22,
    "format": "int",
@@ -45,9 +54,9 @@
    "arithmetic": "sum of ai_bills over rows where {\"congress\": \"119\"}"
   },
   "l_low": {
-   "value": 6,
+   "value": 7,
    "format": "words",
-   "shown": "six",
+   "shown": "seven",
    "source": "ai-chip-bills-by-congress",
    "rows": [
     "119"
@@ -95,9 +104,9 @@
    "arithmetic": "the one value of ai_per_100 over rows where {\"congress\": \"119\"}"
   },
   "as_of": {
-   "value": "2026-12-23",
+   "value": "2026-12-24",
    "format": "date",
-   "shown": "Dec. 23, 2026",
+   "shown": "Dec. 24, 2026",
    "source": "ai-chip-bills-by-congress",
    "rows": [
     "119"

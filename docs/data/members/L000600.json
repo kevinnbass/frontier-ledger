@@ -109,6 +109,62 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8005"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11554",
+        "congress": "119",
+        "bill": "H.R. 11554",
+        "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-12-17",
+        "last_act": "Referred to the House Committee on Energy and Commerce.",
+        "last_act_day": "2026-12-17",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "L000600",
+        "sponsor": "Langworthy, Nicholas A. [R-NY-23]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11554.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8005",
+        "congress": "118",
+        "bill": "H.R. 8005",
+        "title": "Child Exploitation and Artificial Intelligence Expert Commission Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-04-15",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2024-04-15",
+        "committee": "House Judiciary",
+        "sponsor_id": "L000600",
+        "sponsor": "Langworthy, Nicholas A. [R-NY-23]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8005",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8005.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR8005",
+        "congress": "118",
+        "bill": "H.R. 8005",
+        "title": "Child Exploitation and Artificial Intelligence Expert Commission Act of 2024",
+        "sponsor_id": "L000600",
+        "sponsor": "Rep. Langworthy, Nicholas A. [R-NY-23]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8005"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000600",
@@ -127,6 +183,22 @@
         "export_signed": "3",
         "first_signed": "2024-03-05",
         "rank_this_congress": "237"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "L000600",
+        "member": "Nicholas A. Langworthy",
+        "next": "stays",
+        "seat_id": "house-energy-and-commerce/L000600"
+      },
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "L000600",
+        "member": "Nicholas A. Langworthy",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/L000600"
       }
     ],
     "ai-company-pac-payments": [
@@ -312,7 +384,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -326,7 +399,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -340,7 +414,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -354,7 +429,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -368,7 +444,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -383,7 +460,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -398,7 +476,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -591,6 +670,28 @@
         "group": "Energy and Commerce",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000600",
+        "member_key": "langworthy",
+        "member": "Nicholas A. Langworthy",
+        "party": "R",
+        "state": "NY",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "10078337",
+        "report_type": "annual report",
+        "report_date": "2026-05-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078337.pdf"
       }
     ],
     "members-by-employers": [

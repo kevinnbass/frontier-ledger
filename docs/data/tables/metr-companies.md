@@ -4,7 +4,7 @@ Table `metr-companies` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One piece of work, model access or free credits METR reports with an AI company.
 
-- Rows: 13
+- Rows: 14
 - CSV: [metr-companies.csv](metr-companies.csv)
 - Key: `company`, `document`
 - Shown on the site at: `#/safety/metr`
@@ -28,7 +28,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 13 rows.
+All 14 rows.
 
 | company | what | date | date_is | value_usd | document | url |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -45,3 +45,4 @@ All 13 rows.
 | frontier AI companies (not named) | free tokens; no funding accepted | 2026-08-14 | date of the document |  | METR, Funding update | https://metr.org/blog/2026-08-14-funding-update/ |
 | frontier AI companies (not named) | no payment received for company-identifying risk assessments to date | 2026-10-09 | date of the document |  | METR conflict of interest policy | https://metr.org/coi-policy.pdf |
 | Anthropic | agreement for an independent investigation of incidents in its cyber evaluations; initial term eight weeks; payment terms not stated | 2026-09-09 | date of the document |  | Anthropic, alignment assessment of cybersecurity incidents | https://www.anthropic.com/news/alignment-assessment-cybersecurity-incidents |
+| Anthropic | use of its models (METR estimates about $100,000,000 at public prices) for an assessment of its models from Sept. 28 to Dec. 11, 2026; no compensation taken | 2026-12-22 | date of the document | 100000000 | METR, assessment of misalignment in Anthropic models | https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#setup-and-access |

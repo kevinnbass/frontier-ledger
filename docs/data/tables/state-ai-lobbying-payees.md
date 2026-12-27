@@ -6,7 +6,7 @@ One row is: One organization that one filer paid to influence California’s gov
 
 Note: From the attachment that lists payments of $250 or more. Staff and other people are left out. The sums are part of the payer’s total.
 
-- Rows: 109
+- Rows: 108
 - CSV: [state-ai-lobbying-payees.csv](state-ai-lobbying-payees.csv)
 - Key: `row_key`
 - Shown on the site at: `#/analysis/california-ai-lobbying`
@@ -29,7 +29,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | company | string | Company or group that paid. |
 | company_kind | string | Kind, as in the table of reports. |
 | organization_id | id | Key of the paying organization on this site, where it has a page. |
-| payee | string | Organization paid, as the newest report names it. Beekeeper and Beekeeper Group may be one firm. The reports do not settle it, so both rows stand. |
+| payee | string | Organization paid, as the newest report names it. Beekeeper Group and Beekeeper are one payee: the reports’ running total for the first name carries on under the second. |
 | first_period | string | First period with a payment. |
 | last_period | string | Last period with a payment. |
 | periods_paid | integer | Periods with a payment. |
@@ -40,7 +40,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-All 109 rows.
+All 108 rows.
 
 | row_key | state | company | company_kind | organization_id | payee | first_period | last_period | periods_paid | largest_period | largest_period_usd | paid_usd | last_report_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -57,6 +57,7 @@ All 109 rows.
 | CA\|Apple\|CALIFORNIA CHAMBER OF COMMERCE | California | Apple | Technology company |  | California Chamber of Commerce | 2026 Q3 | 2026 Q3 | 1 | 2026 Q3 | 500000.00 | 500000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3228248&amendid=0 |
 | CA\|Center for AI Safety Action Fund\|MAYER BROWN | California | Center for AI Safety Action Fund | Policy group | caisaf | MAYER BROWN LLP | 2024 Q2 | 2024 Q3 | 2 | 2024 Q3 | 228462.00 | 327260.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2980888&amendid=0 |
 | CA\|TechNet\|MILLER PUBLIC AFFAIRS GROUP | California | TechNet | Trade association |  | Miller Public Affairs Group Inc. | 2026 Q2 | 2026 Q3 | 2 | 2026 Q2 | 276250.00 | 313750.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3218891&amendid=0 |
+| CA\|Chamber of Progress\|BEEKEEPER | California | Chamber of Progress | Trade association |  | Beekeeper | 2024 Q2 | 2026 Q3 | 4 | 2024 Q2 | 114570.00 | 258180.50 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3214892&amendid=0 |
 | CA\|Google\|LAW OFFICES OF ROBERT HERTZBERG | California | Google | Technology company | google | Law Offices of Robert Hertzberg | 2025 Q3 | 2025 Q4 | 2 | 2025 Q3 | 175000.00 | 250000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3113657&amendid=1 |
 | CA\|Parents and Kids Safe AI Coalition\|BICKER CASTILLO FAIRBANKS | California | Parents and Kids Safe AI Coalition | Policy group |  | BICKER CASTILLO & FAIRBANKS | 2026 Q1 | 2026 Q3 | 3 | 2026 Q3 | 150000.00 | 250000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3221404&amendid=0 |
 | CA\|Parents and Kids Safe AI Coalition\|WINNER MANDABACH CAMPAIGNS | California | Parents and Kids Safe AI Coalition | Policy group |  | WINNER & MANDABACH CAMPAIGNS, LLC | 2026 Q1 | 2026 Q3 | 3 | 2026 Q3 | 150000.00 | 250000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3221404&amendid=0 |
@@ -67,8 +68,6 @@ All 109 rows.
 | CA\|Apple\|TECHNET | California | Apple | Technology company |  | TechNet | 2026 Q3 | 2026 Q3 | 1 | 2026 Q3 | 150000.00 | 150000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3228248&amendid=0 |
 | CA\|Google\|CALIFORNIANS FOR AFFORDABLE CLEAN POWER NOW | California | Google | Technology company | google | Californians for Affordable Clean Power Now | 2025 Q3 | 2025 Q3 | 1 | 2025 Q3 | 150000.00 | 150000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3091820&amendid=1 |
 | CA\|Center for AI Safety Action Fund\|PASCHAL ROTH PUBLIC AFFAIRS | California | Center for AI Safety Action Fund | Policy group | caisaf | PASCHAL ROTH PUBLIC AFFAIRS | 2024 Q1 | 2024 Q3 | 3 | 2024 Q3 | 81280.48 | 141676.48 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2980888&amendid=0 |
-| CA\|Chamber of Progress\|BEEKEEPER GROUP | California | Chamber of Progress | Trade association |  | Beekeeper Group | 2024 Q2 | 2025 Q2 | 2 | 2024 Q2 | 114570.00 | 136290.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3068452&amendid=0 |
-| CA\|Chamber of Progress\|BEEKEEPER | California | Chamber of Progress | Trade association |  | Beekeeper | 2026 Q2 | 2026 Q3 | 2 | 2026 Q2 | 78203.00 | 121890.50 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3214892&amendid=0 |
 | CA\|Google\|BULLY PULPIT INTERNATIONAL | California | Google | Technology company | google | Bully Pulpit International | 2024 Q3 | 2024 Q3 | 1 | 2024 Q3 | 120000.00 | 120000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2980152&amendid=1 |
 | CA\|Amazon\|CALIFORNIA GROCERS ASSOCIATION | California | Amazon | Technology company | amazon | California Grocers Association | 2024 Q3 | 2024 Q3 | 1 | 2024 Q3 | 100000.00 | 100000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2980001&amendid=0 |
 | CA\|Microsoft\|CALIFORNIANS FOR FAIR COMPETITION | California | Microsoft | Technology company | microsoft | Californians for Fair Competition | 2025 Q2 | 2025 Q2 | 1 | 2025 Q2 | 100000.00 | 100000.00 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3066698&amendid=0 |

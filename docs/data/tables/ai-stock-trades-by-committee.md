@@ -55,5 +55,5 @@ All 18 rows.
 | any-senate | Any of the five Senate committees | any | 81 | 14 | 17.3 | 11 | 148 | 199 | Tommy Tuberville | 59 | 110 |
 | any | Any of the twelve committees | any | 339 | 68 | 20.1 | 61 | 3644 | 3716 | Ro Khanna | 1372 | 2278 |
 | none | None of the twelve | none | 194 | 32 | 16.5 | 32 | 1190 | 1190 | Lucy McBath | 478 | 658 |
-| none-house | None of the twelve, now in the House | none | 175 | 29 | 16.6 | 29 | 1082 | 1082 | Lucy McBath | 478 | 658 |
-| none-senate | None of the twelve, now in the Senate | none | 19 | 3 | 15.8 | 3 | 108 | 108 | John Boozman | 53 | 108 |
+| none-house | None of the twelve, House members | none | 175 | 29 | 16.6 | 29 | 1082 | 1082 | Lucy McBath | 478 | 658 |
+| none-senate | None of the twelve, Senate members | none | 19 | 3 | 15.8 | 3 | 108 | 108 | John Boozman | 53 | 108 |

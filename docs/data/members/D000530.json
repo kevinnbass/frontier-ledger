@@ -285,6 +285,135 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11336",
+        "congress": "119",
+        "bill": "H.R. 11336",
+        "title": "Pets Over Profits Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-12-10",
+        "last_act": "Referred to the Committee on the Judiciary, and in addition to the Committees on Energy and Commerce, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-12-10",
+        "committee": "House Judiciary",
+        "sponsor_id": "D000530",
+        "sponsor": "Deluzio, Christopher R. [D-PA-17]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11336",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11336.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7690",
+        "congress": "118",
+        "bill": "H.R. 7690",
+        "title": "Stop Spying Bosses Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-03-15",
+        "last_act": "Referred to the Committee on Education and the Workforce, and in addition to the Committees on Oversight and Accountability, and House Administration, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2024-03-15",
+        "committee": "House Education and the Workforce",
+        "sponsor_id": "D000530",
+        "sponsor": "Deluzio, Christopher R. [D-PA-17]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 9402",
+        "came_back_id": "us-119-HR9402",
+        "shared_words": "48",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7690",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr7690.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR7690/119-HR9402",
+        "congress": "118",
+        "old_id": "us-118-HR7690",
+        "old_bill": "H.R. 7690",
+        "old_title": "Stop Spying Bosses Act",
+        "old_sponsor_id": "D000530",
+        "old_sponsor": "Rep. Deluzio, Christopher R. [D-PA-17]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-03-15",
+        "new_id": "us-119-HR9402",
+        "new_bill": "H.R. 9402",
+        "new_title": "Stop Spying Bosses Act",
+        "new_sponsor_id": "D000530",
+        "new_sponsor": "Rep. Deluzio, Christopher R. [D-PA-17]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-06-23",
+        "days_after": "536",
+        "found_by": "Same title",
+        "shared_percent": "66",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "no",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr7690",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/7690",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/9402"
+      },
+      {
+        "pair_id": "118-S262/119-HR9402",
+        "congress": "118",
+        "old_id": "us-118-S262",
+        "old_bill": "S. 262",
+        "old_title": "Stop Spying Bosses Act",
+        "old_sponsor_id": "C001070",
+        "old_sponsor": "Sen. Casey, Robert P., Jr. [D-PA]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-02-02",
+        "new_id": "us-119-HR9402",
+        "new_bill": "H.R. 9402",
+        "new_title": "Stop Spying Bosses Act",
+        "new_sponsor_id": "D000530",
+        "new_sponsor": "Rep. Deluzio, Christopher R. [D-PA-17]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-06-23",
+        "days_after": "536",
+        "found_by": "Same title",
+        "shared_percent": "66",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "no",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr7690",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/262",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/9402"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR7690",
+        "congress": "118",
+        "bill": "H.R. 7690",
+        "title": "Stop Spying Bosses Act",
+        "sponsor_id": "D000530",
+        "sponsor": "Rep. Deluzio, Christopher R. [D-PA-17]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "S. 4831",
+        "first_id": "us-119-S4831",
+        "first_day": "2026-06-18",
+        "days_after": "531",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7690"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "D000530",
@@ -305,6 +434,15 @@
         "rank_this_congress": "21"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "D000530",
+        "member": "Christopher R. Deluzio",
+        "next": "stays",
+        "seat_id": "house-armed-services/D000530"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -318,7 +456,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -332,7 +471,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -346,7 +486,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -360,7 +501,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -374,7 +516,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -389,7 +532,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -404,7 +548,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -461,6 +606,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "D000530",
+        "group": "Member",
+        "name": "Christopher R. Deluzio",
+        "bioguide": "D000530",
+        "member_key": "deluzio",
+        "party": "D",
+        "members": "1",
+        "total_usd": "5000.00",
+        "direct_usd": "5000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "5000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -888,6 +1050,28 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202603179853398892",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00830182/1953773/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00830182"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "D000530",
+        "member_key": "deluzio",
+        "member": "Christopher R. Deluzio",
+        "party": "D",
+        "state": "PA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10074671",
+        "report_type": "annual report",
+        "report_date": "2026-08-05",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074671.pdf"
       }
     ],
     "letter-signers": [

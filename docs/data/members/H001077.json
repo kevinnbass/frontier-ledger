@@ -76,6 +76,181 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7694"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9643",
+        "congress": "119",
+        "bill": "H.R. 9643",
+        "title": "Comment Integrity and Management Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2026-07-13",
+        "last_act": "Ordered to be Reported (Amended) by the Yeas and Nays: 24 - 19.",
+        "last_act_day": "2026-07-22",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "H001077",
+        "sponsor": "Higgins, Clay [R-LA-3]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 7528",
+        "earlier_id": "us-118-HR7528",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9643",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9643.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7528",
+        "congress": "118",
+        "bill": "H.R. 7528",
+        "title": "Comment Integrity and Management Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2024-03-05",
+        "last_act": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 712.",
+        "last_act_day": "2024-12-17",
+        "committee": "House Oversight and Accountability",
+        "sponsor_id": "H001077",
+        "sponsor": "Higgins, Clay [R-LA-3]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 9643",
+        "came_back_id": "us-119-HR9643",
+        "shared_words": "44",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7528",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr7528.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7694",
+        "congress": "118",
+        "bill": "H.R. 7694",
+        "title": "No AI Audits Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-03-15",
+        "last_act": "Referred to the House Committee on Ways and Means.",
+        "last_act_day": "2024-03-15",
+        "committee": "House Ways and Means",
+        "sponsor_id": "H001077",
+        "sponsor": "Higgins, Clay [R-LA-3]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7694",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr7694.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6886",
+        "congress": "118",
+        "bill": "H.R. 6886",
+        "title": "TAG Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-12-22",
+        "last_act": "Referred to the House Committee on Oversight and Accountability.",
+        "last_act_day": "2023-12-22",
+        "committee": "House Oversight and Accountability",
+        "sponsor_id": "H001077",
+        "sponsor": "Higgins, Clay [R-LA-3]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6886",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr6886.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR7528/119-HR9643",
+        "congress": "118",
+        "old_id": "us-118-HR7528",
+        "old_bill": "H.R. 7528",
+        "old_title": "Comment Integrity and Management Act of 2024",
+        "old_sponsor_id": "H001077",
+        "old_sponsor": "Rep. Higgins, Clay [R-LA-3]",
+        "old_result": "Passed one chamber",
+        "old_introduced": "2024-03-05",
+        "new_id": "us-119-HR9643",
+        "new_bill": "H.R. 9643",
+        "new_title": "Comment Integrity and Management Act",
+        "new_sponsor_id": "H001077",
+        "new_sponsor": "Rep. Higgins, Clay [R-LA-3]",
+        "new_result": "Cleared a committee",
+        "new_introduced": "2026-07-13",
+        "days_after": "556",
+        "found_by": "Official link",
+        "shared_percent": "65",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr7528",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/7528",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/9643"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR7528",
+        "congress": "118",
+        "bill": "H.R. 7528",
+        "title": "Comment Integrity and Management Act of 2024",
+        "sponsor_id": "H001077",
+        "sponsor": "Rep. Higgins, Clay [R-LA-3]",
+        "result": "Passed one chamber",
+        "came_back": "yes",
+        "first_as": "H.R. 9643",
+        "first_id": "us-119-HR9643",
+        "first_day": "2026-07-13",
+        "days_after": "556",
+        "same_sponsor_again": "yes",
+        "result_again": "Cleared a committee",
+        "than_before": "Less far",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7528"
+      },
+      {
+        "measure_id": "us-118-HR6886",
+        "congress": "118",
+        "bill": "H.R. 6886",
+        "title": "TAG Act",
+        "sponsor_id": "H001077",
+        "sponsor": "Rep. Higgins, Clay [R-LA-3]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "S. 5648",
+        "first_id": "us-119-S5648",
+        "first_day": "2026-09-30",
+        "days_after": "635",
+        "same_sponsor_again": "no",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6886"
+      },
+      {
+        "measure_id": "us-118-HR7694",
+        "congress": "118",
+        "bill": "H.R. 7694",
+        "title": "No AI Audits Act",
+        "sponsor_id": "H001077",
+        "sponsor": "Rep. Higgins, Clay [R-LA-3]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7694"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001077",
@@ -94,6 +269,22 @@
         "export_signed": "6",
         "first_signed": "2018-07-17",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "H001077",
+        "member": "Clay Higgins",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/H001077"
+      },
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "H001077",
+        "member": "Clay Higgins",
+        "next": "stays",
+        "seat_id": "house-armed-services/H001077"
       }
     ],
     "ai-company-pac-payments": [
@@ -159,7 +350,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -173,7 +365,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -187,7 +380,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -201,7 +395,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -215,7 +410,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -230,7 +426,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -245,7 +442,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -259,7 +457,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -273,7 +472,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -287,7 +487,50 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "H001077",
+        "member_key": "higgins",
+        "member": "Clay Higgins",
+        "party": "R",
+        "state": "LA",
+        "voted_no": "2",
+        "voted_yes": "3",
+        "votes_cast": "5",
+        "did_not_vote": "2",
+        "shortcut_no": "199",
+        "shortcut_votes_cast": "649",
+        "shortcut_no_pct": "30.7",
+        "no_on": "Remote Access Security Act; Financial Transparency Act of 2021",
+        "no_on_bills": "H.R. 2683; H.R. 2989"
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-681",
+        "project": "Louisiana AI Industrial Testbed (LAIT)",
+        "recipient": "University of Louisiana Lafayette",
+        "recipient_kind": "College or university",
+        "place": "Lafayette, LA",
+        "state": "LA",
+        "asked_by": "House",
+        "members": "Clay Higgins",
+        "districts": "LA-03",
+        "bioguide": "H001077",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "5500000.00",
+        "house_bill_usd": "1050000.00",
+        "member_url": "https://clayhiggins.house.gov/fiscal-year-2027-community-funding-projects/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -374,6 +617,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001077",
+        "member_key": "higgins",
+        "member": "Clay Higgins",
+        "party": "R",
+        "state": "LA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services",
+        "report_id": "10076811",
+        "report_type": "annual report",
+        "report_date": "2026-05-06",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076811.pdf"
       }
     ],
     "members-by-employers": [

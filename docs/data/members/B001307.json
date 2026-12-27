@@ -153,6 +153,60 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9466"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-HR9466",
+        "congress": "118",
+        "bill": "H.R. 9466",
+        "title": "AI Development Practices Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2024-09-06",
+        "last_act": "Ordered to be Reported by Voice Vote.",
+        "last_act_day": "2024-09-11",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "B001307",
+        "sponsor": "Baird, James R. [R-IN-4]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9466",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9466.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9466",
+        "congress": "118",
+        "bill": "H.R. 9466",
+        "title": "AI Development Practices Act of 2024",
+        "sponsor_id": "B001307",
+        "sponsor": "Rep. Baird, James R. [R-IN-4]",
+        "result": "Cleared a committee",
+        "came_back": "no",
+        "inside_new": "H.R. 8516",
+        "inside_new_percent": "92",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9466"
+      },
+      {
+        "measure_id": "us-116-HR6145",
+        "congress": "116",
+        "bill": "H.R. 6145",
+        "title": "Industries of the Future Act of 2020",
+        "sponsor_id": "B001307",
+        "sponsor": "Rep. Baird, James R. [R-IN-4]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "inside_law": "H.R. 6395, Public Law 116-283",
+        "inside_law_percent": "42",
+        "inside_law_of": "Its own Congress",
+        "inside_law_day": "2021-01-01",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/6145"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "B001307",
@@ -171,6 +225,22 @@
         "export_signed": "8",
         "first_signed": "2019-06-11",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "B001307",
+        "member": "James R. Baird",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/B001307"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "B001307",
+        "member": "James R. Baird",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/B001307"
       }
     ],
     "ai-company-pac-payments": [
@@ -236,7 +306,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -250,7 +321,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -264,7 +336,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -278,7 +351,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -292,7 +366,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -307,7 +382,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -322,7 +398,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -336,7 +413,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -350,7 +428,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -364,7 +443,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -552,6 +632,58 @@
         "party": "R",
         "start": "2025-05-26",
         "end": "2025-05-31",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031241.pdf"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "B001307",
+        "member_key": "baird",
+        "member": "James R. Baird",
+        "party": "R",
+        "state": "IN",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Foreign Affairs",
+        "report_id": "10078375",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078375.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031241",
+        "traveler": "James Baird",
+        "traveler_role": "member",
+        "office": "James Baird",
+        "state": "IN",
+        "district": "04",
+        "bioguide": "B001307",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-26",
+        "end": "2025-05-31",
+        "days": "6",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "7662.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "9883.00",
+        "family_usd": "8306.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
         "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031241.pdf"
       }
     ],

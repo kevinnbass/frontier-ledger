@@ -6,7 +6,7 @@ One row is: One comment by an AI company, policy group or trade association on o
 
 Note: The sentence is the first one found, read by eye, in which the commenter itself asks for something and that can be read alone. It is not a summary. Only comments whose file opens at a government address are listed.
 
-- Rows: 305
+- Rows: 317
 - CSV: [ai-rule-comments.csv](ai-rule-comments.csv)
 - Key: `comment_key`
 - Shown on the site at: `#/analysis/who-answers-ai-rules`
@@ -45,7 +45,7 @@ No joins are declared for this table.
 
 ## Rows
 
-First 20 of 305 rows. The whole table is the CSV.
+First 20 of 317 rows. The whole table is the CSV.
 
 | comment_key | docket | agency | request_key | request | closes | commenter | commenter_kind | filed_as | owned_company | whose_words | organization_id | date | date_kind | pages | url | file_url | asked_for | asked_for_page | no_sentence | file_sha256 | saved_utc |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

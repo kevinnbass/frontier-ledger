@@ -175,6 +175,116 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-S4773",
+        "congress": "118",
+        "bill": "S. 4773",
+        "title": "Health Equity and Accountability Act of 2024",
+        "broad": "yes",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-07-25",
+        "last_act": "Read twice and referred to the Committee on Finance.",
+        "last_act_day": "2024-07-25",
+        "committee": "Senate Finance",
+        "sponsor_id": "H001042",
+        "sponsor": "Hirono, Mazie K. [D-HI]",
+        "came_back": "yes",
+        "came_back_as": "S. 5066",
+        "came_back_id": "us-119-S5066",
+        "shared_words": "78",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4773",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4773.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "117-HR7585/118-S4773",
+        "congress": "117",
+        "old_id": "us-117-HR7585",
+        "old_bill": "H.R. 7585",
+        "old_title": "Health Equity and Accountability Act of 2022",
+        "old_sponsor_id": "K000385",
+        "old_sponsor": "Rep. Kelly, Robin L. [D-IL-2]",
+        "old_result": "No committee vote",
+        "old_introduced": "2022-04-26",
+        "new_id": "us-118-S4773",
+        "new_bill": "S. 4773",
+        "new_title": "Health Equity and Accountability Act of 2024",
+        "new_sponsor_id": "H001042",
+        "new_sponsor": "Sen. Hirono, Mazie K. [D-HI]",
+        "new_result": "No committee vote",
+        "new_introduced": "2024-07-25",
+        "days_after": "569",
+        "found_by": "Same title",
+        "shared_percent": "77",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-117-hr7585",
+        "old_url": "https://www.congress.gov/bill/117th-congress/house-bill/7585",
+        "new_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4773"
+      },
+      {
+        "pair_id": "117-S4486/118-S4773",
+        "congress": "117",
+        "old_id": "us-117-S4486",
+        "old_bill": "S. 4486",
+        "old_title": "Health Equity and Accountability Act of 2022",
+        "old_sponsor_id": "B001288",
+        "old_sponsor": "Sen. Booker, Cory A. [D-NJ]",
+        "old_result": "No committee vote",
+        "old_introduced": "2022-06-23",
+        "new_id": "us-118-S4773",
+        "new_bill": "S. 4773",
+        "new_title": "Health Equity and Accountability Act of 2024",
+        "new_sponsor_id": "H001042",
+        "new_sponsor": "Sen. Hirono, Mazie K. [D-HI]",
+        "new_result": "No committee vote",
+        "new_introduced": "2024-07-25",
+        "days_after": "569",
+        "found_by": "Same title",
+        "shared_percent": "79",
+        "sponsor_link": "Cosponsor of the old bill",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-117-hr7585",
+        "old_url": "https://www.congress.gov/bill/117th-congress/senate-bill/4486",
+        "new_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4773"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S4773",
+        "congress": "118",
+        "bill": "S. 4773",
+        "title": "Health Equity and Accountability Act of 2024",
+        "sponsor_id": "H001042",
+        "sponsor": "Sen. Hirono, Mazie K. [D-HI]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 9877",
+        "first_id": "us-119-HR9877",
+        "first_day": "2026-07-22",
+        "days_after": "565",
+        "same_sponsor_again": "no",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4773"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001042",
@@ -193,6 +303,22 @@
         "export_signed": "4",
         "first_signed": "2020-05-21",
         "rank_this_congress": "43"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-judiciary",
+        "bioguide": "H001042",
+        "member": "Mazie K. Hirono",
+        "next": "stays",
+        "seat_id": "senate-judiciary/H001042"
+      },
+      {
+        "committee_id": "senate-armed-services",
+        "bioguide": "H001042",
+        "member": "Mazie K. Hirono",
+        "next": "stays",
+        "seat_id": "senate-armed-services/H001042"
       }
     ],
     "ai-company-pac-payments": [
@@ -355,7 +481,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [

@@ -18,6 +18,27 @@
     "portrait_source": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg"
   },
   "tables": {
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11537",
+        "congress": "119",
+        "bill": "H.R. 11537",
+        "title": "Preventing AI Weapons in Policing Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-12-17",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2026-12-17",
+        "committee": "House Judiciary",
+        "sponsor_id": "B001328",
+        "sponsor": "Blair, Everton [D-GA-13]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11537",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11537.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "B001328",
@@ -38,6 +59,15 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "B001328",
+        "member": "Everton Blair Jr.",
+        "next": "not in the next Congress",
+        "seat_id": "house-financial-services/B001328"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -51,7 +81,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -412,6 +443,21 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "party": "D",
+        "state": "GA",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services"
       }
     ],
     "members-by-employers": [

@@ -1,0 +1,407 @@
+{
+ "card": "governors-on-ai",
+ "files_read": {
+  "data/tables/governor-addresses-by-year.csv": "a52034fc396b9c159a9af4eb91537168836be0651f697bbd9687227d4dd99404"
+ },
+ "texts": [
+  "Governors on AI",
+  "Of 44 governors’ yearly addresses in 2026, 22 named AI, 12 data centers",
+  "22",
+  "governors named AI in their yearly address, some only in passing; 12 named data centers, and eight of these spoke of power bills",
+  "Addresses that name each, of all that were read",
+  "AI, 2025",
+  "13 of 48",
+  "AI, 2026",
+  "22 of 44",
+  "Data centers, 2025",
+  "10 of 48",
+  "Data centers, 2026",
+  "12 of 44",
+  "Data centers and power bills, 2025",
+  "0 of 48",
+  "Data centers and power bills, 2026",
+  "8 of 44",
+  "Governors’ offices, legislatures and news outlets that printed the full texts.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n26": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "n25": {
+   "value": 48,
+   "format": "int",
+   "shown": "48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "ai26": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of ai over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "dc26": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of data_centers over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "pw26": {
+   "value": 8,
+   "format": "words",
+   "shown": "eight",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of power_costs over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "ynow": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "the one value of year over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "yprev": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "the one value of year over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar1.n": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of ai over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar1.of": {
+   "value": 48,
+   "format": "int",
+   "shown": "48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar1.share": {
+   "value": 0.2708333333333333,
+   "format": "pct1",
+   "shown": "27.1%",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "AI, 2025",
+   "format": "raw",
+   "shown": "AI, 2025",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar1.value": {
+   "value": "13 of 48",
+   "format": "raw",
+   "shown": "13 of 48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of ai over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar2.of": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar2.share": {
+   "value": 0.5,
+   "format": "pct1",
+   "shown": "50.0%",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "AI, 2026",
+   "format": "raw",
+   "shown": "AI, 2026",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar2.value": {
+   "value": "22 of 44",
+   "format": "raw",
+   "shown": "22 of 44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of data_centers over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar3.of": {
+   "value": 48,
+   "format": "int",
+   "shown": "48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar3.share": {
+   "value": 0.20833333333333334,
+   "format": "pct1",
+   "shown": "20.8%",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Data centers, 2025",
+   "format": "raw",
+   "shown": "Data centers, 2025",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar3.value": {
+   "value": "10 of 48",
+   "format": "raw",
+   "shown": "10 of 48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of data_centers over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar4.of": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar4.share": {
+   "value": 0.2727272727272727,
+   "format": "pct1",
+   "shown": "27.3%",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Data centers, 2026",
+   "format": "raw",
+   "shown": "Data centers, 2026",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar4.value": {
+   "value": "12 of 44",
+   "format": "raw",
+   "shown": "12 of 44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar5.n": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of power_costs over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar5.of": {
+   "value": 48,
+   "format": "int",
+   "shown": "48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar5.share": {
+   "value": 0.0,
+   "format": "pct1",
+   "shown": "0.0%",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "Data centers and power bills, 2025",
+   "format": "raw",
+   "shown": "Data centers and power bills, 2025",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"2025-all\"}"
+  },
+  "bar5.value": {
+   "value": "0 of 48",
+   "format": "raw",
+   "shown": "0 of 48",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2025-all"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar6.n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of power_costs over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar6.of": {
+   "value": 44,
+   "format": "int",
+   "shown": "44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "sum of addresses_read over rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar6.share": {
+   "value": 0.18181818181818182,
+   "format": "pct1",
+   "shown": "18.2%",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "Data centers and power bills, 2026",
+   "format": "raw",
+   "shown": "Data centers and power bills, 2026",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"2026-all\"}"
+  },
+  "bar6.value": {
+   "value": "8 of 44",
+   "format": "raw",
+   "shown": "8 of 44",
+   "source": "governor-addresses-by-year",
+   "rows": [
+    "2026-all"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "governor-addresses-by-year",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

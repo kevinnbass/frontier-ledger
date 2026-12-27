@@ -1,0 +1,459 @@
+{
+ "card": "ai-bills-blocked-on-the-senate-floor",
+ "files_read": {
+  "data/tables/senate-consent-requests.csv": "14c715ffa758daec9215664a447eb832e8ba60561301cacf136494c213776502",
+  "data/tables/senate-ai-bills-refused.csv": "e6f172c245e2f0ce7fc88acf0f9cc774d6d17be9937c37d96a3a84094a5d7e2d"
+ },
+ "texts": [
+  "On the Senate floor",
+  "11 of 16 tries to pass AI bills by unanimous consent met an objection",
+  "11",
+  "times since 2023, a senator said “I object” and stopped an AI bill in the Senate. Five other tries went through",
+  "AI bill",
+  "Stopped",
+  "Who objected",
+  "Since then",
+  "Lawsuits over generative AI",
+  "1",
+  "Ted Cruz (R-TX)",
+  "Never left committee",
+  "DEFIANCE Act",
+  "1",
+  "Cynthia M. Lummis (R-WY)",
+  "Passed the Senate 41 days later. No House vote",
+  "Ban on election deepfakes",
+  "1",
+  "Deb Fischer (R-NE)",
+  "No vote in the full Senate",
+  "AI notice on political ads",
+  "1",
+  "Deb Fischer (R-NE)",
+  "No vote in the full Senate",
+  "TAKE IT DOWN Act",
+  "2",
+  "Cory A. Booker (D-NJ)",
+  "Passed the Senate 69 days later. A new bill became law in 2025",
+  "AI Emergency Button Act",
+  "1",
+  "Rand Paul (R-KY)",
+  "Still in committee",
+  "AI Risk Management and Security Act",
+  "1",
+  "Ted Cruz (R-TX)",
+  "Still in committee",
+  "NO FAKES Act",
+  "3",
+  "Ted Cruz (R-TX)",
+  "No vote in the full Senate yet",
+  "Congressional Record and bill status files, through Dec. 21, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n_no": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "senate-consent-requests",
+   "rows": [
+    "2026-12-16-s4591",
+    "2026-11-17-s4591",
+    "2026-09-30-s4591",
+    "2026-09-29-s5576",
+    "2026-09-16-s5417",
+    "2024-09-25-s4569-2",
+    "2024-09-25-s4569",
+    "2024-07-31-s3875",
+    "2024-07-31-s2770",
+    "2024-06-12-s3696",
+    "2023-12-13-s1993"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"AI\", \"result\": \"refused\"}"
+  },
+  "n_all": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "senate-consent-requests",
+   "rows": [
+    "2026-12-16-s4591",
+    "2026-12-10-s5171",
+    "2026-11-17-s4591",
+    "2026-09-30-s4591",
+    "2026-09-29-s5576",
+    "2026-09-16-s5417",
+    "2026-01-13-s1837",
+    "2025-02-13-s146",
+    "2024-12-03-s4569",
+    "2024-09-25-s4569-2",
+    "2024-09-25-s4569",
+    "2024-07-31-s3875",
+    "2024-07-31-s2770",
+    "2024-07-23-s3696",
+    "2024-06-12-s3696",
+    "2023-12-13-s1993"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"AI\"}"
+  },
+  "n_yes_w": {
+   "value": 5,
+   "format": "cwords",
+   "shown": "Five",
+   "source": "senate-consent-requests",
+   "rows": [
+    "2026-12-10-s5171",
+    "2026-01-13-s1837",
+    "2025-02-13-s146",
+    "2024-12-03-s4569",
+    "2024-07-23-s3696"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"AI\", \"result\": \"passed\"}"
+  },
+  "as_of": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-1993",
+    "118-s-3696",
+    "118-s-2770",
+    "118-s-3875",
+    "118-s-4569",
+    "119-s-5417",
+    "119-s-5576",
+    "119-s-4591"
+   ],
+   "arithmetic": "the one value of as_of"
+  },
+  "y0": {
+   "value": "2023-12-13",
+   "format": "year",
+   "shown": "2023",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-1993"
+   ],
+   "arithmetic": "the one value of first_refused over rows where {\"bill_id\": \"118-s-1993\"}"
+  },
+  "r1.name": {
+   "value": "Lawsuits over generative AI",
+   "format": "raw",
+   "shown": "Lawsuits over generative AI",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-1993"
+   ],
+   "arithmetic": "column name of row 1 in the table's order"
+  },
+  "r1.refused": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-1993"
+   ],
+   "arithmetic": "column refused of row 1 in the table's order"
+  },
+  "r1.objected_by": {
+   "value": "Ted Cruz (R-TX)",
+   "format": "raw",
+   "shown": "Ted Cruz (R-TX)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-1993"
+   ],
+   "arithmetic": "column objected_by of row 1 in the table's order"
+  },
+  "r1.since_then": {
+   "value": "Never left committee",
+   "format": "raw",
+   "shown": "Never left committee",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-1993"
+   ],
+   "arithmetic": "column since_then of row 1 in the table's order"
+  },
+  "r2.name": {
+   "value": "DEFIANCE Act",
+   "format": "raw",
+   "shown": "DEFIANCE Act",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3696"
+   ],
+   "arithmetic": "column name of row 2 in the table's order"
+  },
+  "r2.refused": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3696"
+   ],
+   "arithmetic": "column refused of row 2 in the table's order"
+  },
+  "r2.objected_by": {
+   "value": "Cynthia M. Lummis (R-WY)",
+   "format": "raw",
+   "shown": "Cynthia M. Lummis (R-WY)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3696"
+   ],
+   "arithmetic": "column objected_by of row 2 in the table's order"
+  },
+  "r2.since_then": {
+   "value": "Passed the Senate 41 days later. No House vote",
+   "format": "raw",
+   "shown": "Passed the Senate 41 days later. No House vote",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3696"
+   ],
+   "arithmetic": "column since_then of row 2 in the table's order"
+  },
+  "r3.name": {
+   "value": "Ban on election deepfakes",
+   "format": "raw",
+   "shown": "Ban on election deepfakes",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-2770"
+   ],
+   "arithmetic": "column name of row 3 in the table's order"
+  },
+  "r3.refused": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-2770"
+   ],
+   "arithmetic": "column refused of row 3 in the table's order"
+  },
+  "r3.objected_by": {
+   "value": "Deb Fischer (R-NE)",
+   "format": "raw",
+   "shown": "Deb Fischer (R-NE)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-2770"
+   ],
+   "arithmetic": "column objected_by of row 3 in the table's order"
+  },
+  "r3.since_then": {
+   "value": "No vote in the full Senate",
+   "format": "raw",
+   "shown": "No vote in the full Senate",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-2770"
+   ],
+   "arithmetic": "column since_then of row 3 in the table's order"
+  },
+  "r4.name": {
+   "value": "AI notice on political ads",
+   "format": "raw",
+   "shown": "AI notice on political ads",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3875"
+   ],
+   "arithmetic": "column name of row 4 in the table's order"
+  },
+  "r4.refused": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3875"
+   ],
+   "arithmetic": "column refused of row 4 in the table's order"
+  },
+  "r4.objected_by": {
+   "value": "Deb Fischer (R-NE)",
+   "format": "raw",
+   "shown": "Deb Fischer (R-NE)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3875"
+   ],
+   "arithmetic": "column objected_by of row 4 in the table's order"
+  },
+  "r4.since_then": {
+   "value": "No vote in the full Senate",
+   "format": "raw",
+   "shown": "No vote in the full Senate",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-3875"
+   ],
+   "arithmetic": "column since_then of row 4 in the table's order"
+  },
+  "r5.name": {
+   "value": "TAKE IT DOWN Act",
+   "format": "raw",
+   "shown": "TAKE IT DOWN Act",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-4569"
+   ],
+   "arithmetic": "column name of row 5 in the table's order"
+  },
+  "r5.refused": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-4569"
+   ],
+   "arithmetic": "column refused of row 5 in the table's order"
+  },
+  "r5.objected_by": {
+   "value": "Cory A. Booker (D-NJ)",
+   "format": "raw",
+   "shown": "Cory A. Booker (D-NJ)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-4569"
+   ],
+   "arithmetic": "column objected_by of row 5 in the table's order"
+  },
+  "r5.since_then": {
+   "value": "Passed the Senate 69 days later. A new bill became law in 2025",
+   "format": "raw",
+   "shown": "Passed the Senate 69 days later. A new bill became law in 2025",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "118-s-4569"
+   ],
+   "arithmetic": "column since_then of row 5 in the table's order"
+  },
+  "r6.name": {
+   "value": "AI Emergency Button Act",
+   "format": "raw",
+   "shown": "AI Emergency Button Act",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5417"
+   ],
+   "arithmetic": "column name of row 6 in the table's order"
+  },
+  "r6.refused": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5417"
+   ],
+   "arithmetic": "column refused of row 6 in the table's order"
+  },
+  "r6.objected_by": {
+   "value": "Rand Paul (R-KY)",
+   "format": "raw",
+   "shown": "Rand Paul (R-KY)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5417"
+   ],
+   "arithmetic": "column objected_by of row 6 in the table's order"
+  },
+  "r6.since_then": {
+   "value": "Still in committee",
+   "format": "raw",
+   "shown": "Still in committee",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5417"
+   ],
+   "arithmetic": "column since_then of row 6 in the table's order"
+  },
+  "r7.name": {
+   "value": "AI Risk Management and Security Act",
+   "format": "raw",
+   "shown": "AI Risk Management and Security Act",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5576"
+   ],
+   "arithmetic": "column name of row 7 in the table's order"
+  },
+  "r7.refused": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5576"
+   ],
+   "arithmetic": "column refused of row 7 in the table's order"
+  },
+  "r7.objected_by": {
+   "value": "Ted Cruz (R-TX)",
+   "format": "raw",
+   "shown": "Ted Cruz (R-TX)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5576"
+   ],
+   "arithmetic": "column objected_by of row 7 in the table's order"
+  },
+  "r7.since_then": {
+   "value": "Still in committee",
+   "format": "raw",
+   "shown": "Still in committee",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-5576"
+   ],
+   "arithmetic": "column since_then of row 7 in the table's order"
+  },
+  "r8.name": {
+   "value": "NO FAKES Act",
+   "format": "raw",
+   "shown": "NO FAKES Act",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-4591"
+   ],
+   "arithmetic": "column name of row 8 in the table's order"
+  },
+  "r8.refused": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-4591"
+   ],
+   "arithmetic": "column refused of row 8 in the table's order"
+  },
+  "r8.objected_by": {
+   "value": "Ted Cruz (R-TX)",
+   "format": "raw",
+   "shown": "Ted Cruz (R-TX)",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-4591"
+   ],
+   "arithmetic": "column objected_by of row 8 in the table's order"
+  },
+  "r8.since_then": {
+   "value": "No vote in the full Senate yet",
+   "format": "raw",
+   "shown": "No vote in the full Senate yet",
+   "source": "senate-ai-bills-refused",
+   "rows": [
+    "119-s-4591"
+   ],
+   "arithmetic": "column since_then of row 8 in the table's order"
+  }
+ }
+}

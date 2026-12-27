@@ -76,6 +76,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9965"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9965",
+        "congress": "119",
+        "bill": "H.R. 9965",
+        "title": "AI Threat Output and Monitoring Incident Containment Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-27",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-07-27",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "M001228",
+        "sponsor": "Maloy, Celeste [R-UT-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9965",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9965.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001228",
@@ -94,6 +115,15 @@
         "export_signed": "0",
         "first_signed": "2025-03-06",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "M001228",
+        "member": "Celeste Maloy",
+        "next": "stays",
+        "seat_id": "house-appropriations/M001228"
       }
     ],
     "ai-company-pac-payments": [
@@ -207,7 +237,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -221,7 +252,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -235,7 +267,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -249,7 +282,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -263,7 +297,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -278,7 +313,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -293,7 +329,35 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-20",
+        "project": "Public Safety Technology and Advance AI Project",
+        "recipient": "City of St. George",
+        "recipient_kind": "Local government",
+        "place": "City of St. George, UT",
+        "state": "UT",
+        "asked_by": "House and Senate",
+        "members": "Celeste Maloy",
+        "districts": "UT-02",
+        "bioguide": "M001228",
+        "party": "Republican",
+        "senators": "Curtis",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "bill",
+        "requests": "1",
+        "asked_usd": "1113368.00",
+        "house_bill_usd": "1113368.00",
+        "law_usd": "1134000.00",
+        "name_in_bill": "Public Safety Technology and Advance AI Project",
+        "member_url": "https://maloy.house.gov",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -327,6 +391,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001228",
+        "group": "Member",
+        "name": "Celeste Maloy",
+        "bioguide": "M001228",
+        "member_key": "maloy",
+        "party": "R",
+        "members": "1",
+        "total_usd": "35000.00",
+        "direct_usd": "35000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "35000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -1245,6 +1326,27 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875069954",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00842765/1993380/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00842765"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001228",
+        "member_key": "maloy",
+        "member": "Celeste Maloy",
+        "party": "R",
+        "state": "UT",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10081600",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081600.pdf"
       }
     ],
     "members-by-employers": [

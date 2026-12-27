@@ -1,0 +1,217 @@
+{
+ "card": "data-center-jobs",
+ "files_read": {
+  "data/tables/data-hosting-jobs-by-year.csv": "acc72eb0320235e7d4d71321c89a965dea2ad2e3ba89f6e9eebb6fae24adb9a8"
+ },
+ "texts": [
+  "Jobs in data hosting",
+  "Data hosting jobs are flat since 2023. Big tech’s building bill hit $378.7 billion",
+  "483,954",
+  "jobs at private hosting and data firms in 2025, after 486,208 in 2023",
+  "Jobs by year. Below each year: what five tech giants spent on buildings and machines",
+  "2022",
+  "$154.7 billion",
+  "467,130",
+  "2023",
+  "$148.8 billion",
+  "486,208",
+  "2024",
+  "$224.1 billion",
+  "483,804",
+  "2025",
+  "$378.7 billion",
+  "483,954",
+  "Bureau of Labor Statistics; the companies’ reports to the SEC.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "j25": {
+   "value": 483954,
+   "format": "int",
+   "shown": "483,954",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2025\"}"
+  },
+  "j24": {
+   "value": 483804,
+   "format": "int",
+   "shown": "483,804",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2024\"}"
+  },
+  "j23": {
+   "value": 486208,
+   "format": "int",
+   "shown": "486,208",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2023\"}"
+  },
+  "s25": {
+   "value": 378723000000,
+   "format": "b1",
+   "shown": "$378.7 billion",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of five_companies_spending_usd over rows where {\"year\": \"2025\"}"
+  },
+  "y23": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2023\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2025\"}"
+  },
+  "bar1.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar1.value": {
+   "value": 467130,
+   "format": "int",
+   "shown": "467,130",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2022\"}"
+  },
+  "bar1.sub": {
+   "value": "$154.7 billion",
+   "format": "raw",
+   "shown": "$154.7 billion",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column spending_shown"
+  },
+  "bar2.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar2.value": {
+   "value": 486208,
+   "format": "int",
+   "shown": "486,208",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2023\"}"
+  },
+  "bar2.sub": {
+   "value": "$148.8 billion",
+   "format": "raw",
+   "shown": "$148.8 billion",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column spending_shown"
+  },
+  "bar3.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar3.value": {
+   "value": 483804,
+   "format": "int",
+   "shown": "483,804",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2024\"}"
+  },
+  "bar3.sub": {
+   "value": "$224.1 billion",
+   "format": "raw",
+   "shown": "$224.1 billion",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column spending_shown"
+  },
+  "bar4.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column year"
+  },
+  "bar4.value": {
+   "value": 483954,
+   "format": "int",
+   "shown": "483,954",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of jobs over rows where {\"year\": \"2025\"}"
+  },
+  "bar4.sub": {
+   "value": "$378.7 billion",
+   "format": "raw",
+   "shown": "$378.7 billion",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column spending_shown"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "data-hosting-jobs-by-year",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

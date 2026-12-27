@@ -219,6 +219,78 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3410"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S4985",
+        "congress": "119",
+        "bill": "S. 4985",
+        "title": "Language Access for All Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-15",
+        "last_act": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "last_act_day": "2026-07-15",
+        "committee": "Senate Homeland Security and Governmental Affairs",
+        "sponsor_id": "K000394",
+        "sponsor": "Kim, Andy [D-NJ]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4985",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4985.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-S3410",
+        "congress": "119",
+        "bill": "S. 3410",
+        "title": "A bill to establish Federal agency technology and artificial intelligence talent teams to improve competitive service hiring practices, and for other purposes.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-12-10",
+        "last_act": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "last_act_day": "2025-12-10",
+        "committee": "Senate Homeland Security and Governmental Affairs",
+        "sponsor_id": "K000394",
+        "sponsor": "Kim, Andy [D-NJ]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3410",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3410.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-S2333/119-S12",
+        "congress": "118",
+        "old_id": "us-118-S2333",
+        "old_bill": "S. 2333",
+        "old_title": "Pandemic and All-Hazards Preparedness and Response Act",
+        "old_sponsor_id": "C001070",
+        "old_sponsor": "Sen. Casey, Robert P., Jr. [D-PA]",
+        "old_result": "Cleared a committee",
+        "old_introduced": "2023-07-18",
+        "new_id": "us-119-S12",
+        "new_bill": "S. 12",
+        "new_title": "Pandemic and All-Hazards Preparedness and Response Act",
+        "new_sponsor_id": "K000394",
+        "new_sponsor": "Sen. Kim, Andy [D-NJ]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-12-07",
+        "days_after": "703",
+        "found_by": "Same title",
+        "shared_percent": "32",
+        "sponsor_link": "Another member",
+        "new_ai_list": "no",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-s2333",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2333",
+        "new_url": "https://www.congress.gov/bill/119th-congress/senate-bill/12"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "K000394",
@@ -237,6 +309,36 @@
         "export_signed": "11",
         "first_signed": "2019-10-21",
         "rank_this_congress": "16"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-commerce-science-and-transportation",
+        "bioguide": "K000394",
+        "member": "Andy Kim",
+        "next": "stays",
+        "seat_id": "senate-commerce-science-and-transportation/K000394"
+      },
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "K000394",
+        "member": "Andy Kim",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/K000394"
+      },
+      {
+        "committee_id": "senate-homeland-security-and-governmental-affairs",
+        "bioguide": "K000394",
+        "member": "Andy Kim",
+        "next": "stays",
+        "seat_id": "senate-homeland-security-and-governmental-affairs/K000394"
+      },
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "K000394",
+        "member": "Andy Kim",
+        "next": "stays",
+        "seat_id": "senate-banking-housing-and-urban-affairs/K000394"
       }
     ],
     "ai-company-pac-payments": [
@@ -279,7 +381,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       },
       {
         "vote_id": "house-2024-244",
@@ -294,7 +397,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -309,7 +413,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -323,7 +428,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -337,7 +443,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -351,7 +458,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-09-29-pt1-PgS5132-K000394",
+        "name": "OpenAI",
+        "kind": "company",
+        "date": "2026-09-29",
+        "section": "Senate floor",
+        "bioguide": "K000394",
+        "member_key": "kim",
+        "member": "Andy Kim",
+        "party": "D",
+        "state": "NJ",
+        "mentions": "1",
+        "subject": "AI rules and risks",
+        "about": "warnings of AI firms and rules for AI",
+        "item_title": "LEGISLATIVE SESSION",
+        "page": "S5136",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-29/html/CREC-2026-09-29-pt1-PgS5132.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -513,6 +641,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "K000394",
+        "group": "Member",
+        "name": "Andy Kim",
+        "bioguide": "K000394",
+        "member_key": "kim",
+        "party": "D",
+        "members": "1",
+        "total_usd": "500.00",
+        "direct_usd": "0.00",
+        "joint_usd": "500.00",
+        "own_committees_usd": "500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-hearing": [

@@ -55,6 +55,8 @@ const spending = (() => {
   const sourceLinks=(urls,label)=>joined(list(urls).map((url,i)=>external(url,label+' '+(i+1),'textlink')));
   const reportDate=longDate(s.reports_through[0]), lastDate=longDate(s.reports_through.at(-1));
   const coverage='Reports through '+reportDate+', or '+lastDate+' for Abundant Future.';
+  const others='This series counts only committees that received money directly from Public First Action. AI committees outside it, such as Think Big and American Mission, also spent in 2026 races. '+
+    anchor('#/analysis/ai-committee-money-by-race','AI committees, race by race','textlink')+' is another table. It leaves out two committees counted here, Commonwealth Together PAC and UnidosUS Action PAC.';
   const scope=count(s.committees_with_lines)+' of the '+count(s.committee_count)+' committees that reported receipts from Public First Action have items here. '+coverage;
   const caution='The filings identify the spending committee and named candidate. They do not identify which donor’s money went to a particular ad.';
   const directOnly='Only receipts directly from Public First Action enter the share. Including later transfers between committees could count the same receipt again.';
@@ -209,7 +211,7 @@ const spending = (() => {
         ['Excluded from ranking',cash(s.omitted),itemsLink({status:'outside'},count(s.line_count-s.ranked_lines)+' items')+' · '+how('Reasons')],
         ['Qualifying total',cash(s.ranked),itemsLink({status:'ranked'},count(s.ranked_lines)+' items')+' · '+count(s.ranked_candidates)+' candidates']
       ])+
-      note(rankRule+' '+omitted+' '+how('See both adjusted totals'))+
+      note(others)+note(rankRule+' '+omitted+' '+how('See both adjusted totals'))+
       band('Candidate ranks')+controls+
       resultbar(rs.length,'of '+count(s.candidates)+' candidates',reset+download(C,rs,'Download candidates'))+
       (rs.length?caption((query.spender||query.side?'Side and spender filters select people by their original items. Amounts still cover every committee and side. ':'')+
@@ -262,7 +264,7 @@ const spending = (() => {
     return container(intro(name(r),esc(identity(r))+' · '+dates(r),[download(C,[r],'Candidate CSV')])+
       rankSummary(r)+note('The ranking includes '+count(+r.ranked_lines)+' of '+recordCount(r)+'.'+qualifier+' '+rankRule+' '+how('Ranking rules'))+
       band('Original and adjusted amounts')+bridge(amounts)+
-      note(allSides+' '+coverage+' '+caution)+
+      note(others)+note(allSides+' '+coverage+' '+caution)+
       (+r.refunded_usd||+r.disputed_usd?note(how('See the filings behind the adjustment')):'')+
       band('Excluded items')+omitTable(rs,r.candidate_id)+
       band('Who the filings name')+roles(r)+
@@ -412,7 +414,7 @@ const spending = (() => {
     }).join('');
     return container(intro(place(byId.get(r.candidate_ids[0]))+' race',
       esc(r.race)+' · '+wordCount(r.candidate_ids.length,'candidate')+' · '+coverage,[download(J,groups,'Race links CSV')])+
-      bridge(r)+note(cash(r.support)+' for candidates and '+cash(r.opposition)+' against them, using original amounts. '+
+      note(others)+bridge(r)+note(cash(r.support)+' for candidates and '+cash(r.opposition)+' against them by these committees, using original amounts. '+
         (r.refunded||r.disputed?how('Why the amounts differ'):''))+
       note('Seat on '+date(s.roster_date)+' · '+(host?to(mlink(host),host.name):esc(r.seat))+
         '. The amounts belong to the race. Only a row naming a person appears in that person’s spending total.')+

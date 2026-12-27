@@ -76,6 +76,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR7223",
+        "congress": "119",
+        "bill": "H.R. 7223",
+        "title": "Language Access for All Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-01-22",
+        "last_act": "Referred to the House Committee on Oversight and Government Reform.",
+        "last_act_day": "2026-01-22",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "M001188",
+        "sponsor": "Meng, Grace [D-NY-6]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7223",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7223.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001188",
@@ -94,6 +115,15 @@
         "export_signed": "6",
         "first_signed": "2019-02-27",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "M001188",
+        "member": "Grace Meng",
+        "next": "stays",
+        "seat_id": "house-appropriations/M001188"
       }
     ],
     "ai-company-pac-payments": [
@@ -399,7 +429,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -413,7 +444,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -427,7 +459,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -441,7 +474,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -455,7 +489,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -470,7 +505,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -485,7 +521,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -499,7 +536,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -513,7 +551,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -527,7 +566,74 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-11-19-pt1-PgE1168-4-M001188",
+        "name": "Google",
+        "kind": "company",
+        "date": "2024-11-19",
+        "section": "Extensions of Remarks",
+        "bioguide": "M001188",
+        "member_key": "meng",
+        "member": "Grace Meng",
+        "party": "D",
+        "state": "NY",
+        "mentions": "1",
+        "subject": "other",
+        "about": "tribute on women who start firms",
+        "item_title": "WOMEN'S ENTREPRENEURSHIP DAY 2024",
+        "page": "E1168",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-11-19/html/CREC-2024-11-19-pt1-PgE1168-4.htm"
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-751",
+        "project": "Queens College Center for Artificial Intelligence for Science (AI4Sci)",
+        "recipient": "Research Foundation of CUNY",
+        "recipient_kind": "College or university",
+        "place": "Queens, NY",
+        "state": "NY",
+        "asked_by": "House",
+        "members": "Grace Meng",
+        "districts": "NY-06",
+        "bioguide": "M001188",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "2000000.00",
+        "house_bill_usd": "773900.00",
+        "member_url": "https://meng.house.gov/services/community-project-funding-submissions",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
+      },
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-748",
+        "project": "Queensborough Artificial Intelligence Workforce and Faculty Innovation Initiative",
+        "recipient": "Research Foundation of CUNY",
+        "recipient_kind": "College or university",
+        "place": "Queens, NY",
+        "state": "NY",
+        "asked_by": "House",
+        "members": "Grace Meng",
+        "districts": "NY-06",
+        "bioguide": "M001188",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "3000000.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://meng.house.gov/services/community-project-funding-submissions",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -561,6 +667,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001188",
+        "group": "Member",
+        "name": "Grace Meng",
+        "bioguide": "M001188",
+        "member_key": "meng",
+        "party": "D",
+        "members": "1",
+        "total_usd": "17000.00",
+        "direct_usd": "17000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "17000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -1149,6 +1272,28 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609249908392353",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00516666/2015027/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00516666"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001188",
+        "member_key": "meng",
+        "member": "Grace Meng",
+        "party": "D",
+        "state": "NY",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "Intel",
+        "lines": "1",
+        "lines_spouse_or_child": "1",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10075835",
+        "report_type": "annual report",
+        "report_date": "2026-06-22",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075835.pdf"
       }
     ],
     "letter-signers": [

@@ -191,6 +191,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5388"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR7058",
+        "congress": "119",
+        "bill": "H.R. 7058",
+        "title": "Foreign Adversary AI Risk Assessment and Diplomacy Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2026-01-14",
+        "last_act": "Ordered to be Reported by the Yeas and Nays: 45 - 0.",
+        "last_act_day": "2026-03-26",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "B001322",
+        "sponsor": "Baumgartner, Michael [R-WA-5]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7058",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7058.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5388",
+        "congress": "119",
+        "bill": "H.R. 5388",
+        "title": "American Artificial Intelligence Leadership and Uniformity Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-09-16",
+        "last_act": "Referred to the Subcommittee on Oversight and Investigations.",
+        "last_act_day": "2025-12-19",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "B001322",
+        "sponsor": "Baumgartner, Michael [R-WA-5]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5388",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5388.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "B001322",
@@ -209,6 +249,29 @@
         "export_signed": "3",
         "first_signed": "2025-09-16",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "next": "stays",
+        "seat_id": "house-judiciary/B001322"
+      },
+      {
+        "committee_id": "house-education-and-workforce",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "next": "stays",
+        "seat_id": "house-education-and-workforce/B001322"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "B001322",
+        "member": "Michael Baumgartner",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/B001322"
       }
     ],
     "ai-company-pac-payments": [
@@ -418,7 +481,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -432,7 +496,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -446,7 +511,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -460,7 +526,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -474,7 +541,28 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-09-02-pt1-PgH3733-B001322",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-09-02",
+        "section": "House floor",
+        "bioguide": "B001322",
+        "member_key": "baumgartner",
+        "member": "Michael Baumgartner",
+        "party": "R",
+        "state": "WA",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "Chinese firms that lay undersea cables",
+        "item_title": "UNDERSEA CABLE CONTROL ACT",
+        "page": "H3734",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-09-02/html/CREC-2025-09-02-pt1-PgH3733.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -1379,6 +1467,28 @@
         "linkage_ids": "261504",
         "candidate_url": "https://www.fec.gov/data/candidate/H4WA05234/",
         "committee_url": "https://www.fec.gov/data/committee/C00870758/"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "B001322",
+        "member_key": "baumgartner",
+        "member": "Michael Baumgartner",
+        "party": "R",
+        "state": "WA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs",
+        "report_id": "10082778",
+        "report_type": "amendment",
+        "report_date": "2026-09-04",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082778.pdf"
       }
     ],
     "members-by-employers": [

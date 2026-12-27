@@ -63,6 +63,15 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "C001120",
+        "member": "Dan Crenshaw",
+        "next": "not in the next Congress",
+        "seat_id": "house-energy-and-commerce/C001120"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1903931-3250",
@@ -174,7 +183,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -188,7 +198,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -202,7 +213,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -216,7 +228,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -230,7 +243,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -245,7 +259,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -260,7 +275,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -274,7 +290,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -288,7 +305,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -302,7 +320,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -380,6 +399,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "C001120",
+        "group": "Member",
+        "name": "Dan Crenshaw",
+        "bioguide": "C001120",
+        "member_key": "crenshaw",
+        "party": "R",
+        "members": "1",
+        "total_usd": "3500.00",
+        "direct_usd": "3500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "3500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -666,6 +702,52 @@
         "pac_usd": "0.00",
         "lobbyists_usd": "500.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "C001120",
+        "member_key": "crenshaw",
+        "member": "Dan Crenshaw",
+        "party": "R",
+        "state": "TX",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce; Intelligence",
+        "note": "The index shows an extension and no report."
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031266",
+        "traveler": "Dan Crenshaw",
+        "traveler_role": "member",
+        "office": "Daniel Crenshaw",
+        "state": "TX",
+        "district": "02",
+        "bioguide": "C001120",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-26",
+        "end": "2025-06-02",
+        "days": "8",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "10602.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "12823.00",
+        "family_usd": "11281.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031266.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

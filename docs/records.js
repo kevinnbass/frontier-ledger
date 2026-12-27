@@ -294,7 +294,7 @@ function loadWider(){
   widePromise=new Promise((res,rej)=>{
     if(data.network){res();return;}
     const script=document.createElement('script');
-    script.src='./data/network.js';
+    script.src=typeof heldFacts==='function'&&heldFacts()?.network||'./data/network.js';  // whole under an index.html kept from before
     script.onload=()=>data.network?res():rej(new Error('Missing network data'));
     script.onerror=()=>{script.remove();rej(new Error('Could not load network data'));};
     document.head.append(script);

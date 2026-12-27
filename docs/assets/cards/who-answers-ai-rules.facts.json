@@ -1,9 +1,9 @@
 {
  "card": "who-answers-ai-rules",
  "files_read": {
-  "data/tables/ai-rule-commenters.csv": "d8dd8d5364baad3acd5f071b7c4952cd086f1645de114c5cc2d3fcae787ffeb9",
-  "data/tables/ai-rule-requests.csv": "30e7cb6542bc0217f63f720f2700aad92913bf0db87986fadec2504e8b845d92",
-  "data/tables/ai-rule-comments.csv": "88e02f777da47feda4d63e17f09ac455b44065c5f026996549fd3e115730f564"
+  "data/tables/ai-rule-commenters.csv": "0bf04bfe19b8edf23c9e9715f0929d24d999783067a9ee56971a73ef7ca49be3",
+  "data/tables/ai-rule-requests.csv": "d02fce2143ba9d31b23dcd8c3ef6a1a786c2ac47e46f127e7888668becb62d34",
+  "data/tables/ai-rule-comments.csv": "e8f9860e12badc530b00e79b31272e0fdc4e0e21fd3af9276b56fad854d95d3e"
  },
  "texts": [
   "Comments on federal rules",
@@ -34,7 +34,7 @@
   "Scale AI",
   "7",
   "Some comments may be missing.",
-  "Federal dockets and agency files. The full table covers more requests and holds 305 comments.",
+  "Federal dockets and agency files. The full table covers more requests and holds 317 comments.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -56,8 +56,8 @@
     "Scale AI",
     "Meta",
     "Cohere",
-    "AMD",
     "Andreessen Horowitz (a16z)",
+    "AMD",
     "Nvidia",
     "xAI"
    ],
@@ -130,9 +130,9 @@
    "arithmetic": "count of rows over rows where {\"fully_searched\": \"Yes\"}"
   },
   "comments": {
-   "value": 305,
+   "value": 317,
    "format": "int",
-   "shown": "305",
+   "shown": "317",
    "source": "ai-rule-comments",
    "rows": [
     "BIS-2022-0025-0041",
@@ -388,6 +388,18 @@
     "NITRD-AI-Policy-Network",
     "NITRD-Transluce",
     "NITRD-US-Chamber-of-Commerce",
+    "NITRD-IBM",
+    "NITRD-RedHat",
+    "NITRD-GitHub",
+    "NITRD-ScaleAI",
+    "NITRD-a16z",
+    "NITRD-BoozAllen",
+    "NITRD-ARI",
+    "NITRD-CAIP",
+    "NITRD-Encode",
+    "NITRD-OpenMined",
+    "NITRD-RAND",
+    "NITRD-BSA",
     "OSTP-TECH-2025-0067-0479",
     "OSTP-TECH-2025-0067-0504",
     "OSTP-TECH-2025-0067-0291",

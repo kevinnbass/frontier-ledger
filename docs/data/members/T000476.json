@@ -76,6 +76,59 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "116-S4393/117-S927",
+        "congress": "116",
+        "old_id": "us-116-S4393",
+        "old_bill": "S. 4393",
+        "old_title": "TEAM Act of 2020",
+        "old_sponsor_id": "T000476",
+        "old_sponsor": "Sen. Tillis, Thomas [R-NC]",
+        "old_result": "Cleared a committee",
+        "old_introduced": "2020-07-30",
+        "new_id": "us-117-S927",
+        "new_bill": "S. 927",
+        "new_title": "Toxic Exposure in the American Military Act",
+        "new_sponsor_id": "T000476",
+        "new_sponsor": "Sen. Tillis, Thomas [R-NC]",
+        "new_result": "No committee vote",
+        "new_introduced": "2021-03-23",
+        "days_after": "79",
+        "found_by": "Same title",
+        "shared_percent": "56",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "no",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-116-s4393",
+        "old_url": "https://www.congress.gov/bill/116th-congress/senate-bill/4393",
+        "new_url": "https://www.congress.gov/bill/117th-congress/senate-bill/927"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-S4393",
+        "congress": "116",
+        "bill": "S. 4393",
+        "title": "TEAM Act of 2020",
+        "sponsor_id": "T000476",
+        "sponsor": "Sen. Tillis, Thomas [R-NC]",
+        "result": "Cleared a committee",
+        "came_back": "yes",
+        "first_as": "H.R. 2127",
+        "first_id": "us-117-HR2127",
+        "first_day": "2021-03-23",
+        "days_after": "79",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Less far",
+        "ai_again": "no",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/4393"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "T000476",
@@ -94,6 +147,22 @@
         "export_signed": "5",
         "first_signed": "2020-07-30",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-judiciary",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "next": "not in the next Congress",
+        "seat_id": "senate-judiciary/T000476"
+      },
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "T000476",
+        "member": "Thom Tillis",
+        "next": "not in the next Congress",
+        "seat_id": "senate-banking-housing-and-urban-affairs/T000476"
       }
     ],
     "ai-company-pac-payments": [
@@ -450,7 +519,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [

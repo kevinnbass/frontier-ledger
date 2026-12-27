@@ -153,6 +153,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6461"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR6461",
+        "congress": "119",
+        "bill": "H.R. 6461",
+        "title": "READ AI Models Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2025-12-04",
+        "last_act": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 35 - 0.",
+        "last_act_day": "2026-06-25",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "M001238",
+        "sponsor": "McBride, Sarah [D-DE-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6461",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6461.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001238",
@@ -171,6 +192,22 @@
         "export_signed": "3",
         "first_signed": "2025-04-01",
         "rank_this_congress": "73"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "M001238",
+        "member": "Sarah McBride",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/M001238"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "M001238",
+        "member": "Sarah McBride",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/M001238"
       }
     ],
     "ai-company-pac-payments": [
@@ -260,7 +297,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -274,7 +312,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -288,7 +327,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -302,7 +342,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -316,7 +357,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -394,6 +436,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001238",
+        "group": "Member",
+        "name": "Sarah McBride",
+        "bioguide": "M001238",
+        "member_key": "mcbride",
+        "party": "D",
+        "members": "1",
+        "total_usd": "21000.00",
+        "direct_usd": "21000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "21000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1296,6 +1355,28 @@
         "fec_image_url": "https://docquery.fec.gov/pdf/699/202611129945404699/202611129945404699.pdf",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00843763/2047377/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00843763"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001238",
+        "member_key": "mcbride",
+        "member": "Sarah McBride",
+        "party": "D",
+        "state": "DE",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Foreign Affairs",
+        "report_id": "10077854",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077854.pdf"
       }
     ],
     "letter-signers": [

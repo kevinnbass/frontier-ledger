@@ -1,0 +1,365 @@
+{
+ "card": "who-licenses-ai-chip-exports",
+ "files_read": {
+  "data/tables/ai-chip-post-nominations.csv": "0fe84c505368e7d6cf3a1e203c4fc2a963532db12184a1af0cb6de11110b68ab",
+  "data/tables/ai-chip-posts.csv": "5fa8ec6ed459ea98bf0df8e7ee0ffd52eecb6cb0e52e3beee782f66b01870aa1"
+ },
+ "texts": [
+  "AI and chip posts",
+  "Export license post: two nominees since January 2025, none confirmed by Dec. 25, 2026",
+  "0 of 2",
+  "nominees confirmed for the post that oversees export licenses, January 2025 to Dec. 25, 2026. The last confirmation was on Dec. 14, 2021.",
+  "Post",
+  "Nominee",
+  "Result",
+  "Commerce secretary",
+  "Howard Lutnick",
+  "Confirmed Feb. 18, 2025",
+  "Export bureau chief",
+  "Jeffrey Kessler",
+  "Confirmed March 13, 2025",
+  "Export licenses",
+  "Landon Heid",
+  "Withdrawn Sept. 10, 2025",
+  "Export licenses",
+  "Abby Warren",
+  "Waiting on Dec. 25, 2026",
+  "Export enforcement",
+  "David Peters",
+  "Confirmed Oct. 7, 2025",
+  "Science office director",
+  "Michael Kratsios",
+  "Confirmed March 25, 2025",
+  "Standards chief",
+  "Arvind Raman",
+  "Returned unconfirmed Jan. 3, 2026",
+  "Standards chief",
+  "Arvind Raman",
+  "Confirmed May 18, 2026",
+  "U.S. Senate nomination and vote lists, through Dec. 25, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n2": {
+   "value": 2,
+   "format": "words",
+   "shown": "two",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn25-17",
+    "119-pn937-10"
+   ],
+   "arithmetic": "count of rows over rows where {\"post_id\": \"export-licenses\", \"congress\": \"119\"}"
+  },
+  "day": {
+   "value": "2026-12-25",
+   "format": "date",
+   "shown": "Dec. 25, 2026",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "117-pn78-15",
+    "117-pn870",
+    "117-pn943",
+    "117-pn1047",
+    "117-pn78-12",
+    "117-pn2267",
+    "117-pn909",
+    "117-pn1545",
+    "119-pn11-9",
+    "119-pn22-12",
+    "119-pn25-17",
+    "119-pn937-10",
+    "119-pn129-11",
+    "119-pn13-8",
+    "119-pn585-6",
+    "119-pn730-54"
+   ],
+   "arithmetic": "largest of state_on"
+  },
+  "z": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "ai-chip-post-nominations",
+   "rows": [],
+   "arithmetic": "count of rows over rows where {\"post_id\": \"export-licenses\", \"congress\": \"119\", \"outcome\": \"Confirmed\"}"
+  },
+  "kd": {
+   "value": "2021-12-14",
+   "format": "date",
+   "shown": "Dec. 14, 2021",
+   "source": "ai-chip-posts",
+   "rows": [
+    "export-licenses"
+   ],
+   "arithmetic": "the one value of last_confirmed_day over rows where {\"post_id\": \"export-licenses\"}"
+  },
+  "y0": {
+   "value": "2025-01-20",
+   "format": "year",
+   "shown": "2025",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn11-9"
+   ],
+   "arithmetic": "the one value of sent over rows where {\"nomination_id\": \"119-pn11-9\"}"
+  },
+  "r1.post_short": {
+   "value": "Commerce secretary",
+   "format": "raw",
+   "shown": "Commerce secretary",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn11-9"
+   ],
+   "arithmetic": "column post_short of row 1 in the table's order"
+  },
+  "r1.nominee": {
+   "value": "Howard Lutnick",
+   "format": "raw",
+   "shown": "Howard Lutnick",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn11-9"
+   ],
+   "arithmetic": "column nominee of row 1 in the table's order"
+  },
+  "r1.result_in_words": {
+   "value": "Confirmed Feb. 18, 2025",
+   "format": "raw",
+   "shown": "Confirmed Feb. 18, 2025",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn11-9"
+   ],
+   "arithmetic": "column result_in_words of row 1 in the table's order"
+  },
+  "r2.post_short": {
+   "value": "Export bureau chief",
+   "format": "raw",
+   "shown": "Export bureau chief",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn22-12"
+   ],
+   "arithmetic": "column post_short of row 2 in the table's order"
+  },
+  "r2.nominee": {
+   "value": "Jeffrey Kessler",
+   "format": "raw",
+   "shown": "Jeffrey Kessler",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn22-12"
+   ],
+   "arithmetic": "column nominee of row 2 in the table's order"
+  },
+  "r2.result_in_words": {
+   "value": "Confirmed March 13, 2025",
+   "format": "raw",
+   "shown": "Confirmed March 13, 2025",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn22-12"
+   ],
+   "arithmetic": "column result_in_words of row 2 in the table's order"
+  },
+  "r3.post_short": {
+   "value": "Export licenses",
+   "format": "raw",
+   "shown": "Export licenses",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn25-17"
+   ],
+   "arithmetic": "column post_short of row 3 in the table's order"
+  },
+  "r3.nominee": {
+   "value": "Landon Heid",
+   "format": "raw",
+   "shown": "Landon Heid",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn25-17"
+   ],
+   "arithmetic": "column nominee of row 3 in the table's order"
+  },
+  "r3.result_in_words": {
+   "value": "Withdrawn Sept. 10, 2025",
+   "format": "raw",
+   "shown": "Withdrawn Sept. 10, 2025",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn25-17"
+   ],
+   "arithmetic": "column result_in_words of row 3 in the table's order"
+  },
+  "r4.post_short": {
+   "value": "Export licenses",
+   "format": "raw",
+   "shown": "Export licenses",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn937-10"
+   ],
+   "arithmetic": "column post_short of row 4 in the table's order"
+  },
+  "r4.nominee": {
+   "value": "Abby Warren",
+   "format": "raw",
+   "shown": "Abby Warren",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn937-10"
+   ],
+   "arithmetic": "column nominee of row 4 in the table's order"
+  },
+  "r4.result_in_words": {
+   "value": "Waiting on Dec. 25, 2026",
+   "format": "raw",
+   "shown": "Waiting on Dec. 25, 2026",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn937-10"
+   ],
+   "arithmetic": "column result_in_words of row 4 in the table's order"
+  },
+  "r5.post_short": {
+   "value": "Export enforcement",
+   "format": "raw",
+   "shown": "Export enforcement",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn129-11"
+   ],
+   "arithmetic": "column post_short of row 5 in the table's order"
+  },
+  "r5.nominee": {
+   "value": "David Peters",
+   "format": "raw",
+   "shown": "David Peters",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn129-11"
+   ],
+   "arithmetic": "column nominee of row 5 in the table's order"
+  },
+  "r5.result_in_words": {
+   "value": "Confirmed Oct. 7, 2025",
+   "format": "raw",
+   "shown": "Confirmed Oct. 7, 2025",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn129-11"
+   ],
+   "arithmetic": "column result_in_words of row 5 in the table's order"
+  },
+  "r6.post_short": {
+   "value": "Science office director",
+   "format": "raw",
+   "shown": "Science office director",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn13-8"
+   ],
+   "arithmetic": "column post_short of row 6 in the table's order"
+  },
+  "r6.nominee": {
+   "value": "Michael Kratsios",
+   "format": "raw",
+   "shown": "Michael Kratsios",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn13-8"
+   ],
+   "arithmetic": "column nominee of row 6 in the table's order"
+  },
+  "r6.result_in_words": {
+   "value": "Confirmed March 25, 2025",
+   "format": "raw",
+   "shown": "Confirmed March 25, 2025",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn13-8"
+   ],
+   "arithmetic": "column result_in_words of row 6 in the table's order"
+  },
+  "r7.post_short": {
+   "value": "Standards chief",
+   "format": "raw",
+   "shown": "Standards chief",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn585-6"
+   ],
+   "arithmetic": "column post_short of row 7 in the table's order"
+  },
+  "r7.nominee": {
+   "value": "Arvind Raman",
+   "format": "raw",
+   "shown": "Arvind Raman",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn585-6"
+   ],
+   "arithmetic": "column nominee of row 7 in the table's order"
+  },
+  "r7.result_in_words": {
+   "value": "Returned unconfirmed Jan. 3, 2026",
+   "format": "raw",
+   "shown": "Returned unconfirmed Jan. 3, 2026",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn585-6"
+   ],
+   "arithmetic": "column result_in_words of row 7 in the table's order"
+  },
+  "r8.post_short": {
+   "value": "Standards chief",
+   "format": "raw",
+   "shown": "Standards chief",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn730-54"
+   ],
+   "arithmetic": "column post_short of row 8 in the table's order"
+  },
+  "r8.nominee": {
+   "value": "Arvind Raman",
+   "format": "raw",
+   "shown": "Arvind Raman",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn730-54"
+   ],
+   "arithmetic": "column nominee of row 8 in the table's order"
+  },
+  "r8.result_in_words": {
+   "value": "Confirmed May 18, 2026",
+   "format": "raw",
+   "shown": "Confirmed May 18, 2026",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn730-54"
+   ],
+   "arithmetic": "column result_in_words of row 8 in the table's order"
+  },
+  "marked": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-chip-post-nominations",
+   "rows": [
+    "119-pn11-9",
+    "119-pn22-12",
+    "119-pn25-17",
+    "119-pn937-10",
+    "119-pn129-11",
+    "119-pn13-8",
+    "119-pn585-6",
+    "119-pn730-54"
+   ],
+   "arithmetic": "count of rows whose nomination_id is a nomination_id of ai-chip-post-nominations where {\"post_id\": \"export-licenses\", \"congress\": \"119\"}"
+  }
+ }
+}

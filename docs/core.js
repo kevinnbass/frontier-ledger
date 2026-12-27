@@ -81,6 +81,28 @@ const wordCount=(num,noun,plural=noun+'s')=>count(num)+' '+(num===1?noun:plural)
 const tidy = text => text.trim().replace(/\s+/g,' ');
 const norm = s => tidy(String(s??'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’"“”]/g,'').replace(/[^a-z0-9]+/g,' '));
 const matches=(target,query)=>!query||norm(query).split(' ').every(t=>target.includes(t));
+// Search: a word counts where a word of the text begins with it; its singular and plural as whole words. [ending, instead, shortest word]
+const wordEnds=[['lyses','lysis',8],['ies','y',6],['sses','ss',6],['shes','sh',6],['ches','ch',6],['xes','x',5],['s','',4]];
+const wholeWords=/^(news|times|texas|series|does|goods|always)$|[sui]s$/;
+function singular(w){
+  if(w==='ads')return 'ad';
+  const e=!wholeWords.test(w)&&wordEnds.find(([end,,least])=>w.length>=least&&w.endsWith(end));
+  return e?w.slice(0,w.length-e[0].length)+e[1]:w;
+}
+const pluralOf=w=>/lysis$/.test(w)?w.slice(0,-2)+'es':/[^aeiou]y$/.test(w)?w.slice(0,-1)+'ies':w+(/(s|x|z|ch|sh)$/.test(w)?'es':'s');
+// the word as typed, the beginnings that count for it
+const alike=[[/^licen[cs]/,['licenc','licens']],[/^donat/,['donat','gift']],[/^stock/,['stock','trade']],[/^datacent/,['data cent']],[/^lobb(y|ies|ied|ying)$/,['lobb']]];
+const searchWords=query=>norm(query).replace(/\brevolving door\b/,'government posts').split(' ').map(t=>{
+  const a=alike.find(([w])=>w.test(t)),s=singular(t);
+  return a?a[1].map(x=>' '+x):[' '+t,' '+s+' ',' '+pluralOf(s)+' '];
+});
+const hasWord=(target,forms)=>{const t=' '+target+' ';return forms.some(f=>t.includes(f));};
+const finds=(target,query)=>!query||searchWords(query).every(f=>hasWord(target,f));
+function firstSentence(s){
+  for(const m of s.matchAll(/[.!?](?= [A-Z“])/g))if(!/(^|[^A-Za-z])([A-Z]|Jan|Feb|Aug|Sept|Oct|Nov|Dec|Reps?|Sens?|No|St|Dr|Inc|Corp)$/.test(s.slice(0,m.index)))return s.slice(0,m.index+1);
+  return s;
+}
+const searchButton=q=>`<button class="btn primary" data-action="search" data-q="${esc(q||'')}">Search the site</button>`;
 const titleName=str=>str.toLowerCase().replace(/(^|[\s\-'])\p{L}/gu,x=>x.toUpperCase()).replace(/\b(Ii|Iii|Iv|Pac|Llc|Afl|Cio|Ai|Dc|Usa|Us|Gop|Ny|Ma|Ca|Tx|Va|Nj|Dnc|Rnc)\b/g,w=>w.toUpperCase()).replace(/ (For|And|Of|The)(?= )/g,w=>w.toLowerCase()).replace(/\bMc[a-z]/g,w=>'Mc'+w[2].toUpperCase());
 const shortSeat=m=>m.chamber==='Senate'?m.state:m.seat.replace('-00','-AL');
 const district=m=>m.chamber==='Senate'?'Senate':m.seat.endsWith('-00')?'House at large':'House District '+Number(m.seat.split('-')[1]);
@@ -224,6 +246,9 @@ function face(m,size=42,lazy=true){
 function party(m){return `<span class="party ${m.party}" title="${parties[m.party]||''}">${esc(m.party)}</span>`;}
 const moneyCell=n=>n===0?'<span class="muted">$0</span>':cash(n);
 const badge=(c,tag=chan[c])=>`<span class="channel ${c}">${esc(tag)}</span>`;
+// One mark for every ranked amount of the site (style.css, .bar): the bar without a track, its value at its end. barRoom leaves the room of the longest value.
+const barMark=(n,max,text,tag='b',cls='')=>`<span class="bar"><i aria-hidden="true" style="width:${width(n,max)}"></i><${tag}${cls?` class="${cls}"`:''}>${text}</${tag}></span>`;
+const barRoom=texts=>`--v:${Math.max(4,...texts.map(t=>String(t).length))+1}ch`;
 const stamp=s=>`<span class="eyebrow">${esc(s)}</span>`;
 const subline=m=>`<span class="partyline">${party(m)}<span>${esc(shortSeat(m))}</span></span>`;
 const external=(url,label,cls='')=>`<a class="external ${cls}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}${icon('external',14)}</a>`;
@@ -242,6 +267,8 @@ function href(path,values={}){
 }
 function link(path,title,cls='',q={}){return `<a class="${cls}" href="${esc(href(path,q))}">${esc(title)}</a>`;}
 const mlink=(m,query={})=>href('member/'+m.key,query);
+// The page with the words of a bill (billtext.js), named only for a bill that data/bill-text/map.js holds
+const wordsLink=key=>{const i=key.lastIndexOf('-');return (' '+(data.billwords?.[key.slice(0,i)]||'')).includes(' '+key.slice(i+1)+'.')?`<p class="note">${link('bill-text/'+key.replaceAll('?','%3F'),'Its words, sentence by sentence','textlink')}</p>`:'';};
 const plink=p=>href('committee/'+p.id);
 const dlink=d=>href('donor/'+d.id);
 const rlink=r=>href('recipient/'+r.id);
@@ -292,6 +319,7 @@ const sections=[
   {path:'chips',label:'Chips',scope:['industry'],owns:'chips'},
   {path:'release',label:'Rules',scope:['industry'],alias:true,owns:'release'},
   {path:'bills',label:'Bills in Congress',scope:['industry'],alias:true,owns:'bills bill'},
+  {path:'state-bills',label:'State bills',scope:['industry'],scoped:true,owns:'state-bills state-bill bill-text',tabs:[{path:'state-bills',label:'State bills',line:()=>'Bills, rules and orders of the states on AI'},{path:'bill-text',label:'Bill text',line:()=>'Where each sentence on AI came from'}]},
   {path:'people',label:'People',scope:['network'],owns:'people person'},{path:'organizations',label:'Organizations',scope:['network'],owns:'organizations organization'},
   {path:'analysis',label:'Analysis',scope:['network','industry'],owns:'analysis release'},{path:'methodology',label:'Methodology',scope:['network','industry'],owns:'methodology'}];
 // Two scopes of one site, chosen at the top left beside the wordmark. A section belongs to one scope or both; an alias section (Rules, Bills
@@ -307,6 +335,7 @@ function pageScope(p=page,was=siteScope){
   if(p==='industry')return 'industry';
   // a story about one company and every card-set page are in the network scope
   // a short analysis (briefs.js) of one set selects that scope; one of both sets keeps the scope
+  if(p==='analysis'&&p===page&&!param&&Object.hasOwn(scopes,query.side||''))return query.side;
   if(p==='analysis'&&p===page&&param&&typeof briefScope==='function'&&briefScope(param))return briefScope(param)==='both'?was:briefScope(param);
   if(p==='analysis'&&p===page&&param&&!industryStories.includes(param))return 'network';
   const owners=sections.filter(s=>s.owns.split(' ').includes(p));
@@ -473,10 +502,9 @@ function topList(rows,c,options={}){
   if(!rows.length)return empty('No positive amounts in this selection');
   const val=options.value||((m)=>m.totals[c]);
   const max=val(rows[0]);
-  return `<ol class="toplist ${c}">${rows.map((m,i)=>`<li><a href="${esc(mlink(m))}">
+  return `<ol class="toplist ${c}" style="${barRoom(rows.map(m=>cash(val(m))))}">${rows.map((m,i)=>`<li><a href="${esc(mlink(m))}">
     ${marker(i+1)}${face(m,44)}<span class="top-name"><strong>${esc(m.name)}</strong><small>${esc(partySeat(m))} · ${m.chamber}</small></span>
-    <span class="chartbar" aria-hidden="true"><i style="width:${width(val(m),max)}"></i></span>
-    <strong class="top-value">${cash(val(m))}</strong></a></li>`).join('')}</ol>`;
+    ${barMark(val(m),max,cash(val(m)),'strong','top-value')}</a></li>`).join('')}</ol>`;
 }
 function rowLink(href){return `data-dest="${esc(href)}"`;}
 function sortable(label,key,def='employee',cls='moneycol'){

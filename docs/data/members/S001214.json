@@ -32,6 +32,46 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10606",
+        "congress": "119",
+        "bill": "H.R. 10606",
+        "title": "FLAFO Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-24",
+        "last_act": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-09-24",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "S001214",
+        "sponsor": "Steube, W. Gregory [R-FL-17]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10606",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10606.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HRES1411",
+        "congress": "119",
+        "bill": "H.Res. 1411",
+        "title": "Providing for consideration of the bill (H.R. 2162) to provide for the protection of the integrity of honey marketed in the United States, and for other purposes.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-06-30",
+        "last_act": "Motion to Discharge Committee filed by Mr. Steube. Petition No: 119-26. ( Discharge petition text with signatures.)",
+        "last_act_day": "2026-07-22",
+        "committee": "House Rules",
+        "sponsor_id": "S001214",
+        "sponsor": "Steube, W. Gregory [R-FL-17]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1411",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hres/BILLSTATUS-119hres1411.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "S001214",
@@ -52,6 +92,15 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-ways-and-means",
+        "bioguide": "S001214",
+        "member": "W. Gregory Steube",
+        "next": "stays",
+        "seat_id": "house-ways-and-means/S001214"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -65,7 +114,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -79,7 +129,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -93,7 +144,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -107,7 +159,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -121,7 +174,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -136,7 +190,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -151,7 +206,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -165,7 +221,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -179,7 +236,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -193,7 +251,50 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "member": "W. Gregory Steube",
+        "party": "R",
+        "state": "FL",
+        "voted_no": "3",
+        "voted_yes": "3",
+        "votes_cast": "6",
+        "did_not_vote": "1",
+        "shortcut_no": "195",
+        "shortcut_votes_cast": "629",
+        "shortcut_no_pct": "31.0",
+        "no_on": "Remote Access Security Act; Consumer Safety Technology Act; AI Training Act",
+        "no_on_bills": "H.R. 2683; H.R. 1770; S. 2551"
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-815",
+        "project": "University of South Florida Veterans AI Accelerator Project",
+        "recipient": "University of South Florida",
+        "recipient_kind": "College or university",
+        "place": "Tampa, FL",
+        "state": "FL",
+        "asked_by": "House",
+        "members": "W. Steube",
+        "districts": "FL-17",
+        "bioguide": "S001214",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "3750000.00",
+        "house_bill_usd": "938000.00",
+        "member_url": "https://steube.house.gov/appropriations-requests-fl-17/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -250,6 +351,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "S001214",
+        "group": "Member",
+        "name": "W. Gregory Steube",
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "party": "R",
+        "members": "1",
+        "total_usd": "3500.00",
+        "direct_usd": "3500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "3500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -492,6 +610,28 @@
         "pac_usd": "0.00",
         "lobbyists_usd": "0.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S001214",
+        "member_key": "steube",
+        "member": "W. Gregory Steube",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Intelligence",
+        "report_id": "10075309",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075309.pdf"
       }
     ],
     "members-by-employers": [

@@ -107,6 +107,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3387"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-SRES918",
+        "congress": "119",
+        "bill": "S.Res. 918",
+        "title": "A resolution establishing the Select Committee on Artificial Intelligence.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-29",
+        "last_act": "Referred to the Committee on Rules and Administration. (text: CR S5172-5174)",
+        "last_act_day": "2026-09-29",
+        "committee": "Senate Rules and Administration",
+        "sponsor_id": "G000574",
+        "sponsor": "Gallego, Ruben [D-AZ]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/918",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres918.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-S2495",
+        "congress": "119",
+        "bill": "S. 2495",
+        "title": "Keep Call Centers in America Act of 2025",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-07-29",
+        "last_act": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "last_act_day": "2025-07-29",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "sponsor_id": "G000574",
+        "sponsor": "Gallego, Ruben [D-AZ]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2495",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2495.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "G000574",
@@ -125,6 +165,22 @@
         "export_signed": "8",
         "first_signed": "2019-09-11",
         "rank_this_congress": "237"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-homeland-security-and-governmental-affairs",
+        "bioguide": "G000574",
+        "member": "Ruben Gallego",
+        "next": "stays",
+        "seat_id": "senate-homeland-security-and-governmental-affairs/G000574"
+      },
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "G000574",
+        "member": "Ruben Gallego",
+        "next": "stays",
+        "seat_id": "senate-banking-housing-and-urban-affairs/G000574"
       }
     ],
     "ai-company-pac-payments": [
@@ -527,7 +583,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       },
       {
         "vote_id": "house-2024-244",
@@ -542,7 +599,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -557,7 +615,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -571,7 +630,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -585,7 +645,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -599,7 +660,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -677,6 +739,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "G000574",
+        "group": "Member",
+        "name": "Ruben Gallego",
+        "bioguide": "G000574",
+        "member_key": "gallego",
+        "party": "D",
+        "members": "1",
+        "total_usd": "320.00",
+        "direct_usd": "320.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "320.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-hearing": [

@@ -96,6 +96,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6159"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9323",
+        "congress": "119",
+        "bill": "H.R. 9323",
+        "title": "Department of Advanced Technology and Artificial Intelligence Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-06-15",
+        "last_act": "Referred to the House Committee on Oversight and Government Reform.",
+        "last_act_day": "2026-06-15",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "R000620",
+        "sponsor": "Rivas, Luz M. [D-CA-29]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9323",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9323.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6159",
+        "congress": "119",
+        "bill": "H.R. 6159",
+        "title": "AI for ALL Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-11-19",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2025-11-19",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "R000620",
+        "sponsor": "Rivas, Luz M. [D-CA-29]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6159",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6159.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "R000620",
@@ -114,6 +154,15 @@
         "export_signed": "0",
         "first_signed": "2025-11-19",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "R000620",
+        "member": "Luz M. Rivas",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/R000620"
       }
     ],
     "ai-company-pac-payments": [
@@ -251,7 +300,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -265,7 +315,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -279,7 +330,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -293,7 +345,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -307,7 +360,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -588,6 +642,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "party": "D",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "report_id": "10081225",
+        "report_type": "annual report",
+        "report_date": "2026-08-03",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081225.pdf"
       }
     ],
     "letter-signers": [

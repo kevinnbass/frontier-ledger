@@ -43,6 +43,75 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-HR6149",
+        "congress": "118",
+        "bill": "H.R. 6149",
+        "title": "Protecting Kids on Social Media Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-11-01",
+        "last_act": "Referred to the Subcommittee on Innovation, Data, and Commerce.",
+        "last_act_day": "2023-11-03",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "J000307",
+        "sponsor": "James, John [R-MI-10]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6149",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr6149.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-S4375/119-HR2444",
+        "congress": "118",
+        "old_id": "us-118-S4375",
+        "old_bill": "S. 4375",
+        "old_title": "Promoting Resilient Supply Chains Act of 2024",
+        "old_sponsor_id": "C000127",
+        "old_sponsor": "Sen. Cantwell, Maria [D-WA]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-05-21",
+        "new_id": "us-119-HR2444",
+        "new_bill": "H.R. 2444",
+        "new_title": "Promoting Resilient Supply Chains Act of 2025",
+        "new_sponsor_id": "J000307",
+        "new_sponsor": "Rep. James, John [R-MI-10]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2025-03-27",
+        "days_after": "83",
+        "found_by": "Same title",
+        "shared_percent": "42",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "no",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Waits for a signature",
+        "family_id": "family-118-s4375",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4375",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/2444"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR6149",
+        "congress": "118",
+        "bill": "H.R. 6149",
+        "title": "Protecting Kids on Social Media Act",
+        "sponsor_id": "J000307",
+        "sponsor": "Rep. James, John [R-MI-10]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6149"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "J000307",
@@ -61,6 +130,15 @@
         "export_signed": "1",
         "first_signed": "2023-11-01",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "J000307",
+        "member": "John James",
+        "next": "not in the next Congress",
+        "seat_id": "house-energy-and-commerce/J000307"
       }
     ],
     "ai-company-pac-payments": [
@@ -151,7 +229,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -165,7 +244,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -179,7 +259,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -193,7 +274,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -207,7 +289,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -222,7 +305,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -237,7 +321,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -441,6 +526,28 @@
         "group": "Energy and Commerce",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "10076053",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076053.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

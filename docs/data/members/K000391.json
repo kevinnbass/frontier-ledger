@@ -317,6 +317,23 @@
         "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/8763"
       }
     ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-HR8763",
+        "congress": "116",
+        "bill": "H.R. 8763",
+        "title": "To direct the Director of National Intelligence to award contracts or grants, or enter into transactions other than contracts, to encourage …",
+        "sponsor_id": "K000391",
+        "sponsor": "Rep. Krishnamoorthi, Raja [D-IL-8]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "inside_law": "H.R. 133, Public Law 116-260",
+        "inside_law_percent": "100",
+        "inside_law_of": "Its own Congress",
+        "inside_law_day": "2020-12-27",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/8763"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "K000391",
@@ -335,6 +352,15 @@
         "export_signed": "14",
         "first_signed": "2018-01-18",
         "rank_this_congress": "86"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "K000391",
+        "member": "Raja Krishnamoorthi",
+        "next": "not in the next Congress",
+        "seat_id": "house-oversight-and-government-reform/K000391"
       }
     ],
     "ai-company-pac-payments": [
@@ -593,7 +619,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -607,7 +634,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -621,7 +649,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -635,7 +664,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -649,7 +679,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -664,7 +695,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -679,7 +711,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -693,7 +726,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -707,7 +741,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -721,7 +756,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2026-12-21-pt1-PgH8119-K000391",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-21",
+        "section": "House floor",
+        "bioguide": "K000391",
+        "member_key": "krishnamoorthi",
+        "member": "Raja Krishnamoorthi",
+        "party": "D",
+        "state": "IL",
+        "mentions": "1",
+        "subject": "chips to China",
+        "about": "a bill on export controls",
+        "item_title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+        "page": "H8131",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -799,6 +855,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "K000391",
+        "group": "Member",
+        "name": "Raja Krishnamoorthi",
+        "bioguide": "K000391",
+        "member_key": "krishnamoorthi",
+        "party": "D",
+        "members": "1",
+        "total_usd": "37035.00",
+        "direct_usd": "35035.00",
+        "joint_usd": "2000.00",
+        "own_committees_usd": "37035.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -2301,6 +2374,29 @@
         "pac_usd": "0.00",
         "lobbyists_usd": "500.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "K000391",
+        "member_key": "krishnamoorthi",
+        "member": "Raja Krishnamoorthi",
+        "party": "D",
+        "state": "IL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Intelligence; Select Committee on China",
+        "report_id": "10074805",
+        "report_type": "annual report",
+        "report_date": "2026-08-03",
+        "how_read": "text",
+        "note": "Lists stock of a private company, which does not count as shares of a publicly traded company.",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074805.pdf"
       }
     ],
     "letter-signers": [

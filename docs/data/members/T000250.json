@@ -98,6 +98,124 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3312"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-S3312",
+        "congress": "118",
+        "bill": "S. 3312",
+        "title": "Artificial Intelligence Research, Innovation, and Accountability Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2023-11-15",
+        "last_act": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 723.",
+        "last_act_day": "2024-12-18",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "sponsor_id": "T000250",
+        "sponsor": "Thune, John [R-SD]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3312",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s3312.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "116-S2763/117-S2024",
+        "congress": "116",
+        "old_id": "us-116-S2763",
+        "old_bill": "S. 2763",
+        "old_title": "Filter Bubble Transparency Act",
+        "old_sponsor_id": "T000250",
+        "old_sponsor": "Sen. Thune, John [R-SD]",
+        "old_result": "No committee vote",
+        "old_introduced": "2019-10-31",
+        "new_id": "us-117-S2024",
+        "new_bill": "S. 2024",
+        "new_title": "Filter Bubble Transparency Act",
+        "new_sponsor_id": "T000250",
+        "new_sponsor": "Sen. Thune, John [R-SD]",
+        "new_result": "No committee vote",
+        "new_introduced": "2021-06-10",
+        "days_after": "158",
+        "found_by": "Same title",
+        "shared_percent": "100",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-116-s2763",
+        "old_url": "https://www.congress.gov/bill/116th-congress/senate-bill/2763",
+        "new_url": "https://www.congress.gov/bill/117th-congress/senate-bill/2024"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S3312",
+        "congress": "118",
+        "bill": "S. 3312",
+        "title": "Artificial Intelligence Research, Innovation, and Accountability Act of 2024",
+        "sponsor_id": "T000250",
+        "sponsor": "Sen. Thune, John [R-SD]",
+        "result": "Cleared a committee",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3312"
+      },
+      {
+        "measure_id": "us-117-S4409",
+        "congress": "117",
+        "bill": "S. 4409",
+        "title": "Political BIAS Emails Act of 2022",
+        "sponsor_id": "T000250",
+        "sponsor": "Sen. Thune, John [R-SD]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 5495",
+        "first_id": "us-118-HR5495",
+        "first_day": "2023-09-14",
+        "days_after": "254",
+        "same_sponsor_again": "no",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/senate-bill/4409"
+      },
+      {
+        "measure_id": "us-117-S2024",
+        "congress": "117",
+        "bill": "S. 2024",
+        "title": "Filter Bubble Transparency Act",
+        "sponsor_id": "T000250",
+        "sponsor": "Sen. Thune, John [R-SD]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/senate-bill/2024"
+      },
+      {
+        "measure_id": "us-116-S2763",
+        "congress": "116",
+        "bill": "S. 2763",
+        "title": "Filter Bubble Transparency Act",
+        "sponsor_id": "T000250",
+        "sponsor": "Sen. Thune, John [R-SD]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "S. 2024",
+        "first_id": "us-117-S2024",
+        "first_day": "2021-06-10",
+        "days_after": "158",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/senate-bill/2763"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "T000250",
@@ -116,6 +234,15 @@
         "export_signed": "4",
         "first_signed": "2019-10-31",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-commerce-science-and-transportation",
+        "bioguide": "T000250",
+        "member": "John Thune",
+        "next": "stays",
+        "seat_id": "senate-commerce-science-and-transportation/T000250"
       }
     ],
     "ai-company-pac-payments": [
@@ -638,7 +765,100 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-03-22-pt1-PgS885-T000250",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2023-03-22",
+        "section": "Senate floor",
+        "bioguide": "T000250",
+        "member_key": "thune",
+        "member": "John Thune",
+        "party": "R",
+        "state": "SD",
+        "mentions": "2",
+        "subject": "Chinese technology and security",
+        "about": "TikTok and Chinese network equipment",
+        "item_title": "RESTRICT Act (Executive Session)",
+        "page": "S885",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-03-22/html/CREC-2023-03-22-pt1-PgS885.htm"
+      },
+      {
+        "speech_id": "CREC-2023-04-19-pt1-PgS1219-7-T000250",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2023-04-19",
+        "section": "Senate floor",
+        "bioguide": "T000250",
+        "member_key": "thune",
+        "member": "John Thune",
+        "party": "R",
+        "state": "SD",
+        "mentions": "3",
+        "subject": "Chinese technology and security",
+        "about": "TikTok and Chinese network equipment",
+        "item_title": "LEGISLATIVE SESSION",
+        "page": "S1224",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-19/html/CREC-2023-04-19-pt1-PgS1219-7.htm"
+      },
+      {
+        "speech_id": "CREC-2023-11-28-pt1-PgS5620-2-T000250",
+        "name": "ChatGPT",
+        "kind": "product",
+        "date": "2023-11-28",
+        "section": "Senate floor",
+        "bioguide": "T000250",
+        "member_key": "thune",
+        "member": "John Thune",
+        "party": "R",
+        "state": "SD",
+        "mentions": "3",
+        "subject": "AI rules and risks",
+        "about": "a bill on AI transparency",
+        "item_title": "Artificial Intelligence (Executive Session)",
+        "page": "S5620",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-11-28/html/CREC-2023-11-28-pt1-PgS5620-2.htm"
+      },
+      {
+        "speech_id": "CREC-2025-01-29-pt1-PgS449-9-T000250",
+        "name": "ChatGPT",
+        "kind": "product",
+        "date": "2025-01-29",
+        "section": "Senate floor",
+        "bioguide": "T000250",
+        "member_key": "thune",
+        "member": "John Thune",
+        "party": "R",
+        "state": "SD",
+        "mentions": "1",
+        "subject": "data centers and power",
+        "about": "the power that AI needs",
+        "item_title": "Nomination of Lee Zeldin (Executive Session)",
+        "page": "S450",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-29/html/CREC-2025-01-29-pt1-PgS449-9.htm"
+      },
+      {
+        "speech_id": "CREC-2025-01-29-pt1-PgS449-9-T000250",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-01-29",
+        "section": "Senate floor",
+        "bioguide": "T000250",
+        "member_key": "thune",
+        "member": "John Thune",
+        "party": "R",
+        "state": "SD",
+        "mentions": "1",
+        "subject": "data centers and power",
+        "about": "the power that AI needs",
+        "item_title": "Nomination of Lee Zeldin (Executive Session)",
+        "page": "S450",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-29/html/CREC-2025-01-29-pt1-PgS449-9.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -716,6 +936,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "T000250",
+        "group": "Member",
+        "name": "John Thune",
+        "bioguide": "T000250",
+        "member_key": "thune",
+        "party": "R",
+        "members": "1",
+        "total_usd": "108000.00",
+        "direct_usd": "8000.00",
+        "joint_usd": "100000.00",
+        "own_committees_usd": "20000.00",
+        "others_usd": "88000.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

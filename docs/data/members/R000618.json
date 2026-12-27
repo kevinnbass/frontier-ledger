@@ -212,6 +212,43 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2765"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-S2765",
+        "congress": "118",
+        "bill": "S. 2765",
+        "title": "Advisory for AI-Generated Content Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-09-12",
+        "last_act": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "last_act_day": "2023-09-12",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "sponsor_id": "R000618",
+        "sponsor": "Ricketts, Pete [R-NE]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2765",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s2765.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S2765",
+        "congress": "118",
+        "bill": "S. 2765",
+        "title": "Advisory for AI-Generated Content Act",
+        "sponsor_id": "R000618",
+        "sponsor": "Sen. Ricketts, Pete [R-NE]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2765"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "R000618",
@@ -230,6 +267,15 @@
         "export_signed": "10",
         "first_signed": "2023-06-07",
         "rank_this_congress": "73"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "R000618",
+        "member": "Pete Ricketts",
+        "next": "stays",
+        "seat_id": "senate-banking-housing-and-urban-affairs/R000618"
       }
     ],
     "ai-company-pac-payments": [
@@ -560,7 +606,46 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-04-23-pt1-PgS2943-8-R000618",
+        "name": "Google",
+        "kind": "company",
+        "date": "2024-04-23",
+        "section": "Senate floor",
+        "bioguide": "R000618",
+        "member_key": "ricketts",
+        "member": "Pete Ricketts",
+        "party": "R",
+        "state": "NE",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "the law on TikTok",
+        "item_title": "NATIONAL SECURITY ACT, 2024",
+        "page": "S2971",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-04-23/html/CREC-2024-04-23-pt1-PgS2943-8.htm"
+      },
+      {
+        "speech_id": "CREC-2026-11-19-pt1-PgS5791-2-R000618",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-11-19",
+        "section": "Senate floor",
+        "bioguide": "R000618",
+        "member_key": "ricketts",
+        "member": "Pete Ricketts",
+        "party": "R",
+        "state": "NE",
+        "mentions": "5",
+        "subject": "chips to China",
+        "about": "AI chips for China",
+        "item_title": "SURVIVOR JUSTICE TAX PREVENTION ACT--Continued",
+        "page": "S5791",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-19/html/CREC-2026-11-19-pt1-PgS5791-2.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -644,6 +729,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "R000618",
+        "group": "Member",
+        "name": "Pete Ricketts",
+        "bioguide": "R000618",
+        "member_key": "ricketts",
+        "party": "R",
+        "members": "1",
+        "total_usd": "234500.00",
+        "direct_usd": "500.00",
+        "joint_usd": "234000.00",
+        "own_committees_usd": "101500.00",
+        "others_usd": "33000.00",
+        "not_traced_usd": "100000.00"
       }
     ],
     "banking-hearing": [

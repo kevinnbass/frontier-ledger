@@ -162,6 +162,65 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7968"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9372",
+        "congress": "119",
+        "bill": "H.R. 9372",
+        "title": "Data Infrastructure Energy Measurement and Standards Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2026-06-18",
+        "last_act": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 34 - 1.",
+        "last_act_day": "2026-06-25",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "S001230",
+        "sponsor": "Subramanyam, Suhas [D-VA-10]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9372",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9372.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9371",
+        "congress": "119",
+        "bill": "H.R. 9371",
+        "title": "SLASH Prices Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-06-18",
+        "last_act": "Sponsor introductory remarks on measure. (CR H4134)",
+        "last_act_day": "2026-06-23",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "S001230",
+        "sponsor": "Subramanyam, Suhas [D-VA-10]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9371",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9371.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7968",
+        "congress": "119",
+        "bill": "H.R. 7968",
+        "title": "Small AI Innovators Empowerment Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-03-17",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-03-17",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "S001230",
+        "sponsor": "Subramanyam, Suhas [D-VA-10]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7968",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7968.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "S001230",
@@ -180,6 +239,22 @@
         "export_signed": "1",
         "first_signed": "2025-04-01",
         "rank_this_congress": "63"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "S001230",
+        "member": "Suhas Subramanyam",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/S001230"
+      },
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "S001230",
+        "member": "Suhas Subramanyam",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/S001230"
       }
     ],
     "ai-company-pac-payments": [
@@ -389,7 +464,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -403,7 +479,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -417,7 +494,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -431,7 +509,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -445,7 +524,46 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-03-25-pt1-PgH1227-S001230",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2025-03-25",
+        "section": "House floor",
+        "bioguide": "S001230",
+        "member_key": "subramanyam",
+        "member": "Suhas Subramanyam",
+        "party": "D",
+        "state": "VA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "tribute to a software engineer",
+        "item_title": "CELEBRATING OSBOURN PARK HIGH SCHOOL GIRLS' BASKETBALL TEAM",
+        "page": "H1227",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-03-25/html/CREC-2025-03-25-pt1-PgH1227.htm"
+      },
+      {
+        "speech_id": "CREC-2026-11-30-pt1-PgH6338-S001230",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-11-30",
+        "section": "House floor",
+        "bioguide": "S001230",
+        "member_key": "subramanyam",
+        "member": "Suhas Subramanyam",
+        "party": "D",
+        "state": "VA",
+        "mentions": "2",
+        "subject": "chips to China",
+        "about": "AI chips for China",
+        "item_title": "CHAOS AT UNITED STATES DEPARTMENT OF AGRICULTURE",
+        "page": "H6338",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-30/html/CREC-2026-11-30-pt1-PgH6338.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -759,6 +877,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S001230",
+        "member_key": "subramanyam",
+        "member": "Suhas Subramanyam",
+        "party": "D",
+        "state": "VA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "report_id": "10078081",
+        "report_type": "annual report",
+        "report_date": "2026-06-10",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078081.pdf"
       }
     ],
     "letter-signers": [

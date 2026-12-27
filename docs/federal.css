@@ -30,14 +30,13 @@
 .fed-name>a{display:inline-block;margin-top:3px}
 .fed-name>small:first-child,.fed-labels{font-weight:550;font-size:13px;color:var(--muted)}
 .fed-labels{padding-block:9px}
-.fed-adjustment{background:var(--alt)}
 .fed-adjustment>span:first-child small{color:var(--accent)}
 .fed .fed-leading .textlink{display:block;margin-top:4px;font-size:14px}
-.fed-cards{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,322px),1fr))}
-.fed-cards .fed-rank{border:1px solid var(--line);background:var(--soft);grid-template-columns:1fr;gap:12px;align-content:start;padding:18px;border-radius:8px}
+.fed-cards{display:grid;gap:10px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,322px),1fr))}
+.fed-cards .fed-rank{border:0;border-top:1px solid var(--ink);grid-template-columns:1fr;gap:12px;align-content:start;padding:16px 0 22px}
 .fed-cards .fed-name>a{font:525 25px/1.12 var(--serif)}
 .fed-cards .fed-money{padding-top:12px;border-top:1px solid var(--line)}
-.fed-cards .fed-money b{font-size:21px;color:var(--teal)}
+.fed-cards .fed-money b{font-size:21px}
 .fed-partners li{border-bottom:1px solid var(--line);padding:14px 0}
 .fed-partners li>div{justify-content:space-between;align-items:start}
 .fed-partners li>div>a{flex:1 1 170px}
@@ -61,7 +60,7 @@
   .fed-labels{display:none}
   .fed-line:nth-child(2){border-top:1px solid var(--line)}
   .fed-line{padding:16px 10px}
-  .fed-line>span:nth-child(2)::before,.fed-line>span:nth-child(3)::before{display:block;font-size:12px;color:var(--muted)}
+  .fed-line>span:nth-child(2)::before,.fed-line>span:nth-child(3)::before{display:block;font-size:13px;color:var(--muted)}
   .fed-line>span:nth-child(2)::before{content:"Giver"}
   .fed-line>span:nth-child(3)::before{content:"Committee"}
   .fed .split.equal{grid-template-columns:1fr;gap:18px}

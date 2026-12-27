@@ -63,6 +63,15 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "O000176",
+        "member": "Johnny Olszewski, Jr.",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/O000176"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4643",
@@ -174,7 +183,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -188,7 +198,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -202,7 +213,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -216,7 +228,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -230,7 +243,32 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-772",
+        "project": "Towson Cyber+AI Clinic for Community & Small Businesses",
+        "recipient": "Towson University",
+        "recipient_kind": "College or university",
+        "place": "Towson, Baltimore County, MD",
+        "state": "MD",
+        "asked_by": "House",
+        "members": "Johnny Olszewski",
+        "districts": "MD-02",
+        "bioguide": "O000176",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "911389.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://olszewski.house.gov/services/appropriations-requests",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -397,6 +435,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "party": "D",
+        "state": "MD",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs",
+        "report_id": "10075628",
+        "report_type": "annual report",
+        "report_date": "2026-05-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075628.pdf"
       }
     ],
     "letter-signers": [

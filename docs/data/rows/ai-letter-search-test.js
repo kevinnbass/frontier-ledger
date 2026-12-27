@@ -1,0 +1,1 @@
+window.ledgerPut("ai-letter-search-test",{"~o":["member","member_id","letters","first_search","added_later"],"n":4,"c":[["Elizabeth Warren","Josh Hawley","Edward Markey","All three"],["warren","hawley","markey","all"],["19","13","16","45"],["13","8","10","30"],["6","5","6","15"]]});

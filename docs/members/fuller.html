@@ -100,8 +100,8 @@
 <p class="join" data-for="ai-member-votes">These are the rows whose <code>bioguide</code> column is this member&#x27;s Bioguide ID.</p>
 <p class="note">Party is the party printed on the roll that day. Member_key is blank for people who are not on this site’s roster. No score is made from these rows.</p>
 <p><a href="../data/tables/ai-member-votes.csv">The whole table as CSV</a> and <a href="../data/tables/ai-member-votes.md">what its columns mean</a></p>
-<table data-table="ai-member-votes"><thead><tr><th>vote_id</th><th>vote_date</th><th>scope</th><th>bill</th><th>vote</th><th>vote_as_printed</th></tr></thead><tbody>
-<tr><td>house-2026-382</td><td>2026-12-21</td><td>main</td><td>S. 6088</td><td>yes</td><td>Yea</td></tr>
+<table data-table="ai-member-votes"><thead><tr><th>vote_id</th><th>vote_date</th><th>scope</th><th>bill</th><th>vote</th><th>vote_as_printed</th><th>yes_meant</th></tr></thead><tbody>
+<tr><td>house-2026-382</td><td>2026-12-21</td><td>main</td><td>S. 6088</td><td>yes</td><td>Yea</td><td>Require a license to export certain advanced computer chips to countries of concern.</td></tr>
 </tbody></table></section>
 <section><h2 id="ai-chip-bill-members">Members on AI and export control bills</h2><p>One member of Congress, past or present, who signed at least one AI or export control bill since 2013.</p>
 <p class="join" data-for="ai-chip-bill-members">These are the rows whose <code>bioguide</code> column is this member&#x27;s Bioguide ID.</p>
@@ -109,6 +109,13 @@
 <p><a href="../data/tables/ai-chip-bill-members.csv">The whole table as CSV</a> and <a href="../data/tables/ai-chip-bill-members.md">what its columns mean</a></p>
 <table data-table="ai-chip-bill-members"><thead><tr><th>serving</th><th>signs_ai</th><th>signed</th><th>sponsored</th><th>signs_now</th><th>signed_this_congress</th><th>sponsored_this_congress</th><th>title_this_congress</th><th>export_signed</th><th>first_signed</th><th>rank_this_congress</th></tr></thead><tbody>
 <tr><td>yes</td><td>yes</td><td>1</td><td>0</td><td>yes</td><td>1</td><td>0</td><td>no</td><td>1</td><td>2026-08-13</td><td>452</td></tr>
+</tbody></table></section>
+<section><h2 id="house-members-ai-shares-by-member">Shares in AI companies by House member</h2><p>One voting House member, with the annual report for 2025 that was read.</p>
+<p class="join" data-for="house-members-ai-shares-by-member">These are the rows whose <code>bioguide</code> column is this member&#x27;s Bioguide ID.</p>
+<p class="note">A member without a report has blanks, not zeros. Counts of lines, not of money.</p>
+<p><a href="../data/tables/house-members-ai-shares-by-member.csv">The whole table as CSV</a> and <a href="../data/tables/house-members-ai-shares-by-member.md">what its columns mean</a></p>
+<table data-table="house-members-ai-shares-by-member"><thead><tr><th>report_status</th><th>companies</th><th>lines</th><th>lines_spouse_or_child</th><th>on_ai_committee</th></tr></thead><tbody>
+<tr><td>no annual report for 2025</td><td>0</td><td>0</td><td>0</td><td>no</td></tr>
 </tbody></table></section>
 <section><h2 id="two-companies-by-member">Gifts from Anthropic and Nvidia employees by member</h2><p>One member on the November 26, 2026 roster. All 533 members appear, including those with zero in either or both employee gift columns.</p>
 <p class="join" data-for="two-companies-by-member">These are the rows whose <code>bioguide</code> column is this member&#x27;s Bioguide ID.</p>

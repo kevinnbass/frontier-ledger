@@ -85,6 +85,22 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "next": "not in the next Congress",
+        "seat_id": "house-science-space-and-technology/G000607"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/G000607"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "2032580-971",
@@ -197,7 +213,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -344,6 +361,21 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "party": "R",
+        "state": "CA",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Foreign Affairs"
       }
     ],
     "members-by-employers": [

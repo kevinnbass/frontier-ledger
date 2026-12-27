@@ -63,6 +63,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "O000177",
+        "member": "Robert F. Onder, Jr.",
+        "next": "stays",
+        "seat_id": "house-judiciary/O000177"
+      },
+      {
+        "committee_id": "house-education-and-workforce",
+        "bioguide": "O000177",
+        "member": "Robert F. Onder, Jr.",
+        "next": "stays",
+        "seat_id": "house-education-and-workforce/O000177"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1937976-4672",
@@ -126,7 +142,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -140,7 +157,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -154,7 +172,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -168,7 +187,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -182,7 +202,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -380,6 +401,28 @@
         "pac_registered": "2026-04-03",
         "gift_before_registration": "false",
         "first_reported_pac_date": "2026-09-30"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "party": "R",
+        "state": "MO",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "3",
+        "company_names": "Amazon; Meta; Microsoft",
+        "lines": "4",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10081471",
+        "report_type": "amendment",
+        "report_date": "2026-08-05",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081471.pdf"
       }
     ],
     "members-by-employers": [

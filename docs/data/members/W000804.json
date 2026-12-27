@@ -74,6 +74,15 @@
         "rank_this_congress": "191"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "W000804",
+        "member": "Robert J. Wittman",
+        "next": "not in the next Congress",
+        "seat_id": "house-armed-services/W000804"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2008",
@@ -785,7 +794,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -799,7 +809,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -813,7 +824,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -827,7 +839,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -841,7 +854,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -856,7 +870,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -871,7 +886,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -885,7 +901,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -899,7 +916,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -913,7 +931,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-04-28-pt1-PgH1665-W000804",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-04-28",
+        "section": "House floor",
+        "bioguide": "W000804",
+        "member_key": "wittman",
+        "member": "Robert J. Wittman",
+        "party": "R",
+        "state": "VA",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "naming telecom firms with Chinese owners",
+        "item_title": "FOREIGN ADVERSARY COMMUNICATIONS TRANSPARENCY ACT",
+        "page": "H1666",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/html/CREC-2025-04-28-pt1-PgH1665.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -997,6 +1036,23 @@
         "last_item": "2026-09-25",
         "files": "2013792|2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2013792.fec|https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "W000804",
+        "group": "Member",
+        "name": "Robert J. Wittman",
+        "bioguide": "W000804",
+        "member_key": "wittman",
+        "party": "R",
+        "members": "1",
+        "total_usd": "39287.00",
+        "direct_usd": "0.00",
+        "joint_usd": "39287.00",
+        "own_committees_usd": "31000.00",
+        "others_usd": "1000.00",
+        "not_traced_usd": "7287.00"
       }
     ],
     "bill-roles": [
@@ -1930,6 +1986,29 @@
         "other_usd": "1000.00",
         "untraced_usd": "7287.00",
         "records": "12"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "W000804",
+        "member_key": "wittman",
+        "member": "Robert J. Wittman",
+        "party": "R",
+        "state": "VA",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "4",
+        "company_names": "Amazon; Apple; Broadcom; Microsoft",
+        "lines": "6",
+        "lines_spouse_or_child": "2",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Armed Services; Select Committee on China",
+        "report_id": "10077609",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077609.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

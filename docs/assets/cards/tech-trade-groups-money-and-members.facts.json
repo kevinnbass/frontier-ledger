@@ -1,0 +1,362 @@
+{
+ "card": "tech-trade-groups-money-and-members",
+ "files_read": {
+  "data/tables/tech-group-lobbying.csv": "7ec4bd22f8b9ce8c58f95d045eda8cb4183de31b5597e97be093aad3d9d73793",
+  "data/tables/tech-groups.csv": "91a90aa160f40389bd92b0496aafb69ac794dd487950c2876d5618a0bb672974"
+ },
+ "texts": [
+  "Federal lobbying",
+  "Software trade group SIIA: $4.2 million for lobbying. AI safety group ARI: $1.7 million",
+  "$4.19 million",
+  "Software & Information Industry Association, up from $3.34 million in the same months a year earlier",
+  "$1.71 million",
+  "Americans for Responsible Innovation, up from $1.04 million in the same months a year earlier",
+  "Reported for January to September 2026: the eight largest sums among the chosen groups that count by the lobbying law’s own rule",
+  "SIIA (software firms)",
+  "Tech trade group",
+  "$4,191,275",
+  "Americans for Responsible Innovation",
+  "AI safety group",
+  "$1,710,000",
+  "Data Center Coalition",
+  "Tech trade group",
+  "$1,380,000",
+  "TechNet",
+  "Tech trade group",
+  "$1,280,000",
+  "BSA (business software)",
+  "Tech trade group",
+  "$1,220,000",
+  "AI Policy Network",
+  "AI safety group",
+  "$842,494",
+  "Encode",
+  "AI safety group",
+  "$360,000",
+  "CCIA (internet firms)",
+  "Tech trade group",
+  "$300,000",
+  "Federal lobbying register (lda.gov), the groups’ own quarterly reports.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "yr": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "tech-group-lobbying",
+   "rows": [
+    "siia-2026-3"
+   ],
+   "arithmetic": "the one value of year over rows where {\"report_key\": \"siia-2026-3\"}"
+  },
+  "a": {
+   "value": 4191275,
+   "format": "m2",
+   "shown": "$4.19 million",
+   "source": "tech-groups",
+   "rows": [
+    "siia"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"siia\"}"
+  },
+  "b": {
+   "value": 1710000,
+   "format": "m2",
+   "shown": "$1.71 million",
+   "source": "tech-groups",
+   "rows": [
+    "ari"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"ari\"}"
+  },
+  "a1": {
+   "value": 4191275,
+   "format": "m1",
+   "shown": "$4.2 million",
+   "source": "tech-groups",
+   "rows": [
+    "siia"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"siia\"}"
+  },
+  "b1": {
+   "value": 1710000,
+   "format": "m1",
+   "shown": "$1.7 million",
+   "source": "tech-groups",
+   "rows": [
+    "ari"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"ari\"}"
+  },
+  "a0": {
+   "value": 3339013,
+   "format": "m2",
+   "shown": "$3.34 million",
+   "source": "tech-groups",
+   "rows": [
+    "siia"
+   ],
+   "arithmetic": "sum of lobbying_2025_nine_months_usd over rows where {\"group_id\": \"siia\"}"
+  },
+  "b0": {
+   "value": 1040000,
+   "format": "m2",
+   "shown": "$1.04 million",
+   "source": "tech-groups",
+   "rows": [
+    "ari"
+   ],
+   "arithmetic": "sum of lobbying_2025_nine_months_usd over rows where {\"group_id\": \"ari\"}"
+  },
+  "bar1.label": {
+   "value": "SIIA (software firms)",
+   "format": "raw",
+   "shown": "SIIA (software firms)",
+   "source": "tech-groups",
+   "rows": [
+    "siia"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar1.value": {
+   "value": 4191275,
+   "format": "cash",
+   "shown": "$4,191,275",
+   "source": "tech-groups",
+   "rows": [
+    "siia"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"siia\"}"
+  },
+  "bar1.sub": {
+   "value": "Tech trade group",
+   "format": "raw",
+   "shown": "Tech trade group",
+   "source": "tech-groups",
+   "rows": [
+    "siia"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar2.label": {
+   "value": "Americans for Responsible Innovation",
+   "format": "raw",
+   "shown": "Americans for Responsible Innovation",
+   "source": "tech-groups",
+   "rows": [
+    "ari"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar2.value": {
+   "value": 1710000,
+   "format": "cash",
+   "shown": "$1,710,000",
+   "source": "tech-groups",
+   "rows": [
+    "ari"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"ari\"}"
+  },
+  "bar2.sub": {
+   "value": "AI safety group",
+   "format": "raw",
+   "shown": "AI safety group",
+   "source": "tech-groups",
+   "rows": [
+    "ari"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar3.label": {
+   "value": "Data Center Coalition",
+   "format": "raw",
+   "shown": "Data Center Coalition",
+   "source": "tech-groups",
+   "rows": [
+    "dcc"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar3.value": {
+   "value": 1380000,
+   "format": "cash",
+   "shown": "$1,380,000",
+   "source": "tech-groups",
+   "rows": [
+    "dcc"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"dcc\"}"
+  },
+  "bar3.sub": {
+   "value": "Tech trade group",
+   "format": "raw",
+   "shown": "Tech trade group",
+   "source": "tech-groups",
+   "rows": [
+    "dcc"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar4.label": {
+   "value": "TechNet",
+   "format": "raw",
+   "shown": "TechNet",
+   "source": "tech-groups",
+   "rows": [
+    "technet"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar4.value": {
+   "value": 1280000,
+   "format": "cash",
+   "shown": "$1,280,000",
+   "source": "tech-groups",
+   "rows": [
+    "technet"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"technet\"}"
+  },
+  "bar4.sub": {
+   "value": "Tech trade group",
+   "format": "raw",
+   "shown": "Tech trade group",
+   "source": "tech-groups",
+   "rows": [
+    "technet"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar5.label": {
+   "value": "BSA (business software)",
+   "format": "raw",
+   "shown": "BSA (business software)",
+   "source": "tech-groups",
+   "rows": [
+    "bsa"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar5.value": {
+   "value": 1220000,
+   "format": "cash",
+   "shown": "$1,220,000",
+   "source": "tech-groups",
+   "rows": [
+    "bsa"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"bsa\"}"
+  },
+  "bar5.sub": {
+   "value": "Tech trade group",
+   "format": "raw",
+   "shown": "Tech trade group",
+   "source": "tech-groups",
+   "rows": [
+    "bsa"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar6.label": {
+   "value": "AI Policy Network",
+   "format": "raw",
+   "shown": "AI Policy Network",
+   "source": "tech-groups",
+   "rows": [
+    "ai-policy-network"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar6.value": {
+   "value": 842494,
+   "format": "cash",
+   "shown": "$842,494",
+   "source": "tech-groups",
+   "rows": [
+    "ai-policy-network"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"ai-policy-network\"}"
+  },
+  "bar6.sub": {
+   "value": "AI safety group",
+   "format": "raw",
+   "shown": "AI safety group",
+   "source": "tech-groups",
+   "rows": [
+    "ai-policy-network"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar7.label": {
+   "value": "Encode",
+   "format": "raw",
+   "shown": "Encode",
+   "source": "tech-groups",
+   "rows": [
+    "encode"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar7.value": {
+   "value": 360000,
+   "format": "cash",
+   "shown": "$360,000",
+   "source": "tech-groups",
+   "rows": [
+    "encode"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"encode\"}"
+  },
+  "bar7.sub": {
+   "value": "AI safety group",
+   "format": "raw",
+   "shown": "AI safety group",
+   "source": "tech-groups",
+   "rows": [
+    "encode"
+   ],
+   "arithmetic": "column side"
+  },
+  "bar8.label": {
+   "value": "CCIA (internet firms)",
+   "format": "raw",
+   "shown": "CCIA (internet firms)",
+   "source": "tech-groups",
+   "rows": [
+    "ccia"
+   ],
+   "arithmetic": "column short_name"
+  },
+  "bar8.value": {
+   "value": 300000,
+   "format": "cash",
+   "shown": "$300,000",
+   "source": "tech-groups",
+   "rows": [
+    "ccia"
+   ],
+   "arithmetic": "sum of lobbying_2026_usd over rows where {\"group_id\": \"ccia\"}"
+  },
+  "bar8.sub": {
+   "value": "Tech trade group",
+   "format": "raw",
+   "shown": "Tech trade group",
+   "source": "tech-groups",
+   "rows": [
+    "ccia"
+   ],
+   "arithmetic": "column side"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "tech-groups",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

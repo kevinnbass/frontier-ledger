@@ -28,7 +28,7 @@ No joins are declared for this table.
 | recipient | string | Listed project for donations. For withdrawals and notices this is the destination when supported. |
 | project | string | Public project title with display spacing normalized. Legal payee can be unknown. |
 | amount | string | Exact decimal text for this kind of entry. Blank if no amount is stated. An explicit zero stays zero. |
-| currency | string | Project entries use USD. One notice specifies NZD. In three notices we infer USD from the project entries. Blank when the amount is missing. |
+| currency | string | Project entries use USD. One notice specifies NZD. In three notices this site infers USD from the project entries. Blank when the amount is missing. |
 | note | string | Qualifications for this entry and the interpretation of the stated amount. |
 | url | url | Primary project section, index or public comment for this entry. |
 | locator | string | Section with transaction ID, or author and date of the comment. |

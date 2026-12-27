@@ -142,6 +142,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10873"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10873",
+        "congress": "119",
+        "bill": "H.R. 10873",
+        "title": "AI Cyber Defense Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-10-22",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-10-22",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "H001101",
+        "sponsor": "Harrigan, Pat [R-NC-10]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10873",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10873.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "H001101",
@@ -160,6 +181,22 @@
         "export_signed": "3",
         "first_signed": "2025-03-31",
         "rank_this_congress": "86"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "H001101",
+        "member": "Pat Harrigan",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/H001101"
+      },
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "H001101",
+        "member": "Pat Harrigan",
+        "next": "stays",
+        "seat_id": "house-armed-services/H001101"
       }
     ],
     "ai-company-pac-payments": [
@@ -417,7 +454,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -431,7 +469,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -445,7 +484,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -459,7 +499,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -473,7 +514,26 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "H001101",
+        "member_key": "harrigan",
+        "member": "Pat Harrigan",
+        "party": "R",
+        "state": "NC",
+        "voted_no": "2",
+        "voted_yes": "3",
+        "votes_cast": "5",
+        "did_not_vote": "0",
+        "shortcut_no": "29",
+        "shortcut_votes_cast": "126",
+        "shortcut_no_pct": "23.0",
+        "no_on": "AI for Main Street Act; Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 5764; H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -557,6 +617,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "H001101",
+        "group": "Member",
+        "name": "Pat Harrigan",
+        "bioguide": "H001101",
+        "member_key": "harrigan",
+        "party": "R",
+        "members": "1",
+        "total_usd": "7000.00",
+        "direct_usd": "7000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "7000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1156,6 +1233,29 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875342045",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00802298/1994748/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00802298"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "H001101",
+        "member_key": "harrigan",
+        "member": "Pat Harrigan",
+        "party": "R",
+        "state": "NC",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "1",
+        "company_names": "Amazon",
+        "lines": "1",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Armed Services",
+        "report_id": "10081474",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081474.pdf"
       }
     ],
     "letter-signers": [

@@ -4,6 +4,8 @@ Table `lobbyists` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One lobbyist on the lobbying roster, with positions as reported by the registrant.
 
+Note: Names on registrations are included, so this list has more people than the quarterly reports name.
+
 - Rows: 49
 - CSV: [lobbyists.csv](lobbyists.csv)
 - Key: `lobbyist_id`

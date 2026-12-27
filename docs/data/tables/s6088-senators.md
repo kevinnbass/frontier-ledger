@@ -37,7 +37,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | other_firms_direct_usd | usd | Direct gifts from people who name one of the thirteen other firms. |
 | other_firms_joint_usd | usd | The member’s own share of those people’s joint fundraising gifts, before costs. |
 | other_firms_usd | usd | The two columns before this one, added. |
-| anthropac_usd | usd | Receipts from AnthroPAC after refunds. |
+| anthropac_usd | usd | Receipts from AnthroPAC after refunds, as the receiving committees list them. AnthroPAC’s own report has one more gift, to Pete Ricketts. |
 | other_pacs_usd | usd | Receipts from the PACs the study found for the thirteen firms, after refunds. |
 | period_from | date | First date counted. |
 | campaign_reports_through | date | Last day of the newest report of the member’s campaign committee on file on Dec. 23, 2026. |

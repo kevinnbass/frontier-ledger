@@ -43,6 +43,107 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR1692",
+        "congress": "119",
+        "bill": "H.R. 1692",
+        "title": "PATHS Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-02-27",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "last_act_day": "2025-03-12",
+        "committee": "House Homeland Security",
+        "sponsor_id": "G000591",
+        "sponsor": "Guest, Michael [R-MS-3]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 9459",
+        "earlier_id": "us-118-HR9459",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1692",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1692.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9459",
+        "congress": "118",
+        "bill": "H.R. 9459",
+        "title": "PATHS Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2024-09-06",
+        "last_act": "Received in the Senate.",
+        "last_act_day": "2024-09-24",
+        "committee": "House Homeland Security",
+        "sponsor_id": "G000591",
+        "sponsor": "Guest, Michael [R-MS-3]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 1692",
+        "came_back_id": "us-119-HR1692",
+        "shared_words": "64",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9459",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9459.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9459/119-HR1692",
+        "congress": "118",
+        "old_id": "us-118-HR9459",
+        "old_bill": "H.R. 9459",
+        "old_title": "PATHS Act",
+        "old_sponsor_id": "G000591",
+        "old_sponsor": "Rep. Guest, Michael [R-MS-3]",
+        "old_result": "Passed one chamber",
+        "old_introduced": "2024-09-06",
+        "new_id": "us-119-HR1692",
+        "new_bill": "H.R. 1692",
+        "new_title": "PATHS Act",
+        "new_sponsor_id": "G000591",
+        "new_sponsor": "Rep. Guest, Michael [R-MS-3]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2025-02-27",
+        "days_after": "55",
+        "found_by": "Same title",
+        "shared_percent": "91",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-118-hr9459",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9459",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/1692"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9459",
+        "congress": "118",
+        "bill": "H.R. 9459",
+        "title": "PATHS Act",
+        "sponsor_id": "G000591",
+        "sponsor": "Rep. Guest, Michael [R-MS-3]",
+        "result": "Passed one chamber",
+        "came_back": "yes",
+        "first_as": "H.R. 1692",
+        "first_id": "us-119-HR1692",
+        "first_day": "2025-02-27",
+        "days_after": "55",
+        "same_sponsor_again": "yes",
+        "result_again": "Passed one chamber",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9459"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "G000591",
@@ -61,6 +162,22 @@
         "export_signed": "2",
         "first_signed": "2022-02-15",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "next": "stays",
+        "seat_id": "house-homeland-security/G000591"
+      },
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "next": "stays",
+        "seat_id": "house-appropriations/G000591"
       }
     ],
     "ai-company-pac-payments": [
@@ -270,7 +387,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -284,7 +402,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -298,7 +417,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -312,7 +432,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -326,7 +447,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -341,7 +463,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -356,7 +479,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -370,7 +494,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -384,7 +509,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -398,7 +524,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -526,6 +653,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "8",
+        "company_names": "Amazon; Apple; Arista; Meta; Microsoft; Nvidia; Oracle; Tesla",
+        "lines": "11",
+        "lines_spouse_or_child": "11",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "9116295",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "picture",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116295.pdf"
       }
     ],
     "member-ai-trades-by-member": [

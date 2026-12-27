@@ -1,21 +1,21 @@
 {
  "card": "routes",
  "files_read": {
-  "studies.js": "01e8c4088880bee115f3fff4fe8e2ea3648d1cf0561f68be5fdb37f369bde0f8",
-  "data/tables/anthropic-routes.csv": "4cc6c1e29d47e3c245b919f072028c7939b63f249b3d2abae917efc103617924"
+  "studies.js": "a032d96034d227ca8a2197295c1134407ac75dd4afb8eeacee997be32be43691",
+  "data/tables/anthropic-routes.csv": "2e518f7153904d9635195f489a7d818b2a37b8a6b36efbde7b5d2998cc6eef0c"
  },
  "texts": [
   "Research funding",
-  "21 of 43 organizations had three or four kinds of direct or indirect ties",
-  "21 of 43",
-  "The study traces connections to Anthropic through funding, shared investors, direct work and personnel at Anthropic or Coefficient Giving.",
+  "20 of 43 organizations had three or four kinds of direct or indirect ties",
+  "20 of 43",
+  "Organizations with three or four kinds of ties, among funding, shared investors, direct work and personnel at Anthropic or Coefficient Giving",
   "Organizations by number of different types of ties",
   "Four kinds",
   "2",
   "Three kinds",
-  "19",
+  "18",
   "Two kinds",
-  "9",
+  "10",
   "One kind",
   "8",
   "None found",
@@ -34,9 +34,9 @@
    "arithmetic": "the one match of /ways to trace a link to Anthropic`,'[^']*','([A-Z][a-z]{2} \\d{4})'\\]/ in studies.js"
   },
   "hi": {
-   "value": 21,
+   "value": 20,
    "format": "int",
-   "shown": "21",
+   "shown": "20",
    "source": "anthropic-routes",
    "rows": [
     "epoch",
@@ -58,7 +58,6 @@
     "govai",
     "arc",
     "averi",
-    "openmined",
     "redwood"
    ],
    "arithmetic": "count of rows over rows where {\"routes\": [\"3\", \"4\"]}"
@@ -234,7 +233,6 @@
     "govai",
     "arc",
     "averi",
-    "openmined",
     "redwood"
    ],
    "arithmetic": "value of routes, place 2 in the order the spec gives"
@@ -262,15 +260,14 @@
     "govai",
     "arc",
     "averi",
-    "openmined",
     "redwood"
    ],
    "arithmetic": "the words the spec gives routes value 3"
   },
   "bar2.value": {
-   "value": 19,
+   "value": 18,
    "format": "int",
-   "shown": "19",
+   "shown": "18",
    "source": "anthropic-routes",
    "rows": [
     "epoch",
@@ -290,15 +287,14 @@
     "govai",
     "arc",
     "averi",
-    "openmined",
     "redwood"
    ],
    "arithmetic": "count of rows where routes is 3"
   },
   "bar2.count": {
-   "value": 19,
+   "value": 18,
    "format": "int",
-   "shown": "19",
+   "shown": "18",
    "source": "anthropic-routes",
    "rows": [
     "epoch",
@@ -318,7 +314,6 @@
     "govai",
     "arc",
     "averi",
-    "openmined",
     "redwood"
    ],
    "arithmetic": "count of rows where routes is 3"
@@ -335,6 +330,7 @@
     "cais",
     "palisade",
     "ukaisi",
+    "openmined",
     "saferai",
     "cesia",
     "meridianlabs"
@@ -353,6 +349,7 @@
     "cais",
     "palisade",
     "ukaisi",
+    "openmined",
     "saferai",
     "cesia",
     "meridianlabs"
@@ -360,9 +357,9 @@
    "arithmetic": "the words the spec gives routes value 2"
   },
   "bar3.value": {
-   "value": 9,
+   "value": 10,
    "format": "int",
-   "shown": "9",
+   "shown": "10",
    "source": "anthropic-routes",
    "rows": [
     "princetonhal",
@@ -371,6 +368,7 @@
     "cais",
     "palisade",
     "ukaisi",
+    "openmined",
     "saferai",
     "cesia",
     "meridianlabs"
@@ -378,9 +376,9 @@
    "arithmetic": "count of rows where routes is 2"
   },
   "bar3.count": {
-   "value": 9,
+   "value": 10,
    "format": "int",
-   "shown": "9",
+   "shown": "10",
    "source": "anthropic-routes",
    "rows": [
     "princetonhal",
@@ -389,6 +387,7 @@
     "cais",
     "palisade",
     "ukaisi",
+    "openmined",
     "saferai",
     "cesia",
     "meridianlabs"

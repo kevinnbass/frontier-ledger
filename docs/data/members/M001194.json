@@ -280,6 +280,120 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4142"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "title": "Connected Vehicle Security Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Waits for a signature",
+        "introduced": "2026-05-11",
+        "last_act": "Presented to President.",
+        "last_act_day": "2026-12-22",
+        "sent_to_president": "2026-12-22",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "M001194",
+        "sponsor": "Moolenaar, John R. [R-MI-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml",
+        "unfinished": "no"
+      },
+      {
+        "measure_id": "us-119-HR11048",
+        "congress": "119",
+        "bill": "H.R. 11048",
+        "title": "GITS Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-11-17",
+        "last_act": "Referred to the House Permanent Select Committee on Intelligence.",
+        "last_act_day": "2026-11-17",
+        "committee": "House Permanent Select Committee on Intelligence",
+        "sponsor_id": "M001194",
+        "sponsor": "Moolenaar, John R. [R-MI-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11048",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11048.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8306",
+        "congress": "119",
+        "bill": "H.R. 8306",
+        "title": "SCALE Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-04-15",
+        "last_act": "Referred to the Committee on Foreign Affairs, and in addition to the Committee on Intelligence (Permanent Select), for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-04-15",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "M001194",
+        "sponsor": "Moolenaar, John R. [R-MI-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8306",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8306.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4142",
+        "congress": "119",
+        "bill": "H.R. 4142",
+        "title": "No Adversarial AI Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-06-25",
+        "last_act": "Referred to the House Committee on Oversight and Government Reform.",
+        "last_act_day": "2025-06-25",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "M001194",
+        "sponsor": "Moolenaar, John R. [R-MI-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4142",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4142.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR10100",
+        "congress": "118",
+        "bill": "H.R. 10100",
+        "title": "Economic Security and Diplomacy Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-11-05",
+        "last_act": "Referred to the House Committee on Foreign Affairs.",
+        "last_act_day": "2024-11-05",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "M001194",
+        "sponsor": "Moolenaar, John R. [R-MI-2]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/10100",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr10100.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR10100",
+        "congress": "118",
+        "bill": "H.R. 10100",
+        "title": "Economic Security and Diplomacy Act of 2024",
+        "sponsor_id": "M001194",
+        "sponsor": "Rep. Moolenaar, John R. [R-MI-2]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/10100"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001194",
@@ -298,6 +412,15 @@
         "export_signed": "19",
         "first_signed": "2024-05-08",
         "rank_this_congress": "63"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "M001194",
+        "member": "John R. Moolenaar",
+        "next": "stays",
+        "seat_id": "house-appropriations/M001194"
       }
     ],
     "ai-company-pac-payments": [
@@ -629,7 +752,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -643,7 +767,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -657,7 +782,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -671,7 +797,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -685,7 +812,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -700,7 +828,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -715,7 +844,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -729,7 +859,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -743,7 +874,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -757,7 +889,70 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-09-09-pt1-PgH5051-M001194",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2024-09-09",
+        "section": "House floor",
+        "bioguide": "M001194",
+        "member_key": "moolenaar",
+        "member": "John R. Moolenaar",
+        "party": "R",
+        "state": "MI",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "limits on Chinese biotech firms",
+        "item_title": "BIOSECURE ACT",
+        "page": "H5056",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-09/html/CREC-2024-09-09-pt1-PgH5051.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-21-pt1-PgH8119-M001194",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-21",
+        "section": "House floor",
+        "bioguide": "M001194",
+        "member_key": "moolenaar",
+        "member": "John R. Moolenaar",
+        "party": "R",
+        "state": "MI",
+        "mentions": "1",
+        "subject": "chips to China",
+        "about": "a bill on export controls",
+        "item_title": "EXPORT CONTROLS MODERNIZATION ACT OF 2026",
+        "page": "H8131",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-753",
+        "project": "Center for AI Workforce Innovation",
+        "recipient": "Davenport University",
+        "recipient_kind": "College or university",
+        "place": "Grand Rapids, MI",
+        "state": "MI",
+        "asked_by": "House",
+        "members": "John Moolenaar",
+        "districts": "MI-02",
+        "bioguide": "M001194",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1165800.00",
+        "house_bill_usd": "1166000.00",
+        "member_url": "https://moolenaar.house.gov/communityprojectfunding",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -814,6 +1009,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001194",
+        "group": "Member",
+        "name": "John R. Moolenaar",
+        "bioguide": "M001194",
+        "member_key": "moolenaar",
+        "party": "R",
+        "members": "1",
+        "total_usd": "31750.00",
+        "direct_usd": "31750.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "31750.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1726,6 +1938,28 @@
         "other_usd": "0.00",
         "untraced_usd": "0.00",
         "records": "7"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001194",
+        "member_key": "moolenaar",
+        "member": "John R. Moolenaar",
+        "party": "R",
+        "state": "MI",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Select Committee on China",
+        "report_id": "10076468",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076468.pdf"
       }
     ],
     "letter-signers": [

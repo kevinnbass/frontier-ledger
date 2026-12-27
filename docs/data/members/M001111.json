@@ -19,6 +19,137 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/M001111.jpg"
   },
   "tables": {
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S4635",
+        "congress": "119",
+        "bill": "S. 4635",
+        "title": "SAFE for Survivors Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-05-21",
+        "last_act": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "last_act_day": "2026-05-21",
+        "committee": "Senate Health, Education, Labor, and Pensions",
+        "sponsor_id": "M001111",
+        "sponsor": "Murray, Patty [D-WA]",
+        "sponsor_next": "stays",
+        "earlier_bill": "S. 5132",
+        "earlier_id": "us-118-S5132",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4635",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4635.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-S5132",
+        "congress": "118",
+        "bill": "S. 5132",
+        "title": "SAFE for Survivors Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-09-19",
+        "last_act": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
+        "last_act_day": "2024-09-19",
+        "committee": "Senate Health, Education, Labor, and Pensions",
+        "sponsor_id": "M001111",
+        "sponsor": "Murray, Patty [D-WA]",
+        "came_back": "yes",
+        "came_back_as": "S. 4635",
+        "came_back_id": "us-119-S4635",
+        "shared_words": "92",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/5132",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s5132.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9693/119-S4635",
+        "congress": "118",
+        "old_id": "us-118-HR9693",
+        "old_bill": "H.R. 9693",
+        "old_title": "SAFE for Survivors Act of 2024",
+        "old_sponsor_id": "D000624",
+        "old_sponsor": "Rep. Dingell, Debbie [D-MI-6]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-09-19",
+        "new_id": "us-119-S4635",
+        "new_bill": "S. 4635",
+        "new_title": "SAFE for Survivors Act of 2026",
+        "new_sponsor_id": "M001111",
+        "new_sponsor": "Sen. Murray, Patty [D-WA]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-05-21",
+        "days_after": "503",
+        "found_by": "Same title",
+        "shared_percent": "99",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr9693",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9693",
+        "new_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4635"
+      },
+      {
+        "pair_id": "118-S5132/119-S4635",
+        "congress": "118",
+        "old_id": "us-118-S5132",
+        "old_bill": "S. 5132",
+        "old_title": "SAFE for Survivors Act of 2024",
+        "old_sponsor_id": "M001111",
+        "old_sponsor": "Sen. Murray, Patty [D-WA]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-09-19",
+        "new_id": "us-119-S4635",
+        "new_bill": "S. 4635",
+        "new_title": "SAFE for Survivors Act of 2026",
+        "new_sponsor_id": "M001111",
+        "new_sponsor": "Sen. Murray, Patty [D-WA]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-05-21",
+        "days_after": "503",
+        "found_by": "Same title",
+        "shared_percent": "99",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr9693",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/5132",
+        "new_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4635"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S5132",
+        "congress": "118",
+        "bill": "S. 5132",
+        "title": "SAFE for Survivors Act of 2024",
+        "sponsor_id": "M001111",
+        "sponsor": "Sen. Murray, Patty [D-WA]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 8965",
+        "first_id": "us-119-HR8965",
+        "first_day": "2026-05-21",
+        "days_after": "503",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/5132"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001111",
@@ -37,6 +168,56 @@
         "export_signed": "5",
         "first_signed": "2020-09-17",
         "rank_this_congress": "452"
+      }
+    ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "senate-appropriations",
+        "chamber": "Senate",
+        "committee": "Appropriations",
+        "ai_bills": "0",
+        "chair_id": "C001035",
+        "chair": "Susan M. Collins",
+        "chair_party": "R",
+        "chair_next": "not in the next Congress",
+        "new_chair_id": "M001111",
+        "new_chair": "Patty Murray",
+        "new_party": "D",
+        "new_state": "WA",
+        "was_on_committee": "yes",
+        "old_title": "Ranking",
+        "ai_signed": "1",
+        "ai_sponsored": "1",
+        "chair_own_usd": "0.00",
+        "chair_joint_usd": "0.00",
+        "chair_all_usd": "0.00",
+        "new_own_usd": "49500.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "49500.00",
+        "seats": "28",
+        "seats_leaving": "7",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-16",
+        "source_url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress",
+        "name": "Senate Appropriations"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "M001111",
+        "member": "Patty Murray",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/M001111"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "M001111",
+        "member": "Patty Murray",
+        "next": "stays",
+        "seat_id": "senate-appropriations/M001111"
       }
     ],
     "ai-company-pac-payments": [
@@ -343,7 +524,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -383,6 +565,23 @@
         "last_item": "2026-06-29",
         "files": "1999114",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/1999114.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001111",
+        "group": "Member",
+        "name": "Patty Murray",
+        "bioguide": "M001111",
+        "member_key": "murray",
+        "party": "D",
+        "members": "1",
+        "total_usd": "49500.00",
+        "direct_usd": "49500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "49500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

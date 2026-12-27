@@ -1,15 +1,15 @@
 {
  "card": "anthropic-product-safeguards",
  "files_read": {
-  "data/tables/anthropic-product-safeguards.csv": "6b9e663232c32eb066040655c47571460d5d4f0e6777c1fffcb699ccbde13550"
+  "data/tables/anthropic-product-safeguards.csv": "22fc5c0ab66745ccf483e2ebcc0fc4b242863c4e5578e674ce79cafd9662243b"
  },
  "texts": [
   "Product safeguards",
-  "Anthropic planned to block some AI research by default on its next Opus model",
-  "3",
-  "Steps for publicly released models, including the plan",
+  "Anthropic blocks some AI research by default on Claude Opus 5.6",
+  "4",
+  "Steps for publicly released models",
   "5",
-  "Areas of language model research covered by the planned blocks",
+  "Areas of language model research covered by the block",
   "How the safeguards changed",
   "Date",
   "What the company described",
@@ -19,8 +19,10 @@
   "Anthropic disclosed training changes to slow gains in language model research.",
   "Dec. 18, 2026",
   "Default blocks announced for the next Opus, with a switch to an earlier model.",
-  "Anthropic said its internal research models had neither the training limits nor the planned blocks.",
-  "Sam McCandlish for Anthropic, Dec. 18, 2026, and the company’s launch announcement.",
+  "Dec. 21, 2026",
+  "The block began on Claude Opus 5.6, with a visible switch to Claude Opus 5.5.",
+  "Anthropic said its internal research models had neither the training limits nor the block.",
+  "Sam McCandlish for Anthropic, Dec. 18, 2026, and the company’s launch announcements.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -33,19 +35,21 @@
     "1",
     "2",
     "3",
+    "4",
     "0"
    ],
    "arithmetic": "the one value of publisher"
   },
   "steps": {
-   "value": 3,
+   "value": 4,
    "format": "int",
-   "shown": "3",
+   "shown": "4",
    "source": "anthropic-product-safeguards",
    "rows": [
     "1",
     "2",
-    "3"
+    "3",
+    "4"
    ],
    "arithmetic": "count of rows over rows where {\"treatment\": \"public step\"}"
   },
@@ -55,22 +59,19 @@
    "shown": "Dec. 18, 2026",
    "source": "anthropic-product-safeguards",
    "rows": [
-    "1",
-    "2",
-    "3",
-    "0"
-   ],
-   "arithmetic": "the one value of article_date"
-  },
-  "target": {
-   "value": "next Opus",
-   "format": "raw",
-   "shown": "next Opus",
-   "source": "anthropic-product-safeguards",
-   "rows": [
     "3"
    ],
-   "arithmetic": "the one value of topic over rows where {\"step_id\": \"3\"}"
+   "arithmetic": "the one value of article_date over rows where {\"step_id\": \"3\"}"
+  },
+  "target": {
+   "value": "Claude Opus 5.6",
+   "format": "raw",
+   "shown": "Claude Opus 5.6",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "4"
+   ],
+   "arithmetic": "the one value of topic over rows where {\"step_id\": \"4\"}"
   },
   "author": {
    "value": "Sam McCandlish",
@@ -78,12 +79,9 @@
    "shown": "Sam McCandlish",
    "source": "anthropic-product-safeguards",
    "rows": [
-    "1",
-    "2",
-    "3",
-    "0"
+    "3"
    ],
-   "arithmetic": "the one value of author"
+   "arithmetic": "the one value of author over rows where {\"step_id\": \"3\"}"
   },
   "areas_blocked": {
    "value": "5",
@@ -154,6 +152,26 @@
     "3"
    ],
    "arithmetic": "column card_text of row 3 in the table's order"
+  },
+  "r4.display_date": {
+   "value": "Dec. 21, 2026",
+   "format": "raw",
+   "shown": "Dec. 21, 2026",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "4"
+   ],
+   "arithmetic": "column display_date of row 4 in the table's order"
+  },
+  "r4.card_text": {
+   "value": "The block began on Claude Opus 5.6, with a visible switch to Claude Opus 5.5.",
+   "format": "raw",
+   "shown": "The block began on Claude Opus 5.6, with a visible switch to Claude Opus 5.5.",
+   "source": "anthropic-product-safeguards",
+   "rows": [
+    "4"
+   ],
+   "arithmetic": "column card_text of row 4 in the table's order"
   }
  }
 }

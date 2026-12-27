@@ -186,6 +186,70 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "115-HR7384/116-HR1025",
+        "congress": "115",
+        "old_id": "us-115-HR7384",
+        "old_bill": "H.R. 7384",
+        "old_title": "UIGHUR Act of 2018",
+        "old_sponsor_id": "S000344",
+        "old_sponsor": "Rep. Sherman, Brad [D-CA-30]",
+        "old_result": "No committee vote",
+        "old_introduced": "2018-12-20",
+        "new_id": "us-116-HR1025",
+        "new_bill": "H.R. 1025",
+        "new_title": "UIGHUR Act of 2019",
+        "new_sponsor_id": "S000344",
+        "new_sponsor": "Rep. Sherman, Brad [D-CA-30]",
+        "new_result": "No committee vote",
+        "new_introduced": "2019-02-06",
+        "days_after": "34",
+        "found_by": "Same title",
+        "shared_percent": "99",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-115-hr7384",
+        "old_url": "https://www.congress.gov/bill/115th-congress/house-bill/7384",
+        "new_url": "https://www.congress.gov/bill/116th-congress/house-bill/1025"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-HR1025",
+        "congress": "116",
+        "bill": "H.R. 1025",
+        "title": "UIGHUR Act of 2019",
+        "sponsor_id": "S000344",
+        "sponsor": "Rep. Sherman, Brad [D-CA-30]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/1025"
+      },
+      {
+        "measure_id": "us-115-HR7384",
+        "congress": "115",
+        "bill": "H.R. 7384",
+        "title": "UIGHUR Act of 2018",
+        "sponsor_id": "S000344",
+        "sponsor": "Rep. Sherman, Brad [D-CA-30]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 1025",
+        "first_id": "us-116-HR1025",
+        "first_day": "2019-02-06",
+        "days_after": "34",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "congress_url": "https://www.congress.gov/bill/115th-congress/house-bill/7384"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "S000344",
@@ -204,6 +268,22 @@
         "export_signed": "30",
         "first_signed": "2018-12-20",
         "rank_this_congress": "128"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "S000344",
+        "member": "Brad Sherman",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/S000344"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "S000344",
+        "member": "Brad Sherman",
+        "next": "stays",
+        "seat_id": "house-financial-services/S000344"
       }
     ],
     "ai-company-pac-payments": [
@@ -269,7 +349,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -283,7 +364,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -297,7 +379,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -311,7 +394,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -325,7 +409,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -340,7 +425,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -355,7 +441,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -369,7 +456,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -383,7 +471,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -397,7 +486,70 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-04-28-pt1-PgH2112-S000344",
+        "name": "ChatGPT",
+        "kind": "product",
+        "date": "2023-04-28",
+        "section": "House floor",
+        "bioguide": "S000344",
+        "member_key": "sherman",
+        "member": "Brad Sherman",
+        "party": "D",
+        "state": "CA",
+        "mentions": "2",
+        "subject": "AI rules and risks",
+        "about": "how close computers are to human intelligence",
+        "item_title": "ISSUES OF THE DAY",
+        "page": "H2113",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-04-28/html/CREC-2023-04-28-pt1-PgH2112.htm"
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "S000344",
+        "member_key": "sherman",
+        "member": "Brad Sherman",
+        "party": "D",
+        "state": "CA",
+        "voted_no": "1",
+        "voted_yes": "6",
+        "votes_cast": "7",
+        "did_not_vote": "0",
+        "shortcut_no": "15",
+        "shortcut_votes_cast": "662",
+        "shortcut_no_pct": "2.3",
+        "no_on": "Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 1770"
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-807",
+        "project": "Artificial Intelligence Research & Workforce Innovation Network (AIRWIN)",
+        "recipient": "Los Angeles Pierce College",
+        "recipient_kind": "College or university",
+        "place": "Los Angeles, CA",
+        "state": "CA",
+        "asked_by": "House",
+        "members": "Brad Sherman",
+        "districts": "CA-32",
+        "bioguide": "S000344",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1259052.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://sherman.house.gov/legislation/funding-requests",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -611,6 +763,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S000344",
+        "member_key": "sherman",
+        "member": "Brad Sherman",
+        "party": "D",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs; Financial Services",
+        "report_id": "9116209",
+        "report_type": "annual report",
+        "report_date": "2026-07-10",
+        "how_read": "picture",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116209.pdf"
       }
     ],
     "letter-signers": [

@@ -23,7 +23,7 @@ No joins are declared for this table.
 | award_key | id | USAspending.gov’s own key for the award. It ends the award’s address there. |
 | award_id | id | Contract or order number as the agency filed it. |
 | award_group | id | a: the recipient is the AI company itself. b: another seller, and the text of the award names an AI product. |
-| company | string | Company the row is about. In group b, the maker of the product named. |
+| company | string | Company the row is about. In group b, the maker of the product named. For what a company itself was awarded keep award_group a. |
 | tool | string | AI product named, in group b only. |
 | named_in | string | Group b only: whether the award’s own description names the product, or only the text of a later change to it. |
 | vehicle | boolean | true for an agreement that later orders are placed under. false for a contract or an order. |
@@ -38,7 +38,7 @@ No joins are declared for this table.
 | start | date | Start of the period of performance. |
 | end | date | Current end of the period of performance. Blank for agreements without one on the page. |
 | signed | date | Date the award was signed. |
-| obligated_usd | usd | Money the agency has legally committed to the whole award so far, including commitments before Oct. 1, 2020. Negative where more was taken back than committed. |
+| obligated_usd | usd | For the whole award, not for the AI product in it. Money the agency has legally committed to the whole award so far, including commitments before Oct. 1, 2020. Negative where more was taken back than committed. |
 | potential_usd | usd | Value if every option is used. This is a ceiling, not money committed. Never add it to obligated_usd. The same ceiling can stand in several rows, because one program can give many companies agreements under a shared limit. Never add this column up. |
 | outlay_usd | usd | Money paid out, where USAspending.gov gives it. Blank means not given. Never add it to obligated_usd. |
 | last_action | date | Last date the award’s record was modified. This can be later than the latest contract action. |

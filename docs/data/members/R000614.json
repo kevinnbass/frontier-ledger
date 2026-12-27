@@ -39,6 +39,15 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "R000614",
+        "member": "Chip Roy",
+        "next": "not in the next Congress",
+        "seat_id": "house-judiciary/R000614"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1935734-6662",
@@ -103,7 +112,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -117,7 +127,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -131,7 +142,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -145,7 +157,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -159,7 +172,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -174,7 +188,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -189,7 +204,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -203,7 +219,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -217,7 +234,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -231,7 +249,100 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-03-12-pt1-PgH1136-3-R000614",
+        "name": "Google",
+        "kind": "company",
+        "date": "2024-03-12",
+        "section": "House floor",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "mentions": "3",
+        "subject": "Chinese technology and security",
+        "about": "the bill on TikTok",
+        "item_title": "FOREIGN ADVERSARIES",
+        "page": "H1137",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-12/html/CREC-2024-03-12-pt1-PgH1136-3.htm"
+      },
+      {
+        "speech_id": "CREC-2024-03-13-pt1-PgH1163-2-R000614",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2024-03-13",
+        "section": "House floor",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "the bill on TikTok, after bans on Huawei gear",
+        "item_title": "PROTECTING AMERICANS FROM FOREIGN ADVERSARY CONTROLLED APPLICATIONS ACT",
+        "page": "H1168",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-13/html/CREC-2024-03-13-pt1-PgH1163-2.htm"
+      },
+      {
+        "speech_id": "CREC-2026-07-22-pt1-PgH5143-R000614",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2026-07-22",
+        "section": "House floor",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "mentions": "1",
+        "subject": "other",
+        "about": "stock trades by members of Congress",
+        "item_title": "STOP INSIDER TRADING ACT",
+        "page": "H5148",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-07-22/html/CREC-2026-07-22-pt1-PgH5143.htm"
+      },
+      {
+        "speech_id": "CREC-2026-11-12-pt1-PgH6214-2-R000614",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-11-12",
+        "section": "House floor",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "mentions": "1",
+        "subject": "other",
+        "about": "the elections and the work of Congress",
+        "item_title": "ADDRESSING VOTERS' NEEDS",
+        "page": "H6215",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-12/html/CREC-2026-11-12-pt1-PgH6214-2.htm"
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "voted_no": "5",
+        "voted_yes": "1",
+        "votes_cast": "6",
+        "did_not_vote": "1",
+        "shortcut_no": "386",
+        "shortcut_votes_cast": "656",
+        "shortcut_no_pct": "58.8",
+        "no_on": "AI for Main Street Act; Remote Access Security Act; Consumer Safety Technology Act; AI Training Act; Financial Transparency Act of 2021",
+        "no_on_bills": "H.R. 5764; H.R. 2683; H.R. 1770; S. 2551; H.R. 2989"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -377,6 +488,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10077199",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077199.pdf"
       }
     ],
     "members-by-employers": [

@@ -86,6 +86,69 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2226"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S5549",
+        "congress": "119",
+        "bill": "S. 5549",
+        "title": "Quality Educator Partnership Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-24",
+        "last_act": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor introductory remarks on measure: CR S5003-5004)",
+        "last_act_day": "2026-09-24",
+        "committee": "Senate Health, Education, Labor, and Pensions",
+        "sponsor_id": "R000122",
+        "sponsor": "Reed, Jack [D-RI]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5549",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5549.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-S2226",
+        "congress": "118",
+        "bill": "S. 2226",
+        "title": "National Defense Authorization Act for Fiscal Year 2024",
+        "broad": "yes",
+        "yearly": "yes",
+        "result": "Passed one chamber",
+        "introduced": "2023-07-11",
+        "last_act": "Senate ordered measure printed as passed.",
+        "last_act_day": "2023-07-27",
+        "committee": "Senate Armed Services",
+        "sponsor_id": "R000122",
+        "sponsor": "Reed, Jack [D-RI]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2226",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s2226.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-S4638",
+        "congress": "118",
+        "bill": "S. 4638",
+        "title": "National Defense Authorization Act for Fiscal Year 2025",
+        "broad": "yes",
+        "yearly": "yes",
+        "result": "Cleared a committee",
+        "introduced": "2024-07-08",
+        "last_act": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.",
+        "last_act_day": "2024-07-08",
+        "committee": "Senate Armed Services",
+        "sponsor_id": "R000122",
+        "sponsor": "Reed, Jack [D-RI]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4638",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4638.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "R000122",
@@ -104,6 +167,63 @@
         "export_signed": "4",
         "first_signed": "2020-09-17",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "senate-armed-services",
+        "chamber": "Senate",
+        "committee": "Armed Services",
+        "ai_bills": "18",
+        "chair_id": "W000437",
+        "chair": "Roger F. Wicker",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "R000122",
+        "new_chair": "Jack Reed",
+        "new_party": "D",
+        "new_state": "RI",
+        "was_on_committee": "yes",
+        "old_title": "Ranking",
+        "ai_signed": "4",
+        "ai_sponsored": "1",
+        "chair_own_usd": "37000.00",
+        "chair_joint_usd": "75000.00",
+        "chair_all_usd": "112000.00",
+        "new_own_usd": "58500.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "58500.00",
+        "seats": "27",
+        "seats_leaving": "5",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-16",
+        "source_url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress",
+        "name": "Senate Armed Services"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-armed-services",
+        "bioguide": "R000122",
+        "member": "Jack Reed",
+        "next": "stays",
+        "seat_id": "senate-armed-services/R000122"
+      },
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "R000122",
+        "member": "Jack Reed",
+        "next": "stays",
+        "seat_id": "senate-banking-housing-and-urban-affairs/R000122"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "R000122",
+        "member": "Jack Reed",
+        "next": "stays",
+        "seat_id": "senate-appropriations/R000122"
       }
     ],
     "ai-company-pac-payments": [
@@ -698,7 +818,46 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-03-05-pt1-PgS1508-R000122",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-03-05",
+        "section": "Senate floor",
+        "bioguide": "R000122",
+        "member_key": "reed",
+        "member": "Jack Reed",
+        "party": "D",
+        "state": "RI",
+        "mentions": "1",
+        "subject": "market power",
+        "about": "oversight of payment apps",
+        "item_title": "Consumer Financial Protection Bureau (Executive Session)",
+        "page": "S1509",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-03-05/html/CREC-2025-03-05-pt1-PgS1508.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-08-pt1-PgS6041-3-R000122",
+        "name": "Nvidia",
+        "kind": "company",
+        "date": "2026-12-08",
+        "section": "Senate floor",
+        "bioguide": "R000122",
+        "member_key": "reed",
+        "member": "Jack Reed",
+        "party": "D",
+        "state": "RI",
+        "mentions": "1",
+        "subject": "other",
+        "about": "a nuclear agreement",
+        "item_title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL OF THE AGREEMENT FOR CIVILIAN NUCLEAR COOPERATION BETWEEN THE UNITED STATES AND THE KINGDOM OF SAUDI ARABIA PURSUANT TO SECTION 123 OF THE ATOMIC ENERGY ACT...",
+        "page": "S6046",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-08/html/CREC-2026-12-08-pt1-PgS6041-3.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -803,6 +962,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "R000122",
+        "group": "Member",
+        "name": "Jack Reed",
+        "bioguide": "R000122",
+        "member_key": "reed",
+        "party": "D",
+        "members": "1",
+        "total_usd": "58500.00",
+        "direct_usd": "58500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "58500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-hearing": [

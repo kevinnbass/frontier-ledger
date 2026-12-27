@@ -6,7 +6,7 @@ One row is: One dated event: the order to stop using Anthropic’s technology, a
 
 Note: A date beside a date states no cause. A saved list says what the agency reported for 2025, not whether a tool was in use on that day. Numbers stand only on rows for saved lists.
 
-- Rows: 17
+- Rows: 18
 - CSV: [claude-order-and-list-dates.csv](claude-order-and-list-dates.csv)
 - Key: `event_key`
 - Shown on the site at: `#/analysis/claude-in-later-lists`
@@ -34,7 +34,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 17 rows.
+All 18 rows.
 
 | event_key | date | kind | agency | event | quote | claude_mentions | taken_out | added | source | url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -54,4 +54,5 @@ All 17 rows.
 | list-dhs-2026-07-15 | 2026-07-15 | List saved | Department of Homeland Security | Homeland Security saves an updated list. |  | 2 | 3 | 0 | The agency’s own file | https://www.dhs.gov/sites/default/files/2026-07/26_0612_mgmt_cx_2025-june-update-dhs-ai-use-case-inventory.xlsx |
 | court-2026-08-27 | 2026-08-27 | Court |  | The same judge makes the block permanent. | are permanently ENJOINED from implementing, enforcing, or giving effect to the Challenged Actions. |  |  |  | Court file 3:26-cv-01996, docket 251, page 2 | https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.251.0.pdf |
 | list-hhs-2026-09-03 | 2026-09-03 | List seen | Department of Health and Human Services | The Internet Archive copies an updated list of Health and Human Services, which has no date of its own. On May 11, 2026 it still copied the first list. |  | 1 | 1 | 0 | The agency’s own file, in the Internet Archive | https://web.archive.org/web/20260903135523id_/https://www.hhs.gov/sites/default/files/hhs-ai-use-case-inventory-fy25.csv |
+| court-2026-09-25 | 2026-09-25 | Court |  | In a separate case, a federal appeals court in Washington upholds the Defense Department’s own exclusion of Claude, 2 to 1. The ruling does not cover the order to all agencies. | The Department had ample support for its conclusion that the continued integration of Claude into the Department’s information systems, by the Department or its contractors, presented a statutorily covered national-security risk. |  |  |  | Court file 26-1049, District of Columbia Circuit, page 4 | https://storage.courtlistener.com/recap/gov.uscourts.cadc.42923/gov.uscourts.cadc.42923.1208891909.0_1.pdf |
 | appeal-2026-10-26 | 2026-10-26 | Appeal |  | The government appeals. | Defendants hereby appeal to the United States Court of Appeals |  |  |  | Court file 3:26-cv-01996, docket 253, page 1 | https://storage.courtlistener.com/recap/gov.uscourts.cand.465515/gov.uscourts.cand.465515.253.0.pdf |

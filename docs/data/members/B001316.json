@@ -43,6 +43,137 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR4123",
+        "congress": "119",
+        "bill": "H.R. 4123",
+        "title": "FIT Procurement Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-06-25",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "last_act_day": "2026-07-21",
+        "committee": "House Oversight and Government Reform",
+        "sponsor_id": "B001316",
+        "sponsor": "Burlison, Eric [R-MO-7]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 9595",
+        "earlier_id": "us-118-HR9595",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/4123",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4123.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9595",
+        "congress": "118",
+        "bill": "H.R. 9595",
+        "title": "FIT Procurement Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2024-09-16",
+        "last_act": "Received in the Senate.",
+        "last_act_day": "2024-12-17",
+        "committee": "House Oversight and Accountability",
+        "sponsor_id": "B001316",
+        "sponsor": "Burlison, Eric [R-MO-7]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 4123",
+        "came_back_id": "us-119-HR4123",
+        "shared_words": "87",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9595",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9595.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9595/119-HR4123",
+        "congress": "118",
+        "old_id": "us-118-HR9595",
+        "old_bill": "H.R. 9595",
+        "old_title": "FIT Procurement Act",
+        "old_sponsor_id": "B001316",
+        "old_sponsor": "Rep. Burlison, Eric [R-MO-7]",
+        "old_result": "Passed one chamber",
+        "old_introduced": "2024-09-16",
+        "new_id": "us-119-HR4123",
+        "new_bill": "H.R. 4123",
+        "new_title": "FIT Procurement Act",
+        "new_sponsor_id": "B001316",
+        "new_sponsor": "Rep. Burlison, Eric [R-MO-7]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2025-06-25",
+        "days_after": "173",
+        "found_by": "Same title",
+        "shared_percent": "100",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-118-hr9595",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9595",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/4123"
+      },
+      {
+        "pair_id": "118-S4066/119-HR4123",
+        "congress": "118",
+        "old_id": "us-118-S4066",
+        "old_bill": "S. 4066",
+        "old_title": "FIT Procurement Act",
+        "old_sponsor_id": "P000595",
+        "old_sponsor": "Sen. Peters, Gary C. [D-MI]",
+        "old_result": "Cleared a committee",
+        "old_introduced": "2024-03-22",
+        "new_id": "us-119-HR4123",
+        "new_bill": "H.R. 4123",
+        "new_title": "FIT Procurement Act",
+        "new_sponsor_id": "B001316",
+        "new_sponsor": "Rep. Burlison, Eric [R-MO-7]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2025-06-25",
+        "days_after": "173",
+        "found_by": "Same title",
+        "shared_percent": "30",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "no",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-118-hr9595",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4066",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/4123"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9595",
+        "congress": "118",
+        "bill": "H.R. 9595",
+        "title": "FIT Procurement Act",
+        "sponsor_id": "B001316",
+        "sponsor": "Rep. Burlison, Eric [R-MO-7]",
+        "result": "Passed one chamber",
+        "came_back": "yes",
+        "first_as": "H.R. 4123",
+        "first_id": "us-119-HR4123",
+        "first_day": "2025-06-25",
+        "days_after": "173",
+        "same_sponsor_again": "yes",
+        "result_again": "Passed one chamber",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9595"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "B001316",
@@ -61,6 +192,15 @@
         "export_signed": "1",
         "first_signed": "2024-03-15",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/B001316"
       }
     ],
     "ai-company-pac-payments": [
@@ -174,7 +314,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -188,7 +329,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -202,7 +344,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -216,7 +359,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -230,7 +374,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -245,7 +390,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -260,7 +406,26 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "voted_no": "3",
+        "voted_yes": "2",
+        "votes_cast": "5",
+        "did_not_vote": "0",
+        "shortcut_no": "131",
+        "shortcut_votes_cast": "348",
+        "shortcut_no_pct": "37.6",
+        "no_on": "Remote Access Security Act; Consumer Safety Technology Act; TAKE IT DOWN Act",
+        "no_on_bills": "H.R. 2683; H.R. 1770; S. 146"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -457,6 +622,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10074953",
+        "report_type": "annual report",
+        "report_date": "2026-04-01",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074953.pdf"
       }
     ],
     "member-ai-trades-by-member": [

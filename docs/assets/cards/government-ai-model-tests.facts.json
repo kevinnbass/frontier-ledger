@@ -1,0 +1,371 @@
+{
+ "card": "government-ai-model-tests",
+ "files_read": {
+  "data/tables/government-ai-model-tests.csv": "09d1a491e26c16343e6f0221b2dd4d8bd987b9afcf5e4c0a9b6af8b27c1f8215",
+  "data/tables/government-ai-test-agreements.csv": "cab2d4d5e255bffbebc04c34d6444ba6af11ed1330c870387936eb9222928b6e"
+ },
+ "texts": [
+  "The government as a tester of AI",
+  "Since 2025, the government’s AI center has published 6 tests, all of Chinese models",
+  "6",
+  "published tests of named models since 2025. American models appear in them for comparison. 5 American or American-owned companies have test agreements; the notices promise no public results",
+  "The center’s published tests since 2024, by the model’s maker",
+  "DeepSeek, China",
+  "2",
+  "Moonshot AI, China",
+  "2",
+  "Z.ai, China",
+  "2",
+  "Anthropic, United States",
+  "1",
+  "OpenAI, United States",
+  "1",
+  "NIST, the center’s news list.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "c": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-23-kimi-k3",
+    "2026-07-17-glm-5-2",
+    "2026-05-01-deepseek-v4-pro",
+    "2025-12-12-kimi-k2-thinking",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "count of rows over rows where {\"country\": \"China\"}"
+  },
+  "since": {
+   "value": "2025-09-30",
+   "format": "year",
+   "shown": "2025",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-23-kimi-k3",
+    "2026-07-17-glm-5-2",
+    "2026-05-01-deepseek-v4-pro",
+    "2025-12-12-kimi-k2-thinking",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "smallest of published over rows where {\"country\": \"China\"}"
+  },
+  "first": {
+   "value": "2024-11-19",
+   "format": "year",
+   "shown": "2024",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-23-kimi-k3",
+    "2026-07-17-glm-5-2",
+    "2026-05-01-deepseek-v4-pro",
+    "2025-12-12-kimi-k2-thinking",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1",
+    "2024-12-18-o1",
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "smallest of published"
+  },
+  "deals": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "government-ai-test-agreements",
+   "rows": [
+    "Anthropic",
+    "OpenAI",
+    "Google DeepMind",
+    "Microsoft",
+    "xAI"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-23-kimi-k3",
+    "2026-07-17-glm-5-2",
+    "2026-05-01-deepseek-v4-pro",
+    "2025-12-12-kimi-k2-thinking",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1",
+    "2024-12-18-o1",
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "count of distinct maker"
+  },
+  "bar1.label": {
+   "value": "DeepSeek",
+   "format": "raw",
+   "shown": "DeepSeek",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-05-01-deepseek-v4-pro",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "value of maker, place 1 in the order the spec gives"
+  },
+  "bar1.words": {
+   "value": "DeepSeek, China",
+   "format": "raw",
+   "shown": "DeepSeek, China",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-05-01-deepseek-v4-pro",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "the words the spec gives maker value DeepSeek"
+  },
+  "bar1.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-05-01-deepseek-v4-pro",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "count of rows where maker is DeepSeek"
+  },
+  "bar1.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-05-01-deepseek-v4-pro",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "count of rows where maker is DeepSeek"
+  },
+  "ds": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-05-01-deepseek-v4-pro",
+    "2025-09-30-deepseek-r1-r1-0528-and-v3-1"
+   ],
+   "arithmetic": "count of rows where maker is DeepSeek"
+  },
+  "bar2.label": {
+   "value": "Moonshot AI",
+   "format": "raw",
+   "shown": "Moonshot AI",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-07-23-kimi-k3",
+    "2025-12-12-kimi-k2-thinking"
+   ],
+   "arithmetic": "value of maker, place 2 in the order the spec gives"
+  },
+  "bar2.words": {
+   "value": "Moonshot AI, China",
+   "format": "raw",
+   "shown": "Moonshot AI, China",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-07-23-kimi-k3",
+    "2025-12-12-kimi-k2-thinking"
+   ],
+   "arithmetic": "the words the spec gives maker value Moonshot AI"
+  },
+  "bar2.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-07-23-kimi-k3",
+    "2025-12-12-kimi-k2-thinking"
+   ],
+   "arithmetic": "count of rows where maker is Moonshot AI"
+  },
+  "bar2.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-07-23-kimi-k3",
+    "2025-12-12-kimi-k2-thinking"
+   ],
+   "arithmetic": "count of rows where maker is Moonshot AI"
+  },
+  "ms": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-07-23-kimi-k3",
+    "2025-12-12-kimi-k2-thinking"
+   ],
+   "arithmetic": "count of rows where maker is Moonshot AI"
+  },
+  "bar3.label": {
+   "value": "Z.ai",
+   "format": "raw",
+   "shown": "Z.ai",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-17-glm-5-2"
+   ],
+   "arithmetic": "value of maker, place 3 in the order the spec gives"
+  },
+  "bar3.words": {
+   "value": "Z.ai, China",
+   "format": "raw",
+   "shown": "Z.ai, China",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-17-glm-5-2"
+   ],
+   "arithmetic": "the words the spec gives maker value Z.ai"
+  },
+  "bar3.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-17-glm-5-2"
+   ],
+   "arithmetic": "count of rows where maker is Z.ai"
+  },
+  "bar3.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-17-glm-5-2"
+   ],
+   "arithmetic": "count of rows where maker is Z.ai"
+  },
+  "za": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2026-09-17-glm-5-3",
+    "2026-07-17-glm-5-2"
+   ],
+   "arithmetic": "count of rows where maker is Z.ai"
+  },
+  "bar4.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "value of maker, place 4 in the order the spec gives"
+  },
+  "bar4.words": {
+   "value": "Anthropic, United States",
+   "format": "raw",
+   "shown": "Anthropic, United States",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "the words the spec gives maker value Anthropic"
+  },
+  "bar4.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "count of rows where maker is Anthropic"
+  },
+  "bar4.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "count of rows where maker is Anthropic"
+  },
+  "an": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-11-19-claude-3-5-sonnet-upgraded"
+   ],
+   "arithmetic": "count of rows where maker is Anthropic"
+  },
+  "bar5.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-12-18-o1"
+   ],
+   "arithmetic": "value of maker, place 5 in the order the spec gives"
+  },
+  "bar5.words": {
+   "value": "OpenAI, United States",
+   "format": "raw",
+   "shown": "OpenAI, United States",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-12-18-o1"
+   ],
+   "arithmetic": "the words the spec gives maker value OpenAI"
+  },
+  "bar5.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-12-18-o1"
+   ],
+   "arithmetic": "count of rows where maker is OpenAI"
+  },
+  "bar5.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-12-18-o1"
+   ],
+   "arithmetic": "count of rows where maker is OpenAI"
+  },
+  "op": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "government-ai-model-tests",
+   "rows": [
+    "2024-12-18-o1"
+   ],
+   "arithmetic": "count of rows where maker is OpenAI"
+  }
+ }
+}

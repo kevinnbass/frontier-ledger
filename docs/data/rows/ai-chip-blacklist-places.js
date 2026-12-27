@@ -1,0 +1,1 @@
+window.ledgerPut("ai-chip-blacklist-places",{"~o":["place","listings","named_as_involved","named_as_a_risk"],"n":10,"c":[["Singapore","Malaysia","Taiwan","China","Japan","Indonesia","Thailand","Brazil","France","South Korea"],["16","12","12","3","3","2","2","1","1","1"],["10","6","12","3","3","0","0","0","0","1"],["6","6","0","0","0","2","2","1","1","0"]]});

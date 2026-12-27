@@ -74,6 +74,15 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "M001246",
+        "member": "Analilia Mejia",
+        "next": "stays",
+        "seat_id": "house-homeland-security/M001246"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -87,7 +96,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -434,6 +444,20 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001246",
+        "member_key": "mejia",
+        "member": "Analilia Mejia",
+        "party": "D",
+        "state": "NJ",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "no"
       }
     ],
     "letter-signers": [

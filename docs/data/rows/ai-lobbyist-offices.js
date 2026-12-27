@@ -1,0 +1,1 @@
+window.ledgerPut("ai-lobbyist-offices",{"~o":["office","lobbyists","share_percent"],"n":9,"c":[["Congress","White House","Commerce","Treasury","Defense","Justice","Homeland Security","State","Other or unmatched wording"],["915","100","26","22","20","12","11","10","13"],["94.7","10.4","2.7","2.3","2.1","1.2","1.1","1.0","1.3"]]});

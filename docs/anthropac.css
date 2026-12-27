@@ -7,7 +7,7 @@
 .ap-totals>div{display:grid;gap:4px;padding-right:16px}
 .ap-totals>div+div{padding-left:22px;border-left:1px solid var(--line)}
 .ap-totals dt,.ap-cards p,.ap-items,.ap-files{font-size:15px;color:var(--body)}
-.ap-totals dd:first-of-type{font:535 clamp(28px,3vw,42px)/1.1 var(--serif);font-variant-numeric:tabular-nums;color:var(--teal)}
+.ap-totals dd:first-of-type{font:535 clamp(28px,3vw,42px)/1.1 var(--serif);font-variant-numeric:tabular-nums}
 .ap small,.ap-sub{display:block;color:var(--muted);font:440 13px/1.45 var(--sans)}
 .ap small{margin-top:4px;white-space:normal}
 .ap .ap-alert{color:var(--accent)}
@@ -22,8 +22,8 @@
 .ap-payees tbody td:last-child{white-space:normal}
 .ap-table td.moneycol{font-weight:590}
 .ap-cards,.ap-items,.ap-files{padding:0;list-style:none}
-.ap-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(315px,100%),1fr));gap:14px}
-.ap-cards>li{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);background:var(--soft);padding:18px;border-radius:8px}
+.ap-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(315px,100%),1fr));gap:10px 36px}
+.ap-cards>li{display:flex;flex-direction:column;min-width:0;border-top:1px solid var(--ink);padding:16px 0 22px}
 .ap-cards h3{font-size:clamp(23px,2vw,27px);line-height:1.15;margin:9px 0 5px;overflow-wrap:break-word}
 .ap-cards dl{border-top:1px solid var(--line);padding-top:9px;margin:12px 0 10px}
 .ap-cards dl>div,.ap-open{display:flex;align-items:baseline;justify-content:space-between;gap:6px;flex-wrap:wrap}
@@ -65,7 +65,6 @@
 @media(max-width:545px){
   .ap-filters .select:nth-last-child(-n+2){grid-column:1/-1}
   .ap-totals dt,.ap-cards p{font-size:14px}
-  .ap-cards>li{padding:14px}
   .ap .fields>div{grid-template-columns:minmax(0,1fr);gap:3px}
   .ap .fields dt{font-size:13px}
   .ap .fields dd,.ap .fields .external{font-size:15px}

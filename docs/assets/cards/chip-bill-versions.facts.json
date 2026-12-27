@@ -1,64 +1,149 @@
 {
  "card": "chip-bill-versions",
  "files_read": {
-  "data/tables/chip-bill-versions.csv": "c0116a83ac9e7069fb33223b09fb36f236eeaa162bb0986c7aef64a28c0a62a7"
+  "data/tables/chip-bill-versions.csv": "c065c8b52315708f4186638b6c59e01fa42d08ec816cd095e9eb9016af504448",
+  "data/tables/chip-bill-steps.csv": "7517cec41d99f04a55b3d4d1b9a2b5de6bc12b2b41bf5e7d121f8a88597dc437"
  },
  "texts": [
-  "Chip Security Act",
-  "The House defense bill would allow alternatives to chip location checks",
-  "180 days",
-  "Deadline after enactment in S. 1705 and H.R. 3447",
-  "1 year",
-  "Deadline in the substitute and the House defense bill",
-  "Date",
-  "Text",
+  "Chip export rules",
+  "Chip bill Congress passed matches the failed defense bill on 22 of 23 points",
+  "22 of 23",
+  "points on which S. 6088 gives the same answer as the House defense bill that failed on Dec. 16, 2026",
+  "Point",
+  "What the bill that passed says",
+  "Defense bill",
   "Location checks",
-  "May 8, 2025",
-  "S. 1705",
-  "Required for covered products",
-  "May 15, 2025",
-  "H.R. 3447",
-  "Required for covered products",
-  "March 26, 2026",
-  "House substitute",
   "One option to check for illegal diversion",
-  "Dec. 8, 2026",
-  "House defense bill",
-  "One option to check for illegal diversion",
-  "All four texts would let officials keep location records. The deadlines are for requiring an initial check.",
-  "S. 1705, H.R. 3447, the House substitute at markup and the defense text as introduced, dated Dec. 8, 2026.",
+  "Same",
+  "Allied suppliers",
+  "US controls for each country certified as falling short",
+  "Same",
+  "Earlier licenses",
+  "Not in the text",
+  "Same",
+  "Firms abroad",
+  "Presumes denial of covered chips for firms elsewhere if they or their ultimate parent company have headquarters in a country of concern",
+  "Different",
+  "Notice to Congress",
+  "At least 15 days before license approval",
+  "Same",
+  "The Senate passed S. 6088 on Dec. 20, 2026, and the House on Dec. 21, 2026, 331 to 0.",
+  "Final text of S. 6088 and the House defense bill of Dec. 8, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
-  "chip_security": {
-   "value": "Chip Security Act",
-   "format": "raw",
-   "shown": "Chip Security Act",
+  "same": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-A"
+    "chip_security_act|R1-E",
+    "chip_security_act|R2-E",
+    "chip_security_act|R3-E",
+    "chip_security_act|R4-E",
+    "chip_security_act|R5-E",
+    "chip_security_act|R6-E",
+    "chip_security_act|R7-E",
+    "match_act|R1-E",
+    "match_act|R2-E",
+    "match_act|R3-E",
+    "match_act|R4-E",
+    "match_act|R5-E",
+    "match_act|R6-E",
+    "match_act|R7-E",
+    "match_act|R8-E",
+    "overwatch|R1-E",
+    "overwatch|R2-E",
+    "overwatch|R3-E",
+    "overwatch|R5-E",
+    "overwatch|R5n-E",
+    "overwatch|R6-E",
+    "overwatch|R7-E"
    ],
-   "arithmetic": "the one value of proposal over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-A\"}"
+   "arithmetic": "count of rows over rows where {\"matrix_column\": \"E\", \"against_defense_bill\": \"Same\"}"
   },
-  "chip_senate": {
-   "value": "S. 1705",
-   "format": "raw",
-   "shown": "S. 1705",
+  "points": {
+   "value": 23,
+   "format": "int",
+   "shown": "23",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-A"
+    "chip_security_act|R1-E",
+    "chip_security_act|R2-E",
+    "chip_security_act|R3-E",
+    "chip_security_act|R4-E",
+    "chip_security_act|R5-E",
+    "chip_security_act|R6-E",
+    "chip_security_act|R7-E",
+    "match_act|R1-E",
+    "match_act|R2-E",
+    "match_act|R3-E",
+    "match_act|R4-E",
+    "match_act|R5-E",
+    "match_act|R6-E",
+    "match_act|R7-E",
+    "match_act|R8-E",
+    "overwatch|R1-E",
+    "overwatch|R2-E",
+    "overwatch|R3-E",
+    "overwatch|R4-E",
+    "overwatch|R5-E",
+    "overwatch|R5n-E",
+    "overwatch|R6-E",
+    "overwatch|R7-E"
    ],
-   "arithmetic": "the one value of reference over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-A\"}"
+   "arithmetic": "count of rows over rows where {\"matrix_column\": \"E\"}"
   },
-  "chip_house": {
-   "value": "H.R. 3447",
+  "s6": {
+   "value": "S. 6088",
    "format": "raw",
-   "shown": "H.R. 3447",
-   "source": "chip-bill-versions",
+   "shown": "S. 6088",
+   "source": "chip-bill-steps",
    "rows": [
-    "chip_security_act|R1-B"
+    "house-passage"
    ],
-   "arithmetic": "the one value of reference over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-B\"}"
+   "arithmetic": "the one value of bill over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "s6_senate": {
+   "value": "2026-12-20",
+   "format": "date",
+   "shown": "Dec. 20, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "senate-passage"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"senate-passage\"}"
+  },
+  "s6_house": {
+   "value": "2026-12-21",
+   "format": "date",
+   "shown": "Dec. 21, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "s6_vote": {
+   "value": "331 to 0",
+   "format": "raw",
+   "shown": "331 to 0",
+   "source": "chip-bill-steps",
+   "rows": [
+    "house-passage"
+   ],
+   "arithmetic": "the one value of vote over rows where {\"step_id\": \"house-passage\"}"
+  },
+  "def_day": {
+   "value": "2026-12-16",
+   "format": "date",
+   "shown": "Dec. 16, 2026",
+   "source": "chip-bill-steps",
+   "rows": [
+    "defense-vote"
+   ],
+   "arithmetic": "the one value of date over rows where {\"step_id\": \"defense-vote\"}"
   },
   "chip_defense_date": {
    "value": "2026-12-08",
@@ -70,158 +155,169 @@
    ],
    "arithmetic": "the one value of date over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R1-D\"}"
   },
-  "chip_old_time": {
-   "value": "180 days",
+  "r1.topic": {
+   "value": "Location checks",
    "format": "raw",
-   "shown": "180 days",
+   "shown": "Location checks",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R4-A"
+    "chip_security_act|R1-E"
    ],
-   "arithmetic": "the one value of value over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R4-A\"}"
-  },
-  "chip_new_time": {
-   "value": "1 year",
-   "format": "raw",
-   "shown": "1 year",
-   "source": "chip-bill-versions",
-   "rows": [
-    "chip_security_act|R4-D"
-   ],
-   "arithmetic": "the one value of value over rows where {\"entry\": \"chip_security_act\", \"cell_id\": \"R4-D\"}"
-  },
-  "chip_texts": {
-   "value": 4,
-   "format": "words",
-   "shown": "four",
-   "source": "chip-bill-versions",
-   "rows": [
-    "chip_security_act|R1-A",
-    "chip_security_act|R1-B",
-    "chip_security_act|R1-C",
-    "chip_security_act|R1-D"
-   ],
-   "arithmetic": "count of rows over rows where {\"entry\": \"chip_security_act\", \"row_code\": \"R1\"}"
-  },
-  "r1.date_label": {
-   "value": "May 8, 2025",
-   "format": "raw",
-   "shown": "May 8, 2025",
-   "source": "chip-bill-versions",
-   "rows": [
-    "chip_security_act|R1-A"
-   ],
-   "arithmetic": "column date_label of row 1 in the table's order"
-  },
-  "r1.label": {
-   "value": "S. 1705",
-   "format": "raw",
-   "shown": "S. 1705",
-   "source": "chip-bill-versions",
-   "rows": [
-    "chip_security_act|R1-A"
-   ],
-   "arithmetic": "column label of row 1 in the table's order"
+   "arithmetic": "column topic of row 1 in the table's order"
   },
   "r1.reading": {
-   "value": "Required for covered products",
+   "value": "One option to check for illegal diversion",
    "format": "raw",
-   "shown": "Required for covered products",
+   "shown": "One option to check for illegal diversion",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-A"
+    "chip_security_act|R1-E"
    ],
    "arithmetic": "column reading of row 1 in the table's order"
   },
-  "r2.date_label": {
-   "value": "May 15, 2025",
+  "r1.against_defense_bill": {
+   "value": "Same",
    "format": "raw",
-   "shown": "May 15, 2025",
+   "shown": "Same",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-B"
+    "chip_security_act|R1-E"
    ],
-   "arithmetic": "column date_label of row 2 in the table's order"
+   "arithmetic": "column against_defense_bill of row 1 in the table's order"
   },
-  "r2.label": {
-   "value": "H.R. 3447",
+  "r2.topic": {
+   "value": "Allied suppliers",
    "format": "raw",
-   "shown": "H.R. 3447",
+   "shown": "Allied suppliers",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-B"
+    "match_act|R7-E"
    ],
-   "arithmetic": "column label of row 2 in the table's order"
+   "arithmetic": "column topic of row 2 in the table's order"
   },
   "r2.reading": {
-   "value": "Required for covered products",
+   "value": "US controls for each country certified as falling short",
    "format": "raw",
-   "shown": "Required for covered products",
+   "shown": "US controls for each country certified as falling short",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-B"
+    "match_act|R7-E"
    ],
    "arithmetic": "column reading of row 2 in the table's order"
   },
-  "r3.date_label": {
-   "value": "March 26, 2026",
+  "r2.against_defense_bill": {
+   "value": "Same",
    "format": "raw",
-   "shown": "March 26, 2026",
+   "shown": "Same",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-C"
+    "match_act|R7-E"
    ],
-   "arithmetic": "column date_label of row 3 in the table's order"
+   "arithmetic": "column against_defense_bill of row 2 in the table's order"
   },
-  "r3.label": {
-   "value": "House substitute",
+  "r3.topic": {
+   "value": "Earlier licenses",
    "format": "raw",
-   "shown": "House substitute",
+   "shown": "Earlier licenses",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-C"
+    "overwatch|R1-E"
    ],
-   "arithmetic": "column label of row 3 in the table's order"
+   "arithmetic": "column topic of row 3 in the table's order"
   },
   "r3.reading": {
-   "value": "One option to check for illegal diversion",
+   "value": "Not in the text",
    "format": "raw",
-   "shown": "One option to check for illegal diversion",
+   "shown": "Not in the text",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-C"
+    "overwatch|R1-E"
    ],
    "arithmetic": "column reading of row 3 in the table's order"
   },
-  "r4.date_label": {
-   "value": "Dec. 8, 2026",
+  "r3.against_defense_bill": {
+   "value": "Same",
    "format": "raw",
-   "shown": "Dec. 8, 2026",
+   "shown": "Same",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-D"
+    "overwatch|R1-E"
    ],
-   "arithmetic": "column date_label of row 4 in the table's order"
+   "arithmetic": "column against_defense_bill of row 3 in the table's order"
   },
-  "r4.label": {
-   "value": "House defense bill",
+  "r4.topic": {
+   "value": "Firms abroad",
    "format": "raw",
-   "shown": "House defense bill",
+   "shown": "Firms abroad",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-D"
+    "overwatch|R4-E"
    ],
-   "arithmetic": "column label of row 4 in the table's order"
+   "arithmetic": "column topic of row 4 in the table's order"
   },
   "r4.reading": {
-   "value": "One option to check for illegal diversion",
+   "value": "Presumes denial of covered chips for firms elsewhere if they or their ultimate parent company have headquarters in a country of concern",
    "format": "raw",
-   "shown": "One option to check for illegal diversion",
+   "shown": "Presumes denial of covered chips for firms elsewhere if they or their ultimate parent company have headquarters in a country of concern",
    "source": "chip-bill-versions",
    "rows": [
-    "chip_security_act|R1-D"
+    "overwatch|R4-E"
    ],
    "arithmetic": "column reading of row 4 in the table's order"
+  },
+  "r4.against_defense_bill": {
+   "value": "Different",
+   "format": "raw",
+   "shown": "Different",
+   "source": "chip-bill-versions",
+   "rows": [
+    "overwatch|R4-E"
+   ],
+   "arithmetic": "column against_defense_bill of row 4 in the table's order"
+  },
+  "r5.topic": {
+   "value": "Notice to Congress",
+   "format": "raw",
+   "shown": "Notice to Congress",
+   "source": "chip-bill-versions",
+   "rows": [
+    "overwatch|R5-E"
+   ],
+   "arithmetic": "column topic of row 5 in the table's order"
+  },
+  "r5.reading": {
+   "value": "At least 15 days before license approval",
+   "format": "raw",
+   "shown": "At least 15 days before license approval",
+   "source": "chip-bill-versions",
+   "rows": [
+    "overwatch|R5-E"
+   ],
+   "arithmetic": "column reading of row 5 in the table's order"
+  },
+  "r5.against_defense_bill": {
+   "value": "Same",
+   "format": "raw",
+   "shown": "Same",
+   "source": "chip-bill-versions",
+   "rows": [
+    "overwatch|R5-E"
+   ],
+   "arithmetic": "column against_defense_bill of row 5 in the table's order"
+  },
+  "marked": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "chip-bill-versions",
+   "rows": [
+    "chip_security_act|R1-E",
+    "match_act|R7-E",
+    "overwatch|R1-E",
+    "overwatch|R4-E",
+    "overwatch|R5-E"
+   ],
+   "arithmetic": "count of rows whose topic is a topic of chip-bill-versions where {\"matrix_column\": \"E\", \"against_defense_bill\": \"Different\"}"
   }
  }
 }

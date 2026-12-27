@@ -206,6 +206,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5784"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR5784",
+        "congress": "119",
+        "bill": "H.R. 5784",
+        "title": "AI–WISE Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-10-17",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Small Business and Entrepreneurship.",
+        "last_act_day": "2026-01-26",
+        "committee": "House Small Business",
+        "sponsor_id": "S001221",
+        "sponsor": "Scholten, Hillary J. [D-MI-3]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5784",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5784.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8664",
+        "congress": "119",
+        "bill": "H.R. 8664",
+        "title": "SBA AI Adoption Reporting Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-05-04",
+        "last_act": "Referred to the House Committee on Small Business.",
+        "last_act_day": "2026-05-04",
+        "committee": "House Small Business",
+        "sponsor_id": "S001221",
+        "sponsor": "Scholten, Hillary J. [D-MI-3]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/8664",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8664.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "S001221",
@@ -385,7 +425,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -399,7 +440,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -413,7 +455,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -427,7 +470,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -441,7 +485,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -456,7 +501,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -471,7 +517,34 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-13",
+        "project": "West Michigan Trustworthy AI Consortium",
+        "recipient": "Grand Valley State University",
+        "recipient_kind": "College or university",
+        "place": "Allendale, MI",
+        "state": "MI",
+        "asked_by": "House",
+        "members": "Hillary Scholten",
+        "districts": "MI-03",
+        "bioguide": "S001221",
+        "party": "Democrat",
+        "senators": "Slotkin",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1900000.00",
+        "house_bill_usd": "1031000.00",
+        "law_usd": "1031000.00",
+        "member_url": "https://scholten.house.gov/cpf",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -760,6 +833,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "S001221",
+        "member_key": "scholten",
+        "member": "Hillary J. Scholten",
+        "party": "D",
+        "state": "MI",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10075605",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075605.pdf"
       }
     ],
     "letter-signers": [

@@ -39,6 +39,15 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-ways-and-means",
+        "bioguide": "Y000067",
+        "member": "Rudy Yakym III",
+        "next": "stays",
+        "seat_id": "house-ways-and-means/Y000067"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-2011",
@@ -390,7 +399,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -404,7 +414,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -418,7 +429,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -432,7 +444,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -446,7 +459,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -461,7 +475,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -476,7 +491,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -516,6 +532,23 @@
         "last_item": "2026-06-29",
         "files": "1999114",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/1999114.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "Y000067",
+        "group": "Member",
+        "name": "Rudy Yakym III",
+        "bioguide": "Y000067",
+        "member_key": "yakym",
+        "party": "R",
+        "members": "1",
+        "total_usd": "25000.00",
+        "direct_usd": "0.00",
+        "joint_usd": "25000.00",
+        "own_committees_usd": "8500.00",
+        "others_usd": "11500.00",
+        "not_traced_usd": "5000.00"
       }
     ],
     "contributions": [
@@ -1170,6 +1203,27 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875600870",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00823997/1995431/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00823997"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "Y000067",
+        "member_key": "yakym",
+        "member": "Rudy Yakym III",
+        "party": "R",
+        "state": "IN",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10075193",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075193.pdf"
       }
     ],
     "ld-checks": [

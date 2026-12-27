@@ -1,4 +1,7 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
+bringGained('core.js');
 // The roster, panel snapshots, contribution payees and donor keys are separate indexes.
 const commonFilters=()=>[fchamber(),fparty(),fstate()];
 const seatFlags={ex:'Ex officio',delegate:'Delegate or resident commissioner',outside:'Outside the main roster',unmatched:'Unmatched name on the joint panel'};
@@ -136,7 +139,7 @@ function panelPage(p){
   const method=old?'This is the April assignment archive. It counts only names linked by Bioguide ID to the November roster.':'The comparison uses the December roster. Members can appear in more than one panel.';
   const share=arr=>nActive(arr,c);
   const breakdown=base&&v.length?`<section class="inline-figure">${tabSection('How common were contributions?',tabs(chan,'by',c))}
-    ${[[p.label,v],['Rest of the '+p.chamber,remainder],['Entire '+p.chamber,base]].map(([title,arr])=>`<div class="share-row ${c}"><strong>${esc(title)}</strong><span class="chartbar"><i style="width:${width(share(arr),arr.length)}"></i></span><span>${share(arr)} of ${arr.length} <b>${pct(share(arr),arr.length)}</b></span></div>`).join('')}
+    ${[[p.label,v],['Rest of the '+p.chamber,remainder],['Entire '+p.chamber,base]].map(([title,arr])=>`<div class="share-row ${c}"><strong>${esc(title)}</strong>${barMark(share(arr),arr.length,`${share(arr)} of ${arr.length} <b>${pct(share(arr),arr.length)}</b>`,'span')}</div>`).join('')}
     ${note('Share of members with positive net '+fullChan[c].toLowerCase()+' · '+fmtSourceDate(c)+'. The first two groups do not overlap.')}</section>`:'';
   const subs=panels.filter(t=>t.kind==='subcommittee'&&t.parent===(p.historic||p.id));
   const childList=subs.length?`<section>${band('Subcommittees',caption('Apr 16, 2026 archive'))}<div class="tile-links">${subs.map(t=>anchor(plink(t),esc(t.label)+caption(wordCount(t.voters.length,'matched member')))).join('')}</div></section>`:'';
@@ -217,7 +220,7 @@ function donorPage(d){
   const namesBox=kind!=='pac'?details('Names and affiliations in the filings',fieldList([['Source grouping',d.group],['Names',names.join(' · ')],['Registrants',d.firms.join(' · ')],['Employers',unique(list.map(x=>x.employer).filter(Boolean)).join(' · ')],['Occupations',unique(list.map(x=>x.job).filter(Boolean)).join(' · ')]])):'';
   const summary=stats([entry('Net amount',cash(d.amount),wordCount(d.items.length,'record'),d.channel),entry('Members reached',d.recipients,'With a positive balance'),entry('Reported payees',unique(list.map(x=>x.payee)).length,'Across the member roster')]);
   const split=vals.length>8;
-  const recipientPanel=`<div class="compact-ranks ${kind}">${vals.map(({m,value,n})=>anchor(mlink(m),byline(m,38)+`<span class="chartbar"><i style="width:${width(value,vals[0].value)}"></i></span><b>${cash(value)}</b>`)).join('')}</div>`;
+  const recipientPanel=`<div class="compact-ranks ${kind}" style="${barRoom(vals.map(v=>cash(v.value)))}">${vals.map(({m,value,n})=>anchor(mlink(m),byline(m,38)+barMark(value,vals[0].value,cash(value)))).join('')}</div>`;
   return container(head+summary+donorContext(d)+namesBox+federal.donorLink(d)+(d.id==='anthropac'?periodDirectory.entryPoint(giving.anthropac.summary.filer_id):'')+givingDonor(d)+band('Members in the records',caption(wordCount(vals.length,'member')))+
     (split?details('Show all members and amounts',recipientPanel):recipientPanel)+band('Contribution records')+giftTable(d.items,{path:'donor/'+d.id,file:d.id,channel:kind}));
 }

@@ -31,7 +31,7 @@ All 9 rows.
 | office | lobbyists | share_percent |
 | --- | --- | --- |
 | Congress | 915 | 94.7 |
-| White House | 96 | 9.9 |
+| White House | 100 | 10.4 |
 | Commerce | 26 | 2.7 |
 | Treasury | 22 | 2.3 |
 | Defense | 20 | 2.1 |

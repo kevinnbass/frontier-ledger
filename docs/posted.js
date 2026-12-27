@@ -1,4 +1,6 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
 // Stories told in cards: each set of cards posted on X tells one story about one person. One function draws all eight pages from
 // data.posted (sources/edition-posted-20261218); a section is drawn when the set has rows for it. No figure is written here.
 const postedData=data.posted, postedSets=postedData.sets, postedMap=indexBy(postedSets,'route');
@@ -77,8 +79,8 @@ const postedNone='<span class="quiet">None</span>';
 function postedTimelineHtml(s){
   const t=postedTimeline(s), c=postedCalc(s), maxG=Math.max(...t.rows.map(r=>r.gifts.usd)), maxA=Math.max(...t.rows.map(r=>r.ads)), ch=c.chain?postedName(c.chain.name):'';
   const bar=(v,max,color)=>`<span class="posted-bar" aria-hidden="true"><i style="width:${(100*v/max).toFixed(1)}%;background:${color}"></i></span>`;
-  const body=t.rows.map(r=>postedRow(postedMonth(r.ym),'',[['Employees’ gifts',r.gifts.usd?`${bar(r.gifts.usd,maxG,'var(--blue)')}${cash(r.gifts.usd)}<small>${wordCount(r.gifts.n,'gift')}</small>`:postedNone,'amount'],
-    ...(ch?[[ch+' ads',r.ads?`${bar(r.ads,maxA,'var(--teal)')}${postedDollars(r.ads)}`:postedNone,'amount']]:[]),
+  const body=t.rows.map(r=>postedRow(postedMonth(r.ym),'',[['Employees’ gifts',r.gifts.usd?`${bar(r.gifts.usd,maxG,'var(--orange)')}${cash(r.gifts.usd)}<small>${wordCount(r.gifts.n,'gift')}</small>`:postedNone,'amount'],
+    ...(ch?[[ch+' ads',r.ads?`${bar(r.ads,maxA,'var(--quiet)')}${postedDollars(r.ads)}`:postedNone,'amount']]:[]),
     ['What happened',r.events.map(e=>`<small><b>${esc(postedAp(e.date)+(e.to&&e.to!==e.date?' to '+postedAp(e.to):''))} · ${esc(e.tag)}</b> ${esc(e.text)}${/[.!?]”?$/.test(e.text)?'':'.'} ${e.url?external(e.url,e.src):`<span class="quiet">${esc(e.src)}</span>`}</small>`).join('')||'<span class="quiet">—</span>']])).join('');
   return `<section class="staff-group">${band('The gifts and the acts, by date',postedExport(s,'timeline'))}`+
     prose(`Each row is one month. Months with nothing on record are left out. Employees’ gifts are dated as the filings date them${ch?`; ${esc(ch)}’s ads by the day the committee reported them run or paid`:''}. The bars are drawn to each column’s largest month.`)+
@@ -226,6 +228,8 @@ function postedSetRows(s,id){
 const postedTableCache=new Map();
 function postedTable(id){
   if(postedTableCache.has(id))return postedTableCache.get(id);
+  const ads=postedSets.find(s=>s.ads.held)?.ads,known=heldFacts()?.posted[id];
+  if(ads&&known)return standIn(ads.held.names,known[0],known[1],[],()=>postedTable(id));
   let rows=postedSets.flatMap(s=>postedSetRows(s,id).map(r=>({...r,set:s.key})));
   // two sets show the same gifts by Public First Action: each gift is one row, with both sets named
   if(id==='public-first'){const by=new Map();for(const r of rows){const k=[r.to_id,r.date,r.amount_usd,r.fec_file,r.fec_line].join('|');if(by.has(k))by.get(k).set+=', '+r.set;else by.set(k,r);}rows=[...by.values()];}

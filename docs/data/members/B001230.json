@@ -65,6 +65,75 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-S4118",
+        "congress": "118",
+        "bill": "S. 4118",
+        "title": "Open Translation Center Authorization Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-04-11",
+        "last_act": "Read twice and referred to the Committee on Foreign Relations.",
+        "last_act_day": "2024-04-11",
+        "committee": "Senate Foreign Relations",
+        "sponsor_id": "B001230",
+        "sponsor": "Baldwin, Tammy [D-WI]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4118",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4118.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "117-HR4747/118-S4118",
+        "congress": "117",
+        "old_id": "us-117-HR4747",
+        "old_bill": "H.R. 4747",
+        "old_title": "Open Translation and Analysis Center Authorization Act",
+        "old_sponsor_id": "C001091",
+        "old_sponsor": "Rep. Castro, Joaquin [D-TX-20]",
+        "old_result": "No committee vote",
+        "old_introduced": "2021-07-28",
+        "new_id": "us-118-S4118",
+        "new_bill": "S. 4118",
+        "new_title": "Open Translation Center Authorization Act",
+        "new_sponsor_id": "B001230",
+        "new_sponsor": "Sen. Baldwin, Tammy [D-WI]",
+        "new_result": "No committee vote",
+        "new_introduced": "2024-04-11",
+        "days_after": "464",
+        "found_by": "Reading",
+        "shared_percent": "37",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-117-hr4747",
+        "old_url": "https://www.congress.gov/bill/117th-congress/house-bill/4747",
+        "new_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4118"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S4118",
+        "congress": "118",
+        "bill": "S. 4118",
+        "title": "Open Translation Center Authorization Act",
+        "sponsor_id": "B001230",
+        "sponsor": "Sen. Baldwin, Tammy [D-WI]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4118"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "B001230",
@@ -83,6 +152,29 @@
         "export_signed": "5",
         "first_signed": "2020-01-14",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-commerce-science-and-transportation",
+        "bioguide": "B001230",
+        "member": "Tammy Baldwin",
+        "next": "stays",
+        "seat_id": "senate-commerce-science-and-transportation/B001230"
+      },
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "B001230",
+        "member": "Tammy Baldwin",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/B001230"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "B001230",
+        "member": "Tammy Baldwin",
+        "next": "stays",
+        "seat_id": "senate-appropriations/B001230"
       }
     ],
     "ai-company-pac-payments": [
@@ -341,7 +433,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -398,6 +491,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "B001230",
+        "group": "Member",
+        "name": "Tammy Baldwin",
+        "bioguide": "B001230",
+        "member_key": "baldwin",
+        "party": "D",
+        "members": "1",
+        "total_usd": "7500.00",
+        "direct_usd": "7500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "7500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

@@ -55,6 +55,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/3303"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR5078",
+        "congress": "119",
+        "bill": "H.R. 5078",
+        "title": "PILLAR Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Passed one chamber",
+        "introduced": "2025-09-02",
+        "last_act": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+        "last_act_day": "2025-11-18",
+        "committee": "House Homeland Security",
+        "sponsor_id": "O000175",
+        "sponsor": "Ogles, Andrew [R-TN-5]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5078",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5078.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR11069",
+        "congress": "119",
+        "bill": "H.R. 11069",
+        "title": "SECURE IT Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-11-18",
+        "last_act": "Referred to the House Committee on Homeland Security.",
+        "last_act_day": "2026-11-18",
+        "committee": "House Homeland Security",
+        "sponsor_id": "O000175",
+        "sponsor": "Ogles, Andrew [R-TN-5]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11069",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11069.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "O000175",
@@ -73,6 +113,22 @@
         "export_signed": "3",
         "first_signed": "2025-09-02",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-homeland-security",
+        "bioguide": "O000175",
+        "member": "Andrew Ogles",
+        "next": "not in the next Congress",
+        "seat_id": "house-homeland-security/O000175"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "O000175",
+        "member": "Andrew Ogles",
+        "next": "not in the next Congress",
+        "seat_id": "house-financial-services/O000175"
       }
     ],
     "ai-company-pac-payments": [
@@ -139,7 +195,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -153,7 +210,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -167,7 +225,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -181,7 +240,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -195,7 +255,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -210,7 +271,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -225,7 +287,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -424,6 +487,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "O000175",
+        "member_key": "ogles",
+        "member": "Andrew Ogles",
+        "party": "R",
+        "state": "TN",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10081421",
+        "report_type": "annual report",
+        "report_date": "2026-07-31",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081421.pdf"
       }
     ],
     "ld-checks": [

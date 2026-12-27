@@ -98,6 +98,61 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S5531",
+        "congress": "119",
+        "bill": "S. 5531",
+        "title": "IRL Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-24",
+        "last_act": "Read twice and referred to the Committee on Finance.",
+        "last_act_day": "2026-09-24",
+        "committee": "Senate Finance",
+        "sponsor_id": "M001169",
+        "sponsor": "Murphy, Christopher [D-CT]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5531",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5531.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-S4361",
+        "congress": "118",
+        "bill": "S. 4361",
+        "title": "Border Act of 2024",
+        "broad": "yes",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-05-16",
+        "last_act": "Cloture on the motion to proceed to the measure not invoked in Senate by Yea-Nay Vote. 43 - 50. Record Vote Number: 182. (CR S3878)",
+        "last_act_day": "2024-05-23",
+        "sponsor_id": "M001169",
+        "sponsor": "Murphy, Christopher [D-CT]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4361",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4361.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S4361",
+        "congress": "118",
+        "bill": "S. 4361",
+        "title": "Border Act of 2024",
+        "sponsor_id": "M001169",
+        "sponsor": "Sen. Murphy, Christopher [D-CT]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4361"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001169",
@@ -118,6 +173,22 @@
         "rank_this_congress": "103"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "M001169",
+        "member": "Christopher Murphy",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/M001169"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "M001169",
+        "member": "Christopher Murphy",
+        "next": "stays",
+        "seat_id": "senate-appropriations/M001169"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "senate-2025-363",
@@ -132,7 +203,64 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-02-19-pt1-PgS1031-M001169",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2025-02-19",
+        "section": "Senate floor",
+        "bioguide": "M001169",
+        "member_key": "murphy",
+        "member": "Christopher Murphy",
+        "party": "D",
+        "state": "CT",
+        "mentions": "1",
+        "subject": "other",
+        "about": "legal settlements and the President’s family",
+        "item_title": "Budget Reconciliation (Executive Calendar)",
+        "page": "S1031",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-19/html/CREC-2025-02-19-pt1-PgS1031.htm"
+      },
+      {
+        "speech_id": "CREC-2026-02-02-pt1-PgS435-4-M001169",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2026-02-02",
+        "section": "Senate floor",
+        "bioguide": "M001169",
+        "member_key": "murphy",
+        "member": "Christopher Murphy",
+        "party": "D",
+        "state": "CT",
+        "mentions": "2",
+        "subject": "chips to China",
+        "about": "the United Arab Emirates and AI chips",
+        "item_title": "Trump Administration (Executive Session)",
+        "page": "S435",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-02-02/html/CREC-2026-02-02-pt1-PgS435-4.htm"
+      },
+      {
+        "speech_id": "CREC-2026-06-23-pt1-PgS3036-M001169",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2026-06-23",
+        "section": "Senate floor",
+        "bioguide": "M001169",
+        "member_key": "murphy",
+        "member": "Christopher Murphy",
+        "party": "D",
+        "state": "CT",
+        "mentions": "1",
+        "subject": "other",
+        "about": "donations to the inauguration",
+        "item_title": "TRUMP ADMINISTRATION",
+        "page": "S3036",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-06-23/html/CREC-2026-06-23-pt1-PgS3036.htm"
       }
     ],
     "ai-stock-trades-by-seat": [

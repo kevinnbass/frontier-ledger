@@ -36,7 +36,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | against_openai | string | yes if OpenAI is a defendant. |
 | against_anthropic | string | yes if Anthropic is a defendant. |
 | named_in_title | string | yes if the case title names either company. |
-| status | string | Closed, or no closing day in the copy. |
+| status | string | Closed, or no closing day in the copy. For Musk v. Altman the copy has none. The Associated Press reported that on May 18, 2026 a jury found the suit was filed too late and the judge dismissed Musk’s claims. |
 | closed | date | Day the docket was closed. |
 | closed_words | string | The closing day in words. |
 | closed_source | string | Which record gives the closing day. |

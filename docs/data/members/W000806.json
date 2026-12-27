@@ -65,6 +65,91 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9326"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9326",
+        "congress": "119",
+        "bill": "H.R. 9326",
+        "title": "USA Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2026-06-15",
+        "last_act": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
+        "last_act_day": "2026-07-21",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "W000806",
+        "sponsor": "Webster, Daniel [R-FL-11]",
+        "sponsor_next": "not in the next Congress",
+        "earlier_bill": "H.R. 10281",
+        "earlier_id": "us-118-HR10281",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9326",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9326.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR10281/119-HR9326",
+        "congress": "118",
+        "old_id": "us-118-HR10281",
+        "old_bill": "H.R. 10281",
+        "old_title": "Promoting United States Leadership in Standards Act of 2024",
+        "old_sponsor_id": "O000019",
+        "old_sponsor": "Rep. Obernolte, Jay [R-CA-23]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-12-04",
+        "new_id": "us-119-HR9326",
+        "new_bill": "H.R. 9326",
+        "new_title": "USA Act",
+        "new_sponsor_id": "W000806",
+        "new_sponsor": "Rep. Webster, Daniel [R-FL-11]",
+        "new_result": "Cleared a committee",
+        "new_introduced": "2026-06-15",
+        "days_after": "528",
+        "found_by": "Official link",
+        "shared_percent": "85",
+        "sponsor_link": "Another member",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr10281",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/10281",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/9326"
+      },
+      {
+        "pair_id": "118-S3849/119-HR9326",
+        "congress": "118",
+        "old_id": "us-118-S3849",
+        "old_bill": "S. 3849",
+        "old_title": "Promoting United States Leadership in Standards Act of 2024",
+        "old_sponsor_id": "W000805",
+        "old_sponsor": "Sen. Warner, Mark R. [D-VA]",
+        "old_result": "Cleared a committee",
+        "old_introduced": "2024-02-29",
+        "new_id": "us-119-HR9326",
+        "new_bill": "H.R. 9326",
+        "new_title": "USA Act",
+        "new_sponsor_id": "W000806",
+        "new_sponsor": "Rep. Webster, Daniel [R-FL-11]",
+        "new_result": "Cleared a committee",
+        "new_introduced": "2026-06-15",
+        "days_after": "528",
+        "found_by": "Official link",
+        "shared_percent": "78",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "no",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr10281",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3849",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/9326"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "W000806",
@@ -83,6 +168,15 @@
         "export_signed": "5",
         "first_signed": "2023-06-15",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "next": "not in the next Congress",
+        "seat_id": "house-science-space-and-technology/W000806"
       }
     ],
     "ai-company-pac-payments": [
@@ -173,7 +267,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -187,7 +282,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -201,7 +297,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -215,7 +312,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -229,7 +327,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -244,7 +343,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -259,7 +359,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -273,7 +374,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -287,7 +389,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -301,7 +404,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -388,6 +492,29 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "report_id": "10076872",
+        "report_type": "annual report",
+        "report_date": "2026-06-01",
+        "how_read": "text",
+        "note": "Lists stock of a private company, which does not count as shares of a publicly traded company.",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
       }
     ],
     "members-by-employers": [

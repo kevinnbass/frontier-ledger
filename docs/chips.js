@@ -93,8 +93,8 @@ function chipsPage(){
   setTitle('Chips and Nvidia');
   return container(headline('Chips','Chips and Nvidia',`Exports of advanced AI chips to China, ${chipYears[0]} to ${chipYears.at(-1)}: ${count(chipEvents.length)} dated events, each with its source, and ${numberWord(chipStudies.length)} published studies on the subject.`,[shared()])+
     chipIntro()+chipShortList()+chipTimeline()+chipStudiesTable()+chipAlso()+chipMissing()+
-    note(`The timeline holds only events whose source was opened and saved on ${longDate(chipData.read)}.`)+
-    sourceLinks([link('safety','AI safety funding','textlink'),storyLink('chips'),link('data','Download data','textlink')]));
+    note(`The timeline holds only events whose source was opened and saved by ${longDate(chipData.read)}.`)+
+    sourceLinks([...(briefIs('how-the-chip-bill-passed')?[link('analysis/how-the-chip-bill-passed','How the chip bill passed','textlink')]:[]),link('safety','AI safety funding','textlink'),storyLink('chips'),link('data','Download data','textlink')]));
 }
 // A line where the Analysis page lists its studies.
 const chipsAnalysisLine=()=>note(`Chips and Nvidia: ${count(chipEvents.length)} dated events on exports of advanced AI chips to China, ${chipYears[0]} to ${chipYears.at(-1)}, and ${numberWord(chipStudies.length)} published studies on the subject. ${link('chips','Open the timeline','textlink')}`);

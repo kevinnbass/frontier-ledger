@@ -1,14 +1,14 @@
 {
  "card": "hearings-in-the-record",
  "files_read": {
-  "data/tables/hearings.csv": "0a7544cf4d32fe0c297ef62333101a9a5217accf83701532599740bbafc49c87"
+  "data/tables/hearings.csv": "08ca6e880602e3b9f8bd66289ba99b869d2f944b2cff2da97d46e7aa72e6b1a6"
  },
  "texts": [
   "Hearings and meetings",
   "The index covers 37 congressional hearings and meetings from 2022 to 2026",
   "37",
   "committee events in this index",
-  "7",
+  "8",
   "with a witness from Anthropic or Nvidia",
   "Hearings and meetings by year",
   "Other events",
@@ -74,36 +74,38 @@
    "arithmetic": "count of rows"
   },
   "n_ai_company_witness": {
-   "value": 7,
+   "value": 8,
    "format": "words",
-   "shown": "seven",
+   "shown": "eight",
    "source": "hearings",
    "rows": [
     "HA1",
     "HA2",
     "HA3",
+    "HR05",
     "HA4",
     "HA5",
     "HA6",
     "HR26"
    ],
-   "arithmetic": "count of rows over rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of rows over rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   },
   "n_ai_company_witness_n": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "hearings",
    "rows": [
     "HA1",
     "HA2",
     "HA3",
+    "HR05",
     "HA4",
     "HA5",
     "HA6",
     "HR26"
    ],
-   "arithmetic": "count of rows over rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of rows over rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   },
   "first_date": {
    "value": "2022-09-29",
@@ -317,7 +319,7 @@
    "rows": [
     "HA1"
    ],
-   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   },
   "y2023.year": {
    "value": "2023",
@@ -347,7 +349,7 @@
    "rows": [
     "HA2"
    ],
-   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   },
   "y2024.year": {
    "value": "2024",
@@ -379,7 +381,7 @@
    "rows": [
     "HA3"
    ],
-   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   },
   "y2025.year": {
    "value": "2025",
@@ -420,16 +422,17 @@
    "arithmetic": "count of rows where date is in 2025"
   },
   "y2025.part": {
-   "value": 3,
+   "value": 4,
    "format": "int",
-   "shown": "3",
+   "shown": "4",
    "source": "hearings",
    "rows": [
+    "HR05",
     "HA4",
     "HA5",
     "HA6"
    ],
-   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   },
   "y2026.year": {
    "value": "2026",
@@ -503,7 +506,7 @@
    "rows": [
     "HR26"
    ],
-   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\"]}"
+   "arithmetic": "count of those rows where {\"witness_from\": [\"Anthropic\", \"NVIDIA\", \"INCOMPAS; NVIDIA; DeepSig, Inc.; Vanderbilt Policy Accelerator, Vanderbilt University\"]}"
   }
  }
 }

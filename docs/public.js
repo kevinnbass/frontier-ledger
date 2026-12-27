@@ -4,7 +4,9 @@ const formerIndex=indexBy(historical);
 const lawSteps={introduced:'Introduced',ordered:'Approved by committee',reported:'Reported by committee',house:'Passed House',senate:'Passed Senate',both:'Passed both chambers',agreed:'Agreed to',law:'Became law'};
 const lawTopics={'':'All bills',ai:'AI bills',chip:'Chip export bills',named:'In Anthropic’s lobbying reports'};
 const lawSorts={newest:'Newest bill',cosponsors:'Most cosponsors',latest:'Latest action',name:'Bill number'};
-const newestCongress='119';
+// The Congress sitting on the day the bill files were read: a new one starts on January 3 of each odd year
+const congressOn=day=>{const y=+day.slice(0,4),odd=y%2===1;return String(113+Math.floor((y-2013)/2)-(odd&&day.slice(5)<'01-03'?1:0));};
+const newestCongress=congressOn(billFile.fetched);
 const congressName=n=>n+'th Congress';
 const congressYears=n=>{const y=2013+2*(n-113);return y+'–'+String(y+1).slice(2);};
 const clip=(text,size=150)=>text.length<=size?text:text.slice(0,size).replace(/\s+\S*$/,'')+'…';
@@ -61,6 +63,8 @@ function billsPage(){
     resultbar(arr.length,'of '+count(pool.length)+' bills',(used?resetLink('bills',person?{member:person.key}:{}):'')+resultOrder(lawSorts,'newest')+exportButton('ai-bills',arr,lawCsv))+
     (arr.length?table(head,body,'directory laws-table')+pag.html:noResults())+
     note(lawTitleRule+' A bill that had not become law when its Congress ended would have to be introduced again. '+link('methodology','How bills are chosen','textlink',{section:'laws'})+'.')+
+    note('Bills and their status are as of '+longDate(billFile.fetched)+'.'+(laws.some(b=>b.id==='119-s6088')||!briefIs('how-the-chip-bill-passed')?'':' S. 6088, which passed both chambers by December 21, 2026 and took up parts of several chip bills listed here, is not in the list yet: '+link('analysis/how-the-chip-bill-passed','how it passed','textlink')+'.')+
+      (briefIs('ai-bills-since-2013')?' This list goes by titles. A count by what the bills say finds more: '+link('analysis/ai-bills-since-2013','AI bills since 2013','textlink')+'.':''))+
     (topic==='named'?info(billCaution):''));
 }
 function billPage(b){
@@ -77,12 +81,12 @@ function billPage(b){
   const index=new Map(serving.map(s=>[s.b,{title:titleName(s.role)+' · '+date(s.date)}]));
   const people=serving.map(r=>members.get(r.b));
   const arr=sortMembers(people.filter(m=>personMatches(m,query.q)&&memberFilter(m)),channel());
-  const intro=(unnamed?esc(b.title)+'<br>':'')+'Introduced '+longDate(b.introduced)+' by '+esc(personOnBill(b.sponsor).name)+'. '+(b.step==='introduced'?ended(b)?'It ended with the '+congressName(b.congress)+'.':'':esc(lawSteps[b.step])+' '+longDate(b.when)+'.');
+  const intro=(unnamed?esc(b.title)+'<br>':'')+'Introduced '+longDate(b.introduced)+' by '+esc(personOnBill(b.sponsor).name)+'. '+(b.step==='introduced'?ended(b)?'It ended with the '+congressName(b.congress)+'.':'':esc(lawSteps[b.step])+' '+longDate(b.when)+'.'+(ended(b)?' It ended with the '+congressName(b.congress)+'.':''));
   const pastList=past.length?details('Sponsors outside the November 2026 roster ('+past.length+')',`<div class="line-list">${past.map(r=>{
     const p=personOnBill(r.b), text=`<span><strong>${esc(p.name)}</strong><small>${esc([lawmakerSeat(r.b),titleName(r.role),date(r.date)].join(' · '))}</small></span>`;
     return formerIndex.has(r.b)?anchor(href('network/'+r.b),text+icon('next',16)):`<div class="plain-line">${text}</div>`;
   }).join('')}</div>`,!serving.length):'';
-  return container(bread([['bills','Bills'],[null,b.bill]])+headline(b.bill+'  /  '+congressName(b.congress),unnamed?b.bill:b.title,intro,[external(billUrl(b),'Congress.gov','btn primary'),shared()])+comp+
+  return container(bread([['bills','Bills'],[null,b.bill]])+headline(b.bill+'  /  '+congressName(b.congress),unnamed?b.bill:b.title,intro,[external(billUrl(b),'Congress.gov','btn primary'),shared()])+wordsLink('us-'+b.id.toUpperCase())+comp+
     fieldList([['Full title',unnamed?'':b.official||b.also],['Also titled',b.official?b.also:''],...(study?.part_title?[['Title of one part',study.part_title]]:[]),['Status',[lawSteps[b.step],b.law,date(b.when)].filter(Boolean).join(' · ')],['Latest action',date(b.last[0])+' · '+b.last[1]],['Policy area',b.area],['Why it is listed',why]])+
     billContext(b)+(study?band('Reports naming this bill')+reportLinks(study)+note(billCaution):'')+
     band('Sponsor and cosponsors',caption(wordCount(b.cosponsors.length,'cosponsor')))+
@@ -256,7 +260,7 @@ const publicGuide=()=>['AI bills, statements and staff',
 const publicMethods=()=>[['laws','AI and chip export bills',prose(
     `The list comes from the official status file of every bill and resolution introduced from January 2013 through ${longDate(billFile.newest)}, ${count(billFile.read)} in all. The Government Publishing Office publishes these files. They were read on ${longDate(billFile.fetched)}. ${lawTitleRule}`,
     `The rule finds ${count(aiLaws.length)} measures, none of them from 2013 through 2016. Bills on chip exports need judgment, so each title that names chips or chip-making machines beside an export limit was read and ruled on. ${laws.filter(b=>b.chip).length} are in. The ${bills.length} bills named in lobbying reports for Anthropic are listed whatever their titles say.`,
-    `${storyLink('activity','An earlier chart on this site')} shows 288 AI measures for the current Congress. This list has ${aiLaws.filter(b=>b.congress===newestCongress).length}. The chart reads two titles of each bill, stops on December 4, 2026 and leaves out simple and concurrent resolutions and some close cases.`,
+    `${storyLink('activity','An earlier chart on this site')} shows 288 AI measures for the 119th Congress (2025–26). This list has ${aiLaws.filter(b=>b.congress==='119').length}. The chart reads two titles of each bill, stops on December 4, 2026 and leaves out simple and concurrent resolutions and some close cases.`,
     'The rule looks for these words in a title: artificial intelligence or AI, machine learning, neural networks, superintelligence, large language, foundation, frontier or generative models, deepfakes, synthetic media or content, digital replicas or forgeries, chatbots, automated decisions, and algorithmic decisions, systems, pricing, bias, discrimination, accountability or collusion. A bill that describes the same subject in other words is not found.',
     'A bill’s status is the furthest step its file records. “Approved by committee” means a committee voted to send the bill on and its report was not yet filed. The sponsor’s party is the one printed in that file. A bill that was not enacted ended with its Congress.')+
     links([link('bills','Browse the bills','textlink'),external('https://www.govinfo.gov/bulkdata/BILLSTATUS','Bill status files')])],

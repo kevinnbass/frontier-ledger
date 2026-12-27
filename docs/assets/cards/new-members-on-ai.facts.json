@@ -1,0 +1,591 @@
+{
+ "card": "new-members-on-ai",
+ "files_read": {
+  "data/tables/new-members-campaign-counts.csv": "d8bdd7e00a23d241c87063065738696178656b01dfadb9e31486a5a132a53f9a",
+  "data/tables/new-members-campaign-sites.csv": "a5acb430c02ad7f92fea571e3941c95531c2b2c360751d5632c202453c2dd7a3"
+ },
+ "texts": [
+  "New members of Congress on AI",
+  "At least 55 of 118 new members of Congress named AI on campaign sites",
+  "55 of 118",
+  "named AI on their sites",
+  "Members who named the subject, of all sites read",
+  "AI",
+  "Democrats",
+  "48 of 78",
+  "AI",
+  "Republicans",
+  "7 of 31",
+  "Data centers",
+  "Democrats",
+  "52 of 78",
+  "Data centers",
+  "Republicans",
+  "6 of 31",
+  "Children online",
+  "Democrats",
+  "26 of 78",
+  "Children online",
+  "Republicans",
+  "2 of 31",
+  "The members’ campaign sites on Dec. 24, 2026. A program could open 109 of the 118.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "ai": {
+   "value": 55,
+   "format": "int",
+   "shown": "55",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-all"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"ai-all\"}"
+  },
+  "new": {
+   "value": 118,
+   "format": "int",
+   "shown": "118",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "new-all"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"new-all\"}"
+  },
+  "dc": {
+   "value": 58,
+   "format": "int",
+   "shown": "58",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-all"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"dc-all\"}"
+  },
+  "read": {
+   "value": 109,
+   "format": "int",
+   "shown": "109",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "read-all"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"read-all\"}"
+  },
+  "kids": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-all"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"kids-all\"}"
+  },
+  "pause": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "pause-all"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"pause-all\"}"
+  },
+  "day": {
+   "value": "2026-12-24",
+   "format": "date",
+   "shown": "Dec. 24, 2026",
+   "source": "new-members-campaign-sites",
+   "rows": [
+    "H4AZ01194",
+    "H6AZ05265",
+    "H6AZ06099",
+    "H6CA01269",
+    "H6CA04222",
+    "H6CA03158",
+    "H8CA11116",
+    "H6CA22190",
+    "H6CA26266",
+    "H6CA34286",
+    "H6CA48310",
+    "H6CO01273",
+    "H6CO04202",
+    "H6CO05324",
+    "H6CO08013",
+    "H6CT01206",
+    "H6FL02331",
+    "H6FL07231",
+    "H6FL11332",
+    "H6FL16141",
+    "H6FL19137",
+    "H6FL21059",
+    "H6FL24095",
+    "H6GA01109",
+    "H6GA10175",
+    "H0GA14048",
+    "H6GA13070",
+    "H2IA02111",
+    "H6IA02211",
+    "H6IA03268",
+    "H6IA04167",
+    "H6IL02355",
+    "H6IL04153",
+    "H6IL07354",
+    "H6IL09228",
+    "H6IN05307",
+    "H6KY04171",
+    "H6KY06184",
+    "H6LA05317",
+    "H6LA05234",
+    "H8MA03072",
+    "H6MD05321",
+    "H6ME02148",
+    "H6MI04204",
+    "H6MI07298",
+    "H6MI10276",
+    "H6MI11191",
+    "H6MI13254",
+    "H6MN01190",
+    "H6MN02230",
+    "H6MO02343",
+    "H6MO06310",
+    "H6MT01137",
+    "H6NC03229",
+    "H4NC05294",
+    "H6NC06164",
+    "H6NC09218",
+    "H6NC11248",
+    "H6NC13228",
+    "H6NC14069",
+    "H6NE02174",
+    "H6NH01321",
+    "H6NJ02251",
+    "H6NJ07201",
+    "H6NJ12417",
+    "H6NV02362",
+    "H6NY07214",
+    "H6NY10176",
+    "H6NY12172",
+    "H6NY13279",
+    "H6NY17171",
+    "H6NY21157",
+    "H6OH07168",
+    "H6OH10121",
+    "H6OH15112",
+    "H6OK01235",
+    "H6PA01181",
+    "H6PA03203",
+    "H6PA07188",
+    "H6PA08293",
+    "H4PA10104",
+    "H6SC01359",
+    "H6SC05202",
+    "H6SD01109",
+    "H4TN04270",
+    "H6TN05405",
+    "H6TN06213",
+    "H6TN09464",
+    "H6TX08175",
+    "H6TX08209",
+    "H6TX09231",
+    "H6TX10221",
+    "H6TX15246",
+    "H6TX19206",
+    "H6TX21301",
+    "H6TX22283",
+    "H6TX23273",
+    "H6TX30245",
+    "H6TX32225",
+    "H6TX35095",
+    "H6TX02244",
+    "H6VA01299",
+    "H6WA04216",
+    "H6WI01283",
+    "H4WI03169",
+    "H6WI07223",
+    "H6WY00217",
+    "S6IA00298",
+    "S6IL00458",
+    "S6KS00312",
+    "S6ME00464",
+    "S6MI00418",
+    "S6MN00440",
+    "S6MS00133",
+    "S6MT00295",
+    "S6NC00407",
+    "S6SC04239",
+    "S6TX00479"
+   ],
+   "arithmetic": "largest of searched"
+  },
+  "bar1.n": {
+   "value": 48,
+   "format": "int",
+   "shown": "48",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-democrats"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"ai-democrats\"}"
+  },
+  "bar1.of": {
+   "value": 78,
+   "format": "int",
+   "shown": "78",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-democrats"
+   ],
+   "arithmetic": "sum of out_of over rows where {\"row_id\": \"ai-democrats\"}"
+  },
+  "bar1.share": {
+   "value": 0.6153846153846154,
+   "format": "pct1",
+   "shown": "61.5%",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-democrats"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "AI",
+   "format": "raw",
+   "shown": "AI",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-democrats"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"ai-democrats\"}"
+  },
+  "bar1.value": {
+   "value": "48 of 78",
+   "format": "raw",
+   "shown": "48 of 78",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-democrats"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar1.sub": {
+   "value": "Democrats",
+   "format": "raw",
+   "shown": "Democrats",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-democrats"
+   ],
+   "arithmetic": "column members_in"
+  },
+  "bar2.n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-republicans"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"ai-republicans\"}"
+  },
+  "bar2.of": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-republicans"
+   ],
+   "arithmetic": "sum of out_of over rows where {\"row_id\": \"ai-republicans\"}"
+  },
+  "bar2.share": {
+   "value": 0.22580645161290322,
+   "format": "pct1",
+   "shown": "22.6%",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-republicans"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "AI",
+   "format": "raw",
+   "shown": "AI",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-republicans"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"ai-republicans\"}"
+  },
+  "bar2.value": {
+   "value": "7 of 31",
+   "format": "raw",
+   "shown": "7 of 31",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-republicans"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar2.sub": {
+   "value": "Republicans",
+   "format": "raw",
+   "shown": "Republicans",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "ai-republicans"
+   ],
+   "arithmetic": "column members_in"
+  },
+  "bar3.n": {
+   "value": 52,
+   "format": "int",
+   "shown": "52",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-democrats"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"dc-democrats\"}"
+  },
+  "bar3.of": {
+   "value": 78,
+   "format": "int",
+   "shown": "78",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-democrats"
+   ],
+   "arithmetic": "sum of out_of over rows where {\"row_id\": \"dc-democrats\"}"
+  },
+  "bar3.share": {
+   "value": 0.6666666666666666,
+   "format": "pct1",
+   "shown": "66.7%",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-democrats"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Data centers",
+   "format": "raw",
+   "shown": "Data centers",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-democrats"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"dc-democrats\"}"
+  },
+  "bar3.value": {
+   "value": "52 of 78",
+   "format": "raw",
+   "shown": "52 of 78",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-democrats"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar3.sub": {
+   "value": "Democrats",
+   "format": "raw",
+   "shown": "Democrats",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-democrats"
+   ],
+   "arithmetic": "column members_in"
+  },
+  "bar4.n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-republicans"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"dc-republicans\"}"
+  },
+  "bar4.of": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-republicans"
+   ],
+   "arithmetic": "sum of out_of over rows where {\"row_id\": \"dc-republicans\"}"
+  },
+  "bar4.share": {
+   "value": 0.1935483870967742,
+   "format": "pct1",
+   "shown": "19.4%",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-republicans"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Data centers",
+   "format": "raw",
+   "shown": "Data centers",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-republicans"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"dc-republicans\"}"
+  },
+  "bar4.value": {
+   "value": "6 of 31",
+   "format": "raw",
+   "shown": "6 of 31",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-republicans"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar4.sub": {
+   "value": "Republicans",
+   "format": "raw",
+   "shown": "Republicans",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "dc-republicans"
+   ],
+   "arithmetic": "column members_in"
+  },
+  "bar5.n": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-democrats"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"kids-democrats\"}"
+  },
+  "bar5.of": {
+   "value": 78,
+   "format": "int",
+   "shown": "78",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-democrats"
+   ],
+   "arithmetic": "sum of out_of over rows where {\"row_id\": \"kids-democrats\"}"
+  },
+  "bar5.share": {
+   "value": 0.3333333333333333,
+   "format": "pct1",
+   "shown": "33.3%",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-democrats"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "Children online",
+   "format": "raw",
+   "shown": "Children online",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-democrats"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"kids-democrats\"}"
+  },
+  "bar5.value": {
+   "value": "26 of 78",
+   "format": "raw",
+   "shown": "26 of 78",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-democrats"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar5.sub": {
+   "value": "Democrats",
+   "format": "raw",
+   "shown": "Democrats",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-democrats"
+   ],
+   "arithmetic": "column members_in"
+  },
+  "bar6.n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-republicans"
+   ],
+   "arithmetic": "sum of members over rows where {\"row_id\": \"kids-republicans\"}"
+  },
+  "bar6.of": {
+   "value": 31,
+   "format": "int",
+   "shown": "31",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-republicans"
+   ],
+   "arithmetic": "sum of out_of over rows where {\"row_id\": \"kids-republicans\"}"
+  },
+  "bar6.share": {
+   "value": 0.06451612903225806,
+   "format": "pct1",
+   "shown": "6.5%",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-republicans"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "Children online",
+   "format": "raw",
+   "shown": "Children online",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-republicans"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"kids-republicans\"}"
+  },
+  "bar6.value": {
+   "value": "2 of 31",
+   "format": "raw",
+   "shown": "2 of 31",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-republicans"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "bar6.sub": {
+   "value": "Republicans",
+   "format": "raw",
+   "shown": "Republicans",
+   "source": "new-members-campaign-counts",
+   "rows": [
+    "kids-republicans"
+   ],
+   "arithmetic": "column members_in"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "new-members-campaign-counts",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

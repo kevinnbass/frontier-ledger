@@ -34,7 +34,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | title | string | Title of the person as the return prints it. |
 | hours_per_week | string | Average weekly hours, as filed. |
 | best_paid_officer_usd | usd | Reportable compensation from the organization to the best-paid officer. |
-| same_size_median_usd | usd | Median of the same figure at charities whose spending was within a quarter of the group’s. They come from a base of 10,602 charities. |
+| same_size_median_usd | usd | Median of the same figure at charities whose spending was within a quarter of the group’s. They come from a base of 10,602 charities, found in a fixed 15 percent sample of the filers. |
 | same_size_low_usd | usd | A quarter of those charities paid less than this. |
 | same_size_high_usd | usd | A quarter of those charities paid more than this. |
 | same_size_returns | integer | Number of those charities. |

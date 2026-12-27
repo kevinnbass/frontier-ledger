@@ -67,7 +67,7 @@ All 43 rows.
 | ukaisi | UK AI Security Institute | false | false | true | true | 2 |
 | arc | ARC | true | false | true | true | 3 |
 | averi | AVERI | true | false | true | true | 3 |
-| openmined | OpenMined | true | false | true | true | 3 |
+| openmined | OpenMined | true | false | true | false | 2 |
 | redwood | Redwood Research | true | false | true | true | 3 |
 | saferai | SaferAI | true | false | false | true | 2 |
 | cesia | CeSIA | true | false | false | true | 2 |

@@ -109,6 +109,46 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10578"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10578",
+        "congress": "119",
+        "bill": "H.R. 10578",
+        "title": "AI DATA Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-24",
+        "last_act": "Referred to the Committee on Education and Workforce, and in addition to the Committee on Oversight and Government Reform, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-09-24",
+        "committee": "House Education and Workforce",
+        "sponsor_id": "M001241",
+        "sponsor": "Min, Dave [D-CA-47]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10578",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10578.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10579",
+        "congress": "119",
+        "bill": "H.R. 10579",
+        "title": "Energy Cost Fairness and Reliability Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-24",
+        "last_act": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-09-24",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "M001241",
+        "sponsor": "Min, Dave [D-CA-47]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10579",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10579.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M001241",
@@ -127,6 +167,15 @@
         "export_signed": "0",
         "first_signed": "2025-04-01",
         "rank_this_congress": "55"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "M001241",
+        "member": "Dave Min",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/M001241"
       }
     ],
     "ai-company-pac-payments": [
@@ -168,7 +217,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -182,7 +232,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -196,7 +247,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -210,7 +262,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -224,7 +277,28 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-06-05-pt1-PgH2499-M001241",
+        "name": "Grok",
+        "kind": "product",
+        "date": "2025-06-05",
+        "section": "House floor",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "mentions": "1",
+        "subject": "AI rules and risks",
+        "about": "use of Grok inside federal agencies",
+        "item_title": "CONSEQUENCES OF DOGE",
+        "page": "H2500",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-06-05/html/CREC-2025-06-05-pt1-PgH2499.htm"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -258,6 +332,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "M001241",
+        "group": "Member",
+        "name": "Dave Min",
+        "bioguide": "M001241",
+        "member_key": "min",
+        "party": "D",
+        "members": "1",
+        "total_usd": "25.00",
+        "direct_usd": "25.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "25.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -578,6 +669,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001241",
+        "member_key": "min",
+        "member": "Dave Min",
+        "party": "D",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10075550",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075550.pdf"
       }
     ],
     "letter-signers": [

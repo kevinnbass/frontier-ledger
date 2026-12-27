@@ -1,4 +1,6 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
 const brand=()=>`<a class="brand" href="#/" aria-label="Frontier Ledger home"><img width="34" height="34" src="${localAsset('mark.svg')}" alt=""><span>Frontier Ledger</span></a>`;
 // The top bar holds the eight sections of the table in core.js, in its order (DESIGN.md). Clicking a section opens its overview. A section
 // with tabs has a panel with exactly those tabs: on a desktop it opens while the item is pointed at or focused; on a phone the button beside
@@ -27,8 +29,8 @@ function siteFooter(){
   const column=list=>`<div class="footer-col">${list.map(s=>link(s.path,s.label,'eyebrow')+(s.tabs||[]).map(t=>link(t.path,t.label)).join('')).join('')}</div>`;
   return `<div class="wrap"><div class="footer-main footer-sections"><div>${brand()}<p>Public records on the money, the people and the rules around frontier AI.</p>
     <p>2026 edition</p></div>
-    ${[...siteSections().filter(s=>s.tabs).map(s=>[s]),siteSections().filter(s=>!s.tabs)].map(column).join('')}</div>
-    <div class="footer-note"><span>Built from public disclosures. A contribution alone cannot establish influence.</span><button class="textlink" data-action="top">Back to top</button></div></div>`;
+    ${[...siteSections().filter(s=>(s.tabs||[]).length>2).map(s=>[s]),siteSections().filter(s=>!((s.tabs||[]).length>2))].map(column).join('')}</div>
+    <div class="footer-note"><span>Built from public disclosures. A contribution alone cannot establish influence. ${link('updates','What was added and corrected','textlink')}</span><button class="textlink" data-action="top">Back to top</button></div></div>`;
 }
 function spark(key){
   if(key==='reach'){
@@ -69,7 +71,7 @@ function stateChart(){
   const states=groupBy(people,'state');
   const details=descending(Array.from(states,([s,group])=>({name:stateNames[s],state:s,sub:nActive(group,c)+' of '+group.length+' members',n:sum(group,m=>m.totals[c]),href:href('members',{state:s,sort:c})})),d=>d.n);
   const map=indexBy(details,'state');
-  const colors=['#e8e8e2','#f3d9c8','#ebb393','#dd8059','#b74928','#86381e'];
+  const colors=[0,1,2,3,4,5].map(i=>`var(--step-${i})`);
   const tiles=stateLayout.map(([s,x,y])=>{
     const a=map.get(s),i=Math.ceil(5*Math.sqrt(a.n/details[0].n));
     const desc=a.name+' · '+cash(a.n)+' · '+a.sub;
@@ -123,6 +125,7 @@ const returnChecks=(()=>{
   const rowId=(t,r)=>t.keys.map(k=>r[k]).join('|');
   const cache=new Map();
   const all=t=>{
+    if(t.cells.held)return standIn(t.cells.held.names,t.cells.length,t.columns.map(c=>c[0]),['methodology_url','entry_url'],()=>all(t));
     if(!cache.has(t))cache.set(t,t.cells.map(v=>{
       const r=Object.fromEntries(v.map((value,i)=>[t.columns[i][0],value]));
       r.methodology_url=source.methodology_url;
@@ -367,7 +370,7 @@ function methodsPage(){
       `Of the additional FEC entries, ${l2.filter(r=>r.coverage==='due').length} fell in a period for which the lobbyist report was still pending at the study cutoff. For another ${l2.filter(r=>r.coverage==='absent').length}, the corresponding public report did not list the item. The committee filings establish the receipts. The employer match links each contribution to the named lobbyist.`,
       `Where a receiving committee’s own report lists a refund of a counted gift that the study’s tables do not hold yet, the refund is added from that filed line as a negative entry. ${wordCount(gifts.filter(r=>r.added).length,'refund','refunds')} totaling ${cash(-sum(gifts.filter(r=>r.added)))} came in this way; refunds of gifts the ledger does not count, such as the general-election half of a gift whose primary half it counts, change nothing.`
     )+links([external(studyFile(sourcePaths.ld),'LD-203 table'),link('ledger','Additional FEC rows','textlink',{type:'fecLobby'})])],
-    ['returns','How returns were checked',returnChecks.section()],
+    ['returns','How returns were checked',later(()=>returnChecks.section(),{say:'Opening the checks of returns…',tall:700})],
     ['panels','Committees and rosters',prose(
       `The December 7, 2026 study covers ${fullPanels.length} committee pages and ranks ${mainPanels.length} full committees. It keeps a select subcommittee and both sides of joint panels separate. The House roster for three joint panels was unavailable. The House side of the Joint Economic Committee has names but lacks reliable member matches. Missing rosters and unmatched panels have no estimated amount.`,
       `Panel totals use matched members, excluding vacancies, ex officio seats, delegates, the resident commissioner and unmatched names. They sum the same net balances as the member pages. A member can serve on several committees. The membership snapshot cannot show that someone held a particular seat on the date of a gift. The panels themselves are not campaign recipients.`,
@@ -397,51 +400,12 @@ function methodsPage(){
     `<div class="method"><nav aria-label="On this page">${stamp('On this page')}${sections.map(([id,title])=>`<a href="${href('methodology',{section:id})}" data-section="${id}">${esc(title)}</a>`).join('')}</nav><div>${sections.map(s=>part(...s)).join('')}</div></div>`);
 }
 
-const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which has a guide for each subject and says where to fetch every table; https://kevinnbass.github.io/frontier-ledger/llms-full.txt adds what one row of each table is, and data/catalog.json what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
-const recordsURL='https://kevinnbass.github.io/frontier-ledger/data/political-records.json';
-const downloadSize=f=>f&&f.bytes?' ('+(f.bytes/1e6).toFixed(1)+' MB)':'';
-function recordsLink(){
-  const label='all tables in one JSON file'+downloadSize(window.agentFiles?.political_records);
-  if(window.ledgerFiles)return external(recordsURL,label);
-  return '<a class="external" download="political-records.json" href="./data/political-records.json">'+label+icon('download',14)+'</a>';
-}
-function agentBlock(){
-  // sizes come from data/agentfiles.js, which tools/agentdata.cjs writes from the files it makes
-  const pub='https://kevinnbass.github.io/frontier-ledger/',files=window.agentFiles||{},box='white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;margin:10px 0;padding:10px 12px;background:#f1efe8;border-radius:6px;font-size:14px;line-height:1.5';
-  const size=downloadSize;
-  return note('Copy this prompt into any chatbot, then add your question.')+`<pre class="agentprompt" style="${box}">${esc(AGENT_PROMPT)}</pre>`+
-    `<p><button class="btn subtle small" data-action="copy-prompt">${icon('link',16)}Copy prompt</button></p>`+
-    note('Or give an AI tool one file: '+external(pub+'data/frontier-ledger.sqlite','all tables in one SQLite file'+size(files.sqlite))+' or '+external(pub+'data/frontier-ledger-data.zip','all tables as CSV files in one ZIP'+size(files.archive))+'.')+
-    note('The JSON download keeps identifiers and dollar amounts as text. '+external(pub+'data/README.md','Read one amount in Python')+'.')+
-    note('A coding agent can fetch the SQLite file with this command:')+`<pre class="agentprompt" style="${box}">${esc('curl -LO '+pub+'data/frontier-ledger.sqlite')}</pre>`;
-}
-function dataPage(){
-  setTitle('Download data');
-  const sheet=(title,description,name,rows,fn=x=>x)=>`<div class="sheet"><span>${icon('file',23)}</span><div><h3>${esc(title)}</h3><p>${esc(description)}</p></div><span>${wordCount(rows.length,'row')}</span>${exportButton(name,rows,fn)}</div>`;
-  const seats=panels.flatMap(p=>p.seats.map(s=>({date:p.date,committee:p.id,panel:p.name,chamber:p.chamber,title:s.title,name_as_listed:s.label,source_id:s.sourceId,
-    member_id:s.b,member:members.get(s.b)?.name,counted:!s.flag,reason:seatFlags[s.flag],roster:p.date===committeeDate?studyFile('data/committees/MA1-all-committees/seats.tsv',s.row):p.source})));
-  const sponsorships=bills.flatMap(b=>b.backers.map(r=>({...personCsv(members.get(r.b)),...billCsv(b),role:r.role,date:r.date})));
-  const reportsRows=bills.flatMap(b=>b.filings.map(uid=>({congress:b.congress,bill:b.bill,report:uid,quarter:reports[uid].quarter,posted:reports[uid].posted,form:reports[uid].form,registrant:reports[uid].registrant,
-    in_house:reports[uid].internal,url:ldaForm(uid)})));
-  return container(headline('Research library','Download data','Choose a CSV table below, download the ZIP with its field guide, or get '+recordsLink()+'. Use the directories to export a filtered selection.',['<button class="btn primary" data-action="all">'+icon('download',17)+'Download all · ZIP</button>',link('methodology','Methodology','btn subtle'),shared()])+
-    band('Contributions',external(directoryURL(),'Printable directory','textlink'))+
-    sheet('Member directory','All November seats, net amounts by source and member identifiers.','members',people,membersCsv)+
-    sheet('Contribution ledger','Individual entries, returns, reported recipients and links to filings.','contributions',gifts,giftCsv)+
-    sheet('Donor groups','Employee groups, AnthroPAC and lobbyist identifiers.','donors',donors,donorCsv)+
-    sheet('Recipient directory','FEC committees and separately reported LD-203 payees.','recipients',recipients,payeeCsv)+
-    givingSheets(sheet)+
-    federal.sheets(sheet)+
-    candidateDirectory.sheet(sheet)+
-    pacDirectory.sheets(sheet)+
-    periodDirectory.sheet(sheet)+
-    returnChecks.sheets(sheet)+
-    band('Congress and lobbying')+
-    sheet('Panel directory','Committee totals, reach, snapshot dates and source links.','panels',panels,panelCsv)+
-    sheet('Committee assignments','Listed seats with matching and exclusion reasons. Vacancies are outside this list.','seats',seats)+
-    sheet('Named bills','Titles, bill numbers, Congress and related measures.','bills',bills,billCsv)+
-    sheet('Sponsors and cosponsors','Matched member roles and dates.','bill-roles',sponsorships)+
-    sheet('Reports by bill','Each named bill and its associated disclosure forms.','reports-by-bill',reportsRows)+
+// The tables of the modules on the Data page (find.js), in their order: a module adds its own here
+function moduleSheets(sheet){
+  return ''+
     publicSheets(sheet)+
+    (data.statebills?stateBills.sheet(sheet):'')+
+    (typeof billText==='object'?billText.sheet(sheet):'')+
     patternsSheets(sheet)+
     tiesSheets(sheet)+
     govSheets(sheet)+
@@ -451,20 +415,7 @@ function dataPage(){
     chipsSheets(sheet)+
     postedSheets(sheet)+
     analysesSheets(sheet)+
-    band('Other records')+
-    sheet('Outside committees','Super PAC receipts and transfers from Public First Action, tracked separately.','outside-committees',funds,fundCsv)+
-    Object.entries(otherTypes).filter(([key])=>key!=='inaugural').map(([key,title])=>sheet(title,outsideNotes[key],key,outsideRows(key),otherCsv)).join('')+
-    sheet('Company gifts to the 2025 inaugural committee','Each company’s own gift as the committee filed it, one row per line, for the companies this site follows.','inaugural-gifts',inaugural.rows,inaugCsv)+
-    employersSheets(sheet)+
-    band('Separate comparisons')+
-    sheet('Five employers by member','Second employee count and associated PACs from January 2025. Definitions differ from the main ledger.','employer-comparison',people,employerCsv)+
-    sheet('Posting outcomes','Draft study counts and published confidence intervals for each window.','posting-comparison',postExport())+
-    band('Wider network')+note(networkText)+
-    sheet('Member and candidate index','Each source type and outside spending direction in separate columns.','network-index',wide.all,networkCsv)+
-    sheet('Counted financial records','Only rows included by the wider study’s member index.','network-records',wide.records,wideRowCsv)+
-    atlasSheets(sheet)+band('Original studies')+sourceRepositories()+extraRepositoryLinks()+note('The directories draw on fixed public releases and supplementary research. '+link('methodology','Read the scope and coverage before combining records','textlink')+'.')+
-    band('Use it with an AI')+agentBlock()+
-    band('Credits')+licenseLinks());
+    '';
 }
 function csvString(arr,mapper){
   const cell=value=>'"'+String(value??'').replaceAll('"','""')+'"';
@@ -480,91 +431,19 @@ function saveFile(blob,filename){
   tag.click();tag.remove();
   setTimeout(()=>URL.revokeObjectURL(tag.href),60000);
 }
+// A download asks for the rows it needs; a list still away says so and the file follows
+async function withRows(tables,make){
+  const names=tables.flatMap(t=>t.rows.held?t.rows.held.names:[]).filter(n=>!rowsHere.has(n));
+  if(names.length){
+    toast('Opening the rows for the download…',true);
+    try{await loadRows(names);}catch(e){toast('The download needs rows that could not be loaded. Check your connection and try again.');return;}
+  }
+  make(tables.map(t=>t.rows.held?{...t,rows:rowsNow(t.rows)}:t));
+}
 const csvName=name=>'capitol-ledger-'+name+'.csv';
 function downloadCSV({rows,mapper,name}){
   saveFile(new Blob([csvString(rows,mapper)],{type:'text/csv;charset=utf-8'}),csvName(name));
   toast('CSV prepared · '+wordCount(rows.length,'row'));
-}
-function bundleGuide(){
-  return [
-    'FRONTIER LEDGER','',
-    'All tables in one JSON file are available separately at '+recordsURL,
-    'Each row is an array of strings in column order. A blank stays empty. Read dollar amounts as exact decimals. See the field guide and Python example at https://kevinnbass.github.io/frontier-ledger/data/README.md.','',
-    'Research snapshot. Roster as of '+studyDate+'. Check the website methodology for coverage, dates and qualifications.',
-    'Campaign amounts are in US dollars. Other funding lists retain their stated units. Dates can be years, months or full dates in year-month-day order. Preserve identifiers as text when importing these UTF-8 files.',
-    'In the campaign summary a zero indicates no positive net amount. A blank congressional panel total means no usable matched roster. An unavailable filing period has blank amounts.',
-    '',
-    'How to join the tables',
-    ...federal.guide,
-    ...candidateDirectory.guide,
-    ...pacDirectory.guide,
-    ...spending.guide,
-    ...periodDirectory.guide(),
-    ...returnChecks.guide(),
-    '• Match contributions to members by bioguide, to donors by donor_key and to recipients by recipient_key. Use record_key to identify an entry. Multiple allocations can share a filing or transaction.',
-    '• Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. A routed gift can include amounts for party organizations.',
-    '• LD-203 entries can have a shared item identifier. The net column amount_usd already includes partial refunds. Use the supporting filing fields to inspect the campaign line. The original amount can repeat across shares.',
-    '• Use seats.committee with panels.code and seats.member_id with members.bioguide. Only seats marked counted=true enter the published panel totals. A member may serve on several panels. Panel totals belong to members and overlap.',
-    '• Match roles and lobbying reports to bills on both congress and bill. Report links document disclosure of an issue. They do not establish an official position or explain a vote.',
-    '• Separate payments, announcements, outside committee receipts and spending. Some describe different steps in a single flow of money.',
-    '• The employer comparison has its own period and counting rules. The posting comparison is a draft study with a separate sample. Neither replaces the main contribution ledger.',
-    '• Match network-records.member_id with network-index.id. Direction matters for outside spending. The wider study overlaps the main ledger and covers a different period.',
-    '',
-    ...publicGuide(),
-    ...govGuide(),
-    ...safeGuide(),
-    ...prsGuide(),
-    ...atlasGuide(),
-    'Chip licence terms',
-    ...Object.entries(chipData.licenceTerms).map(([name,source])=>'• '+name+' — '+source.note),'',
-    'Research releases',studyRoot+'/tree/'+sources.study,networkRoot+'/tree/'+sources.pack,
-    'The site also incorporates supplementary committee, lobbying, filing and bill records described in Methodology.',
-    '','Included tables',...exportData.map(t=>csvName(t.name)+'  '+wordCount(t.rows.length,'row')),''
-  ].join('\r\n');
-}
-// Use ZIP's stored format so the same download works offline and without a library.
-function zipTables(){
-  const encode=s=>new TextEncoder().encode(s);
-  const crc=new Uint32Array(256);
-  for(let i=0;i<256;i++){
-    let r=i;
-    for(let n=0;n<8;n++)r=(r>>>1)^((r&1)?0xedb88320:0);
-    crc[i]=r;
-  }
-  const body=[],central=[];
-  let size=0,directorySize=0;
-  const append=(name,value)=>{
-    const file=encode(name),bytes=encode(value);
-    let r=-1;
-    for(const byte of bytes)r=crc[(r^byte)&255]^(r>>>8);
-    const header=new DataView(new ArrayBuffer(30));
-    header.setUint32(0,0x04034b50,true);
-    header.setUint16(4,20,true);
-    header.setUint16(6,0x800,true);
-    header.setUint16(12,((2026-1980)<<9)|(12<<5)|14,true);
-    header.setUint32(14,~r,true);
-    header.setUint32(18,bytes.length,true);
-    header.setUint32(22,bytes.length,true);
-    header.setUint16(26,file.length,true);
-    const directory=new DataView(new ArrayBuffer(46));
-    directory.setUint32(0,0x02014b50,true);
-    directory.setUint16(4,20,true);
-    new Uint8Array(directory.buffer,6,26).set(new Uint8Array(header.buffer,4));
-    directory.setUint32(42,size,true);
-    body.push(header,file,bytes);
-    central.push(directory,file);
-    size+=30+file.length+bytes.length;
-    directorySize+=46+file.length;
-  };
-  append('README.txt',bundleGuide());
-  for(const t of exportData)append(csvName(t.name),csvString(t.rows,t.mapper));
-  const end=new DataView(new ArrayBuffer(22));
-  end.setUint32(0,0x06054b50,true);
-  end.setUint16(8,central.length/2,true);
-  end.setUint16(10,central.length/2,true);
-  end.setUint32(12,directorySize,true);
-  end.setUint32(16,size,true);
-  return new Blob([...body,...central,end],{type:'application/zip'});
 }
 function missing(kind='page',target=''){
   setTitle('Page unavailable');
@@ -582,16 +461,17 @@ const routes={
   funds:fundsPage,fund:()=>fundPage(fundIndex.get(param)),
   committees:committeesPage,committee:()=>panelPage(committees.get(param)),recipients:recipientsPage,
   recipient:()=>recipientPage(recipientMap.get(param)),donors:donorsPage,donor:()=>donorPage(donorMap.get(keptDonor('donor',param)||param)),
-  bills:billsPage,kinds:tiesPage,industry:industryPage,companies:companiesPage,company:companyRoute,bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
-  data:dataPage,analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):briefIs(param)?briefPage(briefOf(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
+  bills:billsPage,kinds:tiesPage,industry:industryPage,companies:companiesPage,company:companyRoute,'state-bills':()=>stateBills.page(),'state-bill':()=>stateBills.bill(),'bill-text':()=>billText.page(),bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
+  data:()=>dataPage(),updates:()=>updatesPage(),analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):briefIs(param)?briefPage(briefOf(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
 };
-const main=$('#main'),drawer=$('#drawer'),searchBox=$('#searchbox');
+const main=$('#main');bringAdded();
+const drawer=$('#drawer'),searchBox=$('#searchbox');
 let toastTimer,navToken=0,hideMenu=false,returnTo=null;
-function toast(s){
+function toast(s,stays=false){
   clearTimeout(toastTimer);
   const el=drawer.open?$('.drawer-note',drawer)||$('#notice'):$('#notice');
   el.textContent=s;el.classList.add('visible');
-  toastTimer=setTimeout(()=>el.classList.remove('visible'),2800);
+  if(!stays)toastTimer=setTimeout(()=>el.classList.remove('visible'),2800);
 }
 async function copyText(text,done){
   try{
@@ -620,6 +500,19 @@ async function copyURL(){
   toast('Link copied');
 }
 
+// [file, is it here, its pages, may the page open without it]
+const parts=[[heldFacts()?.find||'./find.js',()=>typeof dataPage==='function','data updates'],
+  // the two pictures of the published study on giving and lobbying, drawn from its tables (tools/figures.py); without the file the published pictures stand in
+  [heldFacts()?.study||'./data/study.js',()=>data.study,'industry',true],['./data/updates.js',()=>data.updates,'updates data'],
+  ['./data/bill-text/map.js',()=>data.billwords,'bill-text bill state-bill'],['./billtext.js',()=>typeof billText==='object','bill-text data'],['./data/billtables.js',()=>data.billtables,'data']],partLoads=new Map();
+const partsOf=page=>parts.filter(([,ready,on])=>on.split(' ').includes(page)&&!ready());
+function loadPart([src,ready]){
+  if(!partLoads.has(src))partLoads.set(src,new Promise((res,rej)=>{
+    const script=document.createElement('script'),fail=()=>{script.remove();partLoads.delete(src);rej(new Error('Could not load '+src));};
+    script.src=src;script.onload=()=>ready()?res():fail();script.onerror=fail;document.head.append(script);
+  }));
+  return partLoads.get(src);
+}
 function parseHash(){
   const hash=location.hash.slice(1).replace(/^\/+/,'');
   const [path,search]=[hash.split('?')[0],hash.slice(hash.indexOf('?')<0?hash.length:hash.indexOf('?')+1)];
@@ -644,8 +537,20 @@ function showRecord(){
   $('[data-action="close"]',drawer).focus({preventScroll:true});
   drawer.scrollTop=0;
 }
+// the title block and the rows of a page that cannot be drawn without them (tools/pieces.cjs)
+const pageShape=()=>{const held=heldFacts();return held&&(held.shapes[page+(param?'/'+param:'')]||null);};
+const notLoaded=()=>container(empty('This page could not load','Check your connection and retry.','<button class="btn primary" data-action="retry">Try again</button> '+link('','Front page','btn subtle'),'h1'));
+// The title block of a page that waits as a whole and is not known to the build: the same page without what was typed or chosen, if that can be drawn now
+function plainHead(){
+  const asked=query,box=document.createElement('template');query={};
+  try{box.innerHTML=routes[page]();const el=box.content.querySelector('.page-intro,article>header');return el?{title:document.title.replace(/ · Frontier Ledger$/,''),needs:[],head:el.outerHTML}:null;}
+  catch(e){return null;}
+  finally{query=asked;exportData=[];laterParts.clear();}
+}
+const comingWords='Opening the records…';
 async function render(options={}){
   const token=++navToken;
+  laterParts.clear();placeKept=null;
   // A previous download count belongs to the view that produced it.
   clearTimeout(toastTimer);
   for(const el of $$('#notice.visible, .drawer-note.visible')){
@@ -669,6 +574,29 @@ async function render(options={}){
     // A panel just used to open this page stays closed until the pointer leaves its section.
     for(const el of $$('#topnav .nav-item:hover'))el.classList.add('shut');
   }
+  loadRows(pageShape()?.needs||[]).catch(()=>{});  // side by side with what else the page waits for
+  // The file of state bills is large. On the Data page it loads beside the two files below, so the page waits no longer than for the slowest.
+  // data/main.js of an edition before the state bills, kept by the browser: the Data page opens without them
+  const billsHere=page==='data'&&data.main.stateBills;
+  if(billsHere&&!stateBills.ready(page))stateBills.load(page).catch(()=>{});
+  if(stateBills.owns(page)&&!stateBills.ready(page)){
+    main.innerHTML=container('<div class="loading" role="status">Opening the state bills…</div>');
+    try{await stateBills.load(page);}
+    catch(e){
+      if(token===navToken)main.innerHTML=container(empty('The state bills could not load','Check your connection and retry. The bills in Congress are still available.','<button class="btn primary" data-action="retry">Try again</button> '+link('bills','Bills in Congress','btn subtle'),'h1'));
+      return;
+    }
+    if(token!==navToken)return;
+  }
+  if(partsOf(page).length){
+    main.innerHTML=container('<div class="loading" role="status">Opening the page…</div>');
+    try{for(const part of partsOf(page)){if(part[3])await loadPart(part).catch(()=>{});else await loadPart(part);}}
+    catch(e){
+      if(token===navToken)main.innerHTML=notLoaded();
+      return;
+    }
+    if(token!==navToken)return;
+  }
   if((page==='data'||(page==='federal'&&query.view===periodDirectory.view))&&!periodDirectory.ready()){
     main.innerHTML=container('<div class="loading" role="status">Opening committee reports…</div>');
     try{await periodDirectory.load();}
@@ -687,11 +615,30 @@ async function render(options={}){
       return;
     }
   }
+  if(billsHere&&!stateBills.ready(page)){
+    try{await stateBills.load(page);}
+    catch(e){
+      if(token===navToken)main.innerHTML=container(empty('The state bills could not load','Check your connection and retry.','<button class="btn primary" data-action="retry">Try again</button> '+link('bills','Bills in Congress','btn subtle'),'h1'));
+      return;
+    }
+  }
+  if((page==='bill-text'||page==='data')&&billText.need()){
+    if(page==='bill-text')main.innerHTML=container('<div class="loading" role="status">Opening the bill text…</div>');
+    try{await billText.need()();}
+    catch(e){if(token===navToken)main.innerHTML=container(billText.failed(e));return;}
+  }
   if(token!==navToken)return;
+  return show(token,options,savedY);
+}
+// Draws the page. Rows it needs as a whole, and which are not here, are loaded first: the page shows its finished title and says what is coming, or, where a
+// filter or a page link was used, stays as it is until they are here.
+function show(token,options,savedY,arrived=false){
+  let shape=pageShape();const buttons=exportData,on=document.activeElement,held=arrived&&main.contains(on)&&on!==main?on.getAttribute('href'):null;
   exportData=[];
   try{
     main.innerHTML=Object.hasOwn(routes,page)?routes[page]():missing();
     shownPage=cleanURL();rendered=true;
+    if(page==='bill-text')billText.after();
     if(options.filter){
       const el=$('[data-field="'+options.filter+'"]',main);
       el?.focus({preventScroll:true});
@@ -706,14 +653,41 @@ async function render(options={}){
     }else if((page==='methodology'||(page==='analysis'&&param==='states')||(page==='ledger'&&!options.restore))&&query.section&&document.getElementById('read-'+query.section)){
       document.getElementById('read-'+query.section).scrollIntoView({block:'start'});
     }else{
-      main.focus({preventScroll:true});
-      scrollTo(0,options.restore||0);
+      if(held)$$('a',main).find(a=>a.getAttribute('href')===held)?.focus({preventScroll:true});
+      // what was drawn while the rows came keeps the reader's place and focus
+      if(!arrived||document.activeElement===document.body||document.activeElement===main)main.focus({preventScroll:true});
+      if(!arrived||Math.abs(scrollY-arrived.y)<2)scrollTo(0,options.restore||0);
+      if(options.restore&&laterParts.size)placeKept={y:options.restore,at:scrollY};
     }
     showRecord();
+    if(arrived&&!laterParts.size){sayRows('The table is here.');if($('#notice').textContent.startsWith(comingWords))$('#notice').classList.remove('visible');}
   }catch(e){
+    if(e instanceof Waiting){
+      laterParts.clear();
+      const same=(options.filter||options.pager||options.stay)&&shownPage.split('?')[0]===cleanURL().split('?')[0];
+      if(!shape&&!same&&Object.keys(query).length)shape=plainHead();
+      if(same){exportData=buttons;toast(comingWords,true);}
+      else{
+        exportData=[];if(shape)setTitle(shape.title);
+        main.innerHTML=container(shape?shape.head+sectionTabs()+laterWait('page-rows','Opening the records for this page…',420):'<div class="loading" role="status">Opening the page…</div>');
+        if(!arrived){main.focus({preventScroll:true});scrollTo(0,0);}
+      }
+      const y=scrollY,again='<button class="btn subtle small" data-action="retry">Try again</button>',box=()=>token===navToken&&document.getElementById('page-rows');
+      sayRows('');
+      return whenSlow(loadRows([...e.names,...(shape?shape.needs:[])]),()=>{
+        if(box())box().innerHTML='<p>Opening the records for this page… '+slowWords+'</p>'+again;
+        else if(token===navToken&&same)toast(comingWords+' '+slowWords,true);
+      }).then(()=>{if(token===navToken)return show(token,options,scrollY,{y});},()=>{
+        if(token!==navToken)return;
+        if(same)toast('These records could not be loaded. Check your connection and try again.');
+        if(!same&&!shape)main.innerHTML=notLoaded();
+        if(box())box().innerHTML='<p>The records for this page could not be loaded. Check your connection and try again.</p>'+again;
+      });
+    }
     main.innerHTML=container(empty('Unable to display this view','Reset the filters to start again.',link('','Return to the front page','btn primary'),'h1'));
     console.error(e);
   }
+  return laterSettled();
 }
 function navigate(url,options={}){
   const replacing=options.replace||url===location.hash;
@@ -740,7 +714,7 @@ function searchSection(label,rows,html,path,q,limit=4,extra={}){
   const jump=path&&rows.length>limit?link(path,'See all '+count(rows.length),'textlink',{q,...extra}):'';
   return `<section class="result-group"><div>${stamp(label)}${jump}</div>${rows.slice(0,limit).map(html).join('')}</section>`;
 }
-const found=(url,label,sub,ico='file')=>anchor(url,`<span class="result-icon">${icon(ico,18)}</span><span><strong>${esc(label)}</strong><small>${esc(sub)}</small></span>`,'result-link');
+const found=(url,label,sub,ico='file',art='')=>anchor(url,`${art||`<span class="result-icon">${icon(ico,18)}</span>`}<span><strong>${esc(label)}</strong><small>${esc(sub)}</small></span>`,'result-link');
 const searchRank=(rows,q,label)=>{
   const key=norm(q);
   const score=r=>{
@@ -754,7 +728,8 @@ const searchRank=(rows,q,label)=>{
   return descending(rows.filter(o=>rows===people?personMatches(o,q):rows===laws?billMatches(o,q):matches(o.search,q)),score);
 };
 function searchResults(input){
-  const q=tidy(input);
+  const q=tidy(input),away=[];
+  const part=(find,none='')=>{try{return find();}catch(e){if(!(e instanceof Waiting))throw e;away.push(...e.names);return none;}};
   const box=$('#results');
   if(!q){
     box.innerHTML=`<section class="result-group"><div>${stamp('Explore the ledger')}</div>${[['congress','Capitol Ledger','The Congress section: contributions, members, committees and bills','building'],['government','Government','Former officials around Anthropic, dated events and lobbying reports','file'],['people','People','Everyone named in the tables, one page each','users'],['members','Members','Search by name, state, district or Bioguide ID','users'],['committees','Congressional committees','Browse panels and subcommittees','building'],['organizations','Organizations','Research groups, companies, funders and lobbying firms','grid'],['donors','Donors','Employees, lobbyists and AnthroPAC','users'],['recipients','Campaign recipients','Committees, PACs and reported payees','receipt'],['bills','AI bills','Bills on AI and chip exports, and the bills named in lobbying reports','book'],['statements','Statements & staff','What members have said about Anthropic, staff moves and funded travel','users'],['ledger','Contributions','Open financial records and sources','data'],['federal','Federal gifts','Givers, committees and signed lines','receipt'],['federal?view=periods','Committee reports','All receipts and disbursements for the same dates','file'],['safety','AI safety funding','One funder’s grants, the testing groups it has awarded grants to and its ties to Anthropic','bars'],['safety/funders','Other funders','Search recommendations and project records across causes','receipt'],['chips','Chips and Nvidia','Dated events on exports of AI chips to China','calendar'],['network','Wider network','Look up former members and other candidates','grid']].map(([path,title,sub,i])=>found(href(path),title,sub,i)).join('')}</section>`;
@@ -771,7 +746,7 @@ function searchResults(input){
   const grantsFound=descending(safe.grants.filter(r=>matches(r.search,q)),r=>r.usd);
   const said=statements.filter(s=>matches(s.search,q));
   const orgResults=searchRank(orgRows,q,orgName);
-  const articles=[...searchRank(stories,q,r=>r.title),...searchRank(briefList().map(b=>({id:b.slug,title:b.headline,topic:b.kicker,search:norm([b.slug,b.kicker,b.headline,b.dek].join(' '))})),q,r=>r.title)];
+  const articles=[...searchRank(stories,q,r=>r.title),...part(()=>searchRank(briefList().map(b=>({id:b.slug,title:b.headline,topic:b.kicker,search:norm([b.slug,b.kicker,b.headline,b.dek,briefWhy(b,q)===null?'':q].join(' '))})),q,r=>r.title),[])];
   const stateResults=searchRank(stateNamesFiled,q,r=>r.name);
   const orgHeading=searchSection('Organizations',orgResults,o=>found(href('organization/'+o.id),orgName(o),o.area,'building'),'organizations',q,4);
   const namedOrg=orgResults.length&&norm(orgResults[0].name)===norm(q)&&
@@ -792,6 +767,7 @@ function searchResults(input){
     searchSection('Outside committees',committeesOutside,t=>found(href('fund/'+t.id),t.name,t.id,'building'),'funds',q,4),
     namedOrg?'':orgHeading,
     industryNamed(q)?'':industryFound(q),
+    stateBills.searchHit(q),
     searchSection('Outside money & lobbying',outside,r=>found(href('outside',{by:r.source,record:r.id}),fmtReported(r.name)+' · '+cash(r.amount),(r.recipient?fmtReported(r.recipient):r.quarter)+' · '+otherTypes[r.source]+' · '+date(r.date),'receipt'),'',q,6),
     searchSection('Recipients',payeeResults,t=>found(rlink(t),t.name,payeeIntro(t),'receipt'),'recipients',q,3),
     federal.search(q),
@@ -799,7 +775,7 @@ function searchResults(input){
     pacDirectory.search(q),
     spending.search(q),
     periodDirectory.search(q),
-    searchSection('Analysis',articles,s=>found(href('analysis/'+s.id),s.title,s.topic,'bars'),'',q,9),
+    searchSection('Analysis',articles,s=>found(href('analysis/'+s.id),s.title,s.topic,'bars',typeof briefDrawing==='function'?briefDrawing(briefOf(s.id)):''),'',q,9),
     namedFormer?'':networkHeading,
     searchSection('State recipients',stateResults,r=>found(href('analysis/states',{payer:r.payer,q:r.name,section:'entries'}),r.name,statePayers[r.payer]+' · '+wordCount(r.n,'entry','entries'),'receipt'),'',q,5),
     searchSection('Statements',said,s=>found(href('statements',{q}),members.get(s.b).name+' · '+saidIn[s.kind],clip(s.quote,110),'users'),'statements',q,2),
@@ -807,14 +783,25 @@ function searchResults(input){
     chipsFound(q),
     releaseFound(q),
     searchSection('AI safety grants',grantsFound,r=>found(href('safety/grants',{q}),r.org+' · '+usd(r.usd),clip(r.title,90)+' · '+date(r.date),'receipt'),'safety/grants',q,3),
-    safetyFunders.search(q),
+    part(()=>safetyFunders.search(q)),
     searchSection('Contribution records',filings,r=>found(href('ledger',{record:r.id}),cash(r.amount)+' · '+members.get(r.b).name,donorMap.get(r.donor).name+' · '+date(r.date),'receipt'),'ledger',q,3)
   ];
   const more=link('network','Search the wider network','textlink',{q});
-  box.innerHTML=sections.some(Boolean)?sections.join('')+`<div class="more-search">${more}</div>`:empty('No matches in the main study','Try a surname, committee, district or bill number.',more);
-  box.scrollTop=0;
+  const focus=box.contains(document.activeElement)?document.activeElement.getAttribute('href'):null,top=box.dataset.q===q?box.scrollTop:0;
+  box.innerHTML=(sections.some(Boolean)?sections.join('')+`<div class="more-search">${more}</div>`:away.length?'':empty('No matches in the main study','Try a surname, committee, district or bill number.',more))+
+    (away.length?'<div class="rows-wait" id="search-rows"><p>Still searching the short analyses and the funding lists…</p></div>':'');
+  box.scrollTop=top;box.dataset.q=q;
+  if(focus)$$('a',box).find(a=>a.getAttribute('href')===focus)?.focus({preventScroll:true});
+  if(away.length){
+    const current=()=>searchBox.open&&tidy($('#global-search').value)===q;
+    const again='<button class="btn subtle small" data-action="search-again">Try again</button>';
+    whenSlow(loadRows(away),()=>{const el=current()&&$('#search-rows');if(el)el.innerHTML='<p>Still searching the short analyses and the funding lists… '+slowWords+'</p>'+again;}).then(()=>{if(current())searchResults(input);},()=>{
+      const el=current()&&$('#search-rows');
+      if(el)el.innerHTML='<p>The short analyses and the funding lists could not be searched. Check your connection and try again.</p>'+again;
+    });
+  }
 }
-function openSearch(){
+function openSearch(q){
   hideNavigation();
   if(drawer.open||searchBox.open)return;
   searchBox.innerHTML=`<div class="searchbox-top">${icon('search',22)}<input type="search" id="global-search" placeholder="Search the ledger" aria-label="Search the ledger" autocomplete="off" autofocus>
@@ -823,6 +810,7 @@ function openSearch(){
   searchResults('');
   searchBox.showModal();
   $('#global-search').focus();
+  if(q){$('#global-search').value=q;searchResults(q);}
 }
 // Close every open section list in the phone menu except the one in use, and let a desktop panel closed with Escape open again.
 function closeLists(keep){
@@ -854,11 +842,14 @@ function actions(btn){
       const item=btn.closest('.nav-item'), open=item.classList.toggle('open');
       btn.setAttribute('aria-expanded',String(open));break;
     }
-    case 'search':openSearch();break;
+    case 'more':openMore(btn);break;
+    case 'search':openSearch(btn.dataset.q);break;
     case 'close':closeDialog();break;
     case 'top':scrollTo(0,0);$('.brand').focus({preventScroll:true});break;
-    case 'download':downloadCSV(exportData[+btn.dataset.key]);break;
-    case 'all':saveFile(zipTables(),'capitol-ledger-data.zip');toast('ZIP prepared · '+wordCount(exportData.length,'table'));break;
+    case 'download':withRows([exportData[+btn.dataset.key]],([t])=>downloadCSV(t));break;
+    case 'all':withRows(exportData,tables=>{saveFile(zipTables(tables),'capitol-ledger-data.zip');toast('ZIP prepared · '+wordCount(tables.length,'table'));});break;
+    case 'rows':laterAgain(btn.dataset.key);break;
+    case 'search-again':searchResults($('#global-search').value);break;
     case 'copy':copyURL();break;
     case 'copy-prompt':copyText(AGENT_PROMPT,'Prompt copied');break;
     case 'retry':render();break;

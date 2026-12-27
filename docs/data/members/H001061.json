@@ -63,6 +63,15 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "H001061",
+        "member": "John Hoeven",
+        "next": "stays",
+        "seat_id": "senate-appropriations/H001061"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1932776-1338",
@@ -151,7 +160,28 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-01-30-pt1-PgS516-H001061",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2025-01-30",
+        "section": "Senate floor",
+        "bioguide": "H001061",
+        "member_key": "hoeven",
+        "member": "John Hoeven",
+        "party": "R",
+        "state": "ND",
+        "mentions": "6",
+        "subject": "other",
+        "about": "a nominee who sold a firm to Microsoft",
+        "item_title": "Nomination of Douglas Burgum (Executive Session)",
+        "page": "S516",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-30/html/CREC-2025-01-30-pt1-PgS516.htm"
       }
     ],
     "anthropac-by-recipient-type": [

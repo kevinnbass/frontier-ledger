@@ -7,8 +7,9 @@
 .posted-read{color:var(--muted)}
 .posted-names{margin:18px 0 0}
 .posted-named td small{display:block}
-.posted-bar{display:block;width:100%;height:8px;margin:0 0 4px;background:var(--soft)}
-.posted-bar i{display:block;height:100%}
+.posted-bar{display:block;width:100%;margin:0 0 4px}
+.posted-bar i{display:block;height:8px;margin-left:auto}
+@media(max-width:730px){.posted-bar i{margin-left:0}}
 .posted-timeline td small{display:block;margin:2px 0}
 .posted-outside td small{display:block}
 /* the first section after the opening paragraphs has the space other sections have above their heading (.staff-group+.staff-group) */

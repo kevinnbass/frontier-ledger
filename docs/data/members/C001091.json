@@ -43,6 +43,94 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-HR7942",
+        "congress": "118",
+        "bill": "H.R. 7942",
+        "title": "Open Translation Center Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-04-11",
+        "last_act": "Referred to the House Committee on Foreign Affairs.",
+        "last_act_day": "2024-04-11",
+        "committee": "House Foreign Affairs",
+        "sponsor_id": "C001091",
+        "sponsor": "Castro, Joaquin [D-TX-20]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7942",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr7942.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "117-HR4747/118-HR7942",
+        "congress": "117",
+        "old_id": "us-117-HR4747",
+        "old_bill": "H.R. 4747",
+        "old_title": "Open Translation and Analysis Center Authorization Act",
+        "old_sponsor_id": "C001091",
+        "old_sponsor": "Rep. Castro, Joaquin [D-TX-20]",
+        "old_result": "No committee vote",
+        "old_introduced": "2021-07-28",
+        "new_id": "us-118-HR7942",
+        "new_bill": "H.R. 7942",
+        "new_title": "Open Translation Center Act of 2024",
+        "new_sponsor_id": "C001091",
+        "new_sponsor": "Rep. Castro, Joaquin [D-TX-20]",
+        "new_result": "No committee vote",
+        "new_introduced": "2024-04-11",
+        "days_after": "464",
+        "found_by": "Reading",
+        "shared_percent": "48",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-117-hr4747",
+        "old_url": "https://www.congress.gov/bill/117th-congress/house-bill/4747",
+        "new_url": "https://www.congress.gov/bill/118th-congress/house-bill/7942"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR7942",
+        "congress": "118",
+        "bill": "H.R. 7942",
+        "title": "Open Translation Center Act of 2024",
+        "sponsor_id": "C001091",
+        "sponsor": "Rep. Castro, Joaquin [D-TX-20]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7942"
+      },
+      {
+        "measure_id": "us-117-HR4747",
+        "congress": "117",
+        "bill": "H.R. 4747",
+        "title": "Open Translation and Analysis Center Authorization Act",
+        "sponsor_id": "C001091",
+        "sponsor": "Rep. Castro, Joaquin [D-TX-20]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 7942",
+        "first_id": "us-118-HR7942",
+        "first_day": "2024-04-11",
+        "days_after": "464",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/house-bill/4747"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "C001091",
@@ -60,6 +148,15 @@
         "title_this_congress": "no",
         "export_signed": "4",
         "first_signed": "2019-05-22"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "C001091",
+        "member": "Joaquin Castro",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/C001091"
       }
     ],
     "ai-company-pac-payments": [
@@ -149,7 +246,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -163,7 +261,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -177,7 +276,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -191,7 +291,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -205,7 +306,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -220,7 +322,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -235,7 +338,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -249,7 +353,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -263,7 +368,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -277,7 +383,55 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-634",
+        "project": "Enhancing Research Capacity in Additive Manufacturing, AI, Biomechanics, Biosciences and Biomedical Engineering Through Strategic Instrumentation",
+        "recipient": "St. Mary’s University",
+        "recipient_kind": "College or university",
+        "place": "San Antonio, TX",
+        "state": "TX",
+        "asked_by": "House",
+        "members": "Joaquin Castro",
+        "districts": "TX-20",
+        "bioguide": "C001091",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "2000000.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://castro.house.gov/community-project-funding-disclosures-fy2027",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
+      },
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-3",
+        "project": "Enhancing Research Capacity in Additive Manufacturing, AI, Biomechanics, and Biosciences Through Strategic Instrumentation",
+        "recipient": "St. Mary’s University",
+        "recipient_kind": "College or university",
+        "place": "San Antonio, TX",
+        "state": "TX",
+        "asked_by": "House",
+        "members": "Joaquin Castro",
+        "districts": "TX-20",
+        "bioguide": "C001091",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "one of several",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "2000000.00",
+        "house_bill_usd": "1031000.00",
+        "law_usd": "1031000.00",
+        "member_url": "https://castro.house.gov/community-project-funding-disclosures-fy2026",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -511,6 +665,28 @@
         "pac_usd": "0.00",
         "lobbyists_usd": "0.00",
         "any_of_three": "no"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "C001091",
+        "member_key": "castro",
+        "member": "Joaquin Castro",
+        "party": "D",
+        "state": "TX",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs; Intelligence",
+        "report_id": "9116275",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "picture",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116275.pdf"
       }
     ],
     "letter-signers": [

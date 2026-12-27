@@ -1,0 +1,295 @@
+{
+ "card": "government-requests-to-ai-companies",
+ "files_read": {
+  "data/tables/chat-firm-user-data-requests.csv": "f66f01a7ba7894b6dc82d173b480be6575860df25aec9e40d8bff7d9c41a0d2f"
+ },
+ "texts": [
+  "Requests for user data",
+  "Governments asked OpenAI for user data 794 times from Jan. to June 2026",
+  "794",
+  "requests in the newest half-year; three years earlier it was six",
+  "539",
+  "of them answered with data",
+  "Government requests for user data by half-year",
+  "Jan. to June 2023",
+  "6",
+  "July to Dec. 2023",
+  "14",
+  "Jan. to June 2024",
+  "37",
+  "July to Dec. 2024",
+  "71",
+  "Jan. to June 2025",
+  "146",
+  "July to Dec. 2025",
+  "309",
+  "Jan. to June 2026",
+  "794",
+  "OpenAI’s own reports, Jan. 2023 to June 30, 2026. U.S. national security requests are not counted here; they are printed only as a range.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "a": {
+   "value": 794,
+   "format": "int",
+   "shown": "794",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "sum of requests over rows where {\"row_id\": \"openai-2026h1\"}"
+  },
+  "b": {
+   "value": 6,
+   "format": "words",
+   "shown": "six",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h1"
+   ],
+   "arithmetic": "sum of requests over rows where {\"row_id\": \"openai-2023h1\"}"
+  },
+  "d": {
+   "value": 539,
+   "format": "int",
+   "shown": "539",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "sum of requests_with_data over rows where {\"row_id\": \"openai-2026h1\"}"
+  },
+  "non": {
+   "value": 620,
+   "format": "int",
+   "shown": "620",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "sum of non_content_requests over rows where {\"row_id\": \"openai-2026h1\"}"
+  },
+  "con": {
+   "value": 146,
+   "format": "int",
+   "shown": "146",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "sum of content_requests over rows where {\"row_id\": \"openai-2026h1\"}"
+  },
+  "prev": {
+   "value": 309,
+   "format": "int",
+   "shown": "309",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2025h2"
+   ],
+   "arithmetic": "sum of requests over rows where {\"row_id\": \"openai-2025h2\"}"
+  },
+  "first": {
+   "value": "2023-01-01",
+   "format": "monthyear",
+   "shown": "Jan. 2023",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h1"
+   ],
+   "arithmetic": "smallest of first_day over rows where {\"row_id\": \"openai-2023h1\"}"
+  },
+  "last": {
+   "value": "2026-06-30",
+   "format": "date",
+   "shown": "June 30, 2026",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "largest of last_day over rows where {\"row_id\": \"openai-2026h1\"}"
+  },
+  "half": {
+   "value": "Jan. to June 2026",
+   "format": "raw",
+   "shown": "Jan. to June 2026",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "the one value of period over rows where {\"row_id\": \"openai-2026h1\"}"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h1",
+    "openai-2023h2",
+    "openai-2024h1",
+    "openai-2024h2",
+    "openai-2025h1",
+    "openai-2025h2",
+    "openai-2026h1"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 1377,
+   "format": "int",
+   "shown": "1,377",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h1",
+    "openai-2023h2",
+    "openai-2024h1",
+    "openai-2024h2",
+    "openai-2025h1",
+    "openai-2025h2",
+    "openai-2026h1"
+   ],
+   "arithmetic": "sum of requests over all rows"
+  },
+  "bar1.label": {
+   "value": "Jan. to June 2023",
+   "format": "raw",
+   "shown": "Jan. to June 2023",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h1"
+   ],
+   "arithmetic": "column period of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h1"
+   ],
+   "arithmetic": "column requests"
+  },
+  "bar2.label": {
+   "value": "July to Dec. 2023",
+   "format": "raw",
+   "shown": "July to Dec. 2023",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h2"
+   ],
+   "arithmetic": "column period of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2023h2"
+   ],
+   "arithmetic": "column requests"
+  },
+  "bar3.label": {
+   "value": "Jan. to June 2024",
+   "format": "raw",
+   "shown": "Jan. to June 2024",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2024h1"
+   ],
+   "arithmetic": "column period of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 37,
+   "format": "int",
+   "shown": "37",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2024h1"
+   ],
+   "arithmetic": "column requests"
+  },
+  "bar4.label": {
+   "value": "July to Dec. 2024",
+   "format": "raw",
+   "shown": "July to Dec. 2024",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2024h2"
+   ],
+   "arithmetic": "column period of rank 4 in the order the spec gives"
+  },
+  "bar4.value": {
+   "value": 71,
+   "format": "int",
+   "shown": "71",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2024h2"
+   ],
+   "arithmetic": "column requests"
+  },
+  "bar5.label": {
+   "value": "Jan. to June 2025",
+   "format": "raw",
+   "shown": "Jan. to June 2025",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2025h1"
+   ],
+   "arithmetic": "column period of rank 5 in the order the spec gives"
+  },
+  "bar5.value": {
+   "value": 146,
+   "format": "int",
+   "shown": "146",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2025h1"
+   ],
+   "arithmetic": "column requests"
+  },
+  "bar6.label": {
+   "value": "July to Dec. 2025",
+   "format": "raw",
+   "shown": "July to Dec. 2025",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2025h2"
+   ],
+   "arithmetic": "column period of rank 6 in the order the spec gives"
+  },
+  "bar6.value": {
+   "value": 309,
+   "format": "int",
+   "shown": "309",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2025h2"
+   ],
+   "arithmetic": "column requests"
+  },
+  "bar7.label": {
+   "value": "Jan. to June 2026",
+   "format": "raw",
+   "shown": "Jan. to June 2026",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "column period of rank 7 in the order the spec gives"
+  },
+  "bar7.value": {
+   "value": 794,
+   "format": "int",
+   "shown": "794",
+   "source": "chat-firm-user-data-requests",
+   "rows": [
+    "openai-2026h1"
+   ],
+   "arithmetic": "column requests"
+  }
+ }
+}

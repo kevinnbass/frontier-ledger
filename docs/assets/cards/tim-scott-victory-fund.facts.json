@@ -1,9 +1,8 @@
 {
  "card": "tim-scott-victory-fund",
  "files_read": {
-  "data/tables/contributions.md": "d503371a14d77ce54c6c913c0b384165f653079b1d2a411cb1fb84ff9d4fb312",
-  "data/tables/contributions.csv": "65780cdbad716a6232077eba69bbdbeb610993dbf90190be513fb9016d51aafa",
-  "data/tables/bill-roles.csv": "f6ed6951ad43b2c81969b329f822a40fef98fa159cb8813414e2b8f4a9d9fb79"
+  "data/tables/contributions.md": "2f7ae977599036c3933d8988ce49cbf56fa28e88511600771602c2898882b410",
+  "data/tables/contributions.csv": "4a86f0b149079bba1c5083326822109f7a2142d53419ca82db26c80cdf82f36c"
  },
  "texts": [
   "Campaign money",
@@ -22,11 +21,9 @@
   "Aug. 10",
   "July 13",
   "First gifts: five of $8,500",
-  "Aug. 5",
-  "S. 5252 BLADE Act introduced; Tim Scott a cosponsor",
   "Aug. 10",
   "Last gift: $12,000",
-  "FEC records of gifts from people who name Anthropic as their employer; bill roles from Congress.gov. Roster as of Nov. 26, 2026.",
+  "FEC records of gifts from people who name Anthropic as their employer. Roster as of Nov. 26, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -235,56 +232,6 @@
    "arithmetic": "column date"
   },
   "mark2.date": {
-   "value": "2026-08-05",
-   "format": "day",
-   "shown": "Aug. 5",
-   "source": "bill-roles",
-   "rows": [
-    "S. 5252|S001184"
-   ],
-   "arithmetic": "column introduced"
-  },
-  "mark2.bill": {
-   "value": "S. 5252",
-   "format": "raw",
-   "shown": "S. 5252",
-   "source": "bill-roles",
-   "rows": [
-    "S. 5252|S001184"
-   ],
-   "arithmetic": "column bill"
-  },
-  "mark2.member": {
-   "value": "Tim Scott",
-   "format": "raw",
-   "shown": "Tim Scott",
-   "source": "bill-roles",
-   "rows": [
-    "S. 5252|S001184"
-   ],
-   "arithmetic": "column member"
-  },
-  "mark2.role": {
-   "value": "cosponsor",
-   "format": "raw",
-   "shown": "cosponsor",
-   "source": "bill-roles",
-   "rows": [
-    "S. 5252|S001184"
-   ],
-   "arithmetic": "column role"
-  },
-  "mark2.title": {
-   "value": "BLADE Act",
-   "format": "raw",
-   "shown": "BLADE Act",
-   "source": "bill-roles",
-   "rows": [
-    "S. 5252|S001184"
-   ],
-   "arithmetic": "column title"
-  },
-  "mark3.date": {
    "value": "2026-08-10",
    "format": "day",
    "shown": "Aug. 10",

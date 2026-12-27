@@ -1,8 +1,8 @@
 {
  "card": "ai-lobbyists-former-posts",
  "files_read": {
-  "data/tables/ai-lobbyists-former-posts.csv": "90289846e1b7a97303b00ee92d90e28b1f5968133dfaa929c1bf2c76e5859a95",
-  "data/tables/ai-lobbyist-offices.csv": "4614855cc9ae024819e3ea4866cfb181e96793ee06e495a898a6d4ff4dc00f2e"
+  "data/tables/ai-lobbyists-former-posts.csv": "4de20f9450b5cd0a8aaa9cc126e256e56c928718813acaa7787ad5b7c37d0aa6",
+  "data/tables/ai-lobbyist-offices.csv": "dce5cea6e726ab5f78ddc047e357d43c0f93b9a239b672e573a1abce9e794fc3"
  },
  "texts": [
   "Past government posts",
@@ -13,7 +13,7 @@
   "Congress",
   "915",
   "White House",
-  "96",
+  "100",
   "Commerce",
   "26",
   "Treasury",
@@ -56,9 +56,9 @@
    "arithmetic": "sum of lobbyists over rows where {\"office\": \"Congress\"}"
   },
   "wh": {
-   "value": 96,
+   "value": 100,
    "format": "int",
-   "shown": "96",
+   "shown": "100",
    "source": "ai-lobbyist-offices",
    "rows": [
     "White House"
@@ -106,9 +106,9 @@
    "arithmetic": "column office"
   },
   "bar2.value": {
-   "value": 96,
+   "value": 100,
    "format": "int",
-   "shown": "96",
+   "shown": "100",
    "source": "ai-lobbyist-offices",
    "rows": [
     "White House"

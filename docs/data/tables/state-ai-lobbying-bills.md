@@ -25,7 +25,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | type | meaning |
 | --- | --- | --- |
 | row_key | id | Bill and filer. |
-| bill | string | SB 1047 (2024) or SB 53 (2025) in California, or the RAISE Act in New York (S6953 and A6453). |
+| bill | string | SB 1047 (2024) or SB 53 (2025) in California, or the RAISE Act in New York (S6953 and A6453). A law signed on March 27, 2026, S 8828, the same bill as A 9449, replaced its text. Reports that name only that later bill are not in the table. |
 | state | string | State of the bill. |
 | name | string | Company or group. Filers this site follows stand under one name, the others as filed. |
 | filer | string | Name on the newest report that names the bill, as filed. |
@@ -73,7 +73,7 @@ All 201 rows.
 | SB1047\|E00062 | SB 1047 | California | AUTOMOBILE CLUB OF SOUTHERN CALIFORNIA/INTERINSURANCE EXCHANGE OF THE AUTOMOBILE CLUB/ACSC MANAGEMENT SERVICES INC. | AUTOMOBILE CLUB OF SOUTHERN CALIFORNIA/INTERINSURANCE EXCHANGE OF THE AUTOMOBILE CLUB/ACSC MANAGEMENT SERVICES INC. | E00062 |  | Other filer |  |  | 3 | 2024 Q1 | 2024 Q3 | 2024 Q1; 2024 Q2; 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2973933&amendid=0 |
 | SB1047\|1397679 | SB 1047 | California | Axon Enterprise, Inc. | Axon Enterprise, Inc. | 1397679 |  | Other filer |  |  | 1 | 2024 Q3 | 2024 Q3 | 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2974115&amendid=0 |
 | SB1047\|C27498 | SB 1047 | California | BD | BD | C27498 |  | Other filer |  |  | 1 | 2024 Q3 | 2024 Q3 | 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2974984&amendid=0 |
-| SB1047\|1275598 | SB 1047 | California | BIOCOM | BIOCOM | 1275598 |  | Other filer |  |  | 1 | 2024 Q3 | 2024 Q3 | 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2984874&amendid=0 |
+| SB1047\|1275598 | SB 1047 | California | BIOCOM | BIOCOM | 1275598 |  | Other filer |  |  | 2 | 2024 Q2 | 2024 Q3 | 2024 Q2; 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2984874&amendid=0 |
 | SB1047\|C27790 | SB 1047 | California | BOEING COMPANY, THE | BOEING COMPANY, THE | C27790 |  | Other filer |  |  | 3 | 2024 Q1 | 2024 Q3 | 2024 Q1; 2024 Q2; 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2967846&amendid=0 |
 | SB1047\|E21062 | SB 1047 | California | CALIFORNIA APARTMENT ASSOCIATION | CALIFORNIA APARTMENT ASSOCIATION | E21062 |  | Other filer |  |  | 3 | 2024 Q1 | 2024 Q3 | 2024 Q1; 2024 Q2; 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2977515&amendid=0 |
 | SB1047\|E00156 | SB 1047 | California | CALIFORNIA BANKERS ASSOCIATION | CALIFORNIA BANKERS ASSOCIATION | E00156 |  | Other filer |  |  | 3 | 2024 Q2 | 2024 Q4 | 2024 Q2; 2024 Q3; 2024 Q4 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3011118&amendid=0 |
@@ -104,7 +104,7 @@ All 201 rows.
 | SB1047\|C27116 | SB 1047 | California | FLASHER BARRICADE ASSOCIATION | FLASHER BARRICADE ASSOCIATION | C27116 |  | Other filer |  |  | 2 | 2024 Q2 | 2024 Q3 | 2024 Q2; 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2963143&amendid=0 |
 | SB1047\|1443400 | SB 1047 | California | FOUNDATION MEDICINE, INC. | FOUNDATION MEDICINE, INC. | 1443400 |  | Other filer |  |  | 1 | 2024 Q2 | 2024 Q2 | 2024 Q2 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2931945&amendid=0 |
 | SB1047\|1461380 | SB 1047 | California | FUENTES STRATEGIES, LLC obo THE DAWN PROJECT LLC | FUENTES STRATEGIES, LLC obo THE DAWN PROJECT LLC | 1461380 |  | Other filer |  |  | 1 | 2024 Q3 | 2024 Q3 | 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2977249&amendid=0 |
-| SB1047\|1469480 | SB 1047 | California | GCOM SOFTWARE LLC AND AFFILIATED ENTITIES | GCOM SOFTWARE LLC AND AFFILIATED ENTITIES | 1469480 |  | Other filer |  |  | 1 | 2024 Q4 | 2024 Q4 | 2024 Q4 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2973901&amendid=0 |
+| SB1047\|1469480 | SB 1047 | California | GCOM SOFTWARE LLC AND AFFILIATED ENTITIES | GCOM SOFTWARE LLC AND AFFILIATED ENTITIES | 1469480 |  | Other filer |  |  | 1 | 2024 Q3 | 2024 Q3 | 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2973901&amendid=0 |
 | SB1047\|E24610 | SB 1047 | California | GENENTECH, INC., A MEMBER OF THE ROCHE GROUP | GENENTECH, INC., A MEMBER OF THE ROCHE GROUP | E24610 |  | Other filer |  |  | 4 | 2024 Q1 | 2024 Q4 | 2024 Q1; 2024 Q2; 2024 Q3; 2024 Q4 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3008907&amendid=0 |
 | SB1047\|1474012 | SB 1047 | California | HIPPOCRATIC AI | HIPPOCRATIC AI | 1474012 |  | Other filer |  |  | 2 | 2024 Q3 | 2024 Q4 | 2024 Q3; 2024 Q4 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=3003534&amendid=0 |
 | SB1047\|C28237 | SB 1047 | California | INTUIT INC. | INTUIT INC. | C28237 |  | Other filer |  |  | 3 | 2024 Q1 | 2024 Q3 | 2024 Q1; 2024 Q2; 2024 Q3 | https://cal-access.sos.ca.gov/PDFGen/pdfgen.prg?filingid=2966904&amendid=0 |

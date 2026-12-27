@@ -98,6 +98,50 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9624",
+        "congress": "119",
+        "bill": "H.R. 9624",
+        "title": "Intelligence Authorization Act for Fiscal Year 2027",
+        "broad": "yes",
+        "yearly": "yes",
+        "result": "Cleared a committee",
+        "introduced": "2026-07-09",
+        "last_act": "Placed on the Union Calendar, Calendar No. 781.",
+        "last_act_day": "2026-11-18",
+        "committee": "House Permanent Select Committee on Intelligence",
+        "sponsor_id": "C001087",
+        "sponsor": "Crawford, Eric A. \"Rick\" [R-AR-1]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 3932",
+        "earlier_id": "us-118-HR3932",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9624",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9624.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5167",
+        "congress": "119",
+        "bill": "H.R. 5167",
+        "title": "Intelligence Authorization Act for Fiscal Year 2026",
+        "broad": "yes",
+        "yearly": "yes",
+        "result": "Cleared a committee",
+        "introduced": "2025-09-08",
+        "last_act": "Placed on the Union Calendar, Calendar No. 339.",
+        "last_act_day": "2025-11-28",
+        "committee": "House Intelligence",
+        "sponsor_id": "C001087",
+        "sponsor": "Crawford, Eric A. \"Rick\" [R-AR-1]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 3932",
+        "earlier_id": "us-118-HR3932",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/5167",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5167.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "C001087",
@@ -253,7 +297,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -267,7 +312,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -281,7 +327,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -295,7 +342,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -309,7 +357,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -324,7 +373,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -339,7 +389,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -353,7 +404,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -367,7 +419,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -381,7 +434,33 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2026",
+        "project_id": "2026-5",
+        "project": "Steel Research Using Data Science and Artificial Intelligence for Steel Manufacturing",
+        "recipient": "Arkansas State University System",
+        "recipient_kind": "College or university",
+        "place": "Jonesboro, AR",
+        "state": "AR",
+        "asked_by": "House",
+        "members": "Eric Crawford",
+        "districts": "AR-01",
+        "bioguide": "C001087",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "tool",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "5000000.00",
+        "house_bill_usd": "2100000.00",
+        "law_usd": "2100000.00",
+        "member_url": "https://crawford.house.gov/community-projects",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -465,6 +544,23 @@
         "last_item": "2026-07-07",
         "files": "2007147",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2007147.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "C001087",
+        "group": "Member",
+        "name": "Eric A. \"Rick\" Crawford",
+        "bioguide": "C001087",
+        "member_key": "crawford",
+        "party": "R",
+        "members": "1",
+        "total_usd": "45500.00",
+        "direct_usd": "10500.00",
+        "joint_usd": "35000.00",
+        "own_committees_usd": "10500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "35000.00"
       }
     ],
     "bill-roles": [
@@ -1212,6 +1308,28 @@
         "pac_usd": "1000.00",
         "lobbyists_usd": "3500.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "C001087",
+        "member_key": "crawford",
+        "member": "Eric A. \"Rick\" Crawford",
+        "party": "R",
+        "state": "AR",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Intelligence",
+        "report_id": "10075175",
+        "report_type": "annual report",
+        "report_date": "2026-04-06",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075175.pdf"
       }
     ],
     "members-by-employers": [

@@ -23,7 +23,11 @@
 <p class="note">Posts by members of Congress</p>
 <h1>79% of members who posted on AI, chips or China had gifts from Anthropic’s side, 53% of others did</h1>
 <p>That is 49 of 62 members found posting in 48 hours of December, and 250 of the 471 others. A gift from any of three givers counts: people who name Anthropic as employer, the company’s PAC, and lobbyists named on its reports.</p>
-<p><img src="../assets/cards/posts-in-48-hours.png" width="2400" height="2400" alt="Posts on AI, chips and China. 79% of members who posted had gifts from Anthropic’s side, 53% of others. 39 of them had gifts from Anthropic employees. 31 had gifts from its lobbyists. 49 of 62 (79.0%), members found posting in two days of December. 250 of 471 (53.1%), all other members of Congress. The gifts study, from posts on X, Federal Election Commission filings and lobbyists’ reports." style="max-width:100%;height:auto"></p>
+<section id="figure"><h2>The figure in numbers</h2>
+<p><strong>39</strong>: of them had gifts from Anthropic employees</p>
+<p><strong>31</strong>: had gifts from its lobbyists</p>
+<table data-figure="posts-in-48-hours"><tbody><tr><th scope="row">members found posting in two days of December</th><td>49 of 62</td><td>79.0%</td></tr><tr><th scope="row">all other members of Congress</th><td>250 of 471</td><td>53.1%</td></tr></tbody></table>
+<p class="note">The gifts study, from posts on X, Federal Election Commission filings and lobbyists’ reports. · <a href="../assets/cards/posts-in-48-hours.png">Picture for sharing</a></p></section>
 <p>The study found 94 posts on X over 48 hours, Dec. 17 to 19, 2026, starting right after the Senate hearing on export controls. They mention AI, chips, Nvidia, the Commerce Secretary, China and technology, Big Tech or data centers. They take every side, and none names Anthropic.</p>
 <p>Of the 62 members, 39 had gifts from people who name Anthropic, 17 from AnthroPAC and 31 from the lobbyists. 12 had all three.</p>
 <p>The gap is there in both chambers. In the Senate 24 of 26 who posted had a gift, against 50 of 74 who were not found posting. In the House it was 25 of 36 against 200 of 397.</p>
@@ -116,6 +120,8 @@
 <p>Any gift counts, however small. Bernard Sanders is in the count for $10. Gifts to joint fundraising committees count whole, though part of them can go to parties. Leaving out what employees gave that way, 47 of the 62 had a gift. The study did not make that count for the others.</p>
 <p>The search missed some accounts and can miss deleted posts and replies. A member not found posting may have posted. The study chose these 48 hours. Four of the 62 posted only on Big Tech or the Commerce Secretary.</p>
 <p>Gifts are counted from Jan. 1, 2025. The end dates differ: early December for employees, mid-October for AnthroPAC and June for lobbyists.</p>
+<p>Lobbyists can have other clients, and their gifts are their own. Eight of the 49 members are in the count only through them. Without them it is 41 of 62.</p>
+<p>The study is by the publisher of this site.</p>
 </section>
 <section><h2>Sources</h2><ul>
 <li><a href="https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/30be372c55e5321a6603d9534cfa34c49130405e/figures/XP1-what-members-posted-in-48-hours">The study behind this page</a></li>
@@ -129,9 +135,10 @@
 <li><a href="../index.html#/analysis/posts">Posts naming Anthropic, October to December</a></li>
 </ul></section>
 <section><h2>More on this subject</h2><ul>
-<li><a href="bores-race-money.html">Outside groups spent $21.1 million for Alex Bores and $8.2 million against. Bores lost the primary</a></li>
-<li><a href="reid-hoffman-giving.html">Public filings show about $146.4 million in political gifts by Reid Hoffman, 91% to the Democratic side</a></li>
-<li><a href="ai-company-pac-reach.html">Since it began giving June 29, Anthropic’s PAC paid committees of 87 members of Congress; Google’s paid 111</a></li>
+<li><a href="house-intelligence-session.html">Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members</a></li>
+<li><a href="house-china-huang-interview.html">Donors listing Anthropic gave to committees linked to 13 of 24 China panel members</a></li>
+<li><a href="eight-leaders.html">Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders of four committees</a></li>
+<li><a href="index.html#elections-beside">Gifts beside what members do</a></li>
 <li><a href="index.html#elections">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
@@ -160,5 +167,7 @@
 <dt>since</dt><dd>Jan. 1, 2025: the one match of /(Jan\. \d+, \d{4})/ in the dictionary&#39;s meaning of posts-in-48-hours.employee_usd (posts-in-48-hours)</dd>
 <dt>tiny</dt><dd>Bernard Sanders: member of the 1 row where employee_usd is 10.00 (posts-in-48-hours, 1 row)</dd>
 <dt>tiny_usd</dt><dd>$10: employee_usd of the 1 row where employee_usd is 10.00 (posts-in-48-hours, 1 row)</dd>
+<dt>lob_only</dt><dd>Eight: count of rows where any_gift is true and employee_usd is at most 0 and pac_usd is at most 0 (posts-in-48-hours, 8 rows)</dd>
+<dt>no_lob</dt><dd>41: any minus lob_only ((figures of this page))</dd>
 </dl></section>
 </body></html>

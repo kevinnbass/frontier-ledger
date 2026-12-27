@@ -140,6 +140,56 @@
         "rank_this_congress": "191"
       }
     ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "senate-appropriations",
+        "chamber": "Senate",
+        "committee": "Appropriations",
+        "ai_bills": "0",
+        "chair_id": "C001035",
+        "chair": "Susan M. Collins",
+        "chair_party": "R",
+        "chair_next": "not in the next Congress",
+        "new_chair_id": "M001111",
+        "new_chair": "Patty Murray",
+        "new_party": "D",
+        "new_state": "WA",
+        "was_on_committee": "yes",
+        "old_title": "Ranking",
+        "ai_signed": "1",
+        "ai_sponsored": "1",
+        "chair_own_usd": "0.00",
+        "chair_joint_usd": "0.00",
+        "chair_all_usd": "0.00",
+        "new_own_usd": "49500.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "49500.00",
+        "seats": "28",
+        "seats_leaving": "7",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-16",
+        "source_url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-announces-committee-chairmanships-for-the-120th-congress",
+        "name": "Senate Appropriations"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "C001035",
+        "member": "Susan M. Collins",
+        "next": "not in the next Congress",
+        "seat_id": "senate-health-education-labor-and-pensions/C001035"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "C001035",
+        "member": "Susan M. Collins",
+        "next": "not in the next Congress",
+        "seat_id": "senate-appropriations/C001035"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-1893",
@@ -660,7 +710,28 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2023-05-11-pt1-PgS1626-C001035",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2023-05-11",
+        "section": "Senate floor",
+        "bioguide": "C001035",
+        "member_key": "collins",
+        "member": "Susan M. Collins",
+        "party": "R",
+        "state": "ME",
+        "mentions": "4",
+        "subject": "other",
+        "about": "companies that pay to remove carbon",
+        "item_title": "STATEMENTS ON INTRODUCED BILLS AND JOINT RESOLUTIONS",
+        "page": "S1628",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2023-05-11/html/CREC-2023-05-11-pt1-PgS1626.htm"
       }
     ],
     "ai-stock-trades-by-seat": [

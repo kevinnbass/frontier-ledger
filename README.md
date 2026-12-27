@@ -35,7 +35,7 @@ To reproduce the published total, add the signed amounts in `giving-lines.usd_co
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
 | [How returns were checked](https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns) | Compare disclosures, original receipts and returns. An exact receipt can remain uncertain even when a balance agrees. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 387 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 604 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 The U.S.–China Economic and Security Review Commission’s [bulletin of October 7, 2020, page 3](https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3) explains “presumption of denial” in its discussion of SMIC. The [chip timeline](https://kevinnbass.github.io/frontier-ledger/#/chips) uses that account for context at E23 and E49. The phrase does not say how Commerce decided any individual application.
 
@@ -51,6 +51,7 @@ That file names a guide for each subject, such as lobbying or chips, and a [guid
 
 - The [key figures from the published study](https://kevinnbass.github.io/frontier-ledger/key-figures.html) provide totals, rankings, dates and source links. The member ledger and federal gift study overlap.
 - [Member profiles](https://kevinnbass.github.io/frontier-ledger/members/index.html) start at `members/{member_key}.html` for each of the 533 members on the roster. Longer profiles continue on linked pages.
+- [Corrections](https://kevinnbass.github.io/frontier-ledger/corrections.html) lists each statement on the site that was wrong, what it says now, why, and the source.
 - [The catalog](https://kevinnbass.github.io/frontier-ledger/data/catalog.json) gives each table’s address, row count, SHA-256 and column definitions. It includes keys and joins where available.
 - Each table as CSV at `data/tables/{name}.csv`, with a page that explains it at `data/tables/{name}.md`.
 - [All tables in one JSON file](https://kevinnbass.github.io/frontier-ledger/data/political-records.json). The rows keep the exact CSV text in column order. [A Python example](https://kevinnbass.github.io/frontier-ledger/data/README.md) reads a signed amount. The catalog’s `political_records` entry gives the size and SHA-256.
@@ -67,7 +68,7 @@ These files are made by the site's own build from the same rows as its pages, an
 - See [54 people around Anthropic](https://kevinnbass.github.io/frontier-ledger/#/government/people) who have held federal executive posts. Of these, 34 served in the White House and ten at the State Department.
 - Follow [47 dated events](https://kevinnbass.github.io/frontier-ledger/#/government/timeline) between the company and the government, from contracts to the dispute with the Pentagon.
 - See [which firms lobbied for Anthropic](https://kevinnbass.github.io/frontier-ledger/#/government/firms) and which offices the reports name. The [government overview](https://kevinnbass.github.io/frontier-ledger/#/government) compares past posts that lobbyists listed for Anthropic and five other companies.
-- Read [158 statement entries](https://kevinnbass.github.io/frontier-ledger/#/statements) for 81 members or their offices about Anthropic, its models or its chief executive. A joint statement can appear under more than one member.
+- Read [170 statement entries](https://kevinnbass.github.io/frontier-ledger/#/statements) for 83 members or their offices about Anthropic, its models or its chief executive. A joint statement can appear under more than one member.
 - Browse [21 joint letters and one joint statement](https://kevinnbass.github.io/frontier-ledger/#/letters) with 194 distinct signers. Twenty letters name Anthropic directly. One names two of its models.
 - See [who worked for a member](https://kevinnbass.github.io/frontier-ledger/#/staff) before lobbying for Anthropic, and the [travel forms](https://kevinnbass.github.io/frontier-ledger/#/travel) for three trips whose sponsors include groups in the funding records.
 - Compare the [Senate Banking hearing](https://kevinnbass.github.io/frontier-ledger/#/analysis/hearing) with the rest of the Senate. See which people the webcast captions identify and how refunds change the totals.

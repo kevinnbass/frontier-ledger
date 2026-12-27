@@ -153,6 +153,21 @@
         "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/6088"
       }
     ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-HR6088",
+        "congress": "116",
+        "bill": "H.R. 6088",
+        "title": "Deepfakes in Federal Elections Prohibition Act",
+        "sponsor_id": "L000562",
+        "sponsor": "Rep. Lynch, Stephen F. [D-MA-8]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "inside_new": "H.R. 1",
+        "inside_new_percent": "96",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/6088"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000562",
@@ -173,6 +188,22 @@
         "rank_this_congress": "128"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "L000562",
+        "member": "Stephen F. Lynch",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/L000562"
+      },
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "L000562",
+        "member": "Stephen F. Lynch",
+        "next": "stays",
+        "seat_id": "house-financial-services/L000562"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -186,7 +217,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -200,7 +232,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -214,7 +247,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -228,7 +262,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -242,7 +277,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -257,7 +293,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -272,7 +309,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -286,7 +324,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -300,7 +339,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -314,7 +354,46 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-07-17-pt1-PgH3405-L000562",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-07-17",
+        "section": "House floor",
+        "bioguide": "L000562",
+        "member_key": "lynch",
+        "member": "Stephen F. Lynch",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "market power",
+        "about": "digital dollars issued by tech firms",
+        "item_title": "GUIDING AND ESTABLISHING NATIONAL INNOVATION FOR U.S. STABLECOINS ACT",
+        "page": "H3420",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-07-17/html/CREC-2025-07-17-pt1-PgH3405.htm"
+      },
+      {
+        "speech_id": "CREC-2025-07-17-pt1-PgH3405-L000562",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2025-07-17",
+        "section": "House floor",
+        "bioguide": "L000562",
+        "member_key": "lynch",
+        "member": "Stephen F. Lynch",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "market power",
+        "about": "digital dollars issued by tech firms",
+        "item_title": "GUIDING AND ESTABLISHING NATIONAL INNOVATION FOR U.S. STABLECOINS ACT",
+        "page": "H3420",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-07-17/html/CREC-2025-07-17-pt1-PgH3405.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -440,6 +519,29 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000562",
+        "member_key": "lynch",
+        "member": "Stephen F. Lynch",
+        "party": "D",
+        "state": "MA",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "3",
+        "company_names": "Dell; Intel; Nvidia",
+        "lines": "3",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10076086",
+        "report_type": "annual report",
+        "report_date": "2026-05-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076086.pdf"
       }
     ],
     "letter-signers": [

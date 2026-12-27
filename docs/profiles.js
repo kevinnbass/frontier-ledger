@@ -39,12 +39,12 @@ function profileRoles(m){
   if(campaign)list.push(roleLink('analysis/states',b==='CAND:H8CA11116'?'State Senate campaign':'Governor campaign','See the reported gifts to '+({B001267:'Bennet for Governor',B001243:'Marsha Blackburn’s campaign in Tennessee'}[b]||campaign)+'.','',{payer:'people',q:campaign,section:'entries'}));
   const senator=atlas.hearing.roster.find(r=>r.b===b);
   if(senator)go('hearing','Senate Banking · Dec 3',senator.cue?'Webcast captions first label this senator at '+senator.cue.split('.')[0]+'. Compare all 24 committee members.':'No speaker label matched in the captions. The committee roster includes this senator.');
-  if(chairProfiles[b]||b==='K000389')go('chairs','House inquiry into Nvidia',chairProfiles[b]?'Chair of '+committees.get(chairProfiles[b]).label+'. See the committee record and the interviews announced for December.':'Ranking member of the House Select Committee on China. See the interview announcement.');
+  if(chairProfiles[b]||b==='K000389')go('chairs','House inquiry into Nvidia',chairProfiles[b]?'Chair of '+committees.get(chairProfiles[b]).label+'. See the committee record and the interviews of December 2026.':'Ranking member of the House Select Committee on China. See the interview announcement.');
   const bill=atlas.chip.flatMap(a=>a.versions).filter(v=>v.sponsor===b);
   if(bill.length)go('chips','Chip export legislation','Sponsored '+bill.map(v=>legislation.get(v.id).bill).join(' and ')+'. Follow the text into the December defense proposal.');
   const twin=atlas.overlap.find(r=>r.b===b);
   if(twin)go('pauses','Chip controls and data centers','Appears in both of the study’s policy groups. See what qualified on each side.');
-  if(!twin&&atlas.chipGroup.includes(b))go('pauses','Chip export controls','One of the 124 members in the study of chip bills and public statements.');
+  if(!twin&&atlas.chipGroup.includes(b))go('pauses','Chip export controls','One of the 124 members in the study of chip bills and public statements, by the records of mid-November 2026.');
   if(!twin&&atlas.pauseGroup.includes(b))go('pauses','Data center policy','See the separate study of pause proposals and statements about limiting data centers.');
   if(atlas.energyMembers.find(r=>r.b===b&&r.seat))go('commerce','Energy and Commerce','One of 54 seats in the November comparison of House referrals and employee contributions.');
   if(m.key){
@@ -162,7 +162,7 @@ function billContext(b){
 }
 
 const orgAreas=sorted(unique(atlas.orgs.map(o=>o.area)));
-const caseOrgs={anthropic:'Claude PBC AnthroPAC',coefficient:'Open Philanthropy Open Phil',govai:'Centre Governance',fmf_aisf:'Frontier Model Forum',caisi:'NIST US AI Safety Institute',metr:'Model Evaluation Threat Research ARC Evals',tarbell:'Journalism fellows',ari:'ARI',caisaf:'CAIS Action Fund',fdd:'FDD',cfr:'CFR',ifp:'IFP',cais:'CAIS',nvidia:'Jensen Huang',gdm:'Alphabet',google:'DeepMind',ukaisi:'UK AI Safety Institute'};
+const caseOrgs={anthropic:'Claude PBC AnthroPAC',coefficient:'Open Philanthropy Open Phil',govai:'Centre Governance',fmf_aisf:'Frontier Model Forum',caisi:'NIST US AI Safety Institute CAISSI Center for Advancing Innovation and Standards for Super Intelligence',metr:'Model Evaluation Threat Research ARC Evals',tarbell:'Journalism fellows',ari:'ARI',caisaf:'CAIS Action Fund',fdd:'FDD',cfr:'CFR',ifp:'IFP',cais:'CAIS',nvidia:'Jensen Huang',gdm:'Alphabet',google:'DeepMind',ukaisi:'UK AI Safety Institute'};
 const orgRows=sorted(atlas.orgs.map(o=>{
   const roles=[...atlas.signers.filter(s=>s.org===o.id).map(s=>s.name),...atlas.lobbyists.filter(r=>r.org===o.id).map(r=>r.name)];
   return {...o,search:norm([o.id,o.name,o.area,caseOrgs[o.id],...roles].join(' ')),roles};

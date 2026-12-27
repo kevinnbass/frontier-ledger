@@ -87,6 +87,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S2912",
+        "congress": "119",
+        "bill": "S. 2912",
+        "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-09-18",
+        "last_act": "Read twice and referred to the Committee on the Judiciary.",
+        "last_act_day": "2025-09-18",
+        "committee": "Senate Judiciary",
+        "sponsor_id": "A000382",
+        "sponsor": "Alsobrooks, Angela D. [D-MD]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/2912",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2912.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "A000382",
@@ -105,6 +126,22 @@
         "export_signed": "3",
         "first_signed": "2025-06-09",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-health-education-labor-and-pensions",
+        "bioguide": "A000382",
+        "member": "Angela D. Alsobrooks",
+        "next": "stays",
+        "seat_id": "senate-health-education-labor-and-pensions/A000382"
+      },
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "A000382",
+        "member": "Angela D. Alsobrooks",
+        "next": "stays",
+        "seat_id": "senate-banking-housing-and-urban-affairs/A000382"
       }
     ],
     "ai-company-pac-payments": [
@@ -364,7 +401,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -421,6 +459,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "A000382",
+        "group": "Member",
+        "name": "Angela D. Alsobrooks",
+        "bioguide": "A000382",
+        "member_key": "alsobrooks",
+        "party": "D",
+        "members": "1",
+        "total_usd": "36020.00",
+        "direct_usd": "20.00",
+        "joint_usd": "36000.00",
+        "own_committees_usd": "20.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "36000.00"
       }
     ],
     "banking-hearing": [

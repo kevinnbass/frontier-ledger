@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://kevinnbass.github.io/frontier-ledger/analysis/claude-sabotage-documents.html">
 <meta property="og:image" content="https://kevinnbass.github.io/frontier-ledger/assets/cards/claude-sabotage-documents.png">
 <meta property="og:image:width" content="2400">
-<meta property="og:image:height" content="2160">
+<meta property="og:image:height" content="2648">
 <meta property="og:image:alt" content="Model safeguards. Anthropic said it limited Claude’s help with building advanced language models. About 0.03% of traffic would be affected, Anthropic estimated. Under 0.1% of organizations would account for much of that traffic, it estimated. Topic, Requests covered. What the company described, Help with building advanced language models, including training them across many computers or designing chips for the work. Topic, What users would see. What the company described, Claude Fable 5 would keep answering without showing the safeguard or switching models. Claude Fable 5 &amp; Claude Mythos 5 System Card, June 9, 2026, page 13.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Anthropic said it limited Claude’s help with building advanced language models">
@@ -23,9 +23,13 @@
 <p class="note">Model safeguards</p>
 <h1>Anthropic said it limited Claude’s help with building advanced language models</h1>
 <p>In its June 9, 2026 report, Anthropic estimated that about 0.03% of traffic would be affected. It expected that traffic to be concentrated among fewer than 0.1% of organizations.</p>
-<p><img src="../assets/cards/claude-sabotage-documents.png" width="2400" height="2160" alt="Model safeguards. Anthropic said it limited Claude’s help with building advanced language models. About 0.03% of traffic would be affected, Anthropic estimated. Under 0.1% of organizations would account for much of that traffic, it estimated. Topic, Requests covered. What the company described, Help with building advanced language models, including training them across many computers or designing chips for the work. Topic, What users would see. What the company described, Claude Fable 5 would keep answering without showing the safeguard or switching models. Claude Fable 5 &amp; Claude Mythos 5 System Card, June 9, 2026, page 13." style="max-width:100%;height:auto"></p>
+<section id="figure"><h2>The figure in numbers</h2>
+<p><strong>About 0.03%</strong>: of traffic would be affected, Anthropic estimated</p>
+<p><strong>Under 0.1%</strong>: of organizations would account for much of that traffic, it estimated</p>
+<table data-figure="claude-sabotage-documents"><thead><tr><th scope="col">Topic</th><th scope="col">What the company described</th></tr></thead><tbody><tr><th scope="row">Requests covered</th><td>Help with building advanced language models, including training them across many computers or designing chips for the work.</td></tr><tr><th scope="row">What users would see</th><td>Claude Fable 5 would keep answering without showing the safeguard or switching models.</td></tr></tbody></table>
+<p class="note">Claude Fable 5 &amp; Claude Mythos 5 System Card, June 9, 2026, page 13. · <a href="../assets/cards/claude-sabotage-documents.png">Picture for sharing</a></p></section>
 <p>On page 13 of its system card, Anthropic described safeguards that “limit Claude’s effectiveness for requests targeting frontier LLM development”. LLM stands for large language model.</p>
-<p>One method the company listed was changing the prompt sent to the model. It said Claude Fable 5 would keep answering without telling users that the safeguard was active.</p>
+<p>One method the company listed was changing the prompt sent to the model. It said Claude Fable 5 would keep answering without telling users that the safeguard was active. Anthropic later changed this. On Dec. 18, 2026, it said it had quickly made the switch to an earlier model visible, and that triggering the safeguard invisibly was the wrong choice.</p>
 <section><h2>How Anthropic described the limits and estimated their reach</h2>
 <p class="note">From the table <a href="../data/tables/claude-development-limits.md">claude-development-limits</a> (<a href="../data/tables/claude-development-limits.csv">CSV</a>).</p>
 <table data-table="claude-development-limits"><thead><tr><th scope="col">Subject</th><th scope="col">Type</th><th scope="col">What the report said</th></tr></thead><tbody>
@@ -36,23 +40,27 @@
 </tbody></table>
 </section>
 <section><h2>What this record does not show</h2>
-<p>The estimates describe traffic and organizations. They cannot tell us whether a particular request was affected or how the product works today.</p>
+<p>The estimates date from the June 9, 2026 report. They describe traffic and organizations and cannot show whether a particular request was affected.</p>
 </section>
 <section><h2>Sources</h2><ul>
 <li><a href="https://assets.claude.com/d00db56fa754a1b115b6dd7cb2e3c342ee809620.pdf#page=13">Claude Fable 5 &amp; Claude Mythos 5 System Card, page 13 (PDF)</a></li>
 <li><a href="https://kevinnbass.github.io/frontier-ledger/data/tables/claude-development-limits.md">The table and its column definitions</a></li>
+<li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic’s account of the change, Dec. 18, 2026</a></li>
 </ul></section>
 <section><h2>Related pages</h2><ul>
 <li><a href="../index.html#/analysis/evaluators">Who could evaluate AI companies?</a></li>
 <li><a href="../index.html#/analysis/anthropic-testimony">Congressional hearings with a witness from Anthropic</a></li>
+<li><a href="../index.html#/analysis/anthropic-product-safeguards">What Anthropic blocks in its models now</a></li>
 </ul></section>
 <section><h2>More on this subject</h2><ul>
-<li><a href="anthropic-trust-funding.html">Anthropic paid the Trust $8,425,213 in nine months</a></li>
-<li><a href="employee-share-plan.html">Who directs a donation of Anthropic shares?</a></li>
-<li><a href="anthropic-customer-terms.html">Anthropic restricted model training in all 15 versions reviewed</a></li>
+<li><a href="anthropic-customer-terms.html">Anthropic limited customers’ training of AI models with Claude in all 15 versions reviewed</a></li>
+<li><a href="what-ai-companies-say-they-trained-on.html">At least six of 13 AI companies checked have a paper for California’s law on AI training data</a></li>
+<li><a href="anthropic-own-rules.html">Anthropic’s promise to delay some AI releases depends on competitors</a></li>
+<li><a href="index.html#companies-rules">The rules they set themselves</a></li>
 <li><a href="index.html#companies">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
+<dt>changed</dt><dd>Dec. 18, 2026: article_date of the one row where step_id is 3 (anthropic-product-safeguards, 1 row)</dd>
 <dt>publisher</dt><dd>Anthropic: publisher of the 4 rows (all the same) (claude-development-limits, 4 rows)</dd>
 <dt>product</dt><dd>Claude: product of the 4 rows (all the same) (claude-development-limits, 4 rows)</dd>
 <dt>model</dt><dd>Claude Fable 5: model of the 4 rows (all the same) (claude-development-limits, 4 rows)</dd>

@@ -32,6 +32,84 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR1768",
+        "congress": "119",
+        "bill": "H.R. 1768",
+        "title": "Lower Costs for Everyday Americans Act",
+        "broad": "yes",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-03-03",
+        "last_act": "Referred to the Committee on Energy and Commerce, and in addition to the Committees on Ways and Means, the Budget, the Judiciary, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2025-03-03",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "P000034",
+        "sponsor": "Pallone, Frank [D-NJ-6]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1768",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1768.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7116",
+        "congress": "118",
+        "bill": "H.R. 7116",
+        "title": "Do Not Disturb Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-01-29",
+        "last_act": "Referred to the Subcommittee on Communications and Technology.",
+        "last_act_day": "2024-02-02",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "P000034",
+        "sponsor": "Pallone, Frank, Jr. [D-NJ-6]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7116",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr7116.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR7116",
+        "congress": "118",
+        "bill": "H.R. 7116",
+        "title": "Do Not Disturb Act",
+        "sponsor_id": "P000034",
+        "sponsor": "Rep. Pallone, Frank, Jr. [D-NJ-6]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7116"
+      },
+      {
+        "measure_id": "us-117-HR5596",
+        "congress": "117",
+        "bill": "H.R. 5596",
+        "title": "Justice Against Malicious Algorithms Act of 2021",
+        "sponsor_id": "P000034",
+        "sponsor": "Rep. Pallone, Frank, Jr. [D-NJ-6]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/house-bill/5596"
+      },
+      {
+        "measure_id": "us-117-HR8152",
+        "congress": "117",
+        "bill": "H.R. 8152",
+        "title": "American Data Privacy and Protection Act",
+        "sponsor_id": "P000034",
+        "sponsor": "Rep. Pallone, Frank, Jr. [D-NJ-6]",
+        "result": "Cleared a committee",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/house-bill/8152"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "P000034",
@@ -50,6 +128,48 @@
         "export_signed": "6",
         "first_signed": "2019-05-30",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-chairs-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "chamber": "House",
+        "committee": "Energy and Commerce",
+        "ai_bills": "106",
+        "chair_id": "G000558",
+        "chair": "Brett Guthrie",
+        "chair_party": "R",
+        "chair_next": "stays",
+        "new_chair_id": "P000034",
+        "new_chair": "Frank Pallone, Jr.",
+        "new_party": "D",
+        "new_state": "NJ",
+        "was_on_committee": "yes",
+        "ai_signed": "2",
+        "ai_sponsored": "1",
+        "chair_own_usd": "56500.00",
+        "chair_joint_usd": "90913.22",
+        "chair_all_usd": "147413.22",
+        "new_own_usd": "68300.00",
+        "new_joint_usd": "0.00",
+        "new_all_usd": "68300.00",
+        "seats": "54",
+        "seats_leaving": "12",
+        "seats_to_senate": "0",
+        "seats_governor": "0",
+        "seats_on": "2026-12-24",
+        "announced_on": "2026-12-10",
+        "source_url": "https://newdemocratcoalition.house.gov/media-center/press-releases/new-dem-chair-elect-budzinski-congratulates-house-democratic-committee-chairs-for-the-120th-congress",
+        "name": "House Energy and Commerce"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "P000034",
+        "member": "Frank Pallone, Jr.",
+        "next": "stays",
+        "seat_id": "house-energy-and-commerce/P000034"
       }
     ],
     "ai-company-pac-payments": [
@@ -643,7 +763,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -657,7 +778,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -671,7 +793,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -685,7 +808,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -699,7 +823,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -714,7 +839,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -729,7 +855,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -743,7 +870,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -757,7 +885,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -771,7 +900,46 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-03-21-pt1-PgH1314-2-P000034",
+        "name": "ChatGPT",
+        "kind": "product",
+        "date": "2024-03-21",
+        "section": "House floor",
+        "bioguide": "P000034",
+        "member_key": "pallone",
+        "member": "Frank Pallone, Jr.",
+        "party": "D",
+        "state": "NJ",
+        "mentions": "1",
+        "subject": "other",
+        "about": "a remark that a chatbot could have written a resolution",
+        "item_title": "DENOUNCING THE HARMFUL, ANTI-AMERICAN ENERGY POLICIES OF THE BIDEN ADMINISTRATION",
+        "page": "H1315",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-03-21/html/CREC-2024-03-21-pt1-PgH1314-2.htm"
+      },
+      {
+        "speech_id": "CREC-2025-07-14-pt1-PgH3217-P000034",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-07-14",
+        "section": "House floor",
+        "bioguide": "P000034",
+        "member_key": "pallone",
+        "member": "Frank Pallone, Jr.",
+        "party": "D",
+        "state": "NJ",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "other makers of telecom equipment",
+        "item_title": "OPEN RAN OUTREACH ACT",
+        "page": "H3218",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-07-14/html/CREC-2025-07-14-pt1-PgH3217.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -834,6 +1002,23 @@
         "last_item": "2026-09-25",
         "files": "2031402",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2031402.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "P000034",
+        "group": "Member",
+        "name": "Frank Pallone, Jr.",
+        "bioguide": "P000034",
+        "member_key": "pallone",
+        "party": "D",
+        "members": "1",
+        "total_usd": "68300.00",
+        "direct_usd": "68300.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "68300.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -2662,6 +2847,28 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00226928/2029560/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00226928"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "P000034",
+        "member_key": "pallone",
+        "member": "Frank Pallone, Jr.",
+        "party": "D",
+        "state": "NJ",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "10075741",
+        "report_type": "annual report",
+        "report_date": "2026-05-15",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075741.pdf"
       }
     ],
     "ld-checks": [

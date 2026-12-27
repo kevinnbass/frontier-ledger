@@ -1,4 +1,6 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
 // Short analyses ("briefs"): one point each from one of the site's tables. Each page has a spec (tools/briefs/<slug>.json); the agent-data
 // step (tools/briefs.cjs) fills it from the rows the table files are written from and writes data/briefs.js. One function draws every page.
 const briefData=()=>(window.LEDGER&&window.LEDGER.briefs)||{base:'',pages:[]};
@@ -11,9 +13,22 @@ const briefsIn=scope=>briefList().filter(b=>b.set==='both'||b.set===scope);
 const briefImg=b=>esc(localAsset(b.card.src.replace(/^assets\//,'')));
 // round 26 (e26b): a published figure under the text, as published, its caption linking the entry at the pinned commit (tools/briefs.cjs figureOf)
 const briefFigure=b=>b.figure?`<figure class="brief-figure study-picture"><img src="${esc(localAsset(b.figure.src.replace(/^assets\//,'')))}" width="${b.figure.w}" height="${b.figure.h}" alt="${esc(b.figure.alt)}" loading="lazy" style="max-width:100%;height:auto"><figcaption class="muted"><a href="${esc(localAsset(b.figure.src.slice('assets/'.length)))}" target="_blank" rel="noopener" class="textlink">Open full size</a> · ${external(b.figure.url,b.figure.caption,'textlink')}</figcaption></figure>`:'';
-const briefCard=b=>b.card?`<figure class="brief-card"><img src="${briefImg(b)}" width="${b.card.w}" height="${b.card.h}" alt="${esc(b.card.alt)}"></figure>`:'';
-// a card on an existing page (data/briefs.js page_cards: tools/briefs/page-cards.tsv), drawn by the same component as a brief's card
-const pageCard=route=>{const c=(briefData().page_cards||[]).find(x=>x.route===route);return c?briefCard({card:c}):'';};
+// The figure of a page (tools/figures.py), drawn when the site is built; the picture for sharing stands behind a quiet link beside the source
+const shareLink=b=>`<a href="${briefImg(b)}" target="_blank" rel="noopener" class="textlink">Picture for sharing</a>`;
+const briefCard=b=>!b.card?'':b.card.fig?b.card.fig.replace(/<\/p><\/figcaption><\/figure>$/,()=>` <span class="sh-link">· ${shareLink(b)}</span></p></figcaption></figure>`):`<p class="note">${shareLink(b)}</p>`;
+// a figure on an older page (data/briefs.js page_cards: tools/briefs/page-cards.tsv), drawn by the same function; its file (data/rows/card-<card>.js) comes with the page
+const pageCard=route=>{const c=(briefData().page_cards||[]).find(x=>x.route===route);
+  return c?later(()=>briefCard({card:heldFacts()?{...c,...rowsPiece('card-'+c.card)}:c}),{say:'Opening the figure…',tall:420,fail:'The figure of this page could not be loaded.'}):'';};
+// The top of an older page with a card. Where the page's own chart says the same (chart: its title), that chart comes first, once, with the card's numbers that the
+// page does not print elsewhere and the link to the picture for sharing; else the card's figure stands above the page as it is.
+function pageTop(route,html){
+  const c=(briefData().page_cards||[]).find(x=>x.route===route);if(!c||!c.chart)return pageCard(route)+html;
+  const own=(html.match(/<figure class="article-figure">[\s\S]*?<\/figure>/g)||[]).find(f=>f.includes('>'+esc(c.chart)+'<'));if(!own)return pageCard(route)+html;
+  const printed=html.replace(/-\$/g,'−$'),more=(c.big||[]).filter(([n])=>!printed.includes(esc(n))).map(([n,l])=>`<p class="fg-say"><b>${esc(n)}</b> <span>${esc(l)}</span></p>`).join('');
+  const at=own.lastIndexOf('<figcaption>'),end='</figcaption></figure>',body=at>0?own.slice(0,at):own.slice(0,-9),words=at>0?own.slice(at,-end.length)+' ':'<figcaption>';
+  const top=body+more+words+`<span class="sh-link">· ${shareLink({card:c})}</span>`+end;
+  return top+html.replace(own,()=>'');
+}
 // one table of a brief: real row headers, links only where the page exists (the build checks), a second line under a name, a computed last
 // row of this table alone (the site's total row), and a long table in pages like the site's other long tables (pagination of core.js)
 function briefTable(b,t){
@@ -35,45 +50,131 @@ function briefTable(b,t){
 function briefPage(b){
   if(!b)return missing('analysis','analysis');
   setTitle(b.headline);
-  const sources=[...b.sources.map(s=>external(s.url,s.label,'textlink')),external(briefData().base+b.page,'This page without scripts','textlink')];
   return container(bread([['analysis','Analysis'],[null,b.kicker]])+
     `<article class="story brief"><header><div>${stamp(b.kicker)}<h1>${esc(b.headline)}</h1><p class="lead">${esc(b.dek)}</p>
     <div class="article-meta">${shared('Copy link')}</div></div></header>
-    <div class="article-body">${briefCard(b)}${prose(...b.body.map(esc))}${briefFigure(b)}${(b.tables||[b.table]).map(t=>briefTable(b,t)).join('')}`+
-    `<section class="staff-group">${band('What this record does not show')}${prose(...b.limits.map(esc))}</section>`+
-    `<nav class="reading-list" aria-label="Sources">${stamp('Sources')+links(sources)}</nav>`+
-    (b.post?`<p class="note brief-post">${external(b.post.url,'The post on X','textlink')}, ${esc(b.post.shown)}.</p>${(b.post.lines||[]).length?prose(...b.post.lines.map(esc)):''}`:'')+
-    (b.related.length?`<nav class="reading-list" aria-label="Related pages">${stamp('Related pages')+links(b.related.map(r=>link(r.route,r.label,'textlink',r.query||{})))}</nav>`:'')+
-    ((b.more||[]).length?`<nav class="reading-list" aria-label="More on this subject">${stamp('More on this subject')+links([...b.more.map(m=>link('analysis/'+m.slug,m.label,'textlink')),link('analysis','All on this subject','textlink',{section:b.subject})])}</nav>`:'')+
+    <div class="article-body">`+later(()=>briefBody(heldFacts()?{...b,...rowsPiece('page-'+b.slug)}:b),{say:'Opening the text and the table…',tall:1400,fail:'The text and the table of this analysis could not be loaded.'})+
     `</div></article>`);
 }
-const briefEntry=b=>anchor(href('analysis/'+b.slug),(b.card?`<img class="posted-thumb" src="${briefImg(b)}" width="${b.card.w}" height="${b.card.h}" alt="" loading="lazy">`:'')+
-  `<div>${stamp(b.kicker)}<h4>${esc(b.headline)}</h4><p>${esc(b.dek)}</p></div>`,'feature brief-entry'+(b.card?'':' brief-plain'));
+// data/first/briefs.js holds what the lists show of a page; its text, card and tables come with the page (data/rows/page-<slug>.js)
+function briefBody(b){
+  const sources=[...b.sources.map(s=>external(s.url,s.label,'textlink')),external(briefData().base+b.page,'This page without scripts','textlink')];
+  return `${briefCard(b)}${prose(...b.body.map(esc))}${briefFigure(b)}${(b.tables||[b.table]).map(t=>briefTable(b,t)).join('')}`+
+    `<section class="staff-group">${band('What this record does not show')}${prose(...b.limits.map(esc))}</section>`+
+    `<nav class="reading-list" aria-label="Sources">${stamp('Sources')+(b.study?note(esc(b.study)):'')+links(sources)}</nav>`+
+    (b.post?`<p class="note brief-post">${external(b.post.url,'The post on X','textlink')}, ${esc(b.post.shown)}.</p>${(b.post.lines||[]).length?prose(...b.post.lines.map(esc)):''}`:'')+
+    (b.related.length?`<nav class="reading-list" aria-label="Related pages">${stamp('Related pages')+briefLinks(b.related)}</nav>`:'')+
+    ((b.more||[]).length?`<nav class="reading-list" aria-label="More on this subject">${stamp('More on this subject')+briefLinks(b.more.map(m=>({route:'analysis/'+m.slug,label:m.label})),[...briefShelf(b),link('analysis','All on this subject','textlink',{section:b.subject})])}</nav>`:'');
+}
+const briefDay=b=>{const d=(briefData().days||{})[b.update];return d?longDate(d):'Newest update';};
+// small drawings of the same figures (tools/figures.py drawing), one file each, loaded when a line comes near the screen
+const briefDrawing=b=>!b||!b.card?'':b.card.full?`<img class="posted-thumb" src="${briefImg(b)}" width="${b.card.w}" height="${b.card.h}" alt="" loading="lazy">`:
+  `<img class="fg-mini" src="${esc(localAsset(b.card.src.replace(/^assets\/cards\//,'thumbs/').replace('.png','.svg')))}" width="120" height="80" alt="" loading="lazy">`;
+// links to other pages: the short analyses with their drawings, then the others in one line
+function briefLinks(items,rest=[]){
+  const art=[],plain=[];
+  for(const r of items){const m=/^analysis\/([a-z0-9-]+)$/.exec(r.route),d=m&&!r.query?briefDrawing(briefOf(m[1])):'';if(d)art.push(anchor(href(r.route),`${d}<span class="textlink">${esc(r.label)}</span>`,'art-link'));else plain.push(link(r.route,r.label,'textlink',r.query||{}));}
+  return (art.length?links(art,'art-links'):'')+(plain.length+rest.length?links([...plain,...rest]):'');
+}
+// the shelf of a page, as a link to its place on the Analysis page
+const briefShelf=b=>((briefSubject(b)||{}).shelves||[]).filter(x=>x.key===b.shelf).map(x=>link('analysis',x.label,'textlink',{section:b.subject+'-'+x.key}));
+const briefEntry=(b,day,tag='h4',why=query.q&&page==='analysis'?briefWhy(b,query.q):'')=>anchor(href('analysis/'+b.slug),briefDrawing(b)+
+  `<div>${stamp(b.kicker)}<${tag}>${esc(b.headline)}</${tag}><p>${esc(firstSentence(b.dek))}</p>${why?`<p class="brief-why">In its text or table: ${esc(why)}</p>`:''}${day===true?`<small>${briefDay(b)}</small>`:''}</div>`,'feature brief-entry'+(b.card?'':' brief-plain'));
+const byUpdate=list=>list.slice().sort((a,b)=>b.update-a.update);
+// The newest pages, the first of each subject first
+function briefsNewest(cls=''){
+  const n={},list=byUpdate(briefsIn(inIndustry()?'industry':'network')),place=new Map(list.map(b=>[b,n[b.update+b.subject]=(n[b.update+b.subject]||0)+1]));
+  const top=list.sort((a,b)=>b.update-a.update||place.get(a)-place.get(b)).slice(0,3);
+  return top.length?`<section class="front-new ${cls}">${band('Newest analyses',link('analysis','All, newest first','textlink',{order:'newest',section:'newest'}))}<div class="briefs-list">${top.map(b=>briefEntry(b,true,'h3')).join('')}</div></section>`:'';
+}
+// The rest behind a button, kept in the address for Back
+const BRIEFS_FIRST=12;
+const briefsGrid=(list,day,tag)=>`<div class="briefs-list">${list.map(b=>briefEntry(b,day,tag)).join('')}</div>`;
+function briefsClipped(list,key,day,first=BRIEFS_FIRST,tag,of=''){
+  if(list.length<=first||query.q||(query.open||'').split('.').includes(key))return briefsGrid(list,day,tag);
+  return briefsGrid(list.slice(0,first),day,tag)+`<div id="more-${key}" hidden>${briefsGrid(list.slice(first),day,tag)}</div><button class="btn subtle small briefs-more" data-action="more" data-key="${key}">Show the other ${count(list.length-first)}${of?`<span class="sr-only"> in ${esc(of)}</span>`:''}</button>`;
+}
+// The shelves of a subject (tools/subjects.json): each with its first pages, the rest behind its own button; never a button for one page
+const SHELF_FIRST=4;
+function briefsShelves(g){
+  const on=(g.shelves||[]).map(x=>({...x,id:g.key+'-'+x.key,pages:g.pages.filter(b=>b.shelf===x.key)})).filter(x=>x.pages.length);
+  if(!on.length)return briefsClipped(g.pages,g.key);
+  return (on.length>1&&!query.q?`<div class="briefs-subjects briefs-shelves" role="group" aria-label="${esc(g.label)}, by shelf">${on.map(x=>anchor(update({section:x.id}),`${esc(x.label)} <span>${count(x.pages.length)}</span>`)).join('')}</div>`:'')+
+    on.map(x=>`<div class="briefs-shelf" id="read-${x.id}" role="group" aria-labelledby="shelf-${x.id}"><h4 id="shelf-${x.id}">${esc(x.label)}</h4><p class="note">${esc(x.line)}</p>${briefsClipped(x.pages,x.id,false,x.pages.length<=SHELF_FIRST+1?SHELF_FIRST+1:SHELF_FIRST,'h5',x.label)}</div>`).join('');
+}
+function openMore(btn){
+  const el=document.getElementById('more-'+btn.dataset.key);
+  el.hidden=false;btn.remove();$('a',el).focus({preventScroll:true});
+  query.open=[query.open,btn.dataset.key].filter(Boolean).join('.');
+  history.replaceState(history.state,'',update({}));shownPage=cleanURL();
+}
 // The short analyses on the Analysis index: those of the scope shown, by subject (tools/subjects.json, in data/briefs.js), under the page's own
 // search box and subject filter. A subject belongs to one topic of that filter; a subject with nothing to show is not drawn.
 const briefSubjects=()=>briefData().subjects||[];
 const briefSubject=b=>briefSubjects().find(s=>s.key===b.subject);
 const briefSearch=b=>norm([b.slug,b.kicker,b.headline,b.dek,(briefSubject(b)||{}).label].join(' '));
+// The names in a page's text, figures and tables
+const nameCache=new Map();
+function briefNames(b){
+  if(heldFacts())return rowsPiece('brief-names')[b.slug].map(n=>[norm(n),n]);
+  if(!nameCache.has(b)){
+    const text=[...b.body||[],...b.limits||[]].map(x=>typeof x==='string'?x:JSON.stringify(x)).join(' '),found=Object.values(b.facts||{}).filter(f=>f.format==='text').map(f=>String(f.shown));
+    for(const m of text.matchAll(/[A-Z][\w’&-]*(?: (?:(?:of|the|for|and) ){0,2}[A-Z][\w’&-]*)*/g))if(m[0].includes(' ')||/[a-z,] $/.test(text.slice(0,m.index).slice(-2)))found.push(m[0].replace(/^(At|In|The|By|For|Of|To|On|From|And) /,''));
+    for(const m of JSON.stringify([...b.tables||[b.table]].map(t=>t.rows)).matchAll(/"(?:text|sub)":"([A-Z][^"\\\\]{2,79})"/g))found.push(m[1]);
+    // capitals but for small words; no date
+    const name=n=>n.split(/[ /]/).every(w=>/^([^a-z]|(of|the|for|and|on|in|at|to|a|an|by|de|van|von)$)/.test(w))&&!/^[A-Z][a-z]+\.? \d+, \d{4}/.test(n);
+    nameCache.set(b,[...new Set(found)].filter(name).sort((x,y)=>x.length-y.length).map(n=>[norm(n),n]));
+  }
+  return nameCache.get(b);
+}
+// Does a page answer a search? '' by its headline, a name by its text or tables, null: no
+function briefWhy(b,q){
+  if(!q)return '';
+  const text=briefSearch(b),left=searchWords(q).filter(f=>!hasWord(text,f));
+  if(!left.length)return '';
+  const names=briefNames(b),holds=fs=>names.find(([n])=>fs.every(f=>hasWord(n,f))),name=holds(searchWords(q))||holds(left);
+  return name?name[1]:null;
+}
 function briefsShown(){
   const all=SCOPES_ON?briefsIn(inIndustry()?'industry':'network'):briefList();
   // the filter offers a topic only where a longer story of the scope has it (gallery in studies.js); any other value means every topic there and here
   const topic=Object.hasOwn(topics,query.topic||'')&&scopeStories().some(s=>topics[query.topic].includes(s.id))?query.topic:'';
-  const list=all.filter(b=>(!topic||(briefSubject(b)||{}).topic===topic)&&matches(briefSearch(b),query.q||''));
-  return {all,list,groups:briefSubjects().map(s=>({...s,pages:list.filter(b=>b.subject===s.key)})).filter(g=>g.pages.length)};
+  const hit=b=>(!topic||(briefSubject(b)||{}).topic===topic)&&briefWhy(b,query.q)!==null,list=all.filter(hit);
+  return {all,list,hit,topic,groups:briefSubjects().map(s=>({...s,pages:list.filter(b=>b.subject===s.key)})).filter(g=>g.pages.length)};
 }
 function briefsTop(){
   const {groups}=briefsShown();
-  return groups.length?`<nav class="briefs-top" aria-label="Short analyses by subject"><p>Short analyses by subject</p><div class="briefs-subjects">${groups.map(g=>anchor(update({section:g.key}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</div></nav>`:'';
+  return groups.length&&!query.q?`<nav class="briefs-top" aria-label="Short analyses by subject"><p>Short analyses by subject</p><div class="briefs-subjects">${groups.map(g=>anchor(update({section:g.key,order:null}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</div></nav>`:'';
 }
 function briefsGroup(){
   const {all,list,groups}=briefsShown();
-  if(!all.length)return '';
+  if(!all.length||(query.q&&!list.length))return '';
   if(query.section)briefsJump();
-  return `<section class="posted-group briefs-group${list.length?'':' briefs-none'}">${band('Short analyses',`<span class="briefs-count" role="status" aria-live="polite">${list.length<all.length?count(list.length)+' of ':''}${wordCount(all.length,'short analysis','short analyses')}</span>`)}${prose('Each makes one point from one of the site’s tables, with the table, what it does not show and its sources.')}`+
-    (groups.length?`<nav class="briefs-subjects" aria-label="Subjects of the short analyses">${groups.map(g=>anchor(update({section:g.key}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</nav>`:'')+
-    groups.map(g=>`<section class="briefs-subject" id="read-${g.key}" aria-labelledby="subject-${g.key}"><h3 id="subject-${g.key}">${esc(g.label)}</h3><p class="note">${esc(g.line)}</p><div class="briefs-list">${g.pages.map(briefEntry).join('')}</div></section>`).join('')+'</section>';
+  return `<section class="posted-group briefs-group${list.length?'':' briefs-none'}">${band('Short analyses',`<span class="briefs-count" role="status" aria-live="polite">${list.length<all.length?count(list.length)+' of ':''}${wordCount(all.length,'short analysis','short analyses')}</span>`)}${list.length&&!query.q?prose('Each makes one point from one of the site’s tables, with the table, what it does not show and its sources.'):''}`+
+    (list.length&&!query.q?tabs({subject:'By subject',newest:'Newest first'},'order',query.order==='newest'?'newest':'subject','briefs-order'):'')+
+    (query.order==='newest'&&!query.q?'<div id="read-newest">'+[...groupBy(byUpdate(list),'update')].map(([k,l])=>`<section class="briefs-subject" aria-labelledby="update-${k}"><h3 id="update-${k}">${briefDay(l[0])+((briefData().days||{})[k]?' · Update '+k:'')}</h3>${briefsClipped(l,'u'+k)}</section>`).join('')+'</div></section>':
+    (groups.length&&!query.q?`<nav class="briefs-subjects" aria-label="Subjects of the short analyses">${groups.map(g=>anchor(update({section:g.key}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</nav>`:'')+
+    groups.map(g=>`<section class="briefs-subject" id="read-${g.key}" aria-labelledby="subject-${g.key}"><h3 id="subject-${g.key}">${esc(g.label)}</h3><p class="note">${esc(g.line)}</p>${briefsShelves(g)}</section>`).join('')+'</section>');
 }
-// #/analysis?section=<subject> opens at that group once the page is drawn; not while a filter is in use or on the way back to a place further down
+// What answers a search on the other side
+function briefsThere(){
+  if(!SCOPES_ON||!query.q)return {long:[],short:[],n:0};
+  const {hit,topic}=briefsShown(),side=inIndustry()?'network':'industry',mine=new Set(scopeStories());
+  const long=stories.filter(s=>!mine.has(s)&&(!topic||topics[topic].includes(s.id))&&finds(s.search,query.q)),short=briefList().filter(b=>b.set===side&&hit(b));
+  return {side,long,short,n:long.length+short.length};
+}
+const sideWords={industry:'the AI industry side',network:'the side of Anthropic and its network'};
+function briefsOther(){
+  const {side,long,short,n}=briefsThere();
+  return n?`<section class="posted-group briefs-others">${band('On '+sideWords[side],`<span class="briefs-count">${wordCount(n,'analysis','analyses')}</span>`)}
+    <div class="briefs-list">${short.map(b=>briefEntry(b,false,'h3')).join('')}${long.map(s=>anchor(href('analysis/'+s.id),`<div>${stamp(s.topic)}<h3>${esc(s.title)}</h3><p>${esc(firstSentence(s.description))}</p></div>`,'feature brief-entry brief-plain')).join('')}</div>${note(link('analysis','Search that side','textlink',{side,q:query.q}))}</section>`:'';
+}
+function foundLine(long){
+  const here=long+briefsShown().list.length,{n,side}=briefsThere(),all=here+n;
+  return resultbar(all,(all===1?'analysis':'analyses')+' found'+(n?`: ${count(here)} here, ${count(n)} on ${sideWords[side]}`:''),resetLink())+
+    (all?'':empty('No analysis matches these words','Try one word, or search the whole site: people, bills, companies and committees.',searchButton(query.q)+' '+link('analysis','Show all analyses','btn subtle')));
+}
+// #/analysis?section=<subject> or <subject>-<shelf> opens at that group once the page is drawn; not while a filter is in use or on the way back to a place further down
 function briefsJump(){
   if(typeof requestAnimationFrame!=='function')return;
   requestAnimationFrame(()=>{
@@ -173,7 +274,7 @@ function unpackTable({length:rows,columns}){
     else out[i][key]=joined?a.map((x,j)=>j%2?out[i][x]:x).join(''):'';
   return out;
 }
-for(const [name,held] of Object.entries((data.analyses||{}).tables||{}))if(held.columns){
+for(const [name,held] of Object.entries((data.analyses||{}).tables||{}))if(!held.held&&held.columns){
   let rows;
   Object.defineProperty(data.analyses.tables,name,{enumerable:true,configurable:true,get:()=>rows??=unpackTable(held)});
 }
@@ -288,6 +389,10 @@ ANALYSES_SHEETS.push(
   ["ai-measures-passed-without-names", "AI measures passed without names", "One time a chamber passed an AI or chip export measure, or agreed to an amendment about AI, without recording names."],
   ["ai-bills-floor-summary", "AI bills on the floor, in brief", "One count of AI and chip export bills on the floor of Congress since January 2019."],
   ["house-shortcut-votes-by-party", "House shortcut votes by party", "One party’s yes and no votes in House votes that used the two-thirds shortcut, on all subjects or on AI and chip export bills, over all days or in one period."]);
+// Members who voted no on AI bills, and the debates. From analyses_novotes54.py.
+ANALYSES_SHEETS.push(
+  ["ai-no-votes-by-member", "No votes on AI bills, by member", "One member of the House who voted no on at least one AI or chip export bill."],
+  ["ai-bill-debates", "House debates on AI bills", "One House debate on an AI or chip export bill that then had a recorded vote."]);
 // AI tools in the federal inventories, in the order of tools/analyses_usecases43.py.
 ANALYSES_SHEETS.push(
   ["agency-ai-use-cases", "AI uses that name a company or model", "One entry of a federal AI inventory that names a company or its AI model."],
@@ -460,4 +565,323 @@ ANALYSES_SHEETS.push(
   ["ai-company-visa-pay", "Pay in AI companies’ visa filings", "One AI company in one year of visa filings."],
   ["ai-company-visa-technical-staff", "Technical staff in AI companies’ visa filings", "Technical staff of one AI company in one year of visa filings."],
   ["ai-company-visa-job-titles", "Visa filings by job title", "One job title of one AI company with at least three visa filings in 2026."]);
+// Lobbying on state AI bills, in the order of tools/analyses_statelobby46.py.
+ANALYSES_SHEETS.push(
+  ["state-ai-bill-lobbying", "Lobbying on state AI bills", "One client that named one state AI bill in one lobbying register."],
+  ["state-ai-bills-lobbied", "State AI bills lobbied", "One state bill on AI, with the number of clients that named it."],
+  ["state-ai-bill-clients", "Clients on state AI bills", "One company or group, with the state AI bills it named."],
+  ["state-ai-bill-registers", "State lobbying registers and bill numbers", "One state or territory, with what its lobbying register prints."]
+);
+// Who is behind AI bills, in the order of tools/analyses_origins46.py.
+ANALYSES_SHEETS.push(
+  ["ai-bill-proposers", "Who is behind AI bills", "One document that names a group or office behind one AI bill."],
+  ["ai-bill-model-text-matches", "AI bills and model texts", "One AI bill and one published model text that share a passage."]
+);
+// From analyses_wording44.py.
+ANALYSES_SHEETS.push(
+  ["frontier-act-shared-wording", "Shared wording with the FRONTIER Act", "One text compared with the FRONTIER Act as introduced, at one length of word run."],
+  ["frontier-act-wording-by-section", "Shared wording by section of the act", "One section of the FRONTIER Act, with the eight-word runs it shares with the June 2026 discussion draft."],
+  ["frontier-act-wording-baseline", "Long House bills compared with the act", "One long House bill sent to the Energy and Commerce Committee, with the eight-word runs it shares with the FRONTIER Act."]);
+// Holdings in House members' annual reports, from analyses_owners48.py.
+ANALYSES_SHEETS.push(
+  ["house-members-ai-shares", "House members’ shares in AI companies", "One holding in a listed AI or chip company in a House member’s annual report."],
+  ["house-members-ai-shares-by-member", "Shares in AI companies by House member", "One voting House member, with the annual report that was read."],
+  ["house-members-ai-shares-by-company", "House members’ shares by company", "One company on the fixed list, with the members who listed it."]);
+// AI bills at the end of a Congress and the next committee chairs, from analyses_end48.py.
+ANALYSES_SHEETS.push(
+  ["ai-bills-at-the-end", "AI bills at the end of a Congress", "One AI bill or resolution of the 118th or 119th Congress, with how far it got and whether it came back."],
+  ["congress-bills-by-result", "Bills by result, AI and all", "One Congress, with either its AI bills or all its bills, by how far they got."],
+  ["ai-committee-chairs-2027", "Next chairs of the AI committees", "One congressional committee that gets many AI bills or writes the spending bills, with its old and its next chair."],
+  ["ai-committee-seats-2027", "Seats on the AI committees", "One voting member’s seat on one of these committees on Dec. 24, 2026, with whether its holder sits in the next Congress."],
+  ["ai-committee-chairs-compared", "Next chairs beside all members", "One group of members, such as the next chairs or all voting members, with gifts and AI bills signed."]);
+// House trips paid by technology sponsors. From analyses_trips48.py.
+ANALYSES_SHEETS.push(
+  ["house-technology-trips", "House trips paid by technology sponsors", "One trip of a House member or staff member since 2023 that a technology sponsor paid for."],
+  ["house-trip-sponsors", "Who pays for House trips", "One sponsor of House trips since 2023: every technology sponsor counted, the largest of all kinds, and those near the line."],
+  ["house-trip-names", "AI companies named in House trip forms", "One AI company or AI group named in the form of one trip that a technology sponsor paid for."]);
+// AI projects members asked for. From analyses_aiprojects48.py.
+ANALYSES_SHEETS.push(
+  ["ai-projects-asked-for", "AI projects members asked for", "One project with AI in its name that members of Congress asked for in the spending bills of fiscal 2026 or 2027."],
+  ["house-project-requests-by-party", "Project requests in the House, by party", "One party in one budget year, with its requests for projects of all kinds and for AI projects."]);
+// AI that decides about people. From analyses_gov48.py.
+ANALYSES_SHEETS.push(
+  ["high-impact-ai-tools", "AI tools of high impact in use", "One tool that a federal agency lists as in use and of high impact, with its answers on eight safeguards."],
+  ["high-impact-ai-by-agency", "AI tools of high impact, by agency", "One agency that lists, or listed, AI tools of high impact in use, with how many have the five checks done."],
+  ["high-impact-ai-safeguards", "Safeguards of AI tools, by agency", "One safeguard at one agency, with the answers for its AI tools of high impact in use."]);
+// The government as a tester of AI. From analyses_gov48.py.
+ANALYSES_SHEETS.push(
+  ["government-ai-model-tests", "Model tests that the government’s AI center has published", "One test of a named AI model that the center at NIST has published."],
+  ["government-ai-test-agreements", "Companies that agreed to government tests", "One AI company with an agreement on tests that the center at NIST has announced."]);
+// What the president asked for. From analyses_gov48.py.
+ANALYSES_SHEETS.push(
+  ["ai-order-deadlines", "Time limits in the presidential orders on AI", "One time limit in a presidential order on AI or data centers since January 2025, and the public document found for it."]);
+// AI contracts, hosting jobs and the defense law, from analyses_sellers48.py.
+ANALYSES_SHEETS.push(
+  ["ai-contract-awards", "Contracts that mention AI", "One federal contract whose record holds the words artificial intelligence, with an action in fiscal 2023 to 2026."],
+  ["ai-contract-sellers", "Sellers of these contracts", "One seller of these contracts, subsidiaries counted with the parent company that the records name."],
+  ["ai-contracts-by-year", "AI contracts by fiscal year", "One fiscal year of these contracts."],
+  ["ai-contracts-what-is-bought", "What AI contracts buy", "One answer to the question what the contracts buy, for one group of contracts read by hand."],
+  ["data-hosting-jobs-by-year", "Data hosting jobs by year", "One year of private jobs in data processing and hosting in the United States, beside the spending of five technology companies."],
+  ["data-hosting-jobs-by-state", "Data hosting jobs by state", "One state or territory and year of private jobs in data processing and hosting."],
+  ["data-hosting-jobs-change", "Data hosting jobs, change", "One state or territory with its private jobs in data processing and hosting in 2023 and 2025."],
+  ["data-hosting-jobs-by-month", "Data hosting jobs by month", "One month of private jobs in data processing and hosting in the United States."],
+  ["defense-law-ai-sections", "AI sections of the defense law", "One section with AI in its heading, in a yearly defense law or in one of three bills for fiscal 2027."],
+  ["defense-law-ai-texts", "Defense laws and AI", "One yearly defense law or bill, with the number of its sections on AI."]);
+// Federal rules and AI. From analyses_rules50.py.
+ANALYSES_SHEETS.push(
+  ["federal-rules-naming-ai", "Federal rules and proposals that name AI", "One document in the rules or proposed rules section of the Federal Register since January 2019 that names AI."],
+  ["federal-rules-about-ai", "Federal rules that are about AI", "One matter: a rule, proposal, guidance or petition about AI, with its proposal and final text joined."],
+  ["federal-rules-by-year", "Federal rules by year, and how many name AI", "One year of the Federal Register’s rules and proposed rules sections."]);
+// Yearly reports that name Anthropic or OpenAI, from analyses_yearly50.py.
+ANALYSES_SHEETS.push(
+  ["yearly-reports-naming-labs", "Yearly reports that name AI labs", "One company, one year and one lab, Anthropic or OpenAI, that the company names in its yearly report."],
+  ["yearly-report-passages", "What the yearly reports say", "One passage of a yearly report that names Anthropic, or OpenAI in a report filed in 2026."],
+  ["yearly-report-names-by-year", "AI labs in yearly reports by year", "One year and one form, with the number of companies that name each lab or model."],
+  ["yearly-report-names-by-kind", "AI labs in yearly reports by kind", "One kind of mention in reports filed in 2026, with the number of operating companies for each lab."],
+  ["yearly-report-amounts", "Amounts in yearly reports", "One dollar amount that a yearly report prints in connection with Anthropic or OpenAI."]);
+// AI bills that came back in the next Congress, from analyses_return50.py.
+ANALYSES_SHEETS.push(
+  ["ai-bills-left-unfinished", "AI bills left unfinished", "One House or Senate bill on AI that ended without becoming law with the 115th to 118th Congress."],
+  ["ai-bills-introduced-again", "AI bills introduced again", "One bill on AI that ended with its Congress, paired with one bill of the next Congress that brought it back."],
+  ["ai-bill-families", "AI proposals in several Congresses", "One proposal on AI with all its bills in two or more Congresses."],
+  ["returned-bills-by-congress", "Returned bills by Congress", "One Congress that ended, with either its AI bills or all its House and Senate bills, and how many came back."],
+  ["returned-bills-checked", "Returned bills, checked by eye", "One check by eye of the rule that finds returned bills: two readers with a draw each, then all."]);
+// Backers of AI bills, from analyses_backers50.py.
+ANALYSES_SHEETS.push(
+  ["congress-ai-bill-groups", "Supporters of AI bills", "One organization that supports at least three AI bills of the 119th Congress or opposes one."],
+  ["congress-ai-bill-backers", "AI bills by supporters", "One AI bill of the 119th Congress, with the number of organizations that support, praise or oppose it."],
+  ["congress-ai-bill-statements", "Statements on AI bills", "One statement of an organization on one AI bill of the 119th Congress."],
+  ["congress-ai-bill-counts", "Supporters of AI bills, counts", "The counts of the page on backers of AI bills, for one edition."]);
+// AI companies named in speeches in Congress, from analyses_floor50.py.
+ANALYSES_SHEETS.push(
+  ["ai-names-in-speeches", "AI companies named in Congress", "One speech or statement by a member of Congress and one AI company or product it named."],
+  ["ai-names-in-speeches-by-year", "AI companies named in Congress by year", "One AI company or product in one year of the Congressional Record."],
+  ["ai-names-in-speeches-totals", "AI companies named in Congress, totals", "One AI company or product, with the floor speeches that named it."]);
+// Where the words of AI laws come from, from analyses_pages51.py.
+ANALYSES_SHEETS.push(
+  ["ai-law-first-versions", "AI laws and their first versions", "One law that mentions AI, with its final text compared with the first version of its bill."],
+  ["ai-law-first-versions-totals", "AI laws and their first versions, totals", "Laws that mention AI, added up: all, by how the bill began, or by place."],
+  ["ai-law-sentence-origins", "Where the sentences of AI laws stood", "One answer to where the sentences on AI of the laws stood, or what became of those of the first versions."],
+  ["california-ai-law-steps", "California AI laws, by step", "One step at which sentences on AI came into California laws after the first version."],
+  ["ai-law-change-requests", "Changed AI laws and who asked or objected", "One state law whose words on AI changed after the first version, with the plainest public paper on who asked for a change or objected."],
+  ["ai-law-change-requests-totals", "Changed AI laws, totals", "Changed state AI laws with a paper, added up by what the state posts, by best proof or by side."],
+  ["ai-law-papers-by-state", "What states post of letters", "One state and what it posts of the papers people hand in to lawmakers."],
+  ["ai-law-change-cases", "Changes to AI laws, eight cases", "One change to an AI law that a public paper asked for, with the words before and after."],
+  ["ai-law-words-taken-out", "Words taken out of AI laws", "One paper that asks to take words on AI out of a bill, or objects to them. The first version had the words and the law does not. One case for each body; where a body has several, the oldest paper."],
+  ["ai-sentences-in-many-states", "Sentences on AI in many states", "One sentence on AI that stands, the same or nearly the same, in bills of eight states or more: for each first text the one found in the most states."],
+  ["ai-shared-sentence-totals", "Shared sentences on AI, totals", "One count of sentences on AI that several texts share."]);
+// State attorneys general on AI, from analyses_attorneys52.py.
+ANALYSES_SHEETS.push(
+  ["attorney-general-ai-acts", "State attorneys general on AI", "One act of one or more state attorneys general on an AI company, an AI product or rules for AI."],
+  ["attorney-general-ai-signers", "Signers of these acts", "One office that took part in one of these acts."],
+  ["attorney-general-ai-states", "Acts by state", "One state, or the District of Columbia, with its acts."],
+  ["attorney-general-ai-companies", "Acts by company", "One company with the acts that name it."]);
+// Government stakes in chip companies, from analyses_stakes52.py.
+ANALYSES_SHEETS.push(
+  ["government-chip-stakes", "Government stakes in companies with CHIPS Act awards", "One stake, or promise of one, that a company gave the federal government."],
+  ["chips-act-awards", "CHIPS Act awards, first sum to payment", "One award, proposal or letter of intent under the CHIPS Act for one recipient."],
+  ["chips-act-totals", "CHIPS Act totals of the auditors", "One total on CHIPS Act money or stakes as the government’s auditors print it."],
+  ["china-chip-sales-share", "Government share and duty on chip sales to China", "One share of sales or import duty that a company or a proclamation ties to chip sales to China."]);
+// What AI companies asked for before the AI Action Plan, from analyses_actionplan52.py.
+ANALYSES_SHEETS.push(
+  ["ai-plan-asks", "What AI companies and groups asked for", "One ask in a letter on the AI Action Plan, with the later official words on it."],
+  ["ai-plan-letters", "Letters on the AI Action Plan", "One letter by a company or group on the AI Action Plan, with the results of its asks counted."],
+  ["ai-plan-letter-subjects", "Subjects in each letter", "One letter and one of seven subjects, with the words that ask for something on it."],
+  ["ai-plan-subjects", "Subjects of the asks", "One of seven subjects, with the companies and groups that ask for something on it."]);
+// Federal boards that advise on AI. From analyses_advisers52.py.
+ANALYSES_SHEETS.push(
+  ["advisory-board-seats", "Seats on federal boards that advise on AI and chips", "One person on one federal board that advises on AI, chips or science, with the employer an official paper prints."],
+  ["advisory-boards", "Federal boards that advise on AI and chips", "One federal board, with its state and its seats by kind of employer."],
+  ["advisory-board-companies", "Companies whose people sat on these boards", "One company named as employer of a member on at least one of the boards."]);
+// Letters from members of Congress to companies about AI, from analyses_letters52.py.
+ANALYSES_SHEETS.push(
+  ["letters-to-ai-companies", "Letters to AI companies", "One letter from members of Congress to one or more AI and technology companies, January 2023 to December 24, 2026."],
+  ["ai-letter-companies", "Companies that got letters", "One company that got such a letter."],
+  ["ai-letter-subjects", "Subjects of the letters", "One subject of the letters."],
+  ["ai-letters-set-apart", "Letters not counted", "One letter that was looked at and is not counted, with the reason."],
+  ["ai-letter-search-test", "What the first search had", "One member, or all three, with the letters that the first search had and those added later."]);
+// Task forces and councils on AI that states made. From analyses_taskforce52.py.
+ANALYSES_SHEETS.push(
+  ["state-ai-bodies", "Task forces and councils on AI", "One task force, council, commission or other group on AI that a state made by law or by a governor’s order since 2019."],
+  ["state-ai-body-seats", "Seats on the AI groups", "One seat, or one kind of seat, that the law or order names."],
+  ["state-ai-seat-kinds", "Whom the seats are for", "One kind of member, with the number of AI groups that must have one."],
+  ["state-ai-body-reports", "Reports of the AI groups", "One report that the law or order asks for, or that came out."]);
+// Medical devices with AI. From analyses_devices52.py.
+ANALYSES_SHEETS.push(
+  ["medical-ai-devices", "Medical devices with AI on the FDA’s list", "One device decision on the FDA’s list of devices with AI: one submission number."],
+  ["medical-ai-devices-by-year", "Medical devices with AI by year", "One year of FDA decisions on the devices of the list."],
+  ["medical-ai-device-paths", "Ways to be allowed: medical devices with AI", "One way a device on the list was allowed."],
+  ["medical-ai-device-companies", "Companies with medical devices with AI", "One company name, with the spellings the list prints for it."],
+  ["medical-ai-device-recalls", "Recalls of medical devices with AI", "One recall that names a device of the list by its number."]);
+// What governors said and ordered on AI, from analyses_governors52.py.
+ANALYSES_SHEETS.push(
+  ["governor-addresses", "Governors’ yearly addresses", "One state and year: the governor’s yearly address, with what it says on AI and data centers."],
+  ["governor-addresses-by-year", "Governors’ addresses by year and party", "One year, for all governors or one party, with how many addresses named AI and data centers."],
+  ["governor-addresses-asks", "Subjects of governors’ words on AI", "One subject of the passages on AI or data centers, with the number of addresses in each year."],
+  ["governor-ai-orders", "Governors’ orders on AI and data centers", "One governor’s order that tells agencies what to do about AI or data centers, since 2023."]);
+// What new members of Congress wrote on AI, from analyses_freshmen52.py.
+ANALYSES_SHEETS.push(
+  ["new-members-campaign-words", "What new members wrote on AI", "One new member of Congress and one subject: AI, data centers or children online."],
+  ["new-members-campaign-sites", "Campaign sites of new members", "One new member of Congress and the member’s campaign site."],
+  ["new-members-campaign-counts", "New members on AI, counted", "One subject or word and one group of members, with the number of new members who named it."]
+);
+// Watchdog reports on AI. From analyses_watchdogs52.py.
+ANALYSES_SHEETS.push(
+  ["ai-watchdog-reports", "Watchdog reports on AI in government", "One report of a government watchdog with recommendations on AI, biometrics, automated decisions or export controls."],
+  ["ai-watchdog-recommendations", "What the watchdogs told agencies to do about AI", "One recommendation, in the watchdog’s words."],
+  ["ai-watchdog-follow-up", "Watchdog recommendations on AI still open", "One department, or the 19 agencies of one report together, with the recommendations whose later state could be read."],
+  ["ai-watchdog-gaps", "Watchdog sites that refused", "One official site that refused this site’s program."]);
+// Names on the Entity List over AI chips, from analyses_blacklist53.py.
+ANALYSES_SHEETS.push(
+  ["ai-chip-blacklist-names", "AI chip names on the Entity List", "One name listed under one place over AI chips or supercomputers, in an Entity List rule since October 2022."],
+  ["ai-chip-blacklist-places", "AI chip diversion listings by place", "One place under which names are listed over diversion of AI chips."],
+  ["ai-chip-blacklist-rules", "Entity List rules read for AI chips", "One rule of the export bureau since October 2022 that mentions the Entity List."]);
+// Layoff notices in California. From analyses_layoffs53.py.
+ANALYSES_SHEETS.push(
+  ["california-layoff-lines", "Lines of California layoff notices", "One line of the state’s list for one of 33 companies or a firm it owns: one work site in one notice."],
+  ["california-layoff-companies", "Companies in California layoff notices", "One of 33 AI, chip and big tech companies, with or without a notice."],
+  ["california-layoff-days", "Days of California layoff notices", "All lines with one date of notice from one company or owned firm."],
+  ["california-layoff-by-year", "California layoff notices by year", "One year of the state’s list, all employers and the 33 companies."],
+  ["california-layoff-rules", "Rules and side numbers of California layoff notices", "One number of the rule or of the state’s list, with the words or lines it rests on."]);
+// Requests to pass AI bills in the Senate, from analyses_consent53.py.
+ANALYSES_SHEETS.push(
+  ["senate-consent-requests", "Senate requests to pass AI bills", "One request to pass a bill by unanimous consent, who asked, who objected and in what words."],
+  ["senate-ai-bills-refused", "AI bills stopped by an objection", "One AI bill that a senator’s objection stopped, with what happened since."]);
+// Firms that use AI, from analyses_firms53.py.
+ANALYSES_SHEETS.push(
+  ["firms-ai-use-by-round", "Share of U.S. firms using AI, by survey round", "One round of the Census Bureau’s survey of firms with employees, with the share using AI."],
+  ["firms-ai-use-by-group", "Share of firms using AI, by size, industry and state", "One size class, industry or state in the newest round of the survey of firms with employees."],
+  ["firms-ai-effect-on-staff", "What firms that use AI say it did to their staff", "One answer to one question on staff, in one round, for one group of firms."],
+  ["firms-ai-survey-questions", "The words of the survey’s questions on AI", "One question of the survey on AI, in one wording."]);
+// Lobbying of New York City, from analyses_nyc53.py.
+ANALYSES_SHEETS.push(
+  ["nyc-ai-lobbying-reports", "Lobbying reports to New York City", "One report to New York City’s lobbying register by a lobbyist for one of the listed AI and tech companies."],
+  ["nyc-ai-lobbying-companies", "Companies that lobbied New York City", "One listed company, with its pay for lobbying New York City by year."],
+  ["nyc-ai-lobbying-years", "New York City lobbying by year", "One year, January to October, for all listed companies together."],
+  ["nyc-ai-lobbying-offices", "New York City offices lobbied", "One city office or council member named in the reports of the listed companies."],
+  ["nyc-council-ai-bills", "The New York City Council’s AI bills of 2026", "One bill before the City Council’s hearing on AI, with the listed companies whose reports give its number."]);
+// Posts that decide on AI and chips. From analyses_posts53.py.
+ANALYSES_SHEETS.push(
+  ["ai-chip-posts", "Posts that decide on AI and chips", "One post that needs the Senate’s consent."],
+  ["ai-chip-post-nominations", "Nominations for AI and chip posts since 2021", "One nomination paper sent to the Senate."]);
+// Texas data centers with a sales tax break, from analyses_texas53.py.
+ANALYSES_SHEETS.push(
+  ["texas-data-centers", "Data centers with the Texas sales tax break", "One registration in the Texas Comptroller’s list of data centers with a state sales tax break."],
+  ["texas-data-centers-by-name", "Texas data centers by occupant", "One name that stands as occupant in the Texas list, or was looked for there."],
+  ["texas-data-centers-by-period", "Texas data centers by first day", "One year, or span of years, in which registrations in the Texas list began."],
+  ["texas-data-center-tax-cost", "Cost of the Texas data center tax break", "One fiscal year in one report of the Texas Comptroller, with the estimated cost of the data center sales tax break."]);
+// Crash reports on self-driving cars. From analyses_driverless53.py.
+ANALYSES_SHEETS.push(
+  ["driverless-crashes", "Reported crashes of self-driving cars", "One crash that companies reported to the federal safety agency."],
+  ["driverless-crashes-by-company", "Reported crashes of self-driving cars by company", "One company that ran the cars."],
+  ["driverless-crashes-deadly-or-serious", "Deadly and serious crashes of self-driving cars", "One crash in which a report marks a death or a serious injury."],
+  ["crash-accounts-withheld", "Crash accounts withheld as business information", "One company and one kind of system."],
+  ["waymo-california-trips-and-crashes", "Waymo in California: trips, miles and reported crashes", "One month of Waymo’s passenger service without a driver in California."],
+  ["driverless-software-recalls", "Recalls of driverless software", "One recall of an automated driving system."]);
+// First sponsors of state AI laws, from analyses_lawmakers53.py.
+ANALYSES_SHEETS.push(
+  ["state-ai-law-sponsors", "State AI laws and their first sponsors", "One state law with a part on AI, with its first sponsor."],
+  ["state-ai-law-lawmakers", "Lawmakers who are first sponsors of state AI laws", "One lawmaker who is first sponsor of a state law with a part on AI."],
+  ["state-ai-law-sponsor-groups", "First sponsors of state AI laws by party", "One party, or committees, or governors’ bills, with the laws they are first sponsor of."]);
+// Government requests for user data. From analyses_requests53.py.
+ANALYSES_SHEETS.push(
+  ["chat-firm-user-data-requests", "Requests to OpenAI and Anthropic", "One half-year in OpenAI’s or Anthropic’s reports on government requests for user data."],
+  ["user-data-request-reports", "Reports on government requests", "One of eleven companies and services, with or without a published count of government requests."],
+  ["user-data-request-lines", "Lines of the request reports", "One kind of request in one company’s report for one half-year."],
+  ["national-security-request-ranges", "National security ranges", "One range of national security orders that a company printed for one period."]);
+// What Congress’s own experts write on AI. From analyses_experts53.py.
+ANALYSES_SHEETS.push(
+  ["crs-ai-reports", "Reports by Congress’s researchers on AI, chips and data centers", "One report of the Congressional Research Service whose title was read."],
+  ["crs-ai-reports-by-year", "Those reports by year", "One year in which counted reports began."],
+  ["ai-bill-cost-estimates", "Cost estimates for AI bills", "One bill of the 119th Congress with AI in its text that got past a committee, yearly bills and resolutions left out."]);
+// Foundations of AI founders and chiefs, from analyses_founders53.py.
+ANALYSES_SHEETS.push(
+  ["founder-foundations", "Foundations of AI founders and chiefs", "One foundation, with what it paid in its newest year on file and three years before."],
+  ["founder-foundation-recipients", "Largest recipients of founders’ foundations", "One of the five largest recipients of a foundation in one of two years."]);
+// Imports of computers and chips, from analyses_imports53.py.
+ANALYSES_SHEETS.push(
+  ["computer-imports-by-year", "U.S. imports of computers and chips, by year", "One kind of computers, parts or chips in one year, with its value and the countries it came from."],
+  ["computer-imports-by-country", "U.S. imports of computers and chips, by country", "One country of origin for one kind of computers, parts or chips, January to October 2026 and 2025."],
+  ["computer-import-codes", "The trade codes counted for computers and chips", "One kind of goods with the official code it was counted by."]);
+// The word Federal Register papers use for AI, from analyses_superint53.py.
+ANALYSES_SHEETS.push(
+  ["super-intelligence-papers", "Federal Register papers and their word for AI", "One paper of the Federal Register since October 2, 2026 that names AI, with the word it uses."],
+  ["super-intelligence-by-period", "The word for AI by month and week", "One month or week, with the papers that say super intelligence, artificial intelligence or both."],
+  ["super-intelligence-by-issuer", "The word for AI by issuer", "One department or body, with the papers in which it uses each word for AI."],
+  ["super-intelligence-order-parts", "The order to say Super Intelligence, part by part", "One part of the order of September 29, 2026 to say Super Intelligence for AI."]);
+// Donor lists of policy institutes, from analyses_thinktanks53.py.
+ANALYSES_SHEETS.push(
+  ["think-tank-donor-listings", "Donor list entries of AI and tech companies", "One entry of an AI, chip or software company on a policy institute’s donor list, or among the partners of the governors’ association, as printed."],
+  ["think-tank-donor-lists", "Large Washington policy institutes and their donor lists", "One large policy institute in or near Washington, with the companies on its newest donor list."],
+  ["ai-companies-by-donor-lists", "AI and tech companies by number of donor lists", "One company, with the number of donor lists that name it."]);
+// Companies’ gifts to state political groups, from analyses_govgroups53.py.
+ANALYSES_SHEETS.push(
+  ["ai-company-party-group-gifts", "AI and chip companies’ gifts to state political groups", "One entry of a gift from an AI or chip company to a political group that reports to the IRS, or of money paid back."],
+  ["ai-company-party-group-totals", "Gifts to the parties’ state groups by company", "One AI or chip company or unit that was looked for, with its gifts to the two parties’ state groups."],
+  ["meta-state-groups-money", "Money of Meta’s state groups", "One payment into, between or out of the three state groups connected with Meta."],
+  ["ai-policy-nonprofit-gifts", "Gifts of AI-policy nonprofits to state political groups", "One gift by a nonprofit that works on AI policy to a political group that reports to the IRS."]);
+// Local votes on data centers, from analyses_localvotes53.py.
+ANALYSES_SHEETS.push(
+  ["data-center-votes", "Local votes on data centers", "One local vote of 2026 on data centers: the place, what was asked, the votes for yes and no, and the side that won."],
+  ["data-center-votes-apart", "Data center votes not counted", "One vote on data centers that is kept out of the counts, with the reason and the count reported."],
+);
+// Tech trade groups beside AI safety groups, from analyses_tradegroups53.py.
+ANALYSES_SHEETS.push(
+  ["tech-groups", "Tech trade groups beside AI safety groups", "One group: ten trade groups that speak for tech and data centers, nine nonprofits that lobby on AI safety."],
+  ["tech-group-returns", "Tax returns of those groups", "One yearly tax return of one of these groups, for years ending in 2021 or later."],
+  ["tech-group-lobbying", "Lobbying reports of those groups, by quarter", "One quarter’s lobbying report by a group, or by a firm it hired."],
+  ["tech-group-members", "Ten AI companies on seven pages of members or partners", "One of ten companies and one trade group’s page of members or partners, read on December 25, 2026."],
+  ["tech-group-companies", "On how many trade group pages each company stands", "One of ten large companies in AI."]);
+// AI bills filed for 2027, from analyses_prefiled53.py.
+ANALYSES_SHEETS.push(
+  ["state-ai-bills-2027", "State AI bills filed for 2027", "One bill, resolution or draft on AI for a 2027 state session."],
+  ["state-ai-bills-2027-by-state", "State AI bills for 2027 by state", "One state, with its bills and drafts on AI for 2027 where its list was read."]);
+// Speeches in Congress on data centers, from analyses_datatalk53.py.
+ANALYSES_SHEETS.push(
+  ["data-center-speeches", "Speeches in Congress on data centers", "One speech or statement by a member of Congress that speaks of data centers."],
+  ["data-center-speeches-by-year", "Speeches in Congress on data centers by year", "One year of the Congressional Record, with the floor speeches that speak of data centers."],
+  ["data-center-speeches-by-topic", "Speeches in Congress on data centers by topic", "One topic that members tied to data centers in floor speeches since January 2023."]);
+// AI amendments to the yearly defense bill. From analyses_amend53.py.
+ANALYSES_SHEETS.push(
+  ["defense-bill-house-ai-amendments", "House defense bill amendments that name AI", "One amendment to the yearly House defense bill whose summary names AI."],
+  ["defense-bill-amendments-by-year", "House defense bill amendments by year", "One yearly House defense bill, with the amendments filed and let onto the floor."],
+  ["defense-bill-amendments-by-party", "House defense bill amendments by sponsors’ party", "One yearly House defense bill and one kind of sponsor."],
+  ["defense-bill-senate-ai-amendments", "Senate defense bill amendments that name AI", "One amendment to a Senate defense bill whose text names AI."],
+  ["defense-bill-senate-totals", "Senate defense bill amendments in all", "One Senate defense bill, with the amendments filed to it."]);
+// State bills on AI that a governor vetoed, from analyses_vetoes53.py.
+ANALYSES_SHEETS.push(
+  ["ai-bill-vetoes", "State bills on AI that governors vetoed", "One state bill on AI that a governor vetoed."],
+  ["ai-bill-vetoes-by-state", "Vetoed AI bills and AI laws by state", "One place or group of places, with its vetoed bills on AI and its laws with a part on AI."],
+  ["ai-bill-veto-reasons", "Why governors vetoed AI bills", "One reason, with the number of vetoed bills whose message gives it first."]);
+// State resolutions to Congress on AI, from analyses_statesask54.py.
+ANALYSES_SHEETS.push(
+  ["state-resolutions-to-congress-on-ai", "State resolutions to Congress on AI", "One state resolution or memorial that asks Congress or the president to act, or not to act, on AI."],
+  ["state-resolutions-on-ai-by-request", "What they ask for", "One request, with the resolutions that make it."],
+  ["state-lawmaker-letters-on-ai", "Letters of state lawmakers", "One letter to Congress on AI signed by lawmakers of many states."]);
+// AI bills introduced after the election, from analyses_late54.py.
+ANALYSES_SHEETS.push(
+  ["ai-bills-after-the-election", "AI bills after the election", "One AI bill or resolution introduced after the election of 2026, 2024 or 2022, with its sponsor and what became of it."],
+  ["ai-bills-after-the-election-by-congress", "Late AI bills by Congress", "One Congress, with its AI bills and how many came after the election."],
+  ["ai-bills-after-the-election-by-title", "Late bills that name AI, not counted", "One bill introduced after the election of 2026 that names AI in a title and whose text was not published when the list was closed."]);
+// Data centers with air permits. From analyses_airpermits54.py.
+ANALYSES_SHEETS.push(
+  ["air-permit-data-centers", "Data centers in the federal air permit file", "One line of EPA’s air permit file with the industry code for data processing or a data center name."],
+  ["air-permit-data-centers-by-state", "Data centers with air permits by state", "One state with its sites marked as operating in the air permit file."],
+  ["air-permit-data-centers-by-company", "Data centers with air permits by company", "One company and the sites marked as operating that print its name."],
+  ["air-permit-data-center-orders", "Formal air actions against data centers", "One formal enforcement action against a counted site."],
+  ["air-permit-data-centers-other-codes", "Sites under other industry codes in the air permit file", "One line of EPA’s air permit file marked as operating that the page does not count: code 541513, or a listed company’s name."]);
+// What AI companies say they trained on. From analyses_training54.py.
+ANALYSES_SHEETS.push(
+  ["ai-training-law-items", "The 12 items of California’s law on AI training data", "One of the 12 items of California’s law on AI training data."],
+  ["ai-training-data-companies", "Papers on training data by 13 AI companies", "One of 13 AI companies."],
+  ["ai-training-data-answers", "What 13 AI companies say on each item of the law", "One item of the law in the paper of one company."],
+  ["ai-training-law-suit", "X.AI v. Bonta, both sides and the court", "One question in the lawsuit X.AI v. Bonta."]);
+// Gifts from people at Anthropic by the way they came, from analyses_mm6.py.
+ANALYSES_SHEETS.push(
+  ["anthropic-gifts-by-route", "Gifts from people at Anthropic, direct or through joint fundraisers", "One member of Congress, one party or all members, with the gifts of people at Anthropic by the way they came."]);
+// Gifts by employer and election, from analyses_sixelections52.py.
+ANALYSES_SHEETS.push(
+  ["employer-giving-by-election", "Giving by employer and election", "One company as employer and one federal election since 2016, with the gifts of people who name it."],
+  ["employer-giving-side-by-side", "Giving by employer, elections side by side", "One company as employer, with gifts and people for six elections."],
+  ["employer-giving-largest-gifts", "Largest gifts by employer and election", "One of the three largest gifts of people who name a company, for one election."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

@@ -1,12 +1,88 @@
 # Chips and export rules
 
-> Licences, bills and claims about AI chips sold abroad.
+> Export rules, bills, licenses, the blacklist and claims about AI chips sold abroad.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 13 short analyses, each with the tables behind it. This guide lists 20 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 19 short analyses, each with the tables behind it. This guide lists 35 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
 ## Analyses and their tables
+
+### [The numbers that define a controlled AI chip did not change in 2026](https://kevinnbass.github.io/frontier-ledger/analysis/chip-export-rules-by-date.html)
+
+The Commerce Department’s Bureau of Industry and Security decides which chips need a license, for whom and how strictly it reviews them. This site counts 18 changes in 2026, to buyers, review, exceptions and know-how. Two of them set new limits, one for license review and one for data centers.
+
+- [chip-export-conditions](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-export-conditions.md): One change of 2026 to the U.S. export rules for advanced chips, chip know-how or AI model weights, one repeat of an older rule, or one date set for later. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-export-conditions.csv), 26 rows)
+
+### [The Senate confirmed nobody for the post over chip export licenses from January 2025 to Dec. 25, 2026](https://kevinnbass.github.io/frontier-ledger/analysis/who-licenses-ai-chip-exports.html)
+
+One post, under the chief of the export bureau, oversees licenses to sell goods such as AI chips abroad. One nominee for it was withdrawn and one was still waiting on Dec. 25, 2026. The Senate last confirmed someone for it on Dec. 14, 2021.
+
+- [ai-chip-posts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.md): One post that needs the Senate’s consent. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.csv), 6 rows)
+- [ai-chip-post-nominations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.md): One nomination paper sent to the Senate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.csv), 16 rows)
+
+### [Two officials signed 35 of the 38 chip export documents read here. They and their chief later joined law firms](https://kevinnbass.github.io/frontier-ledger/analysis/chip-rule-signers.html)
+
+The documents date from 2022 to early 2025. The three held senior export posts at the Commerce Department. The law firms Mayer Brown, Akin and Covington all advise companies on export rules.
+
+- [chip-rule-signers](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-signers.md): One official who signed a chip export document of the Federal Register, with a private job before or after on record. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-signers.csv), 24 rows)
+
+### [Two outside parties met the White House on the AI Diffusion rule, and a third on undoing it](https://kevinnbass.github.io/frontier-ledger/analysis/who-met-on-the-diffusion-rule.html)
+
+The White House Office of Information and Regulatory Affairs reviews rules that the government marks as significant before they are printed. It lists every meeting it holds on a rule and who joined the call.
+
+- [diffusion-rule-meetings](https://kevinnbass.github.io/frontier-ledger/data/tables/diffusion-rule-meetings.md): One meeting of the Office of Information and Regulatory Affairs on the AI Diffusion rule or on a chip rule of October 2023, held or missed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/diffusion-rule-meetings.csv), 7 rows)
+- [chip-rule-meeting-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-meeting-counts.md): One chip export rule number with the meetings that the office lists for it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-rule-meeting-counts.csv), 7 rows)
+
+### [20 of 24 Banking senators voted for the law that set the export control bureau’s $235 million](https://kevinnbass.github.io/frontier-ledger/analysis/bis-funding-vote.html)
+
+The vote was on H.R. 6938, a package of three spending bills, not on the Bureau’s money alone. The full Senate passed it 82 to 15.
+
+- [bis-funding-vote](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-vote.md): One member of the Senate Banking Committee, with the vote on passage of H.R. 6938. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-vote.csv), 24 rows)
+- [bis-funding-amounts](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-amounts.md): One amount for the Bureau of Industry and Security at one step of a fiscal year’s budget. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-amounts.csv), 6 rows)
+
+### [Chip rules passed the House 331 to 0, days after a defense bill failed](https://kevinnbass.github.io/frontier-ledger/analysis/how-the-chip-bill-passed.html)
+
+The rules on exports of AI chips stood in H.R. 11244, the House defense bill for fiscal year 2027. It failed on Dec. 16, 2026, 205 to 216. The Senate passed nearly the same words as a bill of their own, S. 6088, on Dec. 20, 2026, and the House on Dec. 21, 2026.
+
+- [chip-bill-steps](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.md): One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.csv), 8 rows)
+- [chip-bill-path](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.md): One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.csv), 21 rows)
+
+### [Chip bill Congress passed matches the failed defense bill on 22 of 23 points](https://kevinnbass.github.io/frontier-ledger/analysis/chip-bill-versions.html)
+
+S. 6088 is about exports of AI chips and chipmaking tools. The Senate passed it on Dec. 20, 2026, and the House on Dec. 21, 2026, 331 to 0. The one point that differs is about firms abroad with a headquarters or parent company in China or another country of concern.
+
+- [chip-bill-versions](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-versions.md): One provision in one dated text in a comparison of chip export proposals. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-versions.csv), 115 rows)
+
+### [11 of 24 Senate Banking members cosponsor the chip location bill sent to them on May 8, 2025](https://kevinnbass.github.io/frontier-ledger/analysis/chip-bill-in-committee.html)
+
+The Chip Security Act would require location checks on advanced chips before they go abroad. The Senate file updated on Nov. 17, 2026, lists no action after the referral.
+
+- [chip-bill-in-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.md): One senator on the study’s list of Dec. 7, 2026, with any role on S. 1705. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.csv), 100 rows)
+- [chip-bill-dates](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.md): One dated step for S. 1705, a related House bill or the export controls hearing. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.csv), 5 rows)
+
+### [The U.S. put 249 names in China on its trade blacklist in 2024, a record. In 2026 it has added three](https://kevinnbass.github.io/frontier-ledger/analysis/entity-list-by-year.html)
+
+The blacklist is the Commerce Department’s Entity List. Selling American goods or technology to a name on it takes a license, which is often refused. The count covers names with an address in mainland China or Hong Kong, through Dec. 18, 2026.
+
+- [entity-list-china-years](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-years.md): One year of additions to and removals from the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-years.csv), 30 rows)
+- [entity-list-china-days](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-days.md): One day on which names in China or Hong Kong went on the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-days.csv), 86 rows)
+- [entity-list-china-names](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-names.md): One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-names.csv), 1189 rows)
+
+### [In 2026 the U.S. blacklisted 50 names over AI chips diverted or at risk of it. Three have an address in China](https://kevinnbass.github.io/frontier-ledger/analysis/blacklisted-over-ai-chips.html)
+
+The blacklist is the Commerce Department’s Entity List. Sending American goods or technology to a name on it takes a license. A name can be a firm or a person, and one firm can have several names. Diverted means passed on to buyers or uses the export rules do not allow.
+
+- [ai-chip-blacklist-names](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-blacklist-names.md): One name listed under one place over AI chips or supercomputers, in an Entity List rule since October 2022. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-blacklist-names.csv), 125 rows)
+- [ai-chip-blacklist-places](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-blacklist-places.md): One place under which names are listed over diversion of AI chips. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-blacklist-places.csv), 10 rows)
+- [ai-chip-blacklist-rules](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-blacklist-rules.md): One rule of the export bureau since October 2022 that mentions the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-blacklist-rules.csv), 87 rows)
+
+### [The panel that puts firms on the export control list can take them off only by unanimous vote](https://kevinnbass.github.io/frontier-ledger/analysis/entity-list-vote-rule.html)
+
+Adding a firm to the U.S. Entity List takes a majority of the agencies on a committee led by Commerce. At that committee, removing or changing an entry takes all of them. An agency that disagrees can appeal, up to the President.
+
+- [entity-list-vote-rule](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-vote-rule.md): One step in how U.S. agencies decide who is on the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-vote-rule.csv), 9 rows)
+- [entity-list-november-additions](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-november-additions.md): One entry added to the Entity List by the rule effective Nov. 23, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-november-additions.csv), 7 rows)
 
 ### [Commerce table: 879,868 chips approved for China by May 11, 2026, none marked shipped](https://kevinnbass.github.io/frontier-ledger/analysis/approved-not-shipped.html)
 
@@ -26,57 +102,11 @@ The account describes reports of delivery based on records and unnamed sources, 
 
 - [megaspeed-unshown](https://kevinnbass.github.io/frontier-ledger/data/tables/megaspeed-unshown.md): A point about chips, sales, ownership or official steps that a published account says the record leaves open. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/megaspeed-unshown.csv), 7 rows)
 
-### [The House defense bill would allow alternatives to chip location checks](https://kevinnbass.github.io/frontier-ledger/analysis/chip-bill-versions.html)
-
-The original Chip Security Act bills, S. 1705 and H.R. 3447, would require covered products to carry a mechanism that verifies their location. A House substitute broadened the choice of tests. The defense bill text as introduced, dated Dec. 8, 2026, keeps that choice.
-
-- [chip-bill-versions](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-versions.md): One provision in one dated text in a comparison of chip export proposals. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-versions.csv), 92 rows)
-
 ### [How Kevin Bass checked Chris McGuire’s chip claims](https://kevinnbass.github.io/frontier-ledger/analysis/mcguire-checks.html)
 
 Kevin Bass selected eight statements linked to seven posts dated Dec. 15, 2025 through Dec. 8, 2026. He gave each the same verdict, “Contradicted by the record.”
 
 - [mcguire-checks](https://kevinnbass.github.io/frontier-ledger/data/tables/mcguire-checks.md): One of Kevin Bass’s published checks of a statement by Chris McGuire. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/mcguire-checks.csv), 8 rows)
-
-### [20 of 24 Banking senators voted for the law that set the export control bureau’s $235 million](https://kevinnbass.github.io/frontier-ledger/analysis/bis-funding-vote.html)
-
-The vote was on H.R. 6938, a package of three spending bills, not on the Bureau’s money alone. The full Senate passed it 82 to 15.
-
-- [bis-funding-vote](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-vote.md): One member of the Senate Banking Committee, with the vote on passage of H.R. 6938. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-vote.csv), 24 rows)
-- [bis-funding-amounts](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-amounts.md): One amount for the Bureau of Industry and Security at one step of a fiscal year’s budget. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bis-funding-amounts.csv), 6 rows)
-
-### [The panel that put seven firms on the export control list can take them off only by unanimous vote](https://kevinnbass.github.io/frontier-ledger/analysis/entity-list-vote-rule.html)
-
-Adding a firm to the U.S. Entity List takes a majority of the agencies on a committee led by Commerce. At that committee, removing or changing an entry takes all of them. An agency that disagrees can appeal, up to the President.
-
-- [entity-list-vote-rule](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-vote-rule.md): One step in how U.S. agencies decide who is on the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-vote-rule.csv), 9 rows)
-- [entity-list-november-additions](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-november-additions.md): One entry added to the Entity List by the rule effective Nov. 23, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-november-additions.csv), 7 rows)
-
-### [Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence](https://kevinnbass.github.io/frontier-ledger/analysis/nvidia-ecosystem-warning.html)
-
-Reports dated Feb. 25, 2026, May 20, 2026, and Aug. 26, 2026, say being shut out of China’s market for data center chips “helped” competitors. The report dated Dec. 9, 2026, does not, and this site found no explanation in it.
-
-- [nvidia-ecosystem-warning](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-ecosystem-warning.md): One passage in an Nvidia filing, or one press account, about export limits and competitors. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-ecosystem-warning.csv), 15 rows)
-
-### [11 of 24 Senate Banking members cosponsor the chip location bill sent to them on May 8, 2025](https://kevinnbass.github.io/frontier-ledger/analysis/chip-bill-in-committee.html)
-
-The Chip Security Act would require location checks on advanced chips before they go abroad. The Senate file updated on Nov. 17, 2026, lists no action after the referral.
-
-- [chip-bill-in-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.md): One senator on the study’s list of Dec. 7, 2026, with any role on S. 1705. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-in-committee.csv), 100 rows)
-- [chip-bill-dates](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.md): One dated step for S. 1705, a related House bill or the export controls hearing. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-dates.csv), 5 rows)
-
-### [Chip rules passed the House 331 to 0, days after a defense bill failed](https://kevinnbass.github.io/frontier-ledger/analysis/how-the-chip-bill-passed.html)
-
-The rules on exports of AI chips stood in H.R. 11244, the House defense bill for fiscal year 2027. It failed on Dec. 16, 2026, 205 to 216. The Senate passed nearly the same words as a bill of their own, S. 6088, on Dec. 20, 2026, and the House on Dec. 21, 2026.
-
-- [chip-bill-steps](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.md): One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.csv), 8 rows)
-- [chip-bill-path](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.md): One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.csv), 21 rows)
-
-### [The numbers that define a controlled AI chip did not change in 2026](https://kevinnbass.github.io/frontier-ledger/analysis/chip-export-rules-by-date.html)
-
-The Commerce Department’s Bureau of Industry and Security decides which chips need a license, for whom and how strictly it reviews them. This site counts 18 changes in 2026, to buyers, review, exceptions and know-how. Two of them set new limits, one for license review and one for data centers.
-
-- [chip-export-conditions](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-export-conditions.md): One change of 2026 to the U.S. export rules for advanced chips, chip know-how or AI model weights, one repeat of an older rule, or one date set for later. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-export-conditions.csv), 26 rows)
 
 ### [Nvidia’s $4.5 billion chip charge came from a government notice, not a published rule](https://kevinnbass.github.io/frontier-ledger/analysis/what-the-chip-rules-cost.html)
 
@@ -85,22 +115,37 @@ Chip companies put 17 dollar amounts on U.S. export limits in the filings read h
 - [chip-control-costs](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-control-costs.md): One dollar amount that a company tied to U.S. export limits in a filing with the Securities and Exchange Commission. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-control-costs.csv), 17 rows)
 - [chip-money-benefits](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-money-benefits.md): One award, receipt, booked sum, tax credit, loan or licensed sale of one firm. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-money-benefits.csv), 40 rows)
 
-### [The U.S. put 249 names in China on its trade blacklist in 2024, a record. In 2026 it has added three](https://kevinnbass.github.io/frontier-ledger/analysis/entity-list-by-year.html)
+### [The U.S. took stakes in at least nine companies with CHIPS Act awards](https://kevinnbass.github.io/frontier-ledger/analysis/government-shares-in-chip-companies.html)
 
-The blacklist is the Commerce Department’s Entity List. Selling American goods or technology to a name on it takes a license, which is often refused. The count covers names with an address in mainland China or Hong Kong, through Dec. 18, 2026.
+Since Aug. 27, 2025, at least nine companies have given the Commerce Department a stake, a part of the ownership, for an award under the CHIPS Act. This law pays for chip factories and research. By April 2026 the department had paid $13.1 billion of the $31.2 billion it had awarded for chip factories. At least four of the nine had received no award money by Sept. 30, 2026; three of those had signed only that month.
 
-- [entity-list-china-years](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-years.md): One year of additions to and removals from the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-years.csv), 30 rows)
-- [entity-list-china-days](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-days.md): One day on which names in China or Hong Kong went on the Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-days.csv), 86 rows)
-- [entity-list-china-names](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-names.md): One name, or bare address, in China or Hong Kong that the Commerce Department put on its Entity List. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/entity-list-china-names.csv), 1189 rows)
+- [government-chip-stakes](https://kevinnbass.github.io/frontier-ledger/data/tables/government-chip-stakes.md): One stake, or promise of one, that a company gave the federal government. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/government-chip-stakes.csv), 30 rows)
+- [chips-act-awards](https://kevinnbass.github.io/frontier-ledger/data/tables/chips-act-awards.md): One award, proposal or letter of intent under the CHIPS Act for one recipient. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chips-act-awards.csv), 65 rows)
+- [chips-act-totals](https://kevinnbass.github.io/frontier-ledger/data/tables/chips-act-totals.md): One total on CHIPS Act money or stakes as the government’s auditors print it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chips-act-totals.csv), 6 rows)
+- [china-chip-sales-share](https://kevinnbass.github.io/frontier-ledger/data/tables/china-chip-sales-share.md): One share of sales or import duty that a company or a proclamation ties to chip sales to China. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/china-chip-sales-share.csv), 6 rows)
+
+### [74.8% of U.S. computer imports now come from Mexico and Taiwan. China, at 65.9% in 2017, is at 1.7%](https://kevinnbass.github.io/frontier-ledger/analysis/where-us-computer-imports-come-from.html)
+
+The shares are of dollars in the Census Bureau’s trade data. The new ones run from January to Oct. 31, 2026; the one for 2017 covers the whole year. The bureau goes by the country where a computer was made, not by the home of the company that designed it.
+
+- [computer-imports-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/computer-imports-by-year.md): One kind of computers, parts or chips in one year, with its value and the countries it came from. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/computer-imports-by-year.csv), 103 rows)
+- [computer-imports-by-country](https://kevinnbass.github.io/frontier-ledger/data/tables/computer-imports-by-country.md): One country of origin for one kind of computers, parts or chips, January to October 2026 and 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/computer-imports-by-country.csv), 1024 rows)
+- [computer-import-codes](https://kevinnbass.github.io/frontier-ledger/data/tables/computer-import-codes.md): One kind of goods with the official code it was counted by. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/computer-import-codes.csv), 10 rows)
+
+### [Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence](https://kevinnbass.github.io/frontier-ledger/analysis/nvidia-ecosystem-warning.html)
+
+Reports dated Feb. 25, 2026, May 20, 2026, and Aug. 26, 2026, say being shut out of China’s market for data center chips “helped” competitors. The report dated Dec. 9, 2026, does not, and this site found no explanation in it.
+
+- [nvidia-ecosystem-warning](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-ecosystem-warning.md): One passage in an Nvidia filing, or one press account, about export limits and competitors. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-ecosystem-warning.csv), 15 rows)
 
 ## Other subjects
 
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md): Gifts, refunds and ads in campaign records, and who received the money.
-- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md): Bills and subjects named in lobbying reports.
-- [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md): Who testified, what the bills say and who sponsored them.
-- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md): What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
-- [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md): Grants for work on AI safety, by funder and recipient.
-- [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
+- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md): Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
+- [Congress](https://kevinnbass.github.io/frontier-ledger/guides/congress.md): How it voted, what its bills say, who testified, and what members own, trade and spend.
+- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md): What agencies buy and use, who advises and meets officials, and what the states do about AI.
+- [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md): Who pays for work on AI safety, who tests AI models, and what the groups earn.
+- [AI companies and AI in business](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Who owns the companies, what they promise and pay, how firms use AI, and the lawsuits and penalties.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
 All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

@@ -12,7 +12,7 @@ const metrBars=[
   {label:metrT25.period,total:metrT25.usd,doc:metrT25,parts:[['named','Named givers',metrBarSum('2025')]]}];
 for(const b of metrBars)b.parts.push(['rest','No document names the giver',b.total-sum(b.parts,p=>p[2])]);
 const metrNamedShare=b=>sum(b.parts.filter(p=>p[0]!=='rest'),p=>p[2]);
-const metrColor={arc:'var(--blue)',named:'var(--teal)',rest:'var(--faint)'};
+const metrColor={arc:'var(--blue)',named:'var(--orange)',rest:'var(--pale)'};
 // METR gives the Audacious amounts as approximate: shown as "About $38 million", computed from the line.
 const metrApprox=r=>/^(approximately|around) /i.test(r.printed||'');
 const metrAmount=r=>r.usd==null?'<span class="quiet">No amount</span>':capital(metrMoney(r));
@@ -69,10 +69,10 @@ const metrUnknownCsv=r=>({question:r.q||r.question,what_was_searched:metrFill(r.
 const metrDoc=r=>external(r.url,r.doc);
 
 // One period's bar: what METR reports, split by whether a document names the giver.
-const metrBar=(b,max)=>`<div style="margin:18px 0 22px">
-    <p style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px"><strong>${esc(b.label)}</strong><span>${cash(b.total*100)} reported · ${pct(metrNamedShare(b),b.total,1)} named</span></p>
-    <div role="img" aria-label="${esc(b.label+': '+b.parts.map(p=>p[1]+' '+cash(p[2]*100)).join(', '))}" style="display:flex;width:${(100*b.total/max).toFixed(2)}%;height:34px;border:1px solid var(--line);background:var(--soft)">${b.parts.map(p=>`<i style="display:block;flex:none;width:${(100*p[2]/b.total).toFixed(3)}%;min-width:${p[2]?2:0}px;background:${metrColor[p[0]]}"></i>`).join('')}</div>
-    <ul style="list-style:none;padding:0;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px">${b.parts.map(p=>`<li><i style="display:inline-block;width:11px;height:11px;margin-right:6px;vertical-align:-1px;background:${metrColor[p[0]]};border:1px solid var(--line)"></i>${esc(p[1])} <b>${cash(p[2]*100)}</b></li>`).join('')}</ul></div>`;
+const metrBar=(b,max)=>`<div class="strip-row">
+    <p class="strip-head"><strong>${esc(b.label)}</strong><span>${cash(b.total*100)} reported · ${pct(metrNamedShare(b),b.total,1)} named</span></p>
+    <div role="img" aria-label="${esc(b.label+': '+b.parts.map(p=>p[1]+' '+cash(p[2]*100)).join(', '))}" class="strip" style="width:${(100*b.total/max).toFixed(2)}%">${b.parts.map(p=>`<i style="width:${(100*p[2]/b.total).toFixed(3)}%;background:${metrColor[p[0]]}"></i>`).join('')}</div>
+    <ul class="strip-key">${b.parts.map(p=>`<li><i style="background:${metrColor[p[0]]}"></i>${esc(p[1])} <b>${cash(p[2]*100)}</b></li>`).join('')}</ul></div>`;
 function metrFigure(){
   const max=Math.max(...metrBars.map(b=>b.total));
   return `<section class="inline-figure metr-figure">${band('What METR reports, and the part a document names')}`+metrBars.map(b=>metrBar(b,max)).join('')+
@@ -134,7 +134,7 @@ function metrCompanyRows(){
 function metrCompanies(){
   const c=metrData.companies, credits=c.filter(r=>r.usd);
   const said=metrData.says.find(r=>r.id==='S04');
-  return `<section class="staff-group">${band('Its work with AI companies',exportButton('metr-companies',c,metrCompanyCsv))}${prose(`METR says it takes no payment from AI companies. Its About page says: “${esc(said.text)}.” It reports free use of their models and tokens. It has put a value on ${numberWord(credits.length)} cases: ${credits.map(r=>`${cash(r.usd*100)} for ${esc(r.company==='OpenAI'?'OpenAI credits used in one investigation':'credits from an unnamed developer that attackers used up')}`).join(', and ')}, both its own estimates.`)}`+
+  return `<section class="staff-group">${band('Its work with AI companies',exportButton('metr-companies',c,metrCompanyCsv))}${prose(`METR says it takes no payment from AI companies. Its About page says: “${esc(said.text)}.” It reports free use of their models and tokens. It has put a value on ${numberWord(credits.length)} cases: ${credits.map(r=>`${cash(r.usd*100)} for ${esc(r.company==='OpenAI'?'OpenAI credits used in one investigation':r.company==='Anthropic'?'use of Anthropic’s models at public prices in another':'credits from an unnamed developer that attackers used up')}`).join(', ')}, all its own estimates.`)}`+
     table(th('Companies','namecol')+th('What')+th('Date')+th('Source'),metrCompanyRows().map(g=>{const r=g[0];return `<tr><th scope="row"><span class="table-name"><strong>${esc(g.map(x=>x.company==='xAI'?x.company:capital(x.company)).join(', '))}</strong></span></th><td data-label="What">${esc(capital(metrWhat(r)))}</td><td data-label="Date" class="metr-date">${date(r.day)}</td><td data-label="Source" class="gov-links">${metrDoc(r)}${r.kind==='read'?'<small>The date is when the page was read</small>':''}</td></tr>`;}).join(''),'directory staff-grid metr-companies')+'</section>';
 }
 function metrQuotes(){

@@ -5,8 +5,7 @@
 .cand-tally>div{display:grid;gap:4px}
 .cand-tally>div+div{border-left:1px solid var(--line);padding-left:24px}
 .cand-tally span,.cand-cards p,.cand-items{font-size:15px;color:var(--body)}
-.cand-tally strong{font:535 clamp(29px,3vw,42px)/1.1 var(--serif);color:var(--teal)}
-.cand-tally>div+div strong{color:var(--blue)}
+.cand-tally strong{font:535 clamp(29px,3vw,42px)/1.1 var(--serif)}
 .cand small{display:block;font:440 13px/1.45 var(--sans);color:var(--muted)}
 .cand-table small,.cand-items small{margin-top:4px;white-space:normal}
 .cand-table .textlink,.cand-items .textlink,.cand-cards .textlink{font-size:inherit;line-height:inherit}
@@ -19,16 +18,15 @@
 .cand-table tbody td:nth-child(4),.cand-table tbody td:nth-child(6){font-weight:620}
 .cand .cand-alert{color:var(--accent);margin-top:5px}
 .cand-cards,.cand-items{list-style:none;padding:0}
-.cand-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:14px}
-.cand-cards>li{min-width:0;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--soft);padding:19px;border-radius:8px}
+.cand-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:10px 36px}
+.cand-cards>li{min-width:0;display:flex;flex-direction:column;border-top:1px solid var(--ink);padding:16px 0 22px}
 .cand-cards h3{margin:8px 0 4px;font-size:clamp(22px,2vw,26px);line-height:1.17;overflow-wrap:break-word}
 .cand-cards p:not(:first-child){margin-top:10px}
 .cand-cards dl{border-top:1px solid var(--line);padding-top:10px;margin:13px 0 3px}
 .cand-cards dl>div,.cand-breakdown>div,.cand-open{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}
 .cand-cards dt,.cand-cards dd{font-size:15px}
 .cand-cards dd,.cand-breakdown dd{font-weight:620;font-variant-numeric:tabular-nums}
-.cand-cards dl>div:first-child dd{font-size:18px;color:var(--teal)}
-.cand-cards dl+small+dl>div:first-child dd{color:var(--blue)}
+.cand-cards dl>div:first-child dd{font-size:18px}
 .cand-cards .cand-open{margin-top:auto;padding-top:16px;font-size:14px}
 .cand-breakdown{max-width:640px;margin:18px 0}
 .cand-breakdown>div{padding:6px 0}
@@ -73,7 +71,6 @@
 }
 @media(max-width:390px){
   .cand-tally>div{grid-template-columns:1fr}
-  .cand-cards>li{padding:14px}
 }
 @media(min-width:731px){
   .cand-table thead a,.cand-table tbody .table-name small{overflow-wrap:normal;word-break:normal}

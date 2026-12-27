@@ -348,6 +348,126 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7781"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR2152",
+        "congress": "119",
+        "bill": "H.R. 2152",
+        "title": "AI PLAN Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Cleared a committee",
+        "introduced": "2025-03-14",
+        "last_act": "Placed on the Union Calendar, Calendar No. 615.",
+        "last_act_day": "2026-06-24",
+        "committee": "House Financial Services",
+        "sponsor_id": "N000193",
+        "sponsor": "Nunn, Zachary [R-IA-3]",
+        "sponsor_next": "not in the next Congress",
+        "earlier_bill": "H.R. 7781",
+        "earlier_id": "us-118-HR7781",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2152.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9686",
+        "congress": "119",
+        "bill": "H.R. 9686",
+        "title": "FARM AI Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-14",
+        "last_act": "Referred to the House Committee on Agriculture.",
+        "last_act_day": "2026-07-14",
+        "committee": "House Agriculture",
+        "sponsor_id": "N000193",
+        "sponsor": "Nunn, Zachary [R-IA-3]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9686",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9686.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7781",
+        "congress": "118",
+        "bill": "H.R. 7781",
+        "title": "AI PLAN Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-03-21",
+        "last_act": "Referred to the House Committee on Financial Services.",
+        "last_act_day": "2024-03-21",
+        "committee": "House Financial Services",
+        "sponsor_id": "N000193",
+        "sponsor": "Nunn, Zachary [R-IA-3]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 2152",
+        "came_back_id": "us-119-HR2152",
+        "shared_words": "59",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7781",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr7781.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR7781/119-HR2152",
+        "congress": "118",
+        "old_id": "us-118-HR7781",
+        "old_bill": "H.R. 7781",
+        "old_title": "AI PLAN Act",
+        "old_sponsor_id": "N000193",
+        "old_sponsor": "Rep. Nunn, Zachary [R-IA-3]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-03-21",
+        "new_id": "us-119-HR2152",
+        "new_bill": "H.R. 2152",
+        "new_title": "AI PLAN Act",
+        "new_sponsor_id": "N000193",
+        "new_sponsor": "Rep. Nunn, Zachary [R-IA-3]",
+        "new_result": "Cleared a committee",
+        "new_introduced": "2025-03-14",
+        "days_after": "70",
+        "found_by": "Same title",
+        "shared_percent": "80",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr7781",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/7781",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR7781",
+        "congress": "118",
+        "bill": "H.R. 7781",
+        "title": "AI PLAN Act",
+        "sponsor_id": "N000193",
+        "sponsor": "Rep. Nunn, Zachary [R-IA-3]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 2152",
+        "first_id": "us-119-HR2152",
+        "first_day": "2025-03-14",
+        "days_after": "70",
+        "same_sponsor_again": "yes",
+        "result_again": "Cleared a committee",
+        "than_before": "Further",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/7781"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "N000193",
@@ -366,6 +486,15 @@
         "export_signed": "6",
         "first_signed": "2023-06-05",
         "rank_this_congress": "73"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "N000193",
+        "member": "Zachary Nunn",
+        "next": "not in the next Congress",
+        "seat_id": "house-financial-services/N000193"
       }
     ],
     "ai-company-pac-payments": [
@@ -744,7 +873,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -758,7 +888,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -772,7 +903,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -786,7 +918,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -800,7 +933,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -815,7 +949,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -830,7 +965,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -1621,6 +1757,28 @@
         "other_usd": "0.00",
         "untraced_usd": "0.00",
         "records": "10"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "N000193",
+        "member_key": "nunn",
+        "member": "Zachary Nunn",
+        "party": "R",
+        "state": "IA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services; Select Committee on China",
+        "report_id": "10075011",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075011.pdf"
       }
     ],
     "ld-checks": [

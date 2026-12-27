@@ -230,6 +230,84 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10300",
+        "congress": "119",
+        "bill": "H.R. 10300",
+        "title": "Big Tech Accountability Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-04",
+        "last_act": "Referred to the Committee on the Judiciary, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-09-04",
+        "committee": "House Judiciary",
+        "sponsor_id": "M000312",
+        "sponsor": "McGovern, James P. [D-MA-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10300",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10300.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9586",
+        "congress": "119",
+        "bill": "H.R. 9586",
+        "title": "Delivering Priority Legislation Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-02",
+        "last_act": "Referred to the Subcommittee on Economic Opportunity.",
+        "last_act_day": "2026-07-17",
+        "committee": "House Ways and Means",
+        "sponsor_id": "M000312",
+        "sponsor": "McGovern, James P. [D-MA-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9586",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9586.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HJRES143",
+        "congress": "119",
+        "bill": "H.J.Res. 143",
+        "title": "Resolution Act.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-01-22",
+        "last_act": "Referred to the Subcommittee on Commodity Markets, Digital Assets, and Rural Development.",
+        "last_act_day": "2026-05-20",
+        "committee": "House Judiciary",
+        "sponsor_id": "M000312",
+        "sponsor": "McGovern, James P. [D-MA-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/143",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hjres/BILLSTATUS-119hjres143.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7007",
+        "congress": "119",
+        "bill": "H.R. 7007",
+        "title": "Governing for the People Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-01-12",
+        "last_act": "Referred to the Subcommittee on Forestry and Horticulture.",
+        "last_act_day": "2026-05-20",
+        "committee": "House Ways and Means",
+        "sponsor_id": "M000312",
+        "sponsor": "McGovern, James P. [D-MA-2]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7007",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7007.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "M000312",
@@ -263,7 +341,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -277,7 +356,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -291,7 +371,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -305,7 +386,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -319,7 +401,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -334,7 +417,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -349,7 +433,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -363,7 +448,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -377,7 +463,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -391,7 +478,101 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-12-10-pt1-PgH6549-4-M000312",
+        "name": "ChatGPT",
+        "kind": "product",
+        "date": "2024-12-10",
+        "section": "House floor",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "a remark that a chatbot could have written a bill title",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 7673, LIBERTY IN LAUNDRY ACT; PROVIDING FOR CONSIDERATION OF S. 4199, JUDICIAL UNDERSTAFFING DELAYS GETTING EMERGENCIES SOLVED ACT OF 2024; AND PROVIDING FOR...",
+        "page": "H6552",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-12-10/html/CREC-2024-12-10-pt1-PgH6549-4.htm"
+      },
+      {
+        "speech_id": "CREC-2026-01-21-pt1-PgH1131-5-M000312",
+        "name": "Google",
+        "kind": "company",
+        "date": "2026-01-21",
+        "section": "House floor",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "gas prices looked up on Google Maps",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 6945, SUPPORTING PREGNANT AND PARENTING WOMEN AND FAMILIES ACT; PROVIDING FOR CONSIDERATION OF H.R.",
+        "page": "H1134",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-01-21/html/CREC-2026-01-21-pt1-PgH1131-5.htm"
+      },
+      {
+        "speech_id": "CREC-2026-09-15-pt1-PgH5646-M000312",
+        "name": "Anthropic",
+        "kind": "company",
+        "date": "2026-09-15",
+        "section": "House floor",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "AI rules and risks",
+        "about": "warnings of AI firms and rules for AI",
+        "quote": "“Anthropic’s CEO, OpenAI’s CEO, and even Grok’s CEO, Elon Musk, agree that the government must step up to increase oversight of their companies.”",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 9576, NATIONAL FRAUD ENFORCEMENT DIVISION ACT OF 2026; PROVIDING FOR CONSIDERATION OF H.R. 10326, PREVENTING RIP-OFFS AND OBTAINING OVERSIGHT OF FUNDS ACT...",
+        "page": "H5650",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-15/html/CREC-2026-09-15-pt1-PgH5646.htm"
+      },
+      {
+        "speech_id": "CREC-2026-09-15-pt1-PgH5646-M000312",
+        "name": "Grok",
+        "kind": "product",
+        "date": "2026-09-15",
+        "section": "House floor",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "AI rules and risks",
+        "about": "warnings of AI firms and rules for AI",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 9576, NATIONAL FRAUD ENFORCEMENT DIVISION ACT OF 2026; PROVIDING FOR CONSIDERATION OF H.R. 10326, PREVENTING RIP-OFFS AND OBTAINING OVERSIGHT OF FUNDS ACT...",
+        "page": "H5650",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-15/html/CREC-2026-09-15-pt1-PgH5646.htm"
+      },
+      {
+        "speech_id": "CREC-2026-09-15-pt1-PgH5646-M000312",
+        "name": "OpenAI",
+        "kind": "company",
+        "date": "2026-09-15",
+        "section": "House floor",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "party": "D",
+        "state": "MA",
+        "mentions": "1",
+        "subject": "AI rules and risks",
+        "about": "warnings of AI firms and rules for AI",
+        "item_title": "PROVIDING FOR CONSIDERATION OF H.R. 9576, NATIONAL FRAUD ENFORCEMENT DIVISION ACT OF 2026; PROVIDING FOR CONSIDERATION OF H.R. 10326, PREVENTING RIP-OFFS AND OBTAINING OVERSIGHT OF FUNDS ACT...",
+        "page": "H5650",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-15/html/CREC-2026-09-15-pt1-PgH5646.htm"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -616,6 +797,57 @@
         "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031270.pdf"
       }
     ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "party": "D",
+        "state": "MA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "no",
+        "report_id": "10075749",
+        "report_type": "annual report",
+        "report_date": "2026-05-12",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075749.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031270",
+        "traveler": "James P. McGovern",
+        "traveler_role": "member",
+        "office": "James McGovern",
+        "state": "MA",
+        "district": "02",
+        "bioguide": "M000312",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-26",
+        "end": "2025-05-31",
+        "days": "6",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "6825.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "9046.00",
+        "family_usd": "7585.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031270.pdf"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "meeks-china-dialogue-20260918",
@@ -765,10 +997,24 @@
         "state": "MA",
         "party": "D",
         "kind": "Words on record",
+        "records": "Statements naming Anthropic",
+        "count": "1",
+        "open": "#/member/mcgovern?view=public",
+        "note": "1 of the 7 entries that link opens are of this kind"
+      },
+      {
+        "view": "Anthropic alone",
+        "member": "James P. McGovern",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "chamber": "House",
+        "state": "MA",
+        "party": "D",
+        "kind": "Words on record",
         "records": "Joint letters",
         "count": "4",
         "open": "#/member/mcgovern?view=public",
-        "note": "4 of the 6 entries that link opens are of this kind"
+        "note": "4 of the 7 entries that link opens are of this kind"
       }
     ],
     "seats": [
@@ -847,6 +1093,20 @@
       }
     ],
     "statements": [
+      {
+        "statement_id": "MS9445",
+        "date": "2026-09-15",
+        "bioguide": "M000312",
+        "member_key": "mcgovern",
+        "member": "James P. McGovern",
+        "state": "MA",
+        "seat": "MA-02",
+        "chamber": "House",
+        "party": "D",
+        "where": "Floor speech",
+        "quote": "Anthropic’s CEO, OpenAI’s CEO, and even Grok’s CEO, Elon Musk, agree that the government must step up to increase oversight of their companies.",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-15/html/CREC-2026-09-15-pt1-PgH5646.htm"
+      },
       {
         "statement_id": "MS9422",
         "date": "2026-08-10",

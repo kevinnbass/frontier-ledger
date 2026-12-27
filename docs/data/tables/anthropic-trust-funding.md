@@ -24,7 +24,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 | name | type | meaning |
 | --- | --- | --- |
-| item | id | Unique payment period or trustee rate. Payment keys use the period end date. |
+| item | id | Unique payment period or trustee rate. Payment keys use the period end date. The same filing’s gift of $450,000 in August 2026 to the Center for a New American Security is not a row, because it was not paid to the Trust. |
 | kind | string | Payment to the Trust or annual rate for trustee service. The two measures use different amount columns. |
 | description | string | Reporting period for payments or role for annual cash rates. |
 | period_end | date | Last day of the payment period. Blank for annual rates. |

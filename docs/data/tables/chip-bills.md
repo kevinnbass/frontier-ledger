@@ -29,7 +29,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | sponsor_id | id | Bioguide ID of the bill's sponsor. |
 | sponsor | string | Name of the bill's sponsor. |
 | introduced | date | Date the bill was introduced. |
-| cosponsors | integer | Number of cosponsors of the bill. |
+| cosponsors | integer | Number of cosponsors when the study read the bill files, before December 7, 2026. Members who joined later are not counted. |
 | action | string | Text of the bill's latest action. |
 | action_date | date | Date of that action. |
 | match | string | How the proposal matches the bill under the text comparison rule: by title, revised language, partial overlap, or all five proposals. |

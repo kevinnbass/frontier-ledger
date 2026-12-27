@@ -4,7 +4,7 @@ Table `metr-payments` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One line of money or support to METR or its former parent, as one source shows it: a payment or loan in a tax return, an announced grant or pledge, a supporter named without an amount, or work with an AI company.
 
-- Rows: 71
+- Rows: 72
 - CSV: [metr-payments.csv](metr-payments.csv)
 - Key: `line`
 - Shown on the site at: `#/safety/metr`
@@ -38,7 +38,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 71 rows.
+All 72 rows.
 
 | line | shown_in | giver | to | when | amount | currency | what | relation | payer_as_printed | amount_as_printed | kind | period_as_printed | purpose_as_printed | document | url | note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -113,3 +113,4 @@ All 71 rows.
 | P46 | Supporters named without an amount | Geoff Ralston | METR | About page, read Nov 24, 2026 |  |  | Named without an amount |  | Geoff Ralston |  | support named without an amount | About page, saved 2026-11-24 |  | METR About page, Funding section (copy saved 2026-11-24T12:53Z) | https://metr.org/about | Named by METR on its About page as one of "METR's many supporters", and in the funding update of 2026-08-14 among those who "supported METR over the years"; no amount or date. |
 | P47 | Supporters named without an amount | Dylan Field | METR | About page, read Nov 24, 2026 |  |  | Named without an amount |  | Dylan Field |  | support named without an amount | About page, saved 2026-11-24 |  | METR About page, Funding section (copy saved 2026-11-24T12:53Z) | https://metr.org/about | Named by METR on its About page as one of "METR's many supporters", and in the funding update of 2026-08-14 among those who "supported METR over the years"; no amount or date. |
 | P48 | Supporters named without an amount | Steve Newman | METR | About page, read Nov 24, 2026 |  |  | Named without an amount |  | Steve Newman |  | support named without an amount | About page, saved 2026-11-24 |  | METR About page, Funding section (copy saved 2026-11-24T12:53Z) | https://metr.org/about | Named by METR on its About page as one of "METR's many supporters", and in the funding update of 2026-08-14 among those who "supported METR over the years"; no amount or date. |
+| P72 | Work with AI companies | Anthropic | METR | September to December 2026 | 100000000 | USD | Use of its models, METR’s estimate |  | Anthropic | roughly $100M at public API prices (METR's estimate of model use) | free model access or computing credits | Sep 28, 2026 through Dec 11, 2026 | Assessment of misalignment in Anthropic models | METR, Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models, Dec 22 2026 | https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#setup-and-access | Use of Anthropic’s models at public prices, as METR estimates it; not cash. METR says it did not receive compensation for the assessment. |

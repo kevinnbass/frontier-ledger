@@ -1,4 +1,7 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
+bringGained('core.js');
 // Editorial views recalculate from the very same amounts and membership keys as the directories.
 const employeeRows=groups.get('employee'),pacRows=groups.get('pac'),lobbyRows=groups.get('lobbyist');
 const empDonors=descending(donors.filter(d=>d.channel==='employee'),d=>d.amount);
@@ -49,11 +52,11 @@ const storyDetails=[...studyDetails,
    'Public First Action and Public First appear in different records. Following the payer separates corporate announcements from personal checks.', '2025–26 filings'],
   ['timing','Contributions over time',`The month that accounts for ${pct(sep,totalsAll.employee)} of employee money`,
    'September 2026 stands out even in a year of record contributions for this study. Look inside the surge, month by month.', 'Oct 2022 – Nov 2026'],
-  ['lobbying','Lobbying & legislation',`${compact(sum(spend))} in lobbying expenses. Which bills show up?`,
-   'Quarterly reports show a rise in lobbying expenses. A separate set of disclosures identifies bills and links them to sponsors and cosponsors.', '2023–26 reports'],
+  ['lobbying','Lobbying & legislation',`${compact(sum(spend))} in lobbying expenses since January 2025. Which bills show up?`,
+   'Quarterly reports show a rise in lobbying expenses. A separate set of disclosures identifies bills and links them to sponsors and cosponsors.', 'Expenses 2025–26, bills 2023–26'],
   ['overlap','Reach in Congress',`${allThree.length} members appear in all ${titleNumber(channelOrder.length)} categories`,
    'The same member can show up in employee, PAC and lobbyist records. Counting each member once reveals how broadly the money reached.', 'Nov 26, 2026 roster'],
-  ['refunds','Inside the filings',`Why the employee total fell by ${cash(-sum(returned))}`,
+  ['refunds','Inside the filings',`${titleLead(returned.length)} reversals took ${cash(-sum(returned))} off the employee total`,
    `A failed transfer and ${titleNumber(returned.filter(r=>r.allocation!=='conduit').length)} refunds change ${titleNumber(unique(returned.map(r=>r.b)).length)} member profiles. Voids in the PAC records tell a different story.`, 'Filings through Nov 2026']
 ];
 const stories=storyDetails.map(([id,topic,title,description,period],index)=>({id,topic,title,description,period,index,search:norm([id,topic,title,description].join(' '))}));
@@ -62,7 +65,8 @@ const storyMap=indexBy(stories);
 const industryStories=['chips','frontier','pauses','activity','advocacy','evaluators'];
 const inIndustry=()=>SCOPES_ON&&pageScope()==='industry';
 const scopeStories=()=>inIndustry()?stories.filter(s=>industryStories.includes(s.id)):stories;
-const palette={dark:'#192c35',accent:'#c74b2c',faint:'#dfdcd0',blue:'#32618a',teal:'#35776e',red:'#bb452f',paper:'#faf8f0'};
+// the colors of the pictograms are those of the figures (style.css, :root)
+const palette={dark:'var(--ink)',accent:'var(--orange)',faint:'var(--pale)',blue:'var(--blue)',teal:'var(--teal)',red:'var(--orange)',paper:'var(--paper)'};
 function artSvg(id){
   const {dark,accent,faint,blue,teal,red,paper}=palette;
   const rect=(x,y,w,h,col,r=1)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${col}" rx="${r}"/>`;
@@ -89,7 +93,7 @@ function artSvg(id){
     parties:seats,
     identities:()=>repeat(2,i=>`<g transform="translate(${i?100:17} 24)"><rect width="64" height="73" fill="${paper}" stroke="${dark}" stroke-width="2"/>${dot(32,19,10,i?accent:dark)}${rect(14,31,36,8,i?accent:dark,4)}${repeat(3,j=>rect(9,47+j*7,46-j*5,2,dark))}</g>`)+dot(91,65,14,accent)+repeat(2,i=>line(85,62+i*6,97,62+i*6,paper,2.5))+line(87,71,95,59,paper,1.8),
     concentration:()=>repeat(empDonors.length,i=>dot(18.5+(i%14)*11,27+Math.floor(i/14)*11,i<halfGroup?4.35:3,i<halfGroup?accent:dark)),
-    seats:()=>repeat(10,k=>line(20,95-k*3.4,160,95-k*3.4,dark,1.1))+rect(20,58,140,41,'#eeeade')+
+    seats:()=>repeat(10,k=>line(20,95-k*3.4,160,95-k*3.4,dark,1.1))+rect(20,58,140,41,'var(--faint)')+
       dot(90,51,37,accent)+`<path d="M19 52 90 25 161 52Z" fill="${dark}"/>`+rect(19,54,142,4,dark)+repeat(7,i=>rect(28+i*19,61,10,28,dark))+rect(18,92,144,4,dark)+rect(14,98,152,3,dark),
     joint:()=>repeat(22,i=>`<path d="M12 ${59+i*.65}C85 ${59+i*.65} 101 ${31+i*.6} 164 ${31+i*.6}" stroke="${accent}" fill="none" stroke-width=".9"/>
       <path d="M12 ${61-i*.65}C85 ${61-i*.65} 101 ${86-i*.6} 164 ${86-i*.6}" stroke="${dark}" fill="none" stroke-width=".9"/>`),
@@ -109,7 +113,7 @@ function featureLink(story,full=false){
 function analysisPage(){
   setTitle('Analysis');
   return container(headline('Stories from the filings','Analysis','Explore the patterns behind the totals. Each story links to the members, records and methods used in the comparison.',inIndustry()?'':[link('ledger','Explore the filings','btn primary')])+
-    briefsTop()+releaseLine()+gallery()+briefsGroup()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
+    briefsTop()+releaseLine()+gallery()+briefsGroup()+briefsOther()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
 }
 const prose=(...para)=>`<div class="prose">${para.map(t=>`<p>${t}</p>`).join('')}</div>`;
 const subhead=title=>`<h2 class="story-heading">${esc(title)}</h2>`;
@@ -119,9 +123,10 @@ const memberText=(m,query={})=>anchor(mlink(typeof m==='string'?byKey.get(m):m,q
 const storyLink=(id,label)=>link('analysis/'+id,label||storyMap.get(id).title,'textlink');
 
 function rankRows(rows,{max=Math.max(...rows.map(r=>r.n)),c='employee',numbered=false}={}){
-  return `<div class="rank-rows ${c}">${rows.map((r,i)=>{
+  const said=r=>r.text||cash(r.n);
+  return `<div class="rank-rows ${c}" style="${barRoom(rows.map(said))}">${rows.map((r,i)=>{
     const inner=(numbered?marker(i+1):'')+`<div class="rank-label"><strong>${esc(r.name)}</strong>${r.sub?`<small>${esc(r.sub)}</small>`:''}</div>
-    <span class="chartbar" aria-hidden="true"><i style="width:${width(r.n,max)}"></i></span><b>${esc(r.text||cash(r.n))}</b>`;
+    ${barMark(r.n,max,esc(said(r)))}`;
     const cls='rank-row '+(numbered?'numbered ':'')+(r.cls||'');
     return r.href?anchor(r.href,inner,cls):`<div class="${cls}">${inner}</div>`;
   }).join('')}</div>`;
@@ -139,7 +144,7 @@ function partyStory(){
   const partiesTop=['D','R'].map(p=>`<section>${stamp(parties[p]+'s')+topList(ranking(partyGroups.get(p),c).slice(0,4),c)}</section>`).join('');
   return prose(`In the November roster, committees linked to Democrats account for <strong>${cash(demo)}</strong> of employee contributions. The Republican figure is <strong>${cash(rep)}</strong>. The difference is less than one third of one percent of the full employee total.`,
     `The number of recipients tells a different story. Employee money appears in the records of ${dd} Democrats and ${rd} Republicans. Among members with a positive balance, that works out to about ${cash(Math.round(demo/dd/100)*100)} per Democrat and ${cash(Math.round(rep/rd/100)*100)} per Republican.`)+
-    articleView('Dollars and reach by party',summary,`${fmtSourceDate(c)} · ${channelNotes[c]} Per-recipient figures divide net amounts by members with a positive balance. Select a party to open the matching profiles.`)+
+    articleView('Dollars and reach by party',summary,`${fmtSourceDate(c)} · ${channelNotes[c]} Shares are parts of ${cash(totalsAll[c])} in all. Per-recipient figures divide net amounts by members with a positive balance. Select a party to open the matching profiles.`)+
     subhead('The PAC and lobbyists lean toward the GOP')+
     prose(`Republicans account for ${pct(partyTally('R','pac'),totalsAll.pac,1)} of AnthroPAC disbursements and ${pct(partyTally('R','lobbyist'),totalsAll.lobbyist,1)} of the personal contributions from named lobbyists. The groups differ in size, the kinds of donors they include and the dates they cover.`,
       'The party labels come from each member’s November seat. Employee totals include joint fundraising amounts, some of which went to other participants.')+
@@ -158,7 +163,7 @@ function donorStory(){
   const reach=Array.from(groupBy(arr.flatMap(d=>d.items),'b').values()).filter(rs=>sum(rs)>0).length;
   const entries=arr.map(d=>({name:d.name,n:d.amount,sub:wordCount(d.recipients,'member')+' · '+wordCount(d.items.length,'record'),href:dlink(d)}));
   return prose(`The first ${halfGroup-1} employee donors, ranked by net contributions, account for ${pct(orderDonors(halfGroup-1),totalsAll.employee,1)}. Add ${esc(empDonors[halfGroup-1].name)} and the share crosses 50%. The remaining ${empDonors.length-halfGroup} donor groups account for the other ${pct(totalsAll.employee-orderDonors(halfGroup),totalsAll.employee,1)}.`)+
-    articleView('How many donors make up the total?',chart,'Each segment scales with the donor’s net amount. Figures use the study’s employee name groups and the November roster. Contributions dated '+chanThrough('employee')+chanRefunds('employee')+'.',select('top','Number of donors',choices,String(n)))+
+    articleView('How many donors make up the total?',chart,'Each segment scales with the donor’s net amount. Figures use the study’s employee name groups and the November roster. Contributions dated '+chanThrough('employee')+chanRefunds('employee')+`. The full total is ${cash(totalsAll.employee)}, of which ${cash(totalsAll.employee-orderDonors(halfGroup))} comes from the donor groups after the first ${titleNumber(halfGroup).toLowerCase()}.`,select('top','Number of donors',choices,String(n)))+
     subhead('One name reaches dozens of campaigns')+
     prose(`${anchor(dlink(top),esc(top.name),'textlink')} ranks first at ${cash(top.amount)} across ${top.recipients} members with a positive balance. The selected ${n===1?'donor appears':'donors appear'} in the net records of ${wordCount(reach,'distinct member')}. Counting each donor’s reach separately would count some members more than once.`)+
     articleView('Inside the selected group',rankRows(entries,{numbered:true}),'Open any contributor for reported names, affiliations and recipient committees. A record may represent one share of a joint gift. The study’s identity groupings can split or combine similar names.',select('top','Displayed donors',choices,String(n)))+
@@ -205,7 +210,7 @@ function jointStory(){
   const os=byKey.get('ossoff');
   const chart=`<div class="joint-leader">${face(leader,62)}<p><strong>${esc(leader.name)}</strong> leads on this measure at <b>${cash(value(leader))}</b>.</p></div>`+
     topList(ranked.slice(0,8),'employee',{value:m=>value(m)});
-  const slices=[['Member’s committees',observed,'employee'],['Party or other recipients',toOther,'pac'],['Untraced',gap,'muted-bar']];
+  const slices=[['Member’s committees',observed,'employee'],['Party or other recipients',toOther,'rest'],['Untraced',gap,'muted-bar']];
   return prose(`Start with ${memberText(p)}. Of the ${cash(p.totals.employee)} linked to his profile, ${cash(value(p,'joint'))} came through joint fundraising. The study traces ${cash(value(p,'owned'))} of the overall figure to his own committees. The study assigns part of the balance to other recipients. This edition leaves the rest untraced.`,
     `The same distinction matters for ${memberText(os)}. His profile shows ${cash(os.totals.employee)}, including ${cash(value(os,'joint'))} in joint fundraising. The study traces ${cash(value(os,'owned'))} to his own committees.`)+
     articleView('Change the definition',chart,'Eight largest balances among the November roster. “Direct” and “joint” describe the route of the contribution. The amount traced to a member’s committees can include both routes. Oct 2022 – Nov 2026.',select('measure','What is counted',options,measure))+
@@ -253,7 +258,7 @@ function timingStory(){
     <div class="vchart ${c}">${series}</div>${list.filter(x=>x.n<0).map(x=>caption(date(x.key)+' · '+cash(x.n)+' net as returns or voids outweighed payments.')).join('')}
     ${details('View monthly amounts',fieldList(list.filter(x=>x.items.length).map(x=>[date(x.key),link('ledger',cash(x.n)+' · '+wordCount(x.items.length,'record'),'textlink',{by:c,month:x.key}),true]))) }`;
   return prose(`Of the ${cash(totalsAll.employee)} in employee contributions, ${cash(sep)} appears in September 2026 alone. The study counts ${september.length} entries from ${unique(september.map(r=>r.donor)).length} employee groups that month. A joint gift may generate multiple entries.`)+
-    articleView('Giving by month',chart,'Select a bar to examine the entries. A blank month has no rows, which can include months outside the observation period. '+channelNotes[c])+
+    articleView('Giving by month',chart,'Select a bar to examine the entries. A blank month has no rows, which can include months outside the observation period. October and November 2026 are incomplete: later reports can add gifts. '+channelNotes[c])+
     subhead('Inside September')+prose(`The largest employee group by dollars that month was ${esc(filingRows[0].name)} at ${cash(filingRows[0].n)}. Across all years, ${anchor(dlink(empDonors[0]),empDonors[0].name,'textlink')} leads the employee ranking. A single month gives a different view of the contributors.`)+
     articleView('Six largest employee totals in September',rankRows(filingRows,{numbered:true}),'September 2026 · net of returns dated in that month. Use the donor links to see the underlying rows.')+
     sourceLinks([link('ledger','All September employee records','textlink',{by:'employee',month:'2026-09'}),storyLink('concentration','Donor concentration'),storyLink('refunds','Refund dates')]);
@@ -265,16 +270,16 @@ function lobbyingStory(){
   const metric=pick(metrics,query.metric,'reports');
   const n=b=>metric==='reports'?b.filings.length:b.backers.length;
   const ranked=descending(bills,n).slice(0,6).map(b=>({n:n(b),text:String(n(b)),name:b.bill,sub:b.title,href:href('bill/'+b.id)}));
-  const chart=rankRows(ordered.map(r=>({href:recordUrl(r),name:r.quarter,n:r.amount,sub:r.versions>1?wordCount(r.versions,'reported version'):''})),{c:'lobbyist'});
+  const chart=rankRows(ordered.map(r=>({href:recordUrl(r),name:r.quarter,n:r.amount,sub:r.versions>1?wordCount(r.versions,'reported version'):''})));
   const first=ordered[0],last=ordered.at(-1),q3=ordered[2];
   const most=descending(bills,b=>b.filings.length)[0];
   const all=Object.values(reports);
-  return prose(`Anthropic’s in-house lobbying expenses rose from ${cash(first.amount)} in the first quarter of 2025 to ${cash(last.amount)} in the third quarter of 2026. Compare the same quarter in consecutive years and expenses grew by ${pct(last.amount-q3.amount,q3.amount,1)}, from ${cash(q3.amount)}.`)+
-    articleView('Seven quarters of lobbying expenses',chart,'Select a quarter to open its LD-2 report. This series uses the latest filing available in the study for each quarter, so an amended report replaces the earlier amount.')+
+  return prose(`Anthropic’s in-house lobbying expenses rose from ${cash(first.amount)} in the first quarter of 2025 to ${cash(last.amount)} in the third quarter of 2026. Compare the same quarter in consecutive years and expenses grew by ${pct(last.amount-q3.amount,q3.amount,1)}, from ${cash(q3.amount)}. The total here starts in 2025. Anthropic’s own reports for 2024 add ${cash(sum(gov.reports.filter(r=>r.own&&r.q.startsWith('2024')),r=>r.usd)*100)}.`)+
+    articleView('Seven quarters of lobbying expenses',chart,'Anthropic includes payments to outside firms in its own expenses. The total excludes separate reports by those firms. Select a quarter to open its LD-2 report. This series uses the latest filing available in the study for each quarter, so an amended report replaces the earlier amount.')+
     subhead('What the lobbying reports name')+
     prose(`A separate review of in-house and outside lobbying reports from 2023 through 2026 links ${bills.length} numbered bills to ${all.length} reports. ${namedBillPeople.length} members on the November roster sponsored or cosponsored at least one. The same bill can appear in several filings.`,
       `${link('bill/'+most.id,most.bill+', the '+most.title,'textlink')}, appears in ${most.filings.length} reports and has ${most.backers.length} matched sponsors and cosponsors. The reports do not allocate lobbying expense to individual bills.`)+
-    articleView('Which bills appear most often?',rankRows(ranked,{c:'lobbyist'}),'Reports count distinct filing identifiers per bill. The member view counts sponsors and cosponsors in the November roster. '+billCaution,select('metric','Rank bills by',metrics,metric))+
+    articleView('Which bills appear most often?',rankRows(ranked),'Reports count distinct filing identifiers per bill. The member view counts sponsors and cosponsors in the November roster. '+billCaution,select('metric','Rank bills by',metrics,metric))+
     sourceLinks([link('bills','All numbered bills','textlink',{topic:'named'}),link('outside','Expense reports','textlink',{by:'expense'}),link('ledger','Lobbyists’ personal gifts','textlink',{by:'lobbyist'})]);
 }
 function overlapStory(){
@@ -286,7 +291,7 @@ function overlapStory(){
   const rep=allThree.filter(m=>m.party==='R').length;
   return prose(`The employee series reaches ${countedMembers.employee} members, AnthroPAC reaches ${countedMembers.pac} and lobbyists reach ${countedMembers.lobbyist}. Some of the same names recur. Together these records reach <strong>${totalCovered} distinct members</strong>, or ${pct(totalCovered,people.length,1)} of the study roster.`,
     `Among the ${allThree.length} members with a positive balance in every category, ${rep} are Republicans and ${allThree.length-rep} are Democrats. Another ${justLobby} have only lobbyist contributions in these records.`)+
-    articleView('Count each member once',rankRows(rows,{c:'pac'}),'The eight groups are mutually exclusive. Open a bar to see the full list. Each member belongs to the group in which they have positive balances after refunds and voids.')+
+    articleView('Count each member once',rankRows(rows),'The eight groups are mutually exclusive. Open a bar to see the full list. Each member belongs to the group in which they have positive balances after refunds and voids.')+
     subhead('Who is in each group?')+
     articleView(labels[chosen],peopleLinks(sorted(group,compareName)),'Members on Nov 26, 2026 · '+wordCount(group.length,'member')+'. '+zeroNote,select('group','Members included',labels,chosen))+
     sourceLinks([link('members','Member directory','textlink'),link('methodology','Coverage periods','textlink')]);
@@ -297,7 +302,7 @@ function refundsStory(){
   const refunds=descending(returned,r=>-r.amount).map(r=>({name:members.get(r.b).name,sub:date(r.date)+' · '+refundNames[r.refund],href:recordUrl(r),n:-r.amount,text:cash(r.amount)}));
   const earlier=sum(preReturns);
   const examples=`<div class="calc"><div><span>Original employee series</span><b>${cash(earlier)}</b></div><div><span>Four reversals</span><b>${cash(sum(returned))}</b></div>${lateRows.length?`<div><span>First filed Nov. 29 to Dec. 9, 2026</span><b>${cash(sum(lateRows))}</b></div>`:''}<div><span>Updated net</span><b>${cash(totalsAll.employee)}</b></div></div>`;
-  return prose(`The original employee table assigns ${cash(earlier)} to the November roster. Four reversals reduce it to ${cash(earlier+sum(returned))}.${lateRows.length?` ${wordCount(lateRows.length,'gift','gifts')} first filed in reports received Nov. 29 to Dec. 9, 2026 add ${cash(sum(lateRows))}, for ${cash(totalsAll.employee)}.`:''} Only three were returned by recipients. The largest reversal happened before the money could reach a campaign.`)+
+  return prose(`The original employee table assigns ${cash(earlier)} to the November roster. Four reversals reduce it to ${cash(earlier+sum(returned))}.${lateRows.length?` ${wordCount(lateRows.length,'gift','gifts')} first filed in reports received Nov. 29 to Dec. 9, 2026 add ${cash(sum(lateRows))}, for ${cash(totalsAll.employee)}.`:''} Of these four, three were returned by recipients. The largest reversal happened before the money could reach a campaign.`+(briefIs('blunt-rochester-refunds')?` Refunds that the study had already taken out are not here. ${memberText('bluntrochester')}’s campaign also received and returned gifts of other Anthropic employees in September 2026. ${link('analysis/blunt-rochester-refunds','See those refunds','textlink')}.`:'')+` Committees of ${['craig','carter','degette','gottheimer','krishnamoorthi','magaziner'].map(k=>memberText(k)).join(', ')} and ${memberText('pappas')} returned some employee gifts too, and only what they kept is counted. ${link('methodology','How returns were checked','textlink',{section:'returns'})}.`)+
     articleView('From published rows to net dollars',examples+rankRows(refunds),'Source · '+external(studyFile(sourcePaths.employee),'Original employee entries')+'. Select a refund to see its filing and possible related entries.')+
     subhead('The check that never arrived')+
     prose(`An earmark for ${memberText('bluntrochester')} appeared on the conduit’s Sept 20, 2026 report lines. A second entry on that same date reversed it. Matching identifiers link the entries. Treating the ${cash(-returned.find(r=>r.source==='conduit').amount)} as campaign money would leave out half the record.`,
@@ -345,7 +350,7 @@ function storyPage(s){
   return container(bread([['analysis','Analysis'],[null,s.topic]])+
     `<article class="story"><header><div>${stamp(s.topic)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.description)}</p>
     <div class="article-meta"><span>${esc(s.period)}</span>${shared('Copy story link')}</div></div>${artSvg(s.id)}</header>
-    <div class="article-body">${typeof pageCard==='function'?pageCard('analysis/'+s.id):''}${views[s.id]()}${note('The records describe documented activity and connections. They do not establish a motive or an effect on a decision. '+link('methodology','Read the methodology','textlink')+'.')}</div>
+    <div class="article-body">${typeof pageTop==='function'?pageTop('analysis/'+s.id,views[s.id]()):views[s.id]()}${note('The records describe documented activity and connections. They do not establish a motive or an effect on a decision. '+link('methodology','Read the methodology','textlink')+'.')}</div>
     </article><section>${band('More analysis',link('analysis','All stories','textlink'))}<div class="more-stories">${more.map(s=>featureLink(s)).join('')}</div></section>`);
 }
 
@@ -355,12 +360,12 @@ function employerStory(){
   const values={employee:Object.fromEntries(companies.map(c=>[c,employers.stats[c].amount])),...employers.totals};
   const field=pick(fields,query.measure,'employee'),metric=values[field];
   const label={
-    employee:'Net employee gifts to member-linked committees, Jan 2025 – Nov 2026. The last two months have incomplete coverage. Employer wording and subsidiary coverage differ.',
+    employee:'Net employee gifts to committees of members on the '+date(studyDate)+' roster, Jan 2025 – Nov 2026. The last two months have incomplete coverage. Employer wording and subsidiary coverage differ.',
     pac:'Member-linked contributions from the company PACs, including voids and returns. Jan 2025 through Nov 23, 2026. The study found a gap in Google PAC coverage for Oct 15–24, 2026.',
     super:'Individual receipts reported by FEC-classified super PACs, Jan 2025 through Nov 23, 2026. Hybrid PACs and joint fundraising memo entries are excluded.',
     lobbying:'In-house expenses, Jan 2025 – Sep 2026. Microsoft uses a different accounting method. Separately registered subsidiaries are outside the totals. Reported amounts are rounded.'
   };
-  const rows=descending(companies,c=>metric[c]).map(c=>({name:companyNames[c],n:metric[c],cls:c==='anthropic'?'employee':'pac',
+  const rows=descending(companies,c=>metric[c]).map(c=>({name:companyNames[c],n:metric[c],cls:c==='anthropic'?'employee':'rest',
     sub:field==='employee'?cash(employers.stats[c].median)+' median gift · '+count(employers.stats[c].names)+' names':''}));
   const arr=Object.entries(employers.stats);
   const g=employers.stats.google;
@@ -393,7 +398,7 @@ function postingStory(){
   const [first,second,last]=x.estimates;
   const h=(row,role=0)=>{
     const a=row.cells[role*2],b=row.cells[role*2+1];
-    return {n:a/(a+b),name:role?'Without employee gifts':'With employee gifts',cls:role?'pac':'employee',sub:a+' of '+(a+b)+' members',text:pct(a,a+b,1)};
+    return {n:a/(a+b),name:role?'Without employee gifts':'With employee gifts',cls:role?'rest':'employee',sub:a+' of '+(a+b)+' members',text:pct(a,a+b,1)};
   };
   const chart=x.estimates.map((r,i)=>`<section class="posting-row"><h3>${postMetrics[i]}</h3>
     ${rankRows([h(r),h(r,1)],{max:1})}
@@ -405,11 +410,11 @@ function postingStory(){
     prose(`Across both windows, ${h(combined[1]).text} of members with employee contributions posted criticism of Nvidia or Jensen Huang, compared with ${h(combined[1],1).text} of those without. But a member who never wrote about the topic also counted as someone who never criticized them.`,
       `Restrict the comparison to members who posted on the subject and the rates draw closer, to ${h(combined[2]).text} and ${h(combined[2],1).text}. The study’s topic includes Nvidia and Huang as well as advanced chip exports, diversion and smuggling involving China.`)+
     articleView('Change the time window',menu+`<p class="frame-intro">${dates[w]} · ${n} members in the study</p>`+chart,
-      'The first two comparisons include all covered members. The last includes only those who posted on the subject. Odds ratios compare the gift group with the group without gifts. Intervals come from the original study. Each bar runs from 0% to 100%.')+
+      'The first two comparisons include all covered members. The last includes only those who posted on the subject. Odds ratios compare the gift group with the group without gifts. Intervals come from the original study. The full width stands for 100%.')+
     subhead('Why the denominator matters')+
     prose(`In this view, ${h(first).sub} with gifts posted on the topic, as did ${h(first,1).sub} without gifts. That difference in participation changes the overall criticism rate. Among the posters, the 95% confidence interval for the odds ratio runs from ${last.lo.toFixed(2)} to ${last.hi.toFixed(2)}. It includes 1, the value for equal odds. It does not establish that the groups are identical.`,
       'The researchers added the participation comparison after seeing the first results. Members also differ in party, committee assignments and posting frequency. These comparisons cannot show that a gift changed a post. The study classified a post as critical or hostile only when both primary classifications agreed. The models received no donation data or separate author labels, though a post could identify its author.')+
-    postingByGiftSize()+
+    later(postingByGiftSize,{say:'Opening the gift brackets…',tall:560})+
     subhead('What went into the study')+
     prose('The first window covers all 533 members. Five lacked complete account coverage for the later window, so the hearing-week and pooled results cover 528. Collection ended just before 6:44:10 p.m. Central on December 4, 2026. The analysis keeps the original study’s frozen employee-gift indicator. The website’s later refund changes do not enter this comparison.',
       'The author also posted on the topic. Two collected posts quoted him. The study reports that setting them aside left the main member counts unchanged. '+external(studyFile('expected/author_posts_sensitivity.tsv'),'See that comparison')+'.')+

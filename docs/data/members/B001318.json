@@ -143,6 +143,151 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8622"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9948",
+        "congress": "119",
+        "bill": "H.R. 9948",
+        "title": "Addictive Design Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-27",
+        "last_act": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-07-27",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "B001318",
+        "sponsor": "Balint, Becca [D-VT-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9948",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9948.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6124",
+        "congress": "119",
+        "bill": "H.R. 6124",
+        "title": "End Rent Fixing Act of 2025",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-11-19",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2025-11-19",
+        "committee": "House Judiciary",
+        "sponsor_id": "B001318",
+        "sponsor": "Balint, Becca [D-VT-At Large]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/6124",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr6124.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8622",
+        "congress": "118",
+        "bill": "H.R. 8622",
+        "title": "Preventing the Algorithmic Facilitation of Rental Housing Cartels Act of 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-06-05",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2024-06-05",
+        "committee": "House Judiciary",
+        "sponsor_id": "B001318",
+        "sponsor": "Balint, Becca [D-VT-At Large]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8622",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr8622.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR8622/119-HR6124",
+        "congress": "118",
+        "old_id": "us-118-HR8622",
+        "old_bill": "H.R. 8622",
+        "old_title": "Preventing the Algorithmic Facilitation of Rental Housing Cartels Act of 2024",
+        "old_sponsor_id": "B001318",
+        "old_sponsor": "Rep. Balint, Becca [D-VT-At Large]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-06-05",
+        "new_id": "us-119-HR6124",
+        "new_bill": "H.R. 6124",
+        "new_title": "End Rent Fixing Act of 2025",
+        "new_sponsor_id": "B001318",
+        "new_sponsor": "Rep. Balint, Becca [D-VT-At Large]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-11-19",
+        "days_after": "320",
+        "found_by": "Reading",
+        "shared_percent": "38",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr8622",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/8622",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/6124"
+      },
+      {
+        "pair_id": "118-S3692/119-HR6124",
+        "congress": "118",
+        "old_id": "us-118-S3692",
+        "old_bill": "S. 3692",
+        "old_title": "Preventing the Algorithmic Facilitation of Rental Housing Cartels Act of 2024",
+        "old_sponsor_id": "W000779",
+        "old_sponsor": "Sen. Wyden, Ron [D-OR]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-01-30",
+        "new_id": "us-119-HR6124",
+        "new_bill": "H.R. 6124",
+        "new_title": "End Rent Fixing Act of 2025",
+        "new_sponsor_id": "B001318",
+        "new_sponsor": "Rep. Balint, Becca [D-VT-At Large]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-11-19",
+        "days_after": "320",
+        "found_by": "Reading",
+        "shared_percent": "38",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr8622",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3692",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/6124"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR8622",
+        "congress": "118",
+        "bill": "H.R. 8622",
+        "title": "Preventing the Algorithmic Facilitation of Rental Housing Cartels Act of 2024",
+        "sponsor_id": "B001318",
+        "sponsor": "Rep. Balint, Becca [D-VT-At Large]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 6124",
+        "first_id": "us-119-HR6124",
+        "first_day": "2025-11-19",
+        "days_after": "320",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/8622"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "B001318",
@@ -161,6 +306,15 @@
         "export_signed": "0",
         "first_signed": "2023-11-07",
         "rank_this_congress": "63"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "B001318",
+        "member": "Becca Balint",
+        "next": "stays",
+        "seat_id": "house-judiciary/B001318"
       }
     ],
     "ai-company-pac-payments": [
@@ -275,7 +429,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -289,7 +444,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -303,7 +459,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -317,7 +474,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -331,7 +489,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -346,7 +505,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -361,7 +521,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "no",
-        "vote_as_printed": "No"
+        "vote_as_printed": "No",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -395,6 +556,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "B001318",
+        "group": "Member",
+        "name": "Becca Balint",
+        "bioguide": "B001318",
+        "member_key": "balint",
+        "party": "D",
+        "members": "1",
+        "total_usd": "20500.00",
+        "direct_usd": "20500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "20500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -933,6 +1111,27 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916283141",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00836304/2032073/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00836304"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "B001318",
+        "member_key": "balint",
+        "member": "Becca Balint",
+        "party": "D",
+        "state": "VT",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10075825",
+        "report_type": "annual report",
+        "report_date": "2026-04-30",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075825.pdf"
       }
     ],
     "letter-signers": [

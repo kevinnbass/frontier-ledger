@@ -140,6 +140,54 @@
         "congress_url": "https://www.congress.gov/bill/117th-congress/senate-bill/3175"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-S4306",
+        "congress": "118",
+        "bill": "S. 4306",
+        "title": "Five AIs Act 2024",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-05-09",
+        "last_act": "Read twice and referred to the Committee on Foreign Relations.",
+        "last_act_day": "2024-05-09",
+        "committee": "Senate Foreign Relations",
+        "sponsor_id": "R000608",
+        "sponsor": "Rosen, Jacky [D-NV]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4306",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/s/BILLSTATUS-118s4306.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-S4306",
+        "congress": "118",
+        "bill": "S. 4306",
+        "title": "Five AIs Act 2024",
+        "sponsor_id": "R000608",
+        "sponsor": "Sen. Rosen, Jacky [D-NV]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/senate-bill/4306"
+      },
+      {
+        "measure_id": "us-117-S3175",
+        "congress": "117",
+        "bill": "S. 3175",
+        "title": "Advancing American Artificial Intelligence Innovation Act of 2021",
+        "sponsor_id": "R000608",
+        "sponsor": "Sen. Rosen, Jacky [D-NV]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "congress_url": "https://www.congress.gov/bill/117th-congress/senate-bill/3175"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "R000608",
@@ -158,6 +206,22 @@
         "export_signed": "3",
         "first_signed": "2018-09-25",
         "rank_this_congress": "237"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-commerce-science-and-transportation",
+        "bioguide": "R000608",
+        "member": "Jacky Rosen",
+        "next": "stays",
+        "seat_id": "senate-commerce-science-and-transportation/R000608"
+      },
+      {
+        "committee_id": "senate-armed-services",
+        "bioguide": "R000608",
+        "member": "Jacky Rosen",
+        "next": "stays",
+        "seat_id": "senate-armed-services/R000608"
       }
     ],
     "ai-company-pac-payments": [
@@ -728,7 +792,8 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -827,6 +892,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "R000608",
+        "group": "Member",
+        "name": "Jacky Rosen",
+        "bioguide": "R000608",
+        "member_key": "rosen",
+        "party": "D",
+        "members": "1",
+        "total_usd": "15600.00",
+        "direct_usd": "12300.00",
+        "joint_usd": "3300.00",
+        "own_committees_usd": "12300.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "3300.00"
       }
     ],
     "banking-comparison": [

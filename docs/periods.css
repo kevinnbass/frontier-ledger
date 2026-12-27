@@ -4,7 +4,7 @@
 .cp .page-intro .actions {padding-top:12px;max-width:100%}
 .cp .fields dt {overflow-wrap:anywhere}
 .cp .cp-bar {margin:0 0 16px;color:var(--muted);font-size:14px;line-height:1.9}
-.cp .cp-feature {background:var(--soft);border:1px solid var(--line);border-top:3px solid var(--teal);padding:clamp(16px,2.7vw,34px);border-radius:4px;margin:22px 0 12px}
+.cp .cp-feature {border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:20px 0;margin:22px 0 12px}
 .cp .cp-top {display:flex;align-items:center;justify-content:space-between;gap:6px 16px;flex-wrap:wrap}
 .cp .cp-top h2 {font-size:clamp(25px,3.1vw,39px);margin:8px 0 0}
 .cp .cp-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
@@ -18,7 +18,7 @@
 .cp .cp-file,.cp .cp-files,.cp .cp-warning {font-size:14px;line-height:1.7;color:var(--body)}
 .cp .cp-files {padding-inline-start:1.2rem;margin:14px 0}
 .cp .cp-files li+li {margin-top:6px}
-.cp .cp-warning {border-left:3px solid var(--orange);padding:3px 12px;grid-column:1/-1}
+.cp .cp-warning {border-top:1px solid var(--line);padding:8px 0 0;grid-column:1/-1}
 .cp .cp-feature .cp-warning {margin-top:14px}
 .cp .cp-feature .details {margin:13px 0 -10px;border-bottom:0}
 .cp .cp-list {border-top:1px solid #a0aca7;list-style:none;padding:0;margin-top:13px}
@@ -31,7 +31,7 @@
 .cp .cp-label a.textlink {display:inline;font:inherit}
 .cp .cp-range {font-size:15px;font-weight:510}
 .cp .cp-row .details {grid-column:1/-1;margin:0;border:0}
-.cp .cp-row .details summary {padding:4px 32px 4px 0;color:var(--teal);font-size:14px}
+.cp .cp-row .details summary {padding:4px 32px 4px 0;color:var(--accent);font-size:14px}
 .cp .cp-row .details summary:after {right:auto;margin-left:8px}
 .cp .cp-links {margin:16px 0 0}
 .cp .cp-filter .select {min-width:190px}
@@ -56,7 +56,6 @@
   .cp .page-intro .actions {padding-top:0}
 }
 @media (max-width:400px){
-  .cp .cp-feature {padding:16px 10px}
   .cp .cp-feature .cp-pair dd {font-size:4.1vw}
   .cp .cp-feature .cp-pair dt {font-size:13px}
   .cp .cp-top h2 {font-size:23px}

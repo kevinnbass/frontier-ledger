@@ -1,0 +1,341 @@
+{
+ "card": "government-shares-in-chip-companies",
+ "files_read": {
+  "data/tables/government-chip-stakes.csv": "320e2214209673c94560ab3c1359ade7d4894979a651008dadf89ea9e4f34e40",
+  "data/tables/chips-act-totals.csv": "b98feb5979b2dcaf897484306d3774363942e06766da471132e1ef22c7711ccc"
+ },
+ "texts": [
+  "Stakes and chip awards",
+  "The U.S. took stakes in at least nine companies with CHIPS Act awards",
+  "9",
+  "or more companies gave the government a stake for an award",
+  "Company",
+  "Shares given",
+  "Award money received",
+  "Intel",
+  "274,583,000",
+  "$7.865 billion",
+  "USA Rare Earth",
+  "16,132,790",
+  "None",
+  "GlobalFoundries",
+  "9,907,399",
+  "Not found",
+  "Rigetti Computing",
+  "7,739,938",
+  "None",
+  "D-Wave Quantum",
+  "7,095,721",
+  "None",
+  "Quantinuum",
+  "2,369,528",
+  "None",
+  "The table shows the six companies whose papers give a number of shares. None was found for I-Pulse, Crucible Metals and Vulcan Elements.",
+  "Company reports and government auditors, Aug. 27, 2025 to Sept. 30, 2026. At least four had received no award money by then; three of those had signed only that month. By December, 11 more had letters of intent.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "held": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "government-chip-stakes",
+   "rows": [
+    "intel",
+    "usa-rare-earth",
+    "i-pulse",
+    "crucible-metals",
+    "vulcan-elements",
+    "globalfoundries-quantum",
+    "rigetti",
+    "d-wave",
+    "quantinuum"
+   ],
+   "arithmetic": "distinct company over rows where {\"state\": \"stake received\"}"
+  },
+  "held_w": {
+   "value": 9,
+   "format": "words",
+   "shown": "nine",
+   "source": "government-chip-stakes",
+   "rows": [
+    "intel",
+    "usa-rare-earth",
+    "i-pulse",
+    "crucible-metals",
+    "vulcan-elements",
+    "globalfoundries-quantum",
+    "rigetti",
+    "d-wave",
+    "quantinuum"
+   ],
+   "arithmetic": "distinct company over rows where {\"state\": \"stake received\"}"
+  },
+  "none": {
+   "value": 4,
+   "format": "words",
+   "shown": "four",
+   "source": "government-chip-stakes",
+   "rows": [
+    "usa-rare-earth",
+    "rigetti",
+    "d-wave",
+    "quantinuum"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"stake received\", \"received_usd\": \"0\"}"
+  },
+  "new3": {
+   "value": 3,
+   "format": "words",
+   "shown": "three",
+   "source": "government-chip-stakes",
+   "rows": [
+    "rigetti",
+    "d-wave",
+    "quantinuum"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"stake received\", \"received_usd\": \"0\", \"day\": [\"2026-09-08\"]}"
+  },
+  "end": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "government-chip-stakes",
+   "rows": [
+    "usa-rare-earth",
+    "rigetti",
+    "d-wave",
+    "quantinuum"
+   ],
+   "arithmetic": "largest of received_by over rows where {\"state\": \"stake received\", \"received_usd\": \"0\"}"
+  },
+  "first": {
+   "value": "2025-08-27",
+   "format": "date",
+   "shown": "Aug. 27, 2025",
+   "source": "government-chip-stakes",
+   "rows": [
+    "intel",
+    "usa-rare-earth",
+    "i-pulse",
+    "crucible-metals",
+    "vulcan-elements",
+    "globalfoundries-quantum",
+    "rigetti",
+    "d-wave",
+    "quantinuum"
+   ],
+   "arithmetic": "smallest of day over rows where {\"state\": \"stake received\"}"
+  },
+  "loi": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "government-chip-stakes",
+   "rows": [
+    "kepler",
+    "helion",
+    "multibeam",
+    "infleqtion",
+    "commonwealth-fusion",
+    "extropic",
+    "vertical-semiconductor",
+    "sibelco",
+    "thintronics",
+    "obsidia",
+    "aeluma"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"letter of intent only\"}"
+  },
+  "paid": {
+   "value": "$13.1 billion",
+   "format": "raw",
+   "shown": "$13.1 billion",
+   "source": "chips-act-totals",
+   "rows": [
+    "paid-factories"
+   ],
+   "arithmetic": "the one value of amount_label over rows where {\"total_id\": \"paid-factories\"}"
+  },
+  "r1.company": {
+   "value": "Intel",
+   "format": "raw",
+   "shown": "Intel",
+   "source": "government-chip-stakes",
+   "rows": [
+    "intel"
+   ],
+   "arithmetic": "column company of row 1 in the table's order"
+  },
+  "r1.shares_label": {
+   "value": "274,583,000",
+   "format": "raw",
+   "shown": "274,583,000",
+   "source": "government-chip-stakes",
+   "rows": [
+    "intel"
+   ],
+   "arithmetic": "column shares_label of row 1 in the table's order"
+  },
+  "r1.received_label": {
+   "value": "$7.865 billion",
+   "format": "raw",
+   "shown": "$7.865 billion",
+   "source": "government-chip-stakes",
+   "rows": [
+    "intel"
+   ],
+   "arithmetic": "column received_label of row 1 in the table's order"
+  },
+  "r2.company": {
+   "value": "USA Rare Earth",
+   "format": "raw",
+   "shown": "USA Rare Earth",
+   "source": "government-chip-stakes",
+   "rows": [
+    "usa-rare-earth"
+   ],
+   "arithmetic": "column company of row 2 in the table's order"
+  },
+  "r2.shares_label": {
+   "value": "16,132,790",
+   "format": "raw",
+   "shown": "16,132,790",
+   "source": "government-chip-stakes",
+   "rows": [
+    "usa-rare-earth"
+   ],
+   "arithmetic": "column shares_label of row 2 in the table's order"
+  },
+  "r2.received_label": {
+   "value": "None",
+   "format": "raw",
+   "shown": "None",
+   "source": "government-chip-stakes",
+   "rows": [
+    "usa-rare-earth"
+   ],
+   "arithmetic": "column received_label of row 2 in the table's order"
+  },
+  "r3.company": {
+   "value": "GlobalFoundries",
+   "format": "raw",
+   "shown": "GlobalFoundries",
+   "source": "government-chip-stakes",
+   "rows": [
+    "globalfoundries-quantum"
+   ],
+   "arithmetic": "column company of row 3 in the table's order"
+  },
+  "r3.shares_label": {
+   "value": "9,907,399",
+   "format": "raw",
+   "shown": "9,907,399",
+   "source": "government-chip-stakes",
+   "rows": [
+    "globalfoundries-quantum"
+   ],
+   "arithmetic": "column shares_label of row 3 in the table's order"
+  },
+  "r3.received_label": {
+   "value": "Not found",
+   "format": "raw",
+   "shown": "Not found",
+   "source": "government-chip-stakes",
+   "rows": [
+    "globalfoundries-quantum"
+   ],
+   "arithmetic": "column received_label of row 3 in the table's order"
+  },
+  "r4.company": {
+   "value": "Rigetti Computing",
+   "format": "raw",
+   "shown": "Rigetti Computing",
+   "source": "government-chip-stakes",
+   "rows": [
+    "rigetti"
+   ],
+   "arithmetic": "column company of row 4 in the table's order"
+  },
+  "r4.shares_label": {
+   "value": "7,739,938",
+   "format": "raw",
+   "shown": "7,739,938",
+   "source": "government-chip-stakes",
+   "rows": [
+    "rigetti"
+   ],
+   "arithmetic": "column shares_label of row 4 in the table's order"
+  },
+  "r4.received_label": {
+   "value": "None",
+   "format": "raw",
+   "shown": "None",
+   "source": "government-chip-stakes",
+   "rows": [
+    "rigetti"
+   ],
+   "arithmetic": "column received_label of row 4 in the table's order"
+  },
+  "r5.company": {
+   "value": "D-Wave Quantum",
+   "format": "raw",
+   "shown": "D-Wave Quantum",
+   "source": "government-chip-stakes",
+   "rows": [
+    "d-wave"
+   ],
+   "arithmetic": "column company of row 5 in the table's order"
+  },
+  "r5.shares_label": {
+   "value": "7,095,721",
+   "format": "raw",
+   "shown": "7,095,721",
+   "source": "government-chip-stakes",
+   "rows": [
+    "d-wave"
+   ],
+   "arithmetic": "column shares_label of row 5 in the table's order"
+  },
+  "r5.received_label": {
+   "value": "None",
+   "format": "raw",
+   "shown": "None",
+   "source": "government-chip-stakes",
+   "rows": [
+    "d-wave"
+   ],
+   "arithmetic": "column received_label of row 5 in the table's order"
+  },
+  "r6.company": {
+   "value": "Quantinuum",
+   "format": "raw",
+   "shown": "Quantinuum",
+   "source": "government-chip-stakes",
+   "rows": [
+    "quantinuum"
+   ],
+   "arithmetic": "column company of row 6 in the table's order"
+  },
+  "r6.shares_label": {
+   "value": "2,369,528",
+   "format": "raw",
+   "shown": "2,369,528",
+   "source": "government-chip-stakes",
+   "rows": [
+    "quantinuum"
+   ],
+   "arithmetic": "column shares_label of row 6 in the table's order"
+  },
+  "r6.received_label": {
+   "value": "None",
+   "format": "raw",
+   "shown": "None",
+   "source": "government-chip-stakes",
+   "rows": [
+    "quantinuum"
+   ],
+   "arithmetic": "column received_label of row 6 in the table's order"
+  }
+ }
+}

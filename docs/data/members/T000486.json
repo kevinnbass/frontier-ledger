@@ -109,6 +109,47 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/3831"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-118-HR3831",
+        "congress": "118",
+        "bill": "H.R. 3831",
+        "title": "AI Disclosure Act of 2023",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-06-05",
+        "last_act": "Referred to the Subcommittee on Innovation, Data, and Commerce.",
+        "last_act_day": "2023-06-09",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "T000486",
+        "sponsor": "Torres, Ritchie [D-NY-15]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/3831",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr3831.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR3831",
+        "congress": "118",
+        "bill": "H.R. 3831",
+        "title": "AI Disclosure Act of 2023",
+        "sponsor_id": "T000486",
+        "sponsor": "Rep. Torres, Ritchie [D-NY-15]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "inside_law": "H.R. 815, Public Law 118-50",
+        "inside_law_percent": "36",
+        "inside_law_of": "Its own Congress",
+        "inside_law_day": "2024-04-24",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/3831"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "T000486",
@@ -127,6 +168,15 @@
         "export_signed": "2",
         "first_signed": "2021-02-05",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "T000486",
+        "member": "Ritchie Torres",
+        "next": "stays",
+        "seat_id": "house-financial-services/T000486"
       }
     ],
     "ai-company-pac-payments": [
@@ -168,7 +218,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -182,7 +233,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -196,7 +248,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -210,7 +263,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -224,7 +278,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -239,7 +294,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -254,7 +310,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -268,7 +325,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -282,7 +340,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -296,7 +355,28 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-03-11-pt1-PgE204-T000486",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-03-11",
+        "section": "Extensions of Remarks",
+        "bioguide": "T000486",
+        "member_key": "torres-ny",
+        "member": "Ritchie Torres",
+        "party": "D",
+        "state": "NY",
+        "mentions": "1",
+        "subject": "other",
+        "about": "tribute to a woman who trains older adults in technology",
+        "item_title": "HONORING MELISSA SIGMOND FOR WOMEN'S HISTORY MONTH",
+        "page": "E204",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-03-11-i45/html/CREC-2025-03-11-pt1-PgE204.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -558,6 +638,28 @@
         "other_usd": "0.00",
         "untraced_usd": "0.00",
         "records": "0"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "T000486",
+        "member_key": "torres-ny",
+        "member": "Ritchie Torres",
+        "party": "D",
+        "state": "NY",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services; Select Committee on China",
+        "report_id": "10078169",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078169.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

@@ -25,7 +25,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | type | meaning |
 | --- | --- | --- |
 | date | date | Date of the state-level entry as filed. |
-| source | string | Who gave: Individuals, Company, or Texas PAC. |
+| source | string | Who gave: Individuals, Company, or Texas PAC. Not in the table: four gifts, $1,135,000 in all, that GOPAC reports in 2026 from a giver named Anthropic at an address in Tallahassee, Fla. The other national groups list the company in San Francisco. Also not in it: $75,000 of Sept. 28, 2026, that ActBlue took in from Anthropic. Its report does not name the final receiver. |
 | category | string | Kind of state money: state politics, ballot measures, or Section 527. |
 | recipient | string | The recipient as filed. |
 | amount_usd | usd | Amount of the entry as filed; the giver's money, by source. |

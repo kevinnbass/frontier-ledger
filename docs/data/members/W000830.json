@@ -226,6 +226,103 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10042"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR11466",
+        "congress": "119",
+        "bill": "H.R. 11466",
+        "title": "To amend the Internal Revenue Code of 1986 to impose an excise tax on the sale of certain computer chips and to allow a credit for the purchase of products.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-12-15",
+        "last_act": "Referred to the House Committee on Ways and Means.",
+        "last_act_day": "2026-12-15",
+        "committee": "House Ways and Means",
+        "sponsor_id": "W000830",
+        "sponsor": "Whitesides, George [D-CA-27]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11466",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11466.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10719",
+        "congress": "119",
+        "bill": "H.R. 10719",
+        "title": "Protecting Kids from Human-Like Chatbots Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-10-01",
+        "last_act": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-10-01",
+        "committee": "House Energy and Commerce",
+        "sponsor_id": "W000830",
+        "sponsor": "Whitesides, George [D-CA-27]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10719",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10719.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10180",
+        "congress": "119",
+        "bill": "H.R. 10180",
+        "title": "Self-Improving AI Monitoring Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-08-27",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-08-27",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "W000830",
+        "sponsor": "Whitesides, George [D-CA-27]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10180",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10180.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10069",
+        "congress": "119",
+        "bill": "H.R. 10069",
+        "title": "Military Readiness Through Resilient Lands Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-08-06",
+        "last_act": "Referred to the Committee on Natural Resources, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
+        "last_act_day": "2026-08-06",
+        "committee": "House Natural Resources",
+        "sponsor_id": "W000830",
+        "sponsor": "Whitesides, George [D-CA-27]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10069",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10069.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10042",
+        "congress": "119",
+        "bill": "H.R. 10042",
+        "title": "Understanding AI in the Classroom Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-08-03",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-08-03",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "W000830",
+        "sponsor": "Whitesides, George [D-CA-27]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10042",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10042.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "W000830",
@@ -244,6 +341,22 @@
         "export_signed": "2",
         "first_signed": "2025-07-07",
         "rank_this_congress": "23"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "W000830",
+        "member": "George Whitesides",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/W000830"
+      },
+      {
+        "committee_id": "house-armed-services",
+        "bioguide": "W000830",
+        "member": "George Whitesides",
+        "next": "stays",
+        "seat_id": "house-armed-services/W000830"
       }
     ],
     "ai-company-pac-payments": [
@@ -621,7 +734,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -635,7 +749,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -649,7 +764,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -663,7 +779,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -677,7 +794,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -755,6 +873,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "W000830",
+        "group": "Member",
+        "name": "George Whitesides",
+        "bioguide": "W000830",
+        "member_key": "whitesides",
+        "party": "D",
+        "members": "1",
+        "total_usd": "28800.00",
+        "direct_usd": "3800.00",
+        "joint_usd": "25000.00",
+        "own_committees_usd": "14300.00",
+        "others_usd": "14500.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -1516,6 +1651,28 @@
         "fec_image_scope": "unavailable",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00834028/2040942/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00834028"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "W000830",
+        "member_key": "whitesides",
+        "member": "George Whitesides",
+        "party": "D",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Armed Services",
+        "report_id": "9116304",
+        "report_type": "annual report",
+        "report_date": "2026-08-12",
+        "how_read": "picture",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116304.pdf"
       }
     ],
     "letter-signers": [

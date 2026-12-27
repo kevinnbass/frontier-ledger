@@ -1,4 +1,7 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
+bringGained('core.js');
 // The AI industry side: Washington (seven tabs), the companies and one page a company. The tabs stand in core.js `sections`; a tab is drawn when
 // its tables are on the site and its name is not in INDUSTRY_HOLD. Every number on these pages is computed from the tables, never typed.
 const indT=name=>industryTable(name)?data.analyses.tables[name]:[];
@@ -30,7 +33,7 @@ const indStamp='AI industry  /  Washington';
 // Horizontal bars, the list the giving page already uses (.em-bars). items: {name,n,text,url,sub}
 function indBars(items,label){
   const high=Math.max(...items.map(x=>x.n),1);
-  return `<ol class="em-bars ind-bars" aria-label="${esc(label)}">${items.map(x=>`<li data-n="${x.n}"><span>${x.url?`<a class="textlink" href="${esc(x.url)}"${x.stay?' data-stay':''}>${esc(x.name)}</a>`:esc(x.name)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</span><b>${esc(x.text)}</b><span aria-hidden="true" class="em-track"><i style="width:${width(x.n,high)}"></i></span></li>`).join('')}</ol>`;
+  return `<ol class="rank-rows em-bars" style="${barRoom(items.map(x=>x.text))}" aria-label="${esc(label)}">${items.map(x=>`<li class="rank-row" data-n="${x.n}"><span class="rank-label">${x.url?`<a class="textlink" href="${esc(x.url)}"${x.stay?' data-stay':''}>${esc(x.name)}</a>`:esc(x.name)}${x.sub?` <small>${esc(x.sub)}</small>`:''}</span>${barMark(x.n,high,esc(x.text))}</li>`).join('')}</ol>`;
 }
 // One small column chart: a column a quarter, `high` the tallest value of all the charts drawn beside it, so heights compare
 function indColumns(values,high,alt){
@@ -85,7 +88,7 @@ const indOwn=r=>r.own_state==='amount'?cash(indCents(r.own_amount_usd)):`<span c
 // The bought or owned units whose reports count for a company, by the lobbying table's own column: with reports of their own, and named by outside firms
 let indUnitCache=null;
 const indUnits=name=>{
-  if(!indUnitCache){indUnitCache=new Map();for(const r of indT('ai-lobbying-filings'))if(r.unit!==r.company){
+  if(!indUnitCache){const filings=indT('ai-lobbying-filings');rowsNeeded([filings]);indUnitCache=new Map();for(const r of filings)if(r.unit!==r.company){
     if(!indUnitCache.has(r.company))indUnitCache.set(r.company,{own:[],firms:[]});
     const u=indUnitCache.get(r.company),k=r.filer==='unit of the company'?'own':'firms';for(const name of r.unit.split(' and '))if(!u[k].includes(name))u[k].push(name);}
     for(const u of indUnitCache.values()){u.own=sorted(u.own);u.firms=sorted(u.firms.filter(x=>!u.own.includes(x)));}}
@@ -123,6 +126,10 @@ const indDefenseTo=()=>indMax(indT('ai-contracts-by-agency').filter(r=>r.agency=
 const indContractsSpan=(say=date)=>{const end=indContractsTo(),d=indDefenseTo();return say('2020-10-01')+' to '+(d&&d<end?indUntil(d,[['other agencies',end]],say).replace(' (',' for Defense ('):say(end));};
 const indAgreementMonth=a=>longDate(a.announced.slice(0,7));
 const indAgreementText=a=>`Not in these records: a Defense Department agreement announced in ${indAgreementMonth(a)} with a ceiling of ${indRoundBig(indCents(a.ceiling_usd))}. A ceiling is the most that could be paid.`+(a.signed_usd?` The department’s notice says ${cash(indCents(a.signed_usd))} was committed at signing.`:'');
+// What the dated events on the government page say came after an agreement; today only Anthropic's has such events
+const indAgreementSince=c=>{if(c.con!=='Anthropic')return '';
+  const at=words=>gov.events.find(r=>r.kind==='dispute'&&r.text.startsWith(words)),risk=at('The Pentagon labels Anthropic a supply chain risk'),stopped=at('The Pentagon says it has stopped using Anthropic’s products'),month=r=>longDate(r.date.slice(0,7));
+  return risk&&stopped?`The department labeled Anthropic a supply chain risk in ${month(risk)} and said in ${month(stopped)} that it had stopped using its products. No record read here says what became of the agreement.`:'';};
 const indAgreementBlock=a=>note(esc(indAgreementText(a)))+links([external(a.official_url,'The department’s notice','textlink'),external(a.url,'The company’s announcement','textlink'),briefIs('ai-federal-contracts')?link('analysis/ai-federal-contracts','Federal contracts with AI companies','textlink'):'']);
 const indYearBars=(rows,end)=>indYears.map(y=>({name:'Fiscal '+y,sub:indQuarterEnd(y+' Q3')>end?'so far':'',n:indSum(rows,indFy(y)),text:indBig(indSum(rows,indFy(y)))}));
 function indContracts(){
@@ -154,7 +161,8 @@ const indChose='The report forms have no field for who decided a trade, so a tra
 // Both groups by one rule (tools/analyses_both46.py): people looked up, those with a trade, and the period of the comparison
 const indBoth=()=>{const P=indT('ai-stock-trades-people'),cover=data.analyses.sources['ai-stock-trades-congress-and-officials'].coverage,of=g=>{const all=P.filter(r=>r.person_group===g),rows=all.filter(r=>r.with_trade==='1'),add=k=>rows.reduce((n,r)=>n+Number(r[k]),0);
   return {all,rows,trades:add('trades'),late:add('late_trades'),receipt:add('late_by_receipt'),annual:add('only_in_annual_report'),blind:all.filter(r=>r.result==='cannot be told').length};};return {congress:of('Congress'),officials:of('Executive branch'),cover};};
-const indTradesFor=m=>industryOn('trades')?indT('member-ai-trades').filter(r=>r.bioguide===m.id):[];
+// a member without a trade is known before the table is here (data/first/held.js), so the page waits for nothing
+const indTradesFor=m=>industryOn('trades')&&!(indT('member-ai-trades').held&&!heldFacts().values['member-ai-trades'].bioguide.includes(m.id))?indT('member-ai-trades').filter(r=>r.bioguide===m.id):[];
 function indTrades(){
   const T=indT('member-ai-trades'),N=indT('member-trade-reports-not-read'),who=unique(T.map(r=>r.bioguide)),one=byKey.get(query.member);
   const rows=one?T.filter(r=>r.bioguide===one.id):T,{congress:cg,officials:ex,cover}=indBoth(),O=indT('officials-ai-trades').filter(r=>r.counted==='yes'&&r.report_kind==='trade report'),recent=T.filter(r=>r.transaction_date>=cover.trades_from),most=xs=>descending(xs,x=>x.n).filter((x,i,all)=>x.n>=all[Math.min(9,all.length-1)].n),offices=!one&&query.who==='officials';
@@ -226,7 +234,7 @@ const indOverlap=()=>industryOn('committees')&&indT('ai-political-committees').s
 const indTile=(path,number,label,end,q={})=>anchor(href(path,q),`<strong>${esc(number)}</strong><span>${esc(label)}</span><small>${esc(end)}</small>`,'ind-tile');
 function indOverview(){
   setTitle('AI companies in Washington');
-  const tiles=[];
+  const figures=()=>{const tiles=[];
   if(industryOn('committees')){const C=indT('ai-political-committees');tiles.push(indTile('industry/committees',indBig(indSum(C,'from_outside_usd')),'given to '+numberWord(C.length)+' political committees active on AI'+(indFunderOnly(C).length?', '+numberWord(indFunderOnly(C).length)+' of them listed only because of who funds them':''),'To '+indCommitteesTo(C)));}
   if(industryOn('lobbying')){const Q=indT('ai-lobbying-quarters'),last=unique(Q.map(r=>r.quarter)).sort().at(-1),now=Q.filter(r=>r.quarter===last&&r.company_kind!=='advocacy body'&&r.own_state==='amount');
     tiles.push(indTile('industry/lobbying',indBig(indSum(now,'own_amount_usd')),'in lobbying expenses reported by '+numberWord(now.length)+' AI and tech companies in one quarter',quarterWords(last)));}
@@ -235,12 +243,13 @@ function indOverview(){
   if(industryOn('trades')){const {congress:cg,officials:ex,cover}=indBoth(),ends=[...indTradeEnds(),['officials’',cover.index_read]],one=unique(ends.map(x=>x[1].slice(0,4))).length===1;
     tiles.push(indTile('industry/trades','At least '+count(cg.rows.length+ex.rows.length)+' people','reported trades in AI and chip companies since '+longDate(cover.trades_from)+': '+count(cg.rows.length)+' members of Congress and '+numberWord(ex.rows.length)+' senior officials',ends.map(([c,d],i)=>c+(i?'':' reports')+' to '+(one&&i<ends.length-1?date(d).replace(/, \d+$/,''):date(d))).join(', ')));}
   if(industryOn('hearings')){const H=indT('ai-hearings-all'),held=H.filter(r=>r.status==='listed');tiles.push(indTile('industry/hearings',count(held.length)+' hearings','in Congress on AI or chips since '+indMin(held,'year'),'To '+date(indMax(held,'date'))));}
-  const top=empAll()[0];tiles.push(indTile('industry/giving',indBig(Math.round(Number(top.dollars_usd)*100)),'in personal gifts from people linked to '+top.employer+', '+indRoundBig(indOneDonor())+' of it from one donor','Filings to '+empFact('filings_received_to')));
+  const top=empAll()[0];tiles.push(indTile('industry/giving',indBig(Math.round(Number(top.counted_once_usd)*100)),'in personal gifts from people linked to '+top.employer+', '+indRoundBig(indOneDonor())+' of it from one donor','Filings to '+empFact('filings_received_to')));
+  return `<nav class="ind-tiles" aria-label="Main figures">${tiles.join('')}</nav>`+
+    note('The tiles overlap and cannot be added.'+(indOverlap()?` A gift of ${indBig(indCents(empFact('first_two_lines_amount')))} from ${esc(empFact('first_two_lines_giver'))} is in two of them.`:''));};
   const story=id=>storyMap.get(id)?link('analysis/'+id,storyMap.get(id).title,'textlink'):'';
   return container(headline(indStamp,'AI companies in Washington','Official records on the money, lobbying, contracts, stock trades and hearings around the AI industry.')+
-    `<nav class="ind-tiles" aria-label="Main figures">${tiles.join('')}</nav>`+
-    note('The tiles overlap and cannot be added.'+(indOverlap()?` A gift of ${indBig(indCents(empFact('first_two_lines_amount')))} from ${esc(empFact('first_two_lines_giver'))} is in two of them.`:''))+
-    (industryOn('companies')?`<p class="ind-more">${link('companies','See the same records company by company','textlink')}</p>`:'')+industryCharts()+
+    (heldFacts()?.industryFigures??figures())+  // as the build drew them, without the tables they are counted from
+    (industryOn('companies')?`<p class="ind-more">${link('companies','See the same records company by company','textlink')}</p>`:'')+briefsNewest()+industryCharts()+
     `<nav class="reading-list" aria-label="More on the rules">${stamp('More on this side of the site')+links([link('release','Could a first release be stopped?','textlink'),link('chips','Chip exports to China','textlink'),link('bills',wordCount(laws.length,'bill')+' in Congress','textlink'),story('frontier'),story('evaluators'),link('methodology','How it is counted','textlink')])}</nav>`);
 }
 function quarterWords(q){const [y,n]=q.split(' Q');return ['January to March','April to June','July to September','October to December'][n-1]+' '+y;}
@@ -298,9 +307,9 @@ function companiesPage(){
   const inQ=c=>(f(c).lobby||[]).find(r=>r.quarter===last);
   const rows=sorted(list.filter(c=>matches(norm(c.name),query.q)),c=>c.name),lead=['anthropic','openai','google','microsoft','meta','amazon','nvidia','xai'];
   const shown=query.sort==='name'?rows:[...lead.map(k=>rows.find(c=>c.key===k)).filter(Boolean),...rows.filter(c=>!lead.includes(c.key))];
-  const flat=c=>({company:c.name,lobbying_quarter:last,own_lobbying_usd:inQ(c)?.own_amount_usd??'',employee_gifts_usd:f(c).giving[0]?.dollars_usd??'',committee_gifts_usd:f(c).gifts?.length?(indSum(f(c).gifts,'amount_usd')/100).toFixed(2):'',inaugural_gifts_usd:f(c).inaug.length?(sum(f(c).inaug)/100).toFixed(2):'',federal_contracts_usd:f(c).agency?.[0]?.total_usd??'',contracts_counted:f(c).agency?.[0]?.scope??'',defense_agreement_ceiling_usd:f(c).agency?indBeside().agreements[c.con]?.ceiling_usd??'':'',witness_places:f(c).people?.length??'',page:(briefData().base||'')+'#/company/'+c.key});
+  const flat=c=>({company:c.name,lobbying_quarter:last,own_lobbying_usd:inQ(c)?.own_amount_usd??'',employee_gifts_usd:f(c).giving[0]?.counted_once_usd??'',committee_gifts_usd:f(c).gifts?.length?(indSum(f(c).gifts,'amount_usd')/100).toFixed(2):'',inaugural_gifts_usd:f(c).inaug.length?(sum(f(c).inaug)/100).toFixed(2):'',federal_contracts_usd:f(c).agency?.[0]?.total_usd??'',contracts_counted:f(c).agency?.[0]?.scope??'',defense_agreement_ceiling_usd:f(c).agency?indBeside().agreements[c.con]?.ceiling_usd??'':'',witness_places:f(c).people?.length??'',page:(briefData().base||'')+'#/company/'+c.key});
   const cols=[...(last?[['Own lobbying, '+last,c=>!inQ(c)?out:inQ(c).own_state==='amount'?cash(indCents(inQ(c).own_amount_usd)):indCents(inQ(c).units_own_amount_usd)?cash(indCents(inQ(c).units_own_amount_usd))+`<small>By ${esc(indAnd(indUnitQuarter(c.lobby,last)))}</small>`:'<span class="muted">No own report</span>'+(indCents(inQ(c).firms_amount_usd)?`<small>Outside firms ${cash(indCents(inQ(c).firms_amount_usd))}</small>`:'')]]:[]),
-    ['Employees’ gifts',c=>f(c).giving.length?cash(indCents(f(c).giving[0].dollars_usd)):out],
+    ['Employees’ gifts',c=>f(c).giving.length?cash(indCents(f(c).giving[0].counted_once_usd)):out],
     ['Gift to 2025 inaugural',c=>f(c).inaug.length?cash(sum(f(c).inaug)):indBeside().searched[c.name]===''?none:indBeside().searched[c.name]?'<span class="muted">Not in this table</span>':out],
     ...(industryOn('contracts')?[['Contracts, all kinds',c=>!f(c).agency.length?out:(indCents(f(c).agency[0].total_usd)?cash(indCents(f(c).agency[0].total_usd)):none)+(c.con===c.name?'':`<small>${esc(c.con)} only</small>`)+(indCerner(c)?'<small>Includes Cerner throughout</small>':'')+(indBeside().agreements[c.con]?'<small>A Defense agreement is apart</small>':'')]]:[]),
     ...(industryOn('hearings')?[['Witness places',c=>f(c).people.length?count(f(c).people.length):none]]:[])];
@@ -363,7 +372,7 @@ function companyPage(c){
   }
   const g=f.giving[0];
   const pac=indPac(c),first=g&&g===empAll()[0]?indOneDonor():0;
-  b.push(indBlock('giving','Employees’ giving',g?empFact('period_from')+' to '+empFact('filings_received_to'):'',g?`<p class="ind-point"><strong data-total="${indCents(g.dollars_usd)}">${cash(indCents(g.dollars_usd))}</strong> in personal federal gifts from people whose employer or occupation entry names ${name}: ${count(+g.names)} combinations of name and ZIP code. These gifts are the donors’ own.${first?` ${indRoundBig(first)} of it came from one donor, ${esc(empFact('first_two_lines_giver'))}.`:''}</p>${pac?note(`This includes ${cash(pac)} given to ${name}’s own political committee, which is not shown on this page.`):''}${c.key==='anthropic'?note(`This counts gifts to every federal committee since ${esc(empFact('period_from'))}. The member ledger counts gifts tied to members of Congress since ${date(oldest)}: ${cash(totalsAll.employee)}.`):''}${links([link('analysis/giving-by-employer','All '+numberWord(empAll().length)+' employers','textlink'),link('industry/giving','How the gifts were matched','textlink')])}`:
+  b.push(indBlock('giving','Employees’ giving',g?empFact('period_from')+' to '+empFact('filings_received_to'):'',g?`<p class="ind-point"><strong data-total="${indCents(g.counted_once_usd)}">${cash(indCents(g.counted_once_usd))}</strong> in personal federal gifts from people whose employer or occupation entry names ${name}: ${count(+g.names)} combinations of name and ZIP code. These gifts are the donors’ own.${first?` ${indRoundBig(first)} of it came from one donor, ${esc(empFact('first_two_lines_giver'))}.`:''}</p>${pac?note(`This includes ${cash(pac)} given to ${name}’s own political committee, which is not shown on this page.`):''}${c.key==='anthropic'?note(`This counts gifts to every federal committee since ${esc(empFact('period_from'))}. The member ledger counts gifts tied to members of Congress since ${date(oldest)}: ${cash(totalsAll.employee)}.`):''}${links([link('analysis/giving-by-employer','All '+numberWord(empAll().length)+' employers','textlink'),link('industry/giving','How the gifts were matched','textlink')])}`:
     nothing(`${name} is not among the ${esc(numberWord(empAll().length))} employers of the giving study.`),f.giving.length));
   if(f.gifts){
     const C=indT('ai-political-committees'),when=indCommitteesSpan(C),pledge=indPledge(c);
@@ -379,7 +388,7 @@ function companyPage(c){
     const more=f.named.length?`<p class="ind-more">${link('industry/contracts',wordCount(text||late,'award')+' to other sellers '+((text||late)===1?'names':'name')+' its AI product'+(text&&late?', '+numberWord(late)+' more '+(late===1?'does':'do')+' in a later change':text?'':' in a later change'),'textlink',{group:'b',company:c.con})}</p>`:'';
     b.push(indBlock('contracts','Federal contracts',a?when:'',(!a?nothing(`${name} is not among the companies searched in the contract records.`):!indCents(a.total_usd)&&!awards.length?nothing(`None found under the company’s name in USAspending.gov, contract actions ${esc(when)}.`):
       `<p class="ind-point"><strong data-total="${indCents(a.total_usd)}">${cash(indCents(a.total_usd))}</strong> committed${c.con===c.name?'':' to '+esc(c.con)}. ${indEvery}</p>`+indBars(indYearBars([a],end),'Net obligations by fiscal year')+
-      (awards.length?indList('federal-contracts-'+c.key,awards,[['Award',r=>esc(clip(r.description||r.award_id,110))],['Agency',r=>esc(r.agency),'ind-text'],['Committed so far',r=>indMoney(indCents(r.obligated_usd)),'moneycol'],['Signed',r=>date(r.signed)],['Source',r=>external(r.url,'Award')]]):'')+(indContractNotes(c).length?note(esc(indContractNotes(c).join(' '))+(indCerner(c)?' '+indOwner('Cerner'):'')):''))+(deal?indAgreementBlock(deal):'')+more,awards.length,awards.length||(a&&indCents(a.total_usd))));
+      (awards.length?indList('federal-contracts-'+c.key,awards,[['Award',r=>esc(clip(r.description||r.award_id,110))],['Agency',r=>esc(r.agency),'ind-text'],['Committed so far',r=>indMoney(indCents(r.obligated_usd)),'moneycol'],['Signed',r=>date(r.signed)],['Source',r=>external(r.url,'Award')]]):'')+(indContractNotes(c).length?note(esc(indContractNotes(c).join(' '))+(indCerner(c)?' '+indOwner('Cerner'):'')):''))+(deal?indAgreementBlock(deal)+(indAgreementSince(c)?note(esc(indAgreementSince(c))+' '+link('government/timeline','The dated events','textlink')):''):'')+more,awards.length,awards.length||(a&&indCents(a.total_usd))));
   }
   if(f.people){
     const H=indT('ai-hearings-all').filter(r=>r.status==='listed'),when=date(indMin(H,'date'))+' to '+date(indMax(H,'date')),title=indexBy(H,'hearing_key');
@@ -406,16 +415,17 @@ function companyPlain(c){
     if(f.lobby.length&&(unit||printed.length||indUnits(c.lobby).firms.length||!rows.length&&f.firms.length))out.push(indLobbyNotes(c).join(' '));
     if(f.firms.length)out.push('Outside lobbying firms: '+f.firms.map(r=>r.firm+' ('+r.first_quarter+' to '+r.last_quarter+')').join('; ')+'.');
   }
-  out.push(f.giving.length?'Personal federal gifts of people whose employer or occupation entry names the company, '+empFact('period_from')+' to '+empFact('filings_received_to')+': '+cash(indCents(f.giving[0].dollars_usd))+'.'+(indPac(c)?' This includes '+cash(indPac(c))+' given to the company’s own political committee.':'')+(f.giving[0]===empAll()[0]?' '+indRoundBig(indOneDonor())+' of it came from one donor, '+empFact('first_two_lines_giver')+'.':''):'Not among the employers of the giving study.');
+  out.push(f.giving.length?'Personal federal gifts of people whose employer or occupation entry names the company, '+empFact('period_from')+' to '+empFact('filings_received_to')+': '+cash(indCents(f.giving[0].counted_once_usd))+'.'+(indPac(c)?' This includes '+cash(indPac(c))+' given to the company’s own political committee.':'')+(f.giving[0]===empAll()[0]?' '+indRoundBig(indOneDonor())+' of it came from one donor, '+empFact('first_two_lines_giver')+'.':''):'Not among the employers of the giving study.');
   if(f.gifts)out.push(f.gifts.length?'Its own gifts to the listed political committees: '+f.gifts.map(r=>cash(indCents(r.amount_usd))+' to '+r.committee+', given as '+r.donor).join('; ')+'.':'No gift under its name found in the reports of the listed political committees.'+(indPledge(c).text?' '+indPledge(c).text:''));
   if(f.inaug.length)out.push('Gifts to the 2025 inaugural committee: '+f.inaug.map(r=>inaugCash(r)+' on '+date(r.date)+(r.inKind?', in kind':'')+', filed by '+inaugFiled(r.name)).join('; ')+'.'+(indInaugNote(c)?' '+indInaugNote(c):''));
   if(f.agency){const a=f.agency[0];out.push(!a?'Not among the companies searched in the contract records.':indCents(a.total_usd)?'Federal contracts, net obligations, '+indContractsSpan(longDate)+': '+cash(indCents(a.total_usd))+'. '+[indEvery,...indContractNotes(c)].join(' '):'No federal contract found under the company’s name, '+indContractsSpan(longDate)+'.');
-    if(a&&indBeside().agreements[c.con])out.push(indAgreementText(indBeside().agreements[c.con]));}
+    if(a&&indBeside().agreements[c.con])out.push([indAgreementText(indBeside().agreements[c.con]),indAgreementSince(c)].filter(Boolean).join(' '));}
   if(f.people)out.push(f.people.length?'Witnesses at hearings on AI or chips: '+f.people.map(r=>r.witness+' ('+date(r.date)+', '+r.committee_short+')').join('; ')+'.'+(indWitnessNotes(c).length?' '+indWitnessNotes(c).join(' '):''):'No witness found at the listed hearings on AI or chips.'+(indWitnessNotes(c).length?' '+indWitnessNotes(c).join(' '):''));
   return out;
 }
 // ---------- the block on a member's profile ----------
-function memberTrades(m){
+const memberTrades=m=>later(()=>memberTradesDrawn(m),{say:'Opening the trades this member reported…',tall:150,with:['member-trade-reports-not-read']});
+function memberTradesDrawn(m){
   const T=indTradesFor(m);
   if(!T.length)return '';
   const by=k=>descending(Array.from(groupBy(T,k),([v,rs])=>[v,rs.length]),x=>x[1]),firms=by('company'),noted=T.filter(r=>r.manager_note).length,unread=indT('member-trade-reports-not-read').filter(r=>r.bioguide===m.id);
@@ -424,7 +434,7 @@ function memberTrades(m){
     ${caption('Owner as filed: '+by('owner').map(([v,n])=>esc(v)+' '+count(n)).join(', ')+'. From reports filed to '+longDate(indTradeSpan(m.chamber)||indMax(T,'report_date'))+'. '+indChose)}</section>`;
 }
 // ---------- search ----------
-const indSearchRows=()=>[...sectionNamed('industry').tabs.map(t=>({url:href(t.path),label:t.path==='industry'?'AI companies in Washington':t.label+' of the AI industry',sub:t.line(),search:norm(t.label+' AI industry Washington '+t.line())})),
+const indSearchRows=()=>heldFacts()?.industrySearch||[...sectionNamed('industry').tabs.map(t=>({url:href(t.path),label:t.path==='industry'?'AI companies in Washington':t.label+' of the AI industry',sub:t.line(),search:norm(t.label+' AI industry Washington '+t.line())})),
   ...indCompanies().map(c=>({url:href('company/'+c.key),label:c.name,sub:'Company page: lobbying, gifts, contracts and hearings',company:true,search:norm(c.name+' '+[c.lobby,c.con,c.inaug,...c.wit,c.also,...(c.facts.lobby?.length?[...indUnits(c.lobby).own,...indUnits(c.lobby).firms]:[]).filter(u=>!/ Corporate$/.test(u))].join(' ')+' company')}))];
 // typed as the beginning of a company's or page's name: then this group stands first (searchResults in app.js)
 const industryNamed=q=>norm(q).length>2&&indSearchRows().some(r=>norm(r.label).startsWith(norm(q)));

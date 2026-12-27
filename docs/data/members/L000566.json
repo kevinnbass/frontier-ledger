@@ -99,6 +99,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9914"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR9914",
+        "congress": "119",
+        "bill": "H.R. 9914",
+        "title": "Collaboration on Adversarial Threats and Security Risks Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-07-23",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2026-07-23",
+        "committee": "House Judiciary",
+        "sponsor_id": "L000566",
+        "sponsor": "Latta, Robert E. [R-OH-5]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9914",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9914.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000566",
@@ -117,6 +138,15 @@
         "export_signed": "7",
         "first_signed": "2020-08-28",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-energy-and-commerce",
+        "bioguide": "L000566",
+        "member": "Robert E. Latta",
+        "next": "stays",
+        "seat_id": "house-energy-and-commerce/L000566"
       }
     ],
     "ai-company-pac-payments": [
@@ -470,7 +500,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -484,7 +515,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -498,7 +530,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -512,7 +545,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -526,7 +560,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -541,7 +576,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -556,7 +592,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -570,7 +607,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -584,7 +622,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -598,7 +637,64 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-09-09-pt1-PgH5060-2-L000566",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2024-09-09",
+        "section": "House floor",
+        "bioguide": "L000566",
+        "member_key": "latta",
+        "member": "Robert E. Latta",
+        "party": "R",
+        "state": "OH",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "naming telecom firms with Chinese owners",
+        "item_title": "FOREIGN ADVERSARY COMMUNICATIONS TRANSPARENCY ACT",
+        "page": "H5060",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-09/html/CREC-2024-09-09-pt1-PgH5060-2.htm"
+      },
+      {
+        "speech_id": "CREC-2024-09-09-pt1-PgH5061-L000566",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2024-09-09",
+        "section": "House floor",
+        "bioguide": "L000566",
+        "member_key": "latta",
+        "member": "Robert E. Latta",
+        "party": "R",
+        "state": "OH",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "removing Chinese network equipment",
+        "item_title": "REMOVING OUR UNSECURE TECHNOLOGIES TO ENSURE RELIABILITY AND SECURITY ACT",
+        "page": "H5062",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-09/html/CREC-2024-09-09-pt1-PgH5061.htm"
+      },
+      {
+        "speech_id": "CREC-2025-04-28-pt1-PgH1661-L000566",
+        "name": "Huawei",
+        "kind": "company",
+        "date": "2025-04-28",
+        "section": "House floor",
+        "bioguide": "L000566",
+        "member_key": "latta",
+        "member": "Robert E. Latta",
+        "party": "R",
+        "state": "OH",
+        "mentions": "1",
+        "subject": "Chinese technology and security",
+        "about": "removing Chinese network equipment",
+        "item_title": "REMOVING OUR UNSECURE TECHNOLOGIES TO ENSURE RELIABILITY AND SECURITY ACT",
+        "page": "H1662",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-04-28/html/CREC-2025-04-28-pt1-PgH1661.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -766,6 +862,28 @@
         "group": "Energy and Commerce",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "L000566",
+        "member_key": "latta",
+        "member": "Robert E. Latta",
+        "party": "R",
+        "state": "OH",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Energy and Commerce",
+        "report_id": "10075087",
+        "report_type": "annual report",
+        "report_date": "2026-05-04",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075087.pdf"
       }
     ],
     "letter-signers": [

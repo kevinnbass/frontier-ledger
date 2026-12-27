@@ -6,7 +6,7 @@ One row is: One bill and one lobbying client whose federal reports print its num
 
 Note: Covers every bill outside the large packages and every bill in Anthropic’s reports. The clients of the other large packages are counted in ai-chip-bill-lobbying and not listed.
 
-- Rows: 12863
+- Rows: 12896
 - CSV: [ai-chip-bill-lobbying-clients.csv](ai-chip-bill-lobbying-clients.csv)
 - Key: `measure_id`, `client`
 - Shown on the site at: `#/analysis/lobbied-ai-bills`
@@ -16,7 +16,7 @@ Note: Covers every bill outside the large packages and every bill in Anthropic�
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| measure_id | ai-chip-bill-lobbying | measure_id | 12247 | 616 |
+| measure_id | ai-chip-bill-lobbying | measure_id | 12272 | 624 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -29,17 +29,18 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | string | Name used on this site: for a few bills the name the reports print, otherwise the title in the official status file. For S. 4707 and S. 4728 it is the short title in the text. |
 | client | string | Client as the register prints it, or the name this site uses for an AI or technology company, as of the day of the report. An organization with several entries stands under one name. The register’s entry X Corp. (formerly Twitter) stands as Twitter for 2022, X Corp. for 2023 and 2024 and xAI from 2025. |
 | quarters | integer | Quarters in which the client’s reports print the number. |
-| first_quarter | string | First quarter whose reports print the number. |
+| first_quarter | string | First quarter whose reports print the number. It can lie before the introduction, because a report counts if it was filed on or after that day. |
 | last_quarter | string | Last quarter whose reports print the number. Reports are covered through the third quarter of 2026. |
 | reports | integer | Reports that print the number and do not put another act’s title or subject beside it. An amended report counts once. Reports through 2025 are counted as posted by April 10, 2026, and those for 2026 by Dec. 14, 2026. |
 | report_url | url | Address of the latest report that names the bill for this client. |
 
 ## Rows
 
-First 20 of 12863 rows. The whole table is the CSV.
+First 20 of 12896 rows. The whole table is the CSV.
 
 | measure_id | bill | name | client | quarters | first_quarter | last_quarter | reports | report_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | TRUSTAGE | 7 | 2025 Q1 | 2026 Q3 | 7 | https://lda.gov/filings/public/filing/2e3342d3-139a-4479-9b89-991e1886fb4d/print/ |
 | us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | 3M COMPANY | 6 | 2025 Q2 | 2026 Q3 | 13 | https://lda.gov/filings/public/filing/c780c098-4077-4caa-9cdf-b18cb4dbb8a2/print/ |
 | us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | A.O. SMITH CORPORATION | 6 | 2025 Q2 | 2026 Q3 | 6 | https://lda.gov/filings/public/filing/2d19840d-6e85-4bbf-9240-968a8c223f90/print/ |
 | us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | ABBVIE INC. | 6 | 2025 Q2 | 2026 Q3 | 10 | https://lda.gov/filings/public/filing/e97206aa-df1d-4241-84ee-de8959ca6cd9/print/ |
@@ -59,4 +60,3 @@ First 20 of 12863 rows. The whole table is the CSV.
 | us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | AIR TRANSPORT ASSOCIATION OF AMERICA, INC. (D/B/A AIRLINES FOR AMERICA) | 6 | 2025 Q2 | 2026 Q3 | 16 | https://lda.gov/filings/public/filing/a37344dc-3859-47c8-b8b4-63c22ca85b21/print/ |
 | us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | AIRCRAFT OWNERS & PILOTS ASSOCIATION | 6 | 2025 Q2 | 2026 Q3 | 6 | https://lda.gov/filings/public/filing/2120521d-34de-4d24-88db-504961c6ecd7/print/ |
 | us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | ALASKA AIRLINES INC | 6 | 2025 Q2 | 2026 Q3 | 12 | https://lda.gov/filings/public/filing/c93b756c-4eed-4e6c-bd29-733da831b966/print/ |
-| us-119-HR1 | H.R. 1 | One Big Beautiful Bill Act | ALCOA CORP | 6 | 2025 Q2 | 2026 Q3 | 6 | https://lda.gov/filings/public/filing/43783042-a03b-49d3-b83b-7758e4339f97/print/ |

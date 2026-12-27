@@ -1,0 +1,622 @@
+{
+ "card": "ai-amendments-to-the-defense-bill",
+ "files_read": {
+  "data/tables/defense-bill-house-ai-amendments.csv": "ef921250440a8edd590d43cef24483ef28f90fa1fa0700ef4705deaa1c3f3876",
+  "data/tables/defense-bill-amendments-by-year.csv": "d95637207aa36a7bc8006b30d7ea9672fe5a0b821eaafa45fb1eee7131ca2dde"
+ },
+ "texts": [
+  "AI in the defense bill",
+  "Nine of 43 AI amendments to the defense bill cleared for the House floor",
+  "21%",
+  "of the AI amendments to the bill for 2027 were let through. Counted by the committee’s short summaries. For amendments on all subjects it was 23%.",
+  "AI amendments filed in the House, by fiscal year of the bill",
+  "Not let through or withdrawn",
+  "Let onto the floor",
+  "2",
+  "9",
+  "4",
+  "3",
+  "8",
+  "18",
+  "19",
+  "43",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026",
+  "2027",
+  "House Rules Committee, read Dec. 25, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "a27": {
+   "value": 9,
+   "format": "cwords",
+   "shown": "Nine",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2027-114",
+    "2027-172",
+    "2027-215",
+    "2027-521",
+    "2027-586",
+    "2027-704",
+    "2027-753",
+    "2027-1254",
+    "2027-1281"
+   ],
+   "arithmetic": "count of rows over rows where {\"fiscal_year\": \"2027\", \"about_ai\": \"Yes\", \"result\": \"Allowed\"}"
+  },
+  "f27": {
+   "value": 43,
+   "format": "int",
+   "shown": "43",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2027-114",
+    "2027-172",
+    "2027-215",
+    "2027-521",
+    "2027-586",
+    "2027-704",
+    "2027-753",
+    "2027-1254",
+    "2027-1281",
+    "2027-98",
+    "2027-115",
+    "2027-117",
+    "2027-152",
+    "2027-154",
+    "2027-174",
+    "2027-175",
+    "2027-233",
+    "2027-505",
+    "2027-581",
+    "2027-652",
+    "2027-731",
+    "2027-783",
+    "2027-790",
+    "2027-815",
+    "2027-833",
+    "2027-929",
+    "2027-934",
+    "2027-953",
+    "2027-964",
+    "2027-970",
+    "2027-972",
+    "2027-985",
+    "2027-1048",
+    "2027-1088",
+    "2027-1093",
+    "2027-1127",
+    "2027-1134",
+    "2027-1143",
+    "2027-1219",
+    "2027-1302",
+    "2027-1303",
+    "2027-1321",
+    "2027-1370"
+   ],
+   "arithmetic": "count of rows over rows where {\"fiscal_year\": \"2027\", \"about_ai\": \"Yes\"}"
+  },
+  "y27": {
+   "value": "2027",
+   "format": "raw",
+   "shown": "2027",
+   "source": "defense-bill-amendments-by-year",
+   "rows": [
+    "2027"
+   ],
+   "arithmetic": "the one value of fiscal_year over rows where {\"bill\": \"H.R. 8800\"}"
+  },
+  "sh": {
+   "value": "23",
+   "format": "raw",
+   "shown": "23",
+   "source": "defense-bill-amendments-by-year",
+   "rows": [
+    "2027"
+   ],
+   "arithmetic": "the one value of all_allowed_pct over rows where {\"fiscal_year\": \"2027\"}"
+  },
+  "sai": {
+   "value": "21",
+   "format": "raw",
+   "shown": "21",
+   "source": "defense-bill-amendments-by-year",
+   "rows": [
+    "2027"
+   ],
+   "arithmetic": "the one value of ai_allowed_pct over rows where {\"fiscal_year\": \"2027\"}"
+  },
+  "read": {
+   "value": "2026-12-25",
+   "format": "date",
+   "shown": "Dec. 25, 2026",
+   "source": "defense-bill-amendments-by-year",
+   "rows": [
+    "2027",
+    "2026",
+    "2025",
+    "2024",
+    "2023",
+    "2022",
+    "2021",
+    "2020"
+   ],
+   "arithmetic": "largest of read_on"
+  },
+  "y2020.year": {
+   "value": "2020",
+   "format": "year",
+   "shown": "2020",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2020-9",
+    "2020-620"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2020.n": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2020-9",
+    "2020-620"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2020"
+  },
+  "y2020.part": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2020-9",
+    "2020-620"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2021.year": {
+   "value": "2021",
+   "format": "year",
+   "shown": "2021",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2021-26",
+    "2021-139",
+    "2021-158",
+    "2021-372",
+    "2021-380",
+    "2021-386",
+    "2021-536",
+    "2021-621",
+    "2021-716"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2021.n": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2021-26",
+    "2021-139",
+    "2021-158",
+    "2021-372",
+    "2021-380",
+    "2021-386",
+    "2021-536",
+    "2021-621",
+    "2021-716"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2021"
+  },
+  "y2021.part": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2021-26",
+    "2021-139",
+    "2021-158",
+    "2021-372",
+    "2021-380",
+    "2021-386",
+    "2021-536",
+    "2021-621",
+    "2021-716"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2022.year": {
+   "value": "2022",
+   "format": "year",
+   "shown": "2022",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2022-182",
+    "2022-701",
+    "2022-705",
+    "2022-512"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2022.n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2022-182",
+    "2022-701",
+    "2022-705",
+    "2022-512"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2022"
+  },
+  "y2022.part": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2022-182",
+    "2022-701",
+    "2022-705"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2023.year": {
+   "value": "2023",
+   "format": "year",
+   "shown": "2023",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2023-139",
+    "2023-1163",
+    "2023-1073"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2023.n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2023-139",
+    "2023-1163",
+    "2023-1073"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2023"
+  },
+  "y2023.part": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2023-139",
+    "2023-1163"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2024.year": {
+   "value": "2024",
+   "format": "year",
+   "shown": "2024",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2024-17",
+    "2024-525",
+    "2024-1349",
+    "2024-52",
+    "2024-324",
+    "2024-1331",
+    "2024-1545",
+    "2024-1377"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2024.n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2024-17",
+    "2024-525",
+    "2024-1349",
+    "2024-52",
+    "2024-324",
+    "2024-1331",
+    "2024-1545",
+    "2024-1377"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2024"
+  },
+  "y2024.part": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2024-17",
+    "2024-525",
+    "2024-1349"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2025.year": {
+   "value": "2025",
+   "format": "year",
+   "shown": "2025",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2025-296",
+    "2025-553",
+    "2025-557",
+    "2025-610",
+    "2025-985",
+    "2025-1010",
+    "2025-1271",
+    "2025-160",
+    "2025-204",
+    "2025-261",
+    "2025-262",
+    "2025-298",
+    "2025-488",
+    "2025-584",
+    "2025-1131",
+    "2025-1347",
+    "2025-219",
+    "2025-1070"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2025.n": {
+   "value": 18,
+   "format": "int",
+   "shown": "18",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2025-296",
+    "2025-553",
+    "2025-557",
+    "2025-610",
+    "2025-985",
+    "2025-1010",
+    "2025-1271",
+    "2025-160",
+    "2025-204",
+    "2025-261",
+    "2025-262",
+    "2025-298",
+    "2025-488",
+    "2025-584",
+    "2025-1131",
+    "2025-1347",
+    "2025-219",
+    "2025-1070"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2025"
+  },
+  "y2025.part": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2025-296",
+    "2025-553",
+    "2025-557",
+    "2025-610",
+    "2025-985",
+    "2025-1010",
+    "2025-1271"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2026.year": {
+   "value": "2026",
+   "format": "year",
+   "shown": "2026",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2026-313",
+    "2026-478",
+    "2026-620",
+    "2026-621",
+    "2026-799",
+    "2026-1031",
+    "2026-58",
+    "2026-225",
+    "2026-233",
+    "2026-252",
+    "2026-281",
+    "2026-289",
+    "2026-438",
+    "2026-443",
+    "2026-472",
+    "2026-594",
+    "2026-775",
+    "2026-900",
+    "2026-1118"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2026.n": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2026-313",
+    "2026-478",
+    "2026-620",
+    "2026-621",
+    "2026-799",
+    "2026-1031",
+    "2026-58",
+    "2026-225",
+    "2026-233",
+    "2026-252",
+    "2026-281",
+    "2026-289",
+    "2026-438",
+    "2026-443",
+    "2026-472",
+    "2026-594",
+    "2026-775",
+    "2026-900",
+    "2026-1118"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2026"
+  },
+  "y2026.part": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2026-313",
+    "2026-478",
+    "2026-620",
+    "2026-621",
+    "2026-799",
+    "2026-1031"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  },
+  "y2027.year": {
+   "value": "2027",
+   "format": "year",
+   "shown": "2027",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2027-114",
+    "2027-172",
+    "2027-215",
+    "2027-521",
+    "2027-586",
+    "2027-704",
+    "2027-753",
+    "2027-1254",
+    "2027-1281",
+    "2027-98",
+    "2027-115",
+    "2027-117",
+    "2027-152",
+    "2027-154",
+    "2027-174",
+    "2027-175",
+    "2027-233",
+    "2027-505",
+    "2027-581",
+    "2027-652",
+    "2027-731",
+    "2027-783",
+    "2027-790",
+    "2027-815",
+    "2027-833",
+    "2027-929",
+    "2027-934",
+    "2027-953",
+    "2027-964",
+    "2027-970",
+    "2027-972",
+    "2027-985",
+    "2027-1048",
+    "2027-1088",
+    "2027-1093",
+    "2027-1127",
+    "2027-1134",
+    "2027-1143",
+    "2027-1219",
+    "2027-1302",
+    "2027-1303",
+    "2027-1321",
+    "2027-1370"
+   ],
+   "arithmetic": "year of fiscal_year_ends"
+  },
+  "y2027.n": {
+   "value": 43,
+   "format": "int",
+   "shown": "43",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2027-114",
+    "2027-172",
+    "2027-215",
+    "2027-521",
+    "2027-586",
+    "2027-704",
+    "2027-753",
+    "2027-1254",
+    "2027-1281",
+    "2027-98",
+    "2027-115",
+    "2027-117",
+    "2027-152",
+    "2027-154",
+    "2027-174",
+    "2027-175",
+    "2027-233",
+    "2027-505",
+    "2027-581",
+    "2027-652",
+    "2027-731",
+    "2027-783",
+    "2027-790",
+    "2027-815",
+    "2027-833",
+    "2027-929",
+    "2027-934",
+    "2027-953",
+    "2027-964",
+    "2027-970",
+    "2027-972",
+    "2027-985",
+    "2027-1048",
+    "2027-1088",
+    "2027-1093",
+    "2027-1127",
+    "2027-1134",
+    "2027-1143",
+    "2027-1219",
+    "2027-1302",
+    "2027-1303",
+    "2027-1321",
+    "2027-1370"
+   ],
+   "arithmetic": "count of rows where fiscal_year_ends is in 2027"
+  },
+  "y2027.part": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "defense-bill-house-ai-amendments",
+   "rows": [
+    "2027-114",
+    "2027-172",
+    "2027-215",
+    "2027-521",
+    "2027-586",
+    "2027-704",
+    "2027-753",
+    "2027-1254",
+    "2027-1281"
+   ],
+   "arithmetic": "count of those rows where {\"result\": \"Allowed\"}"
+  }
+ }
+}

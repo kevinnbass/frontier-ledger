@@ -131,6 +131,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5417"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-S5417",
+        "congress": "119",
+        "bill": "S. 5417",
+        "title": "AI Emergency Button Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-09-16",
+        "last_act": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+        "last_act_day": "2026-09-16",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "sponsor_id": "K000393",
+        "sponsor": "Kennedy, John [R-LA]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5417",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5417.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "K000393",
@@ -149,6 +170,29 @@
         "export_signed": "8",
         "first_signed": "2019-09-26",
         "rank_this_congress": "128"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-judiciary",
+        "bioguide": "K000393",
+        "member": "John Kennedy",
+        "next": "stays",
+        "seat_id": "senate-judiciary/K000393"
+      },
+      {
+        "committee_id": "senate-banking-housing-and-urban-affairs",
+        "bioguide": "K000393",
+        "member": "John Kennedy",
+        "next": "stays",
+        "seat_id": "senate-banking-housing-and-urban-affairs/K000393"
+      },
+      {
+        "committee_id": "senate-appropriations",
+        "bioguide": "K000393",
+        "member": "John Kennedy",
+        "next": "stays",
+        "seat_id": "senate-appropriations/K000393"
       }
     ],
     "ai-company-pac-payments": [
@@ -263,7 +307,100 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2024-06-17-pt1-PgS4118-3-K000393",
+        "name": "Google",
+        "kind": "company",
+        "date": "2024-06-17",
+        "section": "Senate floor",
+        "bioguide": "K000393",
+        "member_key": "kennedy",
+        "member": "John Kennedy",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "where people get their news",
+        "item_title": "MEDIA",
+        "page": "S4118",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-06-17/html/CREC-2024-06-17-pt1-PgS4118-3.htm"
+      },
+      {
+        "speech_id": "CREC-2025-03-04-pt1-PgS1477-2-K000393",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-03-04",
+        "section": "Senate floor",
+        "bioguide": "K000393",
+        "member_key": "kennedy",
+        "member": "John Kennedy",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "public money for radio and television",
+        "item_title": "PROVIDING FOR CONGRESSIONAL DISAPPROVAL UNDER CHAPTER 8 OF TITLE 5, UNITED STATES CODE, OF THE RULE SUBMITTED BY THE INTERNAL REVENUE SERVICE RELATING TO \"GROSS PROCEEDS REPORTING BY BROKERS THAT...",
+        "page": "S1485",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-03-04/html/CREC-2025-03-04-pt1-PgS1477-2.htm"
+      },
+      {
+        "speech_id": "CREC-2026-04-15-pt1-PgS1772-K000393",
+        "name": "Google",
+        "kind": "company",
+        "date": "2026-04-15",
+        "section": "Senate floor",
+        "bioguide": "K000393",
+        "member_key": "kennedy",
+        "member": "John Kennedy",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "small business and prices",
+        "item_title": "INFLATION",
+        "page": "S1772",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-04-15/html/CREC-2026-04-15-pt1-PgS1772.htm"
+      },
+      {
+        "speech_id": "CREC-2026-04-15-pt1-PgS1772-K000393",
+        "name": "Meta",
+        "kind": "company",
+        "date": "2026-04-15",
+        "section": "Senate floor",
+        "bioguide": "K000393",
+        "member_key": "kennedy",
+        "member": "John Kennedy",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "other",
+        "about": "small business and prices",
+        "item_title": "INFLATION",
+        "page": "S1772",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-04-15/html/CREC-2026-04-15-pt1-PgS1772.htm"
+      },
+      {
+        "speech_id": "CREC-2026-09-16-pt1-PgS4747-K000393",
+        "name": "ChatGPT",
+        "kind": "product",
+        "date": "2026-09-16",
+        "section": "Senate floor",
+        "bioguide": "K000393",
+        "member_key": "kennedy",
+        "member": "John Kennedy",
+        "party": "R",
+        "state": "LA",
+        "mentions": "1",
+        "subject": "AI rules and risks",
+        "about": "risks of AI models",
+        "item_title": "PROTECT COLLEGE SPORTS ACT OF 2026--Motion to Proceed",
+        "page": "S4751",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-16/html/CREC-2026-09-16-pt1-PgS4747.htm"
       }
     ],
     "ai-stock-trades-by-seat": [

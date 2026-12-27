@@ -87,6 +87,27 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR7896",
+        "congress": "119",
+        "bill": "H.R. 7896",
+        "title": "NOAA Global Ocean Monitoring and Observing Research Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-03-12",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2026-03-12",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "A000380",
+        "sponsor": "Amo, Gabe [D-RI-1]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7896",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7896.xml",
+        "unfinished": "yes"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "A000380",
@@ -105,6 +126,22 @@
         "export_signed": "6",
         "first_signed": "2024-06-11",
         "rank_this_congress": "191"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "A000380",
+        "member": "Gabe Amo",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/A000380"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "A000380",
+        "member": "Gabe Amo",
+        "next": "stays",
+        "seat_id": "house-foreign-affairs/A000380"
       }
     ],
     "ai-company-pac-payments": [
@@ -795,7 +832,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -809,7 +847,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -823,7 +862,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -837,7 +877,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -851,7 +892,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -866,7 +908,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -881,7 +924,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -965,6 +1009,23 @@
         "last_item": "2026-08-25",
         "files": "2013792",
         "filing_urls": "https://docquery.fec.gov/dcdev/posted/2013792.fec"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "A000380",
+        "group": "Member",
+        "name": "Gabe Amo",
+        "bioguide": "A000380",
+        "member_key": "amo",
+        "party": "D",
+        "members": "1",
+        "total_usd": "29500.00",
+        "direct_usd": "29500.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "29500.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "bill-roles": [
@@ -2141,6 +2202,28 @@
         "fec_image_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909221140",
         "fec_report_url": "https://docquery.fec.gov/cgi-bin/forms/C00838060/2024582/",
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00838060"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "A000380",
+        "member_key": "amo",
+        "member": "Gabe Amo",
+        "party": "D",
+        "state": "RI",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Foreign Affairs",
+        "report_id": "10076093",
+        "report_type": "annual report",
+        "report_date": "2026-05-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076093.pdf"
       }
     ],
     "ld-checks": [

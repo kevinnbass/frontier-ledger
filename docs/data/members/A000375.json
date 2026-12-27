@@ -54,6 +54,27 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR1",
+        "congress": "119",
+        "bill": "H.R. 1",
+        "title": "An act to provide for reconciliation pursuant to title II of H. Con. Res. 14.",
+        "broad": "yes",
+        "yearly": "no",
+        "result": "Became law",
+        "introduced": "2025-05-20",
+        "last_act": "Became Public Law No: 119-21.",
+        "last_act_day": "2025-07-04",
+        "committee": "House Budget",
+        "sponsor_id": "A000375",
+        "sponsor": "Arrington, Jodey C. [R-TX-19]",
+        "sponsor_next": "not in the next Congress",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1.xml",
+        "unfinished": "no"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "A000375",
@@ -72,6 +93,15 @@
         "export_signed": "6",
         "first_signed": "2021-09-10",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-ways-and-means",
+        "bioguide": "A000375",
+        "member": "Jodey C. Arrington",
+        "next": "not in the next Congress",
+        "seat_id": "house-ways-and-means/A000375"
       }
     ],
     "ai-company-pac-payments": [
@@ -162,7 +192,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -176,7 +207,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -190,7 +222,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -204,7 +237,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -218,7 +252,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -233,7 +268,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -248,7 +284,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -262,7 +299,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -276,7 +314,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -290,7 +329,26 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "A000375",
+        "member_key": "arrington",
+        "member": "Jodey C. Arrington",
+        "party": "R",
+        "state": "TX",
+        "voted_no": "1",
+        "voted_yes": "5",
+        "votes_cast": "6",
+        "did_not_vote": "1",
+        "shortcut_no": "103",
+        "shortcut_votes_cast": "623",
+        "shortcut_no_pct": "16.5",
+        "no_on": "AI Training Act",
+        "no_on_bills": "S. 2551"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -393,6 +451,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "A000375",
+        "member_key": "arrington",
+        "member": "Jodey C. Arrington",
+        "party": "R",
+        "state": "TX",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10083130",
+        "report_type": "amendment",
+        "report_date": "2026-10-27",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10083130.pdf"
       }
     ],
     "members-by-employers": [

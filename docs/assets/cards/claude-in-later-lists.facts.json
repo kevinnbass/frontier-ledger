@@ -1,19 +1,17 @@
 {
  "card": "claude-in-later-lists",
  "files_read": {
-  "data/tables/claude-entries-in-later-lists.csv": "11bd64ba2d437febb143c98bdeedd2728458c46910f3d8c3d7abc011fc048412",
-  "data/tables/government-timeline.csv": "71626e263b293f253a36b88613b901d506cc7b651b1717c3a31b6542a036d142",
+  "data/tables/claude-entries-in-later-lists.csv": "5e8cf5075c3534604a26f1f853ef2eb3a33e9fb53706eb39b17033443e633048",
+  "data/tables/government-timeline.csv": "b2e1ca16a960b65f6e4855dcb56e2665c0b3406a9aefc96a9cfe688744a56294",
   "data/tables/agency-ai-inventories.csv": "318423626fe07429498f840bb54d3d0f4dc92dbc5c1ab40792c4e4409ad5c9f2",
-  "data/tables/claude-order-and-list-dates.csv": "22f365ed1190774547dc8ffaba26dda2201ad7ba8b5cf63ee01723bcfff69b28"
+  "data/tables/claude-order-and-list-dates.csv": "162ed8a68229bab940c4948c2388a6de04f58f9266d3fe6e49c8a2ba776baf03"
  },
  "texts": [
   "AI in federal agencies",
-  "Mentions of Claude are unchanged in six updated lists of 2025 AI uses",
-  "15 of 15",
+  "Mentions of Claude are unchanged in five updated lists of 2025 AI uses",
+  "9 of 9",
   "mentions still stand, word for word, in the lists that agencies updated",
   "Mentions of Claude in each updated list",
-  "State",
-  "6",
   "Energy",
   "3",
   "Homeland Security",
@@ -30,9 +28,9 @@
  ],
  "facts": {
   "still": {
-   "value": 15,
+   "value": 9,
    "format": "int",
-   "shown": "15",
+   "shown": "9",
    "source": "claude-entries-in-later-lists",
    "rows": [
     "2025-75",
@@ -43,20 +41,14 @@
     "2025-2049",
     "2025-2305",
     "2025-2591",
-    "2025-3266",
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
+    "2025-3266"
    ],
    "arithmetic": "count of rows over rows where {\"list_status\": \"Newer list posted\", \"still_listed\": \"true\"}"
   },
   "men": {
-   "value": 15,
+   "value": 9,
    "format": "int",
-   "shown": "15",
+   "shown": "9",
    "source": "claude-entries-in-later-lists",
    "rows": [
     "2025-75",
@@ -67,13 +59,7 @@
     "2025-2049",
     "2025-2305",
     "2025-2591",
-    "2025-3266",
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
+    "2025-3266"
    ],
    "arithmetic": "count of rows over rows where {\"list_status\": \"Newer list posted\"}"
   },
@@ -101,13 +87,7 @@
     "2025-2049",
     "2025-2305",
     "2025-2591",
-    "2025-3266",
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
+    "2025-3266"
    ],
    "arithmetic": "smallest of list_saved over rows where {\"list_status\": \"Newer list posted\"}"
   },
@@ -125,20 +105,14 @@
     "2025-2049",
     "2025-2305",
     "2025-2591",
-    "2025-3266",
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
+    "2025-3266"
    ],
    "arithmetic": "largest of list_saved over rows where {\"list_status\": \"Newer list posted\"}"
   },
   "agencies": {
-   "value": 6,
+   "value": 5,
    "format": "words",
-   "shown": "six",
+   "shown": "five",
    "source": "claude-entries-in-later-lists",
    "rows": [
     "2025-75",
@@ -149,13 +123,7 @@
     "2025-2049",
     "2025-2305",
     "2025-2591",
-    "2025-3266",
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
+    "2025-3266"
    ],
    "arithmetic": "distinct agency over rows where {\"list_status\": \"Newer list posted\"}"
   },
@@ -293,9 +261,9 @@
    "arithmetic": "the one value of date over rows where {\"event_key\": \"court-2026-03-26\"}"
   },
   "n": {
-   "value": 6,
+   "value": 5,
    "format": "int",
-   "shown": "6",
+   "shown": "5",
    "source": "claude-entries-in-later-lists",
    "rows": [
     "2025-75",
@@ -306,77 +274,11 @@
     "2025-2049",
     "2025-2305",
     "2025-2591",
-    "2025-3266",
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
+    "2025-3266"
    ],
    "arithmetic": "count of distinct agency"
   },
   "bar1.label": {
-   "value": "Department of State",
-   "format": "raw",
-   "shown": "Department of State",
-   "source": "claude-entries-in-later-lists",
-   "rows": [
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
-   ],
-   "arithmetic": "value of agency, rank 1 by size"
-  },
-  "bar1.words": {
-   "value": "State",
-   "format": "raw",
-   "shown": "State",
-   "source": "claude-entries-in-later-lists",
-   "rows": [
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
-   ],
-   "arithmetic": "the words the spec gives agency value Department of State"
-  },
-  "bar1.value": {
-   "value": 6,
-   "format": "int",
-   "shown": "6",
-   "source": "claude-entries-in-later-lists",
-   "rows": [
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
-   ],
-   "arithmetic": "count of rows where agency is Department of State"
-  },
-  "bar1.count": {
-   "value": 6,
-   "format": "int",
-   "shown": "6",
-   "source": "claude-entries-in-later-lists",
-   "rows": [
-    "2025-short-168",
-    "2025-short-169",
-    "2025-short-170",
-    "2025-short-173",
-    "2025-short-174",
-    "2025-short-178"
-   ],
-   "arithmetic": "count of rows where agency is Department of State"
-  },
-  "bar2.label": {
    "value": "Department of Energy",
    "format": "raw",
    "shown": "Department of Energy",
@@ -386,9 +288,9 @@
     "2025-639",
     "2025-734"
    ],
-   "arithmetic": "value of agency, rank 2 by size"
+   "arithmetic": "value of agency, rank 1 by size"
   },
-  "bar2.words": {
+  "bar1.words": {
    "value": "Energy",
    "format": "raw",
    "shown": "Energy",
@@ -400,7 +302,7 @@
    ],
    "arithmetic": "the words the spec gives agency value Department of Energy"
   },
-  "bar2.value": {
+  "bar1.value": {
    "value": 3,
    "format": "int",
    "shown": "3",
@@ -412,7 +314,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Energy"
   },
-  "bar2.count": {
+  "bar1.count": {
    "value": 3,
    "format": "int",
    "shown": "3",
@@ -424,7 +326,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Energy"
   },
-  "bar3.label": {
+  "bar2.label": {
    "value": "Department of Homeland Security",
    "format": "raw",
    "shown": "Department of Homeland Security",
@@ -433,9 +335,9 @@
     "2025-75",
     "2025-234"
    ],
-   "arithmetic": "value of agency, rank 3 by size"
+   "arithmetic": "value of agency, rank 2 by size"
   },
-  "bar3.words": {
+  "bar2.words": {
    "value": "Homeland Security",
    "format": "raw",
    "shown": "Homeland Security",
@@ -446,7 +348,7 @@
    ],
    "arithmetic": "the words the spec gives agency value Department of Homeland Security"
   },
-  "bar3.value": {
+  "bar2.value": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -457,7 +359,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Homeland Security"
   },
-  "bar3.count": {
+  "bar2.count": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -468,7 +370,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Homeland Security"
   },
-  "bar4.label": {
+  "bar3.label": {
    "value": "National Aeronautics and Space Administration",
    "format": "raw",
    "shown": "National Aeronautics and Space Administration",
@@ -477,9 +379,9 @@
     "2025-2305",
     "2025-2591"
    ],
-   "arithmetic": "value of agency, rank 4 by size"
+   "arithmetic": "value of agency, rank 3 by size"
   },
-  "bar4.words": {
+  "bar3.words": {
    "value": "NASA",
    "format": "raw",
    "shown": "NASA",
@@ -490,7 +392,7 @@
    ],
    "arithmetic": "the words the spec gives agency value National Aeronautics and Space Administration"
   },
-  "bar4.value": {
+  "bar3.value": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -501,7 +403,7 @@
    ],
    "arithmetic": "count of rows where agency is National Aeronautics and Space Administration"
   },
-  "bar4.count": {
+  "bar3.count": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -512,7 +414,7 @@
    ],
    "arithmetic": "count of rows where agency is National Aeronautics and Space Administration"
   },
-  "bar5.label": {
+  "bar4.label": {
    "value": "Department of Health and Human Services",
    "format": "raw",
    "shown": "Department of Health and Human Services",
@@ -520,9 +422,9 @@
    "rows": [
     "2025-2049"
    ],
-   "arithmetic": "value of agency, rank 5 by size"
+   "arithmetic": "value of agency, rank 4 by size"
   },
-  "bar5.words": {
+  "bar4.words": {
    "value": "Health and Human Services",
    "format": "raw",
    "shown": "Health and Human Services",
@@ -532,7 +434,7 @@
    ],
    "arithmetic": "the words the spec gives agency value Department of Health and Human Services"
   },
-  "bar5.value": {
+  "bar4.value": {
    "value": 1,
    "format": "int",
    "shown": "1",
@@ -542,7 +444,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Health and Human Services"
   },
-  "bar5.count": {
+  "bar4.count": {
    "value": 1,
    "format": "int",
    "shown": "1",
@@ -552,7 +454,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Health and Human Services"
   },
-  "bar6.label": {
+  "bar5.label": {
    "value": "Department of Veterans Affairs",
    "format": "raw",
    "shown": "Department of Veterans Affairs",
@@ -560,9 +462,9 @@
    "rows": [
     "2025-3266"
    ],
-   "arithmetic": "value of agency, rank 6 by size"
+   "arithmetic": "value of agency, rank 5 by size"
   },
-  "bar6.words": {
+  "bar5.words": {
    "value": "Veterans Affairs",
    "format": "raw",
    "shown": "Veterans Affairs",
@@ -572,7 +474,7 @@
    ],
    "arithmetic": "the words the spec gives agency value Department of Veterans Affairs"
   },
-  "bar6.value": {
+  "bar5.value": {
    "value": 1,
    "format": "int",
    "shown": "1",
@@ -582,7 +484,7 @@
    ],
    "arithmetic": "count of rows where agency is Department of Veterans Affairs"
   },
-  "bar6.count": {
+  "bar5.count": {
    "value": 1,
    "format": "int",
    "shown": "1",

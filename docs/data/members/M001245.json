@@ -39,6 +39,22 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "M001245",
+        "member": "Christian D. Menefee",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/M001245"
+      },
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "M001245",
+        "member": "Christian D. Menefee",
+        "next": "stays",
+        "seat_id": "house-oversight-and-government-reform/M001245"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -52,7 +68,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -269,6 +286,22 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "M001245",
+        "member_key": "menefee",
+        "member": "Christian D. Menefee",
+        "party": "D",
+        "state": "TX",
+        "report_status": "no annual report for 2025",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "note": "The index has a new member’s report for 2025, which is not counted."
       }
     ],
     "letter-signers": [

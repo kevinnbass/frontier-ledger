@@ -1,12 +1,12 @@
 {
  "card": "house-ai-arms-race-hearing",
  "files_read": {
-  "data/tables/house-ai-arms-race-witnesses.csv": "d3d5b67600687bd46ee1447f97bbae4cfa3fefc90f62ed19adcc245c2b00d852",
-  "data/tables/chips-events.csv": "e36aa9df641c805dfefc0f301ee7eb8fbaca9726b446138b05bc95873144abbb"
+  "data/tables/house-ai-arms-race-witnesses.csv": "c1514953095c19ab42a25f06f7d35c737f31fb834d9151e090bd34babd6a1528",
+  "data/tables/chips-events.csv": "460a0a3a9be3615dbee86b0db2dc1a19aa18da4b006ab2750417fccd866fcb5f"
  },
  "texts": [
   "House hearing",
-  "A House hearing preceded the Nvidia chip export rule by one day",
+  "The House hearing came a day after Commerce issued the Nvidia chip rule",
   "3",
   "witnesses listed for the House Foreign Affairs hearing",
   "Jan. 13",
@@ -18,10 +18,10 @@
   "Against the Chinese",
   "Communist Party",
   "Jan. 15, 2026",
-  "Export rule in the",
+  "Export rule printed,",
   "Federal Register",
   "2026-00789",
-  "Commerce changed its license review policy for exports of the Nvidia H200 and equivalent chips to China and Macau from a presumption of denial to case-by-case review, effective January 15, the day the rule was printed. The dates alone do not establish a connection.",
+  "Commerce changed its license review policy for exports of the Nvidia H200 and equivalent chips to China and Macau from a presumption of denial to case-by-case review, effective January 15, the day the rule was printed. Commerce had issued it on January 13. The dates alone do not establish a connection.",
   "House Foreign Affairs hearing record and Federal Register.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -97,9 +97,9 @@
    "arithmetic": "the one value of source over rows where {\"id\": \"E23\"}"
   },
   "event": {
-   "value": "Commerce changed its license review policy for exports of the Nvidia H200 and equivalent chips to China and Macau from a presumption of denial to case-by-case review, effective January 15, the day the rule was printed.",
+   "value": "Commerce changed its license review policy for exports of the Nvidia H200 and equivalent chips to China and Macau from a presumption of denial to case-by-case review, effective January 15, the day the rule was printed. Commerce had issued it on January 13.",
    "format": "raw",
-   "shown": "Commerce changed its license review policy for exports of the Nvidia H200 and equivalent chips to China and Macau from a presumption of denial to case-by-case review, effective January 15, the day the rule was printed.",
+   "shown": "Commerce changed its license review policy for exports of the Nvidia H200 and equivalent chips to China and Macau from a presumption of denial to case-by-case review, effective January 15, the day the rule was printed. Commerce had issued it on January 13.",
    "source": "chips-events",
    "rows": [
     "E23"

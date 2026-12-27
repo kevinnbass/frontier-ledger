@@ -1,0 +1,384 @@
+{
+ "card": "data-centers-with-air-permits",
+ "files_read": {
+  "data/tables/air-permit-data-centers-by-state.csv": "87e95c1fa669cf02ec0cbcd1be0597e759148100d83f50093300feb2bda92cc1"
+ },
+ "texts": [
+  "Data centers and air permits",
+  "Virginia has 131 of 458 operating data and computing sites in EPA’s air file",
+  "61 of 458",
+  "are major sources, the class for sites that put out, or could put out, the most pollution. Where the file names an equipment rule, it is mostly for engines",
+  "Data centers and data processing sites marked as operating, the eight states with the most",
+  "Virginia",
+  "131",
+  "Illinois",
+  "36",
+  "Colorado",
+  "24",
+  "Ohio",
+  "24",
+  "Iowa",
+  "17",
+  "Nebraska",
+  "17",
+  "New Jersey",
+  "17",
+  "Pennsylvania",
+  "17",
+  "EPA, air permit file (ICIS-Air) of Dec. 20, 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "va": {
+   "value": 131,
+   "format": "int",
+   "shown": "131",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia"
+   ],
+   "arithmetic": "sum of entries over rows where {\"state\": \"Virginia\"}"
+  },
+  "of": {
+   "value": 458,
+   "format": "int",
+   "shown": "458",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia",
+    "Illinois",
+    "Colorado",
+    "Ohio",
+    "Iowa",
+    "Nebraska",
+    "New Jersey",
+    "Pennsylvania",
+    "Minnesota",
+    "Arizona",
+    "Georgia",
+    "Maryland",
+    "North Carolina",
+    "Texas",
+    "Oklahoma",
+    "Indiana",
+    "Missouri",
+    "Tennessee",
+    "New Hampshire",
+    "Delaware",
+    "Massachusetts",
+    "Nevada",
+    "New Mexico",
+    "Michigan",
+    "Wyoming",
+    "Alabama",
+    "Mississippi",
+    "New York",
+    "Arkansas",
+    "California",
+    "Idaho",
+    "Washington",
+    "Connecticut",
+    "Florida",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Oregon",
+    "South Carolina",
+    "Wisconsin"
+   ],
+   "arithmetic": "sum of entries"
+  },
+  "maj": {
+   "value": 61,
+   "format": "int",
+   "shown": "61",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia",
+    "Illinois",
+    "Colorado",
+    "Ohio",
+    "Iowa",
+    "Nebraska",
+    "New Jersey",
+    "Pennsylvania",
+    "Minnesota",
+    "Arizona",
+    "Georgia",
+    "Maryland",
+    "North Carolina",
+    "Texas",
+    "Oklahoma",
+    "Indiana",
+    "Missouri",
+    "Tennessee",
+    "New Hampshire",
+    "Delaware",
+    "Massachusetts",
+    "Nevada",
+    "New Mexico",
+    "Michigan",
+    "Wyoming",
+    "Alabama",
+    "Mississippi",
+    "New York",
+    "Arkansas",
+    "California",
+    "Idaho",
+    "Washington",
+    "Connecticut",
+    "Florida",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Oregon",
+    "South Carolina",
+    "Wisconsin"
+   ],
+   "arithmetic": "sum of major"
+  },
+  "last": {
+   "value": "2026-12-20",
+   "format": "date",
+   "shown": "Dec. 20, 2026",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia",
+    "Illinois",
+    "Colorado",
+    "Ohio",
+    "Iowa",
+    "Nebraska",
+    "New Jersey",
+    "Pennsylvania",
+    "Minnesota",
+    "Arizona",
+    "Georgia",
+    "Maryland",
+    "North Carolina",
+    "Texas",
+    "Oklahoma",
+    "Indiana",
+    "Missouri",
+    "Tennessee",
+    "New Hampshire",
+    "Delaware",
+    "Massachusetts",
+    "Nevada",
+    "New Mexico",
+    "Michigan",
+    "Wyoming",
+    "Alabama",
+    "Mississippi",
+    "New York",
+    "Arkansas",
+    "California",
+    "Idaho",
+    "Washington",
+    "Connecticut",
+    "Florida",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Oregon",
+    "South Carolina",
+    "Wisconsin"
+   ],
+   "arithmetic": "largest of window_end"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia",
+    "Illinois",
+    "Colorado",
+    "Ohio",
+    "Iowa",
+    "Nebraska",
+    "New Jersey",
+    "Pennsylvania"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 283,
+   "format": "int",
+   "shown": "283",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia",
+    "Illinois",
+    "Colorado",
+    "Ohio",
+    "Iowa",
+    "Nebraska",
+    "New Jersey",
+    "Pennsylvania"
+   ],
+   "arithmetic": "sum of entries over all rows"
+  },
+  "bar1.label": {
+   "value": "Virginia",
+   "format": "raw",
+   "shown": "Virginia",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia"
+   ],
+   "arithmetic": "column state of rank 1 by entries, descending"
+  },
+  "bar1.value": {
+   "value": 131,
+   "format": "int",
+   "shown": "131",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Virginia"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar2.label": {
+   "value": "Illinois",
+   "format": "raw",
+   "shown": "Illinois",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Illinois"
+   ],
+   "arithmetic": "column state of rank 2 by entries, descending"
+  },
+  "bar2.value": {
+   "value": 36,
+   "format": "int",
+   "shown": "36",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Illinois"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar3.label": {
+   "value": "Colorado",
+   "format": "raw",
+   "shown": "Colorado",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Colorado"
+   ],
+   "arithmetic": "column state of rank 3 by entries, descending"
+  },
+  "bar3.value": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Colorado"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar4.label": {
+   "value": "Ohio",
+   "format": "raw",
+   "shown": "Ohio",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Ohio"
+   ],
+   "arithmetic": "column state of rank 4 by entries, descending"
+  },
+  "bar4.value": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Ohio"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar5.label": {
+   "value": "Iowa",
+   "format": "raw",
+   "shown": "Iowa",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Iowa"
+   ],
+   "arithmetic": "column state of rank 5 by entries, descending"
+  },
+  "bar5.value": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Iowa"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar6.label": {
+   "value": "Nebraska",
+   "format": "raw",
+   "shown": "Nebraska",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Nebraska"
+   ],
+   "arithmetic": "column state of rank 6 by entries, descending"
+  },
+  "bar6.value": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Nebraska"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar7.label": {
+   "value": "New Jersey",
+   "format": "raw",
+   "shown": "New Jersey",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "New Jersey"
+   ],
+   "arithmetic": "column state of rank 7 by entries, descending"
+  },
+  "bar7.value": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "New Jersey"
+   ],
+   "arithmetic": "column entries"
+  },
+  "bar8.label": {
+   "value": "Pennsylvania",
+   "format": "raw",
+   "shown": "Pennsylvania",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Pennsylvania"
+   ],
+   "arithmetic": "column state of rank 8 by entries, descending"
+  },
+  "bar8.value": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "air-permit-data-centers-by-state",
+   "rows": [
+    "Pennsylvania"
+   ],
+   "arithmetic": "column entries"
+  }
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "card": "yearly-reports-that-name-ai-labs",
+ "files_read": {
+  "data/tables/yearly-report-names-by-year.csv": "28a0ceea67d535f578055d300e62d9279722e4f2df03ea01d64eaa1d18ea86d3",
+  "data/tables/yearly-report-names-by-kind.csv": "8c7c8cab0f92594dbb950a5cef34afe5dee4d1091786bd1352ea85f72fd821e6"
+ },
+ "texts": [
+  "AI labs in yearly reports",
+  "In 2026, 36 companies named Anthropic in their yearly report, 65 named OpenAI",
+  "21 of 36",
+  "use Anthropic’s models or work with it",
+  "37 of 65",
+  "use OpenAI’s models or work with it",
+  "Companies that name the lab, by year of filing",
+  "Anthropic",
+  "2023",
+  "0",
+  "OpenAI",
+  "2023",
+  "9",
+  "Anthropic",
+  "2024",
+  "6",
+  "OpenAI",
+  "2024",
+  "28",
+  "Anthropic",
+  "2025",
+  "15",
+  "OpenAI",
+  "2025",
+  "40",
+  "Anthropic",
+  "2026",
+  "36",
+  "OpenAI",
+  "2026",
+  "65",
+  "Yearly reports (10-K) of operating companies filed to Dec. 24, 2026, Securities and Exchange Commission. Foreign companies on form 20-F are not counted.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "a26": {
+   "value": 36,
+   "format": "int",
+   "shown": "36",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "sum of anthropic over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "o26": {
+   "value": 65,
+   "format": "int",
+   "shown": "65",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "sum of openai over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "ba": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "yearly-report-names-by-kind",
+   "rows": [
+    "10-k-b"
+   ],
+   "arithmetic": "sum of anthropic over rows where {\"row_id\": \"10-k-b\"}"
+  },
+  "bo": {
+   "value": 37,
+   "format": "int",
+   "shown": "37",
+   "source": "yearly-report-names-by-kind",
+   "rows": [
+    "10-k-b"
+   ],
+   "arithmetic": "sum of openai over rows where {\"row_id\": \"10-k-b\"}"
+  },
+  "f10": {
+   "value": "10-K",
+   "format": "raw",
+   "shown": "10-K",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "the one value of form over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "f20": {
+   "value": "20-F",
+   "format": "raw",
+   "shown": "20-F",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "20-f-2026"
+   ],
+   "arithmetic": "the one value of form over rows where {\"row_id\": \"20-f-2026\"}"
+  },
+  "to": {
+   "value": "2026-12-24",
+   "format": "date",
+   "shown": "Dec. 24, 2026",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "the one value of counted_to over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "y23": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "the one value of year_filed over rows where {\"row_id\": \"10-k-2023\"}"
+  },
+  "y24": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "the one value of year_filed over rows where {\"row_id\": \"10-k-2024\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "the one value of year_filed over rows where {\"row_id\": \"10-k-2025\"}"
+  },
+  "y26": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "the one value of year_filed over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "bar1.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2023\"}"
+  },
+  "bar1.value": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "sum of anthropic over rows where {\"row_id\": \"10-k-2023\"}"
+  },
+  "bar1.sub": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar2.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2023\"}"
+  },
+  "bar2.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "sum of openai over rows where {\"row_id\": \"10-k-2023\"}"
+  },
+  "bar2.sub": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2023"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar3.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2024\"}"
+  },
+  "bar3.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "sum of anthropic over rows where {\"row_id\": \"10-k-2024\"}"
+  },
+  "bar3.sub": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar4.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2024\"}"
+  },
+  "bar4.value": {
+   "value": 28,
+   "format": "int",
+   "shown": "28",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "sum of openai over rows where {\"row_id\": \"10-k-2024\"}"
+  },
+  "bar4.sub": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2024"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar5.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2025\"}"
+  },
+  "bar5.value": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "sum of anthropic over rows where {\"row_id\": \"10-k-2025\"}"
+  },
+  "bar5.sub": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar6.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2025\"}"
+  },
+  "bar6.value": {
+   "value": 40,
+   "format": "int",
+   "shown": "40",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "sum of openai over rows where {\"row_id\": \"10-k-2025\"}"
+  },
+  "bar6.sub": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2025"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar7.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "bar7.value": {
+   "value": 36,
+   "format": "int",
+   "shown": "36",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "sum of anthropic over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "bar7.sub": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "bar8.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "bar8.value": {
+   "value": 65,
+   "format": "int",
+   "shown": "65",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "sum of openai over rows where {\"row_id\": \"10-k-2026\"}"
+  },
+  "bar8.sub": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "yearly-report-names-by-year",
+   "rows": [
+    "10-k-2026"
+   ],
+   "arithmetic": "column year_filed"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "yearly-report-names-by-year",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

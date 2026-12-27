@@ -43,6 +43,108 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "115-HR6398/116-HR617",
+        "congress": "115",
+        "old_id": "us-115-HR6398",
+        "old_bill": "H.R. 6398",
+        "old_title": "Department of Energy Veterans' Health Initiative Act",
+        "old_sponsor_id": "N000190",
+        "old_sponsor": "Rep. Norman, Ralph [R-SC-5]",
+        "old_result": "Passed one chamber",
+        "old_introduced": "2018-07-17",
+        "new_id": "us-116-HR617",
+        "new_bill": "H.R. 617",
+        "new_title": "Department of Energy Veterans’ Health Initiative Act",
+        "new_sponsor_id": "N000190",
+        "new_sponsor": "Rep. Norman, Ralph [R-SC-5]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2019-01-16",
+        "days_after": "13",
+        "found_by": "Same title",
+        "shared_percent": "81",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-115-hr6398",
+        "old_url": "https://www.congress.gov/bill/115th-congress/house-bill/6398",
+        "new_url": "https://www.congress.gov/bill/116th-congress/house-bill/617"
+      },
+      {
+        "pair_id": "115-S3656/116-HR617",
+        "congress": "115",
+        "old_id": "us-115-S3656",
+        "old_bill": "S. 3656",
+        "old_title": "Department of Energy Veterans Health Initiative Act",
+        "old_sponsor_id": "E000295",
+        "old_sponsor": "Sen. Ernst, Joni [R-IA]",
+        "old_result": "No committee vote",
+        "old_introduced": "2018-11-26",
+        "new_id": "us-116-HR617",
+        "new_bill": "H.R. 617",
+        "new_title": "Department of Energy Veterans’ Health Initiative Act",
+        "new_sponsor_id": "N000190",
+        "new_sponsor": "Rep. Norman, Ralph [R-SC-5]",
+        "new_result": "Passed one chamber",
+        "new_introduced": "2019-01-16",
+        "days_after": "13",
+        "found_by": "Same title",
+        "shared_percent": "86",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Passed one chamber",
+        "family_id": "family-115-hr6398",
+        "old_url": "https://www.congress.gov/bill/115th-congress/senate-bill/3656",
+        "new_url": "https://www.congress.gov/bill/116th-congress/house-bill/617"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-HR617",
+        "congress": "116",
+        "bill": "H.R. 617",
+        "title": "Department of Energy Veterans’ Health Initiative Act",
+        "sponsor_id": "N000190",
+        "sponsor": "Rep. Norman, Ralph [R-SC-5]",
+        "result": "Passed one chamber",
+        "came_back": "no",
+        "inside_law": "H.R. 133, Public Law 116-260",
+        "inside_law_percent": "53",
+        "inside_law_of": "Its own Congress",
+        "inside_law_day": "2020-12-27",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/617"
+      },
+      {
+        "measure_id": "us-115-HR6398",
+        "congress": "115",
+        "bill": "H.R. 6398",
+        "title": "Department of Energy Veterans' Health Initiative Act",
+        "sponsor_id": "N000190",
+        "sponsor": "Rep. Norman, Ralph [R-SC-5]",
+        "result": "Passed one chamber",
+        "came_back": "yes",
+        "first_as": "H.R. 617",
+        "first_id": "us-116-HR617",
+        "first_day": "2019-01-16",
+        "days_after": "13",
+        "same_sponsor_again": "yes",
+        "result_again": "Passed one chamber",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "inside_law": "H.R. 133, Public Law 116-260",
+        "inside_law_percent": "53",
+        "inside_law_of": "The next Congress",
+        "inside_law_day": "2020-12-27",
+        "congress_url": "https://www.congress.gov/bill/115th-congress/house-bill/6398"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "N000190",
@@ -63,6 +165,15 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "N000190",
+        "member": "Ralph Norman",
+        "next": "not in the next Congress",
+        "seat_id": "house-financial-services/N000190"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -76,7 +187,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -90,7 +202,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -104,7 +217,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -118,7 +232,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -132,7 +247,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -147,7 +263,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -162,7 +279,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -176,7 +294,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -190,7 +309,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -204,7 +324,26 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "N000190",
+        "member_key": "norman",
+        "member": "Ralph Norman",
+        "party": "R",
+        "state": "SC",
+        "voted_no": "4",
+        "voted_yes": "2",
+        "votes_cast": "6",
+        "did_not_vote": "1",
+        "shortcut_no": "330",
+        "shortcut_votes_cast": "638",
+        "shortcut_no_pct": "51.7",
+        "no_on": "Remote Access Security Act; Consumer Safety Technology Act; AI Training Act; Financial Transparency Act of 2021",
+        "no_on_bills": "H.R. 2683; H.R. 1770; S. 2551; H.R. 2989"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -373,6 +512,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "N000190",
+        "member_key": "norman",
+        "member": "Ralph Norman",
+        "party": "R",
+        "state": "SC",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10075380",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075380.pdf"
       }
     ],
     "members-by-employers": [

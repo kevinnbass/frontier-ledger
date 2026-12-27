@@ -24,15 +24,15 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 | name | type | meaning |
 | --- | --- | --- |
-| organization | string | One of the 68 groups. They include research and policy groups, community groups and political committees. |
+| organization | string | One of the 68 groups. A project stands with the charity that runs it, as Sage (AI Village). They include research and policy groups, community groups and political committees. |
 | organization_id | id | The site’s key for the organization. Blank where the site has no page for it. |
 | result | string | What the public record shows. first: a record names the first outside giver. own: the founders’ own money. seed: a statement names a giver of seed or launch money. several: a statement names more than one. earliest: the first record found, with nothing to show that it was the first money. unknown: no usable record, or a first record that does not fix the first money. |
-| payer | string | Giver in the first record or statement. A public copy of a tax return can leave the name out. |
+| payer | string | Giver in the first record or statement. Where a first report lists several gifts on its first day, all their givers stand here. A public copy of a tax return can leave the name out. |
 | date_shown | string | Date or period of that record, in words. An award date is not the day on which money arrived. |
 | date_from | date | First day the date can mean. Blank where only a latest day is known. |
 | date_to | date | Last day the date can mean. |
 | date_basis | string | Kind of date: an award, a payment, a tax year, a statement and so on. |
-| amount_as_printed | string | Amount in that record with its currency. Blank where the record gives none. |
+| amount_as_printed | string | Amount in that record with its currency. For several gifts on the first day it is their sum or the amount of each, as the words say. Blank where the record gives none. |
 | words | string | The words of the statement, exact. Blank where the row rests on a list, a ledger or a return. |
 | source_url | url | Address of the record. For a grant on Coefficient Giving’s list, a saved copy of its page or the funder’s page of its funds. |
 | other_payers_within_12_months | integer | Other givers with a dated record in the twelve months after the first record. Blank for groups marked unknown. |
@@ -58,10 +58,9 @@ All 68 rows.
 | Future of Life Institute | fli | several | Jaan Tallinn; Matt Wage | by June 14, 2014 |  | 2014-06-14 | group’s own statement |  | We are grateful for seed funding provided by Jaan Tallinn and Matt Wage. | https://www.greaterwrong.com/posts/DjypfkJoaWeNpvrA9/new-organization-future-of-life-institute-fli | 1 | yes | yes |
 | Geodesic Research |  | several | JueYan Zhang; AGI Safety Tactical Opportunities Fund | no date printed |  |  | group’s own statement |  | JueYan Zhang and the AGI Safety Tactical Opportunities Fund provided essential seed funding. | https://www.lesswrong.com/posts/xBbYGer8w45kxkaWr/announcing-geodesic-research | 0 | yes | no |
 | 80,000 Hours | k80 | earliest | Jaan Tallinn | Sept. 6, 2012 | 2012-09-06 | 2012-09-06 | payment | $5,000 |  | https://jaan.info/philanthropy/donations.html | 0 | yes | yes |
-| AI Village |  | earliest | Coefficient Giving (formerly Open Philanthropy) | May 2024 | 2024-05-01 | 2024-05-31 | award | $550,000 |  | https://coefficientgiving.org/wp-content/uploads/Coefficient-Giving-Grants-Archive.csv | 0 | yes | no |
 | Alignment Research Center | arc | earliest | not named in the public copy | March 1, 2021 to Dec. 31, 2021 | 2021-03-01 | 2021-12-31 | group’s tax year |  |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202202169349301320_public.xml | 5 | yes | yes |
 | Americans for Responsible Innovation | ari | earliest | not named in the public copy | Sept. 1, 2023 to Dec. 31, 2023 | 2023-09-01 | 2023-12-31 | group’s tax year |  |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202541059349301504_public.xml | 2 | yes | no |
-| AnthroPAC | anthropac | earliest | Nelson Elhage | April 30, 2026 | 2026-04-30 | 2026-04-30 | receipt | $416 |  | https://docquery.fec.gov/dcdev/posted/1976505.fec | 57 | no | no |
+| AnthroPAC | anthropac | earliest | 56 people employed at Anthropic | April 30, 2026 | 2026-04-30 | 2026-04-30 | receipt | $114,201.73 in all |  | https://docquery.fec.gov/dcdev/posted/1976505.fec | 2 | no | no |
 | Berkeley Existential Risk Initiative |  | earliest | Long-Term Future Fund (EA Funds) | first quarter of 2017 | 2017-01-01 | 2017-03-31 | recommendation | $14,838 |  | https://funds.effectivealtruism.org/grants | 3 | yes | yes |
 | BlueDot Impact |  | earliest | Coefficient Giving (formerly Open Philanthropy) | June 8, 2022 | 2022-06-08 | 2022-06-08 | award | $2,009,000 |  | https://web.archive.org/web/20221231165227/https://www.openphilanthropy.org/grants/bluedot-impact-general-support/ | 0 | yes | yes |
 | Blueprint Biosecurity |  | earliest | Coefficient Giving (formerly Open Philanthropy) | Aug. 16, 2023 | 2023-08-16 | 2023-08-16 | award | $50,000 |  | https://web.archive.org/web/20240614183017/https://www.openphilanthropy.org/grants/blueprint-biosecurity-general-support/ | 8 | yes | yes |
@@ -80,7 +79,7 @@ All 68 rows.
 | Forethought |  | earliest | EA Infrastructure Fund (EA Funds) | first quarter of 2019 | 2019-01-01 | 2019-03-31 | recommendation | $64,000 |  | https://funds.effectivealtruism.org/grants | 1 | yes | yes |
 | Future Forward USA Action |  | earliest | not named in the public copy | year 2018 | 2018-01-01 | 2018-12-31 | group’s tax year |  |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201943199349310619_public.xml | 0 | no | no |
 | Global Priorities Institute |  | earliest | Good Ventures Foundation | year to June 30, 2018 | 2017-07-01 | 2018-06-30 | payer’s tax year | $2,167,159 |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/201901349349104155_public.xml | 1 | yes | no |
-| Guardrails Alliance |  | earliest | Chris Hyams | June 2, 2026 | 2026-06-02 | 2026-06-02 | receipt | $25,000 |  | https://docquery.fec.gov/dcdev/posted/1993865.fec | 30 | no | no |
+| Guardrails Alliance |  | earliest | Chris Hyams; Leah Hunt-Hendrix | June 2, 2026 | 2026-06-02 | 2026-06-02 | receipt | $25,000 each |  | https://docquery.fec.gov/dcdev/posted/1993865.fec | 29 | no | no |
 | Halcyon Futures | halcyon | earliest | Good Ventures Foundation | year to June 30, 2024 | 2023-07-01 | 2024-06-30 | payer’s tax year | $527,870 |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501349349105365_public.xml | 3 | yes | no |
 | Institute for AI Policy and Strategy | iaps | earliest | Good Ventures Foundation | year to June 30, 2024 | 2023-07-01 | 2024-06-30 | payer’s tax year | $1,391,710 |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202501349349105365_public.xml | 6 | yes | yes |
 | Institute for Law and AI | lawai | earliest | not named in the public copy | year 2020 | 2020-01-01 | 2020-12-31 | group’s tax year |  |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202122729349300727_public.xml | 3 | yes | yes |
@@ -93,6 +92,7 @@ All 68 rows.
 | OpenMined | openmined | earliest | Coefficient Giving (formerly Open Philanthropy) | April 28, 2022 | 2022-04-28 | 2022-04-28 | award | $28,320 |  | https://web.archive.org/web/20220708125744/https://www.openphilanthropy.org/grants/openmined-research-on-privacy-enhancing-technologies-and-ai-safety/ | 1 | yes | no |
 | Redwood Research | redwood | earliest | Jaan Tallinn | Nov. 12, 2021 | 2021-11-12 | 2021-11-12 | payment | $1,330,000 |  | https://jaan.info/philanthropy/donations.html | 7 | yes | yes |
 | Rethink Charity |  | earliest | EA Meta Fund (EA Funds) | Aug. 24, 2019 | 2019-08-24 | 2019-08-24 | recommendation | $15,000 |  | https://funds.effectivealtruism.org/payouts/july-2019-ea-meta-fund-grants | 5 | yes | yes |
+| Sage (AI Village) |  | earliest | FTX Future Fund | May 2022 | 2022-05-01 | 2022-05-31 | award | $700,000 |  | https://web.archive.org/web/20221211230625/https://ftxfuturefund.org/our-grants/ | 0 | yes | yes |
 | Secure AI Project |  | earliest | not named in the public copy | year 2024 | 2024-01-01 | 2024-12-31 | group’s tax year |  |  | https://gt990datalake-rawdata.s3.amazonaws.com/EfileData/XmlFiles/202513189349205566_public.xml | 1 | no | yes |
 | SecureBio | securebio | earliest | FTX Future Fund | March 2022 | 2022-03-01 | 2022-03-31 | award | $1,200,000 |  | https://web.archive.org/web/20221211230625/https://ftxfuturefund.org/our-grants/ | 5 | yes | yes |
 | Tarbell Center for AI Journalism | tarbell | earliest | Coefficient Giving (formerly Open Philanthropy) | Sept. 26, 2023 | 2023-09-26 | 2023-09-26 | award | $999,000 |  | https://web.archive.org/web/20240225122410/https://www.openphilanthropy.org/grants/training-for-good-operating-costs-and-tarbell-fellowship/ | 10 | yes | yes |

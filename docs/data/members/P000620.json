@@ -228,6 +228,107 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/5808"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR1734",
+        "congress": "119",
+        "bill": "H.R. 1734",
+        "title": "Preventing Deep Fake Scams Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-02-27",
+        "last_act": "Referred to the House Committee on Financial Services.",
+        "last_act_day": "2025-02-27",
+        "committee": "House Financial Services",
+        "sponsor_id": "P000620",
+        "sponsor": "Pettersen, Brittany [D-CO-7]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 5808",
+        "earlier_id": "us-118-HR5808",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/1734",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1734.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR5808",
+        "congress": "118",
+        "bill": "H.R. 5808",
+        "title": "Preventing Deep Fake Scams Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-09-28",
+        "last_act": "Referred to the House Committee on Financial Services.",
+        "last_act_day": "2023-09-28",
+        "committee": "House Financial Services",
+        "sponsor_id": "P000620",
+        "sponsor": "Pettersen, Brittany [D-CO-7]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 1734",
+        "came_back_id": "us-119-HR1734",
+        "shared_words": "92",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/5808",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr5808.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR5808/119-HR1734",
+        "congress": "118",
+        "old_id": "us-118-HR5808",
+        "old_bill": "H.R. 5808",
+        "old_title": "Preventing Deep Fake Scams Act",
+        "old_sponsor_id": "P000620",
+        "old_sponsor": "Rep. Pettersen, Brittany [D-CO-7]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-09-28",
+        "new_id": "us-119-HR1734",
+        "new_bill": "H.R. 1734",
+        "new_title": "Preventing Deep Fake Scams Act",
+        "new_sponsor_id": "P000620",
+        "new_sponsor": "Rep. Pettersen, Brittany [D-CO-7]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-02-27",
+        "days_after": "55",
+        "found_by": "Official link",
+        "shared_percent": "100",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr5808",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/5808",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/1734"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR5808",
+        "congress": "118",
+        "bill": "H.R. 5808",
+        "title": "Preventing Deep Fake Scams Act",
+        "sponsor_id": "P000620",
+        "sponsor": "Rep. Pettersen, Brittany [D-CO-7]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 1734",
+        "first_id": "us-119-HR1734",
+        "first_day": "2025-02-27",
+        "days_after": "55",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/5808"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "P000620",
@@ -246,6 +347,15 @@
         "export_signed": "1",
         "first_signed": "2023-09-28",
         "rank_this_congress": "86"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "P000620",
+        "member": "Brittany Pettersen",
+        "next": "stays",
+        "seat_id": "house-financial-services/P000620"
       }
     ],
     "ai-company-pac-payments": [
@@ -383,7 +493,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -397,7 +508,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -411,7 +523,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -425,7 +538,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -439,7 +553,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -454,7 +569,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -469,7 +585,32 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-778",
+        "project": "AI-Enabled Modeling for Energy Infrastructure Resilience",
+        "recipient": "Colorado School of Mines",
+        "recipient_kind": "School system",
+        "place": "Golden, CO",
+        "state": "CO",
+        "asked_by": "House",
+        "members": "Brittany Pettersen",
+        "districts": "CO-07",
+        "bioguide": "P000620",
+        "party": "Democrat",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "tool",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "1000000.00",
+        "house_bill_usd": "772700.00",
+        "member_url": "https://pettersen.house.gov/services/fy27-community-project-funding-requests.htm",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -739,6 +880,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "P000620",
+        "member_key": "pettersen",
+        "member": "Brittany Pettersen",
+        "party": "D",
+        "state": "CO",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10077057",
+        "report_type": "annual report",
+        "report_date": "2026-07-27",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077057.pdf"
       }
     ],
     "letter-signers": [

@@ -1,4 +1,6 @@
 'use strict';
+// Missing under an index.html kept from before this edition (rows.js, first lines)
+if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);bringAdded();}
 // The front page: Anthropic and its network, in screens, one point a screen. Every number comes from the code that the section's own page uses.
 const frontAmount=s=>{const [,n,unit]=s.match(/^(\S+)(?: (.+))?$/);return esc(n)+(unit?`<span> ${esc(unit)}</span>`:'');};
 // A figure with the number (data-figure names it for the checks), the words under it, and beside it the tiny bar graph of its series, if it has one.
@@ -22,7 +24,7 @@ function frontRules(){
   return {numbers:[['release-official',`${n('official')} of ${live}`,'texts under which an official or public body can stop a first release or must approve it'],['release-laws',count(relLaw.length),`of the ${live} are enacted laws`],
       ['bills-n',count(laws.length),'bills in Congress on this site',frontSeries(laws,b=>b.congress+'th',()=>1,n=>wordCount(n,'bill'),'Bills by Congress'),'reach']],
     say:`Of ${live} pending bills and enacted laws read here, ${numberWord(n('official'))} let an official or public body stop a first release or require its approval. Under ${numberWord(n('outside'))}, a release must wait for something the developer cannot do alone.`,
-    figure:frontFigure('What stands before a first release?',rankRows(four.map(r=>({name:r.label,sub:r.sub,n:r.n,text:String(r.n),cls:['official','outside'].includes(r.k)?'employee':'pac'}))),esc('Number of texts by what their official words say. '+relFourNote()))};
+    figure:frontFigure('What stands before a first release?',rankRows(four.map(r=>({name:r.label,sub:r.sub,n:r.n,text:String(r.n),cls:['official','outside'].includes(r.k)?'employee':'rest'}))),esc('Number of texts by what their official words say. '+relFourNote()))};
 }
 // The committee money: fixed lines, every number read from data/signals.js through sigChain() (patterns.js), the same figures as Money and actions.
 // Ads are those of the committees Public First Action paid, on or after its first gift to each.
@@ -94,6 +96,7 @@ function frontPage(){
     </div>
     <div class="hero-image"><img alt="" src="${localAsset('capitol.webp')}" width="1536" height="1024" fetchpriority="high"></div></div></section>
     <nav class="wrap deep-links front-sections" aria-label="Sections">${frontSections().map(([path,title,sub])=>anchor(href(path),`<strong>${esc(title)}</strong><small>${esc(sub)}</small>`)).join('')}</nav>
+    ${briefsNewest('wrap')}
     ${frontScreens().map(frontScreen).join('')}
     <section class="front-screen front-checks" id="front-checks"><div class="wrap"><h2 class="eyebrow">How it is checked</h2>
       <ul><li>Records link to the filings and pages they come from.</li><li>Each new section is checked a second time against its sources before it goes out.</li><li>Every table can be downloaded.</li></ul>

@@ -37,6 +37,22 @@
         "export_signed": "6"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-oversight-and-government-reform",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "next": "not in the next Congress",
+        "seat_id": "house-oversight-and-government-reform/P000605"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/P000605"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "2032282-2410",
@@ -100,7 +116,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -114,7 +131,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -128,7 +146,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -142,7 +161,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -156,7 +176,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -171,7 +192,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -186,7 +208,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -200,7 +223,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -214,7 +238,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -228,7 +253,46 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-09-03-pt1-PgH3796-P000605",
+        "name": "Microsoft",
+        "kind": "company",
+        "date": "2025-09-03",
+        "section": "House floor",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "mentions": "2",
+        "subject": "data centers and power",
+        "about": "a nuclear plant reopened for Microsoft",
+        "item_title": "ENERGY AND WATER DEVELOPMENT AND RELATED AGENCIES APPROPRIATIONS ACT, 2026",
+        "page": "H3816",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-09-03/html/CREC-2025-09-03-pt1-PgH3796.htm"
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "voted_no": "4",
+        "voted_yes": "2",
+        "votes_cast": "6",
+        "did_not_vote": "1",
+        "shortcut_no": "306",
+        "shortcut_votes_cast": "665",
+        "shortcut_no_pct": "46.0",
+        "no_on": "AI for Main Street Act; Remote Access Security Act; Consumer Safety Technology Act; AI Training Act",
+        "no_on_bills": "H.R. 5764; H.R. 2683; H.R. 1770; S. 2551"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -306,6 +370,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "P000605",
+        "group": "Member",
+        "name": "Scott Perry",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "party": "R",
+        "members": "1",
+        "total_usd": "5357.14",
+        "direct_usd": "3500.00",
+        "joint_usd": "1857.14",
+        "own_committees_usd": "5357.14",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "contributions": [
@@ -759,6 +840,28 @@
         "pac_usd": "0.00",
         "lobbyists_usd": "0.00",
         "any_of_three": "yes"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Foreign Affairs; Intelligence",
+        "report_id": "10075876",
+        "report_type": "annual report",
+        "report_date": "2026-05-03",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075876.pdf"
       }
     ],
     "members-by-employers": [

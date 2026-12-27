@@ -107,6 +107,140 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/10550"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR10025",
+        "congress": "119",
+        "bill": "H.R. 10025",
+        "title": "Preventing Abuse of Digital Replicas Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-08-03",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2026-08-03",
+        "committee": "House Judiciary",
+        "sponsor_id": "I000056",
+        "sponsor": "Issa, Darrell [R-CA-48]",
+        "sponsor_next": "not in the next Congress",
+        "earlier_bill": "H.R. 10550",
+        "earlier_id": "us-118-HR10550",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10025",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10025.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR10550",
+        "congress": "118",
+        "bill": "H.R. 10550",
+        "title": "Preventing Abuse of Digital Replicas Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-12-20",
+        "last_act": "Referred to the House Committee on the Judiciary.",
+        "last_act_day": "2024-12-20",
+        "committee": "House Judiciary",
+        "sponsor_id": "I000056",
+        "sponsor": "Issa, Darrell [R-CA-48]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 10025",
+        "came_back_id": "us-119-HR10025",
+        "shared_words": "27",
+        "library_link": "no",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/10550",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr10550.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6444",
+        "congress": "118",
+        "bill": "H.R. 6444",
+        "title": "JADC2 Implementation Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-11-17",
+        "last_act": "Referred to the House Committee on Armed Services.",
+        "last_act_day": "2023-11-17",
+        "committee": "House Armed Services",
+        "sponsor_id": "I000056",
+        "sponsor": "Issa, Darrell E. [R-CA-48]",
+        "came_back": "no",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6444",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr6444.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR10550/119-HR10025",
+        "congress": "118",
+        "old_id": "us-118-HR10550",
+        "old_bill": "H.R. 10550",
+        "old_title": "Preventing Abuse of Digital Replicas Act",
+        "old_sponsor_id": "I000056",
+        "old_sponsor": "Rep. Issa, Darrell [R-CA-48]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-12-20",
+        "new_id": "us-119-HR10025",
+        "new_bill": "H.R. 10025",
+        "new_title": "Preventing Abuse of Digital Replicas Act",
+        "new_sponsor_id": "I000056",
+        "new_sponsor": "Rep. Issa, Darrell [R-CA-48]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-08-03",
+        "days_after": "577",
+        "found_by": "Same title",
+        "shared_percent": "36",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "1",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr10550",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/10550",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/10025"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR10550",
+        "congress": "118",
+        "bill": "H.R. 10550",
+        "title": "Preventing Abuse of Digital Replicas Act",
+        "sponsor_id": "I000056",
+        "sponsor": "Rep. Issa, Darrell [R-CA-48]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 10025",
+        "first_id": "us-119-HR10025",
+        "first_day": "2026-08-03",
+        "days_after": "577",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/10550"
+      },
+      {
+        "measure_id": "us-118-HR6444",
+        "congress": "118",
+        "bill": "H.R. 6444",
+        "title": "JADC2 Implementation Act",
+        "sponsor_id": "I000056",
+        "sponsor": "Rep. Issa, Darrell E. [R-CA-48]",
+        "result": "No committee vote",
+        "came_back": "no",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/6444"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "I000056",
@@ -125,6 +259,29 @@
         "export_signed": "6",
         "first_signed": "2022-06-23",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "I000056",
+        "member": "Darrell Issa",
+        "next": "not in the next Congress",
+        "seat_id": "house-science-space-and-technology/I000056"
+      },
+      {
+        "committee_id": "house-judiciary",
+        "bioguide": "I000056",
+        "member": "Darrell Issa",
+        "next": "not in the next Congress",
+        "seat_id": "house-judiciary/I000056"
+      },
+      {
+        "committee_id": "house-foreign-affairs",
+        "bioguide": "I000056",
+        "member": "Darrell Issa",
+        "next": "not in the next Congress",
+        "seat_id": "house-foreign-affairs/I000056"
       }
     ],
     "ai-company-pac-payments": [
@@ -552,7 +709,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -566,7 +724,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -580,7 +739,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -594,7 +754,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -608,7 +769,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -623,7 +785,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -638,7 +801,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -652,7 +816,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -666,7 +831,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -680,7 +846,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -838,6 +1005,58 @@
         "party": "R",
         "start": "2025-05-27",
         "end": "2025-06-02",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031267.pdf"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "I000056",
+        "member_key": "issa",
+        "member": "Darrell Issa",
+        "party": "R",
+        "state": "CA",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology; Foreign Affairs",
+        "report_id": "10075815",
+        "report_type": "annual report",
+        "report_date": "2026-08-14",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075815.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031267",
+        "traveler": "Darrell Issa",
+        "traveler_role": "member",
+        "office": "Darrell Issa",
+        "state": "CA",
+        "district": "48",
+        "bioguide": "I000056",
+        "sponsor": "Aspen Institute and Center for Responsible Innovation",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Aspen Institute, Inc., and Center for Responsible Innovation",
+        "program": "Conference on AI",
+        "place": "Spain",
+        "start": "2025-05-27",
+        "end": "2025-06-02",
+        "days": "7",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "5707.00",
+        "lodging_usd": "1440.00",
+        "meals_usd": "494.00",
+        "other_usd": "287.00",
+        "traveler_usd": "7928.00",
+        "family_usd": "6214.00",
+        "on_travel_page": "yes",
+        "form_text": "read by eye",
         "form_url": "https://disclosures-clerk.house.gov/gtimages/MT/2025/500031267.pdf"
       }
     ],

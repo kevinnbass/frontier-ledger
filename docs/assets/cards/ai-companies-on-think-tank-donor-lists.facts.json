@@ -1,0 +1,275 @@
+{
+ "card": "ai-companies-on-think-tank-donor-lists",
+ "files_read": {
+  "data/tables/think-tank-donor-lists.csv": "ae160ebf62913e3b34c20524d7f9cd02028f531d65b699ac94eb4253a4e6df40",
+  "data/tables/ai-companies-by-donor-lists.csv": "ab0240df50424582fff567a5be4871695242e2156915ecc61fd23e7a0592fcf9"
+ },
+ "texts": [
+  "Donors of Washington policy institutes",
+  "Of 14 institutes’ donor lists, 13 name Amazon, 2 Anthropic and 2 OpenAI",
+  "13 of 14",
+  "donor lists of large Washington policy institutes name Amazon. 12 name Google",
+  "Donor lists that name the company, of 14",
+  "Amazon",
+  "13",
+  "Google",
+  "12",
+  "Microsoft",
+  "11",
+  "Meta",
+  "10",
+  "Nvidia",
+  "5",
+  "Anthropic",
+  "2",
+  "OpenAI",
+  "2",
+  "xAI",
+  "0",
+  "The institutes’ newest donor lists, read Dec. 25, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n_read": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "think-tank-donor-lists",
+   "rows": [
+    "aspen",
+    "urban",
+    "brookings",
+    "atlantic",
+    "csis",
+    "carnegie",
+    "gmf",
+    "bpc",
+    "newamerica",
+    "hudson",
+    "rff",
+    "stimson",
+    "piie",
+    "cnas"
+   ],
+   "arithmetic": "count of rows over rows where {\"status\": \"List read\"}"
+  },
+  "amz": {
+   "value": "13",
+   "format": "raw",
+   "shown": "13",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "the one value of lists_naming_it over rows where {\"company\": \"Amazon\"}"
+  },
+  "goo": {
+   "value": "12",
+   "format": "raw",
+   "shown": "12",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "the one value of lists_naming_it over rows where {\"company\": \"Google\"}"
+  },
+  "ant": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "the one value of lists_naming_it over rows where {\"company\": \"Anthropic\"}"
+  },
+  "oai": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "the one value of lists_naming_it over rows where {\"company\": \"OpenAI\"}"
+  },
+  "read_on": {
+   "value": "2026-12-25",
+   "format": "date",
+   "shown": "Dec. 25, 2026",
+   "source": "think-tank-donor-lists",
+   "rows": [
+    "csis"
+   ],
+   "arithmetic": "the one value of read_on over rows where {\"list_id\": \"csis\"}"
+  },
+  "bar1.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar1.value": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"Amazon\"}"
+  },
+  "bar2.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar2.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"Google\"}"
+  },
+  "bar3.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar3.value": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar4.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar4.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"Meta\"}"
+  },
+  "bar5.label": {
+   "value": "Nvidia",
+   "format": "raw",
+   "shown": "Nvidia",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Nvidia"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar5.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Nvidia"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"Nvidia\"}"
+  },
+  "bar6.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar6.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar7.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar7.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar8.label": {
+   "value": "xAI",
+   "format": "raw",
+   "shown": "xAI",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "xAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar8.value": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [
+    "xAI"
+   ],
+   "arithmetic": "sum of lists_naming_it over rows where {\"company\": \"xAI\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-companies-by-donor-lists",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

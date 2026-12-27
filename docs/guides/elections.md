@@ -2,112 +2,25 @@
 
 > Gifts, refunds and ads in campaign records, and who received the money.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 29 short analyses, each with the tables behind it. This guide lists 41 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 31 short analyses, each with the tables behind it. This guide lists 47 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
 ## Analyses and their tables
 
-### [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](https://kevinnbass.github.io/frontier-ledger/analysis/tim-scott-victory-fund.html)
+### [A donor’s two $12,500,000 gifts put OpenAI’s people ahead of Anthropic’s in federal giving](https://kevinnbass.github.io/frontier-ledger/analysis/giving-by-employer.html)
 
-People who name Anthropic as their employer gave nine gifts to Tim Scott's joint fundraising committee from July 13, 2026 to Aug. 10, 2026. Five came on the first day.
+In a comparison of 21 employers, donors linked to OpenAI gave $26,534,391.02. Those linked to Anthropic gave $17,450,187.13 and those linked to Google gave $10,321,132.10. Each total reflects personal gifts after matched refunds.
 
-- Shows [contributions](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.csv), 2100 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
-- Shows [reports-by-bill](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.csv), 83 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
+- Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
 
-### [20 of 24 Banking senators have gifts on file, beside 58 of 76 others](https://kevinnbass.github.io/frontier-ledger/analysis/lutnick-hearing.html)
+### [People naming OpenAI as employer gave $26.5 million for 2026 elections; those naming Anthropic, $17.4 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-employees-giving-since-2016.html)
 
-All 24 members of the committee spoke when Howard Lutnick testified on Dec. 17, 2026. Gifts on three lines stand beside 83.3% of them and 76.3% of the other senators, a gap the study's test puts within chance.
+These are personal gifts to federal candidates, parties and political committees. $25.0 million of the OpenAI sum came from one person, Greg Brockman: $12.5 million each to MAGA Inc. and Leading the Future, on Sept. 12, 2025. Both are super PACs, committees that may take gifts of any size. For 2024 the two sums were $0.5 million and $0.1 million. More reports for 2026 may come: the count covers those received through Dec. 9, 2026.
 
-- [lutnick-hearing](https://kevinnbass.github.io/frontier-ledger/data/tables/lutnick-hearing.md): One senator who spoke at the Lutnick hearing, with three lines of gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/lutnick-hearing.csv), 24 rows)
-
-### [Donors linked to OpenAI led in federal giving, followed by Anthropic](https://kevinnbass.github.io/frontier-ledger/analysis/giving-by-employer.html)
-
-In a comparison of 21 employers, donors linked to OpenAI gave $26,564,391.02. Those linked to Anthropic gave $17,496,687.13 and those linked to Google gave $10,325,654.10. Each total reflects personal gifts after matched refunds.
-
-- Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md).
-
-### [Donors listing Anthropic gave to committees linked to 217 members, up from 16](https://kevinnbass.github.io/frontier-ledger/analysis/members-reached.html)
-
-The count rose from 16 members by Dec. 31, 2024 to 217 by Nov. 22, 2026. Net personal gifts to linked committees rose from $22,535 to $7,447,047.98.
-
-- [members-reached-by-date](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.md): One year end or the last gift date, with net personal gifts to committees linked to members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.csv), 5 rows)
-
-### [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders](https://kevinnbass.github.io/frontier-ledger/analysis/eight-leaders.html)
-
-The gifts study counts personal gifts from donors who listed Anthropic as employer. The 68 entries for these committee leaders run from March 5, 2025 to Oct. 16, 2026. The ledger shows $0 for Elizabeth Warren.
-
-- [committee-leaders-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/committee-leaders-gifts.md): One chair or ranking member on the selected committees, with personal gifts to linked committees. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/committee-leaders-gifts.csv), 8 rows)
-
-### [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](https://kevinnbass.github.io/frontier-ledger/analysis/tao-lin.html)
-
-The gifts study counts $279,074.23 of those personal gifts at committees linked to 39 members. The rest went to other federal campaigns, parties and political committees.
-
-- [tao-lin-by-category](https://kevinnbass.github.io/frontier-ledger/data/tables/tao-lin-by-category.md): One category in the gifts study’s whole-person count for Tao Lin. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tao-lin-by-category.csv), 8 rows)
-
-### [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](https://kevinnbass.github.io/frontier-ledger/analysis/house-intelligence-session.html)
-
-The gifts study puts that share at 48% on the Dec. 7, 2026 roster. The site’s later ledger shows 153 of 433 representatives on the Nov. 26, 2026 House roster, or 35%. That comparison includes the panel.
-
-- [house-intelligence-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-gifts.md): One representative on the House Intelligence roster in the published gifts study. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-gifts.csv), 25 rows)
-- [house-intelligence-session-record](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-session-record.md): One official House account of the closed hearing with Jensen Huang. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-session-record.csv), 3 rows)
-
-### [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](https://kevinnbass.github.io/frontier-ledger/analysis/network-money-counted.html)
-
-The study’s later tally (v12) combines seven parts, including personal gifts, company spending, lobbying and an announcement. This site quotes the published total and never adds those amounts.
-
-- [political-money-parts](https://kevinnbass.github.io/frontier-ledger/data/tables/political-money-parts.md): One component of the published political money figure, with its dates and type. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/political-money-parts.csv), 7 rows)
-
-### [A study puts 14 of 18 transcribed ads in its “keep going” category](https://kevinnbass.github.io/frontier-ledger/analysis/public-first-action-ads.html)
-
-The study linked 21 Public First Action ad records to 20 members of Congress. It had audio for 18. The words of the remaining three are unknown.
-
-- [pfa-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/pfa-ads.md): One ad record linked to a member in the published study of the nonprofit Public First Action. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/pfa-ads.csv), 21 rows)
-
-### [A roster change moved Mark R. Warner from No. 4 to No. 3 in the September study](https://kevinnbass.github.io/frontier-ledger/analysis/september-gift-revision.html)
-
-Both September editions reported a tally of $62,500 for Friends of Mark Warner. Each counted the same $2,500 gift from ARI PAC twice. The study corrected that double count on Nov. 30, 2026.
-
-- [september-gift-revision](https://kevinnbass.github.io/frontier-ledger/data/tables/september-gift-revision.md): One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/september-gift-revision.csv), 2 rows)
-
-### [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](https://kevinnbass.github.io/frontier-ledger/analysis/house-china-huang-interview.html)
-
-The House Select Committee on China and the Foreign Affairs Committee interviewed Nvidia founder Jensen Huang behind closed doors on Dec. 1, 2026. The China panel’s Dec. 7, 2026 roster matches the Clerk’s list saved on Dec. 4, 2026.
-
-- [house-china-huang-interview](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview.md): One member on the Dec. 7, 2026 House Select Committee on China roster, also on the Clerk roster saved Dec. 4. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview.csv), 24 rows)
-- [house-china-huang-interview-record](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview-record.md): One public House record documenting the request, plans, calendar or confirmation of the Dec. 1, 2026 interview. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview-record.csv), 6 rows)
-
-### [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](https://kevinnbass.github.io/frontier-ledger/analysis/blunt-rochester-refunds.html)
-
-All five listed “Anthropic, PBC” as their employer. The campaign reported $35,000 in personal gifts and refunded each one within 11 days.
-
-- [blunt-rochester-campaign-lines](https://kevinnbass.github.io/frontier-ledger/data/tables/blunt-rochester-campaign-lines.md): One receipt or refund in the Senate campaign’s July–September 2026 report for a donor who listed Anthropic as employer. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/blunt-rochester-campaign-lines.csv), 20 rows)
-
-### [AI political committees took in $121.7 million from outside donors, counted once](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-counted-once.html)
-
-The 11 committees reported $176.5 million in receipts through Nov. 23, 2026. They passed $51.6 million of that to each other. Another $3.2 million was refunds and bank interest.
-
-- [ai-political-committees](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-political-committees.md): One federal political committee on the list of eleven active on AI policy in the 2026 cycle. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-political-committees.csv), 11 rows)
-- [ai-committee-donors](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.csv), 1048 rows)
-
-### [People who name Anthropic as employer gave 64.2% of the Public First super PAC’s money](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-by-source.html)
-
-Six people gave $3,154,900 of the $4,910,655 the committee reported through Nov. 23, 2026. In the other committees on the list, that share runs from zero to 1.2%.
-
-- [ai-committee-sources](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-sources.md): One listed committee with its receipts divided by kind of source. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-sources.csv), 11 rows)
-- Shows [ai-committee-donors](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.csv), 1048 rows). Listed above under “AI political committees took in $121.7 million from outside donors, counted once”.
-
-### [AI committees got $36.7 million from three nonprofits whose donors their reports do not name](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-undisclosed.html)
-
-Public First Action gave $29.8 million, Build American AI $4.0 million and Guardrails Action $2.9 million. Each calls itself a 501(c)(4) nonprofit.
-
-- Shows [ai-committee-donors](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.csv), 1048 rows). Listed above under “AI political committees took in $121.7 million from outside donors, counted once”.
-
-### [AI committees put $23.5 million into a New York primary, for and against Alex Bores](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committee-money-by-race.html)
-
-They spent $15.3 million backing Bores and $8.2 million opposing him. In all, the listed committees reported $75.3 million in independent spending across 69 federal races through Nov. 23, 2026.
-
-- [ai-committee-money-by-race](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-money-by-race.md): One candidate in one federal race with the listed committees’ independent spending for and against that candidate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-money-by-race.csv), 79 rows)
+- [employer-giving-side-by-side](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-side-by-side.md): One company as employer, with gifts and people for six elections. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-side-by-side.csv), 10 rows)
+- [employer-giving-by-election](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-by-election.md): One company as employer and one federal election since 2016, with the gifts of people who name it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-by-election.csv), 60 rows)
+- [employer-giving-largest-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-largest-gifts.md): One of the three largest gifts of people who name a company, for one election. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-largest-gifts.csv), 150 rows)
 
 ### [Google’s people gave $1,000 or more to 168 members of Congress, Anthropic’s to 161, Amazon’s to 104](https://kevinnbass.github.io/frontier-ledger/analysis/employers-by-member.html)
 
@@ -116,40 +29,17 @@ The order depends on that line. Counting any amount, people at Amazon reached 33
 - [employers-member-reach](https://kevinnbass.github.io/frontier-ledger/data/tables/employers-member-reach.md): One of the 21 employers, with the members its people reached at any amount and at $200, $1,000 and $3,500 or more. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employers-member-reach.csv), 21 rows)
 - [members-by-employers](https://kevinnbass.github.io/frontier-ledger/data/tables/members-by-employers.md): One member on the roster, with the number of the 21 employers whose people gave to the member’s own committees. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-by-employers.csv), 533 rows)
 
-### [74 of 87 members paid by AnthroPAC also drew $1,000 or more from Anthropic employees](https://kevinnbass.github.io/frontier-ledger/analysis/employee-and-pac-gifts.html)
+### [Donors listing Anthropic gave to 217 members in office on Nov. 26, 2026, up from 16 at the end of 2024](https://kevinnbass.github.io/frontier-ledger/analysis/members-reached.html)
 
-The study compared 16 companies. At none of the other 15 did even half of the PAC’s recipients reach that line, which is the study’s own choice. Google came closest, at 108 of 262.
+The count rose from 16 members by Dec. 31, 2024 to 217 by Nov. 22, 2026. Net personal gifts to linked committees rose from $22,535 to $7,447,047.98.
 
-- [employee-and-pac-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/employee-and-pac-gifts.md): One company, with the members its own PAC paid and how many of them also reached the gift line in personal gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employee-and-pac-gifts.csv), 19 rows)
-- [first-gifts-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/first-gifts-by-member.md): One member paid by AnthroPAC, with the first personal gift and the first PAC payment that stood. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/first-gifts-by-member.csv), 87 rows)
+- [members-reached-by-date](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.md): One year end or the last gift date, with net personal gifts to committees linked to members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.csv), 5 rows)
 
-### [10 of 12 backers of six AI testing bills had gifts from Anthropic employees. So did most other senators](https://kevinnbass.github.io/frontier-ledger/analysis/model-testing-bills-gifts.html)
+### [The study’s $76,756,649 includes a $40,000,000 commitment to Public First Action](https://kevinnbass.github.io/frontier-ledger/analysis/network-money-counted.html)
 
-In the Senate 6 of 7 backers had such a gift, and 57 of the 93 other senators. In the House it was 4 of 5, and 147 of the 428 other members. The gifts are from people whose filings name Anthropic as employer or occupation.
+The study’s later tally (v12) combines seven parts, including personal gifts, company spending, lobbying and an announcement. This site quotes the published total and never adds those amounts.
 
-- [model-testing-bills-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills-gifts.md): One sponsor or cosponsor of six bills that would have a government body test or evaluate an AI model. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills-gifts.csv), 12 rows)
-- [model-testing-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills.md): One bill on AI developers: eight the study read in full, and two newer ones known by title only. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills.csv), 10 rows)
-
-### [Chip bill senators: Anthropic employees gave $289,500 with joint fundraisers counted, $46,000 without](https://kevinnbass.github.io/frontier-ledger/analysis/s6088-senators.html)
-
-People at thirteen other firms gave $96,979.97 with them and $77,432.47 without. So which side is larger turns on joint fundraising. Gifts run from Jan. 1, 2025 to each senator’s newest reports, which end on Sept. 30, 2026 or Nov. 23, 2026.
-
-- [s6088-counting-rules](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-counting-rules.md): One way to count personal gifts to the eight senators on S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-counting-rules.csv), 8 rows)
-- [s6088-senators](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-senators.md): One of eight senators on S. 6088 or four Armed Services Committee leaders, with gifts since Jan. 1, 2025 by the employer the giver named. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-senators.csv), 12 rows)
-
-### [79% of members who posted on AI, chips or China had gifts from Anthropic’s side, 53% of others did](https://kevinnbass.github.io/frontier-ledger/analysis/posts-in-48-hours.html)
-
-That is 49 of 62 members found posting in 48 hours of December, and 250 of the 471 others. A gift from any of three givers counts: people who name Anthropic as employer, the company’s PAC, and lobbyists named on its reports.
-
-- [posts-in-48-hours-comparison](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours-comparison.md): One chamber and one kind of gift, for members found posting and for all other members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours-comparison.csv), 12 rows)
-- [posts-in-48-hours](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours.md): One member of Congress found posting on the listed subjects from Dec. 17 to 19, 2026, with gifts from three kinds of giver. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours.csv), 62 rows)
-
-### [Outside groups spent $21.1 million for Alex Bores and $8.2 million against. Bores lost the primary](https://kevinnbass.github.io/frontier-ledger/analysis/bores-race-money.html)
-
-Bores sponsored New York’s AI safety law in the State Assembly. In the Democratic primary for Congress on June 23, 2026, Micah Lasher won with 41,940 votes to 37,637 for Bores.
-
-- [bores-race-money](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-race-money.md): One committee that spent on its own for or against Alex Bores in the 2026 primary. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-race-money.csv), 5 rows)
-- [bores-gifts-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-gifts-by-employer.md): One employer named on the campaign’s first report, for late 2025, with $20,000 or more in gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-gifts-by-employer.csv), 15 rows)
+- [political-money-parts](https://kevinnbass.github.io/frontier-ledger/data/tables/political-money-parts.md): One component of the published political money figure, with its dates and type. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/political-money-parts.csv), 7 rows)
 
 ### [Public filings show about $146.4 million in political gifts by Reid Hoffman, 91% to the Democratic side](https://kevinnbass.github.io/frontier-ledger/analysis/reid-hoffman-giving.html)
 
@@ -158,24 +48,51 @@ For $26.7 million of it, mostly Wisconsin state filings that name no employer, t
 - [reid-hoffman-giving](https://kevinnbass.github.io/frontier-ledger/data/tables/reid-hoffman-giving.md): One kind of political recipient, with the money the public filings carry in Reid Hoffman’s name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reid-hoffman-giving.csv), 10 rows)
 - [reid-hoffman-recipients](https://kevinnbass.github.io/frontier-ledger/data/tables/reid-hoffman-recipients.md): One recipient of political money in Reid Hoffman’s name, all election cycles added. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reid-hoffman-recipients.csv), 523 rows)
 
+### [Tao Lin gave $439,874.23 on lines naming Anthropic as employer](https://kevinnbass.github.io/frontier-ledger/analysis/tao-lin.html)
+
+The gifts study counts $279,074.23 of those personal gifts at committees linked to 39 members. The rest went to other federal campaigns, parties and political committees.
+
+- [tao-lin-by-category](https://kevinnbass.github.io/frontier-ledger/data/tables/tao-lin-by-category.md): One category in the gifts study’s whole-person count for Tao Lin. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tao-lin-by-category.csv), 8 rows)
+
+### [Nine Anthropic employees gave the Tim Scott Victory Fund $75,000 in 29 days](https://kevinnbass.github.io/frontier-ledger/analysis/tim-scott-victory-fund.html)
+
+People who name Anthropic as their employer gave nine gifts to Tim Scott's joint fundraising committee from July 13, 2026 to Aug. 10, 2026. Five came on the first day.
+
+- Shows [contributions](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.csv), 2100 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+- Shows [reports-by-bill](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.csv), 83 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+
+### [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](https://kevinnbass.github.io/frontier-ledger/analysis/blunt-rochester-refunds.html)
+
+All five listed “Anthropic, PBC” as their employer. The campaign reported $35,000 in personal gifts and refunded each one within 11 days.
+
+- [blunt-rochester-campaign-lines](https://kevinnbass.github.io/frontier-ledger/data/tables/blunt-rochester-campaign-lines.md): One receipt or refund in the Senate campaign’s July–September 2026 report for a donor who listed Anthropic as employer. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/blunt-rochester-campaign-lines.csv), 20 rows)
+
+### [A change to the donor list moved Mark R. Warner from No. 4 to No. 3 in the September study](https://kevinnbass.github.io/frontier-ledger/analysis/september-gift-revision.html)
+
+Both September editions reported a tally of $62,500 for Friends of Mark Warner. Each counted the same $2,500 gift from ARI PAC twice. The study corrected that double count on Nov. 30, 2026.
+
+- [september-gift-revision](https://kevinnbass.github.io/frontier-ledger/data/tables/september-gift-revision.md): One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/september-gift-revision.csv), 2 rows)
+
 ### [Since it began giving June 29, Anthropic’s PAC paid committees of 87 members of Congress; Google’s paid 111](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-pac-reach.html)
 
 Both counts run from June 29, 2026, the day Anthropic’s new PAC first gave, to Nov. 23, 2026. The order of the companies changes with the start day. The money goes to members’ campaign committees and leadership PACs, not to the members themselves. It comes from employees’ gifts to each PAC, not from the company’s treasury.
 
 - [ai-company-pac-reach](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-pac-reach.md): One company’s own PAC, with the members of Congress whose committees it paid and its other payments. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-pac-reach.csv), 39 rows)
 
-### [In 28 of 41 races AI committees spent only for candidates people at Anthropic gave to, or against their rivals](https://kevinnbass.github.io/frontier-ledger/analysis/gifts-and-ads-in-one-race.html)
+### [74 of 87 members paid by AnthroPAC also drew $1,000 or more from Anthropic employees](https://kevinnbass.github.io/frontier-ledger/analysis/employee-and-pac-gifts.html)
 
-These people gave to a candidate in 59% of the House and Senate races where the committees spent, and in 46% of those where they did not. About 141 people gave $1,163,973.66 straight to candidates’ campaigns and $765,300 to joint funds in the races with spending, after refunds.
+The study compared 16 companies. At none of the other 15 did even half of the PAC’s recipients reach that line, which is the study’s own choice. Google came closest, at 108 of 262.
 
-- [race-gifts-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-by-employer.md): One employer, with the number of races where people who name it gave to a candidate and AI committees spent money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-by-employer.csv), 4 rows)
-- [race-gifts-and-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-and-ads.md): One candidate in one 2026 race for Congress where both a listed AI committee spent money and people who name Anthropic as employer gave to a candidate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-and-ads.csv), 62 rows)
+- [employee-and-pac-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/employee-and-pac-gifts.md): One company, with the members its own PAC paid and how many of them also reached the gift line in personal gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employee-and-pac-gifts.csv), 19 rows)
+- [first-gifts-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/first-gifts-by-member.md): One member paid by AnthroPAC, with the first personal gift and the first PAC payment that stood. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/first-gifts-by-member.csv), 87 rows)
 
-### [All six national Democratic and Republican committees paid Anthropic; at least 160 committees bought AI tools](https://kevinnbass.github.io/frontier-ledger/analysis/campaigns-buy-ai.html)
+### [AI and chip firms gave at least $16.86 million to each party’s state groups since January 2023](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-money-to-governors-groups.html)
 
-Federal political committees reported $181,534.20 in payments to five AI companies, among them Anthropic and OpenAI, from Jan. 1, 2025 to Nov. 23, 2026. These are purchases of software, not gifts to or from the companies.
+Republican groups got at least $16,863,586 and Democratic groups $17,370,502. Another seven gifts, $1,185,600 in all, are not in the sums. It is not settled who gave them. The two largest gifts to party groups came from OpenAI on one day: $2.5 million to the Republican governors’ group and $2.5 million to the Democratic one, on Oct. 12, 2026.
 
-- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 161 rows)
+- [ai-company-party-group-totals](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-totals.md): One AI or chip company or unit that was looked for, with its gifts to the two parties’ state groups. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-totals.csv), 34 rows)
+- [ai-company-party-group-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-gifts.md): One entry of a gift from an AI or chip company to a political group that reports to the IRS, or of money paid back. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-gifts.csv), 452 rows)
+- [meta-state-groups-money](https://kevinnbass.github.io/frontier-ledger/data/tables/meta-state-groups-money.md): One payment into, between or out of the three state groups connected with Meta. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/meta-state-groups-money.csv), 21 rows)
 
 ### [Six tech companies gave $60.2 million to California politics since 2025, up from $3.9 million in 2023 and 2024](https://kevinnbass.github.io/frontier-ledger/analysis/company-money-in-california.html)
 
@@ -192,6 +109,25 @@ This is the company’s own money, which candidates for Congress may not take. T
 - [company-state-gifts-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.md): One tech company, with its gifts in six states since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.csv), 8 rows)
 - [company-state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.md): One gift from a tech company’s own funds to a candidate, party or committee in one of six states. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.csv), 3383 rows)
 
+### [All six national Democratic and Republican committees paid Anthropic; at least 160 committees bought AI tools](https://kevinnbass.github.io/frontier-ledger/analysis/campaigns-buy-ai.html)
+
+Federal political committees reported $181,534.20 in payments to five AI companies, among them Anthropic and OpenAI, from Jan. 1, 2025 to Nov. 23, 2026. These are purchases of software, not gifts to or from the companies.
+
+- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 161 rows)
+
+### [AI political committees took in $121.7 million from outside donors, counted once](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-counted-once.html)
+
+The 11 committees reported $176.5 million in receipts through Nov. 23, 2026. They passed $51.6 million of that to each other. Another $3.2 million was refunds and bank interest.
+
+- [ai-political-committees](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-political-committees.md): One federal political committee on the list of eleven active on AI policy in the 2026 cycle. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-political-committees.csv), 11 rows)
+- [ai-committee-donors](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.csv), 1048 rows)
+
+### [AI committees put $23.5 million into a New York primary, for and against Alex Bores](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committee-money-by-race.html)
+
+They spent $15.3 million backing Bores and $8.2 million opposing him. In all, the listed committees reported $75.3 million in independent spending across 69 federal races through Nov. 23, 2026.
+
+- [ai-committee-money-by-race](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-money-by-race.md): One candidate in one federal race with the listed committees’ independent spending for and against that candidate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-money-by-race.csv), 79 rows)
+
 ### [AI committees backed 57 winners and 12 losers for Congress. 33 of the winners already sat there](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-and-the-new-congress.html)
 
 The money split more evenly. Of the $59.0 million the committees spent for candidates in the 2026 races, $29.9 million, or 51%, was for people who won. The largest sum, $15.3 million, was for Alex Bores, who lost a New York primary. Without that race’s money the share is 68%.
@@ -199,14 +135,94 @@ The money split more evenly. Of the $59.0 million the committees spent for candi
 - [ai-spending-new-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-new-congress.md): One member of the new Congress in whose 2026 race a listed AI committee spent money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-new-congress.csv), 69 rows)
 - [ai-spending-not-elected](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-not-elected.md): One candidate a listed AI committee spent for or against in 2026 who did not win the seat. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-not-elected.csv), 21 rows)
 
+### [People who name Anthropic as employer gave 64.2% of the Public First super PAC’s money](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-by-source.html)
+
+Six people gave $3,154,900 of the $4,910,655 the committee reported through Nov. 23, 2026. In the other committees on the list, that share runs from zero to 1.2%.
+
+- [ai-committee-sources](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-sources.md): One listed committee with its receipts divided by kind of source. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-sources.csv), 11 rows)
+- Shows [ai-committee-donors](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.csv), 1048 rows). Listed above under “AI political committees took in $121.7 million from outside donors, counted once”.
+
+### [AI committees got $36.7 million from three nonprofits whose donors their reports do not name](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-undisclosed.html)
+
+Public First Action gave $29.8 million, Build American AI $4.0 million and Guardrails Action $2.9 million. Each calls itself a 501(c)(4) nonprofit.
+
+- Shows [ai-committee-donors](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.md): One donor to one listed committee, with that donor’s receipts added together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-donors.csv), 1048 rows). Listed above under “AI political committees took in $121.7 million from outside donors, counted once”.
+
+### [Outside groups spent $21.1 million for Alex Bores and $8.2 million against. Bores lost the primary](https://kevinnbass.github.io/frontier-ledger/analysis/bores-race-money.html)
+
+Bores sponsored New York’s AI safety law in the State Assembly. In the Democratic primary for Congress on June 23, 2026, Micah Lasher won with 41,940 votes to 37,637 for Bores.
+
+- [bores-race-money](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-race-money.md): One committee that spent on its own for or against Alex Bores in the 2026 primary. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-race-money.csv), 5 rows)
+- [bores-gifts-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-gifts-by-employer.md): One employer named on the campaign’s first report, for late 2025, with $20,000 or more in gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/bores-gifts-by-employer.csv), 15 rows)
+
+### [In 28 of 41 races AI committees spent only for candidates people at Anthropic gave to, or against their rivals](https://kevinnbass.github.io/frontier-ledger/analysis/gifts-and-ads-in-one-race.html)
+
+These people gave to a candidate in 59% of the House and Senate races where the committees spent, and in 46% of those where they did not. About 141 people gave $1,163,973.66 straight to candidates’ campaigns and $765,300 to joint funds in the races with spending, after refunds.
+
+- [race-gifts-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-by-employer.md): One employer, with the number of races where people who name it gave to a candidate and AI committees spent money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-by-employer.csv), 4 rows)
+- [race-gifts-and-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-and-ads.md): One candidate in one 2026 race for Congress where both a listed AI committee spent money and people who name Anthropic as employer gave to a candidate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/race-gifts-and-ads.csv), 62 rows)
+
+### [Public First Action’s ads: a study puts 14 of 18 in its “keep going” category](https://kevinnbass.github.io/frontier-ledger/analysis/public-first-action-ads.html)
+
+The study linked 21 Public First Action ad records to 20 members of Congress. It had audio for 18. The words of the remaining three are unknown.
+
+- [pfa-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/pfa-ads.md): One ad record linked to a member in the published study of the nonprofit Public First Action. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/pfa-ads.csv), 21 rows)
+
+### [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders of four committees](https://kevinnbass.github.io/frontier-ledger/analysis/eight-leaders.html)
+
+The leaders are the chairs and ranking members of House Foreign Affairs, House Intelligence, the House China panel and Senate Banking, by lists of April 16, 2026 and Dec. 7, 2026. The gifts study counts personal gifts from donors who listed Anthropic as employer. The 68 entries for these committee leaders run from March 5, 2025 to Oct. 16, 2026. The ledger shows $0 for Elizabeth Warren.
+
+- [committee-leaders-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/committee-leaders-gifts.md): One chair or ranking member on the selected committees, with personal gifts to linked committees. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/committee-leaders-gifts.csv), 8 rows)
+
+### [20 of 24 Banking senators have gifts on file from Anthropic’s staff, PAC or lobbyists, beside 58 of 76 others](https://kevinnbass.github.io/frontier-ledger/analysis/lutnick-hearing.html)
+
+All 24 members of the committee spoke when Howard Lutnick testified on Dec. 17, 2026. The shares are 83.3% of the committee and 76.3% of the other senators, a gap the study's test puts within chance.
+
+- [lutnick-hearing](https://kevinnbass.github.io/frontier-ledger/data/tables/lutnick-hearing.md): One senator who spoke at the Lutnick hearing, with three lines of gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/lutnick-hearing.csv), 24 rows)
+
+### [Chip bill senators: Anthropic employees gave $289,500 with joint fundraisers counted, $46,000 without](https://kevinnbass.github.io/frontier-ledger/analysis/s6088-senators.html)
+
+People at thirteen other firms gave $96,979.97 with them and $77,432.47 without. So which side is larger turns on joint fundraising. Gifts run from Jan. 1, 2025 to each senator’s newest reports, which end on Sept. 30, 2026 or Nov. 23, 2026.
+
+- [s6088-counting-rules](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-counting-rules.md): One way to count personal gifts to the eight senators on S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-counting-rules.csv), 8 rows)
+- [s6088-senators](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-senators.md): One of eight senators on S. 6088 or four Armed Services Committee leaders, with gifts since Jan. 1, 2025 by the employer the giver named. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/s6088-senators.csv), 12 rows)
+
+### [10 of 12 backers of six AI testing bills had gifts from Anthropic employees. So did most other senators](https://kevinnbass.github.io/frontier-ledger/analysis/model-testing-bills-gifts.html)
+
+In the Senate 6 of 7 backers had such a gift, and 57 of the 93 other senators. In the House it was 4 of 5, and 147 of the 428 other members. The gifts are from people whose filings name Anthropic as employer or occupation.
+
+- [model-testing-bills-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills-gifts.md): One sponsor or cosponsor of six bills that would have a government body test or evaluate an AI model. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills-gifts.csv), 12 rows)
+- [model-testing-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills.md): One bill on AI developers: eight the study read in full, and two newer ones this site read. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/model-testing-bills.csv), 10 rows)
+
+### [79% of members who posted on AI, chips or China had gifts from Anthropic’s side, 53% of others did](https://kevinnbass.github.io/frontier-ledger/analysis/posts-in-48-hours.html)
+
+That is 49 of 62 members found posting in 48 hours of December, and 250 of the 471 others. A gift from any of three givers counts: people who name Anthropic as employer, the company’s PAC, and lobbyists named on its reports.
+
+- [posts-in-48-hours-comparison](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours-comparison.md): One chamber and one kind of gift, for members found posting and for all other members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours-comparison.csv), 12 rows)
+- [posts-in-48-hours](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours.md): One member of Congress found posting on the listed subjects from Dec. 17 to 19, 2026, with gifts from three kinds of giver. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/posts-in-48-hours.csv), 62 rows)
+
+### [Donors listing Anthropic gave to committees linked to 12 of 25 House Intelligence members](https://kevinnbass.github.io/frontier-ledger/analysis/house-intelligence-session.html)
+
+The gifts study puts that share at 48% on the Dec. 7, 2026 roster. The site’s later ledger shows 153 of 433 representatives on the Nov. 26, 2026 House roster, or 35%. That comparison includes the panel.
+
+- [house-intelligence-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-gifts.md): One representative on the House Intelligence roster in the published gifts study. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-gifts.csv), 25 rows)
+- [house-intelligence-session-record](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-session-record.md): One official House account of the closed hearing with Jensen Huang. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-session-record.csv), 3 rows)
+
+### [Donors listing Anthropic gave to committees linked to 13 of 24 China panel members](https://kevinnbass.github.io/frontier-ledger/analysis/house-china-huang-interview.html)
+
+The House Select Committee on China and the Foreign Affairs Committee interviewed Nvidia founder Jensen Huang behind closed doors on Dec. 1, 2026. The China panel’s Dec. 7, 2026 roster matches the Clerk’s list saved on Dec. 4, 2026.
+
+- [house-china-huang-interview](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview.md): One member on the Dec. 7, 2026 House Select Committee on China roster, also on the Clerk roster saved Dec. 4. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview.csv), 24 rows)
+- [house-china-huang-interview-record](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview-record.md): One public House record documenting the request, plans, calendar or confirmation of the Dec. 1, 2026 interview. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-china-huang-interview-record.csv), 7 rows)
+
 ## Other subjects
 
-- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md): Bills and subjects named in lobbying reports.
-- [Hearings, bills and votes](https://kevinnbass.github.io/frontier-ledger/guides/congress.md): Who testified, what the bills say and who sponsored them.
-- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md): Licences, bills and claims about AI chips sold abroad.
-- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md): What agencies buy and use, who met White House officials, who answered requests for comment and where officials worked.
-- [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md): Grants for work on AI safety, by funder and recipient.
-- [The companies’ own rules and shares](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Company policies, customer terms, share classes and the payments they report.
+- [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md): Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
+- [Congress](https://kevinnbass.github.io/frontier-ledger/guides/congress.md): How it voted, what its bills say, who testified, and what members own, trade and spend.
+- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md): Export rules, bills, licenses, the blacklist and claims about AI chips sold abroad.
+- [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md): What agencies buy and use, who advises and meets officials, and what the states do about AI.
+- [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md): Who pays for work on AI safety, who tests AI models, and what the groups earn.
+- [AI companies and AI in business](https://kevinnbass.github.io/frontier-ledger/guides/companies.md): Who owns the companies, what they promise and pay, how firms use AI, and the lawsuits and penalties.
 - [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md): What news reports and public statements say, and the sources they give.
 
 All tables of the site are in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables.md). The member pages and the full downloads are in [llms.txt](https://kevinnbass.github.io/frontier-ledger/llms.txt).

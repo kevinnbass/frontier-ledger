@@ -1,0 +1,240 @@
+{
+ "card": "states-that-ask-congress-on-ai",
+ "files_read": {
+  "data/tables/state-resolutions-on-ai-by-request.csv": "a3856e45e093582d54d463935f018ee107bb7e53bc2518846faf79d347458934",
+  "data/tables/state-resolutions-to-congress-on-ai.csv": "8714a55a1cc6673553251e63cc7f34ff0cc4df3fdb22a0ffa8a1670a9795ed25"
+ },
+ "texts": [
+  "States and Congress",
+  "At least 17 resolutions ask Congress to act, or not act, on AI",
+  "5",
+  "say: leave state AI laws alone",
+  "4",
+  "of 17 were adopted, 3 of them by one chamber alone",
+  "Resolutions by what they ask of Congress",
+  "Leave state AI laws alone",
+  "5",
+  "Set national AI rules or limits",
+  "4",
+  "Outlaw deepfakes and copies of a person",
+  "4",
+  "Protect creative workers in copyright law",
+  "2",
+  "Begin to discuss AI",
+  "2",
+  "Resolutions filed in state legislatures and Puerto Rico since 2023; last step Oct. 7, 2026. They bind nobody.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "tot": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Leave state AI laws alone",
+    "Set national AI rules or limits",
+    "Outlaw deepfakes and copies of a person",
+    "Protect creative workers in copyright law",
+    "Begin to discuss AI"
+   ],
+   "arithmetic": "sum of resolutions"
+  },
+  "ado": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Leave state AI laws alone",
+    "Set national AI rules or limits",
+    "Outlaw deepfakes and copies of a person",
+    "Protect creative workers in copyright law",
+    "Begin to discuss AI"
+   ],
+   "arithmetic": "sum of adopted"
+  },
+  "alone": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Leave state AI laws alone"
+   ],
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Leave state AI laws alone\"}"
+  },
+  "first_day": {
+   "value": "2023-04-05",
+   "format": "year",
+   "shown": "2023",
+   "source": "state-resolutions-to-congress-on-ai",
+   "rows": [
+    "pa-20252026-HR637",
+    "pa-20252026-HR425",
+    "pr-20252028-RKC45",
+    "nc-20252026-HR1177",
+    "ks-20252026-HR6023",
+    "oh-20252026-SCR14",
+    "oh-20252026-HCR31",
+    "pa-20252026-HR81",
+    "la-2025-HR313",
+    "pa-20232024-HR496",
+    "nj-20242025-SR104",
+    "nj-20242025-AR129",
+    "hi-2024-SR81",
+    "hi-2024-SCR95",
+    "ca-20232024-AJR6",
+    "hi-2023-SCR179",
+    "hi-2023-SR123"
+   ],
+   "arithmetic": "smallest of step_date over rows where {\"subject\": \"AI\"}"
+  },
+  "last": {
+   "value": "2026-10-07",
+   "format": "date",
+   "shown": "Oct. 7, 2026",
+   "source": "state-resolutions-to-congress-on-ai",
+   "rows": [
+    "pa-20252026-HR637",
+    "pa-20252026-HR425",
+    "pr-20252028-RKC45",
+    "nc-20252026-HR1177",
+    "ks-20252026-HR6023",
+    "oh-20252026-SCR14",
+    "oh-20252026-HCR31",
+    "pa-20252026-HR81",
+    "la-2025-HR313",
+    "pa-20232024-HR496",
+    "nj-20242025-SR104",
+    "nj-20242025-AR129",
+    "hi-2024-SR81",
+    "hi-2024-SCR95",
+    "ca-20232024-AJR6",
+    "hi-2023-SCR179",
+    "hi-2023-SR123"
+   ],
+   "arithmetic": "largest of step_date over rows where {\"subject\": \"AI\"}"
+  },
+  "solo": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "state-resolutions-to-congress-on-ai",
+   "rows": [
+    "pa-20252026-HR425",
+    "la-2025-HR313",
+    "hi-2023-SR123"
+   ],
+   "arithmetic": "count of rows over rows where {\"subject\": \"AI\", \"adopted\": \"yes\", \"how_far\": \"Adopted by one chamber\"}"
+  },
+  "bar1.label": {
+   "value": "Leave state AI laws alone",
+   "format": "raw",
+   "shown": "Leave state AI laws alone",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Leave state AI laws alone"
+   ],
+   "arithmetic": "column ask"
+  },
+  "bar1.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Leave state AI laws alone"
+   ],
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Leave state AI laws alone\"}"
+  },
+  "bar2.label": {
+   "value": "Set national AI rules or limits",
+   "format": "raw",
+   "shown": "Set national AI rules or limits",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Set national AI rules or limits"
+   ],
+   "arithmetic": "column ask"
+  },
+  "bar2.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Set national AI rules or limits"
+   ],
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Set national AI rules or limits\"}"
+  },
+  "bar3.label": {
+   "value": "Outlaw deepfakes and copies of a person",
+   "format": "raw",
+   "shown": "Outlaw deepfakes and copies of a person",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Outlaw deepfakes and copies of a person"
+   ],
+   "arithmetic": "column ask"
+  },
+  "bar3.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Outlaw deepfakes and copies of a person"
+   ],
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Outlaw deepfakes and copies of a person\"}"
+  },
+  "bar4.label": {
+   "value": "Protect creative workers in copyright law",
+   "format": "raw",
+   "shown": "Protect creative workers in copyright law",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Protect creative workers in copyright law"
+   ],
+   "arithmetic": "column ask"
+  },
+  "bar4.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Protect creative workers in copyright law"
+   ],
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Protect creative workers in copyright law\"}"
+  },
+  "bar5.label": {
+   "value": "Begin to discuss AI",
+   "format": "raw",
+   "shown": "Begin to discuss AI",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Begin to discuss AI"
+   ],
+   "arithmetic": "column ask"
+  },
+  "bar5.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [
+    "Begin to discuss AI"
+   ],
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Begin to discuss AI\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "state-resolutions-on-ai-by-request",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

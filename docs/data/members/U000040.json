@@ -32,6 +32,89 @@
         "november_roster": "true"
       }
     ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "116-HR6142/117-HR959",
+        "congress": "116",
+        "old_id": "us-116-HR6142",
+        "old_bill": "H.R. 6142",
+        "old_title": "Black Maternal Health Momnibus Act of 2020",
+        "old_sponsor_id": "U000040",
+        "old_sponsor": "Rep. Underwood, Lauren [D-IL-14]",
+        "old_result": "No committee vote",
+        "old_introduced": "2020-03-09",
+        "new_id": "us-117-HR959",
+        "new_bill": "H.R. 959",
+        "new_title": "Black Maternal Health Momnibus Act of 2021",
+        "new_sponsor_id": "U000040",
+        "new_sponsor": "Rep. Underwood, Lauren [D-IL-14]",
+        "new_result": "No committee vote",
+        "new_introduced": "2021-02-08",
+        "days_after": "36",
+        "found_by": "Same title",
+        "shared_percent": "34",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "no",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-116-hr6142",
+        "old_url": "https://www.congress.gov/bill/116th-congress/house-bill/6142",
+        "new_url": "https://www.congress.gov/bill/117th-congress/house-bill/959"
+      },
+      {
+        "pair_id": "116-S3424/117-HR959",
+        "congress": "116",
+        "old_id": "us-116-S3424",
+        "old_bill": "S. 3424",
+        "old_title": "Black Maternal Health Momnibus Act of 2020",
+        "old_sponsor_id": "H001075",
+        "old_sponsor": "Sen. Harris, Kamala D. [D-CA]",
+        "old_result": "No committee vote",
+        "old_introduced": "2020-03-10",
+        "new_id": "us-117-HR959",
+        "new_bill": "H.R. 959",
+        "new_title": "Black Maternal Health Momnibus Act of 2021",
+        "new_sponsor_id": "U000040",
+        "new_sponsor": "Rep. Underwood, Lauren [D-IL-14]",
+        "new_result": "No committee vote",
+        "new_introduced": "2021-02-08",
+        "days_after": "36",
+        "found_by": "Same title",
+        "shared_percent": "31",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "no",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-116-hr6142",
+        "old_url": "https://www.congress.gov/bill/116th-congress/senate-bill/3424",
+        "new_url": "https://www.congress.gov/bill/117th-congress/house-bill/959"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-116-HR6142",
+        "congress": "116",
+        "bill": "H.R. 6142",
+        "title": "Black Maternal Health Momnibus Act of 2020",
+        "sponsor_id": "U000040",
+        "sponsor": "Rep. Underwood, Lauren [D-IL-14]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 959",
+        "first_id": "us-117-HR959",
+        "first_day": "2021-02-08",
+        "days_after": "36",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "no",
+        "congress_url": "https://www.congress.gov/bill/116th-congress/house-bill/6142"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "U000040",
@@ -50,6 +133,15 @@
         "export_signed": "0",
         "first_signed": "2019-10-21",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "U000040",
+        "member": "Lauren Underwood",
+        "next": "stays",
+        "seat_id": "house-appropriations/U000040"
       }
     ],
     "ai-company-pac-payments": [
@@ -91,7 +183,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -105,7 +198,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -119,7 +213,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -133,7 +228,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -147,7 +243,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -162,7 +259,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -177,7 +275,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -191,7 +290,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -205,7 +305,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -219,7 +320,8 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
       }
     ],
     "anthropac-by-recipient-type": [
@@ -429,6 +531,27 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "U000040",
+        "member_key": "underwood",
+        "member": "Lauren Underwood",
+        "party": "D",
+        "state": "IL",
+        "report_status": "read",
+        "listed_shares": "no",
+        "companies": "0",
+        "lines": "0",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "no",
+        "on_ai_committee": "no",
+        "report_id": "10075904",
+        "report_type": "annual report",
+        "report_date": "2026-05-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075904.pdf"
       }
     ],
     "members-by-employers": [

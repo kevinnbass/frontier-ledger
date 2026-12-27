@@ -87,6 +87,26 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-SRES896",
+        "congress": "119",
+        "bill": "S.Res. 896",
+        "title": "A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.",
+        "broad": "no",
+        "yearly": "no",
+        "result": "Resolution agreed to",
+        "introduced": "2026-09-23",
+        "last_act": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4951)",
+        "last_act_day": "2026-09-23",
+        "sponsor_id": "L000575",
+        "sponsor": "Lankford, James [R-OK]",
+        "sponsor_next": "stays",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/sres/BILLSTATUS-119sres896.xml",
+        "unfinished": "no"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "L000575",
@@ -105,6 +125,15 @@
         "export_signed": "8",
         "first_signed": "2021-09-13",
         "rank_this_congress": "86"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "senate-homeland-security-and-governmental-affairs",
+        "bioguide": "L000575",
+        "member": "James Lankford",
+        "next": "stays",
+        "seat_id": "senate-homeland-security-and-governmental-affairs/L000575"
       }
     ],
     "ai-company-pac-payments": [
@@ -315,7 +344,46 @@
         "bill": "H.R. 1",
         "amendment": "S.Amdt. 2814",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years."
+      }
+    ],
+    "ai-names-in-speeches": [
+      {
+        "speech_id": "CREC-2025-06-12-pt1-PgS3364-L000575",
+        "name": "Google",
+        "kind": "company",
+        "date": "2025-06-12",
+        "section": "Senate floor",
+        "bioguide": "L000575",
+        "member_key": "lankford",
+        "member": "James Lankford",
+        "party": "R",
+        "state": "OK",
+        "mentions": "1",
+        "subject": "other",
+        "about": "tribute to an intern from a small town",
+        "item_title": "Tribute to Christian Jaspersen (Executive Session)",
+        "page": "S3364",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-06-12/html/CREC-2025-06-12-pt1-PgS3364.htm"
+      },
+      {
+        "speech_id": "CREC-2026-05-20-pt1-PgS2388-2-L000575",
+        "name": "Google",
+        "kind": "company",
+        "date": "2026-05-20",
+        "section": "Senate floor",
+        "bioguide": "L000575",
+        "member_key": "lankford",
+        "member": "James Lankford",
+        "party": "R",
+        "state": "OK",
+        "mentions": "1",
+        "subject": "other",
+        "about": "tribute to a woman from a small town",
+        "item_title": "Tribute to Mona Taylor (Executive Calendar)",
+        "page": "S2388",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-05-20/html/CREC-2026-05-20-pt1-PgS2388-2.htm"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -372,6 +440,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "anthropic-gifts-by-route": [
+      {
+        "row_key": "L000575",
+        "group": "Member",
+        "name": "James Lankford",
+        "bioguide": "L000575",
+        "member_key": "lankford",
+        "party": "R",
+        "members": "1",
+        "total_usd": "3000.00",
+        "direct_usd": "3000.00",
+        "joint_usd": "0.00",
+        "own_committees_usd": "3000.00",
+        "others_usd": "0.00",
+        "not_traced_usd": "0.00"
       }
     ],
     "banking-comparison": [

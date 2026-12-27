@@ -151,6 +151,269 @@
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9498"
       }
     ],
+    "ai-bills-at-the-end": [
+      {
+        "measure_id": "us-119-HR7734",
+        "congress": "119",
+        "bill": "H.R. 7734",
+        "title": "Land Grant Research Prioritization Act of 2026",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2026-02-26",
+        "last_act": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+        "last_act_day": "2026-03-20",
+        "committee": "House Agriculture",
+        "sponsor_id": "F000472",
+        "sponsor": "Franklin, Scott [R-FL-18]",
+        "sponsor_next": "stays",
+        "earlier_bill": "S. 2316",
+        "earlier_id": "us-118-S2316",
+        "words_in": "H.R. 11270",
+        "words_in_id": "us-119-HR11270",
+        "words_in_result": "Became law",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/7734",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr7734.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-119-HR2770",
+        "congress": "119",
+        "bill": "H.R. 2770",
+        "title": "TAME Extreme Weather and Wildfires Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2025-04-09",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2025-04-09",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "F000472",
+        "sponsor": "Franklin, Scott [R-FL-18]",
+        "sponsor_next": "stays",
+        "earlier_bill": "H.R. 9498",
+        "earlier_id": "us-118-HR9498",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/2770",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2770.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9498",
+        "congress": "118",
+        "bill": "H.R. 9498",
+        "title": "TAME Extreme Weather Act",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2024-09-09",
+        "last_act": "Referred to the House Committee on Science, Space, and Technology.",
+        "last_act_day": "2024-09-09",
+        "committee": "House Science, Space, and Technology",
+        "sponsor_id": "F000472",
+        "sponsor": "Franklin, C. Scott [R-FL-18]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 2770",
+        "came_back_id": "us-119-HR2770",
+        "shared_words": "51",
+        "library_link": "no",
+        "same_title": "no",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9498",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr9498.xml",
+        "unfinished": "yes"
+      },
+      {
+        "measure_id": "us-118-HR4162",
+        "congress": "118",
+        "bill": "H.R. 4162",
+        "title": "Land Grant Research Prioritization Act of 2023",
+        "broad": "no",
+        "yearly": "no",
+        "result": "No committee vote",
+        "introduced": "2023-06-15",
+        "last_act": "Referred to the Subcommittee on Conservation, Research, and Biotechnology.",
+        "last_act_day": "2023-08-21",
+        "committee": "House Agriculture",
+        "sponsor_id": "F000472",
+        "sponsor": "Franklin, C. Scott [R-FL-18]",
+        "came_back": "yes",
+        "came_back_as": "H.R. 7734",
+        "came_back_id": "us-119-HR7734",
+        "shared_words": "71",
+        "library_link": "yes",
+        "same_title": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/4162",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/118/hr/BILLSTATUS-118hr4162.xml",
+        "unfinished": "yes"
+      }
+    ],
+    "ai-bills-introduced-again": [
+      {
+        "pair_id": "118-HR9498/119-HR2770",
+        "congress": "118",
+        "old_id": "us-118-HR9498",
+        "old_bill": "H.R. 9498",
+        "old_title": "TAME Extreme Weather Act",
+        "old_sponsor_id": "F000472",
+        "old_sponsor": "Rep. Franklin, C. Scott [R-FL-18]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-09-09",
+        "new_id": "us-119-HR2770",
+        "new_bill": "H.R. 2770",
+        "new_title": "TAME Extreme Weather and Wildfires Act",
+        "new_sponsor_id": "F000472",
+        "new_sponsor": "Rep. Franklin, Scott [R-FL-18]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-04-09",
+        "days_after": "96",
+        "found_by": "Same title",
+        "shared_percent": "71",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr9498",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/9498",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/2770"
+      },
+      {
+        "pair_id": "118-S3888/119-HR2770",
+        "congress": "118",
+        "old_id": "us-118-S3888",
+        "old_bill": "S. 3888",
+        "old_title": "TAME Extreme Weather Act",
+        "old_sponsor_id": "S001194",
+        "old_sponsor": "Sen. Schatz, Brian [D-HI]",
+        "old_result": "No committee vote",
+        "old_introduced": "2024-03-06",
+        "new_id": "us-119-HR2770",
+        "new_bill": "H.R. 2770",
+        "new_title": "TAME Extreme Weather and Wildfires Act",
+        "new_sponsor_id": "F000472",
+        "new_sponsor": "Rep. Franklin, Scott [R-FL-18]",
+        "new_result": "No committee vote",
+        "new_introduced": "2025-04-09",
+        "days_after": "96",
+        "found_by": "Reading",
+        "shared_percent": "18",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "Cleared a committee",
+        "family_id": "family-118-hr9498",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/3888",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/2770"
+      },
+      {
+        "pair_id": "118-HR4162/119-HR7734",
+        "congress": "118",
+        "old_id": "us-118-HR4162",
+        "old_bill": "H.R. 4162",
+        "old_title": "Land Grant Research Prioritization Act of 2023",
+        "old_sponsor_id": "F000472",
+        "old_sponsor": "Rep. Franklin, C. Scott [R-FL-18]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-06-15",
+        "new_id": "us-119-HR7734",
+        "new_bill": "H.R. 7734",
+        "new_title": "Land Grant Research Prioritization Act of 2026",
+        "new_sponsor_id": "F000472",
+        "new_sponsor": "Rep. Franklin, Scott [R-FL-18]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-02-26",
+        "days_after": "419",
+        "found_by": "Same title",
+        "shared_percent": "95",
+        "sponsor_link": "Same sponsor",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "yes",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr4162",
+        "old_url": "https://www.congress.gov/bill/118th-congress/house-bill/4162",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/7734"
+      },
+      {
+        "pair_id": "118-S2316/119-HR7734",
+        "congress": "118",
+        "old_id": "us-118-S2316",
+        "old_bill": "S. 2316",
+        "old_title": "Land Grant Research Prioritization Act of 2023",
+        "old_sponsor_id": "R000595",
+        "old_sponsor": "Sen. Rubio, Marco [R-FL]",
+        "old_result": "No committee vote",
+        "old_introduced": "2023-07-13",
+        "new_id": "us-119-HR7734",
+        "new_bill": "H.R. 7734",
+        "new_title": "Land Grant Research Prioritization Act of 2026",
+        "new_sponsor_id": "F000472",
+        "new_sponsor": "Rep. Franklin, Scott [R-FL-18]",
+        "new_result": "No committee vote",
+        "new_introduced": "2026-02-26",
+        "days_after": "419",
+        "found_by": "Same title",
+        "shared_percent": "94",
+        "sponsor_link": "Member of the other chamber",
+        "new_ai_list": "yes",
+        "first_return": "yes",
+        "returns": "2",
+        "same_sponsor_again": "no",
+        "furthest_now": "No committee vote",
+        "family_id": "family-118-hr4162",
+        "old_url": "https://www.congress.gov/bill/118th-congress/senate-bill/2316",
+        "new_url": "https://www.congress.gov/bill/119th-congress/house-bill/7734"
+      }
+    ],
+    "ai-bills-left-unfinished": [
+      {
+        "measure_id": "us-118-HR9498",
+        "congress": "118",
+        "bill": "H.R. 9498",
+        "title": "TAME Extreme Weather Act",
+        "sponsor_id": "F000472",
+        "sponsor": "Rep. Franklin, C. Scott [R-FL-18]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 2770",
+        "first_id": "us-119-HR2770",
+        "first_day": "2025-04-09",
+        "days_after": "96",
+        "same_sponsor_again": "yes",
+        "result_again": "Cleared a committee",
+        "than_before": "Further",
+        "ai_again": "yes",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9498"
+      },
+      {
+        "measure_id": "us-118-HR4162",
+        "congress": "118",
+        "bill": "H.R. 4162",
+        "title": "Land Grant Research Prioritization Act of 2023",
+        "sponsor_id": "F000472",
+        "sponsor": "Rep. Franklin, C. Scott [R-FL-18]",
+        "result": "No committee vote",
+        "came_back": "yes",
+        "first_as": "H.R. 7734",
+        "first_id": "us-119-HR7734",
+        "first_day": "2026-02-26",
+        "days_after": "419",
+        "same_sponsor_again": "yes",
+        "result_again": "No committee vote",
+        "than_before": "Same step",
+        "ai_again": "yes",
+        "inside_law": "H.R. 11270, Number not yet published",
+        "inside_law_percent": "61",
+        "inside_law_of": "The next Congress",
+        "inside_law_day": "2026-12-23",
+        "latest_round": "yes",
+        "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/4162"
+      }
+    ],
     "ai-chip-bill-members": [
       {
         "bioguide": "F000472",
@@ -169,6 +432,22 @@
         "export_signed": "5",
         "first_signed": "2022-01-25",
         "rank_this_congress": "86"
+      }
+    ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-science-space-and-technology",
+        "bioguide": "F000472",
+        "member": "Scott Franklin",
+        "next": "stays",
+        "seat_id": "house-science-space-and-technology/F000472"
+      },
+      {
+        "committee_id": "house-appropriations",
+        "bioguide": "F000472",
+        "member": "Scott Franklin",
+        "next": "stays",
+        "seat_id": "house-appropriations/F000472"
       }
     ],
     "ai-company-pac-payments": [
@@ -282,7 +561,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -296,7 +576,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -310,7 +591,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -324,7 +606,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -338,7 +621,8 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
       },
       {
         "vote_id": "house-2024-244",
@@ -353,7 +637,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 956",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management."
       },
       {
         "vote_id": "house-2024-243",
@@ -368,7 +653,8 @@
         "bill": "H.R. 8580",
         "amendment": "H.Amdt. 955",
         "vote": "yes",
-        "vote_as_printed": "Aye"
+        "vote_as_printed": "Aye",
+        "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims."
       },
       {
         "vote_id": "house-2022-464",
@@ -382,7 +668,8 @@
         "scope": "main",
         "bill": "S. 2551",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have the White House budget office set up AI training for federal purchasing staff."
       },
       {
         "vote_id": "house-2021-333",
@@ -396,7 +683,8 @@
         "scope": "main",
         "bill": "H.R. 2989",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Make financial regulators use shared, searchable data standards. The official title names AI applications as one aim."
       },
       {
         "vote_id": "house-2021-177",
@@ -410,7 +698,32 @@
         "scope": "part",
         "bill": "H.R. 3723",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-projects-asked-for": [
+      {
+        "fiscal_year": "2027",
+        "project_id": "2027-668",
+        "project": "Center for Artificial Intelligence in Medicine and Biomedical Device Design",
+        "recipient": "Florida Polytechnic University",
+        "recipient_kind": "College or university",
+        "place": "Lakeland, FL",
+        "state": "FL",
+        "asked_by": "House",
+        "members": "Scott Franklin",
+        "districts": "FL-18",
+        "bioguide": "F000472",
+        "party": "Republican",
+        "bill": "Commerce, Justice, Science",
+        "ai_in_name": "subject",
+        "ai_named_in": "request and bill",
+        "requests": "1",
+        "asked_usd": "2500000.00",
+        "house_bill_usd": "2500000.00",
+        "member_url": "https://franklin.house.gov/community-funding-project/",
+        "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -701,6 +1014,29 @@
         "linkage_ids": "260128",
         "candidate_url": "https://www.fec.gov/data/candidate/H0FL15104/",
         "committee_url": "https://www.fec.gov/data/committee/C00742247/"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "F000472",
+        "member_key": "franklin",
+        "member": "Scott Franklin",
+        "party": "R",
+        "state": "FL",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "4",
+        "company_names": "Alphabet; Amazon; Apple; Microsoft",
+        "lines": "12",
+        "lines_spouse_or_child": "4",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Science, Space, and Technology",
+        "report_id": "10077449",
+        "report_type": "annual report",
+        "report_date": "2026-08-10",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077449.pdf"
       }
     ],
     "late-ai-stock-reports-by-member": [

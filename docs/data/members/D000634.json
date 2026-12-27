@@ -74,6 +74,15 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-committee-seats-2027": [
+      {
+        "committee_id": "house-financial-services",
+        "bioguide": "D000634",
+        "member": "Troy Downing",
+        "next": "stays",
+        "seat_id": "house-financial-services/D000634"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1888954-527",
@@ -113,7 +122,8 @@
         "scope": "main",
         "bill": "S. 6088",
         "vote": "not voting",
-        "vote_as_printed": "Not Voting"
+        "vote_as_printed": "Not Voting",
+        "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
       },
       {
         "vote_id": "house-2026-33",
@@ -127,7 +137,8 @@
         "scope": "main",
         "bill": "H.R. 5764",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Have Small Business Development Centers help small businesses use AI."
       },
       {
         "vote_id": "house-2026-13",
@@ -141,7 +152,8 @@
         "scope": "main",
         "bill": "H.R. 2683",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Let U.S. export controls cover remote access to controlled items, such as through a cloud service."
       },
       {
         "vote_id": "house-2025-192",
@@ -155,7 +167,8 @@
         "scope": "main",
         "bill": "H.R. 1770",
         "vote": "no",
-        "vote_as_printed": "Nay"
+        "vote_as_printed": "Nay",
+        "yes_meant": "Have the Consumer Product Safety Commission test the use of AI, and order reports on blockchain and digital tokens."
       },
       {
         "vote_id": "house-2025-104",
@@ -169,7 +182,26 @@
         "scope": "main",
         "bill": "S. 146",
         "vote": "yes",
-        "vote_as_printed": "Yea"
+        "vote_as_printed": "Yea",
+        "yes_meant": "Ban publishing intimate images of people without consent, real or computer-made, and make platforms take them down on notice."
+      }
+    ],
+    "ai-no-votes-by-member": [
+      {
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "voted_no": "1",
+        "voted_yes": "3",
+        "votes_cast": "4",
+        "did_not_vote": "1",
+        "shortcut_no": "15",
+        "shortcut_votes_cast": "129",
+        "shortcut_no_pct": "11.6",
+        "no_on": "Consumer Safety Technology Act",
+        "no_on_bills": "H.R. 1770"
       }
     ],
     "ai-stock-trades-by-seat": [
@@ -338,6 +370,29 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-members-ai-shares-by-member": [
+      {
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "report_status": "read",
+        "listed_shares": "yes",
+        "companies": "2",
+        "company_names": "Amazon; Intel",
+        "lines": "2",
+        "lines_spouse_or_child": "0",
+        "any_single_company": "yes",
+        "on_ai_committee": "yes",
+        "ai_committees": "Financial Services",
+        "report_id": "10078011",
+        "report_type": "annual report",
+        "report_date": "2026-08-13",
+        "how_read": "text",
+        "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078011.pdf"
       }
     ],
     "members-by-employers": [
