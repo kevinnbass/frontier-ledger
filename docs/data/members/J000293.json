@@ -39,6 +39,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "J000293",
+        "member": "Ron Johnson",
+        "party": "R",
+        "state": "WI",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-12-10",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "senate-homeland-security-and-governmental-affairs",
@@ -244,6 +260,24 @@
         "last_gift": "2025-06-30"
       }
     ],
+    "letters-to-ai-companies-by-signer": [
+      {
+        "row_id": "2025-04-01-johnson/1",
+        "letter_id": "2025-04-01-johnson",
+        "day": "2025-04-01",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "printed_name": "Ron Johnson",
+        "companies": "Meta",
+        "asks_about_ai": "yes",
+        "subject": "China and national security",
+        "asks": "Work with China, including use of the Llama model",
+        "answer": "None found",
+        "signer_count": "3",
+        "letter_url": "https://www.hsgac.senate.gov/wp-content/uploads/2025.04.01-PSI-Letter-to-Meta-Johnson-Blumenthal-Hawley-1.pdf"
+      }
+    ],
     "lutnick-comparison": [
       {
         "bioguide": "J000293",
@@ -254,6 +288,96 @@
         "pac_usd": "0",
         "lobbyist_usd": "0",
         "any_line": "0"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "J000293-bills",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-12-10",
+        "last_day": "2026-12-10",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "J000293-letters-to-companies",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "letters-to-companies",
+        "sentence": "Among the leading signers of 1 letter to companies about AI. It went to Meta (April 1, 2025).",
+        "count": "1",
+        "first_day": "2025-04-01",
+        "last_day": "2025-04-01",
+        "table": "letters-to-ai-companies-by-signer",
+        "page": "letters-to-ai-companies"
+      },
+      {
+        "row_id": "J000293-votes",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records. On one amendment about AI (July 1, 2025) the vote was yes. Yes meant: Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years.",
+        "count": "1",
+        "first_day": "2025-07-01",
+        "last_day": "2025-07-01",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "J000293-no-speeches",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "J000293-company-pacs",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "J000293-employees-of-21",
+        "bioguide": "J000293",
+        "member_key": "johnson",
+        "member": "Ron Johnson",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 6 of the 21 large employers counted here gave this member’s own committees $847 of their own money since January 2025. The largest share came from people at Walmart ($298). Last gift: Nov. 23, 2026.",
+        "count": "6",
+        "amount_usd": "846.78",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
       }
     ],
     "members-by-employers": [
@@ -289,22 +413,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "26726496.04",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Ron Johnson",
-        "bioguide": "J000293",
-        "member_key": "johnson",
-        "chamber": "Senate",
-        "state": "WI",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "131",
-        "usd": "26726496.04",
-        "open": "#/network/J000293?by=t3b&side=oppose"
       }
     ],
     "seats": [

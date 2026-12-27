@@ -2,32 +2,32 @@
  "card": "state-attorneys-general-on-ai",
  "files_read": {
   "data/tables/attorney-general-ai-states.csv": "8f1a9f2d0cd45f3fbe8e41d09e87585d3327273ca6b2cff4a12b331451d24846",
-  "data/tables/attorney-general-ai-acts.csv": "3e7973dfe6a69d03bec96e80c89e7ce0b502aa050ddf0c930c84b940b212e06c",
-  "data/tables/attorney-general-ai-companies.csv": "30ca6b0cb295ac8f14ff2c19ee7725b0e7cf5845c86797a83113c710a10ce041"
+  "data/tables/attorney-general-ai-acts.csv": "5538e1fbf5cf38e8006ccbaa2572d01af38d3e5d1024c649bdcedd55ec3ce95d",
+  "data/tables/attorney-general-ai-companies.csv": "5019a25b5a714f07be5cf26c347f2ba834a1c15b83cf58fbd1dbf7bacdbd399c"
  },
  "texts": [
   "State attorneys general",
   "At least 18 states have sued over AI; 12 of 20 suits name OpenAI",
   "18",
-  "states that sued over AI products since 2023",
+  "states found to have sued over AI products since 2023",
   "12",
   "of 20 suits found name OpenAI",
-  "Suits, letters, demands and agreements that name the company",
+  "Acts found that name the company, such as suits and letters",
   "OpenAI",
   "24",
   "Meta",
-  "10",
+  "11",
   "xAI and SpaceX",
   "10",
   "Character.AI",
   "9",
   "Google",
-  "8",
+  "9",
   "Microsoft",
   "6",
-  "Anthropic",
-  "4",
   "Apple",
+  "5",
+  "Anthropic",
   "4",
   "Releases, letters and court papers of state attorneys general, 65 acts to Dec. 22, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
@@ -352,9 +352,9 @@
    "arithmetic": "column company"
   },
   "bar2.value": {
-   "value": 10,
+   "value": 11,
    "format": "int",
-   "shown": "10",
+   "shown": "11",
    "source": "attorney-general-ai-companies",
    "rows": [
     "Meta"
@@ -412,9 +412,9 @@
    "arithmetic": "column company"
   },
   "bar5.value": {
-   "value": 8,
+   "value": 9,
    "format": "int",
-   "shown": "8",
+   "shown": "9",
    "source": "attorney-general-ai-companies",
    "rows": [
     "Google"
@@ -442,26 +442,6 @@
    "arithmetic": "sum of acts over rows where {\"company\": \"Microsoft\"}"
   },
   "bar7.label": {
-   "value": "Anthropic",
-   "format": "raw",
-   "shown": "Anthropic",
-   "source": "attorney-general-ai-companies",
-   "rows": [
-    "Anthropic"
-   ],
-   "arithmetic": "column company"
-  },
-  "bar7.value": {
-   "value": 4,
-   "format": "int",
-   "shown": "4",
-   "source": "attorney-general-ai-companies",
-   "rows": [
-    "Anthropic"
-   ],
-   "arithmetic": "sum of acts over rows where {\"company\": \"Anthropic\"}"
-  },
-  "bar8.label": {
    "value": "Apple",
    "format": "raw",
    "shown": "Apple",
@@ -471,15 +451,35 @@
    ],
    "arithmetic": "column company"
   },
+  "bar7.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "sum of acts over rows where {\"company\": \"Apple\"}"
+  },
+  "bar8.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "attorney-general-ai-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company"
+  },
   "bar8.value": {
    "value": 4,
    "format": "int",
    "shown": "4",
    "source": "attorney-general-ai-companies",
    "rows": [
-    "Apple"
+    "Anthropic"
    ],
-   "arithmetic": "sum of acts over rows where {\"company\": \"Apple\"}"
+   "arithmetic": "sum of acts over rows where {\"company\": \"Anthropic\"}"
   },
   "n": {
    "value": 8,

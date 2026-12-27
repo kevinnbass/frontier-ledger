@@ -19,6 +19,24 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/G000591.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR1736/house-homeland-security/G000591",
+        "measure_id": "us-119-HR1736",
+        "bill": "H.R. 1736",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "role": "cosponsor",
+        "signed": "2025-02-27",
+        "committee": "House Homeland Security",
+        "committee_day": "2025-09-03",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt373/html/CRPT-119hrpt373.htm"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -162,6 +180,134 @@
         "export_signed": "2",
         "first_signed": "2022-02-15",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR633",
+        "congress": "119",
+        "bill": "H.R. 633",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-03-10",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR1692",
+        "congress": "119",
+        "bill": "H.R. 1692",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-02-27",
+        "title": "PATHS Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR1736",
+        "congress": "119",
+        "bill": "H.R. 1736",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-02-27",
+        "title": "Generative AI Terrorism Risk Assessment Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-10-15",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-06-11",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7891",
+        "congress": "118",
+        "bill": "H.R. 7891",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-09-17",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9459",
+        "congress": "118",
+        "bill": "H.R. 9459",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2024-09-06",
+        "title": "PATHS Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR6736",
+        "congress": "117",
+        "bill": "H.R. 6736",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2022-02-15",
+        "title": "Countering Human Trafficking Act of 2022",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "G000591",
+        "member": "Michael Guest",
+        "party": "R",
+        "state": "MS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-04-15",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
       }
     ],
     "ai-committee-seats-2027": [
@@ -703,6 +849,129 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000591-bills",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 1692, PATHS Act (Feb. 27, 2025).",
+        "count": "4",
+        "first_day": "2025-02-27",
+        "last_day": "2026-10-15",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000591-votes",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "G000591-no-speeches",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000591-company-pacs",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $17,500 since January 2025: SpaceX $10,000, Amazon $4,500, Anduril $2,000 and 1 more. Last payment: Oct. 28, 2026.",
+        "count": "4",
+        "amount_usd": "17500.00",
+        "first_day": "2025-05-19",
+        "last_day": "2026-10-28",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000591-employees-of-21",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $3,000 of their own money since January 2025. The largest share came from people at Amazon ($2,250). Last gift: Oct. 9, 2025.",
+        "count": "2",
+        "amount_usd": "3000.00",
+        "first_day": "2025-09-10",
+        "last_day": "2025-10-09",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000591-anthropic-lobbyists",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $1,000 of their own money to committees linked to this member on Nov. 20, 2025.",
+        "count": "1",
+        "amount_usd": "1000.00",
+        "first_day": "2025-11-20",
+        "last_day": "2025-11-20",
+        "table": "contributions",
+        "page": "#/member/guest"
+      },
+      {
+        "row_id": "G000591-shares",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 8 AI and chip companies, the family’s included.",
+        "count": "8",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "G000591-trades",
+        "bioguide": "G000591",
+        "member_key": "guest",
+        "member": "Michael Guest",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 10 trades in 7 AI and chip companies: 10 purchases, 0 sales. Last trade: Nov. 8, 2024. A trade can be a spouse’s or a child’s.",
+        "count": "10",
+        "first_day": "2023-08-07",
+        "last_day": "2024-11-08",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "guest",
@@ -736,36 +1005,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Michael Guest",
-        "bioguide": "G000591",
-        "member_key": "guest",
-        "chamber": "House",
-        "state": "MS",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/network/G000591?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Michael Guest",
-        "bioguide": "G000591",
-        "member_key": "guest",
-        "chamber": "House",
-        "state": "MS",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/member/guest?view=records&by=lobbyist"
       }
     ],
     "seats": [

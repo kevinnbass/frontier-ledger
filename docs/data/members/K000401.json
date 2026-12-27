@@ -239,6 +239,92 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR6402",
+        "congress": "119",
+        "bill": "H.R. 6402",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-12-03",
+        "title": "Ensuring Safe and Ethical AI Development Through SAFE AI Research Grants",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR11406",
+        "congress": "119",
+        "bill": "H.R. 11406",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "party": "I",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-12-14",
+        "title": "To advance artificial intelligence safety and mitigate catastrophic risk through development of common standards for artificial …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6088",
+        "congress": "118",
+        "bill": "H.R. 6088",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2023-10-26",
+        "title": "Ensuring Safe and Ethical AI Development Through SAFE AI Research Grants",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-20",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR9497",
+        "congress": "118",
+        "bill": "H.R. 9497",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-11-01",
+        "title": "AI Advancement and Reliability Act of 2024",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR10125",
+        "congress": "118",
+        "bill": "H.R. 10125",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-11-14",
+        "title": "AI Fraud Deterrence Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -975,6 +1061,28 @@
         "date": "2024-11-01"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00801985",
+        "committee": "KEVIN KILEY FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "OTH",
+        "member_key": "kiley",
+        "bioguide": "K000401",
+        "member": "Kevin Kiley",
+        "payments": "10",
+        "paid_usd": "1807.63",
+        "openai_usd": "957.43",
+        "anthropic_usd": "850.20",
+        "other_usd": "0.00",
+        "tools": "ChatGPT and Claude",
+        "first_paid": "2026-06-04",
+        "last_paid": "2026-09-04",
+        "fec_page": "https://www.fec.gov/data/committee/C00801985/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "K000401",
@@ -1204,6 +1312,131 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081361.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "K000401-bills",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 6402, Ensuring Safe and Ethical AI Development Through SAFE AI Research Grants (Dec. 3, 2025).",
+        "count": "2",
+        "first_day": "2025-12-03",
+        "last_day": "2026-12-14",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "K000401-votes",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "K000401-speeches-naming-companies",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 9 floor speeches since January 2023: Google; Anthropic; ChatGPT; Claude; and 5 more. Latest: Feb. 25, 2026.",
+        "count": "9",
+        "first_day": "2023-06-13",
+        "last_day": "2026-02-25",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "K000401-statements",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "4",
+        "section": "Words",
+        "kind": "statements",
+        "sentence": "1 statement about Anthropic or its chief, found by searches. Latest: Feb. 6, 2025.",
+        "count": "1",
+        "first_day": "2025-02-06",
+        "last_day": "2025-02-06",
+        "table": "statements",
+        "page": "#/statements"
+      },
+      {
+        "row_id": "K000401-company-pacs",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $36,500 since January 2025: SpaceX $20,000, Google $15,000, Meta $1,500. Last payment: May 7, 2026.",
+        "count": "3",
+        "amount_usd": "36500.00",
+        "first_day": "2025-05-08",
+        "last_day": "2026-05-07",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "K000401-employees-of-21",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 11 of the 21 large employers counted here gave this member’s own committees $14,357 of their own money since January 2025. The largest share came from people at Google ($9,500). Last gift: Nov. 2, 2026.",
+        "count": "11",
+        "amount_usd": "14357.33",
+        "first_day": "2025-02-03",
+        "last_day": "2026-11-02",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "K000401-shares",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-07-28",
+        "last_day": "2026-07-28",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "K000401-campaign-tools",
+        "bioguide": "K000401",
+        "member_key": "kiley",
+        "member": "Kevin Kiley",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $1,808 for ChatGPT and Claude. Last payment: Sept. 4, 2026.",
+        "count": "10",
+        "amount_usd": "1807.63",
+        "first_day": "2026-06-04",
+        "last_day": "2026-09-04",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "kiley",
@@ -1237,59 +1470,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Kevin Kiley",
-        "bioguide": "K000401",
-        "member_key": "kiley",
-        "chamber": "House",
-        "state": "CA",
-        "party": "I",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Kevin Kiley",
-        "bioguide": "K000401",
-        "member_key": "kiley",
-        "chamber": "House",
-        "state": "CA",
-        "party": "I",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Kevin Kiley",
-        "bioguide": "K000401",
-        "member_key": "kiley",
-        "chamber": "House",
-        "state": "CA",
-        "party": "I",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/kiley?view=bills",
-        "note": "1 of the 5 bills that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Kevin Kiley",
-        "bioguide": "K000401",
-        "member_key": "kiley",
-        "chamber": "House",
-        "state": "CA",
-        "party": "I",
-        "kind": "Words on record",
-        "records": "Statements naming Anthropic",
-        "count": "1",
-        "open": "#/member/kiley?view=public"
       }
     ],
     "seats": [

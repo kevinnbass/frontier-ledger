@@ -39,6 +39,64 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "E000071",
+        "member": "Jake Ellzey",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-28",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "E000071",
+        "member": "Jake Ellzey",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-29",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR10453",
+        "congress": "118",
+        "bill": "H.R. 10453",
+        "bioguide": "E000071",
+        "member": "Jake Ellzey",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-12-17",
+        "title": "To prohibit the Secretary of Defense from entering into information technology contracts with entities that provide certain services to …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR4792",
+        "congress": "117",
+        "bill": "H.R. 4792",
+        "bioguide": "E000071",
+        "member": "Jake Ellzey",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2022-02-02",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -830,6 +888,43 @@
         "ld203_coverage": "The next LD-203 was not due at the study cutoff."
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2025-11-18-pt1-PgE1084-3-E000071",
+        "date": "2025-11-18",
+        "date_label": "Nov. 18, 2025",
+        "section": "Extensions of Remarks",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "party": "R",
+        "state": "TX",
+        "seat": "R-TX",
+        "mentions": "1",
+        "topics": "power demand or supply only",
+        "quote": "“This investment in American energy will strengthen our national security, bolster our economic competitiveness, and power the future, including the technologies of tomorrow like artificial intelligence and data centers.”",
+        "item_title": "RECOGNIZING THE FIRST ANNIVERSARY OF T1 ENERGY'S OPERATIONS IN WILMER, TEXAS",
+        "page": "E1084",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-11-18/html/CREC-2025-11-18-pt1-PgE1084-3.htm"
+      }
+    ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1331/15",
+        "amendment": "1331",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "printed_name": "Ellzey (TX)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Create a United States–Israel AI center",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GOTTHE_079_xml[17]230710103243143.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "E000071",
@@ -1050,6 +1145,127 @@
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-96699f26-76be-4d92-b4e8-e60f0da600c8-002-E000071"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "E000071-bills",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-09-28",
+        "last_day": "2026-09-28",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "E000071-defense-amendments",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Create a United States–Israel AI center.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "E000071-votes",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "E000071-no-speeches",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "E000071-company-pacs",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 11 AI and technology companies paid this member’s own committees $41,500 since January 2025: Dell $13,500, SpaceX $10,000, Texas Instruments $3,000 and 8 more. Last payment: Oct. 22, 2026.",
+        "count": "11",
+        "amount_usd": "41500.00",
+        "first_day": "2025-01-13",
+        "last_day": "2026-10-22",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "E000071-employees-of-21",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 6 of the 21 large employers counted here gave this member’s own committees $2,573 of their own money since January 2025. The largest share came from people at Walmart ($1,441). Last gift: Nov. 22, 2026.",
+        "count": "6",
+        "amount_usd": "2572.64",
+        "first_day": "2025-01-03",
+        "last_day": "2026-11-22",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "E000071-anthropic-lobbyists",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $10,500 of their own money to committees linked to this member between June 30, 2023 and Aug. 21, 2026.",
+        "count": "5",
+        "amount_usd": "10500.00",
+        "first_day": "2023-06-30",
+        "last_day": "2026-08-21",
+        "table": "contributions",
+        "page": "#/member/ellzey"
+      },
+      {
+        "row_id": "E000071-shares",
+        "bioguide": "E000071",
+        "member_key": "ellzey",
+        "member": "Jake Ellzey",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "ellzey",
@@ -1083,36 +1299,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Jake Ellzey",
-        "bioguide": "E000071",
-        "member_key": "ellzey",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "7",
-        "usd": "8000.00",
-        "open": "#/network/E000071?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Jake Ellzey",
-        "bioguide": "E000071",
-        "member_key": "ellzey",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "5",
-        "usd": "10500.00",
-        "open": "#/member/ellzey?view=records&by=lobbyist"
       }
     ],
     "seats": [

@@ -22,7 +22,7 @@ No joins are declared for this table.
 | --- | --- | --- |
 | row_id | id | First two digits of the area code, and the year. |
 | area_code | id | Area code of the Bureau. |
-| state | string | State or territory. |
+| state | string | Name of the state, the District of Columbia, Puerto Rico or the Virgin Islands. |
 | year | integer | Calendar year of the average. |
 | workplaces | integer | Workplaces, yearly average. |
 | jobs | integer | Jobs at private employers, yearly average. |
@@ -92,13 +92,13 @@ All 371 rows.
 | 10-2021 | 10000 | Delaware | 2021 | 167 | 449 | 122869 | no | https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv |
 | 10-2020 | 10000 | Delaware | 2020 | 132 | 462 | 103633 | no | https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv |
 | 10-2019 | 10000 | Delaware | 2019 | 120 | 375 | 106058 | no | https://data.bls.gov/cew/data/api/2019/a/industry/518210.csv |
-| 11-2025 | 11000 | District of Columbia, not unknown | 2025 | 562 | 1653 | 258622 | no | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
-| 11-2024 | 11000 | District of Columbia, not unknown | 2024 | 614 | 1667 | 208345 | no | https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv |
-| 11-2023 | 11000 | District of Columbia, not unknown | 2023 | 606 | 1781 | 179825 | no | https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv |
-| 11-2022 | 11000 | District of Columbia, not unknown | 2022 | 499 | 1791 | 158444 | no | https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv |
-| 11-2021 | 11000 | District of Columbia, not unknown | 2021 | 401 | 1667 | 142977 | no | https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv |
-| 11-2020 | 11000 | District of Columbia, not unknown | 2020 | 351 | 1421 | 155877 | no | https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv |
-| 11-2019 | 11000 | District of Columbia, not unknown | 2019 | 288 | 1189 | 113301 | no | https://data.bls.gov/cew/data/api/2019/a/industry/518210.csv |
+| 11-2025 | 11000 | District of Columbia | 2025 | 562 | 1653 | 258622 | no | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
+| 11-2024 | 11000 | District of Columbia | 2024 | 614 | 1667 | 208345 | no | https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv |
+| 11-2023 | 11000 | District of Columbia | 2023 | 606 | 1781 | 179825 | no | https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv |
+| 11-2022 | 11000 | District of Columbia | 2022 | 499 | 1791 | 158444 | no | https://data.bls.gov/cew/data/api/2022/a/industry/518210.csv |
+| 11-2021 | 11000 | District of Columbia | 2021 | 401 | 1667 | 142977 | no | https://data.bls.gov/cew/data/api/2021/a/industry/518210.csv |
+| 11-2020 | 11000 | District of Columbia | 2020 | 351 | 1421 | 155877 | no | https://data.bls.gov/cew/data/api/2020/a/industry/518210.csv |
+| 11-2019 | 11000 | District of Columbia | 2019 | 288 | 1189 | 113301 | no | https://data.bls.gov/cew/data/api/2019/a/industry/518210.csv |
 | 12-2025 | 12000 | Florida | 2025 | 3263 | 28540 | 160238 | no | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
 | 12-2024 | 12000 | Florida | 2024 | 3366 | 29751 | 150621 | no | https://data.bls.gov/cew/data/api/2024/a/industry/518210.csv |
 | 12-2023 | 12000 | Florida | 2023 | 3362 | 29593 | 138668 | no | https://data.bls.gov/cew/data/api/2023/a/industry/518210.csv |

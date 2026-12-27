@@ -19,6 +19,59 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/J000309.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR8170/house-foreign-affairs/J000309",
+        "measure_id": "us-119-HR8170",
+        "bill": "H.R. 8170",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-04-22",
+        "committee_vote": "yes",
+        "someone_voted_no": "yes",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote022-20260422.pdf"
+      },
+      {
+        "position_id": "us-119-HR2683/house-foreign-affairs/J000309",
+        "measure_id": "us-119-HR2683",
+        "bill": "H.R. 2683",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "role": "cosponsor",
+        "signed": "2025-04-08",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2025-04-09",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "house_day": "2026-01-12",
+        "house_vote": "yes",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20250409/118127/CRPT-119-FA00-Vote003-20250409.pdf"
+      }
+    ],
+    "ai-bill-backers-on-the-floor": [
+      {
+        "position_id": "us-119-HR2683/J000309",
+        "measure_id": "us-119-HR2683",
+        "bill": "H.R. 2683",
+        "title": "Remote Access Security Act",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "role": "cosponsor",
+        "signed": "2025-04-08",
+        "committee_vote": "yes",
+        "house_day": "2026-01-12",
+        "house_vote": "yes",
+        "source_url": "https://clerk.house.gov/Votes/202613"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -116,6 +169,204 @@
         "export_signed": "3",
         "first_signed": "2023-10-12",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR2683",
+        "congress": "119",
+        "bill": "H.R. 2683",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-04-08",
+        "title": "Remote Access Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR5511",
+        "congress": "119",
+        "bill": "H.R. 5511",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-19",
+        "title": "Algorithmic Accountability Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6124",
+        "congress": "119",
+        "bill": "H.R. 6124",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-02",
+        "title": "End Rent Fixing Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6356",
+        "congress": "119",
+        "bill": "H.R. 6356",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-02",
+        "title": "Artificial Intelligence Civil Rights Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7521",
+        "congress": "119",
+        "bill": "H.R. 7521",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-27",
+        "title": "United States-Cuba Trade Act of 2026",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-22",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8170",
+        "congress": "119",
+        "bill": "H.R. 8170",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "title": "MATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8377",
+        "congress": "119",
+        "bill": "H.R. 8377",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-20",
+        "title": "Stop Deadly Denials Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9112",
+        "congress": "119",
+        "bill": "H.R. 9112",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-24",
+        "title": "CREATOR Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9877",
+        "congress": "119",
+        "bill": "H.R. 9877",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-22",
+        "title": "Health Equity and Accountability Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR5077",
+        "congress": "118",
+        "bill": "H.R. 5077",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-10-12",
+        "title": "CREATE AI Act of 2023",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7891",
+        "congress": "118",
+        "bill": "H.R. 7891",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-04-16",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8005",
+        "congress": "118",
+        "bill": "H.R. 8005",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-07-08",
+        "title": "Child Exploitation and Artificial Intelligence Expert Commission Act of 2024",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8858",
+        "congress": "118",
+        "bill": "H.R. 8858",
+        "bioguide": "J000309",
+        "member": "Jonathan L. Jackson",
+        "party": "D",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-06-27",
+        "title": "Securing Elections From AI Deception Act",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -464,6 +715,23 @@
         "also_data_centers": "false"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1545/1",
+        "amendment": "1545",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "printed_name": "Jackson (IL)",
+        "place": "First",
+        "about_ai": "Yes",
+        "idea": "Support science classes in poor areas, for chips and AI",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/JACKIL_008_xml230711100313878.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "J000309",
@@ -510,6 +778,28 @@
         "group": "Other matched House members",
         "through": "2026-11-23",
         "net_usd": "0.00"
+      }
+    ],
+    "house-ai-offices": [
+      {
+        "office_key": "J000309",
+        "office": "Jonathan L. Jackson",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "party": "D",
+        "state": "IL",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "1",
+        "paid_usd": "21.20",
+        "openai_usd": "0.00",
+        "anthropic_usd": "21.20",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "Claude",
+        "first_paid": "2026-09-28",
+        "last_paid": "2026-09-28"
       }
     ],
     "house-members-ai-shares-by-member": [
@@ -618,6 +908,171 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "J000309-bills",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 7 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "7",
+        "first_day": "2025-09-19",
+        "last_day": "2026-09-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "J000309-defense-amendments",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Filed 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Support science classes in poor areas, for chips and AI.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "J000309-votes",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "J000309-no-speeches",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "J000309-joint-letters",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 3 joint letters or statements that name Anthropic. Latest: Sept. 18, 2026.",
+        "count": "3",
+        "first_day": "2026-08-10",
+        "last_day": "2026-09-18",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "J000309-company-pacs",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $6,000 since January 2025, after returns: Micron $5,000, Google $1,000. Last payment: Nov. 20, 2026.",
+        "count": "2",
+        "amount_usd": "6000.00",
+        "first_day": "2026-07-31",
+        "last_day": "2026-11-20",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "J000309-employees-of-21",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at Amazon, 1 of the 21 large employers counted here, gave this member’s own committees $530 of their own money since January 2025. Last gift: Nov. 19, 2026.",
+        "count": "1",
+        "amount_usd": "530.00",
+        "first_day": "2025-01-19",
+        "last_day": "2026-11-19",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "J000309-shares",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 6 AI and chip companies, the family’s included.",
+        "count": "6",
+        "first_day": "2026-04-27",
+        "last_day": "2026-04-27",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "J000309-trades",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 49 trades in 15 AI and chip companies: 24 purchases, 25 sales. Last trade: Nov. 2, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "49",
+        "first_day": "2023-04-14",
+        "last_day": "2026-11-02",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "J000309-late-reports",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "7 of these 49 trades were first reported more than 45 days after the trade, the limit in law. Last such report: Aug. 25, 2025. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "7",
+        "last_day": "2025-08-25",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      },
+      {
+        "row_id": "J000309-office-tools",
+        "bioguide": "J000309",
+        "member_key": "jackson",
+        "member": "Jonathan L. Jackson",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $21 for Claude. Last payment: Sept. 28, 2026.",
+        "count": "1",
+        "amount_usd": "21.20",
+        "first_day": "2026-09-28",
+        "last_day": "2026-09-28",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "jackson",
@@ -651,35 +1106,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Jonathan L. Jackson",
-        "bioguide": "J000309",
-        "member_key": "jackson",
-        "chamber": "House",
-        "state": "IL",
-        "party": "D",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "2",
-        "open": "#/member/jackson?view=bills",
-        "note": "2 of the 7 bills that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Jonathan L. Jackson",
-        "bioguide": "J000309",
-        "member_key": "jackson",
-        "chamber": "House",
-        "state": "IL",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "3",
-        "open": "#/member/jackson?view=public"
       }
     ],
     "seats": [

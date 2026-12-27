@@ -2,9 +2,9 @@
 
 Table `meta-state-groups-money` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One payment into, between or out of the three state groups connected with Meta.
+One row is: One payment into, between or out of the three state groups connected with Meta that report to the IRS.
 
-Note: Do not add the rows: the same dollars move several times.
+Note: Do not add the rows: the same dollars move several times. Meta’s group for California reports to that state and is not here.
 
 - Rows: 21
 - CSV: [meta-state-groups-money.csv](meta-state-groups-money.csv)

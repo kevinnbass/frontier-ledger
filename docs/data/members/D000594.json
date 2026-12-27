@@ -85,6 +85,50 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR633",
+        "congress": "119",
+        "bill": "H.R. 633",
+        "bioguide": "D000594",
+        "member": "Monica De La Cruz",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-02-06",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "D000594",
+        "member": "Monica De La Cruz",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-22",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8989",
+        "congress": "118",
+        "bill": "H.R. 8989",
+        "bioguide": "D000594",
+        "member": "Monica De La Cruz",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-09-10",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-financial-services",
@@ -616,6 +660,98 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075630.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "D000594-bills",
+        "bioguide": "D000594",
+        "member_key": "lacruz",
+        "member": "Monica De La Cruz",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2025-02-06",
+        "last_day": "2026-01-22",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "D000594-votes",
+        "bioguide": "D000594",
+        "member_key": "lacruz",
+        "member": "Monica De La Cruz",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no, 2 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "D000594-no-speeches",
+        "bioguide": "D000594",
+        "member_key": "lacruz",
+        "member": "Monica De La Cruz",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "D000594-company-pacs",
+        "bioguide": "D000594",
+        "member_key": "lacruz",
+        "member": "Monica De La Cruz",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $17,000 since January 2025: Dell $10,000, SpaceX $5,000, Google $2,000. Last payment: Oct. 7, 2026.",
+        "count": "3",
+        "amount_usd": "17000.00",
+        "first_day": "2025-03-21",
+        "last_day": "2026-10-07",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "D000594-employees-of-21",
+        "bioguide": "D000594",
+        "member_key": "lacruz",
+        "member": "Monica De La Cruz",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 10 of the 21 large employers counted here gave this member’s own committees $2,417 of their own money since January 2025. The largest share came from people at Walmart ($1,245). Last gift: Nov. 22, 2026.",
+        "count": "10",
+        "amount_usd": "2416.50",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-22",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "D000594-shares",
+        "bioguide": "D000594",
+        "member_key": "lacruz",
+        "member": "Monica De La Cruz",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-25",
+        "last_day": "2026-05-25",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "lacruz",
@@ -649,50 +785,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "3197035.74",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Monica De La Cruz",
-        "bioguide": "D000594",
-        "member_key": "lacruz",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "3",
-        "usd": "3000.00",
-        "open": "#/network/D000594?by=t2"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Monica De La Cruz",
-        "bioguide": "D000594",
-        "member_key": "lacruz",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "33",
-        "usd": "3197035.74",
-        "open": "#/network/D000594?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Monica De La Cruz",
-        "bioguide": "D000594",
-        "member_key": "lacruz",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/lacruz?view=bills",
-        "note": "1 of the 4 bills that link opens are of this kind"
       }
     ],
     "seats": [

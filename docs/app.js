@@ -746,7 +746,9 @@ function searchResults(input){
   const grantsFound=descending(safe.grants.filter(r=>matches(r.search,q)),r=>r.usd);
   const said=statements.filter(s=>matches(s.search,q));
   const orgResults=searchRank(orgRows,q,orgName);
-  const articles=[...searchRank(stories,q,r=>r.title),...part(()=>searchRank(briefList().map(b=>({id:b.slug,title:b.headline,topic:b.kicker,search:norm([b.slug,b.kicker,b.headline,b.dek,briefWhy(b,q)===null?'':q].join(' '))})),q,r=>r.title),[])];
+  const long=searchRank(stories,q,r=>r.title),short=part(()=>typeof briefsFound==='function'?briefsFound(q).map(b=>({id:b.slug,title:b.headline,topic:b.question||b.kicker})):[],[]);
+  // a longer story whose title holds the words as typed, then the short analyses, the best answer first, then the other stories
+  const named=r=>norm(r.title).includes(norm(q)),articles=[...long.filter(named),...short,...long.filter(r=>!named(r))];
   const stateResults=searchRank(stateNamesFiled,q,r=>r.name);
   const orgHeading=searchSection('Organizations',orgResults,o=>found(href('organization/'+o.id),orgName(o),o.area,'building'),'organizations',q,4);
   const namedOrg=orgResults.length&&norm(orgResults[0].name)===norm(q)&&
@@ -764,6 +766,7 @@ function searchResults(input){
     searchSection('Committees',panelResults,p=>found(plink(p),p.label,[p.parent?committees.get(p.parent).label:p.kind,date(p.date)].join(' · '),'building'),'committees',q,4,{scope:'all'}),
     searchSection('Donors',donorResults,d=>found(dlink(d),d.name,chan[d.channel]+' · '+cash(d.amount),'users'),'donors',q),
     searchSection('Bills',billResults,b=>found(href('bill/'+b.id),b.bill+' · '+clip(b.title,110),congressName(b.congress)+' · '+personOnBill(b.sponsor).name,'book'),'bills',q,3),
+    plainFound(q),
     searchSection('Outside committees',committeesOutside,t=>found(href('fund/'+t.id),t.name,t.id,'building'),'funds',q,4),
     namedOrg?'':orgHeading,
     industryNamed(q)?'':industryFound(q),

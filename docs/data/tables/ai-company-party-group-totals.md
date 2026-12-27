@@ -4,7 +4,7 @@ Table `ai-company-party-group-totals` of Frontier Ledger. Roster as of 2026-11-2
 
 One row is: One AI or chip company or unit that was looked for, with its gifts to the two parties’ state groups.
 
-Note: The Republican sums are a floor. Four gifts whose giver is not settled stand apart: see counted in the table of gifts. Do not add them to the tables of company gifts in single states.
+Note: There may be more in every sum. Seven gifts whose giver is not settled stand apart: see counted in the table of gifts. Do not add them to the tables of company gifts in single states.
 
 - Rows: 34
 - CSV: [ai-company-party-group-totals.csv](ai-company-party-group-totals.csv)
@@ -22,15 +22,15 @@ No joins are declared for this table.
 | --- | --- | --- |
 | company | id | Company or unit that was looked for. |
 | note | string | What the unit belongs to or was called before, or which units were looked for. Blank for the others. |
-| republican_usd | usd | To groups that help Republicans, since January 2023, after money paid back. A floor: one group’s report for October and November 2026 lists almost no gifts. |
-| democratic_usd | usd | To groups that help Democrats, since January 2023, after money paid back. |
+| republican_usd | usd | To groups that help Republicans, since January 2023, after money paid back. There may be more: one group names no givers for the second half of 2025 and lists almost no gifts for October and November 2026. |
+| democratic_usd | usd | To groups that help Democrats, since January 2023, after money paid back. There may be more. |
 | both_usd | usd | The two sums together. |
 | days_both | integer | Days on which groups of both parties report a gift from the company. |
 | entries | integer | Entries for party groups, money paid back included. |
 | last_day | date | Day of the newest entry for a party group. Blank where there is none. |
 | gave_to | string | both parties, one party or none found. |
 | other_groups_usd | usd | To groups that name neither party in their registration. Not in the party sums. |
-| meta_groups_usd | usd | From Meta to its own three groups, after money paid back. Not in the party sums. |
+| meta_groups_usd | usd | From Meta to three of its own groups, those that report to the IRS, after money paid back. Its group for California is not in it. Not in the party sums. |
 
 ## Rows
 

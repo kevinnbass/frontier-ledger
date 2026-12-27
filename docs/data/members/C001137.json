@@ -19,6 +19,23 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/C001137.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR4503/house-natural-resources/C001137",
+        "measure_id": "us-119-HR4503",
+        "bill": "H.R. 4503",
+        "bioguide": "C001137",
+        "member": "Jeff Crank",
+        "party": "R",
+        "state": "CO",
+        "role": "cosponsor",
+        "signed": "2025-09-02",
+        "committee": "House Natural Resources",
+        "committee_day": "2025-11-20",
+        "committee_vote": "unanimous consent",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4503.xml"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -50,6 +67,36 @@
         "export_signed": "0",
         "first_signed": "2025-07-10",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4321",
+        "congress": "119",
+        "bill": "H.R. 4321",
+        "bioguide": "C001137",
+        "member": "Jeff Crank",
+        "party": "R",
+        "state": "CO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-10",
+        "title": "SMART for TBI Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4503",
+        "congress": "119",
+        "bill": "H.R. 4503",
+        "bioguide": "C001137",
+        "member": "Jeff Crank",
+        "party": "R",
+        "state": "CO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-02",
+        "title": "ePermit Act",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -702,6 +749,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077119.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033396",
+        "traveler": "Charles Hite",
+        "traveler_role": "staff",
+        "office": "Jeff Crank",
+        "state": "CO",
+        "district": "05",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2026-01-07",
+        "end": "2026-01-09",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033396.pdf",
+        "office_bioguide": "C001137"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-9b4899c5-c353-4799-887a-fafb8926f740-005-C001137",
@@ -737,6 +808,129 @@
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-9b4899c5-c353-4799-887a-fafb8926f740-005-C001137"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "C001137-bills",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2025-07-10",
+        "last_day": "2025-09-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "C001137-votes",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "C001137-no-speeches",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "C001137-company-pacs",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 6 AI and technology companies paid this member’s own committees $28,500 since January 2025: SpaceX $20,000, Broadcom $2,500, Infineon $2,000 and 3 more. Last payment: Sept. 15, 2026.",
+        "count": "6",
+        "amount_usd": "28500.00",
+        "first_day": "2025-04-25",
+        "last_day": "2026-09-15",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "C001137-employees-of-21",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $512 of their own money since January 2025. The largest share came from people at Lockheed Martin ($350). Last gift: Oct. 30, 2026.",
+        "count": "5",
+        "amount_usd": "511.64",
+        "first_day": "2025-01-03",
+        "last_day": "2026-10-30",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "C001137-anthropic-lobbyists",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $1,000 of their own money to committees linked to this member between Oct. 30, 2024 and June 30, 2026.",
+        "count": "2",
+        "amount_usd": "1000.00",
+        "first_day": "2024-10-30",
+        "last_day": "2026-06-30",
+        "table": "contributions",
+        "page": "#/member/crank"
+      },
+      {
+        "row_id": "C001137-shares",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-12",
+        "last_day": "2026-08-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "C001137-trips",
+        "bioguide": "C001137",
+        "member_key": "crank",
+        "member": "Jeff Crank",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Jan. 7, 2026.",
+        "count": "1",
+        "first_day": "2026-01-07",
+        "last_day": "2026-01-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "crank",
@@ -770,63 +964,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "232472.04",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Jeff Crank",
-        "bioguide": "C001137",
-        "member_key": "crank",
-        "chamber": "House",
-        "state": "CO",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "3",
-        "usd": "1500.00",
-        "open": "#/network/C001137?by=t4b"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Jeff Crank",
-        "bioguide": "C001137",
-        "member_key": "crank",
-        "chamber": "House",
-        "state": "CO",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "3",
-        "usd": "232472.04",
-        "open": "#/network/C001137?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Jeff Crank",
-        "bioguide": "C001137",
-        "member_key": "crank",
-        "chamber": "House",
-        "state": "CO",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "2",
-        "usd": "1000.00",
-        "open": "#/member/crank?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Jeff Crank",
-        "bioguide": "C001137",
-        "member_key": "crank",
-        "chamber": "House",
-        "state": "CO",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/crank?view=bills"
       }
     ],
     "seats": [

@@ -95,6 +95,92 @@
         "rank_this_congress": "191"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR633",
+        "congress": "119",
+        "bill": "H.R. 633",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-03-10",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4107",
+        "congress": "119",
+        "bill": "H.R. 4107",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-24",
+        "title": "GOLDEN DOME Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4628",
+        "congress": "119",
+        "bill": "H.R. 4628",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-03",
+        "title": "AI Impersonation Prevention Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7058",
+        "congress": "119",
+        "bill": "H.R. 7058",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-14",
+        "title": "Foreign Adversary AI Risk Assessment and Diplomacy Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9237",
+        "congress": "119",
+        "bill": "H.R. 9237",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-10",
+        "title": "Major Richard Star Take Care of America’s Veterans Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9780",
+        "congress": "119",
+        "bill": "H.R. 9780",
+        "bioguide": "H001098",
+        "member": "Abraham J. Hamadeh",
+        "party": "R",
+        "state": "AZ",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-07-20",
+        "title": "BRRRRT Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-armed-services",
@@ -353,6 +439,23 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2027-117/5",
+        "amendment": "117",
+        "chamber": "House",
+        "fiscal_year": "2027",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "printed_name": "Hamadeh (AZ)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Report on how foreign rivals misuse generative AI",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/BAUMGA_062_xml260616150911571.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "H001098",
@@ -471,6 +574,111 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074768.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "H001098-bills",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 6 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 9780, BRRRRT Act of 2026 (July 20, 2026).",
+        "count": "6",
+        "first_day": "2025-03-10",
+        "last_day": "2026-07-20",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "H001098-defense-amendments",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2027. Its idea: Report on how foreign rivals misuse generative AI.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "H001098-votes",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 1 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Consumer Safety Technology Act (July 14, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "H001098-no-speeches",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "H001098-company-pacs",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $16,000 since January 2025: SpaceX $15,000, Anduril $1,000. Last payment: Sept. 3, 2026.",
+        "count": "2",
+        "amount_usd": "16000.00",
+        "first_day": "2026-02-05",
+        "last_day": "2026-09-03",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "H001098-employees-of-21",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $304 of their own money since January 2025. The largest share came from people at Walmart ($116). Last gift: Oct. 13, 2026.",
+        "count": "4",
+        "amount_usd": "304.32",
+        "first_day": "2025-02-13",
+        "last_day": "2026-10-13",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "H001098-shares",
+        "bioguide": "H001098",
+        "member_key": "hamadeh",
+        "member": "Abraham J. Hamadeh",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "hamadeh",
@@ -543,22 +751,6 @@
         "pac_usd": "0.00",
         "lobbyist_usd": "0.00",
         "accounts_checked": "All"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Abraham J. Hamadeh",
-        "bioguide": "H001098",
-        "member_key": "hamadeh",
-        "chamber": "House",
-        "state": "AZ",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "2500.00",
-        "open": "#/network/H001098?by=t2"
       }
     ],
     "seats": [

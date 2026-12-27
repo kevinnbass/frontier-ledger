@@ -2,11 +2,11 @@
 
 Table `california-layoff-days` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: All lines with one date of notice from one company or owned firm.
+One row is: All lines with one date of notice from one company or a firm of its group.
 
 Note: The date is the day the company wrote the notice. The state does not mark amended notices.
 
-- Rows: 132
+- Rows: 131
 - CSV: [california-layoff-days.csv](california-layoff-days.csv)
 - Key: `day_id`
 - Shown on the site at: `#/analysis/tech-layoff-notices-in-california`
@@ -16,7 +16,7 @@ Note: The date is the day the company wrote the notice. The state does not mark 
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| company | california-layoff-companies | company | 132 | 0 |
+| company | california-layoff-companies | company | 131 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -26,11 +26,11 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | --- | --- | --- |
 | day_id | id | Name and day together. |
 | company | string | Company of the list of 33. |
-| filed_as | string | The company, or the firm it owns. |
-| owned_firm | string | The owned firm; blank for the company itself. |
+| filed_as | string | The company, or the firm of its group. |
+| owned_firm | string | The firm of its group; blank for the company itself. |
 | notice_date | date | Day the notice was written. |
 | workers | integer | Number of workers the notices name. |
-| work_sites_listed | integer | Lines of the list, one a work site. |
+| work_sites_listed | integer | Lines of the list. One site can stand on several. |
 | what | string | Layoff, closure or both. |
 | counties | string | Counties, the one with the most workers first. |
 | last_day_first | date | Earliest day the layoffs take effect, as printed. |
@@ -38,7 +38,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-All 132 rows.
+All 131 rows.
 
 | day_id | company | filed_as | owned_firm | notice_date | workers | work_sites_listed | what | counties | last_day_first | url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -83,7 +83,6 @@ All 132 rows.
 | intel-2025-08-25 | Intel | Intel |  | 2025-08-25 | 181 | 4 | Layoff | Santa Clara, Sacramento | 2025-07-11 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=4 |
 | oracle-2025-08-13 | Oracle | Oracle |  | 2025-08-13 | 289 | 3 | Layoff | San Mateo, Santa Clara, Alameda | 2025-10-13 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=3 |
 | altera-2025-08-07 | Intel | Altera | Altera | 2025-08-07 | 82 | 1 | Layoff | Santa Clara | 2025-10-08 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=3 |
-| amd-2025-07-18 | AMD | AMD |  | 2025-07-18 | 7 | 1 | Closure | Orange | 2025-09-15 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=2 |
 | intel-2025-07-10 | Intel | Intel |  | 2025-07-10 | 496 | 7 | Layoff | Santa Clara, Sacramento | 2025-07-11 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=1 |
 | intel-2025-07-07 | Intel | Intel |  | 2025-07-07 | 584 | 7 | Layoff | Santa Clara, Sacramento | 2025-07-11 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=1 |
 | activision-blizzard-2025-07-02 | Microsoft | Activision Blizzard | Activision Blizzard | 2025-07-02 | 73 | 1 | Layoff | Orange | 2025-08-31 | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-25-to-6-30-26.pdf#page=1 |

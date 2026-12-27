@@ -321,6 +321,141 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "W000829-bills",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "W000829-votes",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "W000829-no-speeches",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "W000829-company-pacs",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $1,000 since January 2025: Amazon $1,000. Last payment: June 5, 2026.",
+        "count": "1",
+        "amount_usd": "1000.00",
+        "first_day": "2026-06-05",
+        "last_day": "2026-06-05",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "W000829-employees-of-21",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $43 of their own money since January 2025. The largest share came from people at AT&T ($24). Last gift: July 17, 2026.",
+        "count": "2",
+        "amount_usd": "42.50",
+        "first_day": "2025-10-30",
+        "last_day": "2026-07-17",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "W000829-anthropic-lobbyists",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $500 of their own money to committees linked to this member on Sept. 1, 2026.",
+        "count": "1",
+        "amount_usd": "500.00",
+        "first_day": "2026-09-01",
+        "last_day": "2026-09-01",
+        "table": "contributions",
+        "page": "#/member/wied"
+      },
+      {
+        "row_id": "W000829-shares",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 9 AI and chip companies, the family’s included.",
+        "count": "9",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "W000829-trades",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 22 trades in 8 AI and chip companies: 7 purchases, 15 sales. Last trade: Nov. 9, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "22",
+        "first_day": "2025-02-28",
+        "last_day": "2026-11-09",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "W000829-late-reports",
+        "bioguide": "W000829",
+        "member_key": "wied",
+        "member": "Tony Wied",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "1 of these 22 trades was first reported more than 45 days after the trade, the limit in law. Last such report: July 24, 2026. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "1",
+        "last_day": "2026-07-24",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "wied",
@@ -354,36 +489,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Tony Wied",
-        "bioguide": "W000829",
-        "member_key": "wied",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/W000829?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Tony Wied",
-        "bioguide": "W000829",
-        "member_key": "wied",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/member/wied?view=records&by=lobbyist"
       }
     ],
     "seats": [

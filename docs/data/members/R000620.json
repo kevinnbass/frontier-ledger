@@ -156,6 +156,64 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR6159",
+        "congress": "119",
+        "bill": "H.R. 6159",
+        "bioguide": "R000620",
+        "member": "Luz M. Rivas",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-11-19",
+        "title": "AI for ALL Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "R000620",
+        "member": "Luz M. Rivas",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-18",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8031",
+        "congress": "119",
+        "bill": "H.R. 8031",
+        "bioguide": "R000620",
+        "member": "Luz M. Rivas",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-20",
+        "title": "GUARDRAILS Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9323",
+        "congress": "119",
+        "bill": "H.R. 9323",
+        "bioguide": "R000620",
+        "member": "Luz M. Rivas",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-06-15",
+        "title": "Department of Advanced Technology and Artificial Intelligence Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-science-space-and-technology",
@@ -692,6 +750,113 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "R000620-bills",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), 2 of them as sponsor. Latest of these 2: H.R. 9323, Department of Advanced Technology and Artificial Intelligence Act (June 15, 2026).",
+        "count": "4",
+        "first_day": "2025-11-19",
+        "last_day": "2026-06-15",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "R000620-votes",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "R000620-no-speeches",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "R000620-joint-letters",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 2 joint letters or statements that name Anthropic. Latest: Sept. 15, 2026.",
+        "count": "2",
+        "first_day": "2025-11-26",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "R000620-company-pacs",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $6,000 since January 2025: Google $3,000, Microsoft $2,500, Infineon $500. Last payment: Oct. 27, 2026.",
+        "count": "3",
+        "amount_usd": "6000.00",
+        "first_day": "2025-03-28",
+        "last_day": "2026-10-27",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "R000620-employees-of-21",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 12 of the 21 large employers counted here gave this member’s own committees $17,644 of their own money since January 2025. The largest share came from people at Broadcom ($7,000). Last gift: Nov. 14, 2026.",
+        "count": "12",
+        "amount_usd": "17644.00",
+        "first_day": "2025-05-07",
+        "last_day": "2026-11-14",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "R000620-shares",
+        "bioguide": "R000620",
+        "member_key": "rivas",
+        "member": "Luz M. Rivas",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-03",
+        "last_day": "2026-08-03",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "rivas",
@@ -725,35 +890,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Luz M. Rivas",
-        "bioguide": "R000620",
-        "member_key": "rivas",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "2",
-        "usd": "3000.00",
-        "open": "#/network/R000620?by=t2"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Luz M. Rivas",
-        "bioguide": "R000620",
-        "member_key": "rivas",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "2",
-        "open": "#/member/rivas?view=public"
       }
     ],
     "seats": [

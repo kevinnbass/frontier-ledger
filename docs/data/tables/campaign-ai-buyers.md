@@ -17,6 +17,7 @@ Note: FEC operating expenditure file of Dec. 20, 2026, payments dated Jan. 1, 20
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
 | member_key | members | member_key | 41 | 0 |
+| bioguide | members | bioguide | 41 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -39,7 +40,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | other_usd | usd | Part paid to other AI toolmakers. |
 | tools | string | Tools with net payments above zero. |
 | first_paid | date | Day of the first payment line. |
-| last_paid | date | Day of the last payment line. |
+| last_paid | date | Day of the last payment line. A refund does not count. |
 | fec_page | url | The committee’s page on the FEC’s site. |
 | bought | string | yes if net payments are above zero. |
 

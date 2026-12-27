@@ -39,6 +39,92 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4107",
+        "congress": "119",
+        "bill": "H.R. 4107",
+        "bioguide": "M001216",
+        "member": "Cory Mills",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-24",
+        "title": "GOLDEN DOME Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4686",
+        "congress": "119",
+        "bill": "H.R. 4686",
+        "bioguide": "M001216",
+        "member": "Cory Mills",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-10-24",
+        "title": "LIFT Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9780",
+        "congress": "119",
+        "bill": "H.R. 9780",
+        "bioguide": "M001216",
+        "member": "Cory Mills",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "BRRRRT Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6603",
+        "congress": "118",
+        "bill": "H.R. 6603",
+        "bioguide": "M001216",
+        "member": "Cory Mills",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-01",
+        "title": "No Technology for Terror Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "M001216",
+        "member": "Cory Mills",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-01",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7891",
+        "congress": "118",
+        "bill": "H.R. 7891",
+        "bioguide": "M001216",
+        "member": "Cory Mills",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-10-11",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-armed-services",
@@ -267,6 +353,23 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1331/41",
+        "amendment": "1331",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "printed_name": "Mills (FL)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Create a United States–Israel AI center",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GOTTHE_079_xml[17]230710103243143.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "M001216",
@@ -385,6 +488,150 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076049.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033749",
+        "traveler": "Brogan Hurd",
+        "traveler_role": "staff",
+        "office": "Cory Mills",
+        "state": "FL",
+        "district": "07",
+        "sponsor": "MIT, seminars on AI",
+        "sponsor_kind": "University program",
+        "sponsor_as_listed": "Massachusetts Institute of Technology and the Alfred P. Sloan Foundation",
+        "program": "Seminar on AI",
+        "place": "Cambridge, MA",
+        "start": "2026-03-31",
+        "end": "2026-04-02",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033749.pdf",
+        "office_bioguide": "M001216"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001216-bills",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2025-06-24",
+        "last_day": "2026-07-20",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001216-defense-amendments",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Create a United States–Israel AI center.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "M001216-votes",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001216-no-speeches",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001216-company-pacs",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $1,000 since January 2025: SAP $1,000. Last payment: June 16, 2025.",
+        "count": "1",
+        "amount_usd": "1000.00",
+        "first_day": "2025-06-16",
+        "last_day": "2025-06-16",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001216-employees-of-21",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $499 of their own money since January 2025. The largest share came from people at AT&T ($238). Last gift: July 6, 2026.",
+        "count": "4",
+        "amount_usd": "498.88",
+        "first_day": "2025-01-07",
+        "last_day": "2026-07-06",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001216-shares",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "M001216-trips",
+        "bioguide": "M001216",
+        "member_key": "mills",
+        "member": "Cory Mills",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began March 31, 2026.",
+        "count": "1",
+        "first_day": "2026-03-31",
+        "last_day": "2026-03-31",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "mills",
@@ -418,22 +665,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "280641.39",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Cory Mills",
-        "bioguide": "M001216",
-        "member_key": "mills",
-        "chamber": "House",
-        "state": "FL",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "13",
-        "usd": "280641.39",
-        "open": "#/network/M001216?by=t3b&side=oppose"
       }
     ],
     "seats": [

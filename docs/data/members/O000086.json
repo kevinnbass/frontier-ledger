@@ -63,6 +63,120 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8623",
+        "congress": "119",
+        "bill": "H.R. 8623",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-10",
+        "title": "GUARD Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9112",
+        "congress": "119",
+        "bill": "H.R. 9112",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-23",
+        "title": "CREATOR Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10247",
+        "congress": "119",
+        "bill": "H.R. 10247",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-03",
+        "title": "Future of America’s Workforce Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-15",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7891",
+        "congress": "118",
+        "bill": "H.R. 7891",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-06-25",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8989",
+        "congress": "118",
+        "bill": "H.R. 8989",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-09-10",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR4792",
+        "congress": "117",
+        "bill": "H.R. 4792",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2022-02-03",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-117-HR5921",
+        "congress": "117",
+        "bill": "H.R. 5921",
+        "bioguide": "O000086",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-11-09",
+        "title": "Filter Bubble Transparency Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-education-and-workforce",
@@ -259,6 +373,26 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2024-09-24-pt1-PgH5722-O000086",
+        "date": "2024-09-24",
+        "date_label": "Sept. 24, 2024",
+        "section": "House floor",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "party": "R",
+        "state": "UT",
+        "seat": "R-UT",
+        "mentions": "1",
+        "topics": "none of these",
+        "quote": "“The existing road is vital, serving as the only public access to the headquarters of the Utah National Guard complex and providing essential access to the National Security Agency’s datacenter.”",
+        "item_title": "MOUNTAIN VIEW CORRIDOR COMPLETION ACT",
+        "page": "H5723",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2024-09-24/html/CREC-2024-09-24-pt1-PgH5722.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "O000086",
@@ -374,6 +508,98 @@
         "report_date": "2026-08-13",
         "how_read": "picture",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/9116274.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "O000086-bills",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2026-06-10",
+        "last_day": "2026-09-03",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "O000086-votes",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "O000086-speeches-on-data-centers",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Sept. 24, 2024.",
+        "count": "1",
+        "first_day": "2024-09-24",
+        "last_day": "2024-09-24",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "O000086-company-pacs",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "O000086-employees-of-21",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $148 of their own money since January 2025. The largest share came from people at Walmart ($89). Last gift: Feb. 13, 2026.",
+        "count": "4",
+        "amount_usd": "147.75",
+        "first_day": "2025-07-29",
+        "last_day": "2026-02-13",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "O000086-shares",
+        "bioguide": "O000086",
+        "member_key": "owens",
+        "member": "Burgess Owens",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [

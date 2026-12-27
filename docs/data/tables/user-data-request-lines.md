@@ -4,9 +4,9 @@ Table `user-data-request-lines` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One kind of request in one company’s report for one half-year.
 
-Note: Not in the sums (No in counted): requests to preserve data, Microsoft’s civil requests, Apple’s on content providers. Meta’s line was read through a search service.
+Note: Not in the sums (No in counted): requests to preserve data, Microsoft’s civil requests, Apple’s on content providers. The papers read of Amazon, Microsoft, OpenAI and X do not say whether requests to preserve data are in their counts. Meta’s line was read through a search service.
 
-- Rows: 60
+- Rows: 61
 - CSV: [user-data-request-lines.csv](user-data-request-lines.csv)
 - Key: `line_id`
 - Shown on the site at: `#/analysis/government-requests-to-ai-companies`
@@ -16,7 +16,7 @@ Note: Not in the sums (No in counted): requests to preserve data, Microsoft’s 
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| company | user-data-request-reports | company | 60 | 0 |
+| company | user-data-request-reports | company | 61 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | company | string | Name of the company. |
 | period | string | Half-year the report covers. |
 | kind | string | Kind of request, close to the company’s own words. |
-| requests | integer | Requests received. |
+| requests | integer | Requests received; for Amazon and Google, requests processed. |
 | accounts | integer | Accounts, or devices, cards or tokens where the note says so. |
 | requests_with_data | integer | Requests in which data was handed over; blank where not printed as a number. |
 | counted | string | Yes if the line is in this site’s sums; No for requests to preserve data, for civil requests from parties to lawsuits and for requests about those who offer apps, music or podcasts. |
@@ -37,7 +37,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-All 60 rows.
+All 61 rows.
 
 | line_id | company | period | kind | requests | accounts | requests_with_data | counted | note | url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -94,6 +94,7 @@ All 60 rows.
 | apple-2025h2-5 | Apple | July to Dec. 2025 | Emergency | 3343 |  | 2652 | Yes |  | https://www.apple.com/legal/transparency/pdf/requests-2025-h2-en.pdf |
 | apple-2025h2-6 | Apple | July to Dec. 2025 | Preservation | 10072 | 36342 |  | No | Asks the company to keep data, not to hand it over. | https://www.apple.com/legal/transparency/pdf/requests-2025-h2-en.pdf |
 | apple-2025h2-7 | Apple | July to Dec. 2025 | Digital content provider | 189 |  | 103 | No | Asks about those who offer apps, music or podcasts, not about customers. Left out of the sums. | https://www.apple.com/legal/transparency/pdf/requests-2025-h2-en.pdf |
+| apple-2025h2-8 | Apple | July to Dec. 2025 | Place and time (geofence) | 1 |  | 0 | Yes | A U.S. warrant that asks who was at a set place and time. Apple says it has no such data to provide. | https://www.apple.com/legal/transparency/pdf/requests-2025-h2-en.pdf |
 | microsoft-2026h1-1 | Microsoft | Jan. to June 2026 | Criminal | 29466 | 106007 | 19558 | Yes |  | https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Microsoft-GRR-2026-H1 |
 | microsoft-2026h1-2 | Microsoft | Jan. to June 2026 | Emergency | 875 | 1298 | 607 | Yes |  | https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Microsoft-GRR-2026-H1 |
 | microsoft-2026h1-3 | Microsoft | Jan. to June 2026 | Civil | 116 | 168 | 64 | No | Left out of the sums: Microsoft says these come from parties to lawsuits. | https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/Microsoft-GRR-2026-H1 |

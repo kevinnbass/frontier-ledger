@@ -4,7 +4,7 @@ Table `medical-ai-devices` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One device decision on the FDA’s list of devices with AI: one submission number.
 
-Note: Decided from September 1995 to Sept. 30, 2026. The FDA says the list is not complete. Allowed for sale does not mean better than a doctor.
+Note: Decided from September 1995 to Sept. 30, 2026. The FDA says the list is not complete. At least three approvals were later withdrawn. Allowed for sale does not mean better than a doctor.
 
 - Rows: 1709
 - CSV: [medical-ai-devices.csv](medical-ai-devices.csv)
@@ -35,14 +35,14 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | panel | string | The FDA’s medical group that led the review, from its list. |
 | kind_of_use | string | Scanner or X-ray machine, Software for scans, or Radiation treatment: devices of the radiology group, sorted by product code. Software that stands under a scanner’s code was moved to Software for scans after its summary was read. Some that are left as machines may still be software. Other: all other groups. |
 | product_code | string | The FDA’s three-letter code for the kind of device. |
-| code_name | string | What the FDA’s file of codes says the code stands for. |
+| code_name | string | What the FDA’s file of codes says the code stands for. For P950009 the list prints the code NMN; its approval has MNM, and the name is that of MNM. |
 | path | string | Similar to an earlier device (510(k) clearance), New kind, low to moderate risk (De Novo), Full approval (premarket approval), or Change to an older approval (a supplement). |
 | approval_change | string | For a change to an older approval: its kind, its reason and its words in the FDA’s file. |
 | received | date | Day the FDA received the papers, from openFDA. |
-| days_to_decision | integer | Days from that day to the decision, both from openFDA. Waiting for the company is included. |
-| recalls | integer | Recalls on file that name this number. Blank for changes to an older approval: recalls name only the older approval. |
+| days_to_decision | integer | Days from that day to the decision, both from openFDA. For P980025 openFDA has the decision on Sept. 25, 1998, the list on Sept. 2. Waiting for the company is included. |
+| recalls | integer | Recalls on file that name this number, in the field for it or in the description of the product. Blank for changes to an older approval: recalls name only the older approval. |
 | summary_words | string | Which of these words the device’s public summary holds: foundation model, language model, generative. Finding a word is not using the thing: a summary can say that it is not used. |
-| summary_says_ai | string | Yes where the public summary holds a common word for AI, such as machine learning, in small or capital letters. Read by eye: the main pages are scanned pictures, and a reader looked only for words of the newest kind of AI. No text to search: no summary is posted, or its scanned pages were not read. |
+| summary_says_ai | string | Yes where the public summary holds a common word for AI, such as machine learning, in small or capital letters. A No can miss a word in a picture. Read by eye: the main pages are scanned pictures, and a reader looked only for words of the newest kind of AI. No text to search: no summary is posted, the file holds only a letter and a form, or its scanned pages were not read. |
 | what_summary_says | string | What the passages with these words say, read one by one. |
 | summary_url | url | The public summary, where one was found. |
 | url | url | The FDA’s page on the decision. |

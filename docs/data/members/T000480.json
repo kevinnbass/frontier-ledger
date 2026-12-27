@@ -63,6 +63,78 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "T000480",
+        "member": "William R. Timmons IV",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-22",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6875",
+        "congress": "119",
+        "bill": "H.R. 6875",
+        "bioguide": "T000480",
+        "member": "William R. Timmons IV",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-08-31",
+        "title": "AI OVERWATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR336",
+        "congress": "116",
+        "bill": "H.R. 336",
+        "bioguide": "T000480",
+        "member": "William R. Timmons IV",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-22",
+        "title": "Strengthening America’s Security in the Middle East Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR617",
+        "congress": "116",
+        "bill": "H.R. 617",
+        "bioguide": "T000480",
+        "member": "William R. Timmons IV",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-22",
+        "title": "Department of Energy Veterans’ Health Initiative Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "T000480",
+        "member": "William R. Timmons IV",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-18",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -768,6 +840,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076954.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500027358",
+        "traveler": "Frederick Davis",
+        "traveler_role": "staff",
+        "office": "William Timmons",
+        "state": "SC",
+        "district": "04",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2024-01-08",
+        "end": "2024-01-10",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2024/500027358.pdf",
+        "office_bioguide": "T000480"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-9f502677-87d9-4ee7-a0db-03a6686481d3-004-T000480",
@@ -892,6 +988,144 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "T000480-bills",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-01-22",
+        "last_day": "2026-01-22",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "T000480-votes",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "T000480-no-speeches",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "T000480-company-pacs",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $20,000 since January 2025, after returns: SpaceX $10,000, Samsung $8,000, Meta $2,000. Last payment: Oct. 15, 2026.",
+        "count": "3",
+        "amount_usd": "20000.00",
+        "first_day": "2025-05-13",
+        "last_day": "2026-10-15",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "T000480-employees-of-21",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at Meta, 1 of the 21 large employers counted here, gave this member’s own committees $500 of their own money since January 2025. Last gift: March 24, 2025.",
+        "count": "1",
+        "amount_usd": "500.00",
+        "first_day": "2025-03-24",
+        "last_day": "2025-03-24",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "T000480-anthropic-lobbyists",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $1,500 of their own money to committees linked to this member between Sept. 22, 2023 and June 5, 2024.",
+        "count": "3",
+        "amount_usd": "1500.00",
+        "first_day": "2023-09-22",
+        "last_day": "2024-06-05",
+        "table": "contributions",
+        "page": "#/member/timmons"
+      },
+      {
+        "row_id": "T000480-shares",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "T000480-trades",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 2 trades in 1 AI or chip company: 1 purchase, 1 sale. Last trade: Nov. 17, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "2",
+        "first_day": "2026-06-15",
+        "last_day": "2026-11-17",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "T000480-trips",
+        "bioguide": "T000480",
+        "member_key": "timmons",
+        "member": "William R. Timmons IV",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Jan. 8, 2024.",
+        "count": "1",
+        "first_day": "2024-01-08",
+        "last_day": "2024-01-08",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "timmons",
@@ -925,50 +1159,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "William R. Timmons IV",
-        "bioguide": "T000480",
-        "member_key": "timmons",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "6",
-        "usd": "5500.00",
-        "open": "#/network/T000480?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "William R. Timmons IV",
-        "bioguide": "T000480",
-        "member_key": "timmons",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "3",
-        "usd": "1500.00",
-        "open": "#/member/timmons?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "William R. Timmons IV",
-        "bioguide": "T000480",
-        "member_key": "timmons",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/timmons?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

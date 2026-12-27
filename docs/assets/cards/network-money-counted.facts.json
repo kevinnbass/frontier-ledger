@@ -1,19 +1,19 @@
 {
  "card": "network-money-counted",
  "files_read": {
-  "data/tables/published-money-facts.csv": "d41364dcfd82c66c18a05f158295e2e1b33b3a50523a9094c1952fc96239f277",
-  "data/tables/political-money-parts.csv": "84306b30d6b259e8ab37250b1b24df9572e2e0ce403c94d59d3f7008140008c5"
+  "data/tables/published-money-facts.csv": "1c8b968d52aff5f35cf5c10f422e7a1c24694ea54a17be3cf272b83af4237091",
+  "data/tables/political-money-parts.csv": "504e5c14e9a652a74c5133f6031f08e60038ba24c58d1c70ecb7385cbfb0311c"
  },
  "texts": [
   "A published count of political money",
   "The study includes an announced $40 million commitment to Public First Action",
-  "$76,756,649",
-  "as published in the study (v12), combining seven different kinds of money",
+  "$76,665,649",
+  "as published in the study (v13), combining seven different kinds of money",
   "Parts of the published total, rounded to dollars",
   "Public First Action commitment",
   "$40,000,000",
   "Personal gifts by donors listing Anthropic as employer",
-  "$18,307,793",
+  "$18,216,793",
   "Lobbying under the study’s definition",
   "$9,690,000",
   "Company gifts in state politics",
@@ -30,9 +30,9 @@
  ],
  "facts": {
   "total_exact": {
-   "value": 76756649,
+   "value": 76665649,
    "format": "cash",
-   "shown": "$76,756,649",
+   "shown": "$76,665,649",
    "source": "published-money-facts",
    "rows": [
     "money_total"
@@ -122,9 +122,9 @@
    "arithmetic": "the one value of value over rows where {\"fact\": \"money_selected_to\"}"
   },
   "revision": {
-   "value": "v12",
+   "value": "v13",
    "format": "raw",
-   "shown": "v12",
+   "shown": "v13",
    "source": "published-money-facts",
    "rows": [
     "money_revision"
@@ -152,9 +152,9 @@
    "arithmetic": "the label the spec gives rows where {\"part\": \"people\"}"
   },
   "bar1.value": {
-   "value": 18307793.28,
+   "value": 18216793.28,
    "format": "dollars0",
-   "shown": "$18,307,793",
+   "shown": "$18,216,793",
    "source": "political-money-parts",
    "rows": [
     "people"

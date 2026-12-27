@@ -758,6 +758,108 @@
         "on_ai_committee": "no"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "W000832-bills",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "W000832-votes",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 1 recorded House vote on a whole bill about AI or chip exports: 1 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "1",
+        "first_day": "2026-12-21",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "W000832-no-speeches",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "W000832-company-pacs",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "W000832-employees-of-21",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 16 of the 21 large employers counted here gave this member’s own committees $54,062 of their own money since January 2025. The largest share came from people at Anthropic ($14,000). Last gift: Nov. 13, 2026.",
+        "count": "16",
+        "amount_usd": "54061.65",
+        "first_day": "2026-02-18",
+        "last_day": "2026-11-13",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "W000832-anthropic-employees",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $14,000 of their own money to committees linked to this member between July 27, 2026 and Nov. 13, 2026.",
+        "count": "4",
+        "amount_usd": "14000.00",
+        "first_day": "2026-07-27",
+        "last_day": "2026-11-13",
+        "table": "contributions",
+        "page": "#/member/wahab"
+      },
+      {
+        "row_id": "W000832-shares",
+        "bioguide": "W000832",
+        "member_key": "wahab",
+        "member": "Aisha Wahab",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The House index held no yearly report for 2025, so these tables say nothing on shares.",
+        "count": "0",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "wahab",
@@ -791,36 +893,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Aisha Wahab",
-        "bioguide": "W000832",
-        "member_key": "wahab",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "3",
-        "usd": "7500.00",
-        "open": "#/network/W000832?by=t1"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Aisha Wahab",
-        "bioguide": "W000832",
-        "member_key": "wahab",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "4",
-        "usd": "14000.00",
-        "open": "#/member/wahab?view=records&by=employee"
       }
     ],
     "two-companies-by-member": [

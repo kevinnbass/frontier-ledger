@@ -34,9 +34,9 @@ No joins are declared for this table.
 | by_democrats | integer | Floor speeches by Democrats, by the party of the day. |
 | by_republicans | integer | Floor speeches by Republicans, by the party of the day. |
 | by_independents | integer | Floor speeches by independents, by the party of the day. |
-| extensions | integer | Statements in the Extensions of Remarks that named it. Not in the floor count. |
+| extensions | integer | Statements of at least 100 words in the Extensions of Remarks that named it. Not in the floor count. |
 | handed_in | integer | Senate statements that named it and were handed in and not spoken. The Record prints them between two bullets. Not in the floor count. |
-| inserted_only | integer | Items where the name stands only in a letter, article, bill text, list or passage set in small type. Not in the floor count. Anthropic has one, a line in the list of letters the House received: notice from the Secretary of War of a finding that its products present a significant supply chain risk, printed on March 24, 2026. |
+| inserted_only | integer | Items where the name stands only in a letter, article, bill text, list or passage set in small type, or in the President’s address. Not in the floor count. Anthropic has one, a line in the list of letters the House received: notice from the Secretary of War of a finding that the use of its products in certain purchases of the department presents a significant supply chain risk, printed on March 24, 2026. |
 | other_meaning | integer | Items read and left out because the word means another person or thing, such as Claude Pepper or the Gemini space program. |
 | verb | integer | Speeches left out because Google, with a capital, only stands for looking something up. A named product, such as Google Maps, counts, and so does a passage on what a search shows or leaves behind. |
 | most_by_one_member | integer | Most floor speeches by one member that named it. |
@@ -48,15 +48,15 @@ All 13 rows.
 
 | name | kind | maker | y2023 | y2024 | y2025 | y2026 | floor_speeches | house | senate | members | by_democrats | by_republicans | by_independents | extensions | handed_in | inserted_only | other_meaning | verb | most_by_one_member | most_often |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Google | company |  | 19 | 24 | 27 | 26 | 96 | 40 | 56 | 63 | 49 | 44 | 3 | 6 | 1 | 13 | 0 | 37 | 8 | Edward J. Markey (D-MA) |
-| Meta | company |  | 9 | 14 | 24 | 21 | 68 | 13 | 55 | 33 | 34 | 25 | 9 | 1 | 0 | 10 | 5 | 0 | 12 | Marsha Blackburn (R-TN) |
+| Google | company |  | 19 | 24 | 27 | 26 | 96 | 40 | 56 | 63 | 49 | 44 | 3 | 6 | 1 | 12 | 0 | 37 | 8 | Edward J. Markey (D-MA) |
+| Meta | company |  | 9 | 14 | 24 | 21 | 68 | 13 | 55 | 33 | 34 | 25 | 9 | 1 | 0 | 9 | 5 | 0 | 12 | Marsha Blackburn (R-TN) |
 | Microsoft | company |  | 10 | 14 | 18 | 13 | 55 | 19 | 36 | 38 | 27 | 24 | 4 | 7 | 1 | 6 | 0 | 0 | 4 | Bernard Sanders (I-VT); Maria Cantwell (D-WA) |
 | Nvidia | company |  | 0 | 1 | 8 | 42 | 51 | 27 | 24 | 37 | 40 | 11 | 0 | 0 | 0 | 3 | 0 | 0 | 8 | Charles E. Schumer (D-NY) |
-| Huawei | company |  | 9 | 15 | 9 | 2 | 35 | 22 | 13 | 26 | 10 | 25 | 0 | 0 | 0 | 21 | 0 | 0 | 3 | Robert E. Latta (R-OH); Stacey E. Plaskett (D-VI) |
+| Huawei | company |  | 9 | 15 | 9 | 2 | 35 | 22 | 13 | 26 | 10 | 25 | 0 | 0 | 0 | 22 | 0 | 0 | 3 | Robert E. Latta (R-OH); Stacey E. Plaskett (D-VI) |
 | OpenAI | company |  | 0 | 6 | 4 | 20 | 30 | 13 | 17 | 15 | 13 | 10 | 7 | 0 | 0 | 2 | 0 | 0 | 7 | Bernard Sanders (I-VT) |
 | ChatGPT | product | OpenAI | 3 | 10 | 9 | 5 | 27 | 12 | 15 | 18 | 14 | 13 | 0 | 0 | 0 | 1 | 0 | 0 | 5 | David Schweikert (R-AZ) |
 | Anthropic | company |  | 0 | 0 | 2 | 15 | 17 | 6 | 11 | 11 | 8 | 4 | 5 | 0 | 0 | 1 | 0 | 0 | 5 | Bernard Sanders (I-VT) |
-| DeepSeek | company |  | 0 | 0 | 11 | 0 | 11 | 2 | 9 | 6 | 8 | 3 | 0 | 0 | 0 | 10 | 0 | 0 | 5 | Charles E. Schumer (D-NY) |
+| DeepSeek | company |  | 0 | 0 | 11 | 0 | 11 | 2 | 9 | 6 | 8 | 3 | 0 | 0 | 0 | 11 | 0 | 0 | 5 | Charles E. Schumer (D-NY) |
 | Grok | product | xAI | 0 | 0 | 2 | 3 | 5 | 3 | 2 | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | one speech each |
 | xAI | company |  | 0 | 0 | 1 | 4 | 5 | 3 | 2 | 4 | 1 | 2 | 2 | 0 | 0 | 2 | 0 | 0 | 2 | Bernard Sanders (I-VT) |
 | Claude | product | Anthropic | 0 | 0 | 1 | 3 | 4 | 3 | 1 | 3 | 0 | 3 | 1 | 0 | 0 | 0 | 46 | 0 | 2 | David Schweikert (R-AZ) |

@@ -2,11 +2,11 @@
 
 Table `california-layoff-lines` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One line of the state’s list for one of 33 companies or a firm it owns: one work site in one notice.
+One row is: One line of the state’s list for one of 33 companies or a firm of its group. A site can stand on several lines.
 
 Note: Received July 2022 to Dec. 21, 2026. A notice is a plan. Firms filing under another name are marked in owned_firm.
 
-- Rows: 706
+- Rows: 705
 - CSV: [california-layoff-lines.csv](california-layoff-lines.csv)
 - Key: `line_id`
 - Shown on the site at: `#/analysis/tech-layoff-notices-in-california`
@@ -16,8 +16,8 @@ Note: Received July 2022 to Dec. 21, 2026. A notice is a plan. Firms filing unde
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| company | california-layoff-companies | company | 706 | 0 |
-| year | california-layoff-by-year | year | 706 | 0 |
+| company | california-layoff-companies | company | 705 | 0 |
+| year | california-layoff-by-year | year | 705 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -27,14 +27,14 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | --- | --- | --- |
 | line_id | id | Fiscal year of the state’s list and number of the line in the whole list. |
 | company | string | Company of the list of 33 the line stands under. |
-| owned_firm | string | The firm’s name if the company owns it and it files under another name; else blank. |
+| owned_firm | string | The firm’s name if it belongs to the company or its parent and files under another name; else blank. |
 | name_as_printed | string | Employer as the state prints it. |
 | notice_date | date | Day the notice was written. |
 | received_date | date | Day the state received or processed it. |
 | year | year | Year of that day. |
 | last_day_planned | date | Day the layoffs take effect, as printed. |
-| last_day_note | string | Marks a last day printed before the day of the notice: up to 45 days before, or so far before that the year seems wrong; else blank. |
-| workers | integer | Workers named for this site. |
+| last_day_note | string | Marks a day of effect printed before the day of the notice: up to 45 days before, or so far before that the year seems wrong; else blank. |
+| workers | integer | Workers named on this line. |
 | kind | string | Layoff or closure, permanent or temporary, as printed. |
 | county | string | County of the site. |
 | address | string | Address of the work site as printed. |
@@ -43,7 +43,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 706 rows. The whole table is the CSV.
+First 20 of 705 rows. The whole table is the CSV.
 
 | line_id | company | owned_firm | name_as_printed | notice_date | received_date | year | last_day_planned | last_day_note | workers | kind | county | address | place_in_file | url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

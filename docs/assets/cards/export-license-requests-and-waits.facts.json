@@ -1,0 +1,227 @@
+{
+ "card": "export-license-requests-and-waits",
+ "files_read": {
+  "data/tables/export-license-years.csv": "9517ec075529c1e393e3621d6d710c848f6401b9e1bb23b733cad8f3ee8edbf7"
+ },
+ "texts": [
+  "Commerce Department, all goods it licenses",
+  "Export license requests to Commerce: average days rose from 37 to 60, then 62",
+  "62 days",
+  "on average in 2025, for about 30,500 requests handled; 60 days in 2024, 37 in fiscal 2022",
+  "Average days to handle a request",
+  "Fiscal 2022",
+  "40,765 requests",
+  "37",
+  "Fiscal 2023",
+  "37,943 requests",
+  "38",
+  "Calendar 2024",
+  "requests not printed",
+  "60",
+  "Calendar 2025",
+  "About 30,500 requests",
+  "62",
+  "Bureau of Industry and Security, yearly reports to Congress.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "d0": {
+   "value": 37,
+   "format": "int",
+   "shown": "37",
+   "source": "export-license-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2022\"}"
+  },
+  "d25": {
+   "value": 62,
+   "format": "int",
+   "shown": "62",
+   "source": "export-license-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2025\"}"
+  },
+  "y0": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "export-license-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2022\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "export-license-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2025\"}"
+  },
+  "y24": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "export-license-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2024\"}"
+  },
+  "r25": {
+   "value": 30500,
+   "format": "int",
+   "shown": "30,500",
+   "source": "export-license-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of requests over rows where {\"year\": \"2025\"}"
+  },
+  "d24": {
+   "value": 60,
+   "format": "int",
+   "shown": "60",
+   "source": "export-license-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2024\"}"
+  },
+  "bar1.label": {
+   "value": "Fiscal 2022",
+   "format": "raw",
+   "shown": "Fiscal 2022",
+   "source": "export-license-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar1.value": {
+   "value": 37,
+   "format": "int",
+   "shown": "37",
+   "source": "export-license-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2022\"}"
+  },
+  "bar1.sub": {
+   "value": "40,765 requests",
+   "format": "raw",
+   "shown": "40,765 requests",
+   "source": "export-license-years",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column bar_note"
+  },
+  "bar2.label": {
+   "value": "Fiscal 2023",
+   "format": "raw",
+   "shown": "Fiscal 2023",
+   "source": "export-license-years",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar2.value": {
+   "value": 38,
+   "format": "int",
+   "shown": "38",
+   "source": "export-license-years",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2023\"}"
+  },
+  "bar2.sub": {
+   "value": "37,943 requests",
+   "format": "raw",
+   "shown": "37,943 requests",
+   "source": "export-license-years",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column bar_note"
+  },
+  "bar3.label": {
+   "value": "Calendar 2024",
+   "format": "raw",
+   "shown": "Calendar 2024",
+   "source": "export-license-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar3.value": {
+   "value": 60,
+   "format": "int",
+   "shown": "60",
+   "source": "export-license-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2024\"}"
+  },
+  "bar3.sub": {
+   "value": "requests not printed",
+   "format": "raw",
+   "shown": "requests not printed",
+   "source": "export-license-years",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column bar_note"
+  },
+  "bar4.label": {
+   "value": "Calendar 2025",
+   "format": "raw",
+   "shown": "Calendar 2025",
+   "source": "export-license-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar4.value": {
+   "value": 62,
+   "format": "int",
+   "shown": "62",
+   "source": "export-license-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of average_days over rows where {\"year\": \"2025\"}"
+  },
+  "bar4.sub": {
+   "value": "About 30,500 requests",
+   "format": "raw",
+   "shown": "About 30,500 requests",
+   "source": "export-license-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column bar_note"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "export-license-years",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

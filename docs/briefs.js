@@ -36,7 +36,8 @@ function briefTable(b,t){
   const head=cols.map(c=>th(c.heading,c.header?'namecol':c.numeric?'amount':'')).join('');
   const cell=(x,c)=>{let inner=x.parts?x.parts.map(y=>y.route?link(y.route,y.text,'textlink',{}):y.url?external(y.url,y.text,'textlink'):esc(y.text)).join(esc(x.sep)):x.route?link(x.route,x.text,'textlink',x.query||{}):x.url?external(x.url,x.text,'textlink'):esc(x.text);
     if(x.extra)inner+=(x.text?'; ':'')+(x.extra.url?external(x.extra.url,x.extra.text,'textlink'):esc(x.extra.text));
-    if(x.sub)inner+=`<small>${esc(x.sub)}</small>`;
+    // a section number with two brackets, as in 22757.12(b)(1), and a model name with a number, as in DeepSeek-V4-Pro, stay on one line
+    if(x.sub)inner+=`<small>${esc(x.sub).replace(/(?<![\w-])(?:\d[\d.]*(?:\(\w{1,3}\)){2,}|[A-Za-z]{2,12}-[A-Z]?\d[\w.]{0,4}(?:-[A-Z][a-z]{1,5})?)(?![\w-])/g,w=>`<span class="nowrap">${w}</span>`)}</small>`;
     return c.header?`<th scope="row"${c.format==='date'?' class="brief-date"':''}>${inner}</th>`:`<td data-label="${esc(c.heading)}"${c.numeric?' class="amount"':c.format==='date'?' class="brief-date"':!x.sub&&!x.extra&&String(x.text??'').length<=14?' class="brief-short"':''}>${inner}</td>`;};
   const nth=(b.tables||[b.table]).filter(x=>x.per_page).indexOf(t),key=nth>0?'p'+(nth+1):'p';
   const pag=t.per_page?pagination(t.rows.length,t.per_page,key):null,rows=pag?pag.take(t.rows):t.rows;
@@ -51,7 +52,7 @@ function briefPage(b){
   if(!b)return missing('analysis','analysis');
   setTitle(b.headline);
   return container(bread([['analysis','Analysis'],[null,b.kicker]])+
-    `<article class="story brief"><header><div>${stamp(b.kicker)}<h1>${esc(b.headline)}</h1><p class="lead">${esc(b.dek)}</p>
+    `<article class="story brief"><header><div>${stamp(b.kicker)}${b.question?`<p class="brief-question">${esc(b.question)}</p>`:''}<h1>${esc(b.headline)}</h1><p class="lead">${esc(b.dek)}</p>
     <div class="article-meta">${shared('Copy link')}</div></div></header>
     <div class="article-body">`+later(()=>briefBody(heldFacts()?{...b,...rowsPiece('page-'+b.slug)}:b),{say:'Opening the text and the table…',tall:1400,fail:'The text and the table of this analysis could not be loaded.'})+
     `</div></article>`);
@@ -102,6 +103,12 @@ function briefsShelves(g){
   return (on.length>1&&!query.q?`<div class="briefs-subjects briefs-shelves" role="group" aria-label="${esc(g.label)}, by shelf">${on.map(x=>anchor(update({section:x.id}),`${esc(x.label)} <span>${count(x.pages.length)}</span>`)).join('')}</div>`:'')+
     on.map(x=>`<div class="briefs-shelf" id="read-${x.id}" role="group" aria-labelledby="shelf-${x.id}"><h4 id="shelf-${x.id}">${esc(x.label)}</h4><p class="note">${esc(x.line)}</p>${briefsClipped(x.pages,x.id,false,x.pages.length<=SHELF_FIRST+1?SHELF_FIRST+1:SHELF_FIRST,'h5',x.label)}</div>`).join('');
 }
+// A subject as questions, each with its answer in the page's own words; the same list without scripts is questions.html
+function briefsAsked(g){
+  const list=l=>`<ul class="briefs-asked">${l.map(b=>`<li>${link('analysis/'+b.slug,b.question)}<p>${esc(briefAnswer(b))}</p></li>`).join('')}</ul>`;
+  const on=(g.shelves||[]).map(x=>({...x,pages:g.pages.filter(b=>b.shelf===x.key)})).filter(x=>x.pages.length);
+  return on.length?on.map(x=>`<div class="briefs-shelf" id="read-${g.key}-${x.key}" role="group" aria-labelledby="shelf-${g.key}-${x.key}"><h4 id="shelf-${g.key}-${x.key}">${esc(x.label)}</h4>${list(x.pages)}</div>`).join(''):list(g.pages);
+}
 function openMore(btn){
   const el=document.getElementById('more-'+btn.dataset.key);
   el.hidden=false;btn.remove();$('a',el).focus({preventScroll:true});
@@ -112,7 +119,39 @@ function openMore(btn){
 // search box and subject filter. A subject belongs to one topic of that filter; a subject with nothing to show is not drawn.
 const briefSubjects=()=>briefData().subjects||[];
 const briefSubject=b=>briefSubjects().find(s=>s.key===b.subject);
-const briefSearch=b=>norm([b.slug,b.kicker,b.headline,b.dek,(briefSubject(b)||{}).label].join(' '));
+const briefSearch=b=>norm([b.slug,b.kicker,b.headline,b.dek,(briefSubject(b)||{}).label,b.question,...b.ask||[]].join(' '));
+// The answer to a page's question: its headline and the sentences of its line that its file names (tools/questions.cjs answer: the same rule)
+function briefAnswer(b){
+  const deks=[];for(let rest=b.dek;rest;){const s=firstSentence(rest);deks.push(s);rest=rest.slice(s.length+1);}
+  return b.answer.map(x=>x==='headline'?b.headline:deks[+x.slice(4)-1]).map(t=>/[.!?][”"’]?$/.test(t)?t:t+'.').join(' ');
+}
+// A search typed as a question: the words that only ask are left out
+const ASKING=new Set('a about am an and any are as at be been being but by can could did do does doing for from had has have how i if in into is it its just long many me much my of often on or our should so some such tell than that the their them there these they this those to was we were what when where which who whom whose why will with would you your'.split(' '));
+function askedWords(q){const all=norm(q).split(' '),left=all.filter(w=>!ASKING.has(w));return (left.length?left:all).join(' ');}
+// The pages that answer a search, the best first. A word counts more in the question than in the line under the headline, and a rare word more than a common one.
+// Every page that holds all the words is found; for three words and more also a page whose question or headline holds most of them.
+const askedCache=new WeakMap();
+function askedFields(b){
+  if(!askedCache.has(b)){const ways=[b.question||'',...b.ask||[]].map(norm);askedCache.set(b,{ways,parts:[[4,ways[0]],[3,ways.slice(1).join(' ')],[3,norm(b.headline)],[2,norm(b.kicker+' '+b.slug)],[1,norm(b.dek)]]});}
+  return askedCache.get(b);
+}
+function briefsRanked(q,whole=()=>false){
+  const list=briefList(),typed=norm(q).split(' ').length,words=searchWords(askedWords(q)),fields=list.map(askedFields);
+  const weight=words.map(w=>{const n=fields.filter(f=>f.parts.some(([,t])=>hasWord(t,w))).length;return n?Math.log(1+list.length/n):0;}),all=weight.reduce((a,x)=>a+x,0);
+  return list.map((b,i)=>{
+    const {ways,parts}=fields[i];let score=0,held=0,close=0;
+    words.forEach((w,k)=>{const best=Math.max(0,...parts.filter(([,t])=>hasWord(t,w)).map(([n])=>n));score+=best*weight[k];if(best)held+=weight[k];if(best>2)close+=weight[k];});
+    score+=3*Math.max(...ways.map(t=>words.reduce((a,w,k)=>a+(hasWord(t,w)?weight[k]:0),0)));
+    return {b,score,near:typed>2&&weight.filter(Boolean).length*2>=words.length&&held>=.5*all&&close>=.4*all&&all>0};
+  }).filter(x=>x.near||whole(x.b)).sort((x,y)=>y.score-x.score);
+}
+const briefsFound=q=>briefsRanked(q,b=>briefHolds(b,q)!==null).map(x=>x.b);
+// The Analysis page shows, where no page holds all the words, the pages nearest to the question
+let askedLast={};
+function briefNear(b,q){
+  if(askedLast.q!==q||askedLast.list!==briefList())askedLast={q,list:briefList(),near:norm(q).split(' ').length<3||briefList().some(x=>briefHolds(x,q)!==null)?new Set():new Set(briefsRanked(q).slice(0,9).map(x=>x.b))};
+  return askedLast.near.has(b);
+}
 // The names in a page's text, figures and tables
 const nameCache=new Map();
 function briefNames(b){
@@ -128,11 +167,12 @@ function briefNames(b){
   return nameCache.get(b);
 }
 // Does a page answer a search? '' by its headline, a name by its text or tables, null: no
-function briefWhy(b,q){
+function briefWhy(b,q){const why=briefHolds(b,q);return why===null&&briefNear(b,q)?'':why;}
+function briefHolds(b,q){
   if(!q)return '';
-  const text=briefSearch(b),left=searchWords(q).filter(f=>!hasWord(text,f));
+  const text=briefSearch(b),left=searchWords(askedWords(q)).filter(f=>!hasWord(text,f));
   if(!left.length)return '';
-  const names=briefNames(b),holds=fs=>names.find(([n])=>fs.every(f=>hasWord(n,f))),name=holds(searchWords(q))||holds(left);
+  const names=briefNames(b),holds=fs=>names.find(([n])=>fs.every(f=>hasWord(n,f))),name=holds(searchWords(q))||holds(searchWords(askedWords(q)))||holds(left);
   return name?name[1]:null;
 }
 function briefsShown(){
@@ -151,10 +191,10 @@ function briefsGroup(){
   if(!all.length||(query.q&&!list.length))return '';
   if(query.section)briefsJump();
   return `<section class="posted-group briefs-group${list.length?'':' briefs-none'}">${band('Short analyses',`<span class="briefs-count" role="status" aria-live="polite">${list.length<all.length?count(list.length)+' of ':''}${wordCount(all.length,'short analysis','short analyses')}</span>`)}${list.length&&!query.q?prose('Each makes one point from one of the site’s tables, with the table, what it does not show and its sources.'):''}`+
-    (list.length&&!query.q?tabs({subject:'By subject',newest:'Newest first'},'order',query.order==='newest'?'newest':'subject','briefs-order'):'')+
+    (list.length&&!query.q?tabs({subject:'By subject',newest:'Newest first',questions:'As questions'},'order',['newest','questions'].includes(query.order)?query.order:'subject','briefs-order'):'')+
     (query.order==='newest'&&!query.q?'<div id="read-newest">'+[...groupBy(byUpdate(list),'update')].map(([k,l])=>`<section class="briefs-subject" aria-labelledby="update-${k}"><h3 id="update-${k}">${briefDay(l[0])+((briefData().days||{})[k]?' · Update '+k:'')}</h3>${briefsClipped(l,'u'+k)}</section>`).join('')+'</div></section>':
     (groups.length&&!query.q?`<nav class="briefs-subjects" aria-label="Subjects of the short analyses">${groups.map(g=>anchor(update({section:g.key}),`${esc(g.label)} <span>${count(g.pages.length)}</span>`)).join('')}</nav>`:'')+
-    groups.map(g=>`<section class="briefs-subject" id="read-${g.key}" aria-labelledby="subject-${g.key}"><h3 id="subject-${g.key}">${esc(g.label)}</h3><p class="note">${esc(g.line)}</p>${briefsShelves(g)}</section>`).join('')+'</section>');
+    groups.map(g=>`<section class="briefs-subject" id="read-${g.key}" aria-labelledby="subject-${g.key}"><h3 id="subject-${g.key}">${esc(g.label)}</h3><p class="note">${esc(g.line)}</p>${query.order==='questions'&&!query.q?briefsAsked(g):briefsShelves(g)}</section>`).join('')+'</section>');
 }
 // What answers a search on the other side
 function briefsThere(){
@@ -884,4 +924,33 @@ ANALYSES_SHEETS.push(
   ["employer-giving-by-election", "Giving by employer and election", "One company as employer and one federal election since 2016, with the gifts of people who name it."],
   ["employer-giving-side-by-side", "Giving by employer, elections side by side", "One company as employer, with gifts and people for six elections."],
   ["employer-giving-largest-gifts", "Largest gifts by employer and election", "One of the three largest gifts of people who name a company, for one election."]);
+// AI safety laws and the papers of ten companies. From analyses_duties52.py.
+ANALYSES_SHEETS.push(
+  ["ai-safety-law-duties", "Duties under two state laws on AI safety", "One duty of California’s S.B. 53 or New York’s RAISE Act."],
+  ["ai-safety-law-companies", "AI companies beside the lines of the two laws", "One of ten makers of large AI models."],
+  ["ai-safety-law-papers", "Safety papers of ten AI companies", "One kind of safety paper of one company."],
+  ["ai-safety-framework-changes", "Safety frameworks changed since the California law took force", "One new version of a company’s safety framework since January 2026."]);
+// Labor board cases. From analyses_labor54.py.
+ANALYSES_SHEETS.push(
+  ["labor-board-cases", "Labor board cases of tech companies", "One charge or petition at a company on the list of 33, or at a firm it owns."],
+  ["labor-board-companies", "Companies at the labor board", "One of 33 AI, chip and big tech companies, with or without a charge."],
+  ["labor-board-outcomes", "How labor board charges end", "One group of employers, with what became of the charges against them."],
+  ["labor-board-by-year", "Labor board cases by year", "One year of the board’s list, all employers and the companies on the list of 33."]);
+// New lobbying registrations on AI. From analyses_newreg53.py.
+ANALYSES_SHEETS.push(
+  ["new-ai-lobbying-registrations", "New lobbying registrations that name AI", "One new federal lobbying registration that names artificial intelligence."],
+  ["new-ai-lobbying-by-year", "New lobbying registrations on AI by year", "One year, with the new registrations that name artificial intelligence and all new registrations."],
+  ["new-ai-lobbying-by-kind", "New AI lobbying clients by kind", "One kind of client, with the clients that named artificial intelligence in a new registration."]);
+// Export license requests. From analyses_licenses53.py.
+ANALYSES_SHEETS.push(
+  ["export-license-years", "Export license requests and average days", "One year of requests to the Commerce Department for export licenses, for all goods it licenses, with what became of them and the average days."],
+  ["export-license-statements", "What the export office says on China and chips", "One statement of the export office on China, advanced chips or blacklisted names, word for word."],
+  ["export-license-gaps", "Export office reports not found", "One yearly report of the export office that this site did not find."]);
+ANALYSES_SHEETS.push(["us-china-pauses", "U.S.-China trade truce", "What the United States and China have put on hold against each other, with the papers, the end days and the printed words."]);
+ANALYSES_SHEETS.push(["house-ai-plan-recommendations", "House AI plan: recommendations", "One recommendation of the House AI task force of 2024, with the paper on the same subject that got furthest."], ["house-ai-plan-pairings", "House AI plan: papers beside it", "One paper set beside one recommendation of the House AI task force, counted or not, with the words of both."], ["house-ai-task-force-members", "House AI task force: members", "One member of the House AI task force of 2024, and whether the member is on the House Clerk’s list for the next Congress."], ["house-ai-caucus-leaders", "House AI caucuses: leaders", "One leader of a House caucus with AI in its name."]);
+ANALYSES_SHEETS.push(
+  ["letters-to-ai-companies-by-signer", "Letters to AI companies, by signer", "One letter to a company and one member of Congress its table entry names as a signer."],
+  ["defense-bill-ai-amendments-by-sponsor", "Amendments to the defense bill that name AI, by member", "One amendment that names AI, offered to a yearly defense bill, and one member who filed or joined it."],
+  ["ai-bill-debate-speakers", "Who spoke in House debates on AI bills", "One House debate before a vote on a bill about AI or chip exports and one member who spoke."],
+  ["member-at-a-glance", "Members at a glance", "One sitting member of Congress and one kind of record on AI, as one sentence with its count and days."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

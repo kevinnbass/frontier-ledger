@@ -85,6 +85,36 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-09",
+        "title": "SAFE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9925",
+        "congress": "119",
+        "bill": "H.R. 9925",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-10-01",
+        "title": "FRONTIER Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-science-space-and-technology",
@@ -315,6 +345,48 @@
         "date": "2026-10-01"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00935114",
+        "committee": "GALLAGHER FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "REP",
+        "member_key": "gallagher",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "payments": "5",
+        "paid_usd": "99.99",
+        "openai_usd": "99.99",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-02-06",
+        "last_paid": "2026-06-22",
+        "fec_page": "https://www.fec.gov/data/committee/C00935114/?cycle=2026",
+        "bought": "yes"
+      },
+      {
+        "committee_id": "C00942458",
+        "committee": "THE GALLAGHER COMMITTEE",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "REP",
+        "member_key": "gallagher",
+        "bioguide": "G000607",
+        "member": "James Gallagher",
+        "payments": "2",
+        "paid_usd": "40.00",
+        "openai_usd": "40.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-08-17",
+        "last_paid": "2026-09-14",
+        "fec_page": "https://www.fec.gov/data/committee/C00942458/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "G000607",
@@ -378,6 +450,112 @@
         "ai_committees": "Science, Space, and Technology; Foreign Affairs"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000607-bills",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2026-07-09",
+        "last_day": "2026-10-01",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000607-votes",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 1 recorded House vote on a whole bill about AI or chip exports: 0 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "1",
+        "first_day": "2026-12-21",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "G000607-no-speeches",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000607-company-pacs",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $10,000 since January 2025, after returns: SpaceX $10,000. Last payment: Sept. 21, 2026.",
+        "count": "1",
+        "amount_usd": "10000.00",
+        "first_day": "2026-09-21",
+        "last_day": "2026-09-21",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000607-employees-of-21",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at Walmart, 1 of the 21 large employers counted here, gave this member’s own committees $15 of their own money since January 2025. Last gift: April 19, 2026.",
+        "count": "1",
+        "amount_usd": "15.00",
+        "first_day": "2026-04-19",
+        "last_day": "2026-04-19",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000607-shares",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The House index held no yearly report for 2025, so these tables say nothing on shares.",
+        "count": "0",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "G000607-campaign-tools",
+        "bioguide": "G000607",
+        "member_key": "gallagher",
+        "member": "James Gallagher",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $140 for ChatGPT. Last payment: Sept. 14, 2026.",
+        "count": "7",
+        "amount_usd": "139.99",
+        "first_day": "2026-02-06",
+        "last_day": "2026-09-14",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "gallagher",
@@ -411,34 +589,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "James Gallagher",
-        "bioguide": "G000607",
-        "member_key": "gallagher",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "James Gallagher",
-        "bioguide": "G000607",
-        "member_key": "gallagher",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/gallagher?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

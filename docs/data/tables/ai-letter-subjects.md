@@ -34,7 +34,7 @@ All 14 rows.
 | subject | subject_id | letters | democrats | republicans | both_parties |
 | --- | --- | --- | --- | --- | --- |
 | Safety tests and security | safety-tests-and-security | 27 | 20 | 4 | 3 |
-| China and national security | china-and-national-security | 18 | 4 | 8 | 6 |
+| China and national security | china-and-national-security | 17 | 4 | 7 | 6 |
 | Children and chatbots | children-and-chatbots | 16 | 7 | 3 | 6 |
 | Privacy and cameras | privacy-and-cameras | 12 | 9 | 2 | 1 |
 | Bias and false statements | bias-and-false-statements | 10 | 2 | 6 | 2 |

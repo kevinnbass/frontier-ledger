@@ -52,6 +52,78 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1027",
+        "congress": "119",
+        "bill": "H.R. 1027",
+        "bioguide": "B001326",
+        "member": "Janelle S. Bynum",
+        "party": "D",
+        "state": "OR",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-10",
+        "title": "QUIET Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "B001326",
+        "member": "Janelle S. Bynum",
+        "party": "D",
+        "state": "OR",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-12-21",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6197",
+        "congress": "119",
+        "bill": "H.R. 6197",
+        "bioguide": "B001326",
+        "member": "Janelle S. Bynum",
+        "party": "D",
+        "state": "OR",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-11",
+        "title": "Health Tech Investment Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "B001326",
+        "member": "Janelle S. Bynum",
+        "party": "D",
+        "state": "OR",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-18",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "B001326",
+        "member": "Janelle S. Bynum",
+        "party": "D",
+        "state": "OR",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-08-27",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-financial-services",
@@ -567,6 +639,23 @@
         "archive_bytes": "109748754"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2027-1321/1",
+        "amendment": "1321",
+        "chamber": "House",
+        "fiscal_year": "2027",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "printed_name": "Bynum (OR)",
+        "place": "First",
+        "about_ai": "Yes",
+        "idea": "Make sellers list the data behind their AI",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/BYNUM_090_xml260625131949190.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "B001326",
@@ -955,6 +1044,28 @@
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00843425"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "B001326",
+        "office": "Janelle S. Bynum",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "party": "D",
+        "state": "OR",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "1",
+        "paid_usd": "425.00",
+        "openai_usd": "425.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-09-11",
+        "last_paid": "2026-09-11"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "B001326",
@@ -977,6 +1088,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075640.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033407",
+        "traveler": "Lucas Lam",
+        "traveler_role": "staff",
+        "office": "Janelle Bynum",
+        "state": "OR",
+        "district": "05",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2026-01-07",
+        "end": "2026-01-09",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033407.pdf",
+        "office_bioguide": "B001326"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "liccardo-johnson-recess-20260915",
@@ -989,6 +1124,173 @@
         "chamber": "House",
         "party": "D",
         "november_roster": "true"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "B001326-bills",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 5 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "5",
+        "first_day": "2025-07-10",
+        "last_day": "2026-12-21",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "B001326-defense-amendments",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Filed 1 amendment about AI to the defense bill for fiscal 2027. Its idea: Make sellers list the data behind their AI.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "B001326-votes",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "B001326-no-speeches",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "B001326-joint-letters",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Sept. 15, 2026.",
+        "count": "1",
+        "first_day": "2026-09-15",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "B001326-company-pacs",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 6 AI and technology companies paid this member’s own committees $16,320 since January 2025: Dell $7,500, Amazon $4,000, Google $2,000 and 3 more. Last payment: Oct. 9, 2026.",
+        "count": "6",
+        "amount_usd": "16320.00",
+        "first_day": "2025-06-10",
+        "last_day": "2026-10-09",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "B001326-employees-of-21",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 17 of the 21 large employers counted here gave this member’s own committees $22,519 of their own money since January 2025. The largest share came from people at Microsoft ($4,947). Last gift: Nov. 8, 2026.",
+        "count": "17",
+        "amount_usd": "22519.17",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-08",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "B001326-anthropic-employees",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "One person who works at Anthropic gave $3,500 of their own money to committees linked to this member on Oct. 15, 2026.",
+        "count": "1",
+        "amount_usd": "3500.00",
+        "first_day": "2026-10-15",
+        "last_day": "2026-10-15",
+        "table": "contributions",
+        "page": "#/member/bynum"
+      },
+      {
+        "row_id": "B001326-shares",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "B001326-trips",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Jan. 7, 2026.",
+        "count": "1",
+        "first_day": "2026-01-07",
+        "last_day": "2026-01-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "B001326-office-tools",
+        "bioguide": "B001326",
+        "member_key": "bynum",
+        "member": "Janelle S. Bynum",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $425 for ChatGPT. Last payment: Sept. 11, 2026.",
+        "count": "1",
+        "amount_usd": "425.00",
+        "first_day": "2026-09-11",
+        "last_day": "2026-09-11",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -1024,64 +1326,6 @@
         "outside_support_usd": "638118.71",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Janelle S. Bynum",
-        "bioguide": "B001326",
-        "member_key": "bynum",
-        "chamber": "House",
-        "state": "OR",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "6",
-        "usd": "11400.00",
-        "open": "#/network/B001326",
-        "note": "6 of the 33 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Janelle S. Bynum",
-        "bioguide": "B001326",
-        "member_key": "bynum",
-        "chamber": "House",
-        "state": "OR",
-        "party": "D",
-        "kind": "Outside spending for members",
-        "records": "Outside spending for the member by committees that took network money, from all their donors",
-        "count": "27",
-        "usd": "638118.71",
-        "open": "#/network/B001326?by=t3b&side=support"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Janelle S. Bynum",
-        "bioguide": "B001326",
-        "member_key": "bynum",
-        "chamber": "House",
-        "state": "OR",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "1",
-        "usd": "3500.00",
-        "open": "#/member/bynum?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Janelle S. Bynum",
-        "bioguide": "B001326",
-        "member_key": "bynum",
-        "chamber": "House",
-        "state": "OR",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/bynum?view=public"
       }
     ],
     "seats": [

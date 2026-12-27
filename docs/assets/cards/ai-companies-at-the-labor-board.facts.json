@@ -1,0 +1,336 @@
+{
+ "card": "ai-companies-at-the-labor-board",
+ "files_read": {
+  "data/tables/labor-board-companies.csv": "85b6e436969fb8ceb1bbd46f5bbc46d7bd13da7c4bb986b27b255143d202d2dd",
+  "data/tables/labor-board-by-year.csv": "4b188d9ef1e70d763a6584dabd45405dc915aef0e8b56245715b6fdbfdbd31fb"
+ },
+ "texts": [
+  "Labor board cases",
+  "17 of 33 tech companies drew labor board charges since Jan. 2023",
+  "593 of 775",
+  "charges name Amazon, which has about 1,576,000 workers worldwide",
+  "Charges, six highest, with the workers each company reports worldwide",
+  "Amazon, 1,576,000 workers",
+  "593",
+  "Apple, 167,000 workers in full-time equivalents",
+  "69",
+  "Tesla, 134,785 workers",
+  "33",
+  "Google, 190,820 workers at Alphabet, its parent company",
+  "26",
+  "Meta, 78,865 workers",
+  "21",
+  "Microsoft, 223,000 full-time workers",
+  "15",
+  "National Labor Relations Board, Jan. 2023 to Dec. 23, 2026; company reports. A charge is a claim, not a finding.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "yes": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon",
+    "Apple",
+    "Tesla",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "SpaceX",
+    "Applied Materials",
+    "Broadcom",
+    "ASML",
+    "Dell",
+    "IBM",
+    "Intel",
+    "Micron",
+    "Oracle",
+    "Salesforce",
+    "Scale AI"
+   ],
+   "arithmetic": "count of rows over rows where {\"has_charge\": \"Yes\"}"
+  },
+  "of": {
+   "value": 33,
+   "format": "int",
+   "shown": "33",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon",
+    "Apple",
+    "Tesla",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "SpaceX",
+    "Applied Materials",
+    "Broadcom",
+    "ASML",
+    "Dell",
+    "IBM",
+    "Intel",
+    "Micron",
+    "Oracle",
+    "Salesforce",
+    "Scale AI",
+    "AMD",
+    "Anthropic",
+    "Arista",
+    "Arm",
+    "CoreWeave",
+    "KLA",
+    "Lam Research",
+    "Nvidia",
+    "OpenAI",
+    "Palantir",
+    "Qualcomm",
+    "Snowflake",
+    "Super Micro",
+    "TSMC",
+    "Vertiv",
+    "xAI"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "amz": {
+   "value": 593,
+   "format": "int",
+   "shown": "593",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of charges over rows where {\"company\": \"Amazon\"}"
+  },
+  "w": {
+   "value": 1576000,
+   "format": "int",
+   "shown": "1,576,000",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of workers over rows where {\"company\": \"Amazon\"}"
+  },
+  "ours": {
+   "value": 775,
+   "format": "int",
+   "shown": "775",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon",
+    "Apple",
+    "Tesla",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "SpaceX",
+    "Applied Materials",
+    "Broadcom",
+    "ASML",
+    "Dell",
+    "IBM",
+    "Intel",
+    "Micron",
+    "Oracle",
+    "Salesforce",
+    "Scale AI",
+    "AMD",
+    "Anthropic",
+    "Arista",
+    "Arm",
+    "CoreWeave",
+    "KLA",
+    "Lam Research",
+    "Nvidia",
+    "OpenAI",
+    "Palantir",
+    "Qualcomm",
+    "Snowflake",
+    "Super Micro",
+    "TSMC",
+    "Vertiv",
+    "xAI"
+   ],
+   "arithmetic": "sum of charges"
+  },
+  "first": {
+   "value": "2023-01-01",
+   "format": "monthyear",
+   "shown": "Jan. 2023",
+   "source": "labor-board-by-year",
+   "rows": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "smallest of first_day"
+  },
+  "last": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "labor-board-by-year",
+   "rows": [
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon",
+    "Apple",
+    "Tesla",
+    "Google",
+    "Meta",
+    "Microsoft"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 757,
+   "format": "int",
+   "shown": "757",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon",
+    "Apple",
+    "Tesla",
+    "Google",
+    "Meta",
+    "Microsoft"
+   ],
+   "arithmetic": "sum of charges over all rows"
+  },
+  "bar1.label": {
+   "value": "Amazon, 1,576,000 workers",
+   "format": "raw",
+   "shown": "Amazon, 1,576,000 workers",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column company_and_workers of rank 1 by charges, descending"
+  },
+  "bar1.value": {
+   "value": 593,
+   "format": "int",
+   "shown": "593",
+   "source": "labor-board-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column charges"
+  },
+  "bar2.label": {
+   "value": "Apple, 167,000 workers in full-time equivalents",
+   "format": "raw",
+   "shown": "Apple, 167,000 workers in full-time equivalents",
+   "source": "labor-board-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column company_and_workers of rank 2 by charges, descending"
+  },
+  "bar2.value": {
+   "value": 69,
+   "format": "int",
+   "shown": "69",
+   "source": "labor-board-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column charges"
+  },
+  "bar3.label": {
+   "value": "Tesla, 134,785 workers",
+   "format": "raw",
+   "shown": "Tesla, 134,785 workers",
+   "source": "labor-board-companies",
+   "rows": [
+    "Tesla"
+   ],
+   "arithmetic": "column company_and_workers of rank 3 by charges, descending"
+  },
+  "bar3.value": {
+   "value": 33,
+   "format": "int",
+   "shown": "33",
+   "source": "labor-board-companies",
+   "rows": [
+    "Tesla"
+   ],
+   "arithmetic": "column charges"
+  },
+  "bar4.label": {
+   "value": "Google, 190,820 workers at Alphabet, its parent company",
+   "format": "raw",
+   "shown": "Google, 190,820 workers at Alphabet, its parent company",
+   "source": "labor-board-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company_and_workers of rank 4 by charges, descending"
+  },
+  "bar4.value": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "labor-board-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column charges"
+  },
+  "bar5.label": {
+   "value": "Meta, 78,865 workers",
+   "format": "raw",
+   "shown": "Meta, 78,865 workers",
+   "source": "labor-board-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company_and_workers of rank 5 by charges, descending"
+  },
+  "bar5.value": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "labor-board-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column charges"
+  },
+  "bar6.label": {
+   "value": "Microsoft, 223,000 full-time workers",
+   "format": "raw",
+   "shown": "Microsoft, 223,000 full-time workers",
+   "source": "labor-board-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company_and_workers of rank 6 by charges, descending"
+  },
+  "bar6.value": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "labor-board-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column charges"
+  }
+ }
+}

@@ -250,11 +250,20 @@ function memberPage(m){
   else if(view==='public')html=memberPublic(m);
   else if(view==='sources')html=memberSources(m);
   else if(view==='records')html=band('Contribution records')+(m.n?giftTable(m.items,{path:'member/'+m.key,extras,file:'member-'+m.key,member:m}):noMoney(m));
-  else html=career(m)+memberTrades(m)+memberSummary(m);
+  else html=memberGlance(m)+career(m)+memberTrades(m)+memberSummary(m);
   return container(main+html+
     `<aside class="endcap"><div>${stamp('Separate dataset')}<h3>Wider network history</h3>${caption('Earlier research covers a broader set of donors and outside spending. Its records overlap with this profile.')}</div>
     ${link('network/'+m.id,'Explore the network','btn subtle')}</aside>`);
 }
+// The lines at the top of the plain page (tools/members16.py), read from the same table. A line about this member's own records needs no link here.
+const memberGlance=m=>later(()=>{
+  const rows=sorted(indT('member-at-a-glance').filter(r=>r.bioguide===m.id),r=>Number(r.place));
+  if(!rows.length)return '';
+  const many=rows.find(r=>r.kind==='bills')?.sentence.match(/at least [\d,]+ (bills and resolutions|bill|resolution)/);
+  const to=r=>r.page.startsWith('#/member/')||!r.page.startsWith('#')&&!briefIs(r.page)?'':' '+link(r.page.startsWith('#/')?r.page.slice(2).split('?')[0]:'analysis/'+r.page,'Details','textlink',r.page.includes('view=')?{view:r.page.split('view=')[1]}:undefined);
+  return `<section class="member-glance">${band('At a glance')}${note('Each line is a count from public records. The records do not show that one led to another. The money lines overlap, so do not add them up. '+(many?`The count of ${many[1].replace(/s?$/,'s')} says “at least”`:'A signature can be missing here')+' because a bill or resolution is listed only once its text is out.')}`+
+    unique(rows.map(r=>r.section)).map(s=>`<h3>${esc(s)}</h3><ul>${rows.filter(r=>r.section===s).map(r=>`<li>${esc(r.sentence)}${to(r)}</li>`).join('')}</ul>`).join('')+'</section>';
+},{say:'Opening the lines at a glance…',tall:600});
 const noMoney=m=>info('This roster links no contribution entries to '+esc(m.name)+' in the three main categories. '+zeroNote+' '+link('methodology','Coverage and limitations','textlink')+'.');
 function memberSummary(m){
   const activeDonors=Array.from(groupBy(m.items,'donor'),([key,items])=>({d:donorMap.get(key),items,amount:sum(items)}));

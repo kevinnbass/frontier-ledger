@@ -63,6 +63,120 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S1748",
+        "congress": "119",
+        "bill": "S. 1748",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-06-11",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4154",
+        "congress": "119",
+        "bill": "S. 4154",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-03-26",
+        "title": "Research and Oversight of AI in Courts Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-28",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4744",
+        "congress": "119",
+        "bill": "S. 4744",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-08-04",
+        "title": "Take Care of America’s Veterans Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-S1409",
+        "congress": "118",
+        "bill": "S. 1409",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2023-05-02",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-S1",
+        "congress": "116",
+        "bill": "S. 1",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2019-01-10",
+        "title": "Strengthening America's Security in the Middle East Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-S3176",
+        "congress": "116",
+        "bill": "S. 3176",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2020-02-11",
+        "title": "United States-Israel Security Assistance Authorization Act of 2020",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-S2497",
+        "congress": "115",
+        "bill": "S. 2497",
+        "bioguide": "H001079",
+        "member": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2018-06-14",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "senate-appropriations",
@@ -364,6 +478,35 @@
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
       }
     ],
+    "data-center-bills": [
+      {
+        "bill": "S. 3633",
+        "title": "Middle Mile for Rural America Act",
+        "named_in": "summary",
+        "names_it": "Under the program, m iddle mile infrastructure is broadband infrastructure that does not connect directly to end users (including anchor institutions) and may include interoffice transport, backhaul, internet connectivity, data centers, or special access transport to rural areas.",
+        "what_it_would_do": "Renew aid for rural internet links, including data centers",
+        "topic": "Other",
+        "introduced": "2026-01-14",
+        "sponsor_id": "H001079",
+        "member_key": "hydesmith",
+        "sponsor": "Cindy Hyde-Smith",
+        "party": "R",
+        "state": "MS",
+        "sponsor_from": "R, MS",
+        "cosponsors": "2",
+        "cosponsors_other_party": "1",
+        "status": "Introduced",
+        "status_date": "2026-01-14",
+        "latest_action_date": "2026-01-14",
+        "latest_action": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.",
+        "identical_bills": "H.R. 5037",
+        "official_summary_out": "yes",
+        "in_ai_bills": "no",
+        "why_not_in_ai_bills": "Its title does not name AI",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3633",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s3633.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "H001079",
@@ -511,6 +654,83 @@
         "any_line": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "H001079-bills",
+        "bioguide": "H001079",
+        "member_key": "hydesmith",
+        "member": "Cindy Hyde-Smith",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "4",
+        "first_day": "2025-06-11",
+        "last_day": "2026-08-04",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "H001079-votes",
+        "bioguide": "H001079",
+        "member_key": "hydesmith",
+        "member": "Cindy Hyde-Smith",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records. On one amendment about AI (July 1, 2025) the vote was yes. Yes meant: Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years.",
+        "count": "1",
+        "first_day": "2025-07-01",
+        "last_day": "2025-07-01",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "H001079-no-speeches",
+        "bioguide": "H001079",
+        "member_key": "hydesmith",
+        "member": "Cindy Hyde-Smith",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "H001079-company-pacs",
+        "bioguide": "H001079",
+        "member_key": "hydesmith",
+        "member": "Cindy Hyde-Smith",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $18,500 since January 2025: SpaceX $10,000, Amazon $5,000, Anduril $2,000 and 1 more. Last payment: Oct. 15, 2026.",
+        "count": "4",
+        "amount_usd": "18500.00",
+        "first_day": "2025-03-28",
+        "last_day": "2026-10-15",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "H001079-employees-of-21",
+        "bioguide": "H001079",
+        "member_key": "hydesmith",
+        "member": "Cindy Hyde-Smith",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 7 of the 21 large employers counted here gave this member’s own committees $187 of their own money since January 2025. The largest share came from people at Pfizer ($104). Last gift: Nov. 8, 2026.",
+        "count": "7",
+        "amount_usd": "187.10",
+        "first_day": "2025-02-15",
+        "last_day": "2026-11-08",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "hydesmith",
@@ -544,36 +764,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Cindy Hyde-Smith",
-        "bioguide": "H001079",
-        "member_key": "hydesmith",
-        "chamber": "Senate",
-        "state": "MS",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "5",
-        "usd": "4500.00",
-        "open": "#/network/H001079"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Cindy Hyde-Smith",
-        "bioguide": "H001079",
-        "member_key": "hydesmith",
-        "chamber": "Senate",
-        "state": "MS",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/hydesmith?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

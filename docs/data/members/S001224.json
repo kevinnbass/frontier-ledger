@@ -19,6 +19,102 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/S001224.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR8170/house-foreign-affairs/S001224",
+        "measure_id": "us-119-HR8170",
+        "bill": "H.R. 8170",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "role": "cosponsor",
+        "signed": "2026-04-14",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-04-22",
+        "committee_vote": "yes",
+        "someone_voted_no": "yes",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote022-20260422.pdf"
+      },
+      {
+        "position_id": "us-119-HR5853/house-foreign-affairs/S001224",
+        "measure_id": "us-119-HR5853",
+        "bill": "H.R. 5853",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "role": "sponsor",
+        "signed": "2025-10-28",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-04-22",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote006-20260422.pdf"
+      },
+      {
+        "position_id": "us-119-HR3447/house-foreign-affairs/S001224",
+        "measure_id": "us-119-HR3447",
+        "bill": "H.R. 3447",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "role": "cosponsor",
+        "signed": "2025-10-03",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-03-26",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260326/118999/CRPT-119-FA00-Vote007-20260326.pdf"
+      },
+      {
+        "position_id": "us-119-HR6875/house-foreign-affairs/S001224",
+        "measure_id": "us-119-HR6875",
+        "bill": "H.R. 6875",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "role": "cosponsor",
+        "signed": "2025-12-18",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-01-21",
+        "committee_vote": "yes",
+        "someone_voted_no": "yes",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260121/118876/CRPT-119-FA00-Vote002-20260121.pdf"
+      }
+    ],
+    "ai-bill-backers-on-the-floor": [
+      {
+        "position_id": "us-119-HR2683/S001224",
+        "measure_id": "us-119-HR2683",
+        "bill": "H.R. 2683",
+        "title": "Remote Access Security Act",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "role": "cosponsor",
+        "signed": "2025-10-08",
+        "house_day": "2026-01-12",
+        "house_vote": "no",
+        "source_url": "https://clerk.house.gov/Votes/202613"
+      }
+    ],
+    "ai-bill-debate-speakers": [
+      {
+        "row_id": "house-2026-382/11",
+        "vote_id": "house-2026-382",
+        "day": "2026-12-21",
+        "bill": "S. 6088",
+        "title": "Export Controls Modernization Act of 2026",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "printed_name": "Keith Self",
+        "record_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8119.htm"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -83,6 +179,176 @@
         "export_signed": "9",
         "first_signed": "2024-12-03",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR2101",
+        "congress": "119",
+        "bill": "H.R. 2101",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-03-14",
+        "title": "Duplicative Grant Consolidation Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR2683",
+        "congress": "119",
+        "bill": "H.R. 2683",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-10-08",
+        "title": "Remote Access Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR3447",
+        "congress": "119",
+        "bill": "H.R. 3447",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-10-03",
+        "title": "Chip Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR4291",
+        "congress": "119",
+        "bill": "H.R. 4291",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-16",
+        "title": "Sanctions Lists Harmonization Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR4530",
+        "congress": "119",
+        "bill": "H.R. 4530",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-07-17",
+        "title": "STOP Shells Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR5853",
+        "congress": "119",
+        "bill": "H.R. 5853",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-10-28",
+        "title": "To amend the Export Control Reform Act of 2018 to increase the civil penalties that may be imposed under such Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR6875",
+        "congress": "119",
+        "bill": "H.R. 6875",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-18",
+        "title": "AI OVERWATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8170",
+        "congress": "119",
+        "bill": "H.R. 8170",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-14",
+        "title": "MATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-13",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR686",
+        "congress": "118",
+        "bill": "H.R. 686",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-01-31",
+        "title": "Keep Huawei on the Entity List Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR6603",
+        "congress": "118",
+        "bill": "H.R. 6603",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-01",
+        "title": "No Technology for Terror Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR10177",
+        "congress": "118",
+        "bill": "H.R. 10177",
+        "bioguide": "S001224",
+        "member": "Keith Self",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-12-03",
+        "title": "DOGE Act",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -691,6 +957,23 @@
         "also_data_centers": "false"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2026-478/1",
+        "amendment": "478",
+        "chamber": "House",
+        "fiscal_year": "2026",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "printed_name": "Self (TX)",
+        "place": "First",
+        "about_ai": "Yes",
+        "idea": "Widen AI trials across the military",
+        "result": "Allowed",
+        "url": "https://amendments-rules.house.gov/amendments/SELF_068_xml250828124315210.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "S001224",
@@ -803,6 +1086,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "S001224",
+        "office": "Keith Self",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "party": "R",
+        "state": "TX",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "30",
+        "paid_usd": "2005.89",
+        "openai_usd": "1654.04",
+        "anthropic_usd": "351.85",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT and Claude",
+        "first_paid": "2025-01-15",
+        "last_paid": "2026-09-18"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "S001224",
@@ -853,6 +1158,159 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "S001224-bills",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2025-03-14",
+        "last_day": "2026-07-13",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "S001224-defense-amendments",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Filed 1 amendment about AI to the defense bill for fiscal 2026. Its idea: Widen AI trials across the military.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "S001224-votes",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 2 yes, 3 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: AI for Main Street Act (Jan. 20, 2026); Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "S001224-speeches-naming-companies",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 1 floor speech since January 2023: Nvidia. Latest: Dec. 21, 2026.",
+        "count": "1",
+        "first_day": "2026-12-21",
+        "last_day": "2026-12-21",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "S001224-debates",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "5",
+        "section": "Words",
+        "kind": "debates",
+        "sentence": "Spoke in 1 House debate on a bill about AI or chip exports. Latest: Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "1",
+        "first_day": "2026-12-21",
+        "last_day": "2026-12-21",
+        "table": "ai-bill-debate-speakers",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "S001224-company-pacs",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $26,000 since January 2025, after returns: SpaceX $15,000, Dell $7,000, Samsung $4,000. Last payment: Nov. 2, 2026.",
+        "count": "3",
+        "amount_usd": "26000.00",
+        "first_day": "2025-02-07",
+        "last_day": "2026-11-02",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "S001224-employees-of-21",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $179 of their own money since January 2025. The largest share came from people at Walmart ($149). Last gift: Oct. 27, 2026.",
+        "count": "5",
+        "amount_usd": "178.98",
+        "first_day": "2025-10-03",
+        "last_day": "2026-10-27",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "S001224-shares",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 1 AI or chip company, the family’s included.",
+        "count": "1",
+        "first_day": "2026-11-05",
+        "last_day": "2026-11-05",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "S001224-trades",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 1 trade in 1 AI or chip company: 1 purchase, 0 sales. Last trade: Jan. 10, 2025. A trade can be a spouse’s or a child’s.",
+        "count": "1",
+        "first_day": "2025-01-10",
+        "last_day": "2025-01-10",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "S001224-office-tools",
+        "bioguide": "S001224",
+        "member_key": "self",
+        "member": "Keith Self",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $2,006 for ChatGPT and Claude. Last payment: Sept. 18, 2026.",
+        "count": "30",
+        "amount_usd": "2005.89",
+        "first_day": "2025-01-15",
+        "last_day": "2026-09-18",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "self",
@@ -886,22 +1344,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Keith Self",
-        "bioguide": "S001224",
-        "member_key": "self",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "3",
-        "open": "#/member/self?view=bills",
-        "note": "3 of the 4 bills that link opens are of this kind"
       }
     ],
     "seats": [

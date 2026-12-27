@@ -17,6 +17,7 @@ Note: named_in says title or summary. Most bills introduced in 2026 have no offi
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
 | member_key | members | member_key | 78 | 0 |
+| sponsor_id | members | bioguide | 78 | 1 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

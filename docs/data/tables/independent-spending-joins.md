@@ -24,6 +24,7 @@ Note: Use race_row_key to join signals-races and independent-spending-lines. Cou
 | candidate_page_key | money-and-actions | member_key | 1 | 0 |
 | candidate_id | independent-spending-by-candidate | candidate_id | 53 | 0 |
 | committee_id | signals-committees | committee_id | 53 | 0 |
+| named_bioguide | members | bioguide | 16 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

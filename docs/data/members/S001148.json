@@ -37,6 +37,64 @@
         "export_signed": "4"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "S001148",
+        "member": "Michael K. Simpson",
+        "party": "R",
+        "state": "ID",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-04-15",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "S001148",
+        "member": "Michael K. Simpson",
+        "party": "R",
+        "state": "ID",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-09-12",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "S001148",
+        "member": "Michael K. Simpson",
+        "party": "R",
+        "state": "ID",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-09-11",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR1771",
+        "congress": "113",
+        "bill": "H.R. 1771",
+        "bioguide": "S001148",
+        "member": "Michael K. Simpson",
+        "party": "R",
+        "state": "ID",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-08-02",
+        "title": "North Korea Sanctions Enforcement Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -538,6 +596,112 @@
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-96699f26-76be-4d92-b4e8-e60f0da600c8-006-S001148"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "S001148-bills",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "S001148-votes",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "S001148-no-speeches",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "S001148-company-pacs",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $30,000 since January 2025: SpaceX $15,000, HPE $10,000, Micron $5,000. Last payment: Oct. 13, 2026.",
+        "count": "3",
+        "amount_usd": "30000.00",
+        "first_day": "2025-05-19",
+        "last_day": "2026-10-13",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "S001148-employees-of-21",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at Micron, 1 of the 21 large employers counted here, gave this member’s own committees $1,500 of their own money since January 2025. Last gift: Sept. 16, 2025.",
+        "count": "1",
+        "amount_usd": "1500.00",
+        "first_day": "2025-09-16",
+        "last_day": "2025-09-16",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "S001148-anthropic-lobbyists",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $500 of their own money to committees linked to this member on May 2, 2024.",
+        "count": "1",
+        "amount_usd": "500.00",
+        "first_day": "2024-05-02",
+        "last_day": "2024-05-02",
+        "table": "contributions",
+        "page": "#/member/simpson"
+      },
+      {
+        "row_id": "S001148-shares",
+        "bioguide": "S001148",
+        "member_key": "simpson",
+        "member": "Michael K. Simpson",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-04-14",
+        "last_day": "2026-04-14",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "simpson",
@@ -571,36 +735,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Michael K. Simpson",
-        "bioguide": "S001148",
-        "member_key": "simpson",
-        "chamber": "House",
-        "state": "ID",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/S001148?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Michael K. Simpson",
-        "bioguide": "S001148",
-        "member_key": "simpson",
-        "chamber": "House",
-        "state": "ID",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/member/simpson?view=records&by=lobbyist"
       }
     ],
     "seats": [

@@ -1,13 +1,13 @@
 {
  "card": "state-ai-laws",
  "files_read": {
-  "data/tables/state-ai-measures.csv": "f315205742ccb8a15b394a2d8e609df904fc562d90bc601ef519bb1624ca8f18",
-  "data/tables/state-ai-laws.csv": "757f4b371907a7f6280c73629b66902db1d18e6030bc0b5df295f8af23da2d8f"
+  "data/tables/state-ai-measures.csv": "de92fe057db27f9ad89d4cb236b1f329e02c566ffe0da1486899d71050c38916",
+  "data/tables/state-ai-laws.csv": "8df61be3006b57ccb8b132773c92027858a9f0452526ff7a49e284d7b40040bc"
  },
  "texts": [
   "State laws on AI",
-  "States have passed at least 380 laws with a part on AI",
-  "380",
+  "States have passed at least 375 laws with a part on AI",
+  "375",
   "laws with a part on AI, from 2,855 bills introduced",
   "Laws with a part on AI, by year",
   "2018",
@@ -25,9 +25,9 @@
   "2024",
   "85",
   "2025",
-  "135",
+  "132",
   "2026",
-  "118",
+  "116",
   "Source: records of the state legislatures, read by Dec. 23, 2026. Laws on uses of AI, such as deepfakes, count. Budgets and other broad acts left out.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -563,9 +563,9 @@
    "arithmetic": "largest of read_on over rows where {\"status\": \"Became law\"}"
   },
   "laws": {
-   "value": 380,
+   "value": 375,
    "format": "int",
-   "shown": "380",
+   "shown": "375",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -593,9 +593,9 @@
    "arithmetic": "sum of became_law over rows where {\"group\": \"All\"}"
   },
   "gone": {
-   "value": 22,
+   "value": 27,
    "format": "int",
-   "shown": "22",
+   "shown": "27",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -631,9 +631,9 @@
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 379,
+   "value": 374,
    "format": "int",
-   "shown": "379",
+   "shown": "374",
    "source": "state-ai-laws",
    "rows": [
     "Year|2018",
@@ -799,9 +799,9 @@
    "arithmetic": "column name of rank 8 in the order the spec gives"
   },
   "bar8.value": {
-   "value": 135,
+   "value": 132,
    "format": "int",
-   "shown": "135",
+   "shown": "132",
    "source": "state-ai-laws",
    "rows": [
     "Year|2025"
@@ -819,9 +819,9 @@
    "arithmetic": "column name of rank 9 in the order the spec gives"
   },
   "bar9.value": {
-   "value": 118,
+   "value": 116,
    "format": "int",
-   "shown": "118",
+   "shown": "116",
    "source": "state-ai-laws",
    "rows": [
     "Year|2026"

@@ -50,6 +50,22 @@
         "export_signed": "1"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-118-HR1809",
+        "congress": "118",
+        "bill": "H.R. 1809",
+        "bioguide": "G000600",
+        "member": "Marie Gluesenkamp Perez",
+        "party": "D",
+        "state": "WA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-04-25",
+        "title": "Block the Use of Transatlantic Technology in Iranian Made Drones Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -237,6 +253,28 @@
         "report_links": "https://lda.gov/filings/public/filing/f1f12efe-e53f-4396-886b-2fb674e4e22e/print/",
         "role": "cosponsor",
         "date": "2025-09-17"
+      }
+    ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00806174",
+        "committee": "MARIE FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "DEM",
+        "member_key": "perez",
+        "bioguide": "G000600",
+        "member": "Marie Gluesenkamp Perez",
+        "payments": "23",
+        "paid_usd": "250.24",
+        "openai_usd": "250.24",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2025-10-02",
+        "last_paid": "2026-09-18",
+        "fec_page": "https://www.fec.gov/data/committee/C00806174/?cycle=2026",
+        "bought": "yes"
       }
     ],
     "contributions": [
@@ -1166,6 +1204,126 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10082762.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000600-bills",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000600-votes",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "G000600-no-speeches",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000600-company-pacs",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000600-employees-of-21",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 21 of the 21 large employers counted here gave this member’s own committees $43,354 of their own money since January 2025. The largest share came from people at Nvidia ($6,458). Last gift: Nov. 23, 2026.",
+        "count": "21",
+        "amount_usd": "43354.14",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000600-anthropic-employees",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $9,610 of their own money to committees linked to this member, shares of joint fundraising included, between April 23, 2025 and Oct. 31, 2026.",
+        "count": "6",
+        "amount_usd": "9610.00",
+        "first_day": "2025-04-23",
+        "last_day": "2026-10-31",
+        "table": "contributions",
+        "page": "#/member/perez"
+      },
+      {
+        "row_id": "G000600-shares",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-09-16",
+        "last_day": "2026-09-16",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "G000600-campaign-tools",
+        "bioguide": "G000600",
+        "member_key": "perez",
+        "member": "Marie Gluesenkamp Perez",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $250 for ChatGPT. Last payment: Sept. 18, 2026.",
+        "count": "23",
+        "amount_usd": "250.24",
+        "first_day": "2025-10-02",
+        "last_day": "2026-09-18",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "perez",
@@ -1199,64 +1357,6 @@
         "outside_support_usd": "1326400.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Marie Gluesenkamp Perez",
-        "bioguide": "G000600",
-        "member_key": "perez",
-        "chamber": "House",
-        "state": "WA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "7",
-        "usd": "16860.00",
-        "open": "#/network/G000600",
-        "note": "7 of the 9 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Marie Gluesenkamp Perez",
-        "bioguide": "G000600",
-        "member_key": "perez",
-        "chamber": "House",
-        "state": "WA",
-        "party": "D",
-        "kind": "Outside spending for members",
-        "records": "Outside spending for the member by committees that took network money, from all their donors",
-        "count": "2",
-        "usd": "1326400.00",
-        "open": "#/network/G000600?by=t3b&side=support"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Marie Gluesenkamp Perez",
-        "bioguide": "G000600",
-        "member_key": "perez",
-        "chamber": "House",
-        "state": "WA",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "6",
-        "usd": "9610.00",
-        "open": "#/member/perez?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Marie Gluesenkamp Perez",
-        "bioguide": "G000600",
-        "member_key": "perez",
-        "chamber": "House",
-        "state": "WA",
-        "party": "D",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/perez?view=bills"
       }
     ],
     "seats": [

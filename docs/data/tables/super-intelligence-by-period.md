@@ -4,7 +4,7 @@ Table `super-intelligence-by-period` of Frontier Ledger. Roster as of 2026-11-26
 
 One row is: One month or week, with the papers that say super intelligence, artificial intelligence or both.
 
-Note: Months and weeks count the same papers: use one kind. The row before the order holds search answers, not papers read.
+Note: Months and weeks count the same papers: use one kind. The row before the order was in print holds search answers, not papers read.
 
 - Rows: 17
 - CSV: [super-intelligence-by-period.csv](super-intelligence-by-period.csv)
@@ -21,7 +21,7 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | period_id | id | Short key of the period. |
-| kind | string | month, week, or before the order. Never add rows of different kinds. |
+| kind | string | month, week, or before the order was in print. Never add rows of different kinds. |
 | period | string | The period in words, 2026. |
 | from | date | First day of the month or week. |
 | to | date | Last day of the month or week. |
@@ -30,7 +30,7 @@ No joins are declared for this table.
 | only_new | integer | Those that say only super intelligence or SI. |
 | both | integer | Those that say both. |
 | only_old | integer | Those that say only artificial intelligence or AI. |
-| counted_by | string | How the row was counted. The row before the order holds search answers, not papers read. |
+| counted_by | string | How the row was counted. The row before the order was in print holds answers of a search for the written-out words alone, not papers read. |
 
 ## Rows
 
@@ -54,4 +54,4 @@ All 17 rows.
 | week-2026-12-07 | week | Dec. 7 to Dec. 11 | 2026-12-07 | 2026-12-11 | 8 | 5 | 2 | 3 | 3 | papers read |
 | week-2026-12-14 | week | Dec. 14 to Dec. 18 | 2026-12-14 | 2026-12-18 | 9 | 5 | 3 | 2 | 4 | papers read |
 | week-2026-12-21 | week | Dec. 21 to Dec. 23 | 2026-12-21 | 2026-12-23 | 5 | 3 | 2 | 1 | 2 | papers read |
-| before | before the order | Sept. 1 to Oct. 1 | 2026-09-01 | 2026-10-01 | 30 | 0 | 0 | 0 | 30 | search answers for the written-out words, papers not read |
+| before | before the order was in print | Sept. 1 to Oct. 1 | 2026-09-01 | 2026-10-01 | 30 | 0 | 0 | 0 | 30 | search answers for the written-out words, papers not read |

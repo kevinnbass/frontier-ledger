@@ -398,6 +398,7 @@ td.chambercol,td.reachcol,.datecol{font-size:14px;color:var(--muted)}
 .details summary:after{content:"+";position:absolute;right:8px;font-size:22px;line-height:1;font-weight:400}
 .details[open] summary:after{content:"−"}
 .details>div{padding-bottom:20px}
+.member-glance h3{margin:20px 0 4px}.member-glance ul{font-size:16px;line-height:1.55;padding-left:21px}.member-glance li{max-width:78ch;margin:6px 0}
 .details ul{font-size:15px;line-height:1.9;padding-left:21px}
 .details>.note,.details>div>.note:first-child{margin:0}
 .details .stats{border-block:0;margin:0}
@@ -1701,6 +1702,10 @@ html{scroll-padding-top:110px}
 .briefs-shelf{margin-top:28px;outline:0;scroll-margin-top:24px}
 .briefs-shelf>h4{font:600 17px/1.35 var(--sans);letter-spacing:-.01em}
 .briefs-shelf>.note{margin-top:2px}
+.brief-question{margin-top:8px;max-width:760px;color:var(--muted);font-size:15px;line-height:1.45}
+.briefs-asked{margin:10px 0 0;padding:0;list-style:none}
+.briefs-asked li{padding-block:11px;border-top:1px solid var(--line)}
+.briefs-asked p{margin-top:4px;max-width:790px;font-size:15px;line-height:1.45}
 .front-new{padding-block:34px 40px}
 .inner>.front-new{padding-block:0}
 .front-new .briefs-list{grid-template-columns:repeat(3,minmax(0,1fr))}

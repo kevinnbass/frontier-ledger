@@ -19,6 +19,40 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/D000634.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HRES1007/house-financial-services/D000634",
+        "measure_id": "us-119-HRES1007",
+        "bill": "H.Res. 1007",
+        "bioguide": "D000634",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "role": "cosponsor",
+        "signed": "2026-01-21",
+        "committee": "House Financial Services",
+        "committee_day": "2026-01-22",
+        "committee_vote": "yes, by the count",
+        "someone_voted_no": "no",
+        "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt559/html/CRPT-119hrpt559.htm"
+      },
+      {
+        "position_id": "us-119-HR5784/house-small-business/D000634",
+        "measure_id": "us-119-HR5784",
+        "bill": "H.R. 5784",
+        "bioguide": "D000634",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "role": "cosponsor",
+        "signed": "2025-10-17",
+        "committee": "House Small Business",
+        "committee_day": "2025-11-18",
+        "committee_vote": "yes, by the count",
+        "someone_voted_no": "no",
+        "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119hrpt405/html/CRPT-119hrpt405.htm"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -72,6 +106,50 @@
         "export_signed": "0",
         "first_signed": "2025-10-17",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR5784",
+        "congress": "119",
+        "bill": "H.R. 5784",
+        "bioguide": "D000634",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-10-17",
+        "title": "AI–WISE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HRES1007",
+        "congress": "119",
+        "bill": "H.Res. 1007",
+        "bioguide": "D000634",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-21",
+        "title": "Expressing the sense of the House of Representatives with respect to the use of artificial intelligence in the financial services and …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10594",
+        "congress": "119",
+        "bill": "H.R. 10594",
+        "bioguide": "D000634",
+        "member": "Troy Downing",
+        "party": "R",
+        "state": "MT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-24",
+        "title": "Reliable Artificial Intelligence Research Act of 2026",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -395,6 +473,98 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10078011.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "D000634-bills",
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills and resolutions with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2025-10-17",
+        "last_day": "2026-09-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "D000634-votes",
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 1 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Consumer Safety Technology Act (July 14, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "D000634-no-speeches",
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "D000634-company-pacs",
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $2,500 since January 2025: SpaceX $2,500. Last payment: March 28, 2025.",
+        "count": "1",
+        "amount_usd": "2500.00",
+        "first_day": "2025-03-28",
+        "last_day": "2025-03-28",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "D000634-employees-of-21",
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $640 of their own money since January 2025. The largest share came from people at Walmart ($313). Last gift: Nov. 11, 2026.",
+        "count": "5",
+        "amount_usd": "640.15",
+        "first_day": "2025-01-03",
+        "last_day": "2026-11-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "D000634-shares",
+        "bioguide": "D000634",
+        "member_key": "downing",
+        "member": "Troy Downing",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 2 AI and chip companies, the family’s included.",
+        "count": "2",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "downing",
@@ -428,22 +598,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Troy Downing",
-        "bioguide": "D000634",
-        "member_key": "downing",
-        "chamber": "House",
-        "state": "MT",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "7000.00",
-        "open": "#/network/D000634?by=t1"
       }
     ],
     "seats": [

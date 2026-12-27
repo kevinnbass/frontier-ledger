@@ -34,7 +34,9 @@ function tableRow(t,q){
   return `<div class="sheet"><h3>${esc(t.title)}</h3><div class="sheet-text">${rest?`<details><summary>${esc(first)} </summary><p>${esc(rest)}</p></details>`:`<p>${esc(first)}</p>`}${cols.length?`<p class="sheet-cols">Column${cols.length>1?'s':''}: ${esc(cols.slice(0,6).join(', '))}</p>`:''}</div><span class="sheet-rows">${wordCount(t.rows.length,'row')}</span><a class="textlink" href="${esc(dataFile(t.name))}" target="_blank" rel="noopener">Columns<span class="sr-only"> of ${esc(t.title)}</span></a>${t.button}</div>`;
 }
 function dataView(html,sheets){
-  const blocks=[],shown=new Map();let head='',own='';
+  const blocks=[],shown=new Map(),asked=new Map();let head='',own='';
+  // the questions of the pages that show a table lead to it too
+  for(const b of briefList())for(const t of b.tables||[b.table])if(b.question)asked.set(t.name,[...asked.get(t.name)||[],b.question,...b.ask||[]]);
   for(const b of briefList())for(const t of b.tables||[b.table])if(!shown.has(t.name))shown.set(t.name,b.subject);
   for(const [k,names] of Object.entries(briefData().rest||{}))for(const n of names)if(!shown.has(n))shown.set(n,k);
   html.split(/\0(\d+)\0/).forEach((x,i)=>{
@@ -48,8 +50,8 @@ function dataView(html,sheets){
   });
   // a file name as it is downloaded, or ?table= (the links of #/updates), opens that one table
   const typed=query.q||'',q=typed.replace(/^capitol-ledger-|\.(csv|md)$/g,''),one=sheets.find(t=>t.name===(typed?(q===typed?'':q):query.table)),groups=[...briefSubjects(),{key:'',label:'Other tables'}];
-  const text=t=>{if(!tableSearch.has(t.name)){t.columns=tableColumns(t);tableSearch.set(t.name,{columns:t.columns,text:norm([t.title,t.text,t.name,...t.columns].join(' '))});}const s=tableSearch.get(t.name);t.columns=s.columns;return s.text;};
-  const at=sheets.find(t=>t.section===query.section),hits=one?[one]:sheets.filter(t=>finds(q?text(t):'',q)),keep=new Set(at&&!one?hits.filter(t=>t.section===at.section):hits),all=!q&&!at&&!one;
+  const text=t=>{if(!tableSearch.has(t.name)){t.columns=tableColumns(t);tableSearch.set(t.name,{columns:t.columns,text:norm([t.title,t.text,t.name,...t.columns,...asked.get(t.name)||[]].join(' '))});}const s=tableSearch.get(t.name);t.columns=s.columns;return s.text;};
+  const at=sheets.find(t=>t.section===query.section),hits=one?[one]:sheets.filter(t=>finds(q?text(t):'',q&&typeof askedWords==='function'?askedWords(q):q)),keep=new Set(at&&!one?hits.filter(t=>t.section===at.section):hits),all=!q&&!at&&!one;
   const chips=groups.map(g=>{const by=groupBy(sheets.filter(t=>t.subject===g.key),'section');return by.size?`<div><h3>${esc(g.label)}</h3><div class="briefs-subjects">${[...by].map(([k,l])=>anchor(update({section:k,q:null}),`${esc(l[0].label)} <span>${count(l.length)}</span>`)).join('')}</div></div>`:'';}).join('');
   const where=at&&!one?' in '+(at.label==='Tables of short analyses'?groups.find(g=>g.key===at.subject).label+', tables of short analyses':at.label):'';
   const naming=q&&!keep.size?briefList().filter(b=>briefWhy(b,q)!==null).length:0;

@@ -74,6 +74,106 @@
         "rank_this_congress": "156"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S1748",
+        "congress": "119",
+        "bill": "S. 1748",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-02-03",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S2495",
+        "congress": "119",
+        "bill": "S. 2495",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-07-29",
+        "title": "Keep Call Centers in America Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S3586",
+        "congress": "119",
+        "bill": "S. 3586",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-09-14",
+        "title": "AI for Mainstreet Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4378",
+        "congress": "119",
+        "bill": "S. 4378",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-13",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-06-23",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4952",
+        "congress": "119",
+        "bill": "S. 4952",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S5117",
+        "congress": "119",
+        "bill": "S. 5117",
+        "bioguide": "J000312",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-23",
+        "title": "Senior Chatbot Protection Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "senate-2025-363",
@@ -172,6 +272,26 @@
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2025-02-26-pt1-PgS1367-3-J000312",
+        "date": "2025-02-26",
+        "date_label": "Feb. 26, 2025",
+        "section": "Senate floor",
+        "bioguide": "J000312",
+        "member_key": "justice",
+        "member": "James C. Justice",
+        "party": "R",
+        "state": "WV",
+        "seat": "R-WV",
+        "mentions": "2",
+        "topics": "power demand or supply only",
+        "quote": "“Let’s just say we awaken to an opportunity of AI, data centers, whatever it may be, industry, manufacturing, whatever it may be.”",
+        "item_title": "LEGISLATIVE SESSION",
+        "page": "S1374",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-26/html/CREC-2025-02-26-pt1-PgS1367-3.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "J000312",
@@ -223,6 +343,83 @@
         "any_line": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "J000312-bills",
+        "bioguide": "J000312",
+        "member_key": "justice",
+        "member": "James C. Justice",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 7 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "7",
+        "first_day": "2025-07-29",
+        "last_day": "2026-09-14",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "J000312-votes",
+        "bioguide": "J000312",
+        "member_key": "justice",
+        "member": "James C. Justice",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records. On one amendment about AI (July 1, 2025) the vote was yes. Yes meant: Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years.",
+        "count": "1",
+        "first_day": "2025-07-01",
+        "last_day": "2025-07-01",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "J000312-speeches-on-data-centers",
+        "bioguide": "J000312",
+        "member_key": "justice",
+        "member": "James C. Justice",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Feb. 26, 2025.",
+        "count": "1",
+        "first_day": "2025-02-26",
+        "last_day": "2025-02-26",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "J000312-company-pacs",
+        "bioguide": "J000312",
+        "member_key": "justice",
+        "member": "James C. Justice",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "J000312-employees-of-21",
+        "bioguide": "J000312",
+        "member_key": "justice",
+        "member": "James C. Justice",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at Amazon, 1 of the 21 large employers counted here, gave this member’s own committees $47 of their own money since January 2025. Last gift: Jan. 16, 2025.",
+        "count": "1",
+        "amount_usd": "47.00",
+        "first_day": "2025-01-16",
+        "last_day": "2025-01-16",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "justice",
@@ -256,22 +453,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "James C. Justice",
-        "bioguide": "J000312",
-        "member_key": "justice",
-        "chamber": "Senate",
-        "state": "WV",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/justice?view=bills",
-        "note": "1 of the 3 bills that link opens are of this kind"
       }
     ],
     "seats": [

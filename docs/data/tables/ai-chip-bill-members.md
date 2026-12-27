@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | member | string | Name of the member. |
 | party | string | Party letter in the official file of the latest bill the member signed. |
 | state | string | Two-letter code of the state or territory. |
-| chamber | string | House or Senate. |
+| chamber | string | House or Senate, in the official file of the latest bill the member signed. |
 | serving | string | yes where the member is among the voting members in this site’s directory. |
 | signs_ai | string | yes where the member signed at least one AI bill. |
 | signed | integer | AI bills signed, as sponsor or cosponsor. |

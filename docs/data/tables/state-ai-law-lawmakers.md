@@ -6,7 +6,7 @@ One row is: One lawmaker who is first sponsor of a state law with a part on AI.
 
 Note: First sponsor only: cosponsors and the sponsor of the same bill in the other chamber are not counted. Party is the one on the roster read, not checked for the day of each law.
 
-- Rows: 260
+- Rows: 256
 - CSV: [state-ai-law-lawmakers.csv](state-ai-law-lawmakers.csv)
 - Key: `lawmaker_id`
 - Shown on the site at: `#/analysis/state-lawmakers-behind-ai-laws`
@@ -33,7 +33,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 260 rows.
+All 256 rows.
 
 | lawmaker_id | lawmaker | state | party | chamber | laws | laws_changing_own | years | bills | card_label |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -101,8 +101,6 @@ All 260 rows.
 | florida-adam-anderson | Adam Anderson | Florida | Republican | House | 1 |  | 2025 | HB907 | Adam Anderson, Florida (R) |
 | california-jesse-arreguin | Jesse Arreguín | California | Democratic | Senate | 1 |  | 2025 | SB524 | Jesse Arreguín, California (D) |
 | virginia-alex-askew | Alex Askew | Virginia | Democratic | House | 1 |  | 2026 | HB171 | Alex Askew, Virginia (D) |
-| maryland-vanessa-atterbeary | Vanessa Atterbeary | Maryland | Democratic | House | 1 |  | 2025 | HB782 | Vanessa Atterbeary, Maryland (D) |
-| maryland-malcolm-augustine | Malcolm Augustine | Maryland | Democratic | Senate | 1 |  | 2025 | SB685 | Malcolm Augustine, Maryland (D) |
 | rhode-island-jackie-baginski | Jackie Baginski | Rhode Island | Democratic | House | 1 |  | 2025 | HB5872 | Jackie Baginski, Rhode Island (D) |
 | indiana-scott-baldwin | Scott Baldwin | Indiana | Republican | Senate | 1 |  | 2025 | SB5 | Scott Baldwin, Indiana (R) |
 | louisiana-mike-bayham | Mike Bayham | Louisiana | Republican | House | 1 |  | 2026 | HB639 | Mike Bayham, Louisiana (R) |
@@ -224,7 +222,6 @@ All 260 rows.
 | arizona-j-d-mesnard | J.D. Mesnard | Arizona | Republican | Senate | 1 |  | 2025 | SB1462 | J.D. Mesnard, Arizona (R) |
 | new-hampshire-david-meuse | David Meuse | New Hampshire | Democratic | House | 1 |  | 2024 | HB1319 | David Meuse, New Hampshire (D) |
 | delaware-melissa-minor-brown | Melissa Minor-Brown | Delaware | Democratic | House | 1 |  | 2026 | HB191 | Melissa Minor-Brown, Delaware (D) |
-| maryland-bernice-mireku-north | Bernice Mireku-North | Maryland | Democratic | House | 1 |  | 2025 | HB983 | Bernice Mireku-North, Maryland (D) |
 | montana-braxton-mitchell | Braxton Mitchell | Montana | Republican | House | 1 |  | 2025 | HB178 | Braxton Mitchell, Montana (R) |
 | utah-jefferson-moss | Jefferson Moss | Utah | Republican | House | 1 |  | 2025 | HB452 | Jefferson Moss, Utah (R) |
 | new-jersey-raj-mukherji | Raj Mukherji | New Jersey | Democratic | Senate | 1 |  | 2024 | S3432 | Raj Mukherji, New Jersey (D) |
@@ -283,7 +280,6 @@ All 260 rows.
 | nebraska-lynne-walz | Lynne Walz | Nebraska | Nonpartisan | Legislature (one chamber) | 1 |  | 2024 | LB1284 | Lynne Walz, Nebraska |
 | california-chris-ward | Chris Ward | California | Democratic | Assembly | 1 |  | 2023 | AB302 | Chris Ward, California (D) |
 | north-dakota-jonathan-warrey | Jonathan Warrey | North Dakota | Republican | House | 1 |  | 2025 | HB1167 | Jonathan Warrey, North Dakota (R) |
-| maryland-alonzo-washington | Alonzo Washington | Maryland | Democratic | Senate | 1 |  | 2026 | SB198 | Alonzo Washington, Maryland (D) |
 | south-dakota-david-wheeler | David Wheeler | South Dakota | Republican | Senate | 1 |  | 2024 | SB79 | David Wheeler, South Dakota (R) |
 | tennessee-dawn-white | Dawn White | Tennessee | Republican | Senate | 1 |  | 2026 | SB677 | Dawn White, Tennessee (R) |
 | texas-john-whitmire | John Whitmire | Texas | Democratic | Senate | 1 |  | 2023 | SB2085 | John Whitmire, Texas (D) |

@@ -39,6 +39,36 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR10221",
+        "congress": "119",
+        "bill": "H.R. 10221",
+        "bioguide": "R000614",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Flock-Off Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR336",
+        "congress": "116",
+        "bill": "H.R. 336",
+        "bioguide": "R000614",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-05-22",
+        "title": "Strengthening America’s Security in the Middle East Act of 2019",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -378,6 +408,72 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "data-center-bills": [
+      {
+        "bill": "H.R. 9019",
+        "title": "POWER Act",
+        "named_in": "title",
+        "names_it": "To direct the Secretary of Energy to report to Congress on the use of electric energy and water by certain data centers, and for other purposes.",
+        "what_it_would_do": "Require yearly federal reports on certain data centers’ power, water",
+        "topic": "Disclosure",
+        "introduced": "2026-05-22",
+        "sponsor_id": "R000614",
+        "member_key": "roy",
+        "sponsor": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "sponsor_from": "R, TX",
+        "cosponsors": "1",
+        "cosponsors_other_party": "0",
+        "status": "Introduced",
+        "status_date": "2026-05-22",
+        "latest_action_date": "2026-05-22",
+        "latest_action": "Referred to the House Committee on Energy and Commerce.",
+        "official_summary_out": "no",
+        "in_ai_bills": "no",
+        "why_not_in_ai_bills": "Its title does not name AI",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9019",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9019.xml"
+      }
+    ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-09-16-pt1-PgH5976-R000614",
+        "date": "2026-09-16",
+        "date_label": "Sept. 16, 2026",
+        "section": "House floor",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "seat": "R-TX",
+        "mentions": "5",
+        "topics": "land, water, air or noise; China",
+        "quote": "“You want to know why they are mad about data centers?”",
+        "item_title": "AMERICANS ARE ASKING QUESTIONS",
+        "page": "H5977",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-16/html/CREC-2026-09-16-pt1-PgH5976.htm"
+      },
+      {
+        "speech_id": "CREC-2026-11-12-pt1-PgH6214-2-R000614",
+        "date": "2026-11-12",
+        "date_label": "Nov. 12, 2026",
+        "section": "House floor",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "party": "R",
+        "state": "TX",
+        "seat": "R-TX",
+        "mentions": "4",
+        "topics": "power demand or supply only; land, water, air or noise; China; jobs and wages",
+        "quote": "“People are talking about data centers and AI and the need to beat China.”",
+        "item_title": "ADDRESSING VOTERS' NEEDS",
+        "page": "H6215",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-12/html/CREC-2026-11-12-pt1-PgH6214-2.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "R000614",
@@ -511,6 +607,113 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077199.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "R000614-bills",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-09-02",
+        "last_day": "2026-09-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "R000614-votes",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 1 yes, 5 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: AI for Main Street Act (Jan. 20, 2026); Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025); AI Training Act (Sept. 29, 2022); Financial Transparency Act of 2021 (Oct. 25, 2021).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "R000614-speeches-naming-companies",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 4 floor speeches since January 2023: Nvidia; Microsoft; Huawei; Google. Latest: Nov. 12, 2026.",
+        "count": "4",
+        "first_day": "2024-03-12",
+        "last_day": "2026-11-12",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "R000614-speeches-on-data-centers",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 2 floor speeches since January 2023. Latest: Nov. 12, 2026.",
+        "count": "2",
+        "first_day": "2026-09-16",
+        "last_day": "2026-11-12",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "R000614-company-pacs",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here was kept by this member’s own committees since January 2025, in reports through Nov. 23, 2026. Paid, then canceled or sent back: Dell $1,500 (July 7, 2025).",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "R000614-employees-of-21",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $892 of their own money since January 2025. The largest share came from people at Meta ($500). Last gift: July 17, 2025.",
+        "count": "5",
+        "amount_usd": "891.60",
+        "first_day": "2025-03-05",
+        "last_day": "2025-07-17",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "R000614-shares",
+        "bioguide": "R000614",
+        "member_key": "roy",
+        "member": "Chip Roy",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-14",
+        "last_day": "2026-05-14",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "roy",
@@ -544,22 +747,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Chip Roy",
-        "bioguide": "R000614",
-        "member_key": "roy",
-        "chamber": "House",
-        "state": "TX",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "2500.00",
-        "open": "#/network/R000614?by=t2"
       }
     ],
     "seats": [

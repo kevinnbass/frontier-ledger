@@ -1,11 +1,11 @@
 {
  "card": "ai-bills-governors-vetoed",
  "files_read": {
-  "data/tables/ai-bill-vetoes-by-state.csv": "6d0b000924638c481a4286a7360f9d29e9cca25ed8f03d47cec29def543a848a"
+  "data/tables/ai-bill-vetoes-by-state.csv": "d57ba7ab8d9c7a46bfcacc0299d67dacc9f3938606c2e1bcbe60272eec54c8f6"
  },
  "texts": [
   "Vetoed AI bills",
-  "Governors vetoed at least 38 bills touching on AI; at least 380 became law",
+  "Governors vetoed at least 38 bills touching on AI; at least 375 became law",
   "38",
   "vetoed bills, from Oct. 2, 2019 to Dec. 19, 2026; two of them, both in Maryland, were passed again and are law",
   "Vetoed bills with a part on AI, by state",
@@ -38,9 +38,9 @@
    "arithmetic": "sum of vetoes over rows where {\"row_key\": \"all\"}"
   },
   "laws": {
-   "value": 380,
+   "value": 375,
    "format": "int",
-   "shown": "380",
+   "shown": "375",
    "source": "ai-bill-vetoes-by-state",
    "rows": [
     "all"

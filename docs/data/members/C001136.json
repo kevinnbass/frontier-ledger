@@ -95,6 +95,36 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "C001136",
+        "member": "Herbert C. Conaway, Jr.",
+        "party": "D",
+        "state": "NJ",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-07",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9734",
+        "congress": "119",
+        "bill": "H.R. 9734",
+        "bioguide": "C001136",
+        "member": "Herbert C. Conaway, Jr.",
+        "party": "D",
+        "state": "NJ",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-07-16",
+        "title": "Protecting Patients from Automated Denials Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-armed-services",
@@ -599,6 +629,113 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "C001136-bills",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 9734, Protecting Patients from Automated Denials Act (July 16, 2026).",
+        "count": "2",
+        "first_day": "2026-05-07",
+        "last_day": "2026-07-16",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "C001136-votes",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "C001136-no-speeches",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "C001136-joint-letters",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Nov. 26, 2025.",
+        "count": "1",
+        "first_day": "2025-11-26",
+        "last_day": "2025-11-26",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "C001136-company-pacs",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $15,250 since January 2025: SpaceX $12,500, Oracle $1,500, Anthropic $1,250. Last payment: Sept. 25, 2026.",
+        "count": "3",
+        "amount_usd": "15250.00",
+        "first_day": "2025-09-17",
+        "last_day": "2026-09-25",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "C001136-employees-of-21",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $529 of their own money since January 2025. The largest share came from people at Google ($500). Last gift: Oct. 20, 2026.",
+        "count": "4",
+        "amount_usd": "529.00",
+        "first_day": "2025-10-05",
+        "last_day": "2026-10-20",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "C001136-shares",
+        "bioguide": "C001136",
+        "member_key": "conaway",
+        "member": "Herbert C. Conaway, Jr.",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "conaway",
@@ -632,49 +769,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Herbert C. Conaway, Jr.",
-        "bioguide": "C001136",
-        "member_key": "conaway",
-        "chamber": "House",
-        "state": "NJ",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "2",
-        "usd": "1500.00",
-        "open": "#/network/C001136"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Herbert C. Conaway, Jr.",
-        "bioguide": "C001136",
-        "member_key": "conaway",
-        "chamber": "House",
-        "state": "NJ",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "1",
-        "usd": "1250.00",
-        "open": "#/member/conaway?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Herbert C. Conaway, Jr.",
-        "bioguide": "C001136",
-        "member_key": "conaway",
-        "chamber": "House",
-        "state": "NJ",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/conaway?view=public"
       }
     ],
     "seats": [

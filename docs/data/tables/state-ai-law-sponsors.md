@@ -6,7 +6,7 @@ One row is: One state law with a part on AI, with its first sponsor.
 
 Note: Budgets and other broad acts are left out, as on the page on state AI laws. Only the first sponsor the paper prints is counted. Two bills with one text are two rows. Read to December 25, 2026.
 
-- Rows: 380
+- Rows: 375
 - CSV: [state-ai-law-sponsors.csv](state-ai-law-sponsors.csv)
 - Key: `law_id`
 - Shown on the site at: `#/analysis/state-lawmakers-behind-ai-laws`
@@ -16,9 +16,9 @@ Note: Budgets and other broad acts are left out, as on the page on state AI laws
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| law_id | state-ai-measures | measure_key | 380 | 0 |
-| lawmaker_id | state-ai-law-lawmakers | lawmaker_id | 351 | 0 |
-| sponsor_group | state-ai-law-sponsor-groups | sponsor_group | 380 | 0 |
+| law_id | state-ai-measures | measure_key | 375 | 0 |
+| lawmaker_id | state-ai-law-lawmakers | lawmaker_id | 347 | 0 |
+| sponsor_group | state-ai-law-sponsor-groups | sponsor_group | 375 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -52,7 +52,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 380 rows. The whole table is the CSV.
+First 20 of 375 rows. The whole table is the CSV.
 
 | law_id | state | bill | title | law_day | first_sponsor | sponsor_group | lawmaker_id | chamber | lawmaker_laws | does | changes_law_id | party_as_listed | party_from | words | paper | paper_url | paper_sha256 | record | name_in_bill_list | same_text_group | official_url | read_on |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

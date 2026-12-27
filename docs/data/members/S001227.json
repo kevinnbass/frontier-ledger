@@ -19,6 +19,23 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/S001227.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-S4429/senate-commerce/S001227",
+        "measure_id": "us-119-S4429",
+        "bill": "S. 4429",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "role": "cosponsor",
+        "signed": "2026-05-14",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "committee_day": "2026-07-22",
+        "committee_vote": "voice vote",
+        "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt146/html/CRPT-119srpt146.htm"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -94,6 +111,148 @@
         "export_signed": "1",
         "first_signed": "2024-02-08",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S1290",
+        "congress": "119",
+        "bill": "S. 1290",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-04-03",
+        "title": "Artificial Intelligence and Critical Technology Workforce Framework Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S1705",
+        "congress": "119",
+        "bill": "S. 1705",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-06-18",
+        "title": "A bill to require the Secretary of Commerce to issue standards with respect to chip security mechanisms for integrated circuit products …",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-S1775",
+        "congress": "119",
+        "bill": "S. 1775",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-05-15",
+        "title": "Protecting AI and Cloud Competition in Defense Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S2066",
+        "congress": "119",
+        "bill": "S. 2066",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-06-12",
+        "title": "Medicare Transaction Fraud Prevention Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4378",
+        "congress": "119",
+        "bill": "S. 4378",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-06-23",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-05-14",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4952",
+        "congress": "119",
+        "bill": "S. 4952",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S5007",
+        "congress": "119",
+        "bill": "S. 5007",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-15",
+        "title": "SEARCH Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-S3792",
+        "congress": "118",
+        "bill": "S. 3792",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2024-02-08",
+        "title": "Technology Workforce Framework Act of 2024",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-S5436",
+        "congress": "118",
+        "bill": "S. 5436",
+        "bioguide": "S001227",
+        "member": "Eric Schmitt",
+        "party": "R",
+        "state": "MO",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2024-12-05",
+        "title": "Protecting AI and Cloud Competition in Defense Act of 2024",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -1143,6 +1302,24 @@
         "ld203_coverage": "The next LD-203 was not due at the study cutoff."
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2026-SA 3269/2",
+        "amendment": "SA 3269",
+        "chamber": "Senate",
+        "fiscal_year": "2026",
+        "filed": "2025-07-31",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "printed_name": "Mr. Schmitt",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Write a federal list of the jobs and skills that AI work needs",
+        "result": "No vote",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-07-31/html/CREC-2025-07-31-pt1-PgS5014.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "S001227",
@@ -1485,6 +1662,130 @@
         "any_line": "1"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "S001227-bills",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 7 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "7",
+        "first_day": "2025-04-03",
+        "last_day": "2026-07-20",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "S001227-defense-amendments",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2026. Its idea: Write a federal list of the jobs and skills that AI work needs.",
+        "count": "1",
+        "first_day": "2025-07-31",
+        "last_day": "2025-07-31",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "S001227-votes",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records. On one amendment about AI (July 1, 2025) the vote was yes. Yes meant: Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years.",
+        "count": "1",
+        "first_day": "2025-07-01",
+        "last_day": "2025-07-01",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "S001227-no-speeches",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "S001227-company-pacs",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 14 AI and technology companies paid this member’s own committees $58,000 since January 2025, after returns: AMD $12,500, Amazon $7,500, Google $5,000 and 11 more. Last payment: Oct. 30, 2026.",
+        "count": "14",
+        "amount_usd": "58000.00",
+        "first_day": "2025-02-18",
+        "last_day": "2026-10-30",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "S001227-employees-of-21",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 10 of the 21 large employers counted here gave this member’s own committees $11,565 of their own money since January 2025. The largest share came from people at AT&T ($4,614). Last gift: Nov. 20, 2026.",
+        "count": "10",
+        "amount_usd": "11564.52",
+        "first_day": "2025-02-01",
+        "last_day": "2026-11-20",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "S001227-anthropic-employees",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "One person who works at Anthropic gave $60,123 of their own money to committees linked to this member, shares of joint fundraising included, between Sept. 23, 2026 and Sept. 24, 2026.",
+        "count": "2",
+        "amount_usd": "60123.00",
+        "first_day": "2026-09-23",
+        "last_day": "2026-09-24",
+        "table": "contributions",
+        "page": "#/member/schmitt"
+      },
+      {
+        "row_id": "S001227-anthropic-lobbyists",
+        "bioguide": "S001227",
+        "member_key": "schmitt",
+        "member": "Eric Schmitt",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $8,500 of their own money to committees linked to this member between Nov. 7, 2024 and Sept. 30, 2026.",
+        "count": "5",
+        "amount_usd": "8500.00",
+        "first_day": "2024-11-07",
+        "last_day": "2026-09-30",
+        "table": "contributions",
+        "page": "#/member/schmitt"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "schmitt",
@@ -1537,90 +1838,6 @@
         "pac_usd": "1000.00",
         "lobbyist_usd": "2000.00",
         "accounts_checked": "All"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Eric Schmitt",
-        "bioguide": "S001227",
-        "member_key": "schmitt",
-        "chamber": "Senate",
-        "state": "MO",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "11",
-        "usd": "69923.00",
-        "open": "#/network/S001227"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Eric Schmitt",
-        "bioguide": "S001227",
-        "member_key": "schmitt",
-        "chamber": "Senate",
-        "state": "MO",
-        "party": "R",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: staff or fellows moved",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Eric Schmitt",
-        "bioguide": "S001227",
-        "member_key": "schmitt",
-        "chamber": "Senate",
-        "state": "MO",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "2",
-        "usd": "60123.00",
-        "open": "#/member/schmitt?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Eric Schmitt",
-        "bioguide": "S001227",
-        "member_key": "schmitt",
-        "chamber": "Senate",
-        "state": "MO",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/member/schmitt?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Eric Schmitt",
-        "bioguide": "S001227",
-        "member_key": "schmitt",
-        "chamber": "Senate",
-        "state": "MO",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "5",
-        "usd": "8500.00",
-        "open": "#/member/schmitt?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Eric Schmitt",
-        "bioguide": "S001227",
-        "member_key": "schmitt",
-        "chamber": "Senate",
-        "state": "MO",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/schmitt?view=bills",
-        "note": "1 of the 5 bills that link opens are of this kind"
       }
     ],
     "seats": [

@@ -19,6 +19,24 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/Z000018.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR8170/house-foreign-affairs/Z000018",
+        "measure_id": "us-119-HR8170",
+        "bill": "H.R. 8170",
+        "bioguide": "Z000018",
+        "member": "Ryan K. Zinke",
+        "party": "R",
+        "state": "MT",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-04-22",
+        "committee_vote": "yes",
+        "someone_voted_no": "yes",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote022-20260422.pdf"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -50,6 +68,36 @@
         "export_signed": "1",
         "first_signed": "2026-12-02",
         "rank_this_congress": "452"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8170",
+        "congress": "119",
+        "bill": "H.R. 8170",
+        "bioguide": "Z000018",
+        "member": "Ryan K. Zinke",
+        "party": "R",
+        "state": "MT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "title": "MATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "Z000018",
+        "member": "Ryan K. Zinke",
+        "party": "R",
+        "state": "MT",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-12-02",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -454,6 +502,23 @@
         "also_data_centers": "false"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2027-175/5",
+        "amendment": "175",
+        "chamber": "House",
+        "fiscal_year": "2027",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "printed_name": "Zinke (MT)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Press allies to match limits on chipmaking tools, and assess China’s military AI",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/BAUMGA_058_xml260629104212789.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "Z000018",
@@ -668,6 +733,150 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076292.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033391",
+        "traveler": "Benjamin Van Sickle",
+        "traveler_role": "staff",
+        "office": "Ryan Zinke",
+        "state": "MT",
+        "district": "01",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2026-01-07",
+        "end": "2026-01-09",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033391.pdf",
+        "office_bioguide": "Z000018"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "Z000018-bills",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-12-02",
+        "last_day": "2026-12-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "Z000018-defense-amendments",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2027. Its idea: Press allies to match limits on chipmaking tools, and assess China’s military AI.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "Z000018-votes",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no, 2 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "Z000018-no-speeches",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "Z000018-company-pacs",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 5 AI and technology companies paid this member’s own committees $21,000 since January 2025: SpaceX $10,000, Oracle $5,000, Google $4,000 and 2 more. Last payment: Nov. 21, 2025.",
+        "count": "5",
+        "amount_usd": "21000.00",
+        "first_day": "2025-03-21",
+        "last_day": "2025-11-21",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "Z000018-employees-of-21",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 10 of the 21 large employers counted here gave this member’s own committees $3,466 of their own money since January 2025. The largest share came from people at Walmart ($826). Last gift: Nov. 23, 2026.",
+        "count": "10",
+        "amount_usd": "3465.64",
+        "first_day": "2025-01-03",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "Z000018-shares",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-04-28",
+        "last_day": "2026-04-28",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "Z000018-trips",
+        "bioguide": "Z000018",
+        "member_key": "zinke",
+        "member": "Ryan K. Zinke",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Jan. 7, 2026.",
+        "count": "1",
+        "first_day": "2026-01-07",
+        "last_day": "2026-01-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "zinke",
@@ -701,49 +910,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "4171138.95",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Ryan K. Zinke",
-        "bioguide": "Z000018",
-        "member_key": "zinke",
-        "chamber": "House",
-        "state": "MT",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/Z000018?by=t4b"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Ryan K. Zinke",
-        "bioguide": "Z000018",
-        "member_key": "zinke",
-        "chamber": "House",
-        "state": "MT",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "27",
-        "usd": "4171138.95",
-        "open": "#/network/Z000018?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Ryan K. Zinke",
-        "bioguide": "Z000018",
-        "member_key": "zinke",
-        "chamber": "House",
-        "state": "MT",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/zinke?view=bills"
       }
     ],
     "seats": [

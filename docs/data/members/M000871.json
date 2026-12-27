@@ -52,6 +52,64 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "bioguide": "M000871",
+        "member": "Tracey Mann",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-21",
+        "title": "SAFE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "M000871",
+        "member": "Tracey Mann",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-28",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9363",
+        "congress": "119",
+        "bill": "H.R. 9363",
+        "bioguide": "M000871",
+        "member": "Tracey Mann",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-18",
+        "title": "AI Security and Innovation Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR3983",
+        "congress": "118",
+        "bill": "H.R. 3983",
+        "bioguide": "M000871",
+        "member": "Tracey Mann",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-06-09",
+        "title": "Drone Safety and Efficiency Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "2028624-698",
@@ -362,6 +420,111 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M000871-bills",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2026-06-18",
+        "last_day": "2026-09-28",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M000871-votes",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M000871-no-speeches",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M000871-company-pacs",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $1,000 since January 2025: Amazon $1,000. Last payment: Sept. 15, 2026.",
+        "count": "1",
+        "amount_usd": "1000.00",
+        "first_day": "2026-09-15",
+        "last_day": "2026-09-15",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M000871-shares",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "5",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "M000871-trades",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 10 trades in 5 AI and chip companies: 5 purchases, 5 sales. Last trade: Sept. 9, 2024. A trade can be a spouse’s or a child’s.",
+        "count": "10",
+        "first_day": "2024-08-20",
+        "last_day": "2024-09-09",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "M000871-late-reports",
+        "bioguide": "M000871",
+        "member_key": "mann",
+        "member": "Tracey Mann",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "10 of these 10 trades were first reported more than 45 days after the trade, the limit in law. Last such report: Aug. 13, 2026. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "10",
+        "last_day": "2026-08-13",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "mann",
@@ -393,22 +556,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Tracey Mann",
-        "bioguide": "M000871",
-        "member_key": "mann",
-        "chamber": "House",
-        "state": "KS",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/M000871?by=t4b"
       }
     ],
     "seats": [

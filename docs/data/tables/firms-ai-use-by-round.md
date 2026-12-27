@@ -32,7 +32,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | collected_to | date | Last day on which firms could answer. |
 | collected_label | string | Those days in words. |
 | published | date | Day of publication in the bureau’s calendar. Blank for the older question. |
-| use_pct | number | Share of firms that said they had used AI in the last two weeks, in percent, as the bureau prints it. |
+| use_pct | number | Share of firms that said they had used AI in the two weeks before the round opened, in percent, as the bureau prints it. |
 | use_label | string | That share in words. |
 | use_se | number | The bureau’s standard error of that share, in percentage points. |
 | use_se_label | string | That standard error in words. |

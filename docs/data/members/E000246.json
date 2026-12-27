@@ -74,6 +74,92 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR633",
+        "congress": "119",
+        "bill": "H.R. 633",
+        "bioguide": "E000246",
+        "member": "Chuck Edwards",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-03-24",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "E000246",
+        "member": "Chuck Edwards",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-12",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8623",
+        "congress": "119",
+        "bill": "H.R. 8623",
+        "bioguide": "E000246",
+        "member": "Chuck Edwards",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-12",
+        "title": "GUARD Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9237",
+        "congress": "119",
+        "bill": "H.R. 9237",
+        "bioguide": "E000246",
+        "member": "Chuck Edwards",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-10",
+        "title": "Major Richard Star Take Care of America’s Veterans Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "E000246",
+        "member": "Chuck Edwards",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-29",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR10445",
+        "congress": "118",
+        "bill": "H.R. 10445",
+        "bioguide": "E000246",
+        "member": "Chuck Edwards",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-12-17",
+        "title": "Further Continuing Appropriations and Disaster Relief Supplemental Appropriations Act, 2025",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -312,6 +398,135 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077030.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033603",
+        "traveler": "Toby Douthat",
+        "traveler_role": "staff",
+        "office": "Chuck Edwards",
+        "state": "NC",
+        "district": "11",
+        "sponsor": "Innovative Future Collective",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Innovative Future Collective, Inc.",
+        "program": "AI learning trip",
+        "place": "Los Angeles, CA",
+        "start": "2026-02-18",
+        "end": "2026-02-20",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "mostly pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033603.pdf",
+        "office_bioguide": "E000246"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "E000246-bills",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "4",
+        "first_day": "2025-03-24",
+        "last_day": "2026-06-10",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "E000246-votes",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 1 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Consumer Safety Technology Act (July 14, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "E000246-no-speeches",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "E000246-company-pacs",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "E000246-employees-of-21",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at Amazon, 1 of the 21 large employers counted here, gave this member’s own committees $21 of their own money since January 2025. Last gift: April 11, 2026.",
+        "count": "1",
+        "amount_usd": "20.84",
+        "first_day": "2026-01-11",
+        "last_day": "2026-04-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "E000246-shares",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-12",
+        "last_day": "2026-08-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "E000246-trips",
+        "bioguide": "E000246",
+        "member_key": "edwards",
+        "member": "Chuck Edwards",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Feb. 18, 2026.",
+        "count": "1",
+        "first_day": "2026-02-18",
+        "last_day": "2026-02-18",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "edwards",
@@ -345,22 +560,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "484442.89",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Chuck Edwards",
-        "bioguide": "E000246",
-        "member_key": "edwards",
-        "chamber": "House",
-        "state": "NC",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "13",
-        "usd": "484442.89",
-        "open": "#/network/E000246?by=t3b&side=oppose"
       }
     ],
     "seats": [

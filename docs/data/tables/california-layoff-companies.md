@@ -4,7 +4,7 @@ Table `california-layoff-companies` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One of 33 AI, chip and big tech companies, with or without a notice.
 
-Note: The list of companies was fixed before the count. Owned firms with other names stand in their own column and are not in the sums.
+Note: The list of companies was fixed before the count. Firms of the same group with other names stand in their own column and are not in the sums.
 
 - Rows: 33
 - CSV: [california-layoff-companies.csv](california-layoff-companies.csv)
@@ -24,7 +24,7 @@ No joins are declared for this table.
 | kind | string | Kind of company, in this site’s words. |
 | on_list | string | Yes if the state’s list since July 2022 has a notice under its name; else None. |
 | workers | integer | Workers named in its notices, all years. |
-| work_sites_listed | integer | Lines of the list, one a work site. |
+| work_sites_listed | integer | Lines of the list. One site can stand on several. |
 | notice_days | integer | Different days on which it wrote notices. |
 | workers_2022 | integer | Workers in notices the state took in in 2022, from July 8. |
 | workers_2023 | integer | Workers in notices the state took in in 2023. |
@@ -34,7 +34,7 @@ No joins are declared for this table.
 | largest_county | string | County with the most of these workers. |
 | latest_notice | date | Day of its newest notice. |
 | workers_if_newer_replaces | integer | Workers if a newer notice for the same site and last day replaced the older one. |
-| workers_owned_firms | integer | Workers in notices of firms it owns that file under other names. Not in workers. |
+| workers_owned_firms | integer | Workers in notices of firms of its group that file under other names. Not in workers. |
 | owned_firms | string | These firms, each with its workers. |
 | older_notice | string | For companies without a notice since July 2022: the newest one found in the older lists. |
 | older_notice_date | date | Day of that older notice. |
@@ -64,7 +64,7 @@ All 33 rows.
 | IBM | Big tech and software | Yes | 287 | 5 | 3 | 0 | 100 | 112 | 75 | 0 | Santa Clara | 2025-11-04 | 287 | 0 |  |  |  |  |  |  |
 | KLA | Chips and computers | Yes | 72 | 1 | 1 | 0 | 72 | 0 | 0 | 0 | Santa Clara | 2023-03-03 | 72 | 0 |  |  |  |  |  |  |
 | Scale AI | AI company | Yes | 68 | 6 | 1 | 0 | 68 | 0 | 0 | 0 | San Francisco | 2023-01-09 | 68 | 0 |  |  |  |  |  |  |
-| AMD | Chips and computers | Yes | 64 | 2 | 2 | 0 | 0 | 57 | 7 | 0 | Santa Clara | 2025-07-18 | 64 | 72 | Xilinx 72 |  |  |  |  |  |
+| AMD | Chips and computers | Yes | 57 | 1 | 1 | 0 | 0 | 57 | 0 | 0 | Santa Clara | 2024-11-11 | 57 | 72 | Xilinx 72 |  |  |  |  |  |
 | Anthropic | AI company | None | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |  | 0 | 0 |  |  |  |  |  |  |
 | Arista | Chips and computers | None | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |  | 0 | 0 |  |  |  |  |  |  |
 | Arm | Chips and computers | None | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |  | 0 | 0 |  | 80 workers, notice of 2022-03-29 | 2022-03-29 | 80 | Arm, Inc. | https://edd.ca.gov/siteassets/files/jobs_and_training/warn/warn-report-for-7-1-2021-to-06-30-2022.pdf |

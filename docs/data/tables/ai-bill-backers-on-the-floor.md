@@ -18,6 +18,7 @@ Note: Covers seven recorded House votes of the 119th Congress on whole bills.
 | --- | --- | --- | --- | --- |
 | measure_id | ai-chip-bills-since-2013 | measure_id | 57 | 0 |
 | bioguide | ai-chip-bill-members | bioguide | 57 | 0 |
+| bioguide | members | bioguide | 57 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

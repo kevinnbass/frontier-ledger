@@ -63,6 +63,92 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1941",
+        "congress": "119",
+        "bill": "H.R. 1941",
+        "bioguide": "K000402",
+        "member": "Timothy M. Kennedy",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-18",
+        "title": "Preventing Deepfakes of Intimate Images Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR2913",
+        "congress": "119",
+        "bill": "H.R. 2913",
+        "bioguide": "K000402",
+        "member": "Timothy M. Kennedy",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-03",
+        "title": "Ukraine Support Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR7223",
+        "congress": "119",
+        "bill": "H.R. 7223",
+        "bioguide": "K000402",
+        "member": "Timothy M. Kennedy",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-02-03",
+        "title": "Language Access for All Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "K000402",
+        "member": "Timothy M. Kennedy",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-09",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "K000402",
+        "member": "Timothy M. Kennedy",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-29",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9917",
+        "congress": "119",
+        "bill": "H.R. 9917",
+        "bioguide": "K000402",
+        "member": "Timothy M. Kennedy",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-11-10",
+        "title": "AI Kill Switch Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-homeland-security",
@@ -422,6 +508,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "K000402",
+        "office": "Timothy M. Kennedy",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "party": "D",
+        "state": "NY",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "1",
+        "paid_usd": "1566.00",
+        "openai_usd": "0.00",
+        "anthropic_usd": "1566.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "Claude",
+        "first_paid": "2026-08-07",
+        "last_paid": "2026-08-07"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "K000402",
@@ -457,6 +565,142 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "K000402-bills",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 5 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "5",
+        "first_day": "2025-12-18",
+        "last_day": "2026-11-10",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "K000402-projects",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 2 projects with AI or machine learning in the name in the spending bills for fiscal 2027: Health Professions AI Technology Training; and 1 more.",
+        "count": "2",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "K000402-votes",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "K000402-no-speeches",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "K000402-joint-letters",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Sept. 15, 2026.",
+        "count": "1",
+        "first_day": "2026-09-15",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "K000402-company-pacs",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $4,000 since January 2025: Microsoft $2,000, Google $1,000, Qualcomm $1,000. Last payment: Sept. 15, 2026.",
+        "count": "3",
+        "amount_usd": "4000.00",
+        "first_day": "2025-04-07",
+        "last_day": "2026-09-15",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "K000402-employees-of-21",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $750 of their own money since January 2025. The largest share came from people at OpenAI ($500). Last gift: March 20, 2026.",
+        "count": "2",
+        "amount_usd": "750.00",
+        "first_day": "2025-11-19",
+        "last_day": "2026-03-20",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "K000402-shares",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-12",
+        "last_day": "2026-05-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "K000402-office-tools",
+        "bioguide": "K000402",
+        "member_key": "kennedy-ny",
+        "member": "Timothy M. Kennedy",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $1,566 for Claude. Last payment: Aug. 7, 2026.",
+        "count": "1",
+        "amount_usd": "1566.00",
+        "first_day": "2026-08-07",
+        "last_day": "2026-08-07",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "kennedy-ny",
@@ -490,35 +734,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Timothy M. Kennedy",
-        "bioguide": "K000402",
-        "member_key": "kennedy-ny",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "2",
-        "usd": "6600.00",
-        "open": "#/network/K000402?by=t1"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Timothy M. Kennedy",
-        "bioguide": "K000402",
-        "member_key": "kennedy-ny",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/kennedy-ny?view=public"
       }
     ],
     "seats": [

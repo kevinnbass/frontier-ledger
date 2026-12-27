@@ -52,6 +52,50 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "bioguide": "S001228",
+        "member": "Derek Schmidt",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-28",
+        "title": "SAFE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7997",
+        "congress": "119",
+        "bill": "H.R. 7997",
+        "bioguide": "S001228",
+        "member": "Derek Schmidt",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-16",
+        "title": "Research and Oversight of AI in Courts Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "S001228",
+        "member": "Derek Schmidt",
+        "party": "R",
+        "state": "KS",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-28",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -353,6 +397,98 @@
         "report_date": "2026-08-13",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076041.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "S001228-bills",
+        "bioguide": "S001228",
+        "member_key": "schmidt",
+        "member": "Derek Schmidt",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2026-04-16",
+        "last_day": "2026-09-28",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "S001228-votes",
+        "bioguide": "S001228",
+        "member_key": "schmidt",
+        "member": "Derek Schmidt",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 1 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Consumer Safety Technology Act (July 14, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "S001228-no-speeches",
+        "bioguide": "S001228",
+        "member_key": "schmidt",
+        "member": "Derek Schmidt",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "S001228-company-pacs",
+        "bioguide": "S001228",
+        "member_key": "schmidt",
+        "member": "Derek Schmidt",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $6,000 since January 2025: SpaceX $5,000, Google $1,000. Last payment: June 1, 2026.",
+        "count": "2",
+        "amount_usd": "6000.00",
+        "first_day": "2025-03-07",
+        "last_day": "2026-06-01",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "S001228-employees-of-21",
+        "bioguide": "S001228",
+        "member_key": "schmidt",
+        "member": "Derek Schmidt",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $39 of their own money since January 2025. The largest share came from people at Amazon ($39). Last gift: Nov. 21, 2026.",
+        "count": "2",
+        "amount_usd": "38.56",
+        "first_day": "2025-04-17",
+        "last_day": "2026-11-21",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "S001228-shares",
+        "bioguide": "S001228",
+        "member_key": "schmidt",
+        "member": "Derek Schmidt",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [

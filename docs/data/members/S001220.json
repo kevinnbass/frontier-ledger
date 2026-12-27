@@ -39,6 +39,36 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "S001220",
+        "member": "Dale W. Strong",
+        "party": "R",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-12-08",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "S001220",
+        "member": "Dale W. Strong",
+        "party": "R",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-01",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-homeland-security",
@@ -519,6 +549,111 @@
         "report_date": "2026-08-11",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074989.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "S001220-bills",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-12-08",
+        "last_day": "2026-12-08",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "S001220-projects",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 1 project with AI or machine learning in the name in the spending bills for fiscal 2026: AI Research Facility for Space and Defense.",
+        "count": "1",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "S001220-votes",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "S001220-no-speeches",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "S001220-company-pacs",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $9,000 since January 2025: SpaceX $5,000, Amazon $2,000, Anduril $2,000. Last payment: June 5, 2026.",
+        "count": "3",
+        "amount_usd": "9000.00",
+        "first_day": "2025-09-22",
+        "last_day": "2026-06-05",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "S001220-employees-of-21",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $10,245 of their own money since January 2025. The largest share came from people at Boeing ($6,000). Last gift: Nov. 7, 2026.",
+        "count": "5",
+        "amount_usd": "10245.09",
+        "first_day": "2025-05-18",
+        "last_day": "2026-11-07",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "S001220-shares",
+        "bioguide": "S001220",
+        "member_key": "strong",
+        "member": "Dale W. Strong",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-11",
+        "last_day": "2026-08-11",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [

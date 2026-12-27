@@ -20,9 +20,9 @@ No joins are declared for this table.
 
 | name | type | meaning |
 | --- | --- | --- |
-| company | string | Company, one name for all its printed spellings. |
+| company | string | Company or other maker, one name for all its printed spellings. |
 | devices | integer | Its devices on the list. |
-| on_scans | integer | Of these, scanners, X-ray machines and software for scans. |
+| on_scans | integer | Of these, scanners, X-ray machines and software for scans. Devices of other groups that also read scans are not counted, so there may be more. |
 | decided_2025 | integer | Of these, decided in 2025. |
 | with_recall | integer | Of these, named by number in at least one recall. |
 | first_decided | date | Day of its first decision on the list. |

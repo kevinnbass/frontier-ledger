@@ -29,8 +29,8 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | place | string | Place the rule lists the name under. China includes Hong Kong. |
 | first_listing | string | yes on one row of each name, no on a second place of the same name. Count names by yes. |
 | also_listed_in | string | Other places the same rule lists the name under. |
-| reason_group | string | diversion for names listed over passing on AI chips or the risk of it; making or using for names listed earlier over developing, making or selling AI chips, taking part in the advanced computing and chip sectors, or helping to develop or run supercomputers. |
-| rule_says | string | This site’s short words for the reason. Named as involved: the rule says the name is involved in diversion. Named as a risk: the rule speaks only of a significant risk. |
+| reason_group | string | This site’s two groups. diversion: names listed over passing on AI chips or the risk of it. making or using: earlier names the rules describe as developing, making or selling AI chips, taking part in the advanced computing and chip sectors, or helping to develop or run supercomputers. |
+| rule_says | string | This site’s short words for what the rule says. Named as involved: the rule says the name is involved in diversion, or in transshipment or diversion. Named as a risk: the rule speaks only of a significant risk. |
 | reason_id | id | Key of the reason paragraph in the source folder. Names of one paragraph share it. |
 | reason_quote | string | Words of the rule, exact. |
 | license_policy | string | How the rule says license requests will be reviewed. |

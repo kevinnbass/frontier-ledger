@@ -52,6 +52,120 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-08-24",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8623",
+        "congress": "119",
+        "bill": "H.R. 8623",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "GUARD Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-23",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-12",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-117-HR1",
+        "congress": "117",
+        "bill": "H.R. 1",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-02-05",
+        "title": "For the People Act of 2021",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR5314",
+        "congress": "117",
+        "bill": "H.R. 5314",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-09-21",
+        "title": "Protecting Our Democracy Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR4617",
+        "congress": "116",
+        "bill": "H.R. 4617",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-10-21",
+        "title": "SHIELD Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "B001296",
+        "member": "Brendan F. Boyle",
+        "party": "D",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-03-09",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-ways-and-means",
@@ -418,6 +532,23 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1331/6",
+        "amendment": "1331",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "printed_name": "Boyle (PA)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Create a United States–Israel AI center",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GOTTHE_079_xml[17]230710103243143.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "B001296",
@@ -519,6 +650,40 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081432.pdf"
       }
     ],
+    "independent-spending-joins": [
+      {
+        "race_row_key": "H-PA-2:C00684258:H4PA13199:S",
+        "race": "H-PA-2",
+        "committee_id": "C00684258",
+        "candidate_id": "H4PA13199",
+        "candidate": "BOYLE, BRENDAN",
+        "side": "for",
+        "named_member_key": "boyle",
+        "seat_member_key": "boyle",
+        "seat": "PA-02",
+        "seat_bioguide": "B001296",
+        "named_bioguide": "B001296",
+        "amount_usd": "2350.00",
+        "refunded_usd": "0.00",
+        "disputed_usd": "0.00",
+        "after_refunds_usd": "2350.00",
+        "undisputed_usd": "2350.00",
+        "on_or_after_usd": "1250.00",
+        "first": "2026-10-22",
+        "last": "2026-11-03",
+        "reports_through": "2026-11-23",
+        "scenario_note": "Race scenario only. Multiply the historical amount from the first receipt date by the displayed share of receipts directly from Public First Action and then by 40% or 50%. No filing here traces specific Anthropic dollars to an ad. The ceilings share committee limits across races.",
+        "documented_usd": "0.00",
+        "up_to_usd": "1250.00",
+        "proportional_low_usd": "36.15",
+        "proportional_high_usd": "45.19",
+        "record_keys": "2059224:105|2059224:119",
+        "master_line": "2218",
+        "candidate_url": "https://www.fec.gov/data/candidate/H4PA13199/?cycle=2026",
+        "source_row": "34",
+        "source_url": "https://github.com/kevinnbass/frontier-ledger/blob/7db42297480d23accc16817a5a671d116977312b/docs/data/tables/signals-races.csv#L34"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "matsui-ndaa-20251126",
@@ -531,6 +696,141 @@
         "chamber": "House",
         "party": "D",
         "november_roster": "true"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "B001296-bills",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2026-06-23",
+        "last_day": "2026-08-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "B001296-defense-amendments",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Create a United States–Israel AI center.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "B001296-votes",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "B001296-no-speeches",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "B001296-joint-letters",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Nov. 26, 2025.",
+        "count": "1",
+        "first_day": "2025-11-26",
+        "last_day": "2025-11-26",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "B001296-company-pacs",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $12,500 since January 2025: Google $5,000, SAP $4,000, Dell $3,500. Last payment: Oct. 28, 2026.",
+        "count": "3",
+        "amount_usd": "12500.00",
+        "first_day": "2025-03-07",
+        "last_day": "2026-10-28",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "B001296-employees-of-21",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 3 of the 21 large employers counted here gave this member’s own committees $3,636 of their own money since January 2025. The largest share came from people at Comcast ($3,600). Last gift: Oct. 19, 2026.",
+        "count": "3",
+        "amount_usd": "3635.65",
+        "first_day": "2025-12-17",
+        "last_day": "2026-10-19",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "B001296-outside-spending",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "8",
+        "section": "Money",
+        "kind": "outside-spending",
+        "sentence": "Outside committees that got money from the nonprofit Public First Action, which Anthropic says it gave money to, reported $2,350 for and $0 against this member. This is not a gift to the campaign, and the filings do not show whose money paid for it. Last entry: Nov. 3, 2026.",
+        "count": "2",
+        "first_day": "2026-10-22",
+        "last_day": "2026-11-03",
+        "table": "independent-spending-by-candidate",
+        "page": "#/patterns?view=spending"
+      },
+      {
+        "row_id": "B001296-shares",
+        "bioguide": "B001296",
+        "member_key": "boyle",
+        "member": "Brendan F. Boyle",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-03",
+        "last_day": "2026-08-03",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [
@@ -566,36 +866,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Brendan F. Boyle",
-        "bioguide": "B001296",
-        "member_key": "boyle",
-        "chamber": "House",
-        "state": "PA",
-        "party": "D",
-        "kind": "Ads that name the member",
-        "records": "Ads that name the member by committees Public First Action paid, on or after its first gift",
-        "count": "1",
-        "usd": "1250.00",
-        "open": "#/member/boyle",
-        "note": "The count is of committees, not ads. That link opens the member page: its block gives each committee’s total for ads that name Brendan F. Boyle, with their dates, beside the member’s other records."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Brendan F. Boyle",
-        "bioguide": "B001296",
-        "member_key": "boyle",
-        "chamber": "House",
-        "state": "PA",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/boyle?view=public"
       }
     ],
     "seats": [

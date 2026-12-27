@@ -63,6 +63,92 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR2913",
+        "congress": "119",
+        "bill": "H.R. 2913",
+        "bioguide": "E000301",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-23",
+        "title": "Ukraine Support Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "E000301",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-11-17",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6530",
+        "congress": "119",
+        "bill": "H.R. 6530",
+        "bioguide": "E000301",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-09",
+        "title": "AI Training for National Security Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "E000301",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-18",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "E000301",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-15",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9253",
+        "congress": "119",
+        "bill": "H.R. 9253",
+        "bioguide": "E000301",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Protect Working Musicians Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-armed-services",
@@ -371,6 +457,26 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2025-11-20-pt1-PgH4841-2-E000301",
+        "date": "2025-11-20",
+        "date_label": "Nov. 20, 2025",
+        "section": "House floor",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "party": "D",
+        "state": "MD",
+        "seat": "D-MD",
+        "mentions": "1",
+        "topics": "power demand or supply only; China",
+        "quote": "“Unfettered sale of LNG to countries like China and Russia would power their data centers, AI systems, and cyber missions, all by using American energy.”",
+        "item_title": "UNLOCKING OUR DOMESTIC LNG POTENTIAL ACT OF 2025",
+        "page": "H4846",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-11-20/html/CREC-2025-11-20-pt1-PgH4841-2.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "E000301",
@@ -547,6 +653,130 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "E000301-bills",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 5 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "5",
+        "first_day": "2025-12-09",
+        "last_day": "2026-11-17",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "E000301-votes",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "E000301-speeches-naming-companies",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 1 floor speech since January 2023: Nvidia. Latest: Dec. 9, 2026.",
+        "count": "1",
+        "first_day": "2026-12-09",
+        "last_day": "2026-12-09",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "E000301-speeches-on-data-centers",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Nov. 20, 2025.",
+        "count": "1",
+        "first_day": "2025-11-20",
+        "last_day": "2025-11-20",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "E000301-joint-letters",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 2 joint letters or statements that name Anthropic. Latest: Sept. 15, 2026.",
+        "count": "2",
+        "first_day": "2025-11-26",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "E000301-company-pacs",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $7,500 since January 2025: Amazon $4,000, Anduril $2,000, Oracle $1,500. Last payment: June 24, 2026.",
+        "count": "3",
+        "amount_usd": "7500.00",
+        "first_day": "2025-06-27",
+        "last_day": "2026-06-24",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "E000301-employees-of-21",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 6 of the 21 large employers counted here gave this member’s own committees $1,143 of their own money since January 2025. The largest share came from people at Microsoft ($1,000). Last gift: Sept. 14, 2026.",
+        "count": "6",
+        "amount_usd": "1142.69",
+        "first_day": "2025-02-04",
+        "last_day": "2026-09-14",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "E000301-shares",
+        "bioguide": "E000301",
+        "member_key": "elfreth",
+        "member": "Sarah Elfreth",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-12",
+        "last_day": "2026-08-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "elfreth",
@@ -599,35 +829,6 @@
         "pac_usd": "0.00",
         "lobbyist_usd": "0.00",
         "accounts_checked": "All"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Sarah Elfreth",
-        "bioguide": "E000301",
-        "member_key": "elfreth",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "2",
-        "usd": "600.00",
-        "open": "#/network/E000301?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Sarah Elfreth",
-        "bioguide": "E000301",
-        "member_key": "elfreth",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "2",
-        "open": "#/member/elfreth?view=public"
       }
     ],
     "seats": [

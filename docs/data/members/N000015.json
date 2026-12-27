@@ -38,6 +38,78 @@
         "first_signed": "2019-10-11"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-117-HR1",
+        "congress": "117",
+        "bill": "H.R. 1",
+        "bioguide": "N000015",
+        "member": "Richard E. Neal",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-02-05",
+        "title": "For the People Act of 2021",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR4521",
+        "congress": "117",
+        "bill": "H.R. 4521",
+        "bioguide": "N000015",
+        "member": "Richard E. Neal",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2022-01-28",
+        "title": "United States Innovation and Competition Act of 2021",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR5314",
+        "congress": "117",
+        "bill": "H.R. 5314",
+        "bioguide": "N000015",
+        "member": "Richard E. Neal",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-09-21",
+        "title": "Protecting Our Democracy Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR4617",
+        "congress": "116",
+        "bill": "H.R. 4617",
+        "bioguide": "N000015",
+        "member": "Richard E. Neal",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-10-11",
+        "title": "SHIELD Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "N000015",
+        "member": "Richard E. Neal",
+        "party": "D",
+        "state": "MA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-06-20",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-chairs-2027": [
       {
         "committee_id": "house-ways-and-means",
@@ -1038,6 +1110,112 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077376.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "N000015-bills",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "N000015-votes",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "N000015-no-speeches",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "N000015-company-pacs",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 10 AI and technology companies paid this member’s own committees $60,500 since January 2025, after returns: Dell $15,000, Google $15,000, Amazon $8,000 and 7 more. Last payment: Oct. 7, 2026.",
+        "count": "10",
+        "amount_usd": "60500.00",
+        "first_day": "2025-02-21",
+        "last_day": "2026-10-07",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "N000015-employees-of-21",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $6,000 of their own money since January 2025. The largest share came from people at Google ($3,500). Last gift: Jan. 22, 2026.",
+        "count": "2",
+        "amount_usd": "6000.00",
+        "first_day": "2025-11-19",
+        "last_day": "2026-01-22",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "N000015-anthropic-lobbyists",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $1,500 of their own money to committees linked to this member between June 8, 2026 and June 29, 2026.",
+        "count": "2",
+        "amount_usd": "1500.00",
+        "first_day": "2026-06-08",
+        "last_day": "2026-06-29",
+        "table": "contributions",
+        "page": "#/member/neal"
+      },
+      {
+        "row_id": "N000015-shares",
+        "bioguide": "N000015",
+        "member_key": "neal",
+        "member": "Richard E. Neal",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "neal",
@@ -1071,36 +1249,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Richard E. Neal",
-        "bioguide": "N000015",
-        "member_key": "neal",
-        "chamber": "House",
-        "state": "MA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "10",
-        "usd": "29000.00",
-        "open": "#/network/N000015?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Richard E. Neal",
-        "bioguide": "N000015",
-        "member_key": "neal",
-        "chamber": "House",
-        "state": "MA",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "2",
-        "usd": "1500.00",
-        "open": "#/member/neal?view=records&by=lobbyist"
       }
     ],
     "seats": [

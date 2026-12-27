@@ -39,6 +39,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "B001317",
+        "member": "Josh Brecheen",
+        "party": "R",
+        "state": "OK",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-11-19",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-homeland-security",
@@ -382,6 +398,130 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077410.pdf"
       }
     ],
+    "letters-to-ai-companies-by-signer": [
+      {
+        "row_id": "2025-11-26-garbarino/3",
+        "letter_id": "2025-11-26-garbarino",
+        "day": "2025-11-26",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "printed_name": "Josh Brecheen",
+        "companies": "Anthropic; Google; Quantum Xchange",
+        "asks_about_ai": "yes",
+        "subject": "Safety tests and security",
+        "asks": "Testimony on hackers who used AI",
+        "answer": "None found",
+        "signer_count": "3",
+        "letter_url": "https://homeland.house.gov/wp-content/uploads/2025/11/2025-11-26-CHS-to-Anthropic-re-Request-to-Testify.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "B001317-bills",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-11-19",
+        "last_day": "2026-11-19",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "B001317-letters-to-companies",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "letters-to-companies",
+        "sentence": "Among the leading signers of 1 letter to companies about AI. It went to Anthropic, Google, Quantum Xchange (Nov. 26, 2025).",
+        "count": "1",
+        "first_day": "2025-11-26",
+        "last_day": "2025-11-26",
+        "table": "letters-to-ai-companies-by-signer",
+        "page": "letters-to-ai-companies"
+      },
+      {
+        "row_id": "B001317-votes",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 2 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "B001317-no-speeches",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "B001317-statements",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "5",
+        "section": "Words",
+        "kind": "statements",
+        "sentence": "1 statement about Anthropic or its chief, found by searches. Latest: Dec. 17, 2025.",
+        "count": "1",
+        "first_day": "2025-12-17",
+        "last_day": "2025-12-17",
+        "table": "statements",
+        "page": "#/statements"
+      },
+      {
+        "row_id": "B001317-company-pacs",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $7,500 since January 2025, after returns: SpaceX $5,000, Microsoft $2,500. Last payment: Sept. 28, 2026.",
+        "count": "2",
+        "amount_usd": "7500.00",
+        "first_day": "2025-12-17",
+        "last_day": "2026-09-28",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "B001317-shares",
+        "bioguide": "B001317",
+        "member_key": "brecheen",
+        "member": "Josh Brecheen",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-13",
+        "last_day": "2026-05-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "brecheen",
@@ -413,47 +553,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Josh Brecheen",
-        "bioguide": "B001317",
-        "member_key": "brecheen",
-        "chamber": "House",
-        "state": "OK",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/B001317?by=t4b"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Josh Brecheen",
-        "bioguide": "B001317",
-        "member_key": "brecheen",
-        "chamber": "House",
-        "state": "OK",
-        "party": "R",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Josh Brecheen",
-        "bioguide": "B001317",
-        "member_key": "brecheen",
-        "chamber": "House",
-        "state": "OK",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Statements naming Anthropic",
-        "count": "1",
-        "open": "#/member/brecheen?view=public"
       }
     ],
     "seats": [

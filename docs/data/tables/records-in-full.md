@@ -16,7 +16,7 @@ Note: Read the view column first. Rows of the view Anthropic and its network cou
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bioguide | members | bioguide | 1891 | 0 |
+| member_key | members | member_key | 1891 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

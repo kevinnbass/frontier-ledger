@@ -318,6 +318,7 @@ function companiesPage(){
     resultbar(shown.length,'of '+wordCount(list.length,'company','companies'),(query.q?resetLink('companies'):'')+exportButton('ai-companies',shown,flat))+
     (shown.length?table(th('Company','namecol')+cols.map(([h])=>th(h,'moneycol')).join(''),shown.map(c=>`<tr data-dest="${esc(href('company/'+c.key))}" data-company="${c.key}"><th scope="row" class="namecol">${link('company/'+c.key,c.name,'table-name')}</th>${cols.map(([h,cell])=>`<td data-label="${esc(h)}" class="moneycol">${cell(c)}</td>`).join('')}</tr>`).join(''),'directory ind-table ind-companies'):noResults('companies'))+
     note('A company is listed when at least two kinds of record on this site hold a line for it. “Not covered” means the study or list behind that column did not look at the company. Employees’ gifts are the personal gifts of people whose employer or occupation entry names the company.'+(industryOn('contracts')?` Contracts are federal contracts of every kind, not only AI, ${esc(indContractsSpan())}.`:''))+
+    (window.ledgerDirectory?'':note('<a class="textlink" href="./companies/index.html">More companies on plain pages</a>: every company with rows in at least three tables.'))+
     (indNearly().length?note(`${esc(indAnd(indNearly()))} stand in one kind of record here. The inaugural committee’s report also lists a gift from each, which is not in this site’s table, so they have no page. ${indInaugReport()}`):''));
 }
 // A list on a company page: the first rows, the rest one click away, with the whole list as CSV
@@ -396,7 +397,7 @@ function companyPage(c){
       nothing(`None found on the witness lists of the hearings, ${esc(when)}.`))+(indWitnessNotes(c).length?note(esc(indWitnessNotes(c).join(' '))+(c.wit.includes('YouTube')&&f.people.some(r=>r.organization_normalized==='YouTube')&&indBeside().owners.YouTube?' YouTube counts for Google, as in '+indOwner('YouTube','Alphabet’s annual report'):'')):''),f.people.length));
   }
   const trades=industryOn('trades')&&c.trade?indT('member-ai-trades').filter(r=>r.company===c.trade).length:0;
-  const see=[c.key==='anthropic'?link('','Anthropic and its network: the other side of this site','textlink'):'',c.key==='anthropic'?link('congress','Gifts from Anthropic’s people to members of Congress','textlink'):'',c.org&&orgMap.has(c.org)?link('organization/'+c.org,c.name+' in the organizations list','textlink'):'',
+  const see=[orgPlainPage('companies/'+c.key,c.name),c.key==='anthropic'?link('','Anthropic and its network: the other side of this site','textlink'):'',c.key==='anthropic'?link('congress','Gifts from Anthropic’s people to members of Congress','textlink'):'',c.org&&orgMap.has(c.org)?link('organization/'+c.org,c.name+' in the organizations list','textlink'):'',
     trades?link('industry/trades',wordCount(trades,'reported trade')+' by members of Congress in '+c.trade,'textlink',{company:c.trade}):''].filter(Boolean);
   return container(bread([['companies','Companies'],[null,c.name]])+headline('AI industry  /  Companies',c.name,'Official records that name the company, one kind at a time. Amounts of different kinds are not added together.',[shared()])+b.join('')+
     (see.length?`<nav class="reading-list" aria-label="More on ${name}">${stamp('More on '+c.name)+links(see)}</nav>`:''),'ind-company');
@@ -435,7 +436,8 @@ function memberTradesDrawn(m){
 }
 // ---------- search ----------
 const indSearchRows=()=>heldFacts()?.industrySearch||[...sectionNamed('industry').tabs.map(t=>({url:href(t.path),label:t.path==='industry'?'AI companies in Washington':t.label+' of the AI industry',sub:t.line(),search:norm(t.label+' AI industry Washington '+t.line())})),
-  ...indCompanies().map(c=>({url:href('company/'+c.key),label:c.name,sub:'Company page: lobbying, gifts, contracts and hearings',company:true,search:norm(c.name+' '+[c.lobby,c.con,c.inaug,...c.wit,c.also,...(c.facts.lobby?.length?[...indUnits(c.lobby).own,...indUnits(c.lobby).firms]:[]).filter(u=>!/ Corporate$/.test(u))].join(' ')+' company')}))];
+  ...indCompanies().map(c=>({url:href('company/'+c.key),label:c.name,sub:'Company page: lobbying, gifts, contracts and hearings',company:true,search:norm(c.name+' '+[c.lobby,c.con,c.inaug,...c.wit,c.also,...(c.facts.lobby?.length?[...indUnits(c.lobby).own,...indUnits(c.lobby).firms]:[]).filter(u=>!/ Corporate$/.test(u))].join(' ')+' company')})),
+  ...Object.entries(orgPlainPages.other).map(([path,name])=>({url:'./'+path+'.html',label:name,sub:'Plain page: what the tables of this site hold on it',plain:true,search:norm(name)}))];
 // typed as the beginning of a company's or page's name: then this group stands first (searchResults in app.js)
 const industryNamed=q=>norm(q).length>2&&indSearchRows().some(r=>norm(r.label).startsWith(norm(q)));
-const industryFound=q=>searchSection('AI industry',descending(indSearchRows().filter(r=>matches(r.search,q)),r=>norm(r.label)===norm(q)?2:r.company?1:0),r=>found(r.url,r.label,r.sub,r.company?'building':'bars'),'',q,5);
+const industryFound=q=>searchSection('AI industry',descending(indSearchRows().filter(r=>matches(r.search,q)&&!(r.plain&&window.ledgerDirectory)),r=>norm(r.label)===norm(q)?2:r.company?1:0),r=>found(r.url,r.label,r.sub,r.company?'building':'bars'),'',q,5);

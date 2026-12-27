@@ -132,6 +132,78 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8170",
+        "congress": "119",
+        "bill": "H.R. 8170",
+        "bioguide": "J000307",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-12",
+        "title": "MATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8210",
+        "congress": "119",
+        "bill": "H.R. 8210",
+        "bioguide": "J000307",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-08",
+        "title": "A Stronger Workforce for America Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8283",
+        "congress": "119",
+        "bill": "H.R. 8283",
+        "bioguide": "J000307",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-12",
+        "title": "Deterring American AI Model Theft Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "J000307",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-08",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6149",
+        "congress": "118",
+        "bill": "H.R. 6149",
+        "bioguide": "J000307",
+        "member": "John James",
+        "party": "R",
+        "state": "MI",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2023-11-01",
+        "title": "Protecting Kids on Social Media Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-energy-and-commerce",
@@ -432,6 +504,23 @@
         "also_data_centers": "false"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1331/25",
+        "amendment": "1331",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "printed_name": "James (MI)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Create a United States–Israel AI center",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GOTTHE_079_xml[17]230710103243143.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "J000307",
@@ -528,6 +617,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "J000307",
+        "office": "John James",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "party": "R",
+        "state": "MI",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "13",
+        "paid_usd": "1479.49",
+        "openai_usd": "1479.49",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2025-12-30",
+        "last_paid": "2026-09-23"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "J000307",
@@ -548,6 +659,74 @@
         "report_date": "2026-08-13",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076053.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "600009036",
+        "traveler": "Arian Beckwith",
+        "traveler_role": "staff",
+        "office": "John James",
+        "state": "MI",
+        "district": "10",
+        "sponsor": "Software.org: the BSA Foundation",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Software.org",
+        "program": "Company visits on AI and software",
+        "place": "New York, NY",
+        "start": "2026-07-08",
+        "end": "2026-07-10",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/600009036.pdf",
+        "office_bioguide": "J000307"
+      },
+      {
+        "form_id": "500033385",
+        "traveler": "Ali Emamdjomeh",
+        "traveler_role": "staff",
+        "office": "John James",
+        "state": "MI",
+        "district": "10",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2026-01-05",
+        "end": "2026-01-07",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033385.pdf",
+        "office_bioguide": "J000307"
+      },
+      {
+        "form_id": "500031249",
+        "traveler": "Arian Beckwith",
+        "traveler_role": "staff",
+        "office": "John James",
+        "state": "MI",
+        "district": "10",
+        "sponsor": "Software.org: the BSA Foundation",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Software Education Foundation d.b.a. Software.org: the BSA Foundation (\"Software.org\").",
+        "program": "Company visits on AI and software",
+        "place": "New York, NY",
+        "start": "2025-05-28",
+        "end": "2025-06-01",
+        "days": "5",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031249.pdf",
+        "office_bioguide": "J000307"
       }
     ],
     "late-ai-stock-reports-by-member": [
@@ -595,6 +774,171 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "J000307-bills",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2026-05-12",
+        "last_day": "2026-06-08",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "J000307-defense-amendments",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Create a United States–Israel AI center.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "J000307-votes",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 2 yes, 0 no, 3 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "J000307-no-speeches",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "J000307-company-pacs",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $2,000 since January 2025, after returns: Google $2,000. Last payment: June 20, 2025.",
+        "count": "1",
+        "amount_usd": "2000.00",
+        "first_day": "2025-06-20",
+        "last_day": "2025-06-20",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "J000307-employees-of-21",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $30 of their own money since January 2025. The largest share came from people at Broadcom ($15). Last gift: May 27, 2025.",
+        "count": "4",
+        "amount_usd": "29.65",
+        "first_day": "2025-01-05",
+        "last_day": "2025-05-27",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "J000307-shares",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "J000307-trades",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 35 trades in 15 AI and chip companies: 18 purchases, 17 sales. Last trade: Nov. 19, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "35",
+        "first_day": "2023-11-10",
+        "last_day": "2026-11-19",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "J000307-late-reports",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "17 of these 35 trades were first reported more than 45 days after the trade, the limit in law. Last such report: Sept. 2, 2024. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "17",
+        "last_day": "2024-09-02",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      },
+      {
+        "row_id": "J000307-trips",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 3 trips since 2023, each traveler’s counted as one: 3 by staff of the office. Latest began July 8, 2026.",
+        "count": "3",
+        "first_day": "2025-05-28",
+        "last_day": "2026-07-08",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "J000307-office-tools",
+        "bioguide": "J000307",
+        "member_key": "james",
+        "member": "John James",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $1,479 for ChatGPT. Last payment: Sept. 23, 2026.",
+        "count": "13",
+        "amount_usd": "1479.49",
+        "first_day": "2025-12-30",
+        "last_day": "2026-09-23",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "james",
@@ -628,51 +972,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "41035770.44",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "John James",
-        "bioguide": "J000307",
-        "member_key": "james",
-        "chamber": "House",
-        "state": "MI",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "5",
-        "usd": "3250.00",
-        "open": "#/network/J000307",
-        "note": "5 of the 111 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "John James",
-        "bioguide": "J000307",
-        "member_key": "james",
-        "chamber": "House",
-        "state": "MI",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "106",
-        "usd": "41035770.44",
-        "open": "#/network/J000307?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "John James",
-        "bioguide": "J000307",
-        "member_key": "james",
-        "chamber": "House",
-        "state": "MI",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/james?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

@@ -33,11 +33,11 @@ All 8 rows.
 
 | row_key | group | outcome | laws | sentences | note |
 | --- | --- | --- | --- | --- | --- |
-| law\|In the first version | Sentences in the laws | In the first version | 346 | 1362 | Word for word, apart from case, punctuation and section numbers. |
-| law\|Changed from an earlier version | Sentences in the laws | Changed from an earlier version | 346 | 794 | At least half of its groups of three words stood in one sentence of an earlier version. |
-| law\|New in a later version | Sentences in the laws | New in a later version | 346 | 1141 | Less than half of it stood in any earlier version. |
-| law\|From an older law | Sentences in the laws | From an older law | 346 | 74 | An older law of the same place that this site holds already has it. |
-| law\|Cannot be told | Sentences in the laws | Cannot be told | 346 | 97 | The section changes an old law, and the saved text does not show which words are struck. |
-| first\|Still in the law | Sentences in the first versions | Still in the law | 290 | 1420 | Word for word, also inside a longer sentence. |
-| first\|Still there with changes | Sentences in the first versions | Still there with changes | 290 | 525 | At least half alike to a sentence of the law. |
-| first\|Gone | Sentences in the first versions | Gone | 290 | 833 | Less than half alike to any sentence of the law. |
+| law\|In the first version | Sentences in the laws | In the first version | 341 | 1316 | Word for word, apart from case, punctuation and section numbers. |
+| law\|Changed from an earlier version | Sentences in the laws | Changed from an earlier version | 341 | 796 | At least half of its groups of three words stood in one sentence of an earlier version. |
+| law\|New in a later version | Sentences in the laws | New in a later version | 341 | 1122 | Less than half of it stood in any earlier version. |
+| law\|From an older law | Sentences in the laws | From an older law | 341 | 74 | An older law of the same place that this site holds already has it. |
+| law\|Cannot be told | Sentences in the laws | Cannot be told | 341 | 96 | The section changes an old law, and the saved text does not show which words are struck. |
+| first\|Still in the law | Sentences in the first versions | Still in the law | 285 | 1373 | Word for word, also inside a longer sentence. |
+| first\|Still there with changes | Sentences in the first versions | Still there with changes | 285 | 531 | At least half alike to a sentence of the law. |
+| first\|Gone | Sentences in the first versions | Gone | 285 | 868 | Less than half alike to any sentence of the law. |

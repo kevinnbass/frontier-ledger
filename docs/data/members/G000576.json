@@ -52,6 +52,64 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7997",
+        "congress": "119",
+        "bill": "H.R. 7997",
+        "bioguide": "G000576",
+        "member": "Glenn Grothman",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-19",
+        "title": "Research and Oversight of AI in Courts Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "G000576",
+        "member": "Glenn Grothman",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-04-10",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR3559",
+        "congress": "116",
+        "bill": "H.R. 3559",
+        "bioguide": "G000576",
+        "member": "Glenn Grothman",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2020-03-09",
+        "title": "Secure E-Waste Export and Recycling Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "G000576",
+        "member": "Glenn Grothman",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-03-15",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -411,6 +469,114 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077401.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000576-bills",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-05-19",
+        "last_day": "2026-05-19",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000576-votes",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "G000576-no-speeches",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000576-company-pacs",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $1,500 since January 2025: Dell $1,500. Last payment: July 14, 2026.",
+        "count": "1",
+        "amount_usd": "1500.00",
+        "first_day": "2026-06-24",
+        "last_day": "2026-07-14",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000576-employees-of-21",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at Walmart, 1 of the 21 large employers counted here, gave this member’s own committees $375 of their own money since January 2025. Last gift: March 1, 2026.",
+        "count": "1",
+        "amount_usd": "375.00",
+        "first_day": "2025-01-01",
+        "last_day": "2026-03-01",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000576-anthropic-lobbyists",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $500 of their own money to committees linked to this member on June 9, 2026.",
+        "count": "1",
+        "amount_usd": "500.00",
+        "first_day": "2026-06-09",
+        "last_day": "2026-06-09",
+        "table": "contributions",
+        "page": "#/member/grothman"
+      },
+      {
+        "row_id": "G000576-shares",
+        "bioguide": "G000576",
+        "member_key": "grothman",
+        "member": "Glenn Grothman",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-03",
+        "last_day": "2026-08-03",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "grothman",
@@ -444,36 +610,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Glenn Grothman",
-        "bioguide": "G000576",
-        "member_key": "grothman",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "3",
-        "usd": "1500.00",
-        "open": "#/network/G000576?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Glenn Grothman",
-        "bioguide": "G000576",
-        "member_key": "grothman",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/member/grothman?view=records&by=lobbyist"
       }
     ],
     "seats": [

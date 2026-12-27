@@ -6,7 +6,7 @@ One row is: One law that mentions AI, with its final text compared with the firs
 
 Note: State and federal laws with two versions or more in a proven order. A sentence is a sentence or numbered part that names AI or a use of it. Large acts on many subjects are marked: leave them out for the numbers of the page.
 
-- Rows: 448
+- Rows: 443
 - CSV: [ai-law-first-versions.csv](ai-law-first-versions.csv)
 - Key: `bill_key`
 - Shown on the site at: `#/analysis/ai-laws-words-that-came-later`
@@ -16,7 +16,7 @@ Note: State and federal laws with two versions or more in a proven order. A sent
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bill_key | state-ai-measures | measure_key | 418 | 30 |
+| bill_key | state-ai-measures | measure_key | 413 | 30 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | place | string | State, or Congress. |
 | bill | string | Number and session. |
 | title | string | Title as printed. |
-| large_act | string | yes for a budget, defense or like act on many subjects. 316 of the laws are also on this site’s list of state laws with a part on AI. |
+| large_act | string | yes for a budget, defense or like act on many subjects. 311 of the laws are also on this site’s list of state laws with a part on AI. |
 | being_checked | string | yes if the page of this bill is still being checked by a person. The line then has no name and no address and serves the counts only. |
 | how_it_began | string | AI bill from the start (three or more sentences on AI in the first version); One or two sentences on AI at first; AI not named at first; AI bill, text later replaced; First text given up (only a statement of intent, or a text later dropped for another; read by eye). |
 | first_version_day | date | Day of the step that made the first version. Blank if not proven. |
@@ -50,7 +50,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 448 rows. The whole table is the CSV.
+First 20 of 443 rows. The whole table is the CSV.
 
 | bill_key | place | bill | title | large_act | being_checked | how_it_began | first_version_day | last_version_day | versions | ai_sentences | in_first_version | changed | new | older_law | cannot_be_told | share_in_first_version | first_version_ai_sentences | first_still_there | first_changed | first_gone | first_version_url | last_version_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -4,7 +4,7 @@ Table `texas-data-centers-by-name` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One name that stands as occupant in the Texas list, or was looked for there.
 
-Note: Counted by the words a printed name begins with. Zero means the name is not printed, not that the company uses no data center in Texas.
+Note: Counted by the words a printed name begins with. Zero means the name is not printed in that role, not that the company uses no data center in Texas.
 
 - Rows: 30
 - CSV: [texas-data-centers-by-name.csv](texas-data-centers-by-name.csv)
@@ -27,7 +27,7 @@ No joins are declared for this table.
 | began_this_year | integer | Those of them that began in 2026. |
 | in_any_role | integer | Registrations in force that print the name as occupant, owner or operator. These overlap: never add them. Blank for the last row. |
 | ended | integer | Ended registrations that print the name as occupant. |
-| names_printed | string | The occupant names counted, as printed. |
+| names_printed | string | The occupant names of the entries in force, as printed. Names that stand only in ended entries are not among them. |
 
 ## Rows
 

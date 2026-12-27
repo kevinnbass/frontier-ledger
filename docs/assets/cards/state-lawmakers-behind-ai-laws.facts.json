@@ -1,16 +1,16 @@
 {
  "card": "state-lawmakers-behind-ai-laws",
  "files_read": {
-  "data/tables/state-ai-law-lawmakers.csv": "2da4e38dd4b821a66427aeb058aee997a821b65bdf80eae4e12b5ccf39fbf2b5",
-  "data/tables/state-ai-laws.csv": "757f4b371907a7f6280c73629b66902db1d18e6030bc0b5df295f8af23da2d8f",
-  "data/tables/state-ai-law-sponsor-groups.csv": "4dc1dccff2a49f05055163a628de5a6c4cc267b99e411b230264935a69cddc7f",
-  "data/tables/state-ai-law-sponsors.csv": "2eac75a07bb73ff1d7575b97b86cc7754bdf99901ec5267d67ab6f6c260c6421"
+  "data/tables/state-ai-law-lawmakers.csv": "232828afaec63377d16c2a0bb1177685fa9315b587512862e8a9f79a346e890b",
+  "data/tables/state-ai-laws.csv": "8df61be3006b57ccb8b132773c92027858a9f0452526ff7a49e284d7b40040bc",
+  "data/tables/state-ai-law-sponsor-groups.csv": "dab6370c39d9772f98de03e16aec0d7e0347365c25a4536393333a72e4e5146d",
+  "data/tables/state-ai-law-sponsors.csv": "63077039064ee724ea7bfb92d3a42398dc7d6aeb02d48956602a82c193344e66"
  },
  "texts": [
   "State AI laws",
   "Katie Hester of Maryland is first sponsor of seven state AI laws, the most",
   "7",
-  "of the 380 state AI laws on this site’s list name Hester first",
+  "of the 375 state AI laws on this site’s list name Hester first",
   "State AI laws by first sponsor, five or more",
   "Katie Hester, Maryland (D)",
   "7",
@@ -22,7 +22,7 @@
   "5",
   "Steve Padilla, California (D)",
   "5",
-  "Bills and pages of the legislatures, read by Dec. 25, 2026. Of all 380, Democrats are first sponsors of 230, Republicans of 117, committees of 26.",
+  "Bills and pages of the legislatures, read by Dec. 25, 2026. Of all 375, Democrats are first sponsors of 226, Republicans of 117, committees of 26.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -47,9 +47,9 @@
    "arithmetic": "sum of laws over rows where {\"lawmaker_id\": \"maryland-katie-hester\"}"
   },
   "laws": {
-   "value": 380,
+   "value": 375,
    "format": "int",
-   "shown": "380",
+   "shown": "375",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -57,9 +57,9 @@
    "arithmetic": "sum of ai_laws over rows where {\"group\": \"All\"}"
   },
   "d": {
-   "value": 230,
+   "value": 226,
    "format": "int",
-   "shown": "230",
+   "shown": "226",
    "source": "state-ai-law-sponsor-groups",
    "rows": [
     "Democratic"
@@ -249,19 +249,15 @@
     "il-20252026-SB1507",
     "la-2026-HB459",
     "me-20252026-LD109",
-    "md-2026-SB198",
     "md-2025-HB738",
-    "md-2025-HB983",
     "md-2026-SB770",
     "md-2025-HB956",
     "md-2024-SB541",
     "md-2026-HB1473",
     "md-2024-HB1390",
     "md-2023-HB622",
-    "md-2025-SB685",
     "md-2025-HB1316",
     "md-2025-HB820",
-    "md-2025-HB782",
     "mn-20252026-HF3699",
     "mn-20232024-HF1370",
     "mt-2025-SB25",

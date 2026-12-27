@@ -38,6 +38,36 @@
         "first_signed": "2021-01-04"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-118-HR7891",
+        "congress": "118",
+        "bill": "H.R. 7891",
+        "bioguide": "P000197",
+        "member": "Nancy Pelosi",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-06-11",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR1",
+        "congress": "117",
+        "bill": "H.R. 1",
+        "bioguide": "P000197",
+        "member": "Nancy Pelosi",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-01-04",
+        "title": "For the People Act of 2021",
+        "on_ai": "yes"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -558,6 +588,124 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "P000197-bills",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "P000197-votes",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no, 2 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "P000197-no-speeches",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "P000197-joint-letters",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 2 joint letters or statements that name Anthropic. Latest: Sept. 15, 2026.",
+        "count": "2",
+        "first_day": "2025-11-26",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "P000197-company-pacs",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "P000197-employees-of-21",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 17 of the 21 large employers counted here gave this member’s own committees $14,387 of their own money since January 2025. The largest share came from people at Amazon ($2,688). Last gift: Nov. 23, 2026.",
+        "count": "17",
+        "amount_usd": "14386.50",
+        "first_day": "2025-01-01",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "P000197-shares",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 8 AI and chip companies, the family’s included.",
+        "count": "8",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "P000197-trades",
+        "bioguide": "P000197",
+        "member_key": "pelosi",
+        "member": "Nancy Pelosi",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 38 trades in 9 AI and chip companies: 22 purchases, 16 sales. Last trade: July 24, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "38",
+        "first_day": "2022-12-20",
+        "last_day": "2026-07-24",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "pelosi",
@@ -591,35 +739,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Nancy Pelosi",
-        "bioguide": "P000197",
-        "member_key": "pelosi",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "5",
-        "usd": "172500.00",
-        "open": "#/network/P000197"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Nancy Pelosi",
-        "bioguide": "P000197",
-        "member_key": "pelosi",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "2",
-        "open": "#/member/pelosi?view=public"
       }
     ],
     "two-companies-by-member": [

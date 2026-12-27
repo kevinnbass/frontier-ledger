@@ -21,6 +21,7 @@
 <style>body{font-family:Inter,Arial,sans-serif;color:#17252d;background:#faf9f5;max-width:1200px;margin:24px auto;padding:0 16px;line-height:1.45;overflow-wrap:anywhere}h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500}a{color:#be4426}nav a{margin-right:14px}dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 14px}dt{color:#58656b}dd{margin:0;min-width:0;overflow-wrap:anywhere}.note{color:#58656b}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;font-size:13px;overflow-wrap:normal}th,td{border:1px solid #d5d6d0;padding:3px 6px;text-align:left;vertical-align:top}th{background:#f1efe8}@media(max-width:560px){dl{display:block}dd{margin-bottom:10px}dt{font-size:.875rem}}</style></head><body>
 <nav><a href="../index.html#/analysis/giving-by-employer">Interactive page</a> <a href="index.html">All short analyses</a> <a href="../directory.html#studies">Text directory</a> <a href="../data/tables/giving-by-employer.csv">The table as CSV</a> <a href="../data/tables/giving-by-employer.md">What its columns mean</a> <a href="../llms.txt">llms.txt</a></nav>
 <p class="note">Giving by employer</p>
+<p class="note" id="question">Do people at OpenAI or at Anthropic give more to federal politics?</p>
 <h1>A donor’s two $12,500,000 gifts put OpenAI’s people ahead of Anthropic’s in federal giving</h1>
 <p>In a comparison of 21 employers, donors linked to OpenAI gave $26,534,391.02. Those linked to Anthropic gave $17,450,187.13 and those linked to Google gave $10,321,132.10. Each total reflects personal gifts after matched refunds.</p>
 <section id="figure"><h2>The eight largest totals for personal gifts, after matched refunds</h2>
@@ -63,7 +64,7 @@
 <section><h2>What this record does not show</h2>
 <p>The table groups donors’ own gifts by company. A name can appear more than once because the study distinguishes names by ZIP code and state. A shared name can also describe different people.</p>
 <p>Some records may be duplicates. The study could not match every refund. Its categories use the committee’s type when the study counted the gift, which can differ from its type on the gift date.</p>
-<p>The separate Anthropic ledger handles amendments, memo entries, duplicated receipts and refunds differently. The study documents the differences in its reconciliation. The page on giving over six elections has a lower sum for Anthropic, $17,440,413, partly because it leaves out gifts under $200 that ActBlue and WinRed passed on.</p>
+<p>The separate Anthropic ledger handles amendments, memo entries, duplicated receipts and refunds differently. The study documents the differences in its reconciliation. The page on giving over six elections has a lower sum for Anthropic, $17,434,672, partly because it leaves out gifts under $200 that ActBlue and WinRed passed on.</p>
 <p>Only a second employer among the 21 was looked for. A gift whose committee names an employer outside them can still count under the one the passing service names.</p>
 <p>The study is by the publisher of this site.</p>
 </section>
@@ -87,7 +88,7 @@
 <li><a href="index.html#elections">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
-<dt>lx_six</dt><dd>$17,440,413: usd of the one row where row_id is anthropic-2026 (employer-giving-by-election, 1 row)</dd>
+<dt>lx_six</dt><dd>$17,434,672: usd of the one row where row_id is anthropic-2026 (employer-giving-by-election, 1 row)</dd>
 <dt>lx_small</dt><dd>$200: the one match of /under (\$\d+) that/ in the dictionary&#39;s meaning of employer-giving-by-election.usd (employer-giving-by-election)</dd>
 <dt>employers</dt><dd>21: count of rows where category is ALL (giving-by-employer, 21 rows)</dd>
 <dt>first_employer</dt><dd>OpenAI: employer of the row at rank 1 by counted_once_usd, descending where category is ALL (giving-by-employer, 21 rows)</dd>

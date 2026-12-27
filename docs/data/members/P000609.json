@@ -50,6 +50,22 @@
         "export_signed": "1"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR6875",
+        "congress": "119",
+        "bill": "H.R. 6875",
+        "bioguide": "P000609",
+        "member": "Gary J. Palmer",
+        "party": "R",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-06",
+        "title": "AI OVERWATCH Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-energy-and-commerce",
@@ -356,6 +372,26 @@
         "also_data_centers": "false"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2025-12-16-pt1-PgH5927-P000609",
+        "date": "2025-12-16",
+        "date_label": "Dec. 16, 2025",
+        "section": "House floor",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "party": "R",
+        "state": "AL",
+        "seat": "R-AL",
+        "mentions": "1",
+        "topics": "power demand or supply only",
+        "quote": "“Manufacturing, industrial processing, and AI data centers all require affordable and abundant electricity that only comes from baseload and dispatchable resources.”",
+        "item_title": "POWER PLANT RELIABILITY ACT OF 2025",
+        "page": "H5932",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-12-16/html/CREC-2025-12-16-pt1-PgH5927.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "P000609",
@@ -386,6 +422,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "P000609",
+        "office": "Gary J. Palmer",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "party": "R",
+        "state": "AL",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "1",
+        "paid_usd": "4070.40",
+        "openai_usd": "0.00",
+        "anthropic_usd": "4070.40",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "Claude",
+        "first_paid": "2026-08-12",
+        "last_paid": "2026-08-12"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "P000609",
@@ -408,6 +466,58 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075305.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500032965",
+        "traveler": "Terry Allen",
+        "traveler_role": "staff",
+        "office": "Gary Palmer",
+        "state": "AL",
+        "district": "06",
+        "sponsor": "Stanford University, programs on AI and technology",
+        "sponsor_kind": "University program",
+        "sponsor_as_listed": "Stanford University",
+        "program": "AI boot camp",
+        "place": "Palo Alto, CA",
+        "start": "2025-08-11",
+        "end": "2025-08-14",
+        "days": "4",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500032965.pdf",
+        "office_bioguide": "P000609"
+      },
+      {
+        "form_id": "500031340",
+        "traveler": "Terry Allen",
+        "traveler_role": "staff",
+        "office": "Gary Palmer",
+        "state": "AL",
+        "district": "06",
+        "sponsor": "Innovative Future Collective",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Innovative Future Collective Inc.",
+        "program": "AI learning trip",
+        "place": "San Francisco, CA",
+        "start": "2025-06-16",
+        "end": "2025-06-18",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "1052.53",
+        "lodging_usd": "915.66",
+        "meals_usd": "351.65",
+        "other_usd": "100.00",
+        "traveler_usd": "2419.84",
+        "family_usd": "0.00",
+        "on_travel_page": "no",
+        "form_text": "pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031340.pdf",
+        "office_bioguide": "P000609"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "latta-matsui-oncd-20260513",
@@ -420,6 +530,128 @@
         "chamber": "House",
         "party": "R",
         "november_roster": "true"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "P000609-bills",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "P000609-votes",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "P000609-speeches-on-data-centers",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Dec. 16, 2025.",
+        "count": "1",
+        "first_day": "2025-12-16",
+        "last_day": "2025-12-16",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "P000609-joint-letters",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: May 13, 2026.",
+        "count": "1",
+        "first_day": "2026-05-13",
+        "last_day": "2026-05-13",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "P000609-company-pacs",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $6,500 since January 2025: SpaceX $5,000, Microsoft $1,500. Last payment: June 25, 2026.",
+        "count": "2",
+        "amount_usd": "6500.00",
+        "first_day": "2025-04-22",
+        "last_day": "2026-06-25",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "P000609-shares",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-04-15",
+        "last_day": "2026-04-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "P000609-trips",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 2 trips since 2023, each traveler’s counted as one: 2 by staff of the office. Latest began Aug. 11, 2025.",
+        "count": "2",
+        "first_day": "2025-06-16",
+        "last_day": "2025-08-11",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "P000609-office-tools",
+        "bioguide": "P000609",
+        "member_key": "palmer",
+        "member": "Gary J. Palmer",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $4,070 for Claude. Last payment: Aug. 12, 2026.",
+        "count": "1",
+        "amount_usd": "4070.40",
+        "first_day": "2026-08-12",
+        "last_day": "2026-08-12",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -453,34 +685,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Gary J. Palmer",
-        "bioguide": "P000609",
-        "member_key": "palmer",
-        "chamber": "House",
-        "state": "AL",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/palmer?view=bills"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Gary J. Palmer",
-        "bioguide": "P000609",
-        "member_key": "palmer",
-        "chamber": "House",
-        "state": "AL",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/palmer?view=public"
       }
     ],
     "seats": [

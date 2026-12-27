@@ -4,7 +4,7 @@ Table `texas-data-centers` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One registration in the Texas Comptroller’s list of data centers with a state sales tax break.
 
-Note: Count rows with state “in force”. They are entries, not data centers: a site can have several rows, and a data center that moved to the program for large projects has two. The list prints no sums and no address. Read on December 25, 2026.
+Note: Count rows with state “in force”. They are entries, not data centers: a site can have several rows, and a data center that moved to the program for large projects has two. The list has no column for sums or addresses. Read on December 25, 2026.
 
 - Rows: 236
 - CSV: [texas-data-centers.csv](texas-data-centers.csv)
@@ -34,7 +34,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | ends_label | string | That day in words. |
 | state | string | ended: an end date is printed and had come by the day the list was saved. in force: all others. |
 | state_label | string | That state as shown on the page. |
-| occupant | string | The one occupant, as printed: who has a contract to place equipment in the data center for its own use. |
+| occupant | string | The one occupant, as printed: the company that places equipment in the data center for its own use, by contract or as its owner and operator. |
 | owner | string | Owner or owners of the building as printed, with a semicolon between them. Blank where the list gives none. |
 | owner_label | string | The first of them and the number of the others. |
 | operator | string | Operator or operators as printed: who controls access to the data center. |

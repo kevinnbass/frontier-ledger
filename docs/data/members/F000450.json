@@ -38,6 +38,78 @@
         "first_signed": "2020-12-31"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-116-HR336",
+        "congress": "116",
+        "bill": "H.R. 336",
+        "bioguide": "F000450",
+        "member": "Virginia Foxx",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-05-15",
+        "title": "Strengthening America’s Security in the Middle East Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "F000450",
+        "member": "Virginia Foxx",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-10",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR12",
+        "congress": "116",
+        "bill": "H.R. 12",
+        "bioguide": "F000450",
+        "member": "Virginia Foxx",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2020-12-31",
+        "title": "CTF Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "F000450",
+        "member": "Virginia Foxx",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-06-21",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "F000450",
+        "member": "Virginia Foxx",
+        "party": "R",
+        "state": "NC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-06-27",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -408,6 +480,135 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076776.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500026746",
+        "traveler": "Mindy Barry",
+        "traveler_role": "staff",
+        "office": "Virginia Foxx",
+        "state": "NC",
+        "district": "05",
+        "sponsor": "Stanford University, programs on AI and technology",
+        "sponsor_kind": "University program",
+        "sponsor_as_listed": "Stanford University",
+        "program": "AI boot camp",
+        "place": "Stanford, CA",
+        "start": "2023-08-07",
+        "end": "2023-08-10",
+        "days": "4",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2023/500026746.pdf",
+        "office_bioguide": "F000450"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000450-bills",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000450-votes",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000450-no-speeches",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000450-company-pacs",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $12,000 since January 2025: SpaceX $10,000, Amazon $2,000. Last payment: Sept. 29, 2026.",
+        "count": "2",
+        "amount_usd": "12000.00",
+        "first_day": "2025-05-19",
+        "last_day": "2026-09-29",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000450-employees-of-21",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at JPMorgan Chase, 1 of the 21 large employers counted here, gave this member’s own committees $2,500 of their own money since January 2025. Last gift: Feb. 23, 2026.",
+        "count": "1",
+        "amount_usd": "2500.00",
+        "first_day": "2026-02-23",
+        "last_day": "2026-02-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000450-shares",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "F000450-trips",
+        "bioguide": "F000450",
+        "member_key": "foxx",
+        "member": "Virginia Foxx",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Aug. 7, 2023.",
+        "count": "1",
+        "first_day": "2023-08-07",
+        "last_day": "2023-08-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "foxx",
@@ -441,22 +642,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Virginia Foxx",
-        "bioguide": "F000450",
-        "member_key": "foxx",
-        "chamber": "House",
-        "state": "NC",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/network/F000450?by=t4b"
       }
     ],
     "seats": [

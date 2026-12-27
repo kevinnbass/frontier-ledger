@@ -23,8 +23,8 @@ No joins are declared for this table.
 | group_id | id | Short key of the row. |
 | kind | string | size (number of employees), industry or state. Firms are in one row of each kind: never add across kinds. |
 | group | string | The size class, industry or state. |
-| code | string | The bureau’s code of the group. XX: firms in more than one industry or state, which are in no single industry or state row. |
-| use_pct | number | Share that used AI in the newest round, Nov. 30 to Dec. 13, 2026. Blank where the bureau held it back, in percent, as the bureau prints it. |
+| code | string | The bureau’s code of the group. XX: firms in more than one broad industry or state, which are in no single industry or state row. |
+| use_pct | number | Share that used AI, by the newest round: answers from Nov. 30 to Dec. 13, 2026, about Nov. 16 to 29. Blank where the bureau held it back, in percent, as the bureau prints it. |
 | use_label | string | That share in words. |
 | use_se | number | The bureau’s standard error of that share, in percentage points. |
 | use_se_label | string | That standard error in words. |

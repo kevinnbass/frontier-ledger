@@ -30,7 +30,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | member_key | id | Member key used in this site’s addresses. Blank for people not on the roster. |
 | member | string | Name of the member. |
 | party | string | Party printed on the roll. D means Democrat, R Republican and I independent. |
-| state | string | State printed on the roll. The Clerk uses XX for the Northern Mariana Islands. |
+| state | string | State or territory of the member. For delegates the House Clerk prints XX; this table prints their own place, such as DC or PR. |
 | chamber | string | House or Senate on the day of the vote. |
 | vote_date | date | Day of the vote. |
 | scope | string | main for a vote on one whole bill, part for an amendment or a group of bills. |

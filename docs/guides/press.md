@@ -10,12 +10,16 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 ### [Coded statements on the Alice Huang spy claim: about one in eight states it flatly](https://kevinnbass.github.io/frontier-ledger/analysis/huang-spy-claim-stated.html)
 
+Question: How often is the spy claim about Alice Huang stated as fact?
+
 A study by this site's author, coded by automated readers, sorts 7,333 statements. It counts 938 that state the claim flatly, 2,606 that hedge it and 1,544 that dispute it or relay a denial. A count of statements says nothing about whether the claim is true.
 
 - [huang-claims-by-day](https://kevinnbass.github.io/frontier-ledger/data/tables/huang-claims-by-day.md): One day and coding of statements on two Alice Huang claims. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/huang-claims-by-day.csv), 1028 rows)
 - [huang-claims-stance-check](https://kevinnbass.github.io/frontier-ledger/data/tables/huang-claims-stance-check.md): One of 120 coded statements, read again. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/huang-claims-stance-check.csv), 120 rows)
 
 ### [In 11 Times reports studied, the spy claim is attributed 30 times, none on the record](https://kevinnbass.github.io/frontier-ledger/analysis/times-spy-claim-sourcing.html)
+
+Question: Does the Times name its sources for the claim about Alice Huang?
 
 A study by this site's author of 11 of the paper's reports on Jensen Huang counts each place where the paper says where the claim that Alice Huang worked for Chinese intelligence comes from. 23 have nobody on the record; 7 cite the paper itself.
 
@@ -24,11 +28,15 @@ A study by this site's author of 11 of the paper's reports on Jensen Huang count
 
 ### [What supports 69 claims in a Times story on Nvidia?](https://kevinnbass.github.io/frontier-ledger/analysis/times-influence-claims-checked.html)
 
+Question: What supports the 69 claims in a Times story on Nvidia’s influence?
+
 An automated study by this site’s author put 17 claims in its named-source category and 8 in its public-record category. It classified 15 others as events documented in the record but with Nvidia’s role unresolved.
 
 - [times-influence-claims](https://kevinnbass.github.io/frontier-ledger/data/tables/times-influence-claims.md): One claim in an automated study of a New York Times article on Nvidia. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/times-influence-claims.csv), 69 rows)
 
 ### [A study classifies a Times headline about Nvidia as a question](https://kevinnbass.github.io/frontier-ledger/analysis/times-headline-and-text.html)
+
+Question: Is the Times headline about Nvidia a statement or a question?
 
 Of five statements near the top about the intelligence allegation, the study, by this site’s author, marked three as hedged and two as context.
 
@@ -36,11 +44,15 @@ Of five statements near the top about the intelligence allegation, the study, by
 
 ### [88% of Coefficient Giving’s AI journalism money went to the Tarbell Center: $22.1 million of $25.2 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-journalism-money.html)
 
+Question: Who gets Coefficient Giving’s awards for AI journalism?
+
 The money is counted as the funder listed it on Dec. 18, 2026. Tarbell places reporters in newsrooms and pays them. Five of the eight recipients here, Tarbell among them, say publicly that funders have no say in their journalism, on their sites as read on Dec. 23, 2026.
 
 - [ai-journalism-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-journalism-grants.md): One grant, payment, pledge or gift for journalism about AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-journalism-grants.csv), 31 rows)
 
 ### [Tarbell appeared on every story page read at two newsrooms and none at four](https://kevinnbass.github.io/frontier-ledger/analysis/tarbell-by-newsroom.html)
+
+Question: How often do newsrooms name Tarbell on its fellows’ stories?
 
 The study found Tarbell in visible text on 438 of 1,426 story pages across 13 newsrooms, counting each fellow’s byline separately.
 

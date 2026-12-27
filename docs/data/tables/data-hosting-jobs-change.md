@@ -21,7 +21,7 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | area_code | id | Area code of the Bureau. |
-| state | string | State or territory. |
+| state | string | Name of the state, the District of Columbia, Puerto Rico or the Virgin Islands. |
 | jobs_2023 | integer | Jobs in 2023. Blank where held back. |
 | jobs_2025 | integer | Jobs in 2025. Blank where held back. |
 | change | integer | Jobs in 2025 less jobs in 2023. Blank where one is held back. |
@@ -77,7 +77,7 @@ All 53 rows.
 | 72000 | Puerto Rico | 2613 | 2328 | -285 | 2,613 | 2,328 | 2328 | −285 | $61,901 | 61901 | 54 | no | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
 | 31000 | Nebraska | 2175 | 2196 | 21 | 2,175 | 2,196 | 2196 | +21 | $128,649 | 128649 | 468 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
 | 33000 | New Hampshire | 1791 | 2070 | 279 | 1,791 | 2,070 | 2070 | +279 | $158,851 | 158851 | 417 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
-| 11000 | District of Columbia, not unknown | 1781 | 1653 | -128 | 1,781 | 1,653 | 1653 | −128 | $258,622 | 258622 | 562 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
+| 11000 | District of Columbia | 1781 | 1653 | -128 | 1,781 | 1,653 | 1653 | −128 | $258,622 | 258622 | 562 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
 | 40000 | Oklahoma | 2051 | 1652 | -399 | 2,051 | 1,652 | 1652 | −399 | $102,501 | 102501 | 614 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
 | 28000 | Mississippi | 1011 | 1312 | 301 | 1,011 | 1,312 | 1312 | +301 | $82,376 | 82376 | 290 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |
 | 16000 | Idaho | 1157 | 1309 | 152 | 1,157 | 1,309 | 1309 | +152 | $160,177 | 160177 | 786 | yes | https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv |

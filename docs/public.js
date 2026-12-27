@@ -65,8 +65,16 @@ function billsPage(){
     note(lawTitleRule+' A bill that had not become law when its Congress ended would have to be introduced again. '+link('methodology','How bills are chosen','textlink',{section:'laws'})+'.')+
     note('Bills and their status are as of '+longDate(billFile.fetched)+'.'+(laws.some(b=>b.id==='119-s6088')||!briefIs('how-the-chip-bill-passed')?'':' S. 6088, which passed both chambers by December 21, 2026 and took up parts of several chip bills listed here, is not in the list yet: '+link('analysis/how-the-chip-bill-passed','how it passed','textlink')+'.')+
       (briefIs('ai-bills-since-2013')?' This list goes by titles. A count by what the bills say finds more: '+link('analysis/ai-bills-since-2013','AI bills since 2013','textlink')+'.':''))+
+    (plainPages?note(`This list goes by titles. <a class="textlink" href="./bills/index.html">AI bills by what their text says</a>: one plain page a bill, in the order of how far each got.`):'')+
     (topic==='named'?info(billCaution):''));
 }
+// The plain pages of the AI bills (tools/bill_pages.py). The one-file copy of the site does not hold them.
+const plainPages=billFile.plain&&!window.ledgerDirectory?billFile.plain:null;
+const plainLess=new Set((plainPages?.without||'').split(' '));
+const plainBill=b=>!plainPages||plainLess.has(b.id)?'':note(`<a class="textlink" href="./bills/${esc(b.id)}.html">${esc(b.bill)} on one plain page</a>: where it stands, sponsors, votes, other versions, who supports or opposes it, lobbying reports and cost.`);
+const plainFound=q=>{const hits=plainPages?plainPages.more.filter(([id,bill,name])=>matches(norm(id+' '+bill+' '+name),q)):[];
+  return searchSection('More AI bills, by what their text says',hits,([id,bill,name])=>found('./bills/'+id+'.html',bill+' · '+name,congressName(id.split('-')[0]),'book'),'',q,3)+
+    (hits.length>3?note(`<a class="textlink" href="./bills/index.html">All AI bills on plain pages</a>`):'');};
 function billPage(b){
   if(!b)return missing('bill','bills');
   const unnamed=!b.official&&!b.also, study=b.study;
@@ -87,6 +95,7 @@ function billPage(b){
     return formerIndex.has(r.b)?anchor(href('network/'+r.b),text+icon('next',16)):`<div class="plain-line">${text}</div>`;
   }).join('')}</div>`,!serving.length):'';
   return container(bread([['bills','Bills'],[null,b.bill]])+headline(b.bill+'  /  '+congressName(b.congress),unnamed?b.bill:b.title,intro,[external(billUrl(b),'Congress.gov','btn primary'),shared()])+wordsLink('us-'+b.id.toUpperCase())+comp+
+    plainBill(b)+
     fieldList([['Full title',unnamed?'':b.official||b.also],['Also titled',b.official?b.also:''],...(study?.part_title?[['Title of one part',study.part_title]]:[]),['Status',[lawSteps[b.step],b.law,date(b.when)].filter(Boolean).join(' · ')],['Latest action',date(b.last[0])+' · '+b.last[1]],['Policy area',b.area],['Why it is listed',why]])+
     billContext(b)+(study?band('Reports naming this bill')+reportLinks(study)+note(billCaution):'')+
     band('Sponsor and cosponsors',caption(wordCount(b.cosponsors.length,'cosponsor')))+

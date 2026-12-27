@@ -1,0 +1,69 @@
+{"state": "DC", "name": "District of Columbia", "page": "https://kevinnbass.github.io/frontier-ledger/states/dc.html", "tables": {
+"state-ai-laws": [
+{"group": "State", "name": "District of Columbia", "bills_introduced": "5", "ai_laws": "0", "laws_from_an_earlier_text": "0"}
+],
+
+"state-ai-measures": [
+{"measure_key": "dc-20252026-B491", "state": "District of Columbia", "session": "26th Council Period (2025-2026)", "session_year": "2025", "number": "B491", "title": "Artificial Intelligence Literacy in Education Act of 2025", "kind": "Bill", "about": "AI", "status": "In committee", "last_action_date": "2025-12-02", "read_on": "2026-12-01", "law_number": "", "subjects": "schools and universities", "broad_act": "", "counted_as": "dc-20252026-B491", "official_url": "https://lims.dccouncil.gov/Legislation/B26-0491", "first_sponsor": "Brooke Pinto"},
+{"measure_key": "dc-20252026-B329", "state": "District of Columbia", "session": "26th Council Period (2025-2026)", "session_year": "2025", "number": "B329", "title": "Campaign Finance Modernization Amendment Act of 2025", "kind": "Bill", "about": "AI", "status": "In committee", "last_action_date": "2025-09-17", "read_on": "2026-12-01", "law_number": "", "subjects": "", "broad_act": "", "counted_as": "dc-20252026-B329", "official_url": "https://dccouncil.gov/week-7-14-7-18-2025", "first_sponsor": "Charles Allen"}
+],
+
+"attorney-general-ai-signers": [
+{"act_id": "ntia-2023", "state": "District of Columbia", "date": "2023-06-12"},
+{"act_id": "children-2023", "state": "District of Columbia", "date": "2023-09-05"},
+{"act_id": "calls-2024", "state": "District of Columbia", "date": "2024-01-16"},
+{"act_id": "state-laws-may-2025", "state": "District of Columbia", "date": "2025-05-16"},
+{"act_id": "state-laws-nov-2025", "state": "District of Columbia", "date": "2025-11-25"},
+{"act_id": "chatbots-dec-2025", "state": "District of Columbia", "date": "2025-12-09"},
+{"act_id": "meta-ads-2025", "state": "District of Columbia", "date": "2025-12-17"},
+{"act_id": "fcc-2025", "state": "District of Columbia", "date": "2025-12-17"},
+{"act_id": "grok-2026", "state": "District of Columbia", "date": "2026-01-23"},
+{"act_id": "ftc-accuracy-2026", "state": "District of Columbia", "date": "2026-07-31"},
+{"act_id": "congress-rules-2026", "state": "District of Columbia", "date": "2026-09-23"},
+{"act_id": "character-notice-2026", "state": "District of Columbia", "date": "2026-10-14"},
+{"act_id": "character-objection-2026", "state": "District of Columbia", "date": "2026-11-20"},
+{"act_id": "character-order-2026", "state": "District of Columbia", "date": "2026-12-22"}
+],
+
+"attorney-general-ai-acts": [
+{"act_id": "character-order-2026", "date": "2026-12-22", "kind": "Settlement or agreement", "companies": "Character.AI; Smirks and Pangs Acquisition LLC", "what": "Buyer agrees to privacy and safety terms for Character.AI’s users.", "status": "In a sale order of the bankruptcy court.", "source_url": "https://www.doj.state.or.us/wp-content/uploads/2026/12/Character-AI_Sale_Order_with_Exhibits_A-C_12-22-26.pdf"},
+{"act_id": "character-objection-2026", "date": "2026-11-20", "kind": "Joint court filing", "companies": "Character.AI; Smirks and Pangs Acquisition LLC", "what": "Objects to the sale of Character.AI with its users’ chats.", "status": "", "source_url": "https://www.doj.state.or.us/wp-content/uploads/2026/11/The-Coalition-of-States-Objection-to-the-Debtors-Additional-Stalking-Horse-Sale.pdf"},
+{"act_id": "character-notice-2026", "date": "2026-10-14", "kind": "Joint court filing", "companies": "Character.AI", "what": "Tells the bankruptcy court which protections the states ask of any buyer of Character.AI.", "status": "", "source_url": "https://ag.ny.gov/sites/default/files/court-filings/alaska-et-al-v-characters-technologies-inc-notice-of-interest-2026.pdf"},
+{"act_id": "congress-rules-2026", "date": "2026-09-23", "kind": "Joint letter", "companies": "", "what": "Asks Congress for safety rules on the most advanced AI, without blocking state laws.", "status": "", "source_url": "https://ag.ny.gov/sites/default/files/letters/federal-ai-regulation-letter-2026.pdf"},
+{"act_id": "ftc-accuracy-2026", "date": "2026-07-31", "kind": "Joint letter", "companies": "", "what": "Asks the Federal Trade Commission to drop a policy statement on AI accuracy.", "status": "", "source_url": "https://www.doj.state.or.us/wp-content/uploads/2026/08/MA-AGO-FTC-AI-Accuracy-Comment.pdf"},
+{"act_id": "grok-2026", "date": "2026-01-23", "kind": "Joint letter", "companies": "xAI and SpaceX", "what": "Demands that xAI stop Grok from making sexual images without consent.", "status": "", "source_url": "https://ag.ny.gov/sites/default/files/letters/multistate-letter-to-xai-letters-2026.pdf"},
+{"act_id": "meta-ads-2025", "date": "2025-12-17", "kind": "Joint letter", "companies": "Meta", "what": "Asks Meta to act on misleading AI ads for weight-loss drugs.", "status": "", "source_url": "https://www.attorneygeneral.gov/wp-content/uploads/Ltr-to-Meta-re-GLP-w-AG-office-seals_compressed.pdf"},
+{"act_id": "fcc-2025", "date": "2025-12-17", "kind": "Joint letter", "companies": "", "what": "Tells the telephone regulator it cannot cancel state AI laws.", "status": "", "source_url": "https://oag.ca.gov/system/files/attachments/press-docs/FCC%20Reply%20Comment%20on%20A.pdf"},
+{"act_id": "chatbots-dec-2025", "date": "2025-12-09", "kind": "Joint letter", "companies": "Anthropic; Apple; Chai AI; Character.AI; Google; Luka and Replika; Meta; Microsoft; Nomi AI; OpenAI; Perplexity; xAI and SpaceX", "what": "Demands safeguards against flattering and delusional chatbot answers.", "status": "", "source_url": "https://ag.ny.gov/sites/default/files/letters/ai-multistate-letter-letters-2025.pdf"},
+{"act_id": "state-laws-nov-2025", "date": "2025-11-25", "kind": "Joint letter", "companies": "", "what": "Asks Congress not to block state AI laws.", "status": "", "source_url": "https://ag.ny.gov/sites/default/files/letters/letter-to-congress-ai-moratorium-letters-2025.pdf"},
+{"act_id": "state-laws-may-2025", "date": "2025-05-16", "kind": "Joint letter", "companies": "", "what": "Asks Congress not to stop states from enforcing AI laws for ten years.", "status": "", "source_url": "https://www.azag.gov/sites/default/files/2025-06/2025.05.15%20Letter%20to%20Congress%20re%20Proposed%20AI%20Preemption%20_FINAL%20%281%29.pdf"},
+{"act_id": "calls-2024", "date": "2024-01-16", "kind": "Joint letter", "companies": "", "what": "Asks the telephone regulator to treat AI voices as artificial voices under the robocall law.", "status": "", "source_url": "https://www.azag.gov/sites/default/files/2025-06/2024-01-16-Reply-Comment-of-State-AGs-FCC-AI-NOI.pdf"},
+{"act_id": "children-2023", "date": "2023-09-05", "kind": "Joint letter", "companies": "", "what": "Asks Congress for a commission on how AI is used to exploit children.", "status": "", "source_url": "https://www.azag.gov/sites/default/files/2025-06/54%20State%20AGs%20Urge%20Study%20of%20AI%20and%20Harmful%20Impacts%20on%20Children.pdf"},
+{"act_id": "ntia-2023", "date": "2023-06-12", "kind": "Joint letter", "companies": "", "what": "Asks a federal agency for AI rules based on risk, with testing.", "status": "", "source_url": "https://coag.gov/press-releases/6-13-23/"}
+],
+
+"ai-companies-in-state-registers": [
+{"state": "District of Columbia", "office": "Board of Ethics and Government Accountability", "anthropic": "not listed", "openai": "not compared", "google": "listed", "meta": "not compared", "microsoft": "not compared", "list_day": "2026-12-22", "register_url": "https://efiler.bega.dc.gov/LRRSearch"}
+],
+
+"state-ai-bill-registers": [
+{"state": "District of Columbia", "prints_bills": "yes", "ai_bills": "2", "clients": "23", "first_year": "2022", "last_year": "2023", "what": "Contacts with officials. Few entries name a bill."}
+],
+
+"data-hosting-jobs-change": [
+{"state": "District of Columbia", "jobs_2023_shown": "1,781", "jobs_2025_shown": "1,653", "change_shown": "−128", "jobs_2025": "1653", "file_url": "https://data.bls.gov/cew/data/api/2025/a/industry/518210.csv"}
+],
+
+"ai-member-votes": [
+{"vote_id": "house-2024-244", "member": "Eleanor Holmes Norton", "member_key": "", "party": "D", "state": "DC", "vote": "yes"},
+{"vote_id": "house-2024-243", "member": "Eleanor Holmes Norton", "member_key": "", "party": "D", "state": "DC", "vote": "yes"}
+],
+
+"ai-roll-call-votes": [
+{"vote_id": "house-2024-244", "vote_date": "2024-06-05", "chamber": "House", "bill": "H.R. 8580", "amendment": "H.Amdt. 956", "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2025", "yes_meant": "Raise and lower Veterans Affairs funding by $10 million, to back a study of AI in oversight and financial management.", "result": "Agreed to", "vote_url": "https://clerk.house.gov/evs/2024/roll244.xml"},
+{"vote_id": "house-2024-243", "vote_date": "2024-06-05", "chamber": "House", "bill": "H.R. 8580", "amendment": "H.Amdt. 955", "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2025", "yes_meant": "Raise and lower veterans’ benefits funding by $1 million, to back the use of AI to speed up claims.", "result": "Agreed to", "vote_url": "https://clerk.house.gov/evs/2024/roll243.xml"}
+],
+
+"ai-projects-asked-for": [
+{"fiscal_year": "2027", "project": "UDC Artificial Intelligence Workforce Training Facilities", "recipient": "University of the District of Columbia", "place": "Washington, DC", "state": "DC", "members": "Eleanor Norton", "senators": "", "asked_usd": "3200000.00", "house_bill_usd": "850000.00", "law_usd": "", "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx", "member_url": "https://norton.house.gov/community-project-funding-requests/committee-on-appropriations-1"}
+]}}

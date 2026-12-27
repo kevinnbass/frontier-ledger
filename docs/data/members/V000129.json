@@ -178,6 +178,106 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3854",
+        "congress": "119",
+        "bill": "H.R. 3854",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-06-09",
+        "title": "Modernizing All Veterans and Survivors",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5351",
+        "congress": "119",
+        "bill": "H.R. 5351",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-23",
+        "title": "NSF AI Education Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR4217",
+        "congress": "118",
+        "bill": "H.R. 4217",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-19",
+        "title": "Secure E-Waste Export and Recycling Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR6806",
+        "congress": "118",
+        "bill": "H.R. 6806",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-12-14",
+        "title": "Farm Tech Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8874",
+        "congress": "118",
+        "bill": "H.R. 8874",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2024-06-27",
+        "title": "Modernizing All Veterans and Survivors Claims Processing Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-03-15",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "V000129",
+        "member": "David G. Valadao",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-04-09",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -685,6 +785,53 @@
         "date": "2026-09-10"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1331/79",
+        "amendment": "1331",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "printed_name": "Valadao (CA)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Create a United States–Israel AI center",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GOTTHE_079_xml[17]230710103243143.pdf"
+      },
+      {
+        "row_id": "2023-666/21",
+        "amendment": "666",
+        "chamber": "House",
+        "fiscal_year": "2023",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "printed_name": "Valadao (CA)",
+        "place": "Joined",
+        "about_ai": "No",
+        "idea": "Let technology workers serve the government part time",
+        "result": "Allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GONTX_048_xml220705110705347.pdf"
+      },
+      {
+        "row_id": "2022-665/29",
+        "amendment": "665",
+        "chamber": "House",
+        "fiscal_year": "2022",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "printed_name": "Valadao (CA)",
+        "place": "Joined",
+        "about_ai": "No",
+        "idea": "Let technology workers serve the government part time",
+        "result": "Allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GONTX_017_xml210914124339118.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "V000129",
@@ -877,6 +1024,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "V000129",
+        "office": "David G. Valadao",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "party": "R",
+        "state": "CA",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "13",
+        "paid_usd": "275.60",
+        "openai_usd": "275.60",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2025-09-10",
+        "last_paid": "2026-09-08"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "V000129",
@@ -896,6 +1065,172 @@
         "report_date": "2026-05-15",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075195.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033379",
+        "traveler": "Andrew Renteria",
+        "traveler_role": "staff",
+        "office": "David Valadao",
+        "state": "CA",
+        "district": "22",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2026-01-07",
+        "end": "2026-01-10",
+        "days": "4",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "906.09",
+        "lodging_usd": "990.00",
+        "meals_usd": "237.50",
+        "other_usd": "149.00",
+        "traveler_usd": "2282.59",
+        "family_usd": "0.00",
+        "on_travel_page": "no",
+        "form_text": "pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033379.pdf",
+        "office_bioguide": "V000129"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "V000129-bills",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 3854, Modernizing All Veterans and Survivors (June 9, 2025).",
+        "count": "2",
+        "first_day": "2025-06-09",
+        "last_day": "2026-04-23",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "V000129-defense-amendments",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Create a United States–Israel AI center.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "V000129-votes",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "V000129-no-speeches",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "V000129-company-pacs",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 6 AI and technology companies paid this member’s own committees $35,500 since January 2025: Applied Intuition $10,000, SpaceX $10,000, Google $6,000 and 3 more. Last payment: July 2, 2026.",
+        "count": "6",
+        "amount_usd": "35500.00",
+        "first_day": "2025-02-11",
+        "last_day": "2026-07-02",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "V000129-employees-of-21",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 10 of the 21 large employers counted here gave this member’s own committees $6,843 of their own money since January 2025. The largest share came from people at Boeing ($2,510). Last gift: Oct. 27, 2026.",
+        "count": "10",
+        "amount_usd": "6843.19",
+        "first_day": "2025-01-28",
+        "last_day": "2026-10-27",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "V000129-shares",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "V000129-trips",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Jan. 7, 2026.",
+        "count": "1",
+        "first_day": "2026-01-07",
+        "last_day": "2026-01-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "V000129-office-tools",
+        "bioguide": "V000129",
+        "member_key": "valadao",
+        "member": "David G. Valadao",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $276 for ChatGPT. Last payment: Sept. 8, 2026.",
+        "count": "13",
+        "amount_usd": "275.60",
+        "first_day": "2025-09-10",
+        "last_day": "2026-09-08",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -931,36 +1266,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "11614009.41",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "David G. Valadao",
-        "bioguide": "V000129",
-        "member_key": "valadao",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "115",
-        "usd": "11614009.41",
-        "open": "#/network/V000129?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "David G. Valadao",
-        "bioguide": "V000129",
-        "member_key": "valadao",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/valadao?view=bills",
-        "note": "1 of the 3 bills that link opens are of this kind"
       }
     ],
     "seats": [

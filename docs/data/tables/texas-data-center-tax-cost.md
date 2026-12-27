@@ -25,7 +25,7 @@ No joins are declared for this table.
 | report_year | year | Year of the report. |
 | fiscal_year | year | State fiscal year. Fiscal 2027 runs from Sept. 1, 2026, to Aug. 31, 2027. |
 | estimate_usd | usd | State sales tax not collected on what data centers of both kinds buy, as estimated. The two reports estimate the same thing: never add them. |
-| all_exemptions_usd | usd | All sales tax exemptions in the same table of the report. |
+| all_exemptions_usd | usd | Total of the same table of sales tax exemptions. Exemptions the report marks “cbe”, cannot be estimated, are not in it. |
 | quote | string | The line of the report’s table, exact. |
 | all_quote | string | The line with the total, exact. |
 | source_url | url | Address of the paper. |

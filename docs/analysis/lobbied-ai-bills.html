@@ -21,6 +21,7 @@
 <style>body{font-family:Inter,Arial,sans-serif;color:#17252d;background:#faf9f5;max-width:1200px;margin:24px auto;padding:0 16px;line-height:1.45;overflow-wrap:anywhere}h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500}a{color:#be4426}nav a{margin-right:14px}dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 14px}dt{color:#58656b}dd{margin:0;min-width:0;overflow-wrap:anywhere}.note{color:#58656b}table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%;font-size:13px;overflow-wrap:normal}th,td{border:1px solid #d5d6d0;padding:3px 6px;text-align:left;vertical-align:top}th{background:#f1efe8}@media(max-width:560px){dl{display:block}dd{margin-bottom:10px}dt{font-size:.875rem}}</style></head><body>
 <nav><a href="../index.html#/analysis/lobbied-ai-bills">Interactive page</a> <a href="index.html">All short analyses</a> <a href="../directory.html#studies">Text directory</a> <a href="../data/tables/ai-chip-bill-lobbying.csv">The table as CSV</a> <a href="../data/tables/ai-chip-bill-lobbying.md">What its columns mean</a> <a href="../llms.txt">llms.txt</a></nav>
 <p class="note">AI bills in lobbying reports</p>
+<p class="note" id="question">How many AI and chip export bills do companies and groups lobby on?</p>
 <h1>Lobbying reports name 857 of 1,202 AI and chip export bills. Outside the large packages, data privacy leads</h1>
 <p>This site looked for the number of every AI and chip export bill since 2013 in the federal lobbying register, through the third quarter of 2026. A client is the company or group a report was filed for. A report names a bill. It need not show a side. A bill is on the list if any part of it deals with AI or with export controls that cover chips.</p>
 <section id="figure"><h2>Most clients, large packages left out</h2>
@@ -74,7 +75,7 @@
 <p class="note">The first 10 of 98 rows; the whole table: <a href="../data/tables/ai-chip-bill-lobbying.csv">CSV</a>, <a href="../data/tables/ai-chip-bill-lobbying.md">ai-chip-bill-lobbying</a>.</p>
 </section>
 <section><h2>What this record does not show</h2>
-<p>Only a printed bill number counts. A report that gives a title alone is missed, so the counts are low.</p>
+<p>Only a printed bill number counts. A report that gives a title alone is missed, so the counts are low. 35 of the 1,202 are resolutions, counted here as bills.</p>
 <p>A report counts for a bill of the same Congress if it was filed on or after the day the bill was introduced, even when the quarter it covers had already ended. So “First named” can show a quarter before the introduction.</p>
 <p>Bill numbers start again with each Congress, and some reports repeat a number from an earlier one. H.R. 8152, the privacy act of 2022, was the number of a chip export bill two years later. This site took out reports that print another act’s title or subject beside the number. It also took out most entries that speak of another Congress as well, and with them everything the client reported on that bill in that quarter. So some reports that do name the bill are missing. A bare number cannot be checked. Of the 5,997 pairs of a bill and a client outside the large packages, 140 rest on a number alone.</p>
 <p>Congress sometimes puts a new law into an old bill. Reports from before that change named the number for its earlier subject and are counted here. This affects mainly large bills. For H.R. 5009, which became the defense bill for Fiscal Year 2025, the reports on its earlier wildlife text are left out.</p>
@@ -101,6 +102,7 @@
 <li><a href="index.html#lobbying">All on this subject</a></li>
 </ul></section>
 <section><h2>How each figure was computed</h2><dl>
+<dt>resol</dt><dd>35: count of rows where bill contains Res. (ai-chip-bill-lobbying, 35 rows)</dd>
 <dt>fp</dt><dd>410: pages of the one row where measure_id is us-118-HR3935 (ai-chip-bill-lobbying, 1 row)</dd>
 <dt>lr</dt><dd>Dec. 23, 2026: the one match of /read on ([A-Z][a-z]+\.? \d+, \d{4})/ in the dictionary&#39;s meaning of ai-chip-bill-lobbying.kind (ai-chip-bill-lobbying)</dd>
 <dt>o1y</dt><dd>2022: introduced of the one row where measure_id is us-117-HR8152 (ai-chip-bill-lobbying, 1 row)</dd>

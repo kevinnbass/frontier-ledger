@@ -1,15 +1,15 @@
 {
  "card": "driverless-car-crash-reports",
  "files_read": {
-  "data/tables/driverless-crashes.csv": "ac44d20082397c8eb6a544170df21ef661b9e23473a792e961d6fa0e22c6ad4d",
-  "data/tables/crash-accounts-withheld.csv": "b2ecdfadf006662e5f98063a962a6ea428412b98f9ce50a8c06383d698aebd12",
-  "data/tables/waymo-california-trips-and-crashes.csv": "cacf838dc5e88410a0729a362a7d6fc16ac87a2932f673520906c511b777cc8e"
+  "data/tables/driverless-crashes.csv": "63910bcc3dbf34abe13abdd6ea935685784b31b58986be39f632d6c2bdb8c807",
+  "data/tables/crash-accounts-withheld.csv": "7af6ade08e1e78ef9500d946d0559278de1176296c5c5d97900acbf90d65a23a",
+  "data/tables/waymo-california-trips-and-crashes.csv": "0984defd1aecd02319e7b3c9956ddcf7d268121f81d59c610a328c08f3e10ab5"
  },
  "texts": [
   "Self-driving cars",
   "Self-driving cars: 3,454 crashes reported since 2021, 2,706 with a Waymo car",
   "2,706",
-  "reported crashes of Waymo cars. In 3 of them a person died. The reports do not say who was at fault",
+  "reported crashes of Waymo cars. In 3 of them a person died. The count does not say who was at fault",
   "33,301,183",
   "miles Waymo drove without a driver in California, July to September 2026. A year earlier: 17,015,324",
   "Crashes by year since July 2021, in reports received through Nov. 16, 2026. The reporting rule changed in June 2025",
@@ -6222,9 +6222,9 @@
    "arithmetic": "count of rows over rows where {\"highest_injury\": \"Death\"}"
   },
   "nb": {
-   "value": 2684,
+   "value": 2683,
    "format": "int",
-   "shown": "2,684",
+   "shown": "2,683",
    "source": "driverless-crashes",
    "rows": [
     "f40eedc64b5eedb",
@@ -7149,7 +7149,6 @@
     "67995a00fe2f70a",
     "65220d7e5c46082",
     "64eec7a9c95eea3",
-    "637407cf34fef53",
     "630575b09a9ac98",
     "608ecc65c5198ef",
     "5f6ab9bb9483f84",
@@ -20847,7 +20846,7 @@
     "Driver assistance: Nvidia",
     "Driver assistance: Volvo",
     "Driver assistance: Aptiv",
-    "Driver assistance: TuSimple",
+    "Driver assistance: Navistar",
     "Driver assistance: Mobileye",
     "Driver assistance: Latitude AI",
     "Driver assistance: Maserati",
@@ -20891,10 +20890,10 @@
     "Driverless: Daimler Trucks",
     "Driverless: PlusAI",
     "Driverless: Stack AV",
-    "Driverless: TuSimple",
     "Driverless: VinFast",
     "Driverless: Waabi",
     "Driverless: Ghost Autonomy",
+    "Driverless: Navistar",
     "Driverless: Nvidia",
     "Driverless: Oxbotica",
     "Driverless: Robotic Research",
@@ -20909,6 +20908,7 @@
     "Driverless: Lucid",
     "Driverless: Navya",
     "Driverless: Ohmio",
+    "Driverless: TuSimple",
     "Driverless: Volvo"
    ],
    "arithmetic": "largest of received_through"

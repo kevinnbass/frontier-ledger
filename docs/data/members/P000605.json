@@ -37,6 +37,92 @@
         "export_signed": "6"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-116-HR336",
+        "congress": "116",
+        "bill": "H.R. 336",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-02-14",
+        "title": "Strengthening America’s Security in the Middle East Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-12",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR3289",
+        "congress": "116",
+        "bill": "H.R. 3289",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-06-13",
+        "title": "Hong Kong Human Rights and Democracy Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-04-13",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-05-03",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR1771",
+        "congress": "113",
+        "bill": "H.R. 1771",
+        "bioguide": "P000605",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-05-24",
+        "title": "North Korea Sanctions Enforcement Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -474,6 +560,26 @@
         "archive_bytes": "1029917761"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-06-03-pt1-PgH3823-2-P000605",
+        "date": "2026-06-03",
+        "date_label": "June 3, 2026",
+        "section": "House floor",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "party": "R",
+        "state": "PA",
+        "seat": "R-PA",
+        "mentions": "8",
+        "topics": "China",
+        "quote": "“We will talk about facial recognition software, the kill switch in your car, automatic license plate reader cameras, central bank digital currency, and data centers.”",
+        "item_title": "REAFFIRM THE PRINCIPLES OF LIBERTY BY DISMANTLING THE SURVEILLANCE STATE",
+        "page": "H3824",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-06-03/html/CREC-2026-06-03-pt1-PgH3823-2.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "P000605",
@@ -864,6 +970,144 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10075876.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "P000605-bills",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "P000605-votes",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 2 yes, 4 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: AI for Main Street Act (Jan. 20, 2026); Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025); AI Training Act (Sept. 29, 2022).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "P000605-speeches-naming-companies",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 1 floor speech since January 2023: Microsoft. Latest: Sept. 3, 2025.",
+        "count": "1",
+        "first_day": "2025-09-03",
+        "last_day": "2025-09-03",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "P000605-speeches-on-data-centers",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: June 3, 2026.",
+        "count": "1",
+        "first_day": "2026-06-03",
+        "last_day": "2026-06-03",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "P000605-statements",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "5",
+        "section": "Words",
+        "kind": "statements",
+        "sentence": "1 statement about Anthropic or its chief, found by searches. Latest: June 5, 2025.",
+        "count": "1",
+        "first_day": "2025-06-05",
+        "last_day": "2025-06-05",
+        "table": "statements",
+        "page": "#/statements"
+      },
+      {
+        "row_id": "P000605-company-pacs",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $8,000 since January 2025: SpaceX $8,000. Last payment: Sept. 22, 2026.",
+        "count": "1",
+        "amount_usd": "8000.00",
+        "first_day": "2026-09-22",
+        "last_day": "2026-09-22",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "P000605-employees-of-21",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 12 of the 21 large employers counted here gave this member’s own committees $6,137 of their own money since January 2025. The largest share came from people at Anthropic ($3,500). Last gift: Oct. 30, 2026.",
+        "count": "12",
+        "amount_usd": "6137.23",
+        "first_day": "2025-02-03",
+        "last_day": "2026-10-30",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "P000605-anthropic-employees",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "One person who works at Anthropic gave $5,357 of their own money to committees linked to this member, shares of joint fundraising included, between May 4, 2026 and Sept. 30, 2026.",
+        "count": "2",
+        "amount_usd": "5357.14",
+        "first_day": "2026-05-04",
+        "last_day": "2026-09-30",
+        "table": "contributions",
+        "page": "#/member/perry"
+      },
+      {
+        "row_id": "P000605-shares",
+        "bioguide": "P000605",
+        "member_key": "perry",
+        "member": "Scott Perry",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-03",
+        "last_day": "2026-05-03",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "perry",
@@ -897,76 +1141,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "3741409.89",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Scott Perry",
-        "bioguide": "P000605",
-        "member_key": "perry",
-        "chamber": "House",
-        "state": "PA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "2",
-        "usd": "6000.00",
-        "open": "#/network/P000605",
-        "note": "2 of the 30 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Scott Perry",
-        "bioguide": "P000605",
-        "member_key": "perry",
-        "chamber": "House",
-        "state": "PA",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "28",
-        "usd": "3741409.89",
-        "open": "#/network/P000605?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Scott Perry",
-        "bioguide": "P000605",
-        "member_key": "perry",
-        "chamber": "House",
-        "state": "PA",
-        "party": "R",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Scott Perry",
-        "bioguide": "P000605",
-        "member_key": "perry",
-        "chamber": "House",
-        "state": "PA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "2",
-        "usd": "5357.14",
-        "open": "#/member/perry?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Scott Perry",
-        "bioguide": "P000605",
-        "member_key": "perry",
-        "chamber": "House",
-        "state": "PA",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Statements naming Anthropic",
-        "count": "1",
-        "open": "#/member/perry?view=public"
       }
     ],
     "seats": [

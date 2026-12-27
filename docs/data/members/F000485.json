@@ -74,6 +74,36 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3447",
+        "congress": "119",
+        "bill": "H.R. 3447",
+        "bioguide": "F000485",
+        "member": "Clay Fuller",
+        "party": "R",
+        "state": "GA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-02",
+        "title": "Chip Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "F000485",
+        "member": "Clay Fuller",
+        "party": "R",
+        "state": "GA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-08-13",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "2010854-1629",
@@ -163,6 +193,36 @@
         "vote": "yes",
         "vote_as_printed": "Yea",
         "yes_meant": "Require a license to export certain advanced computer chips to countries of concern."
+      }
+    ],
+    "ai-spending-new-congress": [
+      {
+        "member": "Clay Fuller",
+        "candidate_id": "H0GA14030",
+        "bioguide": "F000485",
+        "chamber": "House",
+        "state": "GA",
+        "district": "14",
+        "race": "H-GA-14",
+        "race_name": "Georgia House, district 14",
+        "party": "Republican",
+        "status": "Returning",
+        "in_congress_before": "yes",
+        "spending_was": "For the member",
+        "backed": "yes",
+        "for_usd": "686580.00",
+        "for_november_usd": "0.00",
+        "for_by": "American Mission $686,580",
+        "against_usd": "0.00",
+        "rivals_for_usd": "0.00",
+        "rivals_against_usd": "0.00",
+        "race_total_usd": "686580.00",
+        "first_spending": "2026-03-12",
+        "last_spending": "2026-04-02",
+        "november_margin_points": "17.5",
+        "november_band": "10 points or more",
+        "november_url": "https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+        "candidate_url": "https://www.fec.gov/data/candidate/H0GA14030/?cycle=2026"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -405,6 +465,96 @@
         "on_ai_committee": "no"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000485-bills",
+        "bioguide": "F000485",
+        "member_key": "fuller",
+        "member": "Clay Fuller",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000485-votes",
+        "bioguide": "F000485",
+        "member_key": "fuller",
+        "member": "Clay Fuller",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 1 recorded House vote on a whole bill about AI or chip exports: 1 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "1",
+        "first_day": "2026-12-21",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000485-no-speeches",
+        "bioguide": "F000485",
+        "member_key": "fuller",
+        "member": "Clay Fuller",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000485-company-pacs",
+        "bioguide": "F000485",
+        "member_key": "fuller",
+        "member": "Clay Fuller",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $12,500 since January 2025: SpaceX $12,500. Last payment: July 22, 2026.",
+        "count": "1",
+        "amount_usd": "12500.00",
+        "first_day": "2026-05-07",
+        "last_day": "2026-07-22",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000485-employees-of-21",
+        "bioguide": "F000485",
+        "member_key": "fuller",
+        "member": "Clay Fuller",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 7 of the 21 large employers counted here gave this member’s own committees $1,956 of their own money since January 2025. The largest share came from people at AT&T ($525). Last gift: Nov. 20, 2026.",
+        "count": "7",
+        "amount_usd": "1955.58",
+        "first_day": "2026-01-01",
+        "last_day": "2026-11-20",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000485-shares",
+        "bioguide": "F000485",
+        "member_key": "fuller",
+        "member": "Clay Fuller",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The House index held no yearly report for 2025, so these tables say nothing on shares.",
+        "count": "0",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "fuller",
@@ -438,36 +588,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Clay Fuller",
-        "bioguide": "F000485",
-        "member_key": "fuller",
-        "chamber": "House",
-        "state": "GA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "250.00",
-        "open": "#/network/F000485?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Clay Fuller",
-        "bioguide": "F000485",
-        "member_key": "fuller",
-        "chamber": "House",
-        "state": "GA",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "2",
-        "open": "#/member/fuller?view=bills",
-        "note": "2 of the 3 bills that link opens are of this kind"
       }
     ],
     "seats": [

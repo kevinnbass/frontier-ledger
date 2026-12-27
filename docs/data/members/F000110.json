@@ -74,6 +74,92 @@
         "rank_this_congress": "237"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1788",
+        "congress": "119",
+        "bill": "H.R. 1788",
+        "bioguide": "F000110",
+        "member": "Cleo Fields",
+        "party": "D",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-03-04",
+        "title": "Fair Grocery Pricing Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR2913",
+        "congress": "119",
+        "bill": "H.R. 2913",
+        "bioguide": "F000110",
+        "member": "Cleo Fields",
+        "party": "D",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-04",
+        "title": "Ukraine Support Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR4894",
+        "congress": "119",
+        "bill": "H.R. 4894",
+        "bioguide": "F000110",
+        "member": "Cleo Fields",
+        "party": "D",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-08-05",
+        "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6159",
+        "congress": "119",
+        "bill": "H.R. 6159",
+        "bioguide": "F000110",
+        "member": "Cleo Fields",
+        "party": "D",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-11-19",
+        "title": "AI for ALL Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7209",
+        "congress": "119",
+        "bill": "H.R. 7209",
+        "bioguide": "F000110",
+        "member": "Cleo Fields",
+        "party": "D",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-12-09",
+        "title": "TRAIN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9253",
+        "congress": "119",
+        "bill": "H.R. 9253",
+        "bioguide": "F000110",
+        "member": "Cleo Fields",
+        "party": "D",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-10-09",
+        "title": "Protect Working Musicians Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-financial-services",
@@ -463,6 +549,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074378.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033362",
+        "traveler": "Cheredith Rhone",
+        "traveler_role": "staff",
+        "office": "Cleo Fields",
+        "state": "LA",
+        "district": "06",
+        "sponsor": "Consumer Technology Association",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Consumer Technology Association",
+        "program": "CES trade show",
+        "place": "Las Vegas, NV",
+        "start": "2026-01-06",
+        "end": "2026-01-08",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033362.pdf",
+        "office_bioguide": "F000110"
+      }
+    ],
     "member-ai-trades-by-member": [
       {
         "bioguide": "F000110",
@@ -487,6 +597,126 @@
         "owner_not_stated": "192",
         "reports": "22",
         "kind_not_legible": "0"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000110-bills",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 5 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "5",
+        "first_day": "2025-03-04",
+        "last_day": "2026-12-09",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000110-votes",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000110-no-speeches",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000110-company-pacs",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000110-employees-of-21",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 12 of the 21 large employers counted here gave this member’s own committees $980 of their own money since January 2025. The largest share came from people at Meta ($225). Last gift: Aug. 6, 2026.",
+        "count": "12",
+        "amount_usd": "979.50",
+        "first_day": "2026-05-02",
+        "last_day": "2026-08-06",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000110-shares",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 12 AI and chip companies, the family’s included.",
+        "count": "12",
+        "first_day": "2026-05-14",
+        "last_day": "2026-05-14",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "F000110-trades",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 192 trades in 17 AI and chip companies: 188 purchases, 4 sales. Last trade: Oct. 9, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "192",
+        "first_day": "2025-02-05",
+        "last_day": "2026-10-09",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "F000110-trips",
+        "bioguide": "F000110",
+        "member_key": "fields",
+        "member": "Cleo Fields",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Jan. 6, 2026.",
+        "count": "1",
+        "first_day": "2026-01-06",
+        "last_day": "2026-01-06",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
       }
     ],
     "members-by-employers": [

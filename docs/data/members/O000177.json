@@ -63,6 +63,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR9339",
+        "congress": "119",
+        "bill": "H.R. 9339",
+        "bioguide": "O000177",
+        "member": "Robert F. Onder, Jr.",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-23",
+        "title": "Affordable Innovation for the Grid Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -425,6 +441,98 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081471.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "O000177-bills",
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-06-23",
+        "last_day": "2026-06-23",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "O000177-votes",
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no, 2 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "O000177-no-speeches",
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "O000177-company-pacs",
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $3,500 since January 2025: Anthropic $2,500, Amazon $1,000. Last payment: Sept. 30, 2026.",
+        "count": "2",
+        "amount_usd": "3500.00",
+        "first_day": "2025-09-12",
+        "last_day": "2026-09-30",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "O000177-employees-of-21",
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 3 of the 21 large employers counted here gave this member’s own committees $256 of their own money since January 2025. The largest share came from people at Amazon ($250). Last gift: Aug. 11, 2026.",
+        "count": "3",
+        "amount_usd": "255.50",
+        "first_day": "2025-04-17",
+        "last_day": "2026-08-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "O000177-shares",
+        "bioguide": "O000177",
+        "member_key": "onder",
+        "member": "Robert F. Onder, Jr.",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 3 AI and chip companies, the family’s included.",
+        "count": "3",
+        "first_day": "2026-08-05",
+        "last_day": "2026-08-05",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "onder",
@@ -458,50 +566,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Robert F. Onder, Jr.",
-        "bioguide": "O000177",
-        "member_key": "onder",
-        "chamber": "House",
-        "state": "MO",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "2500.00",
-        "open": "#/network/O000177?by=t2"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Robert F. Onder, Jr.",
-        "bioguide": "O000177",
-        "member_key": "onder",
-        "chamber": "House",
-        "state": "MO",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "1",
-        "usd": "2500.00",
-        "open": "#/member/onder?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Robert F. Onder, Jr.",
-        "bioguide": "O000177",
-        "member_key": "onder",
-        "chamber": "House",
-        "state": "MO",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/onder?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

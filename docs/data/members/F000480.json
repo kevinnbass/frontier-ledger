@@ -19,6 +19,24 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/F000480.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR5351/house-science/F000480",
+        "measure_id": "us-119-HR5351",
+        "bill": "H.R. 5351",
+        "bioguide": "F000480",
+        "member": "Vince Fong",
+        "party": "R",
+        "state": "CA",
+        "role": "sponsor",
+        "signed": "2025-09-15",
+        "committee": "House Science, Space, and Technology",
+        "committee_day": "2026-06-25",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "http://docs.house.gov/meetings/SY/SY00/20260625/119391/CRPT-119-SY00-Vote007-20260625.pdf"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -125,6 +143,28 @@
         "latest_action": "Ordered to be Reported (Amended) by Voice Vote.",
         "policy_area": "Science, Technology, Communications",
         "congress_url": "https://www.congress.gov/bill/118th-congress/house-bill/9402"
+      }
+    ],
+    "ai-bills-after-the-election": [
+      {
+        "measure_id": "us-119-HR11055",
+        "congress": "119",
+        "bill": "H.R. 11055",
+        "name": "BRIDGE AI Act",
+        "kind": "Bill",
+        "introduced": "2026-11-18",
+        "days_left": "46",
+        "chamber": "House",
+        "sponsor": "Rep. Vince Fong (R-CA)",
+        "sponsor_id": "F000480",
+        "party": "R",
+        "sponsor_next": "stays",
+        "subject": "Cybersecurity",
+        "about": "Temporary jobs for AI experts at the federal cybersecurity agency",
+        "cosponsors": "3",
+        "result": "No vote on record",
+        "unfinished": "yes",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11055"
       }
     ],
     "ai-bills-at-the-end": [
@@ -295,6 +335,64 @@
         "export_signed": "0",
         "first_signed": "2024-08-23",
         "rank_this_congress": "338"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4302",
+        "congress": "119",
+        "bill": "H.R. 4302",
+        "bioguide": "F000480",
+        "member": "Vince Fong",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-07",
+        "title": "Improving Atmospheric River Forecasts Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5351",
+        "congress": "119",
+        "bill": "H.R. 5351",
+        "bioguide": "F000480",
+        "member": "Vince Fong",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-09-15",
+        "title": "NSF AI Education Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR11055",
+        "congress": "119",
+        "bill": "H.R. 11055",
+        "bioguide": "F000480",
+        "member": "Vince Fong",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-11-18",
+        "title": "BRIDGE AI Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9402",
+        "congress": "118",
+        "bill": "H.R. 9402",
+        "bioguide": "F000480",
+        "member": "Vince Fong",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2024-08-23",
+        "title": "NSF AI Education Act of 2024",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -1435,6 +1533,36 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076689.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "600009014",
+        "traveler": "Kevin Orellana",
+        "traveler_role": "staff",
+        "office": "Vince Fong",
+        "state": "CA",
+        "district": "20",
+        "sponsor": "Innovative Future Collective",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Innovative Future Collective, Inc.",
+        "program": "AI learning trip",
+        "place": "San Francisco, CA",
+        "start": "2026-07-07",
+        "end": "2026-07-09",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "yes",
+        "transport_usd": "1481.52",
+        "lodging_usd": "598.00",
+        "meals_usd": "293.00",
+        "other_usd": "10.00",
+        "traveler_usd": "2382.52",
+        "family_usd": "0.00",
+        "on_travel_page": "no",
+        "form_text": "mostly pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/600009014.pdf",
+        "office_bioguide": "F000480"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "latta-matsui-oncd-20260513",
@@ -1447,6 +1575,192 @@
         "chamber": "House",
         "party": "R",
         "november_roster": "true"
+      }
+    ],
+    "letters-to-ai-companies-by-signer": [
+      {
+        "row_id": "2026-12-13-gottheimer/2",
+        "letter_id": "2026-12-13-gottheimer",
+        "day": "2026-12-13",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "printed_name": "Vince Fong",
+        "companies": "AfterQuery; Mercor; Surge AI; Turing",
+        "asks_about_ai": "yes",
+        "subject": "China and national security",
+        "asks": "Sales of AI training data to China",
+        "answer": "None found",
+        "signer_count": "2",
+        "letter_url": "https://d12t4t5x3vyizu.cloudfront.net/gottheimer.house.gov/uploads/2026/12/Letter-to-Data-Companies-on-China-Sales_final.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000480-bills",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), 2 of them as sponsor. Latest of these 2: H.R. 11055, BRIDGE AI Act (Nov. 18, 2026).",
+        "count": "3",
+        "first_day": "2025-07-07",
+        "last_day": "2026-11-18",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000480-letters-to-companies",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "letters-to-companies",
+        "sentence": "Among the leading signers of 1 letter to companies about AI. It went to AfterQuery, Mercor, Surge AI and 1 more (Dec. 13, 2026).",
+        "count": "1",
+        "first_day": "2026-12-13",
+        "last_day": "2026-12-13",
+        "table": "letters-to-ai-companies-by-signer",
+        "page": "letters-to-ai-companies"
+      },
+      {
+        "row_id": "F000480-votes",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000480-no-speeches",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000480-statements",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "5",
+        "section": "Words",
+        "kind": "statements",
+        "sentence": "1 statement about Anthropic or its chief, found by searches. Latest: March 17, 2026.",
+        "count": "1",
+        "first_day": "2026-03-17",
+        "last_day": "2026-03-17",
+        "table": "statements",
+        "page": "#/statements"
+      },
+      {
+        "row_id": "F000480-joint-letters",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "6",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: May 13, 2026.",
+        "count": "1",
+        "first_day": "2026-05-13",
+        "last_day": "2026-05-13",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "F000480-company-pacs",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "7",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 13 AI and technology companies paid this member’s own committees $44,000 since January 2025, after returns: SpaceX $20,000, Anthropic $3,500, Google $3,500 and 10 more. Last payment: Oct. 1, 2026.",
+        "count": "13",
+        "amount_usd": "44000.00",
+        "first_day": "2025-03-07",
+        "last_day": "2026-10-01",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000480-employees-of-21",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "8",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $7,250 of their own money since January 2025. The largest share came from people at Anthropic ($7,000). Last gift: June 29, 2026.",
+        "count": "2",
+        "amount_usd": "7250.00",
+        "first_day": "2025-06-27",
+        "last_day": "2026-06-29",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000480-anthropic-employees",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "9",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $7,000 of their own money to committees linked to this member between June 28, 2026 and June 29, 2026.",
+        "count": "2",
+        "amount_usd": "7000.00",
+        "first_day": "2026-06-28",
+        "last_day": "2026-06-29",
+        "table": "contributions",
+        "page": "#/member/fong"
+      },
+      {
+        "row_id": "F000480-shares",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 2 AI and chip companies, the family’s included.",
+        "count": "2",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "F000480-trips",
+        "bioguide": "F000480",
+        "member_key": "fong",
+        "member": "Vince Fong",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began July 7, 2026.",
+        "count": "1",
+        "first_day": "2026-07-07",
+        "last_day": "2026-07-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
       }
     ],
     "members-by-employers": [
@@ -1501,90 +1815,6 @@
         "pac_usd": "3500.00",
         "lobbyist_usd": "0.00",
         "accounts_checked": "All"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Vince Fong",
-        "bioguide": "F000480",
-        "member_key": "fong",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "4",
-        "usd": "17750.00",
-        "open": "#/network/F000480"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Vince Fong",
-        "bioguide": "F000480",
-        "member_key": "fong",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: bill mentions; named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Vince Fong",
-        "bioguide": "F000480",
-        "member_key": "fong",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "2",
-        "usd": "7000.00",
-        "open": "#/member/fong?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Vince Fong",
-        "bioguide": "F000480",
-        "member_key": "fong",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "3",
-        "usd": "3500.00",
-        "open": "#/member/fong?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Vince Fong",
-        "bioguide": "F000480",
-        "member_key": "fong",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Statements naming Anthropic",
-        "count": "1",
-        "open": "#/member/fong?view=public",
-        "note": "1 of the 2 entries that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Vince Fong",
-        "bioguide": "F000480",
-        "member_key": "fong",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/fong?view=public",
-        "note": "1 of the 2 entries that link opens are of this kind"
       }
     ],
     "seats": [

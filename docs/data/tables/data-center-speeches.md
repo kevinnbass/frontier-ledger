@@ -14,7 +14,11 @@ Note: Extensions of Remarks are in the table and not in the floor counts. To spe
 
 ## Joins
 
-No joins are declared for this table.
+| columns | to table | to columns | matched | unmatched |
+| --- | --- | --- | --- | --- |
+| bioguide | members | bioguide | 228 | 6 |
+
+matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
 ## Columns
 

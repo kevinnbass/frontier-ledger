@@ -19,6 +19,23 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/G000605.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR4503/house-natural-resources/G000605",
+        "measure_id": "us-119-HR4503",
+        "bill": "H.R. 4503",
+        "bioguide": "G000605",
+        "member": "Adam Gray",
+        "party": "D",
+        "state": "CA",
+        "role": "cosponsor",
+        "signed": "2025-09-10",
+        "committee": "House Natural Resources",
+        "committee_day": "2025-11-20",
+        "committee_vote": "unanimous consent",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4503.xml"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -61,6 +78,36 @@
         "export_signed": "0",
         "first_signed": "2025-09-10",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4503",
+        "congress": "119",
+        "bill": "H.R. 4503",
+        "bioguide": "G000605",
+        "member": "Adam Gray",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-10",
+        "title": "ePermit Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5227",
+        "congress": "119",
+        "bill": "H.R. 5227",
+        "bioguide": "G000605",
+        "member": "Adam Gray",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-10-21",
+        "title": "Unleashing Low-Cost Rural AI Act",
+        "on_ai": "yes"
       }
     ],
     "ai-company-pac-payments": [
@@ -451,6 +498,28 @@
         "report_links": "https://lda.gov/filings/public/filing/f1f12efe-e53f-4396-886b-2fb674e4e22e/print/",
         "role": "cosponsor",
         "date": "2025-11-20"
+      }
+    ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00801431",
+        "committee": "ADAM GRAY FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "DEM",
+        "member_key": "gray",
+        "bioguide": "G000605",
+        "member": "Adam Gray",
+        "payments": "4",
+        "paid_usd": "80.00",
+        "openai_usd": "80.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-07-06",
+        "last_paid": "2026-09-24",
+        "fec_page": "https://www.fec.gov/data/committee/C00801431/?cycle=2026",
+        "bought": "yes"
       }
     ],
     "contributions": [
@@ -1325,6 +1394,130 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076344.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000605-bills",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2025-09-10",
+        "last_day": "2025-10-21",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000605-votes",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no, 2 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "G000605-no-speeches",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000605-company-pacs",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $9,175 since January 2025: Amazon $5,000, Google $3,000, Microsoft $1,000 and 1 more. Last payment: Oct. 9, 2026.",
+        "count": "4",
+        "amount_usd": "9175.00",
+        "first_day": "2025-06-23",
+        "last_day": "2026-10-09",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000605-employees-of-21",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 19 of the 21 large employers counted here gave this member’s own committees $38,598 of their own money since January 2025. The largest share came from people at Microsoft ($8,969). Last gift: Nov. 15, 2026.",
+        "count": "19",
+        "amount_usd": "38597.97",
+        "first_day": "2025-01-10",
+        "last_day": "2026-11-15",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000605-anthropic-employees",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $7,725 of their own money to committees linked to this member between July 10, 2024 and Oct. 30, 2026.",
+        "count": "7",
+        "amount_usd": "7725.00",
+        "first_day": "2024-07-10",
+        "last_day": "2026-10-30",
+        "table": "contributions",
+        "page": "#/member/gray"
+      },
+      {
+        "row_id": "G000605-shares",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "G000605-campaign-tools",
+        "bioguide": "G000605",
+        "member_key": "gray",
+        "member": "Adam Gray",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $80 for ChatGPT. Last payment: Sept. 24, 2026.",
+        "count": "4",
+        "amount_usd": "80.00",
+        "first_day": "2026-07-06",
+        "last_day": "2026-09-24",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "gray",
@@ -1358,65 +1551,6 @@
         "outside_support_usd": "787553.71",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Adam Gray",
-        "bioguide": "G000605",
-        "member_key": "gray",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "10",
-        "usd": "23900.00",
-        "open": "#/network/G000605",
-        "note": "10 of the 35 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Adam Gray",
-        "bioguide": "G000605",
-        "member_key": "gray",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Outside spending for members",
-        "records": "Outside spending for the member by committees that took network money, from all their donors",
-        "count": "25",
-        "usd": "787553.71",
-        "open": "#/network/G000605?by=t3b&side=support"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Adam Gray",
-        "bioguide": "G000605",
-        "member_key": "gray",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "7",
-        "usd": "7725.00",
-        "open": "#/member/gray?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Adam Gray",
-        "bioguide": "G000605",
-        "member_key": "gray",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/gray?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

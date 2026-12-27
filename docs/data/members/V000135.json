@@ -96,6 +96,120 @@
         "rank_this_congress": "156"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4107",
+        "congress": "119",
+        "bill": "H.R. 4107",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-24",
+        "title": "GOLDEN DOME Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5351",
+        "congress": "119",
+        "bill": "H.R. 5351",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "title": "NSF AI Education Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6875",
+        "congress": "119",
+        "bill": "H.R. 6875",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-21",
+        "title": "AI OVERWATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "SAFE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8283",
+        "congress": "119",
+        "bill": "H.R. 8283",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Deterring American AI Model Theft Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9237",
+        "congress": "119",
+        "bill": "H.R. 9237",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-10",
+        "title": "Major Richard Star Take Care of America’s Veterans Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9780",
+        "congress": "119",
+        "bill": "H.R. 9780",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "BRRRRT Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9862",
+        "congress": "119",
+        "bill": "H.R. 9862",
+        "bioguide": "V000135",
+        "member": "Derrick Van Orden",
+        "party": "R",
+        "state": "WI",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Responsible Artificial Intelligence for Veterans Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-armed-services",
@@ -855,6 +969,98 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077672.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "V000135-bills",
+        "bioguide": "V000135",
+        "member_key": "vanorden",
+        "member": "Derrick Van Orden",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 7 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "7",
+        "first_day": "2025-06-24",
+        "last_day": "2026-09-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "V000135-votes",
+        "bioguide": "V000135",
+        "member_key": "vanorden",
+        "member": "Derrick Van Orden",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "V000135-no-speeches",
+        "bioguide": "V000135",
+        "member_key": "vanorden",
+        "member": "Derrick Van Orden",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "V000135-company-pacs",
+        "bioguide": "V000135",
+        "member_key": "vanorden",
+        "member": "Derrick Van Orden",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $30,500 since January 2025: SpaceX $15,000, Google $8,000, HPE $5,000 and 1 more. Last payment: Oct. 21, 2026.",
+        "count": "4",
+        "amount_usd": "30500.00",
+        "first_day": "2025-03-21",
+        "last_day": "2026-10-21",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "V000135-employees-of-21",
+        "bioguide": "V000135",
+        "member_key": "vanorden",
+        "member": "Derrick Van Orden",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 15 of the 21 large employers counted here gave this member’s own committees $6,177 of their own money since January 2025. The largest share came from people at Walmart ($3,411). Last gift: Nov. 23, 2026.",
+        "count": "15",
+        "amount_usd": "6177.36",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "V000135-shares",
+        "bioguide": "V000135",
+        "member_key": "vanorden",
+        "member": "Derrick Van Orden",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-06-12",
+        "last_day": "2026-06-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "vanorden",
@@ -888,50 +1094,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "5641875.24",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Derrick Van Orden",
-        "bioguide": "V000135",
-        "member_key": "vanorden",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/network/V000135?by=t2"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Derrick Van Orden",
-        "bioguide": "V000135",
-        "member_key": "vanorden",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "46",
-        "usd": "5641875.24",
-        "open": "#/network/V000135?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Derrick Van Orden",
-        "bioguide": "V000135",
-        "member_key": "vanorden",
-        "chamber": "House",
-        "state": "WI",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "2",
-        "open": "#/member/vanorden?view=bills",
-        "note": "2 of the 5 bills that link opens are of this kind"
       }
     ],
     "seats": [

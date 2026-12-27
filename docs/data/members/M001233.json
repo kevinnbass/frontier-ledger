@@ -19,6 +19,22 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/M001233.jpg"
   },
   "tables": {
+    "ai-bill-backers-on-the-floor": [
+      {
+        "position_id": "us-119-HR3633/M001233",
+        "measure_id": "us-119-HR3633",
+        "bill": "H.R. 3633",
+        "title": "Digital Asset Market Clarity Act",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "party": "R",
+        "role": "cosponsor",
+        "signed": "2025-06-20",
+        "house_day": "2025-07-17",
+        "house_vote": "yes",
+        "source_url": "https://clerk.house.gov/Votes/2025199"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -71,6 +87,64 @@
         "export_signed": "2",
         "first_signed": "2025-06-20",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3447",
+        "congress": "119",
+        "bill": "H.R. 3447",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-21",
+        "title": "Chip Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR3633",
+        "congress": "119",
+        "bill": "H.R. 3633",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-20",
+        "title": "Digital Asset Market Clarity Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4107",
+        "congress": "119",
+        "bill": "H.R. 4107",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-06-24",
+        "title": "GOLDEN DOME Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8036",
+        "congress": "119",
+        "bill": "H.R. 8036",
+        "bioguide": "M001233",
+        "member": "Mark B. Messmer",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-25",
+        "title": "Interagency Coordination in Export Controls Act of 2026",
+        "on_ai": "no"
       }
     ],
     "ai-committee-seats-2027": [
@@ -374,6 +448,38 @@
         "also_data_centers": "false"
       }
     ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2027-172/4",
+        "amendment": "172",
+        "chamber": "House",
+        "fiscal_year": "2027",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "printed_name": "Messmer (IN)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Guide AI contractors on insiders and spies",
+        "result": "Allowed",
+        "url": "https://amendments-rules.house.gov/amendments/JACKTX_146_xml260622091211905.pdf"
+      },
+      {
+        "row_id": "2027-753/5",
+        "amendment": "753",
+        "chamber": "House",
+        "fiscal_year": "2027",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "printed_name": "Messmer (IN)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Build trial data centers that keep AI safe from spies",
+        "result": "Allowed",
+        "url": "https://amendments-rules.house.gov/amendments/HOUCHI_098_xml260618143113054.pdf"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "M001233",
@@ -460,6 +566,111 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077191.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001233-bills",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 4107, GOLDEN DOME Act of 2025 (June 24, 2025).",
+        "count": "2",
+        "first_day": "2025-06-20",
+        "last_day": "2025-06-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001233-defense-amendments",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Filed or joined 2 amendments about AI to the defense bill for fiscal 2027, none with this member’s name first. Example: Guide AI contractors on insiders and spies.",
+        "count": "2",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "M001233-votes",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001233-no-speeches",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001233-company-pacs",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $21,000 since January 2025: SpaceX $20,000, Anduril $1,000. Last payment: Aug. 30, 2026.",
+        "count": "2",
+        "amount_usd": "21000.00",
+        "first_day": "2025-04-18",
+        "last_day": "2026-08-30",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001233-employees-of-21",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $0.56 of their own money since January 2025. The largest share came from people at Amazon ($0.50). Last gift: Aug. 11, 2026.",
+        "count": "2",
+        "amount_usd": "0.56",
+        "first_day": "2025-04-17",
+        "last_day": "2026-08-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001233-shares",
+        "bioguide": "M001233",
+        "member_key": "messmer",
+        "member": "Mark B. Messmer",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-12",
+        "last_day": "2026-08-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "messmer",
@@ -493,21 +704,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Mark B. Messmer",
-        "bioguide": "M001233",
-        "member_key": "messmer",
-        "chamber": "House",
-        "state": "IN",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/messmer?view=bills"
       }
     ],
     "seats": [

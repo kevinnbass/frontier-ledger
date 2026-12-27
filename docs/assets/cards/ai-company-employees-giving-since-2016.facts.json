@@ -2,18 +2,18 @@
  "card": "ai-company-employees-giving-since-2016",
  "files_read": {
   "data/tables/employer-giving-by-election.md": "d48fa0eebb42c2fe2911f81de445b4a60b761361c33afd10b43bc385a7bea562",
-  "data/tables/employer-giving-by-election.csv": "f6ca57c30a2e3d08d52fbcb5d20a35fd6fbc93579b8a051ac904d30f240bd8f9"
+  "data/tables/employer-giving-by-election.csv": "eef698ded324d264e07f21748b92d8a98177604776030406cc41a068d125c83f"
  },
  "texts": [
   "Giving by employer",
-  "Donors naming OpenAI or Anthropic gave $44.0 million, up from $0.6 million for 2024",
-  "$44.0 million",
-  "for the 2026 elections so far, $25.0 million of it from one person at OpenAI",
+  "Donors naming OpenAI or Anthropic gave $43.9 million, up from $0.6 million for 2024",
+  "$43.9 million",
+  "or more for the 2026 elections so far, $25.0 million of it from one person at OpenAI",
   "Personal federal gifts, both companies",
   "2016",
   "$20,700",
   "2018",
-  "$60,420",
+  "$57,720",
   "2020",
   "$589,369",
   "2022",
@@ -21,7 +21,7 @@
   "2024",
   "$577,276",
   "2026, not finished",
-  "$43,960,065",
+  "$43,946,824",
   "Federal Election Commission, reports received through Dec. 9, 2026. Refunds taken off.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -35,9 +35,9 @@
    "arithmetic": "the one match of /from reports received through (Dec\\. \\d+, \\d{4})/ in data/tables/employer-giving-by-election.md, read as a date"
   },
   "sum_now": {
-   "value": 43960065,
+   "value": 43946824,
    "format": "m1",
-   "shown": "$44.0 million",
+   "shown": "$43.9 million",
    "source": "employer-giving-by-election",
    "rows": [
     "openai-2026",
@@ -120,9 +120,9 @@
    "arithmetic": "column election_label"
   },
   "bar2.value": {
-   "value": 60420,
+   "value": 57720,
    "format": "dollars0",
-   "shown": "$60,420",
+   "shown": "$57,720",
    "source": "employer-giving-by-election",
    "rows": [
     "openai-2018",
@@ -208,9 +208,9 @@
    "arithmetic": "column election_label"
   },
   "bar6.value": {
-   "value": 43960065,
+   "value": 43946824,
    "format": "dollars0",
-   "shown": "$43,960,065",
+   "shown": "$43,946,824",
    "source": "employer-giving-by-election",
    "rows": [
     "openai-2026",

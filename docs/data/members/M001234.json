@@ -74,6 +74,64 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1027",
+        "congress": "119",
+        "bill": "H.R. 1027",
+        "bioguide": "M001234",
+        "member": "Kelly Morrison",
+        "party": "D",
+        "state": "MN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-14",
+        "title": "QUIET Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4628",
+        "congress": "119",
+        "bill": "H.R. 4628",
+        "bioguide": "M001234",
+        "member": "Kelly Morrison",
+        "party": "D",
+        "state": "MN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-23",
+        "title": "AI Impersonation Prevention Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "M001234",
+        "member": "Kelly Morrison",
+        "party": "D",
+        "state": "MN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-18",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8031",
+        "congress": "119",
+        "bill": "H.R. 8031",
+        "bioguide": "M001234",
+        "member": "Kelly Morrison",
+        "party": "D",
+        "state": "MN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-20",
+        "title": "GUARDRAILS Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -306,6 +364,126 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001234-bills",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "4",
+        "first_day": "2025-07-14",
+        "last_day": "2026-03-20",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001234-votes",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001234-no-speeches",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001234-joint-letters",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 2 joint letters or statements that name Anthropic. Latest: Sept. 15, 2026.",
+        "count": "2",
+        "first_day": "2025-11-26",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "M001234-company-pacs",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001234-employees-of-21",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "One person who works at JPMorgan Chase, 1 of the 21 large employers counted here, gave this member’s own committees $250 of their own money since January 2025. Last gift: Oct. 2, 2026.",
+        "count": "1",
+        "amount_usd": "250.00",
+        "first_day": "2026-10-02",
+        "last_day": "2026-10-02",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001234-shares",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 8 AI and chip companies, the family’s included.",
+        "count": "8",
+        "first_day": "2026-08-12",
+        "last_day": "2026-08-12",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "M001234-trades",
+        "bioguide": "M001234",
+        "member_key": "morrison",
+        "member": "Kelly Morrison",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 9 trades in 2 AI and chip companies: 9 purchases, 0 sales. Last trade: April 11, 2025. A trade can be a spouse’s or a child’s.",
+        "count": "9",
+        "first_day": "2025-03-21",
+        "last_day": "2025-04-11",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "morrison",
@@ -339,21 +517,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Kelly Morrison",
-        "bioguide": "M001234",
-        "member_key": "morrison",
-        "chamber": "House",
-        "state": "MN",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "2",
-        "open": "#/member/morrison?view=public"
       }
     ],
     "seats": [

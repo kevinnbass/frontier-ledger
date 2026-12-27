@@ -19,6 +19,38 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/M001242.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-S1748/senate-commerce/M001242",
+        "measure_id": "us-119-S1748",
+        "bill": "S. 1748",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "role": "cosponsor",
+        "signed": "2025-10-09",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "committee_day": "2026-08-05",
+        "committee_vote": "voice vote",
+        "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt176/html/CRPT-119srpt176.htm"
+      },
+      {
+        "position_id": "us-119-S4429/senate-commerce/M001242",
+        "measure_id": "us-119-S4429",
+        "bill": "S. 4429",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "role": "sponsor",
+        "signed": "2026-04-29",
+        "committee": "Senate Commerce, Science, and Transportation",
+        "committee_day": "2026-07-22",
+        "committee_vote": "voice vote",
+        "source_url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt146/html/CRPT-119srpt146.htm"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -82,6 +114,92 @@
         "export_signed": "1",
         "first_signed": "2025-10-09",
         "rank_this_congress": "237"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S1748",
+        "congress": "119",
+        "bill": "S. 1748",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-10-09",
+        "title": "Kids Online Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S2040",
+        "congress": "119",
+        "bill": "S. 2040",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-04-29",
+        "title": "Connected Vehicle National Security Review Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-S2714",
+        "congress": "119",
+        "bill": "S. 2714",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2025-11-05",
+        "title": "CHAT Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4378",
+        "congress": "119",
+        "bill": "S. 4378",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-04-22",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "chamber": "Senate",
+        "role": "sponsor",
+        "signed": "2026-04-29",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4952",
+        "congress": "119",
+        "bill": "S. 4952",
+        "bioguide": "M001242",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-20",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -773,6 +891,89 @@
         "archive_bytes": "981500507"
       }
     ],
+    "data-center-bills": [
+      {
+        "bill": "S. 5689",
+        "title": "RECLAIM Act",
+        "named_in": "title",
+        "names_it": "A bill to prohibit Federal and State incentives for the development or commercial operations of data centers.",
+        "what_it_would_do": "Bar or tax government incentives for large AI data centers",
+        "topic": "Taxes and fees",
+        "introduced": "2026-10-15",
+        "sponsor_id": "M001242",
+        "member_key": "moreno",
+        "sponsor": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "sponsor_from": "R, OH",
+        "cosponsors": "0",
+        "cosponsors_other_party": "0",
+        "status": "Introduced",
+        "status_date": "2026-10-15",
+        "latest_action_date": "2026-10-15",
+        "latest_action": "Read twice and referred to the Committee on Finance under authority of the order of the Senate of 09/30/2026.",
+        "official_summary_out": "no",
+        "in_ai_bills": "no",
+        "why_not_in_ai_bills": "Its title does not name AI",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5689",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5689.xml"
+      }
+    ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-09-17-pt1-PgS4775-M001242",
+        "date": "2026-09-17",
+        "date_label": "Sept. 17, 2026",
+        "section": "Senate floor",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "seat": "R-OH",
+        "mentions": "1",
+        "topics": "power prices and who pays",
+        "quote": "“My colleague from Ohio’s bill would have actually required a deposit before steel is put in the ground for a new data center.”",
+        "item_title": "Unanimous Consent Requests (Executive Session)",
+        "page": "S4776",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-17/html/CREC-2026-09-17-pt1-PgS4775.htm"
+      },
+      {
+        "speech_id": "CREC-2026-12-10-pt1-PgS6140-3-M001242",
+        "date": "2026-12-10",
+        "date_label": "Dec. 10, 2026",
+        "section": "Senate floor",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "party": "R",
+        "state": "OH",
+        "seat": "R-OH",
+        "mentions": "1",
+        "topics": "none of these",
+        "quote": "“Was it a new data center?”",
+        "item_title": "UNANIMOUS CONSENT REQUEST--H.R. 8730",
+        "page": "S6145",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6140-3.htm"
+      }
+    ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2027-SA 5977/1",
+        "amendment": "SA 5977",
+        "chamber": "Senate",
+        "fiscal_year": "2027",
+        "filed": "2026-06-23",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "printed_name": "Mr. MORENO",
+        "place": "First",
+        "about_ai": "No",
+        "result": "No vote: the Senate has not taken up the bill",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-06-23/html/CREC-2026-06-23-pt1-PgS3064.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "M001242",
@@ -1050,6 +1251,24 @@
         "fec_index_url": "https://www.fec.gov/data/filings/?committee_id=C00867010"
       }
     ],
+    "letters-to-ai-companies-by-signer": [
+      {
+        "row_id": "2026-10-05-moreno/1",
+        "letter_id": "2026-10-05-moreno",
+        "day": "2026-10-05",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "printed_name": "Bernie Moreno",
+        "companies": "Anthropic",
+        "asks_about_ai": "yes",
+        "subject": "Deals, money and company conduct",
+        "asks": "Its statements on AI risks as it prepares to sell shares",
+        "answer": "None found",
+        "signer_count": "1",
+        "letter_url": "https://www.moreno.senate.gov/wp-content/uploads/2026/10/10-5-26-Letter-from-Senator-Moreno-to-Dario-Amodei.pdf"
+      }
+    ],
     "lutnick-hearing": [
       {
         "bioguide": "M001242",
@@ -1067,6 +1286,177 @@
         "witness": "Howard Lutnick",
         "gifts_on_file": "2026-11-26",
         "lobbyist_table_ends": "2026-06-30"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001242-bills",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 5 bills with AI provisions in this Congress (119th), 1 of them as sponsor: S. 4429, Connected Vehicle Security Act of 2026 (April 29, 2026).",
+        "count": "5",
+        "first_day": "2025-10-09",
+        "last_day": "2026-07-20",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001242-asked-to-pass",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "asked-to-pass",
+        "sentence": "Asked the Senate once to pass a bill on AI or a subject near it without a recorded vote. The bill: S. 5171, Children’s Artificial Intelligence Toy Safety Act of 2026 (Dec. 10, 2026).",
+        "count": "1",
+        "first_day": "2026-12-10",
+        "last_day": "2026-12-10",
+        "table": "senate-consent-requests",
+        "page": "ai-bills-blocked-on-the-senate-floor"
+      },
+      {
+        "row_id": "M001242-objections",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "3",
+        "section": "Work in Congress",
+        "kind": "objections",
+        "sentence": "Objected once in the Senate when another senator asked to pass a bill on AI or a subject near it without a recorded vote. The bill: S. 5199, GRID Savings Act of 2026 (Sept. 17, 2026).",
+        "count": "1",
+        "first_day": "2026-09-17",
+        "last_day": "2026-09-17",
+        "table": "senate-consent-requests",
+        "page": "ai-bills-blocked-on-the-senate-floor"
+      },
+      {
+        "row_id": "M001242-letters-to-companies",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "4",
+        "section": "Work in Congress",
+        "kind": "letters-to-companies",
+        "sentence": "Among the leading signers of 1 letter to companies about AI. It went to Anthropic (Oct. 5, 2026).",
+        "count": "1",
+        "first_day": "2026-10-05",
+        "last_day": "2026-10-05",
+        "table": "letters-to-ai-companies-by-signer",
+        "page": "letters-to-ai-companies"
+      },
+      {
+        "row_id": "M001242-votes",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "5",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records. On one amendment about AI (July 1, 2025) the vote was yes. Yes meant: Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years.",
+        "count": "1",
+        "first_day": "2025-07-01",
+        "last_day": "2025-07-01",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "M001242-speeches-naming-companies",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "6",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 2 floor speeches since January 2023: Nvidia; Google. Latest: Dec. 10, 2026.",
+        "count": "2",
+        "first_day": "2026-09-17",
+        "last_day": "2026-12-10",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001242-speeches-on-data-centers",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "7",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 2 floor speeches since January 2023. Latest: Dec. 10, 2026.",
+        "count": "2",
+        "first_day": "2026-09-17",
+        "last_day": "2026-12-10",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "M001242-company-pacs",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "8",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 6 AI and technology companies paid this member’s own committees $24,000 since January 2025, after returns: Microsoft $10,000, Anthropic $3,500, Google $3,500 and 3 more. Last payment: Sept. 29, 2026.",
+        "count": "6",
+        "amount_usd": "24000.00",
+        "first_day": "2025-11-21",
+        "last_day": "2026-09-29",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001242-employees-of-21",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "9",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 7 of the 21 large employers counted here gave this member’s own committees $209 of their own money since January 2025. The largest share came from people at Walmart ($80). Last gift: Nov. 18, 2026.",
+        "count": "7",
+        "amount_usd": "209.48",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-18",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001242-anthropic-employees",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "10",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $16,000 of their own money to committees linked to this member, shares of joint fundraising included, between Nov. 10, 2026 and Nov. 19, 2026.",
+        "count": "2",
+        "amount_usd": "16000.00",
+        "first_day": "2026-11-10",
+        "last_day": "2026-11-19",
+        "table": "contributions",
+        "page": "#/member/moreno"
+      },
+      {
+        "row_id": "M001242-anthropic-lobbyists",
+        "bioguide": "M001242",
+        "member_key": "moreno",
+        "member": "Bernie Moreno",
+        "place": "11",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $5,000 of their own money to committees linked to this member between Jan. 25, 2026 and Feb. 11, 2026.",
+        "count": "2",
+        "amount_usd": "5000.00",
+        "first_day": "2026-01-25",
+        "last_day": "2026-02-11",
+        "table": "contributions",
+        "page": "#/member/moreno"
       }
     ],
     "members-by-employers": [
@@ -1121,93 +1511,6 @@
         "pac_usd": "3500.00",
         "lobbyist_usd": "5000.00",
         "accounts_checked": "All"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Bernie Moreno",
-        "bioguide": "M001242",
-        "member_key": "moreno",
-        "chamber": "Senate",
-        "state": "OH",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "6",
-        "usd": "11500.00",
-        "open": "#/network/M001242",
-        "note": "6 of the 16 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Bernie Moreno",
-        "bioguide": "M001242",
-        "member_key": "moreno",
-        "chamber": "Senate",
-        "state": "OH",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "10",
-        "usd": "675304.24",
-        "open": "#/network/M001242?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Bernie Moreno",
-        "bioguide": "M001242",
-        "member_key": "moreno",
-        "chamber": "Senate",
-        "state": "OH",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "2",
-        "usd": "16000.00",
-        "open": "#/member/moreno?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Bernie Moreno",
-        "bioguide": "M001242",
-        "member_key": "moreno",
-        "chamber": "Senate",
-        "state": "OH",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "1",
-        "usd": "3500.00",
-        "open": "#/member/moreno?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Bernie Moreno",
-        "bioguide": "M001242",
-        "member_key": "moreno",
-        "chamber": "Senate",
-        "state": "OH",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "2",
-        "usd": "5000.00",
-        "open": "#/member/moreno?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Bernie Moreno",
-        "bioguide": "M001242",
-        "member_key": "moreno",
-        "chamber": "Senate",
-        "state": "OH",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/moreno?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [
@@ -1422,6 +1725,45 @@
         "member": "Bernie Moreno",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "senate-consent-requests": [
+      {
+        "request_id": "2026-12-10-s5171",
+        "day": "2026-12-10",
+        "congress": "119",
+        "bill": "S. 5171",
+        "title": "Children’s Artificial Intelligence Toy Safety Act of 2026",
+        "kind": "AI",
+        "about": "Have the National Academies study toys with AI chatbots, and two agencies recommend steps to make them safer",
+        "result": "passed",
+        "asked_by": "Bernie Moreno (R-OH)",
+        "asked_by_id": "M001242",
+        "became": "Waits in the House",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6151-2.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5171",
+        "as_of": "2026-12-21"
+      },
+      {
+        "request_id": "2026-09-17-s5199",
+        "day": "2026-09-17",
+        "congress": "119",
+        "bill": "S. 5199",
+        "title": "GRID Savings Act of 2026",
+        "kind": "Data centers",
+        "about": "Make new or growing very large power users, such as big data centers, pay for their link to the grid",
+        "result": "refused",
+        "asked_by": "Martin Heinrich (D-NM)",
+        "asked_by_id": "H001046",
+        "objected_by": "Bernie Moreno (R-OH)",
+        "objected_by_id": "M001242",
+        "objector_words": "the last thing we need is a new Federal interconnection queue to make Google pay for a transformer.",
+        "became": "Still in committee",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-17/html/CREC-2026-09-17-pt1-PgS4775.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5199",
+        "same_party": "no",
+        "objection_as_told": "“the last thing we need is a new Federal interconnection queue to make Google pay for a transformer.”",
+        "as_of": "2026-12-21"
       }
     ],
     "two-companies-by-member": [

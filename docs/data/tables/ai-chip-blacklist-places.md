@@ -22,7 +22,7 @@ No joins are declared for this table.
 | --- | --- | --- |
 | place | string | Place the rules list names under. |
 | listings | integer | Listings over diversion of AI chips under this place. A name listed in two places is in both. |
-| named_as_involved | integer | Those the rule says are involved in diversion. |
+| named_as_involved | integer | Those the rule says are involved in diversion, or in transshipment or diversion. |
 | named_as_a_risk | integer | Those for which the rule speaks only of a significant risk. |
 
 ## Rows

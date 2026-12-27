@@ -4,7 +4,7 @@ Table `computer-imports-by-country` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One country of origin for one kind of computers, parts or chips, January to October 2026 and 2025.
 
-Note: The country is where a good was made, not where its designer has its home. The kinds of goods overlap: never add them.
+Note: The country is where a good was made, not where its designer has its home. The kinds of goods overlap: never add them. “None recorded” does not prove that nothing came: small shipments are estimated apart.
 
 - Rows: 1024
 - CSV: [computer-imports-by-country.csv](computer-imports-by-country.csv)
@@ -32,14 +32,14 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | rank | integer | Place by value among the countries for this kind of goods. |
 | top_five | string | Yes for the first five. |
 | value_usd | usd | Customs value from January to October 2026, in dollars. |
-| value_label | string | That value in words. |
+| value_label | string | That value in words. “None recorded” means no value under this code. The bureau estimates small shipments apart, by country. |
 | share_label | string | Its share of all countries, in words. |
 | before_usd | usd | Customs value from January to October 2025, in dollars. |
-| before_label | string | That value in words. |
+| before_label | string | That value in words. “None recorded” as in value_label. |
 | before_share_label | string | Its share of all countries then, in words. |
 | through | date | Last day of the newest period. |
-| source_url | url | The Census Bureau file the sums were read from. The monthly files are large. |
-| source_sha256 | string | Checksum of the saved workbook, or of the detail file inside the monthly archive. |
+| source_url | url | The Census Bureau file value_usd was read from. The file behind before_usd stands in computer-imports-by-year, period 2025-10. The monthly files are large. |
+| source_sha256 | string | Checksum of the detail file inside that monthly archive. |
 
 ## Rows
 

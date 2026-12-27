@@ -1,8 +1,8 @@
 {
  "card": "state-ai-task-forces",
  "files_read": {
-  "data/tables/state-ai-bodies.csv": "d9e5c10aba0f3a529b812b9da85805e3c1e07c7e8dffbdc4f25820710fad16cc",
-  "data/tables/state-ai-seat-kinds.csv": "e88e1ecdf1599fc9e1c0b5a0ca4976471bfce2a91d782aaef437d93cf74569f8"
+  "data/tables/state-ai-bodies.csv": "1163f3d342fac62e5c0b0bc076709ecd4627305d8a6bbfe5a3e2de6ec732ddb3",
+  "data/tables/state-ai-seat-kinds.csv": "43117cf7fcca970a139f7789eee6e8453e62e3ee245d740e620a0ee4509aee95"
  },
  "texts": [
   "State task forces on AI",
@@ -12,10 +12,10 @@
   "Groups made since 2019 that must have such a member (some kinds)",
   "State office",
   "35",
-  "College or university",
-  "22",
   "State lawmaker",
   "21",
+  "College or university",
+  "20",
   "Civil rights or community group",
   "12",
   "Worker or union",
@@ -267,26 +267,6 @@
    "arithmetic": "sum of bodies over rows where {\"kind\": \"State office\"}"
   },
   "bar2.label": {
-   "value": "College or university",
-   "format": "raw",
-   "shown": "College or university",
-   "source": "state-ai-seat-kinds",
-   "rows": [
-    "College or university"
-   ],
-   "arithmetic": "the label the spec gives rows where {\"kind\": \"College or university\"}"
-  },
-  "bar2.value": {
-   "value": 22,
-   "format": "int",
-   "shown": "22",
-   "source": "state-ai-seat-kinds",
-   "rows": [
-    "College or university"
-   ],
-   "arithmetic": "sum of bodies over rows where {\"kind\": \"College or university\"}"
-  },
-  "bar3.label": {
    "value": "State lawmaker",
    "format": "raw",
    "shown": "State lawmaker",
@@ -296,7 +276,7 @@
    ],
    "arithmetic": "the label the spec gives rows where {\"kind\": \"State legislator\"}"
   },
-  "bar3.value": {
+  "bar2.value": {
    "value": 21,
    "format": "int",
    "shown": "21",
@@ -305,6 +285,26 @@
     "State legislator"
    ],
    "arithmetic": "sum of bodies over rows where {\"kind\": \"State legislator\"}"
+  },
+  "bar3.label": {
+   "value": "College or university",
+   "format": "raw",
+   "shown": "College or university",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "College or university"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"kind\": \"College or university\"}"
+  },
+  "bar3.value": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "state-ai-seat-kinds",
+   "rows": [
+    "College or university"
+   ],
+   "arithmetic": "sum of bodies over rows where {\"kind\": \"College or university\"}"
   },
   "bar4.label": {
    "value": "Civil rights or community group",

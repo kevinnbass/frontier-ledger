@@ -52,6 +52,36 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "G000608",
+        "member": "Darline Graham",
+        "party": "R",
+        "state": "SC",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-12-03",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4952",
+        "congress": "119",
+        "bill": "S. 4952",
+        "bioguide": "G000608",
+        "member": "Darline Graham",
+        "party": "R",
+        "state": "SC",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-23",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "senate-judiciary",
@@ -472,6 +502,97 @@
         "any_line": "1"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000608-bills",
+        "bioguide": "G000608",
+        "member_key": "graham",
+        "member": "Darline Graham",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2026-07-23",
+        "last_day": "2026-12-03",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000608-votes",
+        "bioguide": "G000608",
+        "member_key": "graham",
+        "member": "Darline Graham",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records.",
+        "count": "0",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "G000608-no-speeches",
+        "bioguide": "G000608",
+        "member_key": "graham",
+        "member": "Darline Graham",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000608-company-pacs",
+        "bioguide": "G000608",
+        "member_key": "graham",
+        "member": "Darline Graham",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $8,500 since January 2025: Samsung $5,000, Oracle $2,500, Cisco $1,000. Last payment: Oct. 1, 2026.",
+        "count": "3",
+        "amount_usd": "8500.00",
+        "first_day": "2026-08-06",
+        "last_day": "2026-10-01",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000608-employees-of-21",
+        "bioguide": "G000608",
+        "member_key": "graham",
+        "member": "Darline Graham",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 7 of the 21 large employers counted here gave this member’s own committees $16,249 of their own money since January 2025. The largest share came from people at Microsoft ($12,500). Last gift: Oct. 21, 2026.",
+        "count": "7",
+        "amount_usd": "16249.24",
+        "first_day": "2026-07-25",
+        "last_day": "2026-10-21",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000608-anthropic-employees",
+        "bioguide": "G000608",
+        "member_key": "graham",
+        "member": "Darline Graham",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "One person who works at Anthropic gave $47,800 of their own money to committees linked to this member, shares of joint fundraising included, on Sept. 17, 2026.",
+        "count": "1",
+        "amount_usd": "47800.00",
+        "first_day": "2026-09-17",
+        "last_day": "2026-09-17",
+        "table": "contributions",
+        "page": "#/member/graham"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "graham",
@@ -505,49 +626,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Darline Graham",
-        "bioguide": "G000608",
-        "member_key": "graham",
-        "chamber": "Senate",
-        "state": "SC",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "47800.00",
-        "open": "#/network/G000608?by=t1"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Darline Graham",
-        "bioguide": "G000608",
-        "member_key": "graham",
-        "chamber": "Senate",
-        "state": "SC",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "1",
-        "usd": "47800.00",
-        "open": "#/member/graham?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Darline Graham",
-        "bioguide": "G000608",
-        "member_key": "graham",
-        "chamber": "Senate",
-        "state": "SC",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/graham?view=bills"
       }
     ],
     "seats": [

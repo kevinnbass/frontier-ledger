@@ -36,13 +36,13 @@ All 17 rows.
 
 | row_key | group | name | governors | vetoes | ai_laws | overridden | first_day | last_day |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| all | All | All places |  | 38 | 380 | 2 | 2019-10-02 | 2026-12-19 |
+| all | All | All places |  | 38 | 375 | 2 | 2019-10-02 | 2026-12-19 |
 | california | State | California | Gavin Newsom | 12 | 60 | 0 | 2019-10-02 | 2026-09-30 |
 | arizona | State | Arizona | Katie Hobbs | 6 | 7 | 0 | 2023-04-18 | 2026-06-19 |
 | new-york | State | New York | Kathy Hochul | 5 | 20 | 0 | 2023-11-17 | 2026-12-19 |
 | virginia | State | Virginia | Glenn Youngkin | 3 | 11 | 0 | 2025-03-24 | 2025-03-25 |
 | colorado | State | Colorado | Jared Polis | 2 | 13 | 0 | 2025-05-29 | 2026-06-02 |
-| maryland | State | Maryland | Wes Moore | 2 | 27 | 2 | 2025-05-16 | 2025-05-16 |
+| maryland | State | Maryland | Wes Moore | 2 | 22 | 2 | 2025-05-16 | 2025-05-16 |
 | florida | State | Florida | Ron DeSantis | 1 | 5 | 0 | 2025-06-27 | 2025-06-27 |
 | louisiana | State | Louisiana | Jeff Landry | 1 | 10 | 0 | 2024-06-20 | 2024-06-20 |
 | nevada | State | Nevada | Joe Lombardo | 1 | 4 | 0 | 2025-06-10 | 2025-06-10 |

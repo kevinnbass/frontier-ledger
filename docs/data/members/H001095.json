@@ -63,6 +63,50 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR9914",
+        "congress": "119",
+        "bill": "H.R. 9914",
+        "bioguide": "H001095",
+        "member": "Wesley Hunt",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-14",
+        "title": "Collaboration on Adversarial Threats and Security Risks Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "H001095",
+        "member": "Wesley Hunt",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-19",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR8989",
+        "congress": "118",
+        "bill": "H.R. 8989",
+        "bioguide": "H001095",
+        "member": "Wesley Hunt",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-08-16",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -238,6 +282,23 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2024-1331/24",
+        "amendment": "1331",
+        "chamber": "House",
+        "fiscal_year": "2024",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "printed_name": "Hunt (TX)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Create a United States–Israel AI center",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/GOTTHE_079_xml[17]230710103243143.pdf"
       }
     ],
     "employer-comparison": [
@@ -448,6 +509,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "H001095",
+        "office": "Wesley Hunt",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "party": "R",
+        "state": "TX",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "8",
+        "paid_usd": "249.10",
+        "openai_usd": "0.00",
+        "anthropic_usd": "249.10",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "Claude",
+        "first_paid": "2026-07-07",
+        "last_paid": "2026-09-24"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "H001095",
@@ -468,6 +551,127 @@
         "report_date": "2026-08-06",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10081489.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "H001095-bills",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-09-14",
+        "last_day": "2026-09-14",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "H001095-defense-amendments",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2024. Its idea: Create a United States–Israel AI center.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "H001095-votes",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 1 yes, 0 no, 4 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "H001095-no-speeches",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "H001095-company-pacs",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $3,500 since January 2025: Google $3,500. Last payment: March 7, 2025.",
+        "count": "1",
+        "amount_usd": "3500.00",
+        "first_day": "2025-03-07",
+        "last_day": "2025-03-07",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "H001095-employees-of-21",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 11 of the 21 large employers counted here gave this member’s own committees $5,026 of their own money since January 2025. The largest share came from people at Amazon ($1,477). Last gift: Nov. 17, 2026.",
+        "count": "11",
+        "amount_usd": "5026.33",
+        "first_day": "2025-01-06",
+        "last_day": "2026-11-17",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "H001095-shares",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 2 AI and chip companies, the family’s included.",
+        "count": "2",
+        "first_day": "2026-08-06",
+        "last_day": "2026-08-06",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "H001095-office-tools",
+        "bioguide": "H001095",
+        "member_key": "hunt",
+        "member": "Wesley Hunt",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $249 for Claude. Last payment: Sept. 24, 2026.",
+        "count": "8",
+        "amount_usd": "249.10",
+        "first_day": "2026-07-07",
+        "last_day": "2026-09-24",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [

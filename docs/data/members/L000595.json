@@ -52,6 +52,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "L000595",
+        "member": "Julia Letlow",
+        "party": "R",
+        "state": "LA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-22",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-education-and-workforce",
@@ -390,6 +406,35 @@
         "vote": "yes",
         "vote_as_printed": "Yea",
         "yes_meant": "Pass 16 bills at once. One of them, H.R. 3723, would have the Consumer Product Safety Commission test the use of AI."
+      }
+    ],
+    "ai-spending-new-congress": [
+      {
+        "member": "Julia Letlow",
+        "candidate_id": "S6LA00664",
+        "bioguide": "L000595",
+        "chamber": "Senate",
+        "state": "LA",
+        "race": "S-LA",
+        "race_name": "Louisiana Senate",
+        "party": "Republican",
+        "status": "Moved from the House",
+        "in_congress_before": "yes",
+        "spending_was": "For the member",
+        "backed": "yes",
+        "for_usd": "1173385.60",
+        "for_november_usd": "506197.33",
+        "for_by": "American Mission $1,173,385.60",
+        "against_usd": "0.00",
+        "rivals_for_usd": "0.00",
+        "rivals_against_usd": "0.00",
+        "race_total_usd": "1173385.60",
+        "first_spending": "2026-06-14",
+        "last_spending": "2026-09-17",
+        "november_margin_points": "1.8",
+        "november_band": "Under 10 points",
+        "november_url": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates_Multiparish.htm",
+        "candidate_url": "https://www.fec.gov/data/candidate/S6LA00664/?cycle=2026"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -1074,6 +1119,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076014.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500031628",
+        "traveler": "Kaitlyn Mullen",
+        "traveler_role": "staff",
+        "office": "Julia Letlow",
+        "state": "LA",
+        "district": "05",
+        "sponsor": "Stanford University, programs on AI and technology",
+        "sponsor_kind": "University program",
+        "sponsor_as_listed": "Stanford University",
+        "program": "AI boot camp",
+        "place": "Palo Alto, CA",
+        "start": "2025-08-11",
+        "end": "2025-08-14",
+        "days": "4",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500031628.pdf",
+        "office_bioguide": "L000595"
+      }
+    ],
     "late-ai-stock-reports-by-member": [
       {
         "bioguide": "L000595",
@@ -1153,6 +1222,174 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "L000595-bills",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-01-22",
+        "last_day": "2026-01-22",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "L000595-votes",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "L000595-no-speeches",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "L000595-company-pacs",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $26,000 since January 2025: SpaceX $15,000, Google $5,000, Microsoft $5,000 and 1 more. Last payment: Sept. 21, 2026.",
+        "count": "4",
+        "amount_usd": "26000.00",
+        "first_day": "2025-03-07",
+        "last_day": "2026-09-21",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "L000595-employees-of-21",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 6 of the 21 large employers counted here gave this member’s own committees $3,851 of their own money since January 2025. The largest share came from people at Goldman Sachs ($3,500). Last gift: Nov. 22, 2026.",
+        "count": "6",
+        "amount_usd": "3850.52",
+        "first_day": "2025-01-11",
+        "last_day": "2026-11-22",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "L000595-anthropic-employees",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $36,000 of their own money to committees linked to this member, shares of joint fundraising included, on Oct. 1, 2026.",
+        "count": "3",
+        "amount_usd": "36000.00",
+        "first_day": "2026-10-01",
+        "last_day": "2026-10-01",
+        "table": "contributions",
+        "page": "#/member/letlow"
+      },
+      {
+        "row_id": "L000595-anthropic-lobbyists",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $7,500 of their own money to committees linked to this member between March 29, 2024 and Sept. 30, 2026.",
+        "count": "4",
+        "amount_usd": "7500.00",
+        "first_day": "2024-03-29",
+        "last_day": "2026-09-30",
+        "table": "contributions",
+        "page": "#/member/letlow"
+      },
+      {
+        "row_id": "L000595-shares",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 11 AI and chip companies, the family’s included.",
+        "count": "11",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "L000595-trades",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 45 trades in 13 AI and chip companies: 26 purchases, 19 sales. Last trade: Feb. 12, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "45",
+        "first_day": "2024-10-23",
+        "last_day": "2026-02-12",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "L000595-late-reports",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "36 of these 45 trades were first reported more than 45 days after the trade, the limit in law. Last such report: Jan. 13, 2026. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "36",
+        "last_day": "2026-01-13",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      },
+      {
+        "row_id": "L000595-trips",
+        "bioguide": "L000595",
+        "member_key": "letlow",
+        "member": "Julia Letlow",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Aug. 11, 2025.",
+        "count": "1",
+        "first_day": "2025-08-11",
+        "last_day": "2025-08-11",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "letlow",
@@ -1186,64 +1423,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Julia Letlow",
-        "bioguide": "L000595",
-        "member_key": "letlow",
-        "chamber": "House",
-        "state": "LA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "4",
-        "usd": "3000.00",
-        "open": "#/network/L000595"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Julia Letlow",
-        "bioguide": "L000595",
-        "member_key": "letlow",
-        "chamber": "House",
-        "state": "LA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "3",
-        "usd": "36000.00",
-        "open": "#/member/letlow?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Julia Letlow",
-        "bioguide": "L000595",
-        "member_key": "letlow",
-        "chamber": "House",
-        "state": "LA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/member/letlow?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Julia Letlow",
-        "bioguide": "L000595",
-        "member_key": "letlow",
-        "chamber": "House",
-        "state": "LA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "4",
-        "usd": "7500.00",
-        "open": "#/member/letlow?view=records&by=lobbyist"
       }
     ],
     "seats": [

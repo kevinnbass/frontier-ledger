@@ -52,6 +52,64 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3961",
+        "congress": "119",
+        "bill": "H.R. 3961",
+        "bioguide": "M001239",
+        "member": "John J. McGuire III",
+        "party": "R",
+        "state": "VA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-12",
+        "title": "To prohibit the Secretary of Defense from entering into software source code contracts with entities with certain relationships with China …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4107",
+        "congress": "119",
+        "bill": "H.R. 4107",
+        "bioguide": "M001239",
+        "member": "John J. McGuire III",
+        "party": "R",
+        "state": "VA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-24",
+        "title": "GOLDEN DOME Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "M001239",
+        "member": "John J. McGuire III",
+        "party": "R",
+        "state": "VA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9237",
+        "congress": "119",
+        "bill": "H.R. 9237",
+        "bioguide": "M001239",
+        "member": "John J. McGuire III",
+        "party": "R",
+        "state": "VA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-10",
+        "title": "Major Richard Star Take Care of America’s Veterans Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -531,6 +589,113 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001239-bills",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "4",
+        "first_day": "2025-06-12",
+        "last_day": "2026-09-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001239-votes",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 1 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: AI for Main Street Act (Jan. 20, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001239-no-speeches",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001239-company-pacs",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 5 AI and technology companies paid this member’s own committees $14,750 since January 2025: SpaceX $10,000, Cisco $2,500, Amazon $1,000 and 2 more. Last payment: Sept. 28, 2026.",
+        "count": "5",
+        "amount_usd": "14750.00",
+        "first_day": "2025-04-25",
+        "last_day": "2026-09-28",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001239-employees-of-21",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $299 of their own money since January 2025. The largest share came from people at Lockheed Martin ($184). Last gift: Nov. 23, 2026.",
+        "count": "4",
+        "amount_usd": "298.63",
+        "first_day": "2025-04-17",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001239-shares",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 9 AI and chip companies, the family’s included.",
+        "count": "9",
+        "first_day": "2026-08-03",
+        "last_day": "2026-08-03",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "M001239-trades",
+        "bioguide": "M001239",
+        "member_key": "mcguire",
+        "member": "John J. McGuire III",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 22 trades in 10 AI and chip companies: 17 purchases, 5 sales. Last trade: Nov. 20, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "22",
+        "first_day": "2025-06-30",
+        "last_day": "2026-11-20",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "mcguire",
@@ -564,21 +729,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "John J. McGuire III",
-        "bioguide": "M001239",
-        "member_key": "mcguire",
-        "chamber": "House",
-        "state": "VA",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/mcguire?view=bills"
       }
     ],
     "seats": [

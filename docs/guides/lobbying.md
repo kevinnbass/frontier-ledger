@@ -2,7 +2,7 @@
 
 > Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 25 short analyses, each with the tables behind it. This guide lists 50 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 26 short analyses, each with the tables behind it. This guide lists 53 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -10,17 +10,33 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 ### [Anthropic’s lobbying spending is 12 times its 2024 level. Meta’s and Amazon’s barely moved](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-growth.html)
 
+Question: How has AI companies’ spending on lobbying changed?
+
 Anthropic reported $5.64 million for January to September 2026, up from $470,000 in the same months of 2024, the first year it filed reports of its own. Of the 30 companies and groups on this page, Meta reported the most, $18.95 million.
 
 - [ai-lobbying-growth](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-growth.md): One company or advocacy body, with its own lobbying expenses for January to September of 2024, 2025 and 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-growth.csv), 30 rows)
 
 ### [AI is named in 39% of the lines in Google’s 2026 lobbying reports, up from 6% in 2021](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-ai-share.html)
 
+Question: How many lines in tech companies’ lobbying reports name AI?
+
 A lobbying report lists its subjects line by line. Every line Anthropic, OpenAI and Nvidia filed in 2026 names AI. At Meta the share is 10%.
 
 - [ai-lobbying-ai-share](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-ai-share.md): One company, with the lines of its own lobbying reports and how many name AI, for each year from 2021. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-ai-share.csv), 22 rows)
 
+### [At least 247 new lobbying registrations name AI in 2026 so far, up from at least 19 in all of 2020](https://kevinnbass.github.io/frontier-ledger/analysis/new-lobbying-registrations-on-ai.html)
+
+Question: How many new lobbying registrations name AI?
+
+For 112 of the 216 clients found behind them, this site found no lobbying record from an earlier year.
+
+- [new-ai-lobbying-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/new-ai-lobbying-by-year.md): One year, with the new registrations that name artificial intelligence and all new registrations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/new-ai-lobbying-by-year.csv), 7 rows)
+- [new-ai-lobbying-by-kind](https://kevinnbass.github.io/frontier-ledger/data/tables/new-ai-lobbying-by-kind.md): One kind of client, with the clients that named artificial intelligence in a new registration. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/new-ai-lobbying-by-kind.csv), 10 rows)
+- [new-ai-lobbying-registrations](https://kevinnbass.github.io/frontier-ledger/data/tables/new-ai-lobbying-registrations.md): One new federal lobbying registration that names artificial intelligence. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/new-ai-lobbying-registrations.csv), 737 rows)
+
 ### [Lobbying, January to September 2026: trade group SIIA reported $4.2 million, AI safety group ARI $1.7 million](https://kevinnbass.github.io/frontier-ledger/analysis/tech-trade-groups-money-and-members.html)
+
+Question: How much do tech trade groups and AI safety groups spend on lobbying?
 
 They are the Software & Information Industry Association and Americans for Responsible Innovation. Each reported the most on its side of this page, which sets 10 trade groups this site chose beside nine AI safety groups. A trade group is an association that companies pay to speak for all of them.
 
@@ -28,7 +44,9 @@ They are the Software & Information Industry Association and Americans for Respo
 - [tech-group-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-companies.md): One of ten large companies in AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-companies.csv), 10 rows)
 - [tech-group-members](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-members.md): One of ten companies and one trade group’s page of members or partners, read on December 25, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-members.csv), 70 rows)
 
-### [At least 209 clients named data centers in lobbying reports from January to September 2026, up from 16 in 2023](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-lobbying.html)
+### [Lobbying clients naming data centers: at least 209 in January to September 2026, at least 16 in all of 2023](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-lobbying.html)
+
+Question: How many companies and groups lobby on data centers?
 
 A client is whoever pays for lobbying in Washington. The subjects must be reported every three months. Naming data centers does not show which side a client is on.
 
@@ -37,11 +55,15 @@ A client is whoever pays for lobbying in Washington. The subjects must be report
 
 ### [Chinese technology companies reported spending $20.6 million on their own federal lobbying in 2025](https://kevinnbass.github.io/frontier-ledger/analysis/chinese-tech-lobbying.html)
 
+Question: How much do Chinese tech companies spend on lobbying in Washington?
+
 TikTok’s owner ByteDance accounts for $8.3 million of it. The law lets foreign companies lobby Congress and federal agencies, but they must report what they spend every quarter.
 
 - [foreign-technology-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying.md): One Chinese technology company, chip maker abroad or joint venture that reports federal lobbying. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying.csv), 29 rows)
 
 ### [Lobbying reports name 857 of 1,202 AI and chip export bills. Outside the large packages, data privacy leads](https://kevinnbass.github.io/frontier-ledger/analysis/lobbied-ai-bills.html)
+
+Question: How many AI and chip export bills do companies and groups lobby on?
 
 This site looked for the number of every AI and chip export bill since 2013 in the federal lobbying register, through the third quarter of 2026. A client is the company or group a report was filed for. A report names a bill. It need not show a side. A bill is on the list if any part of it deals with AI or with export controls that cover chips.
 
@@ -49,11 +71,15 @@ This site looked for the number of every AI and chip export bill since 2013 in t
 
 ### [Tax and defense bills lead AI and tech lobbying reports: 14 of 26 name the One Big Beautiful Bill Act](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-bills.html)
 
+Question: Which bills do AI and tech companies lobby on most?
+
 Among bills with AI or chips in the title, the CREATE AI Act of 2024 and the Future of Artificial Intelligence Innovation Act of 2024 are each named by nine, the Chips and Science Act by eight. A report names a bill, not a position on it.
 
 - [ai-lobbying-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-bills.md): One bill named by number in these reports, with how many companies’ reports name it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-bills.csv), 1042 rows)
 
 ### [25 lobbying clients named the FRONTIER Act by number. Anthropic is the only AI lab among them](https://kevinnbass.github.io/frontier-ledger/analysis/who-lobbied-on-the-frontier-act.html)
+
+Question: Who lobbied on the FRONTIER Act, the House bill on advanced AI?
 
 The FRONTIER Act, H.R. 9925, would set oversight, independent evaluation and reporting rules for developers of the most advanced AI models. It was introduced on July 23, 2026. These are the clients whose lobbying reports for the third quarter of 2026 print its number.
 
@@ -61,11 +87,15 @@ The FRONTIER Act, H.R. 9925, would set oversight, independent evaluation and rep
 
 ### [Other lobbying clients also named 39 of the 41 bills in Anthropic’s federal lobbying reports](https://kevinnbass.github.io/frontier-ledger/analysis/anthropic-bills-other-clients.html)
 
+Question: Do others lobby on the same bills as Anthropic?
+
 This site took every bill number in Anthropic’s federal lobbying reports from 2023 Q1 to 2026 Q3, and counted the other clients whose reports name the same bill. The reports are those by Anthropic and by its outside firms.
 
 - [anthropic-bills-other-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-bills-other-clients.md): One bill named by number in Anthropic’s federal lobbying reports, with the other clients that named it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-bills-other-clients.csv), 41 rows)
 
 ### [Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor](https://kevinnbass.github.io/frontier-ledger/analysis/cotton-three-listed-bills.html)
+
+Question: Which bills that Anthropic lobbied on did Tom Cotton sponsor?
 
 S. 1705 is the Chip Security Act. The others are S. 3741, the Biosecurity Modernization and Innovation Act of 2026, and S. 4615, the Intelligence Authorization Act for Fiscal Year 2027.
 
@@ -73,12 +103,16 @@ S. 1705 is the Chip Security Act. The others are S. 3741, the Biosecurity Modern
 
 ### [AI companies opposed 22 state AI bills on record and backed 32](https://kevinnbass.github.io/frontier-ledger/analysis/ai-companies-on-ai-bills.html)
 
+Question: How many AI bills have AI companies supported or opposed?
+
 These numbers depend on which states print positions and which companies write public letters. They do not show that a company is for or against regulation. In Congress the companies backed 33 bills and opposed none.
 
 - [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows)
 - [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3389 rows)
 
 ### [TechNet opposed 92 state AI bills on record, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
+
+Question: Who opposes state AI bills the most?
 
 TechNet is a trade group of technology companies. The counts depend on which states print who is for and against a bill, California above all.
 
@@ -88,6 +122,8 @@ TechNet is a trade group of technology companies. The counts depend on which sta
 
 ### [55 of 64 asks by seven AI companies and an investor are at least partly in the U.S. AI plan or an order since](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-companies-asked-the-white-house.html)
 
+Question: Did the White House AI plan include what AI companies asked for?
+
 The asks stand in letters to the White House, which published its AI Action Plan on July 23, 2025. One ask is counted for each heading in a letter. For nine nothing was found. How many are there in full is a judgment: readings for this site put it anywhere from 22 to 30. The same ask can come from many letters: a match does not show whose letter counted.
 
 - [ai-plan-subjects](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-plan-subjects.md): One of seven subjects, with the companies and groups that ask for something on it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-plan-subjects.csv), 7 rows)
@@ -96,6 +132,8 @@ The asks stand in letters to the White House, which published its AI Action Plan
 
 ### [966 of the 1,220 lobbyists named for AI and tech companies list a past government post](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbyists-former-posts.html)
 
+Question: How many AI lobbyists used to work for the government?
+
 For at least 915 of them the posts include Congress. At least 100 list one at the White House or another office of the president. The reports cover 26 companies and groups.
 
 - [ai-lobbyists-former-posts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbyists-former-posts.md): One company, with the people named as its lobbyists and how many list a covered government post. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbyists-former-posts.csv), 27 rows)
@@ -103,11 +141,15 @@ For at least 915 of them the posts include Congress. At least 100 list one at th
 
 ### [12 of 30 lobbying reports for Anthropic in 2026 name a White House office. For OpenAI it is 7 of 15](https://kevinnbass.github.io/frontier-ledger/analysis/offices-ai-companies-lobby.html)
 
+Question: How many lobbying reports for Anthropic and OpenAI name the White House?
+
 Every lobbying report must list the offices that were contacted. Most name Congress. This page counts how often AI companies’ reports name the White House and the departments.
 
 - [ai-company-offices-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.md): One AI company in one year, with the number of lobbying reports that name each group of offices. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.csv), 117 rows)
 
 ### [Lobbying reports for Anthropic named 42 people in the latest quarter, 7 at the start of 2025](https://kevinnbass.github.io/frontier-ledger/analysis/anthropic-outside-firms.html)
+
+Question: How many lobbyists does Anthropic have?
 
 Most work for outside firms. Of the 42 named for 2026 Q3, 33 were at nine firms and nine were on Anthropic’s own report.
 
@@ -115,6 +157,8 @@ Most work for outside firms. Of the 42 named for 2026 Q3, 33 were at nine firms 
 - [anthropic-lobbyists-by-quarter](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-lobbyists-by-quarter.md): One quarter, with the people named as lobbyists on reports by or for Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-lobbyists-by-quarter.csv), 7 rows)
 
 ### [All 33 of Anthropic’s outside lobbyists have other clients, and so do all 80 of Google’s](https://kevinnbass.github.io/frontier-ledger/analysis/anthropics-lobbyists-other-clients.html)
+
+Question: Do Anthropic’s lobbyists also work for other companies?
 
 The typical outside lobbyist for Anthropic has 21 other clients, for Google 19 and for Amazon 20. Among all outside lobbyists three in four have other clients, and the typical number is 4.
 
@@ -125,6 +169,8 @@ The typical outside lobbyist for Anthropic has 21 other clients, for Google 19 a
 
 ### [293 clients lobbied on California’s AB 1018, the most on any state AI bill](https://kevinnbass.github.io/frontier-ledger/analysis/lobbying-on-state-ai-bills.html)
 
+Question: Which state AI bill drew the most lobbying?
+
 The bill would have set rules for automated systems that help decide on jobs, housing, loans and health care. It did not pass. No other state AI bill has as many in the 15 registers that print bill numbers and could be read.
 
 - [state-ai-bills-lobbied](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-lobbied.md): One state bill on AI, with the number of clients that named it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-lobbied.csv), 565 rows)
@@ -133,11 +179,15 @@ The bill would have set rules for automated systems that help decide on jobs, ho
 
 ### [100 organizations reported lobbying on California’s SB 1047, an AI safety bill](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-safety-bill-lobbying.html)
 
+Question: How many groups lobbied on California’s AI safety bill SB 1047?
+
 Another California bill, SB 53, was named by 59, and New York’s RAISE Act by 42. A report names a bill. It does not say which side the filer took.
 
 - [state-ai-lobbying-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-bills.md): One company or group that reported lobbying on SB 1047, SB 53 or New York’s RAISE Act. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-bills.csv), 201 rows)
 
 ### [OpenAI reported $1.8 million for California lobbying in 2026 through September, Anthropic $161,110.36](https://kevinnbass.github.io/frontier-ledger/analysis/california-ai-lobbying.html)
+
+Question: How much do OpenAI and Anthropic spend on lobbying in California?
 
 OpenAI’s sum is mostly payments to one group: $1,681,385.60 went to the Parents and Kids Safe AI Coalition. The reports cover everything a company lobbied the state on, not only AI.
 
@@ -146,6 +196,8 @@ OpenAI’s sum is mostly payments to one group: $1,681,385.60 went to the Parent
 - [state-ai-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying.md): One lobbying report filed in California or New York by an AI company, technology company, investor or AI policy group. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying.csv), 574 rows)
 
 ### [AI and tech firms’ pay to lobby New York City, January to October: $0.9 million in 2021, $2.6 million in 2026](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-in-new-york-city.html)
+
+Question: How much do AI and tech companies spend to lobby New York City?
 
 The pay covers everything these companies lobbied the city on, not only AI. Of the companies on this site’s list, 19 appear in the city’s register between 2021 and 2026, and 14 filed reports in 2026. One of those, Apple, reported no pay. One report for 2026 is missing, so that year’s sum is at least this much.
 
@@ -157,6 +209,8 @@ The pay covers everything these companies lobbied the city on, not only AI. Of t
 
 ### [Anthropic is on the lobbying registers of at least 18 states. Four of them tie it to a bill](https://kevinnbass.github.io/frontier-ledger/analysis/anthropic-in-state-capitols.html)
 
+Question: In how many states is Anthropic registered to lobby?
+
 A lobbying register shows who may speak to a state’s lawmakers for a company. It often does not show about which bill. This site read the lists up to Dec. 23, 2026.
 
 - [anthropic-state-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-state-lobbying.md): One state whose lobbying register lists Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-state-lobbying.csv), 18 rows)
@@ -164,6 +218,8 @@ A lobbying register shows who may speak to a state’s lawmakers for a company. 
 - [ai-companies-in-state-registers](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-companies-in-state-registers.md): One state lobbying list, with whether it shows Anthropic and other AI companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-companies-in-state-registers.csv), 33 rows)
 
 ### [Amazon, Meta and Google reported 90% of the $22.5 million that AI and tech companies listed for events honoring officials and for related groups](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-event-payments.html)
+
+Question: How much do tech companies pay for events honoring officials and related groups?
 
 Twice a year, companies that lobby must list what they pay for events that honor members of Congress or other officials, and what they pay to related groups: those named for, set up by or run by such officials. Of the 20 AI and tech companies covered here, eight listed such payments since 2021.
 
@@ -173,12 +229,16 @@ Twice a year, companies that lobby must list what they pay for events that honor
 
 ### [AI and tech companies reported $11.9 million for presidential foundations, nearly all from Apple and Palantir](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-library-gifts.html)
 
+Question: Which tech companies gave money to presidential foundations?
+
 Apple reported $6 million to the Barack Obama Foundation and Palantir $5.2 million to the Ronald Reagan Presidential Foundation and Institute. Both sums are larger than any gift these companies made to the 2025 inauguration.
 
 - [ai-company-library-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-library-gifts.md): One presidential foundation and one company, or its in-house lobbyists, with the gifts reported. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-library-gifts.csv), 13 rows)
 - [ai-company-inaugural-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-inaugural-gifts.md): One AI company and one inauguration, 2025 or 2021, with the gift in the committee’s list or in the company’s lobbying-law report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-inaugural-gifts.csv), 12 rows)
 
 ### [Of 14 donor lists from Washington policy institutes, 13 name Amazon, 12 Google, 2 Anthropic, 2 OpenAI](https://kevinnbass.github.io/frontier-ledger/analysis/ai-companies-on-think-tank-donor-lists.html)
+
+Question: Which AI companies give money to think tanks?
 
 Policy institutes, often called think tanks, publish studies and advice on what the government should do. Some print the names of their donors, most of them with a range for the amount, such as “$100,000 - $249,999.” Microsoft is on 11 of the 14 lists, Meta on 10 and Nvidia on five. None names xAI.
 

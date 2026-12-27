@@ -95,6 +95,50 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR633",
+        "congress": "119",
+        "bill": "H.R. 633",
+        "bioguide": "F000482",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-04-08",
+        "title": "TAKE IT DOWN Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7968",
+        "congress": "119",
+        "bill": "H.R. 7968",
+        "bioguide": "F000482",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-26",
+        "title": "Small AI Innovators Empowerment Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8413",
+        "congress": "119",
+        "bill": "H.R. 8413",
+        "bioguide": "F000482",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "title": "SECURE Data Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-energy-and-commerce",
@@ -605,6 +649,26 @@
         "ld203_coverage": "The next LD-203 was not due at the study cutoff."
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2025-02-13-pt1-PgH700-F000482",
+        "date": "2025-02-13",
+        "date_label": "Feb. 13, 2025",
+        "section": "House floor",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "party": "R",
+        "state": "ND",
+        "seat": "R-ND",
+        "mentions": "3",
+        "topics": "power demand or supply only",
+        "quote": "“In 2024, data centers accounted for 4.3 percent of total U.S. power demand.”",
+        "item_title": "GRID RELIABILITY",
+        "page": "H702",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2025-02-13/html/CREC-2025-02-13-pt1-PgH700.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "F000482",
@@ -701,6 +765,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "F000482",
+        "office": "Julie Fedorchak",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "party": "R",
+        "state": "ND",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "49",
+        "paid_usd": "3100.23",
+        "openai_usd": "3100.23",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2025-04-21",
+        "last_paid": "2026-09-04"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "F000482",
@@ -723,6 +809,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077206.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "600009936",
+        "traveler": "Jeremy Yu",
+        "traveler_role": "staff",
+        "office": "Julie Fedorchak",
+        "state": "ND",
+        "district": "00",
+        "sponsor": "Oracle",
+        "sponsor_kind": "Company",
+        "sponsor_as_listed": "Oracle",
+        "program": "Data center visit",
+        "place": "Abilene, TX",
+        "start": "2026-10-13",
+        "end": "2026-10-14",
+        "days": "2",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/600009936.pdf",
+        "office_bioguide": "F000482"
+      }
+    ],
     "letter-signers": [
       {
         "letter_id": "latta-matsui-oncd-20260513",
@@ -735,6 +845,177 @@
         "chamber": "House",
         "party": "R",
         "november_roster": "true"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000482-bills",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2025-04-08",
+        "last_day": "2026-04-21",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000482-votes",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000482-speeches-naming-companies",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 1 floor speech since January 2023: DeepSeek; Microsoft. Latest: Feb. 13, 2025.",
+        "count": "1",
+        "first_day": "2025-02-13",
+        "last_day": "2025-02-13",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000482-speeches-on-data-centers",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Feb. 13, 2025.",
+        "count": "1",
+        "first_day": "2025-02-13",
+        "last_day": "2025-02-13",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "F000482-joint-letters",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: May 13, 2026.",
+        "count": "1",
+        "first_day": "2026-05-13",
+        "last_day": "2026-05-13",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "F000482-company-pacs",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $22,500 since January 2025, after returns: Microsoft $10,000, Google $5,500, Amazon $3,500 and 1 more. Last payment: Sept. 29, 2026.",
+        "count": "4",
+        "amount_usd": "22500.00",
+        "first_day": "2025-07-17",
+        "last_day": "2026-09-29",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000482-employees-of-21",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $10,501 of their own money since January 2025. The largest share came from people at Microsoft ($7,000). Last gift: Aug. 11, 2026.",
+        "count": "4",
+        "amount_usd": "10500.55",
+        "first_day": "2025-04-17",
+        "last_day": "2026-08-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000482-anthropic-lobbyists",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $1,000 of their own money to committees linked to this member between March 19, 2026 and July 27, 2026.",
+        "count": "2",
+        "amount_usd": "1000.00",
+        "first_day": "2026-03-19",
+        "last_day": "2026-07-27",
+        "table": "contributions",
+        "page": "#/member/fedorchak"
+      },
+      {
+        "row_id": "F000482-shares",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "F000482-trips",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Oct. 13, 2026.",
+        "count": "1",
+        "first_day": "2026-10-13",
+        "last_day": "2026-10-13",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "F000482-office-tools",
+        "bioguide": "F000482",
+        "member_key": "fedorchak",
+        "member": "Julie Fedorchak",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $3,100 for ChatGPT. Last payment: Sept. 4, 2026.",
+        "count": "49",
+        "amount_usd": "3100.23",
+        "first_day": "2025-04-21",
+        "last_day": "2026-09-04",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -770,49 +1051,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Julie Fedorchak",
-        "bioguide": "F000482",
-        "member_key": "fedorchak",
-        "chamber": "House",
-        "state": "ND",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "9",
-        "usd": "7500.00",
-        "open": "#/network/F000482"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Julie Fedorchak",
-        "bioguide": "F000482",
-        "member_key": "fedorchak",
-        "chamber": "House",
-        "state": "ND",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "2",
-        "usd": "1000.00",
-        "open": "#/member/fedorchak?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Julie Fedorchak",
-        "bioguide": "F000482",
-        "member_key": "fedorchak",
-        "chamber": "House",
-        "state": "ND",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/fedorchak?view=public"
       }
     ],
     "seats": [

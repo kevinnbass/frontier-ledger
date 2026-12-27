@@ -39,6 +39,64 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR10221",
+        "congress": "119",
+        "bill": "H.R. 10221",
+        "bioguide": "S000929",
+        "member": "Victoria Spartz",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Flock-Off Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR815",
+        "congress": "118",
+        "bill": "H.R. 815",
+        "bioguide": "S000929",
+        "member": "Victoria Spartz",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-03-07",
+        "title": "Making emergency supplemental appropriations for the fiscal year ending September 30, 2024, and for other purposes",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "S000929",
+        "member": "Victoria Spartz",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-12",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "S000929",
+        "member": "Victoria Spartz",
+        "party": "R",
+        "state": "IN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-29",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -290,6 +348,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "S000929",
+        "office": "Victoria Spartz",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "party": "R",
+        "state": "IN",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "16",
+        "paid_usd": "320.00",
+        "openai_usd": "320.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2025-05-12",
+        "last_paid": "2026-09-29"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "S000929",
@@ -309,6 +389,151 @@
         "report_date": "2026-05-15",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077259.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033305",
+        "traveler": "Ola Hawatmeh",
+        "traveler_role": "staff",
+        "office": "Victoria Spartz",
+        "state": "IN",
+        "district": "05",
+        "sponsor": "Technology Policy Institute",
+        "sponsor_kind": "Policy group",
+        "sponsor_as_listed": "Technology Policy Institute",
+        "program": "Aspen Forum on technology policy",
+        "place": "Aspen, CO",
+        "start": "2025-08-17",
+        "end": "2025-08-19",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500033305.pdf",
+        "office_bioguide": "S000929"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "S000929-bills",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-09-02",
+        "last_day": "2026-09-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "S000929-votes",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "S000929-no-speeches",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "S000929-company-pacs",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "S000929-employees-of-21",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $700 of their own money since January 2025. The largest share came from people at Amazon ($500). Last gift: Oct. 20, 2025.",
+        "count": "2",
+        "amount_usd": "700.00",
+        "first_day": "2025-03-17",
+        "last_day": "2025-10-20",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "S000929-shares",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "S000929-trips",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began Aug. 17, 2025.",
+        "count": "1",
+        "first_day": "2025-08-17",
+        "last_day": "2025-08-17",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "S000929-office-tools",
+        "bioguide": "S000929",
+        "member_key": "spartz",
+        "member": "Victoria Spartz",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $320 for ChatGPT. Last payment: Sept. 29, 2026.",
+        "count": "16",
+        "amount_usd": "320.00",
+        "first_day": "2025-05-12",
+        "last_day": "2026-09-29",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -344,22 +569,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Victoria Spartz",
-        "bioguide": "S000929",
-        "member_key": "spartz",
-        "chamber": "House",
-        "state": "IN",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/S000929?by=t4b"
       }
     ],
     "seats": [

@@ -74,6 +74,64 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HRES286",
+        "congress": "119",
+        "bill": "H.Res. 286",
+        "bioguide": "G000598",
+        "member": "Robert Garcia",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-04-01",
+        "title": "Of inquiry requesting the President to transmit certain documents relating to the dangerous, unaccountable use of AI by the United States …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "G000598",
+        "member": "Robert Garcia",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-06",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10841",
+        "congress": "119",
+        "bill": "H.R. 10841",
+        "bioguide": "G000598",
+        "member": "Robert Garcia",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-10-19",
+        "title": "Securing Elections From AI Deception Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8858",
+        "congress": "118",
+        "bill": "H.R. 8858",
+        "bioguide": "G000598",
+        "member": "Robert Garcia",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-06-27",
+        "title": "Securing Elections From AI Deception Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-chairs-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -1052,6 +1110,115 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "G000598-bills",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills and resolutions with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2025-04-01",
+        "last_day": "2026-10-19",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "G000598-votes",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no, 2 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "G000598-speeches-naming-companies",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 1 floor speech since January 2023: Nvidia. Latest: Dec. 9, 2026.",
+        "count": "1",
+        "first_day": "2026-12-09",
+        "last_day": "2026-12-09",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "G000598-joint-letters",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Sept. 15, 2026.",
+        "count": "1",
+        "first_day": "2026-09-15",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "G000598-company-pacs",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 11 AI and technology companies paid this member’s own committees $27,000 since January 2025, after returns: Dell $6,000, Cisco $3,500, Intel $2,500 and 8 more. Last payment: Oct. 28, 2026.",
+        "count": "11",
+        "amount_usd": "27000.00",
+        "first_day": "2025-08-19",
+        "last_day": "2026-10-28",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "G000598-employees-of-21",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 17 of the 21 large employers counted here gave this member’s own committees $24,598 of their own money since January 2025. The largest share came from people at Apple ($6,402). Last gift: Nov. 22, 2026.",
+        "count": "17",
+        "amount_usd": "24598.11",
+        "first_day": "2025-01-24",
+        "last_day": "2026-11-22",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "G000598-shares",
+        "bioguide": "G000598",
+        "member_key": "garcia-ca",
+        "member": "Robert Garcia",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-11",
+        "last_day": "2026-08-11",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "garcia-ca",
@@ -1085,21 +1252,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Robert Garcia",
-        "bioguide": "G000598",
-        "member_key": "garcia-ca",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/garcia-ca?view=public"
       }
     ],
     "seats": [

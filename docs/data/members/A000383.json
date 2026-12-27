@@ -50,6 +50,50 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-S3800",
+        "congress": "119",
+        "bill": "S. 3800",
+        "bioguide": "A000383",
+        "member": "Alan Armstrong",
+        "party": "R",
+        "state": "OK",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-29",
+        "title": "ePermit Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4429",
+        "congress": "119",
+        "bill": "S. 4429",
+        "bioguide": "A000383",
+        "member": "Alan Armstrong",
+        "party": "R",
+        "state": "OK",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-08-04",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-S4952",
+        "congress": "119",
+        "bill": "S. 4952",
+        "bioguide": "A000383",
+        "member": "Alan Armstrong",
+        "party": "R",
+        "state": "OK",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2026-07-27",
+        "title": "Protecting American Taxpayers Act",
+        "on_ai": "yes"
+      }
+    ],
     "anthropac-by-recipient-type": [
       {
         "bioguide": "A000383",
@@ -111,6 +155,44 @@
         "report_links": "https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/",
         "role": "cosponsor",
         "date": "2026-09-23"
+      }
+    ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-07-16-pt1-PgS4124-3-A000383",
+        "date": "2026-07-16",
+        "date_label": "July 16, 2026",
+        "section": "Senate floor",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "party": "R",
+        "state": "OK",
+        "seat": "R-OK",
+        "mentions": "1",
+        "topics": "power prices and who pays; taxes; jobs and wages",
+        "quote": "“A manufacturer, a data center, an industrial facility will not commit billions of dollars to a region if it cannot obtain reliable energy at a competitive price.”",
+        "item_title": "LEGISLATIVE SESSION",
+        "page": "S4125",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-07-16/html/CREC-2026-07-16-pt1-PgS4124-3.htm"
+      },
+      {
+        "speech_id": "CREC-2026-11-17-pt1-PgS5705-7-A000383",
+        "date": "2026-11-17",
+        "date_label": "Nov. 17, 2026",
+        "section": "Senate floor",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "party": "R",
+        "state": "OK",
+        "seat": "R-OK",
+        "mentions": "4",
+        "topics": "power prices and who pays; China",
+        "quote": "“And nowhere is that connection between infrastructure and affordability more important than when it comes to the tremendous growth that we are seeing from data centers.”",
+        "item_title": "LEGISLATIVE SESSION",
+        "page": "S5708",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-17/html/CREC-2026-11-17-pt1-PgS5705-7.htm"
       }
     ],
     "employer-comparison": [
@@ -191,6 +273,94 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "A000383-bills",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2026-07-27",
+        "last_day": "2026-08-04",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "A000383-votes",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records.",
+        "count": "0",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "A000383-speeches-on-data-centers",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 2 floor speeches since January 2023. Latest: Nov. 17, 2026.",
+        "count": "2",
+        "first_day": "2026-07-16",
+        "last_day": "2026-11-17",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "A000383-company-pacs",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "A000383-trades",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "place": "5",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 30 trades in 23 AI and chip companies: 29 purchases, 1 sale. Last trade: March 31, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "30",
+        "first_day": "2026-03-27",
+        "last_day": "2026-03-31",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "A000383-late-reports",
+        "bioguide": "A000383",
+        "member_key": "armstrong",
+        "member": "Alan Armstrong",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "30 of these 30 trades were first reported more than 45 days after the trade, the limit in law. Last such report: July 21, 2026. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "30",
+        "last_day": "2026-07-21",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "armstrong",
@@ -222,21 +392,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "Alan Armstrong",
-        "bioguide": "A000383",
-        "member_key": "armstrong",
-        "chamber": "Senate",
-        "state": "OK",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/armstrong?view=bills"
       }
     ],
     "two-companies-by-member": [

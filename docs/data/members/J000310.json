@@ -19,6 +19,40 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/J000310.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR8285/house-foreign-affairs/J000310",
+        "measure_id": "us-119-HR8285",
+        "bill": "H.R. 8285",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "role": "cosponsor",
+        "signed": "2026-04-16",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-04-22",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote009-20260422.pdf"
+      },
+      {
+        "position_id": "us-119-HR6322/house-foreign-affairs/J000310",
+        "measure_id": "us-119-HR6322",
+        "bill": "H.R. 6322",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "role": "cosponsor",
+        "signed": "2025-11-28",
+        "committee": "House Foreign Affairs",
+        "committee_day": "2026-04-22",
+        "committee_vote": "yes",
+        "someone_voted_no": "yes",
+        "source_url": "http://docs.house.gov/meetings/FA/FA00/20260422/119191/CRPT-119-FA00-Vote016-20260422.pdf"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -201,6 +235,120 @@
         "export_signed": "4",
         "first_signed": "2025-07-17",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1788",
+        "congress": "119",
+        "bill": "H.R. 1788",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-07-17",
+        "title": "Fair Grocery Pricing Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR2913",
+        "congress": "119",
+        "bill": "H.R. 2913",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-04-29",
+        "title": "Ukraine Support Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR5272",
+        "congress": "119",
+        "bill": "H.R. 5272",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-09-10",
+        "title": "Protect Elections from Deceptive AI Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6322",
+        "congress": "119",
+        "bill": "H.R. 6322",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-11-28",
+        "title": "Stop Stealing our Chips Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR6879",
+        "congress": "119",
+        "bill": "H.R. 6879",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-07",
+        "title": "RESTRICT Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8285",
+        "congress": "119",
+        "bill": "H.R. 8285",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-16",
+        "title": "Protecting American Competition Act of 2026",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-21",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9922",
+        "congress": "119",
+        "bill": "H.R. 9922",
+        "bioguide": "J000310",
+        "member": "Julie Johnson",
+        "party": "D",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-23",
+        "title": "AI Transparency in Elections Act of 2026",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -771,6 +919,126 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "J000310-bills",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 5272, Protect Elections from Deceptive AI Act (Sept. 10, 2025).",
+        "count": "4",
+        "first_day": "2025-07-17",
+        "last_day": "2026-07-23",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "J000310-projects",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 1 project with AI or machine learning in the name in the spending bills for fiscal 2027: UT Dallas Institute for Responsible Artificial Intelligence.",
+        "count": "1",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "J000310-votes",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 4 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "J000310-no-speeches",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "J000310-company-pacs",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $7,500 since January 2025: Dell $5,000, Amazon $1,500, Google $1,000. Last payment: Feb. 6, 2026.",
+        "count": "3",
+        "amount_usd": "7500.00",
+        "first_day": "2025-02-11",
+        "last_day": "2026-02-06",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "J000310-employees-of-21",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 12 of the 21 large employers counted here gave this member’s own committees $3,987 of their own money since January 2025. The largest share came from people at AT&T ($1,803). Last gift: May 25, 2026.",
+        "count": "12",
+        "amount_usd": "3987.00",
+        "first_day": "2025-03-05",
+        "last_day": "2026-05-25",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "J000310-shares",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 15 AI and chip companies, the family’s included.",
+        "count": "15",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "J000310-trades",
+        "bioguide": "J000310",
+        "member_key": "johnson-tx",
+        "member": "Julie Johnson",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 40 trades in 19 AI and chip companies: 7 purchases, 33 sales. Last trade: Dec. 18, 2025. A trade can be a spouse’s or a child’s.",
+        "count": "40",
+        "first_day": "2025-01-15",
+        "last_day": "2025-12-18",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "johnson-tx",
@@ -804,22 +1072,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Julie Johnson",
-        "bioguide": "J000310",
-        "member_key": "johnson-tx",
-        "chamber": "House",
-        "state": "TX",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/J000310?by=t4b"
       }
     ],
     "seats": [

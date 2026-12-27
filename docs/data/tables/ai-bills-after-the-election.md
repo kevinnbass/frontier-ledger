@@ -14,7 +14,11 @@ Note: congress=119 is the count of the page. A part of the table ai-chip-bills-s
 
 ## Joins
 
-No joins are declared for this table.
+| columns | to table | to columns | matched | unmatched |
+| --- | --- | --- | --- | --- |
+| sponsor_id | members | bioguide | 71 | 7 |
+
+matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
 ## Columns
 

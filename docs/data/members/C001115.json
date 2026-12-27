@@ -63,6 +63,78 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "C001115",
+        "member": "Michael Cloud",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-21",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HR336",
+        "congress": "116",
+        "bill": "H.R. 336",
+        "bioguide": "C001115",
+        "member": "Michael Cloud",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-12",
+        "title": "Strengthening America’s Security in the Middle East Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "C001115",
+        "member": "Michael Cloud",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-07-11",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HCONRES116",
+        "congress": "116",
+        "bill": "H.Con.Res. 116",
+        "bioguide": "C001115",
+        "member": "Michael Cloud",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2020-09-16",
+        "title": "Expressing the sense of Congress with respect to the principles that should guide the national artificial intelligence strategy of the …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-116-HRES1250",
+        "congress": "116",
+        "bill": "H.Res. 1250",
+        "bioguide": "C001115",
+        "member": "Michael Cloud",
+        "party": "R",
+        "state": "TX",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2020-12-04",
+        "title": "Expressing the sense of the House of Representatives with respect to the principles that should guide the national artificial intelligence …",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -478,6 +550,34 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "data-center-bills": [
+      {
+        "bill": "H.R. 10972",
+        "title": "NEW HORIZON Act",
+        "named_in": "title",
+        "names_it": "To require the Secretary of Defense to carry out an operational pilot program under the Hybrid Space Architecture initiative to evaluate the use of commercially available orbital data center services and space-based cloud computing capabilities relevant to national security space and joint mission requirements, and for other purposes.",
+        "what_it_would_do": "Test data centers in orbit for the military",
+        "topic": "Other",
+        "introduced": "2026-11-10",
+        "sponsor_id": "C001115",
+        "member_key": "cloud",
+        "sponsor": "Michael Cloud",
+        "party": "R",
+        "state": "TX",
+        "sponsor_from": "R, TX",
+        "cosponsors": "0",
+        "cosponsors_other_party": "0",
+        "status": "Introduced",
+        "status_date": "2026-11-10",
+        "latest_action_date": "2026-11-10",
+        "latest_action": "Referred to the House Committee on Armed Services.",
+        "official_summary_out": "no",
+        "in_ai_bills": "no",
+        "why_not_in_ai_bills": "Its title does not name AI",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10972",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10972.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "C001115",
@@ -574,6 +674,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "C001115",
+        "office": "Michael Cloud",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "party": "R",
+        "state": "TX",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "1",
+        "paid_usd": "3600.00",
+        "openai_usd": "0.00",
+        "anthropic_usd": "3600.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "Claude",
+        "first_paid": "2026-07-09",
+        "last_paid": "2026-07-09"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "C001115",
@@ -593,6 +715,153 @@
         "report_date": "2026-08-05",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077004.pdf"
+      }
+    ],
+    "house-technology-trips": [
+      {
+        "form_id": "500026400",
+        "traveler": "Catherine Francois",
+        "traveler_role": "staff",
+        "office": "Michael Cloud",
+        "state": "TX",
+        "district": "27",
+        "sponsor": "Women’s High Tech Coalition",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Women's High Tech Coalition",
+        "program": "Company visits",
+        "place": "Dallas, TX",
+        "start": "2023-05-07",
+        "end": "2023-05-09",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2023/500026400.pdf",
+        "office_bioguide": "C001115"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "C001115-bills",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-09-21",
+        "last_day": "2026-09-21",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "C001115-votes",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 4 yes, 2 no, 1 not voting. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "C001115-no-speeches",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "C001115-company-pacs",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $26,000 since January 2025: SpaceX $20,000, Dell $6,000. Last payment: Oct. 7, 2026.",
+        "count": "2",
+        "amount_usd": "26000.00",
+        "first_day": "2025-06-10",
+        "last_day": "2026-10-07",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "C001115-employees-of-21",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 4 of the 21 large employers counted here gave this member’s own committees $493 of their own money since January 2025. The largest share came from people at Walmart ($208). Last gift: Oct. 28, 2026.",
+        "count": "4",
+        "amount_usd": "493.34",
+        "first_day": "2025-04-15",
+        "last_day": "2026-10-28",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "C001115-shares",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-05",
+        "last_day": "2026-08-05",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "C001115-trips",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began May 7, 2023.",
+        "count": "1",
+        "first_day": "2023-05-07",
+        "last_day": "2023-05-07",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "C001115-office-tools",
+        "bioguide": "C001115",
+        "member_key": "cloud",
+        "member": "Michael Cloud",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $3,600 for Claude. Last payment: July 9, 2026.",
+        "count": "1",
+        "amount_usd": "3600.00",
+        "first_day": "2026-07-09",
+        "last_day": "2026-07-09",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
       }
     ],
     "members-by-employers": [

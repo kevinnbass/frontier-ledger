@@ -39,6 +39,106 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-18",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR5871",
+        "congress": "118",
+        "bill": "H.R. 5871",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-04-29",
+        "title": "Rail Worker and Community Safety Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR1",
+        "congress": "117",
+        "bill": "H.R. 1",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-02-05",
+        "title": "For the People Act of 2021",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR2225",
+        "congress": "117",
+        "bill": "H.R. 2225",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-06-25",
+        "title": "National Science Foundation for the Future Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR3593",
+        "congress": "117",
+        "bill": "H.R. 3593",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-06-28",
+        "title": "Department of Energy Science for the Future Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR4521",
+        "congress": "117",
+        "bill": "H.R. 4521",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2022-01-28",
+        "title": "United States Innovation and Competition Act of 2021",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR5314",
+        "congress": "117",
+        "bill": "H.R. 5314",
+        "bioguide": "L000273",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-11-17",
+        "title": "Protecting Our Democracy Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -246,6 +346,26 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-12-01-pt1-PgH6379-L000273",
+        "date": "2026-12-01",
+        "date_label": "Dec. 1, 2026",
+        "section": "House floor",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "party": "D",
+        "state": "NM",
+        "seat": "D-NM",
+        "mentions": "11",
+        "topics": "power prices and who pays; land, water, air or noise",
+        "quote": "“We will give up fighting data centers that strip communities of a voice on what happens to their water, air, and health.”",
+        "item_title": "PROVIDING FOR CONSIDERATION OF SENATE AMENDMENT TO H.R. 2347, SURVIVOR JUSTICE TAX PREVENTION ACT",
+        "page": "H6380",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-01/html/CREC-2026-12-01-pt1-PgH6379.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "L000273",
@@ -345,6 +465,113 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "L000273-bills",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-03-18",
+        "last_day": "2026-03-18",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "L000273-votes",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 7 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "L000273-speeches-on-data-centers",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Dec. 1, 2026.",
+        "count": "1",
+        "first_day": "2026-12-01",
+        "last_day": "2026-12-01",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "L000273-joint-letters",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Sept. 15, 2026.",
+        "count": "1",
+        "first_day": "2026-09-15",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "L000273-company-pacs",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "L000273-employees-of-21",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 2 of the 21 large employers counted here gave this member’s own committees $52 of their own money since January 2025. The largest share came from people at Amazon ($50). Last gift: Aug. 20, 2026.",
+        "count": "2",
+        "amount_usd": "51.85",
+        "first_day": "2025-02-07",
+        "last_day": "2026-08-20",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "L000273-shares",
+        "bioguide": "L000273",
+        "member_key": "fernandez",
+        "member": "Teresa Leger Fernandez",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-11",
+        "last_day": "2026-08-11",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "fernandez",
@@ -378,35 +605,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Teresa Leger Fernandez",
-        "bioguide": "L000273",
-        "member_key": "fernandez",
-        "chamber": "House",
-        "state": "NM",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "250.00",
-        "open": "#/network/L000273?by=t1"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Teresa Leger Fernandez",
-        "bioguide": "L000273",
-        "member_key": "fernandez",
-        "chamber": "House",
-        "state": "NM",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/fernandez?view=public"
       }
     ],
     "seats": [

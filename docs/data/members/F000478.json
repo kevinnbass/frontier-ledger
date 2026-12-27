@@ -63,6 +63,64 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3562",
+        "congress": "119",
+        "bill": "H.R. 3562",
+        "bioguide": "F000478",
+        "member": "Russell Fry",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-11-24",
+        "title": "DEFIANCE Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8413",
+        "congress": "119",
+        "bill": "H.R. 8413",
+        "bioguide": "F000478",
+        "member": "Russell Fry",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-21",
+        "title": "SECURE Data Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "F000478",
+        "member": "Russell Fry",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-29",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR8005",
+        "congress": "118",
+        "bill": "H.R. 8005",
+        "bioguide": "F000478",
+        "member": "Russell Fry",
+        "party": "R",
+        "state": "SC",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-04-15",
+        "title": "Child Exploitation and Artificial Intelligence Expert Commission Act of 2024",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-energy-and-commerce",
@@ -718,6 +776,28 @@
         "own_committees_usd": "35000.00",
         "others_usd": "0.00",
         "not_traced_usd": "0.00"
+      }
+    ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00786657",
+        "committee": "FRY FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "REP",
+        "member_key": "fry",
+        "bioguide": "F000478",
+        "member": "Russell Fry",
+        "payments": "1",
+        "paid_usd": "108.00",
+        "openai_usd": "108.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-09-30",
+        "last_paid": "2026-09-30",
+        "fec_page": "https://www.fec.gov/data/committee/C00786657/?cycle=2026",
+        "bought": "yes"
       }
     ],
     "contributions": [
@@ -1437,6 +1517,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076793.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500030948",
+        "traveler": "Charles Orr",
+        "traveler_role": "staff",
+        "office": "Russell Fry",
+        "state": "SC",
+        "district": "07",
+        "sponsor": "Microsoft",
+        "sponsor_kind": "Company",
+        "sponsor_as_listed": "Microsoft",
+        "program": "Visit to Microsoft",
+        "place": "Redmond, WA",
+        "start": "2025-04-23",
+        "end": "2025-04-25",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "mostly pictures",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2025/500030948.pdf",
+        "office_bioguide": "F000478"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-3278b72e-4fd8-49ca-8496-e510e7db82a8-006-F000478",
@@ -1487,6 +1591,176 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000478-bills",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2026-04-21",
+        "last_day": "2026-11-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000478-votes",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 3 yes, 1 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: AI for Main Street Act (Jan. 20, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000478-no-speeches",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000478-joint-letters",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: May 13, 2026.",
+        "count": "1",
+        "first_day": "2026-05-13",
+        "last_day": "2026-05-13",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "F000478-company-pacs",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 8 AI and technology companies paid this member’s own committees $29,500 since January 2025, after returns: Amazon $10,000, Microsoft $8,500, Anthropic $2,500 and 5 more. Last payment: Sept. 29, 2026.",
+        "count": "8",
+        "amount_usd": "29500.00",
+        "first_day": "2025-03-05",
+        "last_day": "2026-09-29",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000478-employees-of-21",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $6,608 of their own money since January 2025. The largest share came from people at Amazon ($5,542). Last gift: July 22, 2026.",
+        "count": "5",
+        "amount_usd": "6608.35",
+        "first_day": "2025-01-13",
+        "last_day": "2026-07-22",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000478-anthropic-employees",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $35,000 of their own money to committees linked to this member, shares of joint fundraising included, between Aug. 31, 2026 and Sept. 9, 2026.",
+        "count": "5",
+        "amount_usd": "35000.00",
+        "first_day": "2026-08-31",
+        "last_day": "2026-09-09",
+        "table": "contributions",
+        "page": "#/member/fry"
+      },
+      {
+        "row_id": "F000478-anthropic-lobbyists",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $4,500 of their own money to committees linked to this member between May 8, 2024 and July 20, 2026.",
+        "count": "2",
+        "amount_usd": "4500.00",
+        "first_day": "2024-05-08",
+        "last_day": "2026-07-20",
+        "table": "contributions",
+        "page": "#/member/fry"
+      },
+      {
+        "row_id": "F000478-shares",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "F000478-trips",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began April 23, 2025.",
+        "count": "1",
+        "first_day": "2025-04-23",
+        "last_day": "2025-04-23",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "F000478-campaign-tools",
+        "bioguide": "F000478",
+        "member_key": "fry",
+        "member": "Russell Fry",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $108 for ChatGPT. Last payment: Sept. 30, 2026.",
+        "count": "1",
+        "amount_usd": "108.00",
+        "first_day": "2026-09-30",
+        "last_day": "2026-09-30",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "fry",
@@ -1520,77 +1794,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Russell Fry",
-        "bioguide": "F000478",
-        "member_key": "fry",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "14",
-        "usd": "49000.00",
-        "open": "#/network/F000478"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Russell Fry",
-        "bioguide": "F000478",
-        "member_key": "fry",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "5",
-        "usd": "35000.00",
-        "open": "#/member/fry?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Russell Fry",
-        "bioguide": "F000478",
-        "member_key": "fry",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "AnthroPAC gifts",
-        "count": "1",
-        "usd": "2500.00",
-        "open": "#/member/fry?view=records&by=pac"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Russell Fry",
-        "bioguide": "F000478",
-        "member_key": "fry",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "2",
-        "usd": "4500.00",
-        "open": "#/member/fry?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Russell Fry",
-        "bioguide": "F000478",
-        "member_key": "fry",
-        "chamber": "House",
-        "state": "SC",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/fry?view=public"
       }
     ],
     "seats": [

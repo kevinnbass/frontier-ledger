@@ -17,6 +17,7 @@ Note: House Statement of Disbursements, April 2023 to Sept. 2026. Only purchases
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
 | member_key | members | member_key | 100 | 0 |
+| bioguide | members | bioguide | 100 | 9 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -41,7 +42,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | copilot_usd | usd | Paid for Microsoft’s Copilot, bought centrally. |
 | tools | string | Tools with net payments above zero. |
 | first_paid | date | Day of the first payment line. |
-| last_paid | date | Day of the last payment line. |
+| last_paid | date | Day of the last payment line. A refund does not count. |
 
 ## Rows
 
@@ -127,7 +128,7 @@ All 135 rows.
 | transportation-and-infrastructure-committee | Transportation and Infrastructure Committee | committee | House committee |  |  |  |  |  | 6 | 477.00 | 477.00 | 0.00 | 0.00 | 0.00 | ChatGPT | 2025-05-21 | 2025-11-19 |
 | F000462 | Lois Frankel | member | Member’s office | F000462 | frankel | D | FL | One of 432 voting members in the Clerk’s list of 2026-12-03 | 22 | 466.40 | 466.40 | 0.00 | 0.00 | 0.00 | ChatGPT | 2025-02-03 | 2026-09-17 |
 | M001219 | James C. Moylan | member | Member’s office | M001219 |  | R | GU | Delegate in the Clerk’s list of 2026-12-03 | 9 | 460.40 | 248.40 | 212.00 | 0.00 | 0.00 | ChatGPT and Claude | 2026-02-27 | 2026-09-29 |
-| N000002 | Jerrold Nadler | member | Member’s office | N000002 | nadler | D | NY | One of 432 voting members in the Clerk’s list of 2026-12-03 | 3 | 452.92 | 0.00 | 452.92 | 0.00 | 0.00 | Claude | 2025-02-27 | 2026-03-26 |
+| N000002 | Jerrold Nadler | member | Member’s office | N000002 | nadler | D | NY | One of 432 voting members in the Clerk’s list of 2026-12-03 | 3 | 452.92 | 0.00 | 452.92 | 0.00 | 0.00 | Claude | 2025-02-27 | 2026-02-24 |
 | B001287 | Ami Bera | member | Member’s office | B001287 | bera | D | CA | One of 432 voting members in the Clerk’s list of 2026-12-03 | 21 | 445.20 | 445.20 | 0.00 | 0.00 | 0.00 | ChatGPT | 2025-01-21 | 2026-09-15 |
 | H001047 | James A. Himes | member | Member’s office | H001047 | himes | D | CT | One of 432 voting members in the Clerk’s list of 2026-12-03 | 5 | 437.75 | 0.00 | 437.75 | 0.00 | 0.00 | Claude | 2026-07-28 | 2026-08-27 |
 | B001326 | Janelle S. Bynum | member | Member’s office | B001326 | bynum | D | OR | One of 432 voting members in the Clerk’s list of 2026-12-03 | 1 | 425.00 | 425.00 | 0.00 | 0.00 | 0.00 | ChatGPT | 2026-09-11 | 2026-09-11 |

@@ -37,6 +37,50 @@
         "export_signed": "3"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-116-HR3289",
+        "congress": "116",
+        "bill": "H.R. 3289",
+        "bioguide": "M001177",
+        "member": "Tom McClintock",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-09-17",
+        "title": "Hong Kong Human Rights and Democracy Act of 2019",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "M001177",
+        "member": "Tom McClintock",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-08-28",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "M001177",
+        "member": "Tom McClintock",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-03-25",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-judiciary",
@@ -400,6 +444,96 @@
         "report_date": "2026-05-14",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076731.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001177-bills",
+        "bioguide": "M001177",
+        "member_key": "mcclintock",
+        "member": "Tom McClintock",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001177-votes",
+        "bioguide": "M001177",
+        "member_key": "mcclintock",
+        "member": "Tom McClintock",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 3 yes, 3 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Consumer Safety Technology Act (July 14, 2025); AI Training Act (Sept. 29, 2022); Financial Transparency Act of 2021 (Oct. 25, 2021).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001177-no-speeches",
+        "bioguide": "M001177",
+        "member_key": "mcclintock",
+        "member": "Tom McClintock",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001177-company-pacs",
+        "bioguide": "M001177",
+        "member_key": "mcclintock",
+        "member": "Tom McClintock",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $10,000 since January 2025: SpaceX $10,000. Last payment: Sept. 24, 2026.",
+        "count": "1",
+        "amount_usd": "10000.00",
+        "first_day": "2026-09-24",
+        "last_day": "2026-09-24",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001177-employees-of-21",
+        "bioguide": "M001177",
+        "member_key": "mcclintock",
+        "member": "Tom McClintock",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 3 of the 21 large employers counted here gave this member’s own committees $5,000 of their own money since January 2025. The largest share came from people at Intel ($3,000). Last gift: April 30, 2026.",
+        "count": "3",
+        "amount_usd": "5000.00",
+        "first_day": "2025-05-29",
+        "last_day": "2026-04-30",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001177-shares",
+        "bioguide": "M001177",
+        "member_key": "mcclintock",
+        "member": "Tom McClintock",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-14",
+        "last_day": "2026-05-14",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [

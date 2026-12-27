@@ -6,7 +6,7 @@ One row is: One sentence on AI in the last version of a law that this site holds
 
 Note: State and federal laws. Large acts on many subjects, resolutions and the second copy of a bill carried over are left out. A match with an earlier text is a fact about two texts and does not say who wrote either.
 
-- Rows: 3829
+- Rows: 4019
 - CSV: [ai-law-sentences.csv](ai-law-sentences.csv)
 - Key: `sentence_key`
 - Shown on the site at: `#/bill-text`
@@ -16,7 +16,7 @@ Note: State and federal laws. Large acts on many subjects, resolutions and the s
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bill_key | state-ai-measures | measure_key | 3782 | 47 |
+| bill_key | state-ai-measures | measure_key | 3972 | 47 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -39,7 +39,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 3829 rows. The whole table is the CSV.
+First 20 of 4019 rows. The whole table is the CSV.
 
 | sentence_key | bill_key | sentence | origin | first_version_with_it_day | step | earlier_source | earlier_day | earlier_url | asked_by | document_day | text_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,5 +61,5 @@ First 20 of 3829 rows. The whole table is the CSV.
 | al-2024-HB168\|5 | al-2024-HB168 | (2) Include within the written policy a prohibition of private, explicit, or pornographic images generated with artificial intelligence. | stood in the first version | 2024-02-14 | introduced |  |  |  |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB168-enr.pdf |
 | al-2024-HB172\|1 | al-2024-HB172 | (1) ARTIFICIAL INTELLIGENCE. | stood in the first version | 2024-02-15 | introduced |  |  |  |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-enr.pdf |
 | al-2024-HB172\|2 | al-2024-HB172 | Any artificial system or generative artificial intelligence system that performs tasks under varying and unpredictable circumstances without significant human oversight or that can learn from experience and improve performance when exposed to data sets. | changed later | 2024-03-21 | amended | us-115-HR5356 | 2018-03-20 | https://www.govinfo.gov/content/pkg/BILLS-115hr5356ih/xml/BILLS-115hr5356ih.xml |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-enr.pdf |
-| al-2024-HB172\|3 | al-2024-HB172 | Any candidate, candidate campaign committee, political party, political action committee, other political committee or entity, any employee, representative, or agent of the foregoing, or any other person who prepares, creates, or causes the preparation or creation and the dissemination of any political advertising, material, or media produced by generative artificial intelligence. | came in later | 2024-05-09 | final |  |  |  |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-enr.pdf |
-| al-2024-HB172\|4 | al-2024-HB172 | The term does not include a broadcaster, cable provider, digital newspaper, online service, Internet service provider, streaming platform, provider, or developer of any technology in the generation of media by artificial intelligence, or any employee, representative, or agent thereof, solely for the distribution of a creator, sponsor, or purchaser's political advertising, material, or media (3) DEPICTED INDIVIDUAL. | came in later | 2024-05-09 | final |  |  |  |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-enr.pdf |
+| al-2024-HB172\|3 | al-2024-HB172 | Any candidate, candidate campaign committee, political party, political action committee, other political committee or entity, any employee, representative, or agent of the foregoing, or any other person who prepares, creates, or causes the preparation or creation and the dissemination of any political advertising, material, or media produced by generative artificial intelligence. | came in later | 2024-05-09 | passed |  |  |  |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-enr.pdf |
+| al-2024-HB172\|4 | al-2024-HB172 | The term does not include a broadcaster, cable provider, digital newspaper, online service, Internet service provider, streaming platform, provider, or developer of any technology in the generation of media by artificial intelligence, or any employee, representative, or agent thereof, solely for the distribution of a creator, sponsor, or purchaser's political advertising, material, or media (3) DEPICTED INDIVIDUAL. | came in later | 2024-05-09 | passed |  |  |  |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-enr.pdf |

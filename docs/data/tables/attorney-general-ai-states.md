@@ -22,8 +22,8 @@ No joins are declared for this table.
 | --- | --- | --- |
 | state | string | State or the District of Columbia. |
 | place | string | state or district. |
-| acts | integer | Acts in this list the office took part in. |
-| joint_letters | integer | Joint letters it signed. |
+| acts | integer | Acts in this list that name the office as taking part. The letter of February 2024 by a task force of 51 offices counts for no state. |
+| joint_letters | integer | Joint letters and comments it signed. |
 | joint_court_filings | integer | Joint court filings it took part in. |
 | lawsuits | integer | Lawsuits it filed, alone or with others. |
 | sued | string | yes if it filed at least one of the lawsuits. |

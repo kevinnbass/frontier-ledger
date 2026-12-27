@@ -18,6 +18,28 @@
     "portrait_source": "https://www.congress.gov/img/member/6a9869d92a68122e10181e62_200.jpg"
   },
   "tables": {
+    "ai-bills-after-the-election": [
+      {
+        "measure_id": "us-119-HR11537",
+        "congress": "119",
+        "bill": "H.R. 11537",
+        "name": "Preventing AI Weapons in Policing Act",
+        "kind": "Bill",
+        "introduced": "2026-12-17",
+        "days_left": "17",
+        "chamber": "House",
+        "sponsor": "Rep. Everton Blair (D-GA)",
+        "sponsor_id": "B001328",
+        "party": "D",
+        "sponsor_next": "not in the next Congress",
+        "subject": "AI in health, police, animal care",
+        "about": "Federal police could not buy or use certain autonomous weapons",
+        "cosponsors": "0",
+        "result": "No vote on record",
+        "unfinished": "yes",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11537"
+      }
+    ],
     "ai-bills-at-the-end": [
       {
         "measure_id": "us-119-HR11537",
@@ -57,6 +79,22 @@
         "export_signed": "0",
         "first_signed": "2026-12-17",
         "rank_this_congress": "452"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR11537",
+        "congress": "119",
+        "bill": "H.R. 11537",
+        "bioguide": "B001328",
+        "member": "Everton Blair Jr.",
+        "party": "D",
+        "state": "GA",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-12-17",
+        "title": "Preventing AI Weapons in Policing Act of 2026",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -139,6 +177,26 @@
         "joint_void_count": "0",
         "joint_voids_usd": "0.00",
         "joint_net_usd": "0.00"
+      }
+    ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-11-18-pt1-PgH6286-B001328",
+        "date": "2026-11-18",
+        "date_label": "Nov. 18, 2026",
+        "section": "House floor",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "party": "D",
+        "state": "GA",
+        "seat": "D-GA",
+        "mentions": "1",
+        "topics": "none of these",
+        "quote": "“I sat down with my constituents to hear their take on the issues like artificial intelligence, worries about data centers, cracking down on the predatory practices of housing in their communities, talking about the cost of living, veteran affairs, and so many important issues that ...”",
+        "item_title": "I CAME TO WORK",
+        "page": "H6287",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-18/html/CREC-2026-11-18-pt1-PgH6286.htm"
       }
     ],
     "employer-comparison": [
@@ -458,6 +516,96 @@
         "lines_spouse_or_child": "0",
         "on_ai_committee": "yes",
         "ai_committees": "Financial Services"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "B001328-bills",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Introduced at least 1 bill with AI provisions in this Congress (119th). The one counted: H.R. 11537, Preventing AI Weapons in Policing Act of 2026 (Dec. 17, 2026).",
+        "count": "1",
+        "first_day": "2026-12-17",
+        "last_day": "2026-12-17",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "B001328-votes",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 1 recorded House vote on a whole bill about AI or chip exports: 1 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "1",
+        "first_day": "2026-12-21",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "B001328-speeches-on-data-centers",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "place": "3",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Nov. 18, 2026.",
+        "count": "1",
+        "first_day": "2026-11-18",
+        "last_day": "2026-11-18",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "B001328-company-pacs",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "B001328-employees-of-21",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 17 of the 21 large employers counted here gave this member’s own committees $26,597 of their own money since January 2025. The largest share came from people at AT&T ($5,656). Last gift: Aug. 28, 2026.",
+        "count": "17",
+        "amount_usd": "26597.33",
+        "first_day": "2025-04-16",
+        "last_day": "2026-08-28",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "B001328-shares",
+        "bioguide": "B001328",
+        "member_key": "blair",
+        "member": "Everton Blair Jr.",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The House index held no yearly report for 2025, so these tables say nothing on shares.",
+        "count": "0",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [

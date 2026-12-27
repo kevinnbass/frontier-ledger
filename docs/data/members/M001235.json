@@ -19,6 +19,22 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/M001235.jpg"
   },
   "tables": {
+    "ai-bill-backers-on-the-floor": [
+      {
+        "position_id": "us-119-HR3633/M001235",
+        "measure_id": "us-119-HR3633",
+        "bill": "H.R. 3633",
+        "title": "Digital Asset Market Clarity Act",
+        "bioguide": "M001235",
+        "member": "Riley M. Moore",
+        "party": "R",
+        "role": "cosponsor",
+        "signed": "2025-06-20",
+        "house_day": "2025-07-17",
+        "house_vote": "yes",
+        "source_url": "https://clerk.house.gov/Votes/2025199"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -50,6 +66,36 @@
         "export_signed": "0",
         "first_signed": "2025-06-20",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR3633",
+        "congress": "119",
+        "bill": "H.R. 3633",
+        "bioguide": "M001235",
+        "member": "Riley M. Moore",
+        "party": "R",
+        "state": "WV",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-20",
+        "title": "Digital Asset Market Clarity Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "M001235",
+        "member": "Riley M. Moore",
+        "party": "R",
+        "state": "WV",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-23",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -682,6 +728,114 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074829.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001235-bills",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2025-06-20",
+        "last_day": "2026-06-23",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001235-votes",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001235-no-speeches",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001235-company-pacs",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $13,000 since January 2025: SpaceX $10,000, Anduril $2,000, Meta $1,000. Last payment: Oct. 20, 2026.",
+        "count": "3",
+        "amount_usd": "13000.00",
+        "first_day": "2025-09-29",
+        "last_day": "2026-10-20",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001235-employees-of-21",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 8 of the 21 large employers counted here gave this member’s own committees $1,928 of their own money since January 2025. The largest share came from people at Google ($1,000). Last gift: Nov. 11, 2026.",
+        "count": "8",
+        "amount_usd": "1928.48",
+        "first_day": "2025-03-17",
+        "last_day": "2026-11-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001235-anthropic-lobbyists",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $6,000 of their own money to committees linked to this member between June 24, 2025 and Sept. 30, 2026.",
+        "count": "6",
+        "amount_usd": "6000.00",
+        "first_day": "2025-06-24",
+        "last_day": "2026-09-30",
+        "table": "contributions",
+        "page": "#/member/moore-wv"
+      },
+      {
+        "row_id": "M001235-shares",
+        "bioguide": "M001235",
+        "member_key": "moore-wv",
+        "member": "Riley M. Moore",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-06",
+        "last_day": "2026-08-06",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "moore-wv",
@@ -715,49 +869,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Riley M. Moore",
-        "bioguide": "M001235",
-        "member_key": "moore-wv",
-        "chamber": "House",
-        "state": "WV",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "6",
-        "usd": "8000.00",
-        "open": "#/network/M001235"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Riley M. Moore",
-        "bioguide": "M001235",
-        "member_key": "moore-wv",
-        "chamber": "House",
-        "state": "WV",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "6",
-        "usd": "6000.00",
-        "open": "#/member/moore-wv?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Riley M. Moore",
-        "bioguide": "M001235",
-        "member_key": "moore-wv",
-        "chamber": "House",
-        "state": "WV",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/moore-wv?view=bills"
       }
     ],
     "seats": [

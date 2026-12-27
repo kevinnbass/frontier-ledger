@@ -63,6 +63,78 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1788",
+        "congress": "119",
+        "bill": "H.R. 1788",
+        "bioguide": "O000176",
+        "member": "Johnny Olszewski, Jr.",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-03-25",
+        "title": "Fair Grocery Pricing Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR2913",
+        "congress": "119",
+        "bill": "H.R. 2913",
+        "bioguide": "O000176",
+        "member": "Johnny Olszewski, Jr.",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-23",
+        "title": "Ukraine Support Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR6879",
+        "congress": "119",
+        "bill": "H.R. 6879",
+        "bioguide": "O000176",
+        "member": "Johnny Olszewski, Jr.",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-18",
+        "title": "RESTRICT Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "O000176",
+        "member": "Johnny Olszewski, Jr.",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-18",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8284",
+        "congress": "119",
+        "bill": "H.R. 8284",
+        "bioguide": "O000176",
+        "member": "Johnny Olszewski, Jr.",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-22",
+        "title": "Bureau of Industry and Security License Administration Enhancement Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-foreign-affairs",
@@ -497,6 +569,142 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "O000176-bills",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2025-03-25",
+        "last_day": "2026-03-18",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "O000176-projects",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 1 project with AI or machine learning in the name in the spending bills for fiscal 2027: Towson Cyber+AI Clinic for Community & Small Businesses.",
+        "count": "1",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "O000176-votes",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "O000176-no-speeches",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "O000176-joint-letters",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 3 joint letters or statements that name Anthropic. Latest: Sept. 18, 2026.",
+        "count": "3",
+        "first_day": "2025-11-26",
+        "last_day": "2026-09-18",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "O000176-company-pacs",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $4,000 since January 2025: Amazon $2,000, Anduril $2,000. Last payment: Oct. 26, 2026.",
+        "count": "2",
+        "amount_usd": "4000.00",
+        "first_day": "2025-09-09",
+        "last_day": "2026-10-26",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "O000176-employees-of-21",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 3 of the 21 large employers counted here gave this member’s own committees $41 of their own money since January 2025. The largest share came from people at Walmart ($26). Last gift: Oct. 18, 2026.",
+        "count": "3",
+        "amount_usd": "41.00",
+        "first_day": "2026-05-19",
+        "last_day": "2026-10-18",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "O000176-anthropic-lobbyists",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $250 of their own money to committees linked to this member on June 3, 2026.",
+        "count": "1",
+        "amount_usd": "250.00",
+        "first_day": "2026-06-03",
+        "last_day": "2026-06-03",
+        "table": "contributions",
+        "page": "#/member/olszewski"
+      },
+      {
+        "row_id": "O000176-shares",
+        "bioguide": "O000176",
+        "member_key": "olszewski",
+        "member": "Johnny Olszewski, Jr.",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-15",
+        "last_day": "2026-05-15",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "olszewski",
@@ -530,49 +738,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Johnny Olszewski, Jr.",
-        "bioguide": "O000176",
-        "member_key": "olszewski",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "4",
-        "usd": "2250.00",
-        "open": "#/network/O000176?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Johnny Olszewski, Jr.",
-        "bioguide": "O000176",
-        "member_key": "olszewski",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "250.00",
-        "open": "#/member/olszewski?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Johnny Olszewski, Jr.",
-        "bioguide": "O000176",
-        "member_key": "olszewski",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "3",
-        "open": "#/member/olszewski?view=public"
       }
     ],
     "seats": [

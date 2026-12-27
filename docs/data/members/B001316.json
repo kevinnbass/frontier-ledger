@@ -19,6 +19,24 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/B001316.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR4123/house-oversight-and-government-reform/B001316",
+        "measure_id": "us-119-HR4123",
+        "bill": "H.R. 4123",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "role": "sponsor",
+        "signed": "2025-06-25",
+        "committee": "House Oversight and Government Reform",
+        "committee_day": "2026-02-04",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "http://docs.house.gov/meetings/GO/GO00/20260204/118936/CRPT-119-GO00-Vote003-20260204.pdf"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "118",
@@ -192,6 +210,92 @@
         "export_signed": "1",
         "first_signed": "2024-03-15",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4123",
+        "congress": "119",
+        "bill": "H.R. 4123",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2025-06-25",
+        "title": "FIT Procurement Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10221",
+        "congress": "119",
+        "bill": "H.R. 10221",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-02",
+        "title": "Flock-Off Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-29",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7694",
+        "congress": "118",
+        "bill": "H.R. 7694",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-15",
+        "title": "No AI Audits Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9497",
+        "congress": "118",
+        "bill": "H.R. 9497",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-09-27",
+        "title": "AI Advancement and Reliability Act of 2024",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9595",
+        "congress": "118",
+        "bill": "H.R. 9595",
+        "bioguide": "B001316",
+        "member": "Eric Burlison",
+        "party": "R",
+        "state": "MO",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2024-09-16",
+        "title": "FIT Procurement Act",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -671,6 +775,129 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "B001316-bills",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 4123, FIT Procurement Act (June 25, 2025).",
+        "count": "2",
+        "first_day": "2025-06-25",
+        "last_day": "2026-09-02",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "B001316-votes",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 2 yes, 3 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025); TAKE IT DOWN Act (April 28, 2025).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "B001316-no-speeches",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "B001316-company-pacs",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $13,500 since January 2025: SpaceX $10,000, Meta $3,500. Last payment: Sept. 29, 2026.",
+        "count": "2",
+        "amount_usd": "13500.00",
+        "first_day": "2025-12-23",
+        "last_day": "2026-09-29",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "B001316-employees-of-21",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $538 of their own money since January 2025. The largest share came from people at Walmart ($422). Last gift: Nov. 11, 2026.",
+        "count": "5",
+        "amount_usd": "537.97",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-11",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "B001316-anthropic-lobbyists",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $500 of their own money to committees linked to this member on March 10, 2026.",
+        "count": "1",
+        "amount_usd": "500.00",
+        "first_day": "2026-03-10",
+        "last_day": "2026-03-10",
+        "table": "contributions",
+        "page": "#/member/burlison"
+      },
+      {
+        "row_id": "B001316-shares",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-04-01",
+        "last_day": "2026-04-01",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "B001316-trades",
+        "bioguide": "B001316",
+        "member_key": "burlison",
+        "member": "Eric Burlison",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 1 trade in 1 AI or chip company: 0 purchases, 1 sale. Last trade: Feb. 6, 2023. A trade can be a spouse’s or a child’s.",
+        "count": "1",
+        "first_day": "2023-02-06",
+        "last_day": "2023-02-06",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "burlison",
@@ -723,50 +950,6 @@
         "pac_usd": "0.00",
         "lobbyist_usd": "500.00",
         "accounts_checked": "All"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Eric Burlison",
-        "bioguide": "B001316",
-        "member_key": "burlison",
-        "chamber": "House",
-        "state": "MO",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/network/B001316?by=t4b"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Eric Burlison",
-        "bioguide": "B001316",
-        "member_key": "burlison",
-        "chamber": "House",
-        "state": "MO",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/member/burlison?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Eric Burlison",
-        "bioguide": "B001316",
-        "member_key": "burlison",
-        "chamber": "House",
-        "state": "MO",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/burlison?view=bills",
-        "note": "1 of the 2 bills that link opens are of this kind"
       }
     ],
     "seats": [

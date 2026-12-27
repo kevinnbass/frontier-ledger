@@ -52,6 +52,78 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR6875",
+        "congress": "119",
+        "bill": "H.R. 6875",
+        "bioguide": "T000490",
+        "member": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-04",
+        "title": "AI OVERWATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "bioguide": "T000490",
+        "member": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-16",
+        "title": "SAFE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8635",
+        "congress": "119",
+        "bill": "H.R. 8635",
+        "bioguide": "T000490",
+        "member": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-30",
+        "title": "VERIFY Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "T000490",
+        "member": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-24",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9237",
+        "congress": "119",
+        "bill": "H.R. 9237",
+        "bioguide": "T000490",
+        "member": "David J. Taylor",
+        "party": "R",
+        "state": "OH",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-10",
+        "title": "Major Richard Star Take Care of America’s Veterans Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-member-votes": [
       {
         "vote_id": "house-2026-382",
@@ -371,6 +443,125 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "T000490-bills",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "4",
+        "first_day": "2026-03-16",
+        "last_day": "2026-09-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "T000490-votes",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "T000490-no-speeches",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "T000490-company-pacs",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "T000490-employees-of-21",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $1,314 of their own money since January 2025. The largest share came from people at Walmart ($598). Last gift: Nov. 18, 2026.",
+        "count": "5",
+        "amount_usd": "1313.69",
+        "first_day": "2025-04-17",
+        "last_day": "2026-11-18",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "T000490-shares",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 6 AI and chip companies, the family’s included.",
+        "count": "6",
+        "first_day": "2026-10-27",
+        "last_day": "2026-10-27",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "T000490-trades",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 78 trades in 8 AI and chip companies: 40 purchases, 38 sales. Last trade: Nov. 24, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "78",
+        "first_day": "2025-03-27",
+        "last_day": "2026-11-24",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      },
+      {
+        "row_id": "T000490-late-reports",
+        "bioguide": "T000490",
+        "member_key": "taylor",
+        "member": "David J. Taylor",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "late-reports",
+        "sentence": "2 of these 78 trades were first reported more than 45 days after the trade, the limit in law. Last such report: Sept. 2, 2025. This shows dates. It is not a sign of wrongdoing in trading.",
+        "count": "2",
+        "last_day": "2025-09-02",
+        "table": "late-ai-stock-reports-by-member",
+        "page": "late-ai-stock-reports"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "taylor",
@@ -404,21 +595,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic alone",
-        "member": "David J. Taylor",
-        "bioguide": "T000490",
-        "member_key": "taylor",
-        "chamber": "House",
-        "state": "OH",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/taylor?view=bills"
       }
     ],
     "seats": [

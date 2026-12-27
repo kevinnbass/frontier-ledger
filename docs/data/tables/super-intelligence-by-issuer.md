@@ -4,7 +4,7 @@ Table `super-intelligence-by-issuer` of Frontier Ledger. Roster as of 2026-11-26
 
 One row is: One department or body, with the papers in which it uses each word for AI.
 
-Note: Papers of stock exchanges stand under the Securities and Exchange Commission, which prints them.
+Note: Papers of stock exchanges stand under the Securities and Exchange Commission, which prints them. A paper of several bodies counts for the first one named.
 
 - Rows: 30
 - CSV: [super-intelligence-by-issuer.csv](super-intelligence-by-issuer.csv)

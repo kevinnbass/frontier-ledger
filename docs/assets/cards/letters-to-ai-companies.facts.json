@@ -1,17 +1,17 @@
 {
  "card": "letters-to-ai-companies",
  "files_read": {
-  "data/tables/letters-to-ai-companies.csv": "09d099c217c1fa8659e01d7065fc2149a9ed15e236f8f386a30a63af3791c9f6",
-  "data/tables/ai-letter-companies.csv": "4db6481c64f686964e87c7675041f8c891e024601ff331c7ca1c0e79b8b3ee1b"
+  "data/tables/letters-to-ai-companies.csv": "f495fa2e3e9f3198b6617ae8917fc4d40c89963023b3edb26ddff711113694ff",
+  "data/tables/ai-letter-companies.csv": "725d603ee1999d9fd2ef8523553da99da8ed03de6b1d3336a453dd645ebd9d44"
  },
  "texts": [
   "Letters to AI companies",
-  "Lawmakers sent companies at least 137 letters about AI. Answers were found to 11",
-  "137",
+  "Lawmakers sent companies at least 136 letters about AI. Answers were found to 11",
+  "136",
   "letters found that ask about AI, March 21, 2023 to Dec. 23, 2026. Members of both parties signed 24 of them together",
   "Letters about AI by company. One letter can go to several",
   "Meta",
-  "59",
+  "58",
   "Google",
   "55",
   "OpenAI",
@@ -25,15 +25,15 @@
   "Amazon",
   "21",
   "Nvidia",
-  "13",
+  "12",
   "Letters and releases on the sites of members and committees.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "let": {
-   "value": 137,
+   "value": 136,
    "format": "int",
-   "shown": "137",
+   "shown": "136",
    "source": "letters-to-ai-companies",
    "rows": [
     "2023-03-21-bennet",
@@ -155,7 +155,6 @@
     "2026-10-27-warren",
     "2026-10-28-wyden",
     "2026-10-29-casar",
-    "2026-11-04-mast",
     "2026-11-09-markey",
     "2026-11-12-mast",
     "2026-11-12-murray",
@@ -321,7 +320,6 @@
     "2026-10-27-warren",
     "2026-10-28-wyden",
     "2026-10-29-casar",
-    "2026-11-04-mast",
     "2026-11-09-markey",
     "2026-11-12-mast",
     "2026-11-12-murray",
@@ -467,7 +465,6 @@
     "2026-10-27-warren",
     "2026-10-28-wyden",
     "2026-10-29-casar",
-    "2026-11-04-mast",
     "2026-11-09-markey",
     "2026-11-12-mast",
     "2026-11-12-murray",
@@ -539,9 +536,9 @@
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 292,
+   "value": 290,
    "format": "int",
-   "shown": "292",
+   "shown": "290",
    "source": "ai-letter-companies",
    "rows": [
     "meta",
@@ -566,9 +563,9 @@
    "arithmetic": "column company of rank 1 by letters, descending"
   },
   "bar1.value": {
-   "value": 59,
+   "value": 58,
    "format": "int",
-   "shown": "59",
+   "shown": "58",
    "source": "ai-letter-companies",
    "rows": [
     "meta"
@@ -706,9 +703,9 @@
    "arithmetic": "column company of rank 8 by letters, descending"
   },
   "bar8.value": {
-   "value": 13,
+   "value": 12,
    "format": "int",
-   "shown": "13",
+   "shown": "12",
    "source": "ai-letter-companies",
    "rows": [
     "nvidia"

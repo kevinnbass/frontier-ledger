@@ -4,7 +4,7 @@ Table `driverless-crashes` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One crash that companies reported to the federal safety agency.
 
-Note: Reports received through Nov. 16, 2026. A report does not say who was at fault. The reporting rule changed on June 16, 2025.
+Note: Reports received through Nov. 16, 2026. The count does not say who was at fault. The reporting rule changed on June 16, 2025.
 
 - Rows: 3454
 - CSV: [driverless-crashes.csv](driverless-crashes.csv)
@@ -26,18 +26,18 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | type | meaning |
 | --- | --- | --- |
 | incident_id | id | The agency’s number for the crash. The word report and a report number where the agency gave none. |
-| month | string | Month of the crash, as year and number. The files do not give the day. |
+| month | string | Month of the crash, as year and number. The field for the date gives no day. |
 | month_start | date | First day of that month, for sorting only. |
 | month_name | string | Month in words. |
 | year | year | Year of the crash. |
-| company | string | Company that ran the car, by the report. Cruise stands with its owner General Motors, and a report by the staffing firm Transdev on a Waymo car stands under Waymo. |
-| city | string | City as the report prints it. |
-| state | string | State as the report prints it. |
-| at_the_wheel | string | Nobody at the wheel: the report names no operator, or only a remote one. Operator aboard: a safety driver, an attendant or an owner. Not clear: the report says other or unknown. |
+| company | string | Company that ran the car, by the report. For the few cars run by a school or a truck maker it is the maker of the driving system, which filed the report. Cruise stands with its owner General Motors, and a report by the staffing firm Transdev on a Waymo car stands under Waymo. |
+| city | string | City as the report prints it, or by its account where the field is empty and the account names the city (two crashes). |
+| state | string | State as the report prints it, or by its account where the field is empty or does not fit the city (five crashes). |
+| at_the_wheel | string | Nobody at the wheel: the report names no operator, or only a remote one, and its account does not name a test driver in the seat. Operator aboard: a safety driver, an attendant or an owner. Not clear: the report says other or unknown. |
 | highest_injury | string | The worst injury that a report on the crash marks: Death, Serious, Moderate, Minor, None reported or Not known. |
 | crash_with | string | What the report says the car crashed with. |
 | account | string | Whether the company’s account of the crash is Given, Part withheld or Withheld as business information, or there is No text. |
-| system_on | string | Whether the report says the driving system was on within the thirty seconds before the crash. The older form did not ask. |
+| system_on | string | Whether the report marks the driving system as on at any time from thirty seconds before the crash to its end. Two reports that mark it as off but say in their account that it was on stand as on. The older form did not ask. |
 | reports | integer | Reports on this crash, each counted once in its newest version. |
 | report_numbers | list | The agency’s numbers of these reports. |
 | rule | string | Whether the report was received under the reporting rule before June 16, 2025 or since. |

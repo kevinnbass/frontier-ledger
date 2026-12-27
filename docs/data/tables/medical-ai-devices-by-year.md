@@ -27,12 +27,12 @@ No joins are declared for this table.
 | new_kind | integer | Of these, allowed as a new kind. |
 | full_approval | integer | Of these, with full approval. |
 | approval_change | integer | Of these, changes to an older approval. |
-| on_scans | integer | Of these, scanners, X-ray machines and software for scans. |
+| on_scans | integer | Of these, scanners, X-ray machines and software for scans. Devices of other groups that also read scans are not counted, so there may be more. |
 | listed_two_paths | integer | Devices of the list among all clearances and new kinds of the year in the FDA’s file. 2016 to 2025 only. |
-| listed_with_recall | integer | Of these, named by number in a recall. |
+| listed_with_recall | integer | Of these, named by number in a recall. Only the number field counts; two more are named in the description of a product. |
 | other_two_paths | integer | All other clearances and new kinds of the year in the same file. |
 | other_similar | integer | Of these others, cleared as similar to an earlier device. |
-| other_with_recall | integer | Of these others, named by number in a recall. |
+| other_with_recall | integer | Of these others, named by number in a recall. Only the number field counts. |
 | listed_at_other_rate | number | How many of listed_two_paths would be named in a recall at the rate of the others in the same year. |
 
 ## Rows

@@ -23,7 +23,7 @@
 .fg-bars .t{display:flex;align-items:center;padding-right:var(--v)}.fg-bars{--v:6ch}
 .fg-bars .t i{flex:none;height:12px;min-width:2px;background:var(--q)}.fg-bars .t i.r{opacity:.42;margin-left:0}.fg-bars .t b{flex:none;padding:0 8px 0 10px;white-space:nowrap}.fg-bars .t b:first-child{padding-left:0}.fg-bars.whole .t{position:relative;min-height:1.3em}.fg-bars.whole .t b{position:absolute;left:calc(100% - var(--v));padding-left:12px}.fg-bars .in>span:first-child{padding-left:18px}.fg-bars li>span:first-child,.fg-units li>span:first-child{text-wrap:balance}
 .fg .fg-bars .v .t i{background:#cf4d2b}
-.fg-bars.whole .t{background:linear-gradient(var(--line),var(--line)) 0 50%/calc(100% - var(--v)) 1px no-repeat}
+.article-body .fg-bars.whole .t b{padding-right:0}.fg-bars.whole .t{background:linear-gradient(var(--line),var(--line)) 0 50%/calc(100% - var(--v)) 1px no-repeat}
 .fg-bars.over li{grid-template-columns:minmax(0,1fr);row-gap:6px;padding:9px 0}
 /* one square for each */
 .fg-units{--q-:12px}.fg-units[style*="--r:1"]{--q-:18px}.fg-units[style*="--r:2"]{--q-:15px}

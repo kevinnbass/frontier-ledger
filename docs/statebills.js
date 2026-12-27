@@ -145,6 +145,9 @@ const stateBills=(()=>{
   const recordName={testimony:'Who testified',positions:'Who was for and against',lobbying:'Who lobbied on it'};
   // Addresses inside a sentence of the source become links
   const linked=text=>esc(text).replace(/https?:\/\/[^\s<]+?(?=[.,;)]?(?:\s|$))/g,u=>`<a class="textlink" href="${u}" target="_blank" rel="noopener noreferrer">${esc(new URL(u.replaceAll('&amp;','&')).host)}</a>`);
+  // the plain page of a state (tools/state_pages.py). Guam has none, and the one-file copy of the site does not hold them.
+  const plainURL=state=>!state||state==='Guam'||window.ledgerDirectory?'':'./states/'+codeOf(state).toLowerCase()+'.html';
+  const plainLink=state=>plainURL(state)?note(`<a class="textlink" href="${plainURL(state)}">${esc(state)} and AI on one plain page</a>: laws, bills, vetoes, lobbying, company money, data centers and its members of Congress.`):'';
   function statePage(code){
     const S=all(), state=S.states.find(s=>codeOf(s)===code);
     if(!state)return missing('state','state-bills');
@@ -161,6 +164,7 @@ const stateBills=(()=>{
       <td data-label="Found for">${esc(r.found)} of ${esc(r.bills_and_resolutions)}</td></tr>`).join('');
     return container(bread([['state-bills','State bills'],[null,state]])+headline('AI industry  /  State bills',state,
         `${esc(wordCount(own.length,'bill or resolution','bills and resolutions'))} on AI from ${esc(wordCount(years,'session'))}`+(broad?`, ${esc(String(broad))} of them ${broad===1?'a broad act':'broad acts'} with a passage on it`:'')+`. Edition of ${esc(readDay())}.`,[shared()])+
+      plainLink(state)+
       stats([entry('Bills',count(n('Bill'))),entry('Resolutions',count(n('Resolution'))),entry('State rules and orders',count(n('State agency rule')+n('Governor’s order'))),entry('City and county measures',count(n('Local measure')))])+
       `<div class="split equal">${top.length?`<section>${band('What they are about')}${indBars(top.map(x=>({name:x.name,n:x.n,text:count(x.n),url:href('state-bills/'+code,{subject:x.key})})),'Subjects of the bills and resolutions')}${caption('Broad acts left out. A bill can have several subjects. '+(once(about)<about.length?'A bill listed in two years counts once.':'Bills with the same text in both chambers count twice.'))}</section>`:''}
       <section>${band('Where they stand')}${indBars(steps.map(x=>({name:x.name,n:x.n,text:count(x.n),url:x.name==='Cannot be told'?'':href('state-bills/'+code,{status:x.name})})),'Status of the bills and resolutions')}${law.length?caption('“Became law” says that the bill passed. '+(still===law.length?(law.length===1?'It still has':'All '+count(law.length)+' still have'):count(still)+' of the '+count(law.length)+' still '+(still===1?'has':'have'))+' a part on AI in the last text we could open.'+(lawBroad?' '+cap(wordCount(lawBroad,'broad act is','broad acts are'))+' among them.':'')):''}</section></div>`+
@@ -234,7 +238,7 @@ const stateBills=(()=>{
     const all=count(index().measures)+' bills, rules, orders and local measures', said=String(q).trim();
     const hit=act?[href('state-bill/'+act[0]),act[1],act[2]]:one&&!congress?[href('state-bills',{q:said}),'Search state bills for “'+said+'”',all]:subject&&(state||named)?
       [href(named?'state-bills/'+codeOf(named):'state-bills'),named?named+': state bills on AI':'State bills on AI',all]:null;
-    return hit?searchSection('State bills',[1],()=>found(...hit,'file'),'',q,1):'';
+    return hit?searchSection('State bills',[1],()=>found(...hit,'file')+(plainURL(named)?found(plainURL(named),named+' and AI on one plain page','Laws, bills, vetoes, lobbying, company money, data centers, members of Congress','file'):''),'',q,1):'';
   }
   const page=()=>param?statePage(param):listPage(), bill=()=>billPage(param);
   return {owns,ready,load,all,page,bill,sheet,searchHit,index,codeOf,pathOf};

@@ -85,6 +85,106 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4651",
+        "congress": "119",
+        "bill": "H.R. 4651",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-08-17",
+        "title": "Immigration Enforcement Staff Body Camera Accountability Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-04",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR3106",
+        "congress": "118",
+        "bill": "H.R. 3106",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-07-17",
+        "title": "Preventing Deepfakes of Intimate Images Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR5077",
+        "congress": "118",
+        "bill": "H.R. 5077",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-09-22",
+        "title": "CREATE AI Act of 2023",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR5586",
+        "congress": "118",
+        "bill": "H.R. 5586",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-09-20",
+        "title": "DEEPFAKES Accountability Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6943",
+        "congress": "118",
+        "bill": "H.R. 6943",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-01-22",
+        "title": "No AI FRAUD Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR9459",
+        "congress": "118",
+        "bill": "H.R. 9459",
+        "bioguide": "I000058",
+        "member": "Glenn Ivey",
+        "party": "D",
+        "state": "MD",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-09-06",
+        "title": "PATHS Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -640,6 +740,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "I000058",
+        "office": "Glenn Ivey",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "party": "D",
+        "state": "MD",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "28",
+        "paid_usd": "564.80",
+        "openai_usd": "564.80",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2023-10-02",
+        "last_paid": "2026-09-15"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "I000058",
@@ -676,6 +798,144 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "I000058-bills",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2026-05-04",
+        "last_day": "2026-08-17",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "I000058-projects",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 2 projects with AI or machine learning in the name in the spending bills for fiscal 2026 and 2027: Innovation Hub in GeoAI for Violence Reduction; and 1 more.",
+        "count": "2",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "I000058-votes",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "I000058-speeches-naming-companies",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 2 floor speeches since January 2023: Nvidia; Microsoft. Latest: June 8, 2026.",
+        "count": "2",
+        "first_day": "2025-05-13",
+        "last_day": "2026-06-08",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "I000058-joint-letters",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "5",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 1 joint letter or statement that names Anthropic. Latest: Sept. 15, 2026.",
+        "count": "1",
+        "first_day": "2026-09-15",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "I000058-company-pacs",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 3 AI and technology companies paid this member’s own committees $5,500 since January 2025: Dell $2,500, Google $2,000, Oracle $1,000. Last payment: Oct. 16, 2026.",
+        "count": "3",
+        "amount_usd": "5500.00",
+        "first_day": "2025-06-16",
+        "last_day": "2026-10-16",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "I000058-employees-of-21",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 12 of the 21 large employers counted here gave this member’s own committees $1,672 of their own money since January 2025. The largest share came from people at Microsoft ($1,030). Last gift: Nov. 18, 2026.",
+        "count": "12",
+        "amount_usd": "1671.50",
+        "first_day": "2025-04-18",
+        "last_day": "2026-11-18",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "I000058-shares",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 4 AI and chip companies, the family’s included.",
+        "count": "4",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "I000058-office-tools",
+        "bioguide": "I000058",
+        "member_key": "ivey",
+        "member": "Glenn Ivey",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $565 for ChatGPT. Last payment: Sept. 15, 2026.",
+        "count": "28",
+        "amount_usd": "564.80",
+        "first_day": "2023-10-02",
+        "last_day": "2026-09-15",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "ivey",
@@ -709,49 +969,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Glenn Ivey",
-        "bioguide": "I000058",
-        "member_key": "ivey",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "1500.00",
-        "open": "#/network/I000058?by=t2"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Glenn Ivey",
-        "bioguide": "I000058",
-        "member_key": "ivey",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/ivey?view=bills",
-        "note": "1 of the 4 bills that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Glenn Ivey",
-        "bioguide": "I000058",
-        "member_key": "ivey",
-        "chamber": "House",
-        "state": "MD",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "1",
-        "open": "#/member/ivey?view=public"
       }
     ],
     "seats": [

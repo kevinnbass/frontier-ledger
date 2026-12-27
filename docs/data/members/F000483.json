@@ -19,6 +19,23 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/F000483.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR5089/house-science/F000483",
+        "measure_id": "us-119-HR5089",
+        "bill": "H.R. 5089",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "role": "cosponsor",
+        "signed": "2025-09-02",
+        "committee": "House Science, Space, and Technology",
+        "committee_day": "2025-09-10",
+        "committee_vote": "voice vote",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr5089.xml"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -61,6 +78,106 @@
         "export_signed": "0",
         "first_signed": "2025-06-23",
         "rank_this_congress": "156"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR2794",
+        "congress": "119",
+        "bill": "H.R. 2794",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-06-23",
+        "title": "NO FAKES Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR4954",
+        "congress": "119",
+        "bill": "H.R. 4954",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-13",
+        "title": "Keep Call Centers in America Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5089",
+        "congress": "119",
+        "bill": "H.R. 5089",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-02",
+        "title": "Weather Act Reauthorization Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6124",
+        "congress": "119",
+        "bill": "H.R. 6124",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-07",
+        "title": "End Rent Fixing Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HRES963",
+        "congress": "119",
+        "bill": "H.Res. 963",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-12-18",
+        "title": "Condemning antisemitism in all its forms, including the proliferation and amplification of antisemitic content on artificial intelligence …",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8031",
+        "congress": "119",
+        "bill": "H.R. 8031",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-03-20",
+        "title": "GUARDRAILS Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8915",
+        "congress": "119",
+        "bill": "H.R. 8915",
+        "bioguide": "F000483",
+        "member": "Laura Friedman",
+        "party": "D",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-20",
+        "title": "NO FAKES Act of 2026",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -285,6 +402,28 @@
         "net_usd": "0.00"
       }
     ],
+    "house-ai-offices": [
+      {
+        "office_key": "F000483",
+        "office": "Laura Friedman",
+        "office_kind": "member",
+        "kind_name": "Member’s office",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "party": "D",
+        "state": "CA",
+        "clerk_list": "One of 432 voting members in the Clerk’s list of 2026-12-03",
+        "payments": "7",
+        "paid_usd": "2488.82",
+        "openai_usd": "1004.82",
+        "anthropic_usd": "1484.00",
+        "other_usd": "0.00",
+        "copilot_usd": "0.00",
+        "tools": "ChatGPT and Claude",
+        "first_paid": "2025-03-25",
+        "last_paid": "2026-04-23"
+      }
+    ],
     "house-members-ai-shares-by-member": [
       {
         "bioguide": "F000483",
@@ -346,6 +485,127 @@
         "november_roster": "true"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000483-bills",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 7 bills and resolutions with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "7",
+        "first_day": "2025-06-23",
+        "last_day": "2026-07-13",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000483-votes",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000483-no-speeches",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000483-joint-letters",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "4",
+        "section": "Words",
+        "kind": "joint-letters",
+        "sentence": "Signed 3 joint letters or statements that name Anthropic. Latest: Sept. 15, 2026.",
+        "count": "3",
+        "first_day": "2025-11-26",
+        "last_day": "2026-09-15",
+        "table": "letter-signers",
+        "page": "#/letters"
+      },
+      {
+        "row_id": "F000483-company-pacs",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000483-employees-of-21",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 3 of the 21 large employers counted here gave this member’s own committees $2,660 of their own money since January 2025. The largest share came from people at Google ($2,500). Last gift: Oct. 29, 2026.",
+        "count": "3",
+        "amount_usd": "2660.00",
+        "first_day": "2025-09-28",
+        "last_day": "2026-10-29",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000483-shares",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 3 AI and chip companies, the family’s included.",
+        "count": "3",
+        "first_day": "2026-05-05",
+        "last_day": "2026-05-05",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "F000483-office-tools",
+        "bioguide": "F000483",
+        "member_key": "friedman",
+        "member": "Laura Friedman",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "office-tools",
+        "sentence": "The House office paid $2,489 for ChatGPT and Claude. Last payment: April 23, 2026.",
+        "count": "7",
+        "amount_usd": "2488.82",
+        "first_day": "2025-03-25",
+        "last_day": "2026-04-23",
+        "table": "house-ai-offices",
+        "page": "house-offices-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "friedman",
@@ -379,45 +639,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Laura Friedman",
-        "bioguide": "F000483",
-        "member_key": "friedman",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "note": "This site’s wider network records hold none of these rows for the member (the story also counts state-level gifts). The group comes from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Laura Friedman",
-        "bioguide": "F000483",
-        "member_key": "friedman",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: payments to Anthropic",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Laura Friedman",
-        "bioguide": "F000483",
-        "member_key": "friedman",
-        "chamber": "House",
-        "state": "CA",
-        "party": "D",
-        "kind": "Words on record",
-        "records": "Joint letters",
-        "count": "3",
-        "open": "#/member/friedman?view=public"
       }
     ],
     "seats": [

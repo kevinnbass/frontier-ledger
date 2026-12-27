@@ -4,7 +4,7 @@ Table `firms-ai-effect-on-staff` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One answer to one question on staff, in one round, for one group of firms.
 
-Note: The base is firms that use AI, not all firms. From January 18, 2027 the bureau asks more firms: do not join later rounds. The shares count firms, not jobs. The winter question on total employment is worded differently.
+Note: The base is firms that use AI, not all firms. From January 18, 2027 the bureau asks more firms: do not join later rounds. The shares count firms, not jobs. The winter question on total employment is worded differently and was asked of firms that had used AI in the last six months.
 
 - Rows: 63
 - CSV: [firms-ai-effect-on-staff.csv](firms-ai-effect-on-staff.csv)
@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | row_id | id | Short key of the row. |
 | question_id | id | The question asked; its words are in the table of questions. |
 | question | string | headcount, new hires, or total employment. Total employment was asked in other words in the winter before: do not compare it with headcount. |
-| firms | string | All firms that use AI, or those of one size class. The base is always the firms that said they use AI, never all firms. |
+| firms | string | All firms that use AI, or those of one size class. The base is the firms that said they used AI: in the last two weeks, or for the winter survey in the last six months. It is never all firms. |
 | round_id | id | Round of the survey. Blank for the pooled winter survey. |
 | collected_from | date | First day on which firms could answer. |
 | collected_to | date | Last day on which firms could answer. |

@@ -19,6 +19,24 @@
     "portrait_source": "https://www.congress.gov/img/member/6931b7d5f478c0f1228e9abe_200.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR5351/house-science/V000139",
+        "measure_id": "us-119-HR5351",
+        "bill": "H.R. 5351",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "role": "cosponsor",
+        "signed": "2026-06-08",
+        "committee": "House Science, Space, and Technology",
+        "committee_day": "2026-06-25",
+        "committee_vote": "yes",
+        "someone_voted_no": "no",
+        "source_url": "http://docs.house.gov/meetings/SY/SY00/20260625/119391/CRPT-119-SY00-Vote007-20260625.pdf"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -128,6 +146,28 @@
         "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9307"
       }
     ],
+    "ai-bills-after-the-election": [
+      {
+        "measure_id": "us-119-HR11076",
+        "congress": "119",
+        "bill": "H.R. 11076",
+        "name": "AI INSIGHT Act",
+        "kind": "Bill",
+        "introduced": "2026-11-18",
+        "days_left": "46",
+        "chamber": "House",
+        "sponsor": "Rep. Matt Van Epps (R-TN)",
+        "sponsor_id": "V000139",
+        "party": "R",
+        "sponsor_next": "stays",
+        "subject": "Cybersecurity",
+        "about": "Security of AI agents on the government’s own computers",
+        "cosponsors": "0",
+        "result": "No vote on record",
+        "unfinished": "yes",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/11076"
+      }
+    ],
     "ai-bills-at-the-end": [
       {
         "measure_id": "us-119-HR11076",
@@ -186,6 +226,92 @@
         "export_signed": "2",
         "first_signed": "2026-01-30",
         "rank_this_congress": "283"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR5351",
+        "congress": "119",
+        "bill": "H.R. 5351",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-08",
+        "title": "NSF AI Education Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR6875",
+        "congress": "119",
+        "bill": "H.R. 6875",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-10-01",
+        "title": "AI OVERWATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR7058",
+        "congress": "119",
+        "bill": "H.R. 7058",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-01-30",
+        "title": "Foreign Adversary AI Risk Assessment and Diplomacy Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8170",
+        "congress": "119",
+        "bill": "H.R. 8170",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-10-01",
+        "title": "MATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR9307",
+        "congress": "119",
+        "bill": "H.R. 9307",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-06-11",
+        "title": "Web of Biological Data Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR11076",
+        "congress": "119",
+        "bill": "H.R. 11076",
+        "bioguide": "V000139",
+        "member": "Matt Van Epps",
+        "party": "R",
+        "state": "TN",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-11-18",
+        "title": "AI INSIGHT Act",
+        "on_ai": "yes"
       }
     ],
     "ai-committee-seats-2027": [
@@ -641,6 +767,126 @@
         "kind_not_legible": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "V000139-bills",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), 2 of them as sponsor. Latest of these 2: H.R. 11076, AI INSIGHT Act (Nov. 18, 2026).",
+        "count": "4",
+        "first_day": "2026-01-30",
+        "last_day": "2026-11-18",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "V000139-votes",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 3 recorded House votes on a whole bill about AI or chip exports: 3 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "3",
+        "first_day": "2026-01-12",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "V000139-no-speeches",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "V000139-statements",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "4",
+        "section": "Words",
+        "kind": "statements",
+        "sentence": "1 statement about Anthropic or its chief, found by searches. Latest: May 21, 2026.",
+        "count": "1",
+        "first_day": "2026-05-21",
+        "last_day": "2026-05-21",
+        "table": "statements",
+        "page": "#/statements"
+      },
+      {
+        "row_id": "V000139-company-pacs",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $17,500 since January 2025: SpaceX $15,000, Google $2,500. Last payment: July 31, 2026.",
+        "count": "2",
+        "amount_usd": "17500.00",
+        "first_day": "2026-03-30",
+        "last_day": "2026-07-31",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "V000139-employees-of-21",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 7 of the 21 large employers counted here gave this member’s own committees $1,506 of their own money since January 2025. The largest share came from people at Amazon ($698). Last gift: June 18, 2026.",
+        "count": "7",
+        "amount_usd": "1505.54",
+        "first_day": "2025-06-11",
+        "last_day": "2026-06-18",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "V000139-shares",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The House index held no yearly report for 2025, so these tables say nothing on shares.",
+        "count": "0",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "V000139-trades",
+        "bioguide": "V000139",
+        "member_key": "vanepps",
+        "member": "Matt Van Epps",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trades",
+        "sentence": "Reported 8 trades in 8 AI and chip companies: 0 purchases, 8 sales. Last trade: June 16, 2026. A trade can be a spouse’s or a child’s.",
+        "count": "8",
+        "first_day": "2026-06-16",
+        "last_day": "2026-06-16",
+        "table": "member-ai-trades-by-member",
+        "page": "member-ai-trades"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "vanepps",
@@ -674,75 +920,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "723613.03",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Matt Van Epps",
-        "bioguide": "V000139",
-        "member_key": "vanepps",
-        "chamber": "House",
-        "state": "TN",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/network/V000139?by=t4b"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Matt Van Epps",
-        "bioguide": "V000139",
-        "member_key": "vanepps",
-        "chamber": "House",
-        "state": "TN",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "4",
-        "usd": "723613.03",
-        "open": "#/network/V000139?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Matt Van Epps",
-        "bioguide": "V000139",
-        "member_key": "vanepps",
-        "chamber": "House",
-        "state": "TN",
-        "party": "R",
-        "kind": "Other records, such as public statements and bill mentions",
-        "records": "In the story: named the network in public",
-        "note": "This site does not hold these rows. The kinds come from the cover of “Anthropic’s network and Congress.” Its table shows the records before Frontier Ledger adds its own gift data."
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Matt Van Epps",
-        "bioguide": "V000139",
-        "member_key": "vanepps",
-        "chamber": "House",
-        "state": "TN",
-        "party": "R",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "2",
-        "open": "#/member/vanepps?view=bills",
-        "note": "2 of the 6 bills that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Matt Van Epps",
-        "bioguide": "V000139",
-        "member_key": "vanepps",
-        "chamber": "House",
-        "state": "TN",
-        "party": "R",
-        "kind": "Words on record",
-        "records": "Statements naming Anthropic",
-        "count": "1",
-        "open": "#/member/vanepps?view=public"
       }
     ],
     "seats": [

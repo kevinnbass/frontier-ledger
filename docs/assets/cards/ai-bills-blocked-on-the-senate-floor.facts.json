@@ -1,14 +1,14 @@
 {
  "card": "ai-bills-blocked-on-the-senate-floor",
  "files_read": {
-  "data/tables/senate-consent-requests.csv": "14c715ffa758daec9215664a447eb832e8ba60561301cacf136494c213776502",
-  "data/tables/senate-ai-bills-refused.csv": "e6f172c245e2f0ce7fc88acf0f9cc774d6d17be9937c37d96a3a84094a5d7e2d"
+  "data/tables/senate-consent-requests.csv": "d92373ec85a27697afe00724686e93c4f8aa02fef3572cc8b2a5f3d4fb640726",
+  "data/tables/senate-ai-bills-refused.csv": "6cd9356ed6446a4b480af73a9463df81a839d7a06479c7265954885817989199"
  },
  "texts": [
   "On the Senate floor",
-  "11 of 16 tries to pass AI bills by unanimous consent met an objection",
+  "At least 11 of 17 requests for unanimous consent on AI bills were stopped",
   "11",
-  "times since 2023, a senator said “I object” and stopped an AI bill in the Senate. Five other tries went through",
+  "times at least since 2023, a senator said “I object” and stopped an AI bill in the Senate. Six other tries found went through",
   "AI bill",
   "Stopped",
   "Who objected",
@@ -70,9 +70,9 @@
    "arithmetic": "count of rows over rows where {\"kind\": \"AI\", \"result\": \"refused\"}"
   },
   "n_all": {
-   "value": 16,
+   "value": 17,
    "format": "int",
-   "shown": "16",
+   "shown": "17",
    "source": "senate-consent-requests",
    "rows": [
     "2026-12-16-s4591",
@@ -82,6 +82,7 @@
     "2026-09-29-s5576",
     "2026-09-16-s5417",
     "2026-01-13-s1837",
+    "2025-12-16-s3021",
     "2025-02-13-s146",
     "2024-12-03-s4569",
     "2024-09-25-s4569-2",
@@ -95,13 +96,14 @@
    "arithmetic": "count of rows over rows where {\"kind\": \"AI\"}"
   },
   "n_yes_w": {
-   "value": 5,
+   "value": 6,
    "format": "cwords",
-   "shown": "Five",
+   "shown": "Six",
    "source": "senate-consent-requests",
    "rows": [
     "2026-12-10-s5171",
     "2026-01-13-s1837",
+    "2025-12-16-s3021",
     "2025-02-13-s146",
     "2024-12-03-s4569",
     "2024-07-23-s3696"

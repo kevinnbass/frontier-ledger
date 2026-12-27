@@ -39,6 +39,22 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "J000311",
+        "member": "Brian Jack",
+        "party": "R",
+        "state": "GA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-12-03",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-oversight-and-government-reform",
@@ -318,6 +334,36 @@
         "law_usd": "1980000.00",
         "member_url": "https://jack.house.gov/cpf",
         "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/fy26-cjs-1.7.pdf"
+      }
+    ],
+    "ai-spending-new-congress": [
+      {
+        "member": "Brian Jack",
+        "candidate_id": "H4GA03126",
+        "bioguide": "J000311",
+        "chamber": "House",
+        "state": "GA",
+        "district": "03",
+        "race": "H-GA-3",
+        "race_name": "Georgia House, district 3",
+        "party": "Republican",
+        "status": "Returning",
+        "in_congress_before": "yes",
+        "spending_was": "For the member",
+        "backed": "yes",
+        "for_usd": "203509.14",
+        "for_november_usd": "203509.14",
+        "for_by": "American Mission $203,509.14",
+        "against_usd": "0.00",
+        "rivals_for_usd": "0.00",
+        "rivals_against_usd": "0.00",
+        "race_total_usd": "203509.14",
+        "first_spending": "2026-10-12",
+        "last_spending": "2026-10-12",
+        "november_margin_points": "17.2",
+        "november_band": "10 points or more",
+        "november_url": "https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
+        "candidate_url": "https://www.fec.gov/data/candidate/H4GA03126/?cycle=2026"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -722,6 +768,30 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10077024.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "500033764",
+        "traveler": "Henry Vandertoll",
+        "traveler_role": "staff",
+        "office": "Brian Jack",
+        "state": "GA",
+        "district": "03",
+        "sponsor": "MIT, seminars on AI",
+        "sponsor_kind": "University program",
+        "sponsor_as_listed": "Massachusetts Institute of Technology and the Alfred P. Sloan Foundation",
+        "program": "Seminar on AI",
+        "place": "Cambridge, MA",
+        "start": "2026-03-31",
+        "end": "2026-04-02",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/500033764.pdf",
+        "office_bioguide": "J000311"
+      }
+    ],
     "ld-checks": [
       {
         "record_key": "l-5ce73444-33f9-4a02-bb93-fabf087b3886-001-J000311",
@@ -757,6 +827,142 @@
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-5ce73444-33f9-4a02-bb93-fabf087b3886-001-J000311"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "J000311-bills",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2026-12-03",
+        "last_day": "2026-12-03",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "J000311-projects",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 1 project with AI or machine learning in the name in the spending bills for fiscal 2026: City of Hope Generative AI for Cancer Prevention and Early Detection.",
+        "count": "1",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "J000311-votes",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "J000311-no-speeches",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "J000311-company-pacs",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 4 AI and technology companies paid this member’s own committees $22,500 since January 2025: SpaceX $15,000, Google $4,000, Oracle $2,500 and 1 more. Last payment: Sept. 29, 2026.",
+        "count": "4",
+        "amount_usd": "22500.00",
+        "first_day": "2025-09-19",
+        "last_day": "2026-09-29",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "J000311-employees-of-21",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 5 of the 21 large employers counted here gave this member’s own committees $1,681 of their own money since January 2025. The largest share came from people at Comcast ($1,041). Last gift: Nov. 12, 2026.",
+        "count": "5",
+        "amount_usd": "1681.00",
+        "first_day": "2025-01-06",
+        "last_day": "2026-11-12",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "J000311-anthropic-lobbyists",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "Lobbyists registered for Anthropic gave $5,250 of their own money to committees linked to this member between June 14, 2024 and Sept. 30, 2026.",
+        "count": "8",
+        "amount_usd": "5250.00",
+        "first_day": "2024-06-14",
+        "last_day": "2026-09-30",
+        "table": "contributions",
+        "page": "#/member/jack"
+      },
+      {
+        "row_id": "J000311-shares",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "8",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "J000311-trips",
+        "bioguide": "J000311",
+        "member_key": "jack",
+        "member": "Brian Jack",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began March 31, 2026.",
+        "count": "1",
+        "first_day": "2026-03-31",
+        "last_day": "2026-03-31",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "jack",
@@ -790,36 +996,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Brian Jack",
-        "bioguide": "J000311",
-        "member_key": "jack",
-        "chamber": "House",
-        "state": "GA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "11",
-        "usd": "8291.02",
-        "open": "#/network/J000311"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Brian Jack",
-        "bioguide": "J000311",
-        "member_key": "jack",
-        "chamber": "House",
-        "state": "GA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "8",
-        "usd": "5250.00",
-        "open": "#/member/jack?view=records&by=lobbyist"
       }
     ],
     "seats": [

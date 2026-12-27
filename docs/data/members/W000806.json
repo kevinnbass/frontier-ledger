@@ -19,6 +19,23 @@
     "portrait_source": "https://raw.githubusercontent.com/unitedstates/images/aec3e4a88af843b282c0576f420b930f6a9a46ad/congress/225x275/W000806.jpg"
   },
   "tables": {
+    "ai-bill-backer-positions": [
+      {
+        "position_id": "us-119-HR9326/house-science/W000806",
+        "measure_id": "us-119-HR9326",
+        "bill": "H.R. 9326",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "role": "sponsor",
+        "signed": "2026-06-15",
+        "committee": "House Science, Space, and Technology",
+        "committee_day": "2026-07-21",
+        "committee_vote": "voice vote",
+        "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9326.xml"
+      }
+    ],
     "ai-bill-sponsors": [
       {
         "congress": "119",
@@ -168,6 +185,120 @@
         "export_signed": "5",
         "first_signed": "2023-06-15",
         "rank_this_congress": "393"
+      }
+    ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR9326",
+        "congress": "119",
+        "bill": "H.R. 9326",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "sponsor",
+        "signed": "2026-06-15",
+        "title": "USA Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR10594",
+        "congress": "119",
+        "bill": "H.R. 10594",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-24",
+        "title": "Reliable Artificial Intelligence Research Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR686",
+        "congress": "118",
+        "bill": "H.R. 686",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-01-31",
+        "title": "Keep Huawei on the Entity List Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR4162",
+        "congress": "118",
+        "bill": "H.R. 4162",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2023-06-15",
+        "title": "Land Grant Research Prioritization Act of 2023",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-03-12",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-118-HR7476",
+        "congress": "118",
+        "bill": "H.R. 7476",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-02-29",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-HR5141",
+        "congress": "115",
+        "bill": "H.R. 5141",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2018-09-07",
+        "title": "United States-Israel Security Assistance Authorization Act of 2018",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "W000806",
+        "member": "Daniel Webster",
+        "party": "R",
+        "state": "FL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-03-18",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
       }
     ],
     "ai-committee-seats-2027": [
@@ -517,6 +648,95 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076872.pdf"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "W000806-bills",
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), 1 of them as sponsor: H.R. 9326, USA Act (June 15, 2026).",
+        "count": "2",
+        "first_day": "2026-06-15",
+        "last_day": "2026-09-24",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "W000806-projects",
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 1 project with AI or machine learning in the name in the spending bills for fiscal 2027: University of South Florida Artificial Intelligence-Assisted Gust Wind Tunnel for Advanced Air Mobility.",
+        "count": "1",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "W000806-votes",
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no, 2 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "W000806-no-speeches",
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "W000806-company-pacs",
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $5,000 since January 2025, after returns: SpaceX $5,000. Last payment: Feb. 26, 2025.",
+        "count": "1",
+        "amount_usd": "5000.00",
+        "first_day": "2025-02-26",
+        "last_day": "2025-02-26",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "W000806-shares",
+        "bioguide": "W000806",
+        "member_key": "webster",
+        "member": "Daniel Webster",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-06-01",
+        "last_day": "2026-06-01",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "webster",
@@ -548,22 +768,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Daniel Webster",
-        "bioguide": "W000806",
-        "member_key": "webster",
-        "chamber": "House",
-        "state": "FL",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "1",
-        "usd": "1000.00",
-        "open": "#/network/W000806?by=t2"
       }
     ],
     "seats": [

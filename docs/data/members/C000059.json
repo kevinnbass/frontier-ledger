@@ -39,6 +39,106 @@
         "rank_this_congress": "452"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4503",
+        "congress": "119",
+        "bill": "H.R. 4503",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-15",
+        "title": "ePermit Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR6201",
+        "congress": "118",
+        "bill": "H.R. 6201",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-04-11",
+        "title": "Iranian Sanctions Enforcement Act of 2023",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-117-HR4792",
+        "congress": "117",
+        "bill": "H.R. 4792",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2022-02-08",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR1837",
+        "congress": "116",
+        "bill": "H.R. 1837",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2019-04-18",
+        "title": "United States-Israel Cooperation Enhancement and Regional Security Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-116-HR7178",
+        "congress": "116",
+        "bill": "H.R. 7178",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2020-10-16",
+        "title": "CHIPS for America Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-114-HR5579",
+        "congress": "114",
+        "bill": "H.R. 5579",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2016-09-21",
+        "title": "Secure E-Waste Export and Recycling Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-113-HR938",
+        "congress": "113",
+        "bill": "H.R. 938",
+        "bioguide": "C000059",
+        "member": "Ken Calvert",
+        "party": "R",
+        "state": "CA",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2013-07-15",
+        "title": "United States-Israel Strategic Partnership Act of 2014",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-appropriations",
@@ -995,6 +1095,114 @@
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-e4dffe2a-dc68-487a-8527-63c698ed6b46-021-C000059"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "C000059-bills",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 1 bill with AI provisions in this Congress (119th), as cosponsor.",
+        "count": "1",
+        "first_day": "2025-09-15",
+        "last_day": "2025-09-15",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "C000059-votes",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 6 yes, 0 no, 1 not voting. Latest: did not vote on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "C000059-no-speeches",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "C000059-company-pacs",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 9 AI and technology companies paid this member’s own committees $64,000 since January 2025: Applied Intuition $16,000, SpaceX $15,000, Shield AI $8,500 and 6 more. Last payment: Sept. 3, 2026.",
+        "count": "9",
+        "amount_usd": "64000.00",
+        "first_day": "2025-01-16",
+        "last_day": "2026-09-03",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "C000059-employees-of-21",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 7 of the 21 large employers counted here gave this member’s own committees $22,164 of their own money since January 2025. The largest share came from people at Boeing ($12,001). Last gift: Nov. 2, 2026.",
+        "count": "7",
+        "amount_usd": "22163.72",
+        "first_day": "2025-01-28",
+        "last_day": "2026-11-02",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "C000059-anthropic-lobbyists",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "6",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $5,000 of their own money to committees linked to this member between March 31, 2023 and Sept. 14, 2026.",
+        "count": "4",
+        "amount_usd": "5000.00",
+        "first_day": "2023-03-31",
+        "last_day": "2026-09-14",
+        "table": "contributions",
+        "page": "#/member/calvert"
+      },
+      {
+        "row_id": "C000059-shares",
+        "bioguide": "C000059",
+        "member_key": "calvert",
+        "member": "Ken Calvert",
+        "place": "7",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-05-04",
+        "last_day": "2026-05-04",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "calvert",
@@ -1028,50 +1236,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "5230592.64",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Ken Calvert",
-        "bioguide": "C000059",
-        "member_key": "calvert",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "4",
-        "usd": "3500.00",
-        "open": "#/network/C000059?by=t4b"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Ken Calvert",
-        "bioguide": "C000059",
-        "member_key": "calvert",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "26",
-        "usd": "5230592.64",
-        "open": "#/network/C000059?by=t3b&side=oppose"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Ken Calvert",
-        "bioguide": "C000059",
-        "member_key": "calvert",
-        "chamber": "House",
-        "state": "CA",
-        "party": "R",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "4",
-        "usd": "5000.00",
-        "open": "#/member/calvert?view=records&by=lobbyist"
       }
     ],
     "seats": [

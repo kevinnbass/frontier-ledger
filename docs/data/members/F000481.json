@@ -63,6 +63,64 @@
         "rank_this_congress": "283"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR4894",
+        "congress": "119",
+        "bill": "H.R. 4894",
+        "bioguide": "F000481",
+        "member": "Shomari Figures",
+        "party": "D",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-08-05",
+        "title": "Deceptive Practices and Voter Intimidation Prevention Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR5511",
+        "congress": "119",
+        "bill": "H.R. 5511",
+        "bioguide": "F000481",
+        "member": "Shomari Figures",
+        "party": "D",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-09-19",
+        "title": "Algorithmic Accountability Act of 2025",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7977",
+        "congress": "119",
+        "bill": "H.R. 7977",
+        "bioguide": "F000481",
+        "member": "Shomari Figures",
+        "party": "D",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-06-08",
+        "title": "Energy Bills Relief Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9442",
+        "congress": "119",
+        "bill": "H.R. 9442",
+        "bioguide": "F000481",
+        "member": "Shomari Figures",
+        "party": "D",
+        "state": "AL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-22",
+        "title": "Artificial Intelligence Data Center Moratorium Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-company-pac-payments": [
       {
         "payment_key": "1907721-1897",
@@ -308,6 +366,35 @@
         "house_bill_usd": "772700.00",
         "member_url": "https://figures.house.gov/community-project-funding-requests-fy-2027",
         "table_url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/consolidated-table-of-fy27-cpf-awards.xlsx"
+      }
+    ],
+    "ai-spending-new-congress": [
+      {
+        "member": "Shomari Figures",
+        "candidate_id": "H4AL02170",
+        "bioguide": "F000481",
+        "chamber": "House",
+        "state": "AL",
+        "district": "02",
+        "race": "H-AL-2",
+        "race_name": "Alabama House, district 2",
+        "party": "Democrat",
+        "status": "Returning",
+        "in_congress_before": "yes",
+        "spending_was": "Only on others in the race",
+        "backed": "no",
+        "for_usd": "0.00",
+        "for_november_usd": "0.00",
+        "against_usd": "0.00",
+        "rivals_for_usd": "959908.28",
+        "rivals_against_usd": "0.00",
+        "race_total_usd": "959908.28",
+        "first_spending": "2026-07-21",
+        "last_spending": "2026-08-05",
+        "november_margin_points": "7.5",
+        "november_band": "Under 10 points",
+        "november_url": "https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001305",
+        "candidate_url": "https://www.fec.gov/data/candidate/H4AL02170/?cycle=2026"
       }
     ],
     "anthropac-by-recipient-type": [
@@ -1043,6 +1130,143 @@
         "entry_url": "https://kevinnbass.github.io/frontier-ledger/#/methodology?check=ld-checks&entry=l-63a27829-a620-4208-ad46-5a2cac06ca5a-004-F000481"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "F000481-bills",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 4 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "4",
+        "first_day": "2025-08-05",
+        "last_day": "2026-07-22",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "F000481-projects",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "projects",
+        "sentence": "Asked for 1 project with AI or machine learning in the name in the spending bills for fiscal 2027: Center for Applied Artificial Intelligence Research and Innovation.",
+        "count": "1",
+        "table": "ai-projects-asked-for",
+        "page": "ai-projects-members-asked-for"
+      },
+      {
+        "row_id": "F000481-votes",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "F000481-no-speeches",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "F000481-company-pacs",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $9,500 since January 2025: Amazon $7,000, Dell $2,500. Last payment: Oct. 9, 2026.",
+        "count": "2",
+        "amount_usd": "9500.00",
+        "first_day": "2025-03-28",
+        "last_day": "2026-10-09",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "F000481-employees-of-21",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 17 of the 21 large employers counted here gave this member’s own committees $23,646 of their own money since January 2025. The largest share came from people at Anthropic ($10,111). Last gift: Nov. 3, 2026.",
+        "count": "17",
+        "amount_usd": "23646.33",
+        "first_day": "2025-04-02",
+        "last_day": "2026-11-03",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "F000481-anthropic-employees",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $10,111 of their own money to committees linked to this member between Aug. 31, 2026 and Oct. 20, 2026.",
+        "count": "3",
+        "amount_usd": "10111.12",
+        "first_day": "2026-08-31",
+        "last_day": "2026-10-20",
+        "table": "contributions",
+        "page": "#/member/figures"
+      },
+      {
+        "row_id": "F000481-anthropic-lobbyists",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $250 of their own money to committees linked to this member on July 23, 2024.",
+        "count": "1",
+        "amount_usd": "250.00",
+        "first_day": "2024-07-23",
+        "last_day": "2024-07-23",
+        "table": "contributions",
+        "page": "#/member/figures"
+      },
+      {
+        "row_id": "F000481-shares",
+        "bioguide": "F000481",
+        "member_key": "figures",
+        "member": "Shomari Figures",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "figures",
@@ -1076,65 +1300,6 @@
         "outside_support_usd": "15235.15",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Shomari Figures",
-        "bioguide": "F000481",
-        "member_key": "figures",
-        "chamber": "House",
-        "state": "AL",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees. This site’s own records also hold employees’ gifts to the member, which the story’s table does not count; they make the seat one with a record of the network’s own people",
-        "count": "3",
-        "usd": "935.00",
-        "open": "#/network/F000481?by=t4b",
-        "joined": "filled: employee"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Shomari Figures",
-        "bioguide": "F000481",
-        "member_key": "figures",
-        "chamber": "House",
-        "state": "AL",
-        "party": "D",
-        "kind": "Outside spending for members",
-        "records": "Outside spending for the member by committees that took network money, from all their donors",
-        "count": "1",
-        "usd": "15235.15",
-        "open": "#/network/F000481?by=t3b&side=support"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Shomari Figures",
-        "bioguide": "F000481",
-        "member_key": "figures",
-        "chamber": "House",
-        "state": "AL",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "3",
-        "usd": "10111.12",
-        "open": "#/member/figures?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Shomari Figures",
-        "bioguide": "F000481",
-        "member_key": "figures",
-        "chamber": "House",
-        "state": "AL",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "250.00",
-        "open": "#/member/figures?view=records&by=lobbyist"
       }
     ],
     "seats": [

@@ -18,6 +18,7 @@ Note: Money for and money against are never netted. The spending is the committe
 | --- | --- | --- | --- | --- |
 | candidate_id | giving-candidates | candidate_id | 43 | 26 |
 | race | ai-spending-not-elected | race | 16 | 53 |
+| bioguide | members | bioguide | 35 | 30 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

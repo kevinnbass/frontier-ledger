@@ -37,6 +37,50 @@
         "export_signed": "3"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-115-S1286",
+        "congress": "115",
+        "bill": "S. 1286",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2017-05-25",
+        "title": "Freedom to Export to Cuba Act of 2017",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-115-S1917",
+        "congress": "115",
+        "bill": "S. 1917",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2018-03-20",
+        "title": "Sentencing Reform and Corrections Act of 2017",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-114-S2123",
+        "congress": "114",
+        "bill": "S. 2123",
+        "bioguide": "P000603",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "chamber": "Senate",
+        "role": "cosponsor",
+        "signed": "2015-11-04",
+        "title": "Sentencing Reform and Corrections Act of 2015",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-chairs-2027": [
       {
         "committee_id": "senate-homeland-security-and-governmental-affairs",
@@ -274,6 +318,27 @@
         "source_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1705.xml"
       }
     ],
+    "data-center-speeches": [
+      {
+        "speech_id": "CREC-2026-09-30-pt1-PgS5207-2-P000603",
+        "date": "2026-09-30",
+        "date_label": "Sept. 30, 2026",
+        "section": "Senate floor",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "party": "R",
+        "state": "KY",
+        "seat": "R-KY",
+        "mentions": "1",
+        "topics": "a pause or ban on building",
+        "pause": "speaks against one",
+        "quote": "“Reserving the right to object, local communities have a right to determine whether a data center makes sense for them; some want them, some don’t.”",
+        "item_title": "TAXPAYER ASSISTANCE AND SERVICE ACT",
+        "page": "S5214",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/html/CREC-2026-09-30-pt1-PgS5207-2.htm"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "P000603",
@@ -469,6 +534,113 @@
         "any_line": "0"
       }
     ],
+    "member-at-a-glance": [
+      {
+        "row_id": "P000603-bills",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "No signature on a bill with AI provisions in this Congress (119th) is in the table.",
+        "count": "0",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "P000603-objections",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "objections",
+        "sentence": "Objected 5 times in the Senate when another senator asked to pass a bill on AI or a subject near it without a recorded vote. Latest: S. 1748, Kids Online Safety Act (Dec. 16, 2026).",
+        "count": "5",
+        "first_day": "2026-09-16",
+        "last_day": "2026-12-16",
+        "table": "senate-consent-requests",
+        "page": "ai-bills-blocked-on-the-senate-floor"
+      },
+      {
+        "row_id": "P000603-votes",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "The Senate held no recorded vote on a whole bill about AI or chip exports in these records. On one amendment about AI (July 1, 2025) the vote was yes. Yes meant: Take out of the budget bill a section that offered $500 million, for states that paused their own AI rules for ten years.",
+        "count": "1",
+        "first_day": "2025-07-01",
+        "last_day": "2025-07-01",
+        "table": "ai-member-votes",
+        "page": "how-congress-voted-on-ai"
+      },
+      {
+        "row_id": "P000603-speeches-naming-companies",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "4",
+        "section": "Words",
+        "kind": "speeches-naming-companies",
+        "sentence": "Named an AI company or its product in 1 floor speech since January 2023: Google; Microsoft. Latest: March 29, 2023.",
+        "count": "1",
+        "first_day": "2023-03-29",
+        "last_day": "2023-03-29",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "P000603-speeches-on-data-centers",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "5",
+        "section": "Words",
+        "kind": "speeches-on-data-centers",
+        "sentence": "Spoke of data centers in 1 floor speech since January 2023. Latest: Sept. 30, 2026.",
+        "count": "1",
+        "first_day": "2026-09-30",
+        "last_day": "2026-09-30",
+        "table": "data-center-speeches",
+        "page": "data-centers-in-congress-speeches"
+      },
+      {
+        "row_id": "P000603-company-pacs",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "6",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "PACs of 2 AI and technology companies paid this member’s own committees $7,000 since January 2025: Google $5,000, Meta $2,000. Last payment: Nov. 14, 2025.",
+        "count": "2",
+        "amount_usd": "7000.00",
+        "first_day": "2025-03-26",
+        "last_day": "2025-11-14",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "P000603-employees-of-21",
+        "bioguide": "P000603",
+        "member_key": "paul",
+        "member": "Rand Paul",
+        "place": "7",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 10 of the 21 large employers counted here gave this member’s own committees $7,191 of their own money since January 2025. The largest share came from people at Walmart ($2,857). Last gift: Nov. 8, 2026.",
+        "count": "10",
+        "amount_usd": "7190.50",
+        "first_day": "2025-01-02",
+        "last_day": "2026-11-08",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "paul",
@@ -502,22 +674,6 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "160147.55",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Rand Paul",
-        "bioguide": "P000603",
-        "member_key": "paul",
-        "chamber": "Senate",
-        "state": "KY",
-        "party": "R",
-        "kind": "Outside spending against members",
-        "records": "Outside spending against the member by the same committees, from all their donors",
-        "count": "3",
-        "usd": "160147.55",
-        "open": "#/network/P000603?by=t3b&side=oppose"
       }
     ],
     "seats": [
@@ -728,6 +884,115 @@
         "member": "Rand Paul",
         "counted": "true",
         "roster": "https://github.com/unitedstates/congress-legislators"
+      }
+    ],
+    "senate-consent-requests": [
+      {
+        "request_id": "2026-12-16-s1748",
+        "day": "2026-12-16",
+        "congress": "119",
+        "bill": "S. 1748",
+        "title": "Kids Online Safety Act",
+        "kind": "Children online",
+        "about": "Make online platforms guard children from harm",
+        "result": "refused",
+        "asked_by": "Marsha Blackburn (R-TN)",
+        "asked_by_id": "B001243",
+        "objected_by": "Rand Paul (R-KY)",
+        "objected_by_id": "P000603",
+        "objector_words": "Government mandates and censorship will not protect children online.",
+        "became": "Approved by committee. The full Senate has held no vote",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgS6575-3.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
+        "same_party": "yes",
+        "objection_as_told": "“Government mandates and censorship will not protect children online.”",
+        "as_of": "2026-12-21"
+      },
+      {
+        "request_id": "2026-11-18-s1748",
+        "day": "2026-11-18",
+        "congress": "119",
+        "bill": "S. 1748",
+        "title": "Kids Online Safety Act",
+        "kind": "Children online",
+        "about": "Make online platforms guard children from harm",
+        "result": "refused",
+        "asked_by": "Marsha Blackburn (R-TN)",
+        "asked_by_id": "B001243",
+        "objected_by": "Rand Paul (R-KY)",
+        "objected_by_id": "P000603",
+        "objector_words": "imposing a duty of care will inevitably lead to one outcome: the stifling of First Amendment-protected speech.",
+        "note": "The Record prints no answer of the chair after the objection",
+        "became": "Approved by committee. The full Senate has held no vote",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-11-18/html/CREC-2026-11-18-pt1-PgS5729-6.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
+        "same_party": "yes",
+        "objection_as_told": "“imposing a duty of care will inevitably lead to one outcome: the stifling of First Amendment-protected speech.”",
+        "as_of": "2026-12-21"
+      },
+      {
+        "request_id": "2026-09-30-s5658",
+        "day": "2026-09-30",
+        "congress": "119",
+        "bill": "S. 5658",
+        "title": "Bill to ban data centers on federal land",
+        "kind": "Data centers",
+        "about": "Ban new data centers in national forests and on land the Interior Department manages",
+        "result": "refused",
+        "asked_by": "Ron Wyden (D-OR)",
+        "asked_by_id": "W000779",
+        "objected_by": "Rand Paul (R-KY)",
+        "objected_by_id": "P000603",
+        "objector_words": "Washington should preserve local flexibility rather than declare an entire category of land off-limits.",
+        "became": "Still in committee",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/html/CREC-2026-09-30-pt1-PgS5207-2.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5658",
+        "same_party": "no",
+        "objection_as_told": "“Washington should preserve local flexibility rather than declare an entire category of land off-limits.”",
+        "as_of": "2026-12-21"
+      },
+      {
+        "request_id": "2026-09-30-s1748",
+        "day": "2026-09-30",
+        "congress": "119",
+        "bill": "S. 1748",
+        "title": "Kids Online Safety Act",
+        "kind": "Children online",
+        "about": "Make online platforms guard children from harm",
+        "result": "refused",
+        "asked_by": "Richard Blumenthal (D-CT)",
+        "asked_by_id": "B001277",
+        "objected_by": "Rand Paul (R-KY)",
+        "objected_by_id": "P000603",
+        "objector_words": "imposing a duty of care will inevitably lead to one outcome: the stifling of First Amendment protected speech.",
+        "became": "Approved by committee. The full Senate has held no vote",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-30/html/CREC-2026-09-30-pt1-PgS5207-2.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/1748",
+        "same_party": "no",
+        "objection_as_told": "“imposing a duty of care will inevitably lead to one outcome: the stifling of First Amendment protected speech.”",
+        "as_of": "2026-12-21"
+      },
+      {
+        "request_id": "2026-09-16-s5417",
+        "day": "2026-09-16",
+        "congress": "119",
+        "bill": "S. 5417",
+        "title": "AI Emergency Button Act",
+        "kind": "AI",
+        "about": "Require that a person can shut down an advanced AI system",
+        "result": "refused",
+        "asked_by": "John Kennedy (R-LA)",
+        "asked_by_id": "K000393",
+        "objected_by": "Rand Paul (R-KY)",
+        "objected_by_id": "P000603",
+        "objector_words": "We should not impose new regulations on AI throughout our whole economy without studying, without debate, without a single committee hearing.",
+        "note": "Senator Paul first offered to replace the bill with a study group. Senator Kennedy objected to that",
+        "became": "Still in committee",
+        "source_url": "https://www.govinfo.gov/content/pkg/CREC-2026-09-16/html/CREC-2026-09-16-pt1-PgS4747.htm",
+        "bill_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5417",
+        "same_party": "yes",
+        "objection_as_told": "“We should not impose new regulations on AI throughout our whole economy without studying, without debate, without a single committee hearing.”",
+        "as_of": "2026-12-21"
       }
     ],
     "two-companies-by-member": [

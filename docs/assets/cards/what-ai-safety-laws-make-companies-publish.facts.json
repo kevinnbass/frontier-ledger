@@ -1,0 +1,358 @@
+{
+ "card": "what-ai-safety-laws-make-companies-publish",
+ "files_read": {
+  "data/tables/ai-safety-law-papers.csv": "e39e21b3ff24d1de328973d9d6faeb67acfd1e99acac7566366c1f7c3867630a"
+ },
+ "texts": [
+  "AI safety laws",
+  "Three of the eight AI safety frameworks read here name California’s law",
+  "3",
+  "of the 8 name it. The law does not ask a company to name it.",
+  "Company",
+  "Framework of",
+  "Names the law",
+  "OpenAI",
+  "May 28, 2026",
+  "Yes",
+  "Anthropic",
+  "Dec. 21, 2026",
+  "Yes",
+  "Google",
+  "April 17, 2026",
+  "No",
+  "Meta",
+  "Oct. 2, 2026",
+  "No",
+  "xAI",
+  "June 30, 2026",
+  "No",
+  "Microsoft",
+  "February 2026",
+  "Yes",
+  "Amazon",
+  "Sept. 17, 2026",
+  "No",
+  "Nvidia",
+  "August 2025",
+  "No",
+  "The companies’ safety frameworks.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework",
+    "anthropic-safety-framework",
+    "microsoft-safety-framework"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"Safety framework\", \"names_california_law\": \"Yes\"}"
+  },
+  "y": {
+   "value": 3,
+   "format": "cwords",
+   "shown": "Three",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework",
+    "anthropic-safety-framework",
+    "microsoft-safety-framework"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"Safety framework\", \"names_california_law\": \"Yes\"}"
+  },
+  "f": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework",
+    "anthropic-safety-framework",
+    "google-safety-framework",
+    "meta-safety-framework",
+    "xai-safety-framework",
+    "microsoft-safety-framework",
+    "amazon-safety-framework",
+    "nvidia-safety-framework"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"Safety framework\", \"state\": \"Found\"}"
+  },
+  "fw": {
+   "value": 8,
+   "format": "words",
+   "shown": "eight",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework",
+    "anthropic-safety-framework",
+    "google-safety-framework",
+    "meta-safety-framework",
+    "xai-safety-framework",
+    "microsoft-safety-framework",
+    "amazon-safety-framework",
+    "nvidia-safety-framework"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"Safety framework\", \"state\": \"Found\"}"
+  },
+  "r1.company": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework"
+   ],
+   "arithmetic": "column company of row 1 in the table's order"
+  },
+  "r1.day_in_words": {
+   "value": "May 28, 2026",
+   "format": "raw",
+   "shown": "May 28, 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 1 in the table's order"
+  },
+  "r1.names_california_law": {
+   "value": "Yes",
+   "format": "raw",
+   "shown": "Yes",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 1 in the table's order"
+  },
+  "r2.company": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "anthropic-safety-framework"
+   ],
+   "arithmetic": "column company of row 2 in the table's order"
+  },
+  "r2.day_in_words": {
+   "value": "Dec. 21, 2026",
+   "format": "raw",
+   "shown": "Dec. 21, 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "anthropic-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 2 in the table's order"
+  },
+  "r2.names_california_law": {
+   "value": "Yes",
+   "format": "raw",
+   "shown": "Yes",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "anthropic-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 2 in the table's order"
+  },
+  "r3.company": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "google-safety-framework"
+   ],
+   "arithmetic": "column company of row 3 in the table's order"
+  },
+  "r3.day_in_words": {
+   "value": "April 17, 2026",
+   "format": "raw",
+   "shown": "April 17, 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "google-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 3 in the table's order"
+  },
+  "r3.names_california_law": {
+   "value": "No",
+   "format": "raw",
+   "shown": "No",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "google-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 3 in the table's order"
+  },
+  "r4.company": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "meta-safety-framework"
+   ],
+   "arithmetic": "column company of row 4 in the table's order"
+  },
+  "r4.day_in_words": {
+   "value": "Oct. 2, 2026",
+   "format": "raw",
+   "shown": "Oct. 2, 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "meta-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 4 in the table's order"
+  },
+  "r4.names_california_law": {
+   "value": "No",
+   "format": "raw",
+   "shown": "No",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "meta-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 4 in the table's order"
+  },
+  "r5.company": {
+   "value": "xAI",
+   "format": "raw",
+   "shown": "xAI",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "xai-safety-framework"
+   ],
+   "arithmetic": "column company of row 5 in the table's order"
+  },
+  "r5.day_in_words": {
+   "value": "June 30, 2026",
+   "format": "raw",
+   "shown": "June 30, 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "xai-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 5 in the table's order"
+  },
+  "r5.names_california_law": {
+   "value": "No",
+   "format": "raw",
+   "shown": "No",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "xai-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 5 in the table's order"
+  },
+  "r6.company": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "microsoft-safety-framework"
+   ],
+   "arithmetic": "column company of row 6 in the table's order"
+  },
+  "r6.day_in_words": {
+   "value": "February 2026",
+   "format": "raw",
+   "shown": "February 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "microsoft-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 6 in the table's order"
+  },
+  "r6.names_california_law": {
+   "value": "Yes",
+   "format": "raw",
+   "shown": "Yes",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "microsoft-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 6 in the table's order"
+  },
+  "r7.company": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "amazon-safety-framework"
+   ],
+   "arithmetic": "column company of row 7 in the table's order"
+  },
+  "r7.day_in_words": {
+   "value": "Sept. 17, 2026",
+   "format": "raw",
+   "shown": "Sept. 17, 2026",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "amazon-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 7 in the table's order"
+  },
+  "r7.names_california_law": {
+   "value": "No",
+   "format": "raw",
+   "shown": "No",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "amazon-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 7 in the table's order"
+  },
+  "r8.company": {
+   "value": "Nvidia",
+   "format": "raw",
+   "shown": "Nvidia",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "nvidia-safety-framework"
+   ],
+   "arithmetic": "column company of row 8 in the table's order"
+  },
+  "r8.day_in_words": {
+   "value": "August 2025",
+   "format": "raw",
+   "shown": "August 2025",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "nvidia-safety-framework"
+   ],
+   "arithmetic": "column day_in_words of row 8 in the table's order"
+  },
+  "r8.names_california_law": {
+   "value": "No",
+   "format": "raw",
+   "shown": "No",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "nvidia-safety-framework"
+   ],
+   "arithmetic": "column names_california_law of row 8 in the table's order"
+  },
+  "marked": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-safety-law-papers",
+   "rows": [
+    "openai-safety-framework",
+    "anthropic-safety-framework",
+    "google-safety-framework",
+    "meta-safety-framework",
+    "xai-safety-framework",
+    "microsoft-safety-framework",
+    "amazon-safety-framework",
+    "nvidia-safety-framework"
+   ],
+   "arithmetic": "count of rows whose paper_id is a paper_id of ai-safety-law-papers where {\"kind\": \"Safety framework\", \"names_california_law\": \"Yes\"}"
+  }
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "card": "the-export-truce-with-china",
+ "files_read": {
+  "data/tables/us-china-pauses.csv": "0d8a77129dc2f09e930c2133c6bc197a73574bcc93199ae300b79dabb33a07d9"
+ },
+ "texts": [
+  "U.S.-China trade truce",
+  "The U.S.-China trade truce: Jan. 10, 2027 on paper, July 10, 2027 announced",
+  "13 of 14",
+  "pauses end by Jan. 10, 2027, by the papers found on Dec. 26, 2026",
+  "Measure",
+  "By",
+  "Until, on paper",
+  "Rule on firms half owned by blacklisted ones",
+  "U.S.",
+  "Jan. 10, 2027",
+  "Port fees on Chinese ships, duties on cranes",
+  "U.S.",
+  "Jan. 9, 2027",
+  "Extra 24% tariff on U.S. goods",
+  "China",
+  "2 months from Nov. 10",
+  "Port fee on U.S. ships",
+  "China",
+  "Jan. 10, 2027",
+  "Export permits for five rare earths",
+  "China",
+  "Jan. 10, 2027",
+  "Export permits for batteries and graphite",
+  "China",
+  "Jan. 10, 2027",
+  "Permits for foreign goods with Chinese rare earths",
+  "China",
+  "Jan. 10, 2027",
+  "Near-ban on gallium, germanium, antimony for the U.S.",
+  "China",
+  "Jan. 27, 2027",
+  "Federal Register; China’s commerce and transport ministries and tariff commission.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "paused": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates",
+    "ships",
+    "cn-tariff",
+    "cn-port",
+    "cn-55",
+    "cn-56",
+    "cn-57",
+    "cn-58",
+    "cn-61",
+    "cn-62",
+    "metals",
+    "hanwha",
+    "list-11",
+    "list-16"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"pause\"}"
+  },
+  "early": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates",
+    "ships",
+    "cn-tariff",
+    "cn-port",
+    "cn-55",
+    "cn-56",
+    "cn-57",
+    "cn-58",
+    "cn-61",
+    "cn-62",
+    "hanwha",
+    "list-11",
+    "list-16"
+   ],
+   "arithmetic": "count of rows over rows where {\"kind\": \"pause\", \"by_main_day\": \"yes\"}"
+  },
+  "main_day": {
+   "value": "2027-01-10",
+   "format": "date",
+   "shown": "Jan. 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates",
+    "ships",
+    "exclusions",
+    "cn-tariff",
+    "cn-port",
+    "cn-55",
+    "cn-56",
+    "cn-57",
+    "cn-58",
+    "cn-61",
+    "cn-62",
+    "metals",
+    "hanwha",
+    "list-11",
+    "list-16"
+   ],
+   "arithmetic": "the one value of main_day"
+  },
+  "july": {
+   "value": "2027-07-10",
+   "format": "date",
+   "shown": "July 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates",
+    "ships",
+    "exclusions",
+    "cn-tariff",
+    "cn-port",
+    "cn-55",
+    "cn-56",
+    "cn-57",
+    "cn-58",
+    "cn-61",
+    "cn-62",
+    "metals",
+    "hanwha",
+    "list-11",
+    "list-16"
+   ],
+   "arithmetic": "the one value of announced_until"
+  },
+  "checked": {
+   "value": "2026-12-26",
+   "format": "date",
+   "shown": "Dec. 26, 2026",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates",
+    "ships",
+    "exclusions",
+    "cn-tariff",
+    "cn-port",
+    "cn-55",
+    "cn-56",
+    "cn-57",
+    "cn-58",
+    "cn-61",
+    "cn-62",
+    "metals",
+    "hanwha",
+    "list-11",
+    "list-16"
+   ],
+   "arithmetic": "the one value of checked"
+  },
+  "r1.card": {
+   "value": "Rule on firms half owned by blacklisted ones",
+   "format": "raw",
+   "shown": "Rule on firms half owned by blacklisted ones",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates"
+   ],
+   "arithmetic": "column card of row 1 in the table's order"
+  },
+  "r1.side": {
+   "value": "U.S.",
+   "format": "raw",
+   "shown": "U.S.",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates"
+   ],
+   "arithmetic": "column side of row 1 in the table's order"
+  },
+  "r1.card_end": {
+   "value": "Jan. 10, 2027",
+   "format": "raw",
+   "shown": "Jan. 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "affiliates"
+   ],
+   "arithmetic": "column card_end of row 1 in the table's order"
+  },
+  "r2.card": {
+   "value": "Port fees on Chinese ships, duties on cranes",
+   "format": "raw",
+   "shown": "Port fees on Chinese ships, duties on cranes",
+   "source": "us-china-pauses",
+   "rows": [
+    "ships"
+   ],
+   "arithmetic": "column card of row 2 in the table's order"
+  },
+  "r2.side": {
+   "value": "U.S.",
+   "format": "raw",
+   "shown": "U.S.",
+   "source": "us-china-pauses",
+   "rows": [
+    "ships"
+   ],
+   "arithmetic": "column side of row 2 in the table's order"
+  },
+  "r2.card_end": {
+   "value": "Jan. 9, 2027",
+   "format": "raw",
+   "shown": "Jan. 9, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "ships"
+   ],
+   "arithmetic": "column card_end of row 2 in the table's order"
+  },
+  "r3.card": {
+   "value": "Extra 24% tariff on U.S. goods",
+   "format": "raw",
+   "shown": "Extra 24% tariff on U.S. goods",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-tariff"
+   ],
+   "arithmetic": "column card of row 3 in the table's order"
+  },
+  "r3.side": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-tariff"
+   ],
+   "arithmetic": "column side of row 3 in the table's order"
+  },
+  "r3.card_end": {
+   "value": "2 months from Nov. 10",
+   "format": "raw",
+   "shown": "2 months from Nov. 10",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-tariff"
+   ],
+   "arithmetic": "column card_end of row 3 in the table's order"
+  },
+  "r4.card": {
+   "value": "Port fee on U.S. ships",
+   "format": "raw",
+   "shown": "Port fee on U.S. ships",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-port"
+   ],
+   "arithmetic": "column card of row 4 in the table's order"
+  },
+  "r4.side": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-port"
+   ],
+   "arithmetic": "column side of row 4 in the table's order"
+  },
+  "r4.card_end": {
+   "value": "Jan. 10, 2027",
+   "format": "raw",
+   "shown": "Jan. 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-port"
+   ],
+   "arithmetic": "column card_end of row 4 in the table's order"
+  },
+  "r5.card": {
+   "value": "Export permits for five rare earths",
+   "format": "raw",
+   "shown": "Export permits for five rare earths",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-57"
+   ],
+   "arithmetic": "column card of row 5 in the table's order"
+  },
+  "r5.side": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-57"
+   ],
+   "arithmetic": "column side of row 5 in the table's order"
+  },
+  "r5.card_end": {
+   "value": "Jan. 10, 2027",
+   "format": "raw",
+   "shown": "Jan. 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-57"
+   ],
+   "arithmetic": "column card_end of row 5 in the table's order"
+  },
+  "r6.card": {
+   "value": "Export permits for batteries and graphite",
+   "format": "raw",
+   "shown": "Export permits for batteries and graphite",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-58"
+   ],
+   "arithmetic": "column card of row 6 in the table's order"
+  },
+  "r6.side": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-58"
+   ],
+   "arithmetic": "column side of row 6 in the table's order"
+  },
+  "r6.card_end": {
+   "value": "Jan. 10, 2027",
+   "format": "raw",
+   "shown": "Jan. 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-58"
+   ],
+   "arithmetic": "column card_end of row 6 in the table's order"
+  },
+  "r7.card": {
+   "value": "Permits for foreign goods with Chinese rare earths",
+   "format": "raw",
+   "shown": "Permits for foreign goods with Chinese rare earths",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-61"
+   ],
+   "arithmetic": "column card of row 7 in the table's order"
+  },
+  "r7.side": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-61"
+   ],
+   "arithmetic": "column side of row 7 in the table's order"
+  },
+  "r7.card_end": {
+   "value": "Jan. 10, 2027",
+   "format": "raw",
+   "shown": "Jan. 10, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "cn-61"
+   ],
+   "arithmetic": "column card_end of row 7 in the table's order"
+  },
+  "r8.card": {
+   "value": "Near-ban on gallium, germanium, antimony for the U.S.",
+   "format": "raw",
+   "shown": "Near-ban on gallium, germanium, antimony for the U.S.",
+   "source": "us-china-pauses",
+   "rows": [
+    "metals"
+   ],
+   "arithmetic": "column card of row 8 in the table's order"
+  },
+  "r8.side": {
+   "value": "China",
+   "format": "raw",
+   "shown": "China",
+   "source": "us-china-pauses",
+   "rows": [
+    "metals"
+   ],
+   "arithmetic": "column side of row 8 in the table's order"
+  },
+  "r8.card_end": {
+   "value": "Jan. 27, 2027",
+   "format": "raw",
+   "shown": "Jan. 27, 2027",
+   "source": "us-china-pauses",
+   "rows": [
+    "metals"
+   ],
+   "arithmetic": "column card_end of row 8 in the table's order"
+  }
+ }
+}

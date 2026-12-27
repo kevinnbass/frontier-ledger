@@ -52,6 +52,78 @@
         "rank_this_congress": "338"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR1520",
+        "congress": "119",
+        "bill": "H.R. 1520",
+        "bioguide": "M001211",
+        "member": "Mary E. Miller",
+        "party": "R",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2025-02-27",
+        "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR7539",
+        "congress": "119",
+        "bill": "H.R. 7539",
+        "bioguide": "M001211",
+        "member": "Mary E. Miller",
+        "party": "R",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-07-09",
+        "title": "SAFE Act",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "M001211",
+        "member": "Mary E. Miller",
+        "party": "R",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-09-21",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-118-HR8005",
+        "congress": "118",
+        "bill": "H.R. 8005",
+        "bioguide": "M001211",
+        "member": "Mary E. Miller",
+        "party": "R",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2024-04-15",
+        "title": "Child Exploitation and Artificial Intelligence Expert Commission Act of 2024",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-117-HR4792",
+        "congress": "117",
+        "bill": "H.R. 4792",
+        "bioguide": "M001211",
+        "member": "Mary E. Miller",
+        "party": "R",
+        "state": "IL",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2021-08-06",
+        "title": "Countering Communist China Act",
+        "on_ai": "no"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-education-and-workforce",
@@ -266,6 +338,34 @@
         "joint_net_usd": "0.00"
       }
     ],
+    "data-center-bills": [
+      {
+        "bill": "H.R. 10169",
+        "title": "To prohibit the provision of Federal financial benefit for the construction, expansion, or substantial rehabilitation of data centers on prime farmland and other certain farmland.",
+        "named_in": "title",
+        "names_it": "To prohibit the provision of Federal financial benefit for the construction, expansion, or substantial rehabilitation of data centers on prime farmland and other certain farmland.",
+        "what_it_would_do": "Bar federal aid for data centers on prime farmland",
+        "topic": "Limits and local control",
+        "introduced": "2026-08-27",
+        "sponsor_id": "M001211",
+        "member_key": "miller-il",
+        "sponsor": "Mary E. Miller",
+        "party": "R",
+        "state": "IL",
+        "sponsor_from": "R, IL",
+        "cosponsors": "0",
+        "cosponsors_other_party": "0",
+        "status": "Introduced",
+        "status_date": "2026-08-27",
+        "latest_action_date": "2026-08-27",
+        "latest_action": "Referred to the House Committee on Energy and Commerce.",
+        "official_summary_out": "no",
+        "in_ai_bills": "no",
+        "why_not_in_ai_bills": "Its title does not name AI",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/10169",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10169.xml"
+      }
+    ],
     "employer-comparison": [
       {
         "bioguide": "M001211",
@@ -413,6 +513,96 @@
         "report_date": "2026-08-13",
         "how_read": "text",
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10076451.pdf"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "M001211-bills",
+        "bioguide": "M001211",
+        "member_key": "miller-il",
+        "member": "Mary E. Miller",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 3 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "3",
+        "first_day": "2025-02-27",
+        "last_day": "2026-09-21",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "M001211-votes",
+        "bioguide": "M001211",
+        "member_key": "miller-il",
+        "member": "Mary E. Miller",
+        "place": "2",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 7 recorded House votes on a whole bill about AI or chip exports: 3 yes, 4 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026). No on: Remote Access Security Act (Jan. 12, 2026); Consumer Safety Technology Act (July 14, 2025); AI Training Act (Sept. 29, 2022); Financial Transparency Act of 2021 (Oct. 25, 2021).",
+        "count": "7",
+        "first_day": "2021-10-25",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "M001211-no-speeches",
+        "bioguide": "M001211",
+        "member_key": "miller-il",
+        "member": "Mary E. Miller",
+        "place": "3",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "M001211-company-pacs",
+        "bioguide": "M001211",
+        "member_key": "miller-il",
+        "member": "Mary E. Miller",
+        "place": "4",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "No payment by the PACs of the 39 AI and technology companies followed here to this member’s own committees since January 2025, in reports through Nov. 23, 2026.",
+        "count": "0",
+        "amount_usd": "0.00",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "M001211-employees-of-21",
+        "bioguide": "M001211",
+        "member_key": "miller-il",
+        "member": "Mary E. Miller",
+        "place": "5",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 6 of the 21 large employers counted here gave this member’s own committees $2,439 of their own money since January 2025. The largest share came from people at Walmart ($1,249). Last gift: Nov. 23, 2026.",
+        "count": "6",
+        "amount_usd": "2438.93",
+        "first_day": "2025-03-06",
+        "last_day": "2026-11-23",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "M001211-shares",
+        "bioguide": "M001211",
+        "member_key": "miller-il",
+        "member": "Mary E. Miller",
+        "place": "6",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists no shares in the AI and chip companies followed here. Funds are not counted.",
+        "count": "0",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
       }
     ],
     "members-by-employers": [

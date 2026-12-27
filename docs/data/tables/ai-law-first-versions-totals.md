@@ -30,7 +30,7 @@ No joins are declared for this table.
 | new | integer | Of these, new in a later version. |
 | older_law | integer | Of these, already in an older law. |
 | cannot_be_told | integer | Of these, not to be told. |
-| share_in_first_version | number | Share that stood in the first version. A second program that cuts the texts its own way finds between 37% and 38% for all laws but the large acts. |
+| share_in_first_version | number | Share that stood in the first version. A second program that cuts the texts its own way finds between 36% and 38% for all laws but the large acts. |
 | laws_with_none_in_first_version | integer | Laws with no sentence on AI word for word in the first version. |
 
 ## Rows
@@ -39,21 +39,21 @@ All 57 rows.
 
 | row_key | group | name | laws | ai_sentences | in_first_version | changed | new | older_law | cannot_be_told | share_in_first_version | laws_with_none_in_first_version |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| All\|All laws but the large acts | All | All laws but the large acts | 346 | 3468 | 1362 | 794 | 1141 | 74 | 97 | 0.3927 | 121 |
-| All\|Large acts on many subjects | All | Large acts on many subjects | 102 | 1828 | 174 | 284 | 1303 | 45 | 22 | 0.0952 | 53 |
-| All\|All laws with the large acts | All | All laws with the large acts | 448 | 5296 | 1536 | 1078 | 2444 | 119 | 119 | 0.2900 | 174 |
-| All\|Without the laws whose first text was given up | All | Without the laws whose first text was given up | 319 | 2933 | 1361 | 652 | 782 | 42 | 96 | 0.4640 | 95 |
-| How the bill began\|AI bill from the start | How the bill began | AI bill from the start | 168 | 2527 | 1263 | 589 | 600 | 16 | 59 | 0.4998 | 23 |
+| All\|All laws but the large acts | All | All laws but the large acts | 341 | 3404 | 1316 | 796 | 1122 | 74 | 96 | 0.3866 | 120 |
+| All\|Large acts on many subjects | All | Large acts on many subjects | 102 | 1827 | 174 | 294 | 1293 | 45 | 21 | 0.0952 | 53 |
+| All\|All laws with the large acts | All | All laws with the large acts | 443 | 5231 | 1490 | 1090 | 2415 | 119 | 117 | 0.2848 | 173 |
+| All\|Without the laws whose first text was given up | All | Without the laws whose first text was given up | 314 | 2869 | 1315 | 654 | 763 | 42 | 95 | 0.4583 | 94 |
+| How the bill began\|AI bill from the start | How the bill began | AI bill from the start | 167 | 2468 | 1221 | 590 | 582 | 16 | 59 | 0.4947 | 23 |
 | How the bill began\|AI bill, text later replaced | How the bill began | AI bill, text later replaced | 7 | 73 | 0 | 14 | 27 | 22 | 10 | 0.0000 | 7 |
-| How the bill began\|One or two sentences on AI at first | How the bill began | One or two sentences on AI at first | 107 | 191 | 98 | 33 | 53 | 0 | 7 | 0.5131 | 28 |
+| How the bill began\|One or two sentences on AI at first | How the bill began | One or two sentences on AI at first | 103 | 186 | 94 | 34 | 52 | 0 | 6 | 0.5054 | 27 |
 | How the bill began\|AI not named at first | How the bill began | AI not named at first | 37 | 142 | 0 | 16 | 102 | 4 | 20 | 0.0000 | 37 |
 | How the bill began\|First text given up | How the bill began | First text given up | 27 | 535 | 1 | 142 | 359 | 32 | 1 | 0.0019 | 26 |
-| Place\|California | Place | California | 59 | 630 | 70 | 222 | 297 | 41 | 0 | 0.1111 | 36 |
-| Place\|Maryland | Place | Maryland | 27 | 272 | 176 | 38 | 52 | 0 | 6 | 0.6471 | 5 |
+| Place\|California | Place | California | 59 | 630 | 70 | 223 | 296 | 41 | 0 | 0.1111 | 36 |
+| Place\|Maryland | Place | Maryland | 22 | 208 | 130 | 33 | 40 | 0 | 5 | 0.6250 | 4 |
 | Place\|Utah | Place | Utah | 21 | 247 | 208 | 17 | 21 | 1 | 0 | 0.8421 | 1 |
 | Place\|Illinois | Place | Illinois | 15 | 206 | 27 | 25 | 154 | 0 | 0 | 0.1311 | 7 |
 | Place\|Virginia | Place | Virginia | 14 | 39 | 10 | 9 | 20 | 0 | 0 | 0.2564 | 6 |
-| Place\|Colorado | Place | Colorado | 13 | 389 | 149 | 132 | 82 | 20 | 6 | 0.3830 | 2 |
+| Place\|Colorado | Place | Colorado | 13 | 389 | 149 | 134 | 80 | 20 | 6 | 0.3830 | 2 |
 | Place\|New York | Place | New York | 13 | 220 | 67 | 82 | 69 | 2 | 0 | 0.3045 | 1 |
 | Place\|North Dakota | Place | North Dakota | 12 | 21 | 8 | 7 | 6 | 0 | 0 | 0.3810 | 6 |
 | Place\|Tennessee | Place | Tennessee | 11 | 55 | 14 | 7 | 34 | 0 | 0 | 0.2545 | 4 |
@@ -62,7 +62,7 @@ All 57 rows.
 | Place\|Congress | Place | Congress | 7 | 47 | 38 | 8 | 1 | 0 | 0 | 0.8085 | 0 |
 | Place\|Oregon | Place | Oregon | 7 | 31 | 8 | 13 | 10 | 0 | 0 | 0.2581 | 2 |
 | Place\|Vermont | Place | Vermont | 7 | 124 | 36 | 26 | 56 | 0 | 6 | 0.2903 | 1 |
-| Place\|Washington | Place | Washington | 7 | 109 | 36 | 31 | 23 | 4 | 15 | 0.3303 | 1 |
+| Place\|Washington | Place | Washington | 7 | 109 | 36 | 32 | 22 | 4 | 15 | 0.3303 | 1 |
 | Place\|Arizona | Place | Arizona | 6 | 13 | 3 | 3 | 7 | 0 | 0 | 0.2308 | 3 |
 | Place\|Arkansas | Place | Arkansas | 6 | 49 | 49 | 0 | 0 | 0 | 0 | 1.0000 | 0 |
 | Place\|Florida | Place | Florida | 6 | 24 | 9 | 6 | 4 | 0 | 5 | 0.3750 | 1 |
@@ -74,7 +74,7 @@ All 57 rows.
 | Place\|Delaware | Place | Delaware | 4 | 40 | 36 | 0 | 0 | 0 | 4 | 0.9000 | 0 |
 | Place\|Georgia | Place | Georgia | 4 | 31 | 4 | 7 | 20 | 0 | 0 | 0.1290 | 1 |
 | Place\|Indiana | Place | Indiana | 4 | 44 | 38 | 0 | 3 | 0 | 3 | 0.8636 | 1 |
-| Place\|Iowa | Place | Iowa | 4 | 19 | 15 | 2 | 2 | 0 | 0 | 0.7895 | 3 |
+| Place\|Iowa | Place | Iowa | 4 | 19 | 15 | 3 | 1 | 0 | 0 | 0.7895 | 3 |
 | Place\|Kansas | Place | Kansas | 4 | 16 | 7 | 0 | 0 | 0 | 9 | 0.4375 | 3 |
 | Place\|Missouri | Place | Missouri | 4 | 7 | 0 | 3 | 4 | 0 | 0 | 0.0000 | 4 |
 | Place\|Nevada | Place | Nevada | 4 | 34 | 18 | 8 | 8 | 0 | 0 | 0.5294 | 0 |
@@ -93,6 +93,6 @@ All 57 rows.
 | Place\|South Dakota | Place | South Dakota | 2 | 19 | 10 | 3 | 4 | 0 | 2 | 0.5263 | 1 |
 | Place\|Wisconsin | Place | Wisconsin | 2 | 6 | 2 | 2 | 1 | 0 | 1 | 0.3333 | 0 |
 | Place\|Oklahoma | Place | Oklahoma | 1 | 27 | 27 | 0 | 0 | 0 | 0 | 1.0000 | 0 |
-| Place\|Puerto Rico | Place | Puerto Rico | 1 | 6 | 4 | 0 | 2 | 0 | 0 | 0.6667 | 0 |
+| Place\|Puerto Rico | Place | Puerto Rico | 1 | 6 | 4 | 2 | 0 | 0 | 0 | 0.6667 | 0 |
 | Place\|Texas | Place | Texas | 1 | 49 | 29 | 9 | 11 | 0 | 0 | 0.5918 | 0 |
 | Place\|Wyoming | Place | Wyoming | 1 | 25 | 25 | 0 | 0 | 0 | 0 | 1.0000 | 0 |

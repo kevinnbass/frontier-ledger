@@ -4,7 +4,7 @@ Table `new-members-campaign-counts` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One subject or word and one group of members, with the number of new members who named it.
 
-Note: members counts sites with words shown in new-members-campaign-words. Jobs, China and guardrails are counted only in those words.
+Note: members counts sites with words shown in new-members-campaign-words. Jobs, China and guardrails are counted on the whole saved sites, so the passage may not be in that table.
 
 - Rows: 33
 - CSV: [new-members-campaign-counts.csv](new-members-campaign-counts.csv)
@@ -61,12 +61,12 @@ All 33 rows.
 | none-all | None of the three subjects | All | 35 | 109 | 35 | 100 | 0 | 9 |  |
 | none-democrats | None of the three subjects | Democrats | 15 | 78 | 15 | 69 | 0 | 9 |  |
 | none-republicans | None of the three subjects | Republicans | 20 | 31 | 20 | 31 | 0 | 0 |  |
-| jobs-all | Jobs or workers, in the words on AI | All | 16 | 109 | 15 | 100 | 1 | 9 |  |
-| jobs-democrats | Jobs or workers, in the words on AI | Democrats | 14 | 78 | 13 | 69 | 1 | 9 |  |
-| jobs-republicans | Jobs or workers, in the words on AI | Republicans | 2 | 31 | 2 | 31 | 0 | 0 |  |
-| china-all | China, in the words on AI | All | 5 | 109 | 5 | 100 | 0 | 9 |  |
-| china-democrats | China, in the words on AI | Democrats | 1 | 78 | 1 | 69 | 0 | 9 |  |
-| china-republicans | China, in the words on AI | Republicans | 4 | 31 | 4 | 31 | 0 | 0 |  |
-| guard-all | The word guardrails, on AI or data centers | All | 8 | 109 | 6 | 100 | 2 | 9 |  |
-| guard-democrats | The word guardrails, on AI or data centers | Democrats | 8 | 78 | 6 | 69 | 2 | 9 |  |
-| guard-republicans | The word guardrails, on AI or data centers | Republicans | 0 | 31 | 0 | 31 | 0 | 0 |  |
+| jobs-all | AI and jobs or workers in one passage, anywhere on the site | All | 35 | 109 | 30 | 100 | 5 | 9 |  |
+| jobs-democrats | AI and jobs or workers in one passage, anywhere on the site | Democrats | 30 | 78 | 25 | 69 | 5 | 9 |  |
+| jobs-republicans | AI and jobs or workers in one passage, anywhere on the site | Republicans | 5 | 31 | 5 | 31 | 0 | 0 |  |
+| china-all | AI and China in one passage, anywhere on the site | All | 8 | 109 | 8 | 100 | 0 | 9 |  |
+| china-democrats | AI and China in one passage, anywhere on the site | Democrats | 3 | 78 | 3 | 69 | 0 | 9 |  |
+| china-republicans | AI and China in one passage, anywhere on the site | Republicans | 5 | 31 | 5 | 31 | 0 | 0 |  |
+| guard-all | The word guardrails on AI or data centers, anywhere on the site | All | 17 | 109 | 15 | 100 | 2 | 9 |  |
+| guard-democrats | The word guardrails on AI or data centers, anywhere on the site | Democrats | 16 | 78 | 14 | 69 | 2 | 9 |  |
+| guard-republicans | The word guardrails on AI or data centers, anywhere on the site | Republicans | 1 | 31 | 1 | 31 | 0 | 0 |  |

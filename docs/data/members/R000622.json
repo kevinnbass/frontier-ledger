@@ -52,6 +52,50 @@
         "rank_this_congress": "393"
       }
     ],
+    "ai-chip-bill-roles": [
+      {
+        "measure_id": "us-119-HR8170",
+        "congress": "119",
+        "bill": "H.R. 8170",
+        "bioguide": "R000622",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-04-02",
+        "title": "MATCH Act",
+        "on_ai": "no"
+      },
+      {
+        "measure_id": "us-119-HR8730",
+        "congress": "119",
+        "bill": "H.R. 8730",
+        "bioguide": "R000622",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-05-29",
+        "title": "Connected Vehicle Security Act of 2026",
+        "on_ai": "yes"
+      },
+      {
+        "measure_id": "us-119-HR9372",
+        "congress": "119",
+        "bill": "H.R. 9372",
+        "bioguide": "R000622",
+        "member": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "chamber": "House",
+        "role": "cosponsor",
+        "signed": "2026-11-20",
+        "title": "Data Infrastructure Energy Measurement and Standards Act",
+        "on_ai": "yes"
+      }
+    ],
     "ai-committee-seats-2027": [
       {
         "committee_id": "house-science-space-and-technology",
@@ -260,6 +304,28 @@
         "date": "2026-04-02"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00793760",
+        "committee": "JOSH RILEY FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "DEM",
+        "member_key": "riley",
+        "bioguide": "R000622",
+        "member": "Josh Riley",
+        "payments": "4",
+        "paid_usd": "216.00",
+        "openai_usd": "216.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-08-03",
+        "last_paid": "2026-09-03",
+        "fec_page": "https://www.fec.gov/data/committee/C00793760/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "chip-group": [
       {
         "bioguide": "R000622",
@@ -377,6 +443,51 @@
         "archive_day": "20261022",
         "archive_url": "https://cg-519a459a-0ea3-42c2-b7bc-fa1143481f74.s3-us-gov-west-1.amazonaws.com/bulk-downloads/electronic/20261022.zip",
         "archive_bytes": "701872263"
+      }
+    ],
+    "data-center-bills": [
+      {
+        "bill": "H.R. 9655",
+        "title": "FAIR Data Act",
+        "named_in": "title",
+        "names_it": "To amend the Public Utility Regulatory Policies Act of 1978 to add a standard prohibiting the recovery of costs associated with data centers by certain electric utilities, and for other purposes.",
+        "what_it_would_do": "Have states weigh shielding customers from data center costs",
+        "topic": "Power costs and supply",
+        "introduced": "2026-07-13",
+        "sponsor_id": "R000622",
+        "member_key": "riley",
+        "sponsor": "Josh Riley",
+        "party": "D",
+        "state": "NY",
+        "sponsor_from": "D, NY",
+        "cosponsors": "2",
+        "cosponsors_other_party": "1",
+        "status": "Introduced",
+        "status_date": "2026-07-13",
+        "latest_action_date": "2026-07-13",
+        "latest_action": "Referred to the House Committee on Energy and Commerce.",
+        "official_summary_out": "no",
+        "in_ai_bills": "no",
+        "why_not_in_ai_bills": "Its title does not name AI",
+        "congress_url": "https://www.congress.gov/bill/119th-congress/house-bill/9655",
+        "status_file": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9655.xml"
+      }
+    ],
+    "defense-bill-ai-amendments-by-sponsor": [
+      {
+        "row_id": "2027-175/6",
+        "amendment": "175",
+        "chamber": "House",
+        "fiscal_year": "2027",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "printed_name": "Riley (NY)",
+        "place": "Joined",
+        "about_ai": "Yes",
+        "idea": "Press allies to match limits on chipmaking tools, and assess China’s military AI",
+        "result": "Not allowed",
+        "url": "https://amendments-rules.house.gov/amendments/BAUMGA_058_xml260629104212789.pdf"
       }
     ],
     "employer-comparison": [
@@ -830,6 +941,198 @@
         "report_url": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10074651.pdf"
       }
     ],
+    "house-technology-trips": [
+      {
+        "form_id": "600009098",
+        "traveler": "Laura Bell",
+        "traveler_role": "staff",
+        "office": "Josh Riley",
+        "state": "NY",
+        "district": "19",
+        "sponsor": "Women’s High Tech Coalition",
+        "sponsor_kind": "Trade group",
+        "sponsor_as_listed": "Women's High Tech Coalition",
+        "program": "Company visits",
+        "place": "San Francisco, CA",
+        "start": "2026-07-27",
+        "end": "2026-07-29",
+        "days": "3",
+        "reports": "1",
+        "cost_read": "no",
+        "on_travel_page": "no",
+        "form_text": "text",
+        "form_url": "https://disclosures-clerk.house.gov/gtimages/ST/2026/600009098.pdf",
+        "office_bioguide": "R000622"
+      }
+    ],
+    "member-at-a-glance": [
+      {
+        "row_id": "R000622-bills",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "1",
+        "section": "Work in Congress",
+        "kind": "bills",
+        "sentence": "Signed at least 2 bills with AI provisions in this Congress (119th), none of them as sponsor.",
+        "count": "2",
+        "first_day": "2026-05-29",
+        "last_day": "2026-11-20",
+        "table": "ai-chip-bill-members",
+        "page": "members-behind-ai-bills"
+      },
+      {
+        "row_id": "R000622-defense-amendments",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "2",
+        "section": "Work in Congress",
+        "kind": "defense-amendments",
+        "sentence": "Joined 1 amendment about AI to the defense bill for fiscal 2027. Its idea: Press allies to match limits on chipmaking tools, and assess China’s military AI.",
+        "count": "1",
+        "table": "defense-bill-ai-amendments-by-sponsor",
+        "page": "ai-amendments-to-the-defense-bill"
+      },
+      {
+        "row_id": "R000622-votes",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "3",
+        "section": "Votes",
+        "kind": "votes",
+        "sentence": "In 5 recorded House votes on a whole bill about AI or chip exports: 5 yes, 0 no. Latest: yes on the Export Controls Modernization Act of 2026 (Dec. 21, 2026).",
+        "count": "5",
+        "first_day": "2025-04-28",
+        "last_day": "2026-12-21",
+        "table": "ai-member-votes",
+        "page": "ai-votes-by-party"
+      },
+      {
+        "row_id": "R000622-no-speeches",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "4",
+        "section": "Words",
+        "kind": "no-speeches",
+        "sentence": "No floor speech since January 2023 that names an AI company or a data center is in the tables.",
+        "count": "0",
+        "table": "ai-names-in-speeches",
+        "page": "ai-companies-named-in-congress"
+      },
+      {
+        "row_id": "R000622-company-pacs",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "5",
+        "section": "Money",
+        "kind": "company-pacs",
+        "sentence": "The PAC of 1 AI or technology company paid this member’s own committees $2,500 since January 2025: Micron $2,500. Last payment: June 27, 2026.",
+        "count": "1",
+        "amount_usd": "2500.00",
+        "first_day": "2026-06-27",
+        "last_day": "2026-06-27",
+        "table": "ai-company-pac-payments",
+        "page": "ai-company-pac-reach"
+      },
+      {
+        "row_id": "R000622-employees-of-21",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "6",
+        "section": "Money",
+        "kind": "employees-of-21",
+        "sentence": "People who work at 17 of the 21 large employers counted here gave this member’s own committees $62,045 of their own money since January 2025. The largest share came from people at Apple ($23,799). Last gift: Nov. 3, 2026.",
+        "count": "17",
+        "amount_usd": "62044.94",
+        "first_day": "2025-01-07",
+        "last_day": "2026-11-03",
+        "table": "members-by-employers",
+        "page": "employers-by-member"
+      },
+      {
+        "row_id": "R000622-anthropic-employees",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "7",
+        "section": "Money",
+        "kind": "anthropic-employees",
+        "sentence": "People who work at Anthropic gave $6,000 of their own money to committees linked to this member between Jan. 19, 2026 and Oct. 20, 2026.",
+        "count": "2",
+        "amount_usd": "6000.00",
+        "first_day": "2026-01-19",
+        "last_day": "2026-10-20",
+        "table": "contributions",
+        "page": "#/member/riley"
+      },
+      {
+        "row_id": "R000622-anthropic-lobbyists",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "8",
+        "section": "Money",
+        "kind": "anthropic-lobbyists",
+        "sentence": "One lobbyist registered for Anthropic gave $500 of their own money to committees linked to this member on Dec. 23, 2025.",
+        "count": "1",
+        "amount_usd": "500.00",
+        "first_day": "2025-12-23",
+        "last_day": "2025-12-23",
+        "table": "contributions",
+        "page": "#/member/riley"
+      },
+      {
+        "row_id": "R000622-shares",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "9",
+        "section": "Own finances, trips and AI tools",
+        "kind": "shares",
+        "sentence": "The yearly report for 2025 lists shares or stock awards in 1 AI or chip company, the family’s included.",
+        "count": "1",
+        "first_day": "2026-08-13",
+        "last_day": "2026-08-13",
+        "table": "house-members-ai-shares-by-member",
+        "page": "house-members-ai-shares"
+      },
+      {
+        "row_id": "R000622-trips",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "trips",
+        "sentence": "Technology sponsors paid for 1 trip since 2023 by staff of the office. It began July 27, 2026.",
+        "count": "1",
+        "first_day": "2026-07-27",
+        "last_day": "2026-07-27",
+        "table": "house-technology-trips",
+        "page": "technology-paid-trips"
+      },
+      {
+        "row_id": "R000622-campaign-tools",
+        "bioguide": "R000622",
+        "member_key": "riley",
+        "member": "Josh Riley",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $216 for ChatGPT. Last payment: Sept. 3, 2026.",
+        "count": "4",
+        "amount_usd": "216.00",
+        "first_day": "2026-08-03",
+        "last_day": "2026-09-03",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
+      }
+    ],
     "members-by-employers": [
       {
         "member_key": "riley",
@@ -863,78 +1166,6 @@
         "outside_support_usd": "3916497.48",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
-      }
-    ],
-    "records-in-full": [
-      {
-        "view": "Anthropic and its network",
-        "member": "Josh Riley",
-        "bioguide": "R000622",
-        "member_key": "riley",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Campaign gifts",
-        "records": "Gifts from network people, PACs or lobbyists to the member’s committees",
-        "count": "7",
-        "usd": "18700.00",
-        "open": "#/network/R000622",
-        "note": "7 of the 40 records that link opens are of this kind"
-      },
-      {
-        "view": "Anthropic and its network",
-        "member": "Josh Riley",
-        "bioguide": "R000622",
-        "member_key": "riley",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Outside spending for members",
-        "records": "Outside spending for the member by committees that took network money, from all their donors",
-        "count": "33",
-        "usd": "3916497.48",
-        "open": "#/network/R000622?by=t3b&side=support"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Josh Riley",
-        "bioguide": "R000622",
-        "member_key": "riley",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Employees’ gifts",
-        "count": "2",
-        "usd": "6000.00",
-        "open": "#/member/riley?view=records&by=employee"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Josh Riley",
-        "bioguide": "R000622",
-        "member_key": "riley",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Money to the member’s committees",
-        "records": "Lobbyists’ own gifts",
-        "count": "1",
-        "usd": "500.00",
-        "open": "#/member/riley?view=records&by=lobbyist"
-      },
-      {
-        "view": "Anthropic alone",
-        "member": "Josh Riley",
-        "bioguide": "R000622",
-        "member_key": "riley",
-        "chamber": "House",
-        "state": "NY",
-        "party": "D",
-        "kind": "Bills and lobbying",
-        "records": "Bills in Anthropic’s lobbying reports",
-        "count": "1",
-        "open": "#/member/riley?view=bills"
       }
     ],
     "seats": [

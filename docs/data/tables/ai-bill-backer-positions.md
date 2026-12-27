@@ -18,6 +18,7 @@ Note: Only votes with a record read by this site. Votes in committee and on the 
 | --- | --- | --- | --- | --- |
 | measure_id | ai-chip-bills-since-2013 | measure_id | 359 | 0 |
 | bioguide | ai-chip-bill-members | bioguide | 359 | 0 |
+| bioguide | members | bioguide | 350 | 9 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
