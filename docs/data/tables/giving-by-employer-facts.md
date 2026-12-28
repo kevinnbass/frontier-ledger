@@ -6,7 +6,7 @@ One row is: One value from a study entry on selected employers, with its source 
 
 Note: The site copies selected rows from WG2's limits_facts.tsv and study_facts_for_the_card.tsv, including the latter's keys with study_ prefixes. Other values come from WG2's picture text, claim, limits and largest lines, the EM12 pictures' element files and EM13's README. Each build checks pinned file hashes. It compares selected figures across files. The copied facts retain the study's own source notes. The field em12_pac_end gives the last day of super PAC reports. For the donor comparison, em13_period_from gives the first eligible date, em13_roster the roster date, em13_members the roster size, em13_archive the archive date and em13_conduit the conduit cutoff.
 
-- Rows: 107
+- Rows: 110
 - CSV: [giving-by-employer-facts.csv](giving-by-employer-facts.csv)
 - Key: `fact`
 - Shown on the site at: `#/industry/giving`
@@ -22,13 +22,13 @@ No joins are declared for this table.
 | --- | --- | --- |
 | fact | id | Unique key, taken from WG2's selected limit rows, prefixed with study_ for its study facts or assigned by the site for extracted and calculated values. |
 | value | string | Value as text, including amounts, counts, dates, names and wording from the study. |
-| entry | string | Source entry of the gifts study. WG2 covers selected employers, EM12 the monthly pictures and EM13 the donor comparison. |
+| entry | string | Source entry of the gifts study. WG2 covers selected employers, EM12 the monthly pictures and EM13 the donor comparison. SITE is this site’s own list of lines counted twice and refunds. |
 | file | string | The entry's file the figure is read from, as its path in the entry. |
 | how | string | Source location or calculation. The EM12 cutoff comes from r2.mark in the rests_on field. EM13 coverage comes from README.md line 16. |
 
 ## Rows
 
-All 107 rows.
+All 110 rows.
 
 | fact | value | entry | file | how |
 | --- | --- | --- | --- | --- |
@@ -139,3 +139,6 @@ All 107 rows.
 | em13_members | 533 | EM13 | README.md | line 16, members on the roster |
 | em13_archive | Dec. 3, 2026 | EM13 | README.md | line 16, matched filing archive date |
 | em13_conduit | Nov. 23 | EM13 | README.md | line 16, last day covered by conduit reports |
+| site_twice_lines | 247 | SITE | lines.tsv | lines of gifts the study counts twice, taken out of counted_once_usd |
+| site_refunds_missed | 21 | SITE | lines.tsv | refunds the study missed in whole or in part, taken off counted_once_usd |
+| site_refunds_put_back | 103 | SITE | lines.tsv | refund lines put back: refunds the study took off twice, from two reports, or although the gift counts under another employer or the check was voided |

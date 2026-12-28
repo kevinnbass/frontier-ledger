@@ -44,7 +44,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | largest_member | string | Member who received the most. |
 | largest_member_key | id | The site’s key for that member. |
 | largest_member_usd | usd | What that member’s committees received. |
-| all_giving_usd | usd | All federal giving by the employer’s people, the total in giving-by-employer. |
+| all_giving_usd | usd | All federal giving by the employer’s people, the study’s sum dollars_usd in giving-by-employer. |
 
 ## Rows
 

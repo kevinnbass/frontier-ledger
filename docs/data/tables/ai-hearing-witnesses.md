@@ -35,7 +35,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | committee_short | string | Chamber and committee in a short form written for this site. |
 | hearing_status | string | Status of the hearing. Only “listed” is counted. |
 | witness | string | Name as the committee lists it. |
-| witness_name | string | The same name without courtesy titles and degrees. |
+| witness_name | string | The same name without courtesy titles and degrees. Three names follow the spelling of the printed hearing, which differs from the committee's list. |
 | title | string | Title or description as listed. Three family descriptions are shortened. |
 | organization | string | Organization as listed. Blank when the list gives none. |
 | organization_normalized | string | One spelling for each organization. When several are listed, the first one, but a current post comes before a visiting one. Blank for a former post only. |

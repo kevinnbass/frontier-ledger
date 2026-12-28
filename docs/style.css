@@ -1787,6 +1787,8 @@ html{scroll-padding-top:110px}
 /* Rows that are still coming (rows.js) */
 .rows-wait{display:flex;flex-direction:column;align-items:center;gap:12px;padding:28px 0;text-align:center;border-block:1px solid var(--line);margin:18px 0;color:var(--muted)}
 .rows-wait p{margin:0}@media print{.rows-wait button{display:none}.rows-wait p::after{content:' This part had not arrived when the page was printed.'}}.result-group+.rows-wait,.more-search+.rows-wait{border-bottom:0}
+/* the number after the longest bar needs no empty space on its right: it stuck out of the figure by 5 px in Chrome 151 */
+.article-body .fg-bars .t b{padding-right:0}
 /* room under the menu after a jump to a group of short analyses; the link under a count on phones stands at the line's start */
 .briefs-subject,#read-newest{scroll-margin-top:24px}
 .resultbar .actions>.textlink:only-child{margin-inline-start:0}

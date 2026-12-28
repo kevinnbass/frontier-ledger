@@ -4,7 +4,7 @@ Table `employer-gifts-by-recipient-kind` of Frontier Ledger. Roster as of 2026-1
 
 One row is: One employer and one kind of receiving committee.
 
-Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. The nine kinds of one employer add up to its total in giving-by-employer. The kinds differ from the categories there. All joint fundraising committees stand together here, also those tied to a member.
+Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. The nine kinds of one employer add up to its total dollars_usd in giving-by-employer. The kinds differ from the categories there. All joint fundraising committees stand together here, also those tied to a member.
 
 - Rows: 189
 - CSV: [employer-gifts-by-recipient-kind.csv](employer-gifts-by-recipient-kind.csv)

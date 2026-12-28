@@ -24,7 +24,7 @@ No joins are declared for this table.
 | group | string | What the state posts, Best proof or Side. In April 2019 the Center for Public Integrity reported on the drafting files of legislatures. |
 | name | string | What the row adds up. |
 | states | integer | Number of states in this group. |
-| laws_changed | integer | Laws whose words on AI changed. Another 57 laws have one version or none on file. |
+| laws_changed | integer | Laws whose words on AI changed, of 375 laws looked at. Another 57 laws have one version or none on file. |
 | with_a_paper | integer | Of these, laws with a counted request or objection. Of 30 laws drawn by lot, one had a request that was missed. |
 
 ## Rows

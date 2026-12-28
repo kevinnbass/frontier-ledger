@@ -1,0 +1,309 @@
+{
+ "card": "chip-bill-words-and-votes",
+ "files_read": {
+  "data/tables/chip-bill-speakers.csv": "3eaebe4f9b0df9db03d2d14c4b18ee795d220d63671eab552849913204df83c8",
+  "data/tables/chip-votes-of-the-house.csv": "d33a1928fa671225426660dedd98baf4b4b8d355d235ffb30ad965d567208873"
+ },
+ "texts": [
+  "Words and votes on chip bills",
+  "No House member voted against the chip export bill",
+  "331 to 0",
+  "15 of the 16 sponsors and cosponsors quoted on the page voted yes. The other did not vote.",
+  "The 16: vote on the defense bill, then on the chip bill",
+  "Yes on both",
+  "10",
+  "No, then yes",
+  "5",
+  "Yes, then not voting",
+  "1",
+  "101 members of the House did not vote on the chip bill.",
+  "House Clerk, bill status files, official pages.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "mem": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231",
+    "M001218",
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "y": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231",
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "count of rows over rows where {\"vote_dec21\": \"yes\"}"
+  },
+  "t2y": {
+   "value": 331,
+   "format": "int",
+   "shown": "331",
+   "source": "chip-votes-of-the-house",
+   "rows": [
+    "democrat-no-yes",
+    "republican-yes-yes",
+    "republican-no-yes",
+    "democrat-not-voting-yes",
+    "democrat-yes-yes"
+   ],
+   "arithmetic": "sum of members over rows where {\"vote_dec21\": \"yes\"}"
+  },
+  "nv": {
+   "value": 101,
+   "format": "int",
+   "shown": "101",
+   "source": "chip-votes-of-the-house",
+   "rows": [
+    "republican-yes-not-voting",
+    "democrat-no-not-voting",
+    "democrat-not-voting-not-voting",
+    "republican-no-not-voting",
+    "republican-not-voting-not-voting",
+    "democrat-yes-not-voting",
+    "independent-yes-not-voting"
+   ],
+   "arithmetic": "sum of members over rows where {\"vote_dec21\": \"not voting\"}"
+  },
+  "t2n": {
+   "value": 0,
+   "format": "int",
+   "shown": "0",
+   "source": "chip-votes-of-the-house",
+   "rows": [],
+   "arithmetic": "count of rows over rows where {\"vote_dec21\": \"no\"}"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231",
+    "M001218",
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "count of distinct both_votes"
+  },
+  "bar1.label": {
+   "value": "yes, then yes",
+   "format": "raw",
+   "shown": "yes, then yes",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "value of both_votes, place 1 in the order the spec gives"
+  },
+  "bar1.words": {
+   "value": "Yes on both",
+   "format": "raw",
+   "shown": "Yes on both",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "the words the spec gives both_votes value yes, then yes"
+  },
+  "bar1.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "count of rows where both_votes is yes, then yes"
+  },
+  "bar1.count": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "B001322",
+    "C001087",
+    "H001058",
+    "K000397",
+    "L000585",
+    "L000599",
+    "M001199",
+    "M001194",
+    "S001224",
+    "S001229"
+   ],
+   "arithmetic": "count of rows where both_votes is yes, then yes"
+  },
+  "bar2.label": {
+   "value": "no, then yes",
+   "format": "raw",
+   "shown": "no, then yes",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231"
+   ],
+   "arithmetic": "value of both_votes, place 2 in the order the spec gives"
+  },
+  "bar2.words": {
+   "value": "No, then yes",
+   "format": "raw",
+   "shown": "No, then yes",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231"
+   ],
+   "arithmetic": "the words the spec gives both_votes value no, then yes"
+  },
+  "bar2.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231"
+   ],
+   "arithmetic": "count of rows where both_votes is no, then yes"
+  },
+  "bar2.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "F000454",
+    "G000592",
+    "G000604",
+    "K000391",
+    "M001231"
+   ],
+   "arithmetic": "count of rows where both_votes is no, then yes"
+  },
+  "bar3.label": {
+   "value": "yes, then not voting",
+   "format": "raw",
+   "shown": "yes, then not voting",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "M001218"
+   ],
+   "arithmetic": "value of both_votes, place 3 in the order the spec gives"
+  },
+  "bar3.words": {
+   "value": "Yes, then not voting",
+   "format": "raw",
+   "shown": "Yes, then not voting",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "M001218"
+   ],
+   "arithmetic": "the words the spec gives both_votes value yes, then not voting"
+  },
+  "bar3.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "M001218"
+   ],
+   "arithmetic": "count of rows where both_votes is yes, then not voting"
+  },
+  "bar3.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "chip-bill-speakers",
+   "rows": [
+    "M001218"
+   ],
+   "arithmetic": "count of rows where both_votes is yes, then not voting"
+  }
+ }
+}

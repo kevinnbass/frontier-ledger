@@ -76,8 +76,20 @@ const billText=(()=>{
     const said=kind===1?(/^[a-z]{2}-/.test(name)?'the law '+shortName(name):name):'a published model text, “'+clip(G.t[label],70)+'”';
     return lead+external(G.t[url],said,'textlink')+esc(kind===1&&!day?'':when);
   };
+  // The lines of the bill that open the list a sentence stands in, outermost first, but for those that stand above it on the page already. An exclusion without "does not include any of the
+  // following" reads as its opposite. The same rule as in words51.py
+  let above=new Set();
+  const NOT_TOLD='An item of a list. The line that opens the list was not found.';
+  const overLines=(G,b,i)=>{
+    const k=b.k[i],T=G.t[b.s[i][0]];
+    if(!b.s[i][1]&&!k){above.add(T);return '';}
+    const lines=(k||[]).map(x=>G.t[x]),show=k===0?[NOT_TOLD]:lines.filter(x=>!above.has(x)).map(x=>'Stands under: '+x);
+    above=new Set([...lines,T]);
+    return show.map(x=>`<p class="bt-near">${esc(x)}</p>`).join('');
+  };
   function sentenceRow(G,b,i,opts={}){
     const [text,ai,at,how,from,out,els,asks]=b.s[i],T=G.t[text],p=b.p[at],told=b.o&&how!==4;
+    const over=overLines(G,b,i);
     if(!ai&&!asks&&!opts.topic)return `<p class="bt-near">${esc(T)}</p>`;
     const mark=!b.o||at<0?'':opts.gone?'':how===0?'<span>First version</span>':how===3?'<span>Older act</span>':!told?`<span>In the version of</span> <b>${date(p[0])}</b><span>May be older law</span>`:
       `<span>${p[6]===1?'First appeared in a committee print':how===2?'Changed in the version of':'New in the version of'}</span> <b>${date(p[0])}</b>${p[6]===2?'<span>The words may have stood in the bill before.</span>':''}`;
@@ -88,7 +100,7 @@ const billText=(()=>{
       body+=`<details class="bt-change"><summary>Before and after</summary><p><strong>Before</strong> ${was}</p><p><strong>After</strong> ${is}</p><p class="bt-small">Struck words are gone, underlined words are new. The change can alter what the law requires.</p></details>`;
     }
     const cls=opts.gone?'gone':!told||how===0?'first':how===3?'older':how===2?'changed':'new';
-    return `<div class="bt-s ${cls}" id="s${i}"><div class="bt-mark">${opts.gone?`<span>In the version of</span> <b>${date(p?.[0])}</b><span>Not in the version of</span> <b>${date(b.p[out]?.[0])}</b>`:mark}</div><div>${body}${links.length?`<ul class="bt-links">${links.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></div>`;
+    return over+`<div class="bt-s ${cls}" id="s${i}"><div class="bt-mark">${opts.gone?`<span>In the version of</span> <b>${date(p?.[0])}</b><span>Not in the version of</span> <b>${date(b.p[out]?.[0])}</b>`:mark}</div><div>${body}${links.length?`<ul class="bt-links">${links.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}</div></div>`;
   }
   // A law whose words on AI were struck can speak of something else (m[4], from words51.py): its sentences in version v, none of them on AI
   const onTopic=(G,b,m,v)=>m[4]?b.s.map((r,i)=>i).filter(i=>{const r=b.s[i];return !r[1]&&G.t[r[0]].toLowerCase().includes(m[4])&&r[2]<=v&&(r[5]<0||r[5]>v);}):[];
@@ -127,6 +139,7 @@ const billText=(()=>{
     const silent=!later||asked?'':note(b.pr?`A news report${b.pr[1]?' of '+date(b.pr[1]):''} names who recommended or asked for changes: ${esc(b.pr[0])}. We found no public document that ties a change to one of them, so we count none. ${external(b.pr[2],'The report','textlink')}`:
       b.h?'We read records on this bill, but none is counted here as a request for a change that came in. '+searched:(b.z?'No public record we found says who asked for the ':'We have not searched who asked for the ')+wordCount(later,'sentence')+' that came in or changed later. '+searched);
     const goneRows=b.o?b.s.map((r,i)=>i).filter(i=>b.s[i][1]&&b.s[i][5]>=0&&!b.x.includes(i)&&!b.s.some(r=>r[4]===i)):[];
+    above=new Set();
     const text=b.x.map(i=>i<0?'<p class="bt-gap" aria-label="Other parts of the bill are left out here">…</p>':sentenceRow(G,b,i)).join('');
     const own=m[2],topic=onTopic(G,b,m,b.l);
     return container(bread([['bill-text','The words of AI bills'],[null,shortName(key)]])+
@@ -135,10 +148,11 @@ const billText=(()=>{
       (asked?band('Who is on record asking')+requestList(b)+note(LISTED)+(b.q.some(q=>q.nc)?note('The requests marked “not in our counts” stand on this page only.'):'')+(extra[key]?extra[key]():'')+note('A request that came first does not show that it led to the change.'):silent)+
       (n?band('The sentences on AI in the '+(only?'text':'last version'),external(G.t[last[3]],'The full text','textlink'))+`<div class="bt-text${b.o?'':' bt-one'}">${text}</div>`:'')+
       (topic.length?band('The sentences on '+esc(m[4])+' in the last version',external(G.t[last[3]],'The full text','textlink'))+note('They do not name AI.')+`<div class="bt-text">${b.x.filter(i=>topic.includes(i)).map(i=>sentenceRow(G,b,i,{topic:true})).join('')}</div>`:'')+
-      (goneRows.length?`<details class="details bt-gone"${n?'':' open'}><summary>${wordCount(goneRows.length,'AI sentence')} that went out</summary><div>${goneRows.map(i=>sentenceRow(G,b,i,{gone:true})).join('')}</div></details>`:'')+how(true),'bt-bill');
+      (goneRows.length?`<details class="details bt-gone"${n?'':' open'}><summary>${wordCount(goneRows.length,'AI sentence')} that went out</summary><div>${goneRows.map((i,n)=>{if(!n)above=new Set();return sentenceRow(G,b,i,{gone:true});}).join('')}</div></details>`:'')+how(true),'bt-bill');
   }
   const how=one=>details('How to read this','<div class="prose">'+[
     'An AI sentence is a sentence, an item of a list or a heading in a bill that names AI, its makers or a use of it, such as an algorithm, a chatbot or a deepfake. A sentence that stands twice in a version counts once. The sentence before and after each stands beside it in gray.',
+    'Above an item of a list stands the line of the bill that opens the list, such as “does not include any of the following”, unless it stands above already.',
     'A version is the text of a bill as the legislature printed it at one step. The first version is the earliest one we hold.',
     'New, or came in: no sentence of an earlier version is at least half like it, measured in groups of three words. So a new sentence can hold an old duty in other words, or repeat part of a longer one. The day is that of the first version that holds the sentence; the words can be days or weeks older. A sentence that only moved or got a new number does not count as new.',
     'Changed: at least half of the wording, taken the same way, stands in one sentence of an earlier version. The change can alter what the law requires.',
@@ -203,8 +217,8 @@ const billText=(()=>{
     if(!list.length&&!hit.words.length&&!named.length)box.innerHTML=empty('These words are too common','Add a word that is not in every sentence.');
     for(const x of shown){
       try{const G=await group(home(x.r.key));if(mine!==turn||!box.isConnected)return;
-        const own=G.b[x.r.key].s.filter(r=>r[1]),el=[...box.querySelectorAll('[data-bill]')].find(e=>e.dataset.bill===x.r.key&&e.querySelector('[data-quote]'))?.querySelector('[data-quote]');
-        if(el)el.innerHTML=marked(clip(G.t[own[x.n[0]][0]],420),hit.words)+(x.n.length>1?` <small>and ${count(x.n.length-1)} more</small>`:'');
+        const B=G.b[x.r.key],own=B.s.map((r,i)=>i).filter(i=>B.s[i][1]),open=B.k[own[x.n[0]]],el=[...box.querySelectorAll('[data-bill]')].find(e=>e.dataset.bill===x.r.key&&e.querySelector('[data-quote]'))?.querySelector('[data-quote]');
+        if(el)el.innerHTML=(open===0?`<small>${NOT_TOLD}</small><br>`:open?.length?`<small>Stands under: ${esc(clip(G.t[open.at(-1)],300))}</small><br>`:'')+marked(clip(G.t[B.s[own[x.n[0]]][0]],420),hit.words)+(x.n.length>1?` <small>and ${count(x.n.length-1)} more</small>`:'');
       }catch(e){const el=box.querySelector('[data-quote]');if(el&&el.textContent==='…')el.textContent='';}
     }
   }
@@ -236,7 +250,7 @@ const billText=(()=>{
     const F=store.travel,pag=pagination(F.length,20);
     return container(head('Sentences that travel from state to state',`${esc(count(F.length))} sentences on AI stand, the same or nearly the same, in bills of three states or more. ${esc(count(C().families5))} stand in five or more.`)+
       note('Among the texts we hold. That two texts share a sentence does not say who wrote either. The copy of a bill in the other chamber counts as a bill of its own.')+
-      `<div class="bt-travel">${pag.take(F).map(f=>`<article><p class="bt-words">${esc(clip(f[0],600))}</p><p><b>${wordCount(f[1],'state')}</b> · ${wordCount(f[2],'bill')}${f[3]?' · '+wordCount(f[3],'law'):''}</p><p class="bt-small">${f[4]?'First, among the texts we hold: ':'An early text: '}${f[5].slice(0,5).map(k=>/^[a-z_]+-/.test(k)?has(k)?link(pathOf(k),shortName(k),'textlink'):esc(shortName(k)):esc(k)).join(', ')}${f[5].length>5?' and '+count(f[5].length-5)+' more':''}${f[4]?', '+date(f[4]):', day not proven'}${f[7]?' · '+external(f[7],'the text','textlink'):''}</p>${details('All its bills',`<p class="bt-members">${f[6].map(k=>has(k)?link(pathOf(k),shortName(k),'textlink'):'<span>'+esc(shortName(k))+'</span>').join(' ')}</p>`,false)}</article>`).join('')}</div>`+pag.html);
+      `<div class="bt-travel">${pag.take(F).map(f=>`<article>${f[8]===0?note(NOT_TOLD):f[8].map(x=>note('Stands under: '+esc(clip(x,300)))).join('')}<p class="bt-words">${esc(clip(f[0],600))}</p><p><b>${wordCount(f[1],'state')}</b> · ${wordCount(f[2],'bill')}${f[3]?' · '+wordCount(f[3],'law'):''}</p><p class="bt-small">${f[4]?'First, among the texts we hold: ':'An early text: '}${f[5].slice(0,5).map(k=>/^[a-z_]+-/.test(k)?has(k)?link(pathOf(k),shortName(k),'textlink'):esc(shortName(k)):esc(k)).join(', ')}${f[5].length>5?' and '+count(f[5].length-5)+' more':''}${f[4]?', '+date(f[4]):', day not proven'}${f[7]?' · '+external(f[7],'the text','textlink'):''}</p>${details('All its bills',`<p class="bt-members">${f[6].map(k=>has(k)?link(pathOf(k),shortName(k),'textlink'):'<span>'+esc(shortName(k))+'</span>').join(' ')}</p>`,false)}</article>`).join('')}</div>`+pag.html);
   }
   function askedView(){
     const A=store.asked,c=C(),g=query.grade||'',L=info().laws_asked,n=c.grades;

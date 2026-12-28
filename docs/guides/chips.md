@@ -2,7 +2,7 @@
 
 > Export rules, bills, licenses, the blacklist and claims about AI chips sold abroad.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 21 short analyses, each with the tables behind it. This guide lists 39 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 22 short analyses, each with the tables behind it. This guide lists 41 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -68,6 +68,15 @@ The rules on exports of AI chips stood in H.R. 11244, the House defense bill for
 - [chip-bill-steps](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.md): One dated step of the House defense bills H.R. 8800 and H.R. 11244 or of the chip bill S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-steps.csv), 8 rows)
 - [chip-bill-path](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.md): One earlier bill of the 119th Congress, with the words it shares with the House defense bill and with S. 6088. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-path.csv), 21 rows)
 
+### [The House passed the chip bill 331 to 0; 15 of the 16 sponsors and cosponsors quoted here voted yes](https://kevinnbass.github.io/frontier-ledger/analysis/chip-bill-words-and-votes.html)
+
+Question: How did members who had backed earlier chip bills vote on the chip export bill?
+
+Nobody voted no on S. 6088, the chip export bill, on Dec. 21, 2026. All 16 members had sponsored or cosponsored at least one of three earlier chip bills. One of them, Richard McCormick, is recorded as not voting, which is no position.
+
+- [chip-bill-speakers](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-speakers.md): One House member who had signed a chip export bill and spoke about one, with their votes on two bills in December 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-speakers.csv), 16 rows)
+- [chip-bill-praise-and-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-praise-and-votes.md): One statement by a House member for a chip export bill, with the member’s votes on two bills in December 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-bill-praise-and-votes.csv), 27 rows)
+
 ### [Chip bill Congress passed matches the failed defense bill on 22 of 23 points](https://kevinnbass.github.io/frontier-ledger/analysis/chip-bill-versions.html)
 
 Question: Is the chip bill Congress passed the same as the one in the defense bill?
@@ -122,15 +131,15 @@ A Commerce status sheet of 54 applications to sell Nvidia's H200 or AMD's MI325X
 
 - [h200-licence-applications](https://kevinnbass.github.io/frontier-ledger/data/tables/h200-licence-applications.md): One licence application on the Commerce table of May 11, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/h200-licence-applications.csv), 54 rows)
 
-### [Export license requests to Commerce took 62 days on average in 2025 and 60 in 2024, up from 37 in fiscal 2022](https://kevinnbass.github.io/frontier-ledger/analysis/export-license-requests-and-waits.html)
+### [Export license requests to Commerce took 62 days on average in 2025 and 60 in 2024, up from 21 in fiscal 2017](https://kevinnbass.github.io/frontier-ledger/analysis/export-license-requests-and-waits.html)
 
 Question: How long does it take to get an answer on a U.S. export license request?
 
-The Commerce Department’s export office handled about 30,500 license requests in 2025, compared with 40,765 in fiscal 2022. The numbers cover all goods the Commerce Department licenses, not only chips. The reports print one average for the requests handled. They do not say whether it includes those denied or sent back.
+The Commerce Department’s export office handled about 30,500 license requests in calendar 2025. The highest yearly number in the reports read here is 41,446, for fiscal 2021. The numbers cover goods, software and technology of every kind that needs a Commerce license, not only chips. The reports print one average for the requests handled. Only the one for fiscal 2021 says in so many words that those denied or sent back are in it.
 
-- [export-license-years](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-years.md): One year of requests to the Commerce Department for export licenses, for all goods it licenses, with what became of them and the average days. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-years.csv), 4 rows)
-- [export-license-statements](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-statements.md): One statement of the export office on China, advanced chips or blacklisted names, word for word. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-statements.csv), 18 rows)
-- [export-license-gaps](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-gaps.md): One yearly report of the export office that this site did not find. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-gaps.csv), 6 rows)
+- [export-license-years](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-years.md): One year of requests to the Commerce Department for export licenses, for all goods it licenses, with what became of them and the average days. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-years.csv), 9 rows)
+- [export-license-statements](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-statements.md): One statement of the export office on China, advanced chips or blacklisted names, word for word. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-statements.csv), 21 rows)
+- [export-license-gaps](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-gaps.md): One yearly report of the export office that this site did not find. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/export-license-gaps.csv), 1 rows)
 
 ### [The study classifies 25 of 62 dated records as “Beijing holds Nvidia back”](https://kevinnbass.github.io/frontier-ledger/analysis/beijing-chip-policy.html)
 

@@ -105,10 +105,10 @@ S. 1705 is the Chip Security Act. The others are S. 3741, the Biosecurity Modern
 
 Question: How many AI bills have AI companies supported or opposed?
 
-These numbers depend on which states print positions and which companies write public letters. They do not show that a company is for or against regulation. In Congress the companies backed 33 bills and opposed none.
+These numbers depend on which states print positions and which companies write public letters. They do not show that a company is for or against regulation. In Congress the companies backed 36 bills and opposed none.
 
 - [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows)
-- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3389 rows)
+- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3395 rows)
 
 ### [TechNet opposed 92 state AI bills on record, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
 
@@ -118,7 +118,7 @@ TechNet is a trade group of technology companies. The counts depend on which sta
 
 - Shows [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
 - [ai-bill-position-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.md): One group and side, with the bills that became law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.csv), 26 rows)
-- Shows [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3389 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
+- Shows [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3395 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
 
 ### [55 of 64 asks by seven AI companies and an investor are at least partly in the U.S. AI plan or an order since](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-companies-asked-the-white-house.html)
 

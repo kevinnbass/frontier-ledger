@@ -2,7 +2,7 @@
 
 > How it voted, what its bills say, who testified, and what members own, trade and spend.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 43 short analyses, each with the tables behind it. This guide lists 86 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 44 short analyses, each with the tables behind it. This guide lists 89 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -207,6 +207,16 @@ The count starts in 2019. Of the companies’ places, AI developers had 33, chip
 
 - [ai-witness-kinds](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-kinds.md): One kind of organization among the witnesses at hearings on AI or chips. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-kinds.csv), 13 rows)
 - [ai-witness-organizations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-organizations.md): One organization listed for a witness at a hearing on AI or chips. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-organizations.csv), 382 rows)
+
+### [At least nine of 457 witnesses at 117 AI and chip hearings asked Congress to pass a named AI bill](https://kevinnbass.github.io/frontier-ledger/analysis/witnesses-who-asked-for-a-bill.html)
+
+Question: Which witnesses asked Congress to pass an AI bill by name?
+
+This site searched every hearing on its list of AI and chip hearings that has an official printed record, from March 12, 2021 to July 30, 2026. One of the nine was listed with a policy group that has grants from the funders this site tracks.
+
+- [named-bill-testimony](https://kevinnbass.github.io/frontier-ledger/data/tables/named-bill-testimony.md): One request by a hearing witness that Congress pass a named AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/named-bill-testimony.csv), 10 rows)
+- [other-bill-testimony](https://kevinnbass.github.io/frontier-ledger/data/tables/other-bill-testimony.md): One witness at a searched AI or chip hearing who asked Congress to pass a named bill that is not in the table ai-bills. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/other-bill-testimony.csv), 11 rows)
+- [ai-hearing-prints-searched](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-prints-searched.md): One AI or chip hearing since 2021 with an official printed record, searched for requests to pass a named AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-prints-searched.csv), 117 rows)
 
 ### [Four company leaders testified at a Senate Commerce hearing on AI](https://kevinnbass.github.io/frontier-ledger/analysis/winning-ai-race-hearing.html)
 

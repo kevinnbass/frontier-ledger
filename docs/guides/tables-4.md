@@ -2,11 +2,30 @@
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 627 tables in 34 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 634 tables in 34 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
 ## Every table, by the section of the site that shows it
+
+### state-bills (`#/state-bills`)
+
+- [state-ai-measures](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measures.md): One bill, resolution, rule, order or local measure on AI of a state, the District of Columbia, Puerto Rico or Guam. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measures.csv), 3850 rows)
+- [state-ai-measure-reasons](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measure-reasons.md): One reason why a status, subject, position, witness or lobbying record of a state measure cannot be told. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measure-reasons.csv), 782 rows)
+- [state-ai-records-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-records-by-state.md): One kind of record in one state: whether testimony, positions or lobbying can be read by bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-records-by-state.csv), 159 rows)
+
+### statements (`#/statements`)
+
+- [statements](https://kevinnbass.github.io/frontier-ledger/data/tables/statements.md): One quotation by a member that names Anthropic, with date, place and link. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/statements.csv), 170 rows)
+
+### travel (`#/travel`)
+
+- [funded-travel](https://kevinnbass.github.io/frontier-ledger/data/tables/funded-travel.md): One traveler on one of three privately sponsored programs, with the travel form. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/funded-travel.csv), 35 rows)
+
+### updates (`#/updates`)
+
+- [site-updates](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.csv), 213 rows)
+- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 444 rows)
 
 ### Study tables shown inside analysis pages
 

@@ -1,41 +1,42 @@
 {
  "card": "state-ai-laws",
  "files_read": {
-  "data/tables/state-ai-measures.csv": "de92fe057db27f9ad89d4cb236b1f329e02c566ffe0da1486899d71050c38916",
-  "data/tables/state-ai-laws.csv": "8df61be3006b57ccb8b132773c92027858a9f0452526ff7a49e284d7b40040bc"
+  "data/tables/state-ai-measures.csv": "9a310f194324ee96d54b59d45e7ef5fbdff514ca00f1013b495d3fa1dc875658",
+  "data/tables/state-ai-laws.csv": "11e4dacb3c4744eb6d36283ce3d0c0de40a7603ff07df266057d854e11c340af"
  },
  "texts": [
   "State laws on AI",
-  "States have passed at least 375 laws with a part on AI",
-  "375",
-  "laws with a part on AI, from 2,855 bills introduced",
+  "States and territories have passed at least 404 laws with a part on AI",
+  "404",
+  "laws with a part on AI, from the 3,059 bills on this site’s list",
   "Laws with a part on AI, by year",
   "2018",
   "1",
   "2019",
-  "5",
+  "7",
   "2020",
   "2",
   "2021",
   "5",
   "2022",
-  "7",
+  "9",
   "2023",
-  "21",
+  "23",
   "2024",
-  "85",
+  "91",
   "2025",
-  "132",
+  "136",
   "2026",
-  "116",
-  "Source: records of the state legislatures, read by Dec. 23, 2026. Laws on uses of AI, such as deepfakes, count. Budgets and other broad acts left out.",
+  "129",
+  "One law of Guam has no day in the record and is in no bar.",
+  "Source: records of the state legislatures, read by Dec. 25, 2026. Laws on uses of AI, such as deepfakes, count. Budgets and other broad acts left out.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "read": {
-   "value": "2026-12-23",
+   "value": "2026-12-25",
    "format": "date",
-   "shown": "Dec. 23, 2026",
+   "shown": "Dec. 25, 2026",
    "source": "state-ai-measures",
    "rows": [
     "ak-20252026-HB53",
@@ -60,7 +61,10 @@
     "az-2025-HB2342",
     "az-2025-HB2678",
     "az-2025-SB1462",
+    "ca-20192020-AB602",
+    "ca-20192020-AB730",
     "ca-20212022-AB13",
+    "ca-20212022-AB972",
     "ca-20212022-SB1216",
     "ca-20232024-AB1008",
     "ca-20232024-AB107",
@@ -84,6 +88,7 @@
     "ca-20232024-SB1288",
     "ca-20232024-SB1381",
     "ca-20232024-SB896",
+    "ca-20232024-SB926",
     "ca-20232024-SB942",
     "ca-20252026-AB102",
     "ca-20252026-AB1159",
@@ -95,6 +100,7 @@
     "ca-20252026-AB1864",
     "ca-20252026-AB1883",
     "ca-20252026-AB1979",
+    "ca-20252026-AB2025",
     "ca-20252026-AB2148",
     "ca-20252026-AB2392",
     "ca-20252026-AB2504",
@@ -104,6 +110,7 @@
     "ca-20252026-AB489",
     "ca-20252026-AB502",
     "ca-20252026-AB621",
+    "ca-20252026-AB686",
     "ca-20252026-AB723",
     "ca-20252026-AB853",
     "ca-20252026-AB979",
@@ -139,6 +146,7 @@
     "co-2022-SB113",
     "co-2024-HB1147",
     "co-2024-HB1468",
+    "co-2024-SB11",
     "co-2024-SB205",
     "co-2025-HB1153",
     "co-2025-SB240",
@@ -156,7 +164,9 @@
     "ct-2026-HB5222",
     "ct-2026-HB5229",
     "ct-2026-HB5312",
+    "ct-2026-SB4",
     "ct-2026-SB417",
+    "ct-2026-SB483",
     "ct-2026-SB5",
     "de-20232024-HB316",
     "de-20232024-HB333",
@@ -174,6 +184,7 @@
     "fl-2026-HB905",
     "ga-20232024-HB18",
     "ga-20232024-HB203",
+    "ga-20232024-HB993",
     "ga-20252026-SB179",
     "ga-20252026-SB444",
     "ga-20252026-SB540",
@@ -205,6 +216,7 @@
     "il-20232024-HB2472",
     "il-20232024-HB3563",
     "il-20232024-HB3773",
+    "il-20232024-HB4623",
     "il-20232024-HB4762",
     "il-20232024-HB4844",
     "il-20232024-HB4875",
@@ -256,6 +268,7 @@
     "md-2024-HB1128",
     "md-2024-HB1390",
     "md-2024-HB1487",
+    "md-2024-HB567",
     "md-2024-HB582",
     "md-2024-SB1068",
     "md-2024-SB360",
@@ -264,12 +277,15 @@
     "md-2024-SB818",
     "md-2025-HB1316",
     "md-2025-HB351",
+    "md-2025-HB376",
     "md-2025-HB504",
     "md-2025-HB738",
     "md-2025-HB782",
     "md-2025-HB820",
     "md-2025-HB956",
     "md-2025-HB983",
+    "md-2025-SB294",
+    "md-2025-SB360",
     "md-2025-SB655",
     "md-2025-SB685",
     "md-2025-SB705",
@@ -287,6 +303,8 @@
     "me-20252026-LD2082",
     "mi-20232024-HB5141",
     "mi-20232024-HB5143",
+    "mi-20232024-HB5144",
+    "mi-20232024-HB5145",
     "mi-20232024-HB5507",
     "mi-20252026-HB4048",
     "mi-20252026-SB166",
@@ -295,16 +313,21 @@
     "mn-20232024-HF4772",
     "mn-20232024-SF2909",
     "mn-20232024-SF4097",
+    "mn-20252026-HF1606",
     "mn-20252026-HF2432",
     "mn-20252026-HF3426",
     "mn-20252026-HF3699",
+    "mn-20252026-HF4188",
     "mo-2025-HB2",
+    "mo-2025-HB2005",
     "mo-2025-HB5",
     "mo-2026-HB2005",
     "mo-2026-HB2009",
     "mo-2026-HB2011",
+    "mo-2026-SB999",
     "ms-2023-SB3000",
     "ms-2024-HB1126",
+    "ms-2024-SB2577",
     "ms-2025-SB2426",
     "ms-2025s1-SB2001",
     "ms-2026-HB1723",
@@ -355,6 +378,8 @@
     "nj-20242025-S2026",
     "nj-20242025-S3432",
     "nj-20242025-S4135",
+    "nj-20262027-A3497",
+    "nj-20262027-A4085",
     "nm-2023-SB192",
     "nm-2024-HB182",
     "nm-2025-HB178",
@@ -372,6 +397,7 @@
     "ny-20232024-S7543",
     "ny-20232024-S7676",
     "ny-20232024-S8300",
+    "ny-20232024-S9678",
     "ny-20232024-S9832",
     "ny-20252026-A10000",
     "ny-20252026-A10004",
@@ -395,6 +421,7 @@
     "ny-20252026-S8828",
     "ny-20252026-S8831",
     "ny-20252026-S9003",
+    "ny-20252026-S9005",
     "ny-20252026-S9051",
     "ny-20252026-S9408",
     "oh-20212022-HB110",
@@ -415,6 +442,9 @@
     "pa-20232024-SB1213",
     "pa-20252026-SB649",
     "pa-20252026-SB806",
+    "pr-20252028-PC824",
+    "pr-20252028-PS101",
+    "pr-20252028-PS441",
     "pr-20252028-PS622",
     "ri-2022-HB6654",
     "ri-2022-SB2083",
@@ -439,8 +469,10 @@
     "sc-20252026-H3305",
     "sc-20252026-S28",
     "sc-20252026-S29",
+    "sd-2022-SB120",
     "sd-2024-SB79",
     "sd-2025-SB164",
+    "sd-2026-SB41",
     "tn-20232024-HB2163",
     "tn-20232024-HB2325",
     "tn-20232024-SB1711",
@@ -545,10 +577,12 @@
     "wa-20232024-SB5838",
     "wa-20232024-SB5950",
     "wa-20252026-HB1170",
+    "wa-20252026-HB1205",
     "wa-20252026-HB2225",
     "wa-20252026-SB5105",
     "wa-20252026-SB5167",
     "wa-20252026-SB5395",
+    "wa-20252026-SB5886",
     "wa-20252026-SB5998",
     "wi-20232024-AB664",
     "wi-20252026-AB456",
@@ -563,9 +597,9 @@
    "arithmetic": "largest of read_on over rows where {\"status\": \"Became law\"}"
   },
   "laws": {
-   "value": 375,
+   "value": 404,
    "format": "int",
-   "shown": "375",
+   "shown": "404",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -573,9 +607,9 @@
    "arithmetic": "sum of ai_laws over rows where {\"group\": \"All\"}"
   },
   "bills": {
-   "value": 2855,
+   "value": 3059,
    "format": "int",
-   "shown": "2,855",
+   "shown": "3,059",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -583,9 +617,9 @@
    "arithmetic": "sum of bills_introduced over rows where {\"group\": \"All\"}"
   },
   "passed": {
-   "value": 420,
+   "value": 449,
    "format": "int",
-   "shown": "420",
+   "shown": "449",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -631,9 +665,9 @@
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 374,
+   "value": 403,
    "format": "int",
-   "shown": "374",
+   "shown": "403",
    "source": "state-ai-laws",
    "rows": [
     "Year|2018",
@@ -679,9 +713,9 @@
    "arithmetic": "column name of rank 2 in the order the spec gives"
   },
   "bar2.value": {
-   "value": 5,
+   "value": 7,
    "format": "int",
-   "shown": "5",
+   "shown": "7",
    "source": "state-ai-laws",
    "rows": [
     "Year|2019"
@@ -739,9 +773,9 @@
    "arithmetic": "column name of rank 5 in the order the spec gives"
   },
   "bar5.value": {
-   "value": 7,
+   "value": 9,
    "format": "int",
-   "shown": "7",
+   "shown": "9",
    "source": "state-ai-laws",
    "rows": [
     "Year|2022"
@@ -759,9 +793,9 @@
    "arithmetic": "column name of rank 6 in the order the spec gives"
   },
   "bar6.value": {
-   "value": 21,
+   "value": 23,
    "format": "int",
-   "shown": "21",
+   "shown": "23",
    "source": "state-ai-laws",
    "rows": [
     "Year|2023"
@@ -779,9 +813,9 @@
    "arithmetic": "column name of rank 7 in the order the spec gives"
   },
   "bar7.value": {
-   "value": 85,
+   "value": 91,
    "format": "int",
-   "shown": "85",
+   "shown": "91",
    "source": "state-ai-laws",
    "rows": [
     "Year|2024"
@@ -799,9 +833,9 @@
    "arithmetic": "column name of rank 8 in the order the spec gives"
   },
   "bar8.value": {
-   "value": 132,
+   "value": 136,
    "format": "int",
-   "shown": "132",
+   "shown": "136",
    "source": "state-ai-laws",
    "rows": [
     "Year|2025"
@@ -819,9 +853,9 @@
    "arithmetic": "column name of rank 9 in the order the spec gives"
   },
   "bar9.value": {
-   "value": 116,
+   "value": 129,
    "format": "int",
-   "shown": "116",
+   "shown": "129",
    "source": "state-ai-laws",
    "rows": [
     "Year|2026"

@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | place | string | State, or Congress. |
 | bill | string | Number and session. |
 | title | string | Title as printed. |
-| large_act | string | yes for a budget, defense or like act on many subjects. 311 of the laws are also on this site’s list of state laws with a part on AI. |
+| large_act | string | yes for a budget, defense or like act on many subjects. 308 of the laws are also on this site’s list of state laws with a part on AI. |
 | being_checked | string | yes if the page of this bill is still being checked by a person. The line then has no name and no address and serves the counts only. |
 | how_it_began | string | AI bill from the start (three or more sentences on AI in the first version); One or two sentences on AI at first; AI not named at first; AI bill, text later replaced; First text given up (only a statement of intent, or a text later dropped for another; read by eye). |
 | first_version_day | date | Day of the step that made the first version. Blank if not proven. |

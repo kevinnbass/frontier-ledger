@@ -39,7 +39,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | california_against | integer | California bills opposed. |
 | states | integer | States and territories where it is on record. Stated positions on AI bills were found in 35 of 53. |
 | top_state | string | Place with the most of its sides. |
-| congress_for | integer | AI bills in Congress backed. Read for AI companies only. By name, the 33 bills in Congress are 27 acts. |
+| congress_for | integer | AI bills in Congress backed. Read for AI companies only. By name, the 36 bills in Congress are 30 acts. |
 | congress_against | integer | AI bills in Congress opposed. Read for AI companies only. |
 | congress_no_side | integer | AI bills in Congress without a side. Chip export bills: the Chip Security Act, the AI OVERWATCH Act and the MATCH Act. They are left out of all counts, and so is the American Foundries Act of 2020, which IBM backed. |
 | bills | integer | All bills counted, from statements collected through Dec. 23, 2026. |
@@ -60,14 +60,14 @@ All 35 rows.
 
 | organization | kind | organization_id | state_for | state_for_outright | state_for_if_amended | state_against | state_against_outright | state_against_unless_amended | state_no_side | state_both | california_for | california_against | states | top_state | congress_for | congress_against | congress_no_side | bills | statements | changed | first_day | last_day | member_companies | member_list | member_sides | member_note | member_page | member_page_read |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Meta | AI company | meta | 0 | 0 | 0 | 8 | 8 | 0 | 21 | 0 | 0 | 0 | 8 | Montana | 4 | 0 | 0 | 33 | 61 | 1 | 2019-02-28 | 2026-05-29 |  |  |  |  |  |  |
+| Meta | AI company | meta | 0 | 0 | 0 | 8 | 8 | 0 | 21 | 0 | 0 | 0 | 8 | Montana | 5 | 0 | 0 | 34 | 62 | 1 | 2019-02-28 | 2026-05-29 |  |  |  |  |  |  |
 | Amazon | AI company | amazon | 0 | 0 | 0 | 6 | 6 | 0 | 16 | 0 | 0 | 0 | 5 | Hawaii | 3 | 0 | 0 | 25 | 39 | 0 | 2019-05-21 | 2026-05-22 |  |  |  |  |  |  |
 | Apple | AI company |  | 0 | 0 | 0 | 2 | 2 | 0 | 13 | 0 | 0 | 0 | 5 | Montana | 1 | 0 | 0 | 16 | 22 | 0 | 2022-04-26 | 2026-05-21 |  |  |  |  |  |  |
 | IBM | AI company |  | 0 | 0 | 0 | 1 | 1 | 0 | 3 | 0 | 0 | 1 | 2 | California | 15 | 0 | 0 | 19 | 26 | 1 | 2019-02-28 | 2026-07-23 |  |  |  |  |  |  |
 | Google | AI company | google | 12 | 12 | 0 | 10 | 9 | 1 | 31 | 0 | 1 | 2 | 11 | Iowa | 14 | 0 | 0 | 67 | 108 | 4 | 2022-02-27 | 2026-12-16 |  |  |  |  |  |  |
-| Microsoft | AI company | microsoft | 11 | 11 | 0 | 0 | 0 | 0 | 12 | 0 | 4 | 0 | 12 | California | 15 | 0 | 0 | 38 | 51 | 0 | 2018-09-26 | 2026-12-16 |  |  |  |  |  |  |
+| Microsoft | AI company | microsoft | 11 | 11 | 0 | 0 | 0 | 0 | 12 | 0 | 4 | 0 | 12 | California | 17 | 0 | 0 | 40 | 53 | 0 | 2018-09-26 | 2026-12-16 |  |  |  |  |  |  |
 | Anthropic | AI company | anthropic | 8 | 8 | 0 | 1 | 1 | 0 | 4 | 0 | 4 | 0 | 4 | California | 3 | 0 | 0 | 16 | 26 | 1 | 2024-07-23 | 2026-08-30 |  |  |  |  |  |  |
-| OpenAI | AI company | openai | 4 | 4 | 0 | 2 | 2 | 0 | 2 | 0 | 2 | 1 | 3 | California | 12 | 0 | 0 | 20 | 26 | 1 | 2024-08-21 | 2026-12-16 |  |  |  |  |  |  |
+| OpenAI | AI company | openai | 4 | 4 | 0 | 2 | 2 | 0 | 2 | 0 | 2 | 1 | 3 | California | 14 | 0 | 1 | 23 | 29 | 1 | 2024-08-21 | 2026-12-16 |  |  |  |  |  |  |
 | Nvidia | AI company | nvidia | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 0 | 0 | 0 | 0 | 0 | 0 |  |  |  |  |  |  |  |  |
 | X Corp | AI company | xai | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 3 | 0 | 0 | 3 | 7 | 0 | 2024-02-15 | 2025-04-29 |  |  |  |  |  |  |
 | TechNet | Tech trade group |  | 30 | 28 | 2 | 92 | 91 | 1 | 46 | 2 | 16 | 55 | 24 | California | 0 | 0 | 0 | 170 | 426 | 16 | 2019-06-24 | 2026-10-01 | Amazon; Anthropic; Apple; Google; Meta; Nvidia; OpenAI | Amazon, Anthropic, Apple, Google, Meta, Nvidia and OpenAI | Amazon: 2 bills, same side; Anthropic: 5 bills, different sides on 4 (California AB 1405, California SB 53, California SB 813, Nebraska LB 1083); Google: 10 bills, same side; Meta: 3 bills, same side; OpenAI: 4 bills, different sides on 1 (California AB 3211) | Listed as members | https://www.technet.org/our-story/members/ | 2026-12-23 |

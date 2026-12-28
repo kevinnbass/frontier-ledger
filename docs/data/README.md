@@ -581,8 +581,8 @@ capitol-ledger-joint-letters.csv  22 rows
 capitol-ledger-letter-signers.csv  348 rows
 capitol-ledger-staff-moves.csv  42 rows
 capitol-ledger-funded-travel.csv  35 rows
-capitol-ledger-state-ai-measures.csv  3,594 rows
-capitol-ledger-state-ai-measure-reasons.csv  335 rows
+capitol-ledger-state-ai-measures.csv  3,850 rows
+capitol-ledger-state-ai-measure-reasons.csv  782 rows
 capitol-ledger-state-ai-records-by-state.csv  159 rows
 capitol-ledger-state-ai-laws.csv  98 rows
 capitol-ledger-ai-bill-prints.csv  7,736 rows
@@ -881,7 +881,7 @@ capitol-ledger-officials-ai-trades-by-official.csv  36 rows
 capitol-ledger-officials-ai-trades-by-company.csv  33 rows
 capitol-ledger-officials-trade-reports.csv  137 rows
 capitol-ledger-ai-stock-trades-people.csv  569 rows
-capitol-ledger-ai-bill-positions.csv  3,389 rows
+capitol-ledger-ai-bill-positions.csv  3,395 rows
 capitol-ledger-ai-bill-position-counts.csv  35 rows
 capitol-ledger-ai-bill-position-outcomes.csv  26 rows
 capitol-ledger-ai-spending-new-congress.csv  69 rows
@@ -901,7 +901,7 @@ capitol-ledger-state-ai-bill-lobbying.csv  9,032 rows
 capitol-ledger-state-ai-bills-lobbied.csv  565 rows
 capitol-ledger-state-ai-bill-clients.csv  754 rows
 capitol-ledger-state-ai-bill-registers.csv  53 rows
-capitol-ledger-ai-bill-proposers.csv  433 rows
+capitol-ledger-ai-bill-proposers.csv  456 rows
 capitol-ledger-ai-bill-model-text-matches.csv  346 rows
 capitol-ledger-frontier-act-shared-wording.csv  15 rows
 capitol-ledger-frontier-act-wording-by-section.csv  9 rows
@@ -1037,8 +1037,8 @@ capitol-ledger-driverless-crashes-deadly-or-serious.csv  17 rows
 capitol-ledger-crash-accounts-withheld.csv  84 rows
 capitol-ledger-waymo-california-trips-and-crashes.csv  38 rows
 capitol-ledger-driverless-software-recalls.csv  19 rows
-capitol-ledger-state-ai-law-sponsors.csv  375 rows
-capitol-ledger-state-ai-law-lawmakers.csv  256 rows
+capitol-ledger-state-ai-law-sponsors.csv  404 rows
+capitol-ledger-state-ai-law-lawmakers.csv  272 rows
 capitol-ledger-state-ai-law-sponsor-groups.csv  6 rows
 capitol-ledger-chat-firm-user-data-requests.csv  11 rows
 capitol-ledger-user-data-request-reports.csv  11 rows
@@ -1080,8 +1080,8 @@ capitol-ledger-defense-bill-amendments-by-year.csv  8 rows
 capitol-ledger-defense-bill-amendments-by-party.csv  24 rows
 capitol-ledger-defense-bill-senate-ai-amendments.csv  118 rows
 capitol-ledger-defense-bill-senate-totals.csv  2 rows
-capitol-ledger-ai-bill-vetoes.csv  48 rows
-capitol-ledger-ai-bill-vetoes-by-state.csv  17 rows
+capitol-ledger-ai-bill-vetoes.csv  51 rows
+capitol-ledger-ai-bill-vetoes-by-state.csv  18 rows
 capitol-ledger-ai-bill-veto-reasons.csv  9 rows
 capitol-ledger-state-resolutions-to-congress-on-ai.csv  25 rows
 capitol-ledger-state-resolutions-on-ai-by-request.csv  5 rows
@@ -1113,9 +1113,9 @@ capitol-ledger-labor-board-by-year.csv  4 rows
 capitol-ledger-new-ai-lobbying-registrations.csv  737 rows
 capitol-ledger-new-ai-lobbying-by-year.csv  7 rows
 capitol-ledger-new-ai-lobbying-by-kind.csv  10 rows
-capitol-ledger-export-license-years.csv  4 rows
-capitol-ledger-export-license-statements.csv  18 rows
-capitol-ledger-export-license-gaps.csv  6 rows
+capitol-ledger-export-license-years.csv  9 rows
+capitol-ledger-export-license-statements.csv  21 rows
+capitol-ledger-export-license-gaps.csv  1 row
 capitol-ledger-us-china-pauses.csv  15 rows
 capitol-ledger-house-ai-plan-recommendations.csv  85 rows
 capitol-ledger-house-ai-plan-pairings.csv  104 rows
@@ -1125,6 +1125,13 @@ capitol-ledger-letters-to-ai-companies-by-signer.csv  277 rows
 capitol-ledger-defense-bill-ai-amendments-by-sponsor.csv  619 rows
 capitol-ledger-ai-bill-debate-speakers.csv  40 rows
 capitol-ledger-member-at-a-glance.csv  4,717 rows
+capitol-ledger-chip-bill-speakers.csv  16 rows
+capitol-ledger-chip-bill-praise-and-votes.csv  27 rows
+capitol-ledger-chip-votes-of-the-house.csv  12 rows
+capitol-ledger-chip-bill-status.csv  1 row
+capitol-ledger-named-bill-testimony.csv  10 rows
+capitol-ledger-other-bill-testimony.csv  11 rows
+capitol-ledger-ai-hearing-prints-searched.csv  117 rows
 capitol-ledger-outside-committees.csv  13 rows
 capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows
@@ -1132,7 +1139,7 @@ capitol-ledger-nonprofit.csv  25 rows
 capitol-ledger-expense.csv  7 rows
 capitol-ledger-inaugural-gifts.csv  12 rows
 capitol-ledger-giving-by-employer.csv  231 rows
-capitol-ledger-giving-by-employer-facts.csv  107 rows
+capitol-ledger-giving-by-employer-facts.csv  110 rows
 capitol-ledger-money-by-month.csv  131 rows
 capitol-ledger-average-per-donor.csv  28 rows
 capitol-ledger-two-companies-by-member.csv  533 rows
@@ -1172,7 +1179,7 @@ capitol-ledger-search-results.csv  860 rows
 capitol-ledger-anthropic-routes.csv  43 rows
 capitol-ledger-evaluation-records.csv  413 rows
 capitol-ledger-metr-commitments.csv  6 rows
-capitol-ledger-site-updates.csv  211 rows
-capitol-ledger-site-corrections.csv  332 rows
+capitol-ledger-site-updates.csv  213 rows
+capitol-ledger-site-corrections.csv  444 rows
 
 ```

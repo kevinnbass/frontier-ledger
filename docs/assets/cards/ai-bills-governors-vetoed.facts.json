@@ -1,14 +1,14 @@
 {
  "card": "ai-bills-governors-vetoed",
  "files_read": {
-  "data/tables/ai-bill-vetoes-by-state.csv": "d57ba7ab8d9c7a46bfcacc0299d67dacc9f3938606c2e1bcbe60272eec54c8f6"
+  "data/tables/ai-bill-vetoes-by-state.csv": "f6390e99eeeabf4cbcee75710943f098c534f953beea02490d647d8acefb37d1"
  },
  "texts": [
   "Vetoed AI bills",
-  "Governors vetoed at least 38 bills touching on AI; at least 375 became law",
-  "38",
+  "Governors vetoed at least 40 bills touching on AI; at least 404 became law",
+  "40",
   "vetoed bills, from Oct. 2, 2019 to Dec. 19, 2026; two of them, both in Maryland, were passed again and are law",
-  "Vetoed bills with a part on AI, by state",
+  "Vetoed bills with a part on AI, by state or territory",
   "California",
   "12",
   "Arizona",
@@ -21,6 +21,8 @@
   "2",
   "Maryland",
   "2",
+  "Puerto Rico",
+  "2",
   "Eight states with one each",
   "8",
   "Legislatures’ records and governors’ veto messages.",
@@ -28,9 +30,9 @@
  ],
  "facts": {
   "v": {
-   "value": 38,
+   "value": 40,
    "format": "int",
-   "shown": "38",
+   "shown": "40",
    "source": "ai-bill-vetoes-by-state",
    "rows": [
     "all"
@@ -38,9 +40,9 @@
    "arithmetic": "sum of vetoes over rows where {\"row_key\": \"all\"}"
   },
   "laws": {
-   "value": 375,
+   "value": 404,
    "format": "int",
-   "shown": "375",
+   "shown": "404",
    "source": "ai-bill-vetoes-by-state",
    "rows": [
     "all"
@@ -198,6 +200,26 @@
    "arithmetic": "sum of vetoes over rows where {\"row_key\": \"maryland\"}"
   },
   "bar7.label": {
+   "value": "Puerto Rico",
+   "format": "raw",
+   "shown": "Puerto Rico",
+   "source": "ai-bill-vetoes-by-state",
+   "rows": [
+    "puerto-rico"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"row_key\": \"puerto-rico\"}"
+  },
+  "bar7.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "ai-bill-vetoes-by-state",
+   "rows": [
+    "puerto-rico"
+   ],
+   "arithmetic": "sum of vetoes over rows where {\"row_key\": \"puerto-rico\"}"
+  },
+  "bar8.label": {
    "value": "Eight states with one each",
    "format": "raw",
    "shown": "Eight states with one each",
@@ -207,7 +229,7 @@
    ],
    "arithmetic": "the label the spec gives rows where {\"row_key\": \"one-veto\"}"
   },
-  "bar7.value": {
+  "bar8.value": {
    "value": 8,
    "format": "int",
    "shown": "8",
@@ -218,9 +240,9 @@
    "arithmetic": "sum of vetoes over rows where {\"row_key\": \"one-veto\"}"
   },
   "n": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "ai-bill-vetoes-by-state",
    "rows": [],
    "arithmetic": "count of bars the spec lists"

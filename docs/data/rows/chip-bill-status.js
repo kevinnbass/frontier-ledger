@@ -1,0 +1,1 @@
+window.ledgerPut("chip-bill-status",[{"bill":"S. 6088","presented_on":"2026-12-21","status":"presented","status_day":"2026-12-21","updated_on":"2026-12-24","read_on":"2026-12-27","sentence":"Its official record, last changed on Dec. 24, 2026 and read on Dec. 27, 2026, shows no signature.","source_url":"https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6088.xml"}]);

@@ -37,4 +37,4 @@ All 7 rows.
 | Of those in five states or more, first dated text: a bill that is being checked | 41 | 181 | Only sentences with one single first bill and a proven day are given to a bill. |
 | Of those in five states or more, first dated text: Colorado S.B. 205 (2024) | 36 | 181 | Only sentences with one single first bill and a proven day are given to a bill. |
 | State bill sentences on AI of twelve words or more with an earlier text from another place | 9648 | 36859 | All state bills, passed or not. About one match in ten is a legal formula or older law. |
-| Sentences with an earlier text whose earliest text is a published model text | 394 | 16438 | Sentences on AI of twelve words or more in all bills and resolutions, state and federal, for which this site holds an earlier text. The rest go back to another bill, a rule or an older law. |
+| Sentences with an earlier text whose earliest text is a published model text | 394 | 16427 | Sentences on AI of twelve words or more in all bills and resolutions, state and federal, for which this site holds an earlier text. The rest go back to another bill, a rule or an older law. |

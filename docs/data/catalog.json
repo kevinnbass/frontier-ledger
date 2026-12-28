@@ -8723,6 +8723,46 @@
       "sha256": "89e6ffb6c8b3ce42d424c18cd6cebd9da9a90047797652ea8b64e2f71c64568d",
       "saved_utc": "2026-12-26"
     },
+    "export-license-requests-and-waits-fy2017": {
+      "repository": null,
+      "commit": null,
+      "about": "Annual Report, fiscal 2017, as the Internet Archive saved it",
+      "official_url": "https://web.archive.org/web/20201128202812/https://bis.doc.gov/index.php/documents/policy-guidance/2366-bis-annual-report-fy-2017/file",
+      "sha256": "8f0d93cf6b9e67b6012994261c035ad8686a760ddedfc5d2e6d2fa9da486a6a8",
+      "saved_utc": "2026-12-27"
+    },
+    "export-license-requests-and-waits-fy2018": {
+      "repository": null,
+      "commit": null,
+      "about": "Annual Report, fiscal 2018, as the Internet Archive saved it",
+      "official_url": "https://web.archive.org/web/20201019142654/https://www.bis.doc.gov/index.php/documents/pdfs/2401-2018-bis-annual-report/file",
+      "sha256": "105f98838e8691532dcf9c22f502eb1f76fdedaa5c8a5982a6bd40d8a67ec3e0",
+      "saved_utc": "2026-12-27"
+    },
+    "export-license-requests-and-waits-fy2019": {
+      "repository": null,
+      "commit": null,
+      "about": "Annual Report, fiscal 2019, as the Internet Archive saved it",
+      "official_url": "https://web.archive.org/web/20220119211703/https://bis.doc.gov/index.php/documents/pdfs/2540-bis-annual-report-2019/file",
+      "sha256": "965edcdcf72aba9e708d832ce8a555d2e0fb47ffe812e255bab918c36a674922",
+      "saved_utc": "2026-12-27"
+    },
+    "export-license-requests-and-waits-fy2020": {
+      "repository": null,
+      "commit": null,
+      "about": "Annual Report, fiscal 2020, as the Internet Archive saved it",
+      "official_url": "https://web.archive.org/web/20220119211644/https://bis.doc.gov/index.php/documents/pdfs/2711-2020-bis-annual-report-final/file",
+      "sha256": "34d8e322b6faef37fa7911c03fb30a7898be6bc589b4148dce65ad1329c2c014",
+      "saved_utc": "2026-12-27"
+    },
+    "export-license-requests-and-waits-fy2021": {
+      "repository": null,
+      "commit": null,
+      "about": "Annual Report, fiscal 2021, as the Internet Archive saved it",
+      "official_url": "https://web.archive.org/web/20230719120337/https://www.bis.doc.gov/index.php/documents/pdfs/3140-annual-report-of-the-bureau-of-industry-and-security-for-fiscal-year-2021/file",
+      "sha256": "5447503bfacb15910056c01e99ef26ca0d477435c8ae31e09b2d8020afd79759",
+      "saved_utc": "2026-12-27"
+    },
     "export-license-requests-and-waits-fy2022": {
       "repository": null,
       "commit": null,
@@ -8763,20 +8803,20 @@
       "sha256": "292f5f43d5622c377e419846df9d91e50da6eb11e24ccccd727460d82a8e5ac9",
       "saved_utc": "2026-12-27"
     },
-    "export-license-requests-and-waits-senate-letter": {
-      "repository": null,
-      "commit": null,
-      "about": "Letter of Sen. Elizabeth Warren, July 29, 2026",
-      "official_url": "https://www.banking.senate.gov/wp-content/uploads/media/doc/20260727_letter_to_bis_re_staffing_enforcement_reg_slowdown_v2pdf.pdf",
-      "sha256": "9dc46047d4beb496d7be6f9f62d42318d12a7e1dfb7f5e360643783a9b1cdc02",
-      "saved_utc": "2026-12-25"
-    },
     "export-license-requests-and-waits-reports-page": {
       "repository": null,
       "commit": null,
       "about": "The office’s list of its yearly reports",
       "official_url": "https://www.bis.gov/about-bis/annual-reports",
       "sha256": "aacfd6cc27a29e6a3fbe93056517e010097ba6772ea10472e52b44c4d0a28ff5",
+      "saved_utc": "2026-12-25"
+    },
+    "export-license-requests-and-waits-senate-letter": {
+      "repository": null,
+      "commit": null,
+      "about": "Letter of Sen. Elizabeth Warren, July 29, 2026",
+      "official_url": "https://www.banking.senate.gov/wp-content/uploads/media/doc/20260727_letter_to_bis_re_staffing_enforcement_reg_slowdown_v2pdf.pdf",
+      "sha256": "9dc46047d4beb496d7be6f9f62d42318d12a7e1dfb7f5e360643783a9b1cdc02",
       "saved_utc": "2026-12-25"
     },
     "return_checks": {
@@ -9141,11 +9181,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "0cf8e950cdfb76b3958beb781c41dcfda87070a90784aaef71113f87ab286bf1",
+  "data_sha256": "e16c9ba98188be771d57d8291f3f5441b3dcd27698651282f9d8783fa5789a16",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 11974593,
-    "sha256": "d8294aec6d6d5a0e009c69af620caa05358f583e5797b5f1dc3e7dcf85f7fa52"
+    "bytes": 12101754,
+    "sha256": "db9134d83dde46709f71d151372597aec1de57ff950466870d94bcf7251b5cb7"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -9181,6 +9221,7 @@
       "campaign-ai-buyers",
       "chip-bill-in-committee",
       "chip-bill-path",
+      "chip-bill-speakers",
       "chip-bill-versions",
       "chip-bills",
       "chip-group",
@@ -9328,6 +9369,7 @@
       "analysis/pause-bill-text.html",
       "analysis/ai-hearings-by-year.html",
       "analysis/who-testifies-on-ai.html",
+      "analysis/witnesses-who-asked-for-a-bill.html",
       "analysis/winning-ai-race-hearing.html",
       "analysis/rogue-ai-hearing.html",
       "analysis/ai-american-dream-hearing.html",
@@ -9356,6 +9398,7 @@
       "analysis/who-met-on-the-diffusion-rule.html",
       "analysis/bis-funding-vote.html",
       "analysis/how-the-chip-bill-passed.html",
+      "analysis/chip-bill-words-and-votes.html",
       "analysis/chip-bill-versions.html",
       "analysis/chip-bill-in-committee.html",
       "analysis/entity-list-by-year.html",
@@ -9792,6 +9835,9 @@
       "assets/cards/how-the-chip-bill-passed.png",
       "assets/cards/how-the-chip-bill-passed.facts.json",
       "assets/thumbs/how-the-chip-bill-passed.svg",
+      "assets/cards/chip-bill-words-and-votes.png",
+      "assets/cards/chip-bill-words-and-votes.facts.json",
+      "assets/thumbs/chip-bill-words-and-votes.svg",
       "assets/cards/chip-bill-versions.png",
       "assets/cards/chip-bill-versions.facts.json",
       "assets/thumbs/chip-bill-versions.svg",
@@ -10164,8 +10210,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 98783232,
-    "sha256": "f5cf155c563caf7947d3e06524f2a5fbcf7b8c3e4a4d3bcd37df5d5f78e998b7",
+    "bytes": 99864576,
+    "sha256": "43f76bfbc4be7f4b74840594eb5733b814724495d11d2446dcbe012d6f422a84",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -10327,7 +10373,7 @@
   },
   "sitemap": {
     "path": "sitemap.xml",
-    "urls": 2974
+    "urls": 2977
   },
   "types": {
     "string": "Any text.",
@@ -15360,9 +15406,9 @@
       "page": "state-bills",
       "path": "data/tables/state-ai-measures.csv",
       "about": "data/tables/state-ai-measures.md",
-      "rows": 3594,
-      "bytes": 2533621,
-      "sha256": "de92fe057db27f9ad89d4cb236b1f329e02c566ffe0da1486899d71050c38916",
+      "rows": 3850,
+      "bytes": 2737225,
+      "sha256": "9a310f194324ee96d54b59d45e7ef5fbdff514ca00f1013b495d3fa1dc875658",
       "key": [
         "measure_key"
       ],
@@ -15375,7 +15421,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 46,
+          "matched": 56,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -15399,7 +15445,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 2315,
+          "matched": 2284,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -15411,7 +15457,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 2391,
+          "matched": 2151,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -15423,7 +15469,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 2498,
+          "matched": 2726,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -15435,7 +15481,7 @@
           "to": [
             "measure_key"
           ],
-          "matched": 3594,
+          "matched": 3850,
           "unmatched": 0,
           "note": "The later listing of a bill listed in two years."
         }
@@ -15534,7 +15580,7 @@
         {
           "name": "final_text_note",
           "type": "string",
-          "meaning": "Why the answer on the final text is not a plain yes."
+          "meaning": "Why the answer on the final text is not a plain yes, and whether the text read here never prints “AI” or “artificial intelligence”."
         },
         {
           "name": "first_sponsor",
@@ -15654,7 +15700,7 @@
         {
           "name": "status_source",
           "type": "string",
-          "meaning": "Open States where the latest action was read through its monthly file. Open States alone for 44 of the 517 laws with a day: the day on which they became law comes from that file and could not be checked at the legislature."
+          "meaning": "Open States where the latest action was read through its monthly file. Open States alone for 44 of the 550 laws with a day: the day on which they became law comes from that file and could not be checked at the legislature."
         },
         {
           "name": "subjects_reason_id",
@@ -15682,7 +15728,7 @@
           "meaning": "Why the lobbying cannot be told, or is not public yet."
         }
       ],
-      "note": "Became law says that the bill passed. Only ai_part_in_final_text says whether its AI part was still in it. Count distinct counted_as so that a bill listed in two years counts once, and leave out rows whose broad_act is yes when you ask what bills are about. Spellings of one organization are joined where a register, a document or the spelling shows that they are one; others stand apart. A blank number is unknown and never a zero. States differ in what they print: compare them only with state-ai-records-by-state."
+      "note": "In the list are measures that name AI, or a use of it, in the title, subject line or summary, and others found to be about it. Most bills of these kinds are left out on purpose unless they name AI there: on face recognition, on risk scores in bail, parole or domestic violence cases, and on how social media rank or remove posts; and most bills that name AI only in their text. Became law says that the bill passed. Only ai_part_in_final_text says whether its AI part was still in it. Count distinct counted_as so that a bill listed in two years counts once, and leave out rows whose broad_act is yes when you ask what bills are about. Spellings of one organization are joined where a register, a document or the spelling shows that they are one; others stand apart. A blank number is unknown and never a zero. States differ in what they print: compare them only with state-ai-records-by-state."
     },
     {
       "name": "state-ai-measure-reasons",
@@ -15691,9 +15737,9 @@
       "page": "state-bills",
       "path": "data/tables/state-ai-measure-reasons.csv",
       "about": "data/tables/state-ai-measure-reasons.md",
-      "rows": 335,
-      "bytes": 78678,
-      "sha256": "97609bec0bec3e7b441a594e879b2cd1b5d7eab66010f7697766034cef449bca",
+      "rows": 782,
+      "bytes": 269289,
+      "sha256": "d8ef8186ed9663246047916dd9324e36318c0b04a9f80ab14e019caafed6d8f2",
       "key": [
         "reason_id"
       ],
@@ -15720,8 +15766,8 @@
       "path": "data/tables/state-ai-records-by-state.csv",
       "about": "data/tables/state-ai-records-by-state.md",
       "rows": 159,
-      "bytes": 39200,
-      "sha256": "f2273a3310fb8505f63c09528b43f452b3736ffe90685f596671f3b3624c5d92",
+      "bytes": 39349,
+      "sha256": "521f2b4ab0281b0255910179b5b5954122766abf2bd4dacbdc4e7642bfd73296",
       "key": [
         "row_key"
       ],
@@ -15801,8 +15847,8 @@
       "path": "data/tables/state-ai-laws.csv",
       "about": "data/tables/state-ai-laws.md",
       "rows": 98,
-      "bytes": 8761,
-      "sha256": "8df61be3006b57ccb8b132773c92027858a9f0452526ff7a49e284d7b40040bc",
+      "bytes": 8768,
+      "sha256": "11e4dacb3c4744eb6d36283ce3d0c0de40a7603ff07df266057d854e11c340af",
       "key": [
         "row_key"
       ],
@@ -15836,7 +15882,7 @@
         {
           "name": "ai_laws",
           "type": "integer",
-          "meaning": "Laws whose last text still has a part on AI."
+          "meaning": "Laws whose last text still has a part on AI. Left out of the list, as counted on Dec. 27, 2026: 702 state bills whose text prints the words artificial intelligence; and, in part the same, 573 bills left out that this site looked at, found by their text or as related programs such as face recognition, among them 67 laws with a part on AI, budgets and other broad acts included."
         },
         {
           "name": "ai_laws_twins_once",
@@ -15880,7 +15926,7 @@
       "about": "data/tables/ai-bill-prints.md",
       "rows": 7736,
       "bytes": 1537636,
-      "sha256": "697b16553737b0026f2e61ddfec02e0692ee311797b9da3591bba92de79ddff2",
+      "sha256": "3d3cddeb5fe6c46690ad50e0a40aad3f15a928bd645bcabc47f0b6ee5f55b905",
       "key": [
         "print_key"
       ],
@@ -15985,7 +16031,7 @@
           "meaning": "The text, or for California the bill’s official page, which shows all versions: choose the date there."
         }
       ],
-      "note": "Versions only: single amendments, adopted or failed, are left out. Days are those of the step that made the version, from a table read against the records; a blank day is not proven. Where the order of the versions is proven, each row adds up: ai_sentences of the version before, plus came_in, came_back, had_no_ai_word, from_earlier_sentences and older_law, less went_out, lost_ai_word and into_other_sentences, is ai_sentences. Where it is not proven these columns are blank."
+      "note": "Versions only: single amendments, adopted or failed, are left out. Text struck out in a print of Congress is not counted, by the marks in the official file. Days are those of the step that made the version, from a table read against the records; a blank day is not proven. Where the order of the versions is proven, each row adds up: ai_sentences of the version before, plus came_in, came_back, had_no_ai_word, from_earlier_sentences and older_law, less went_out, lost_ai_word and into_other_sentences, is ai_sentences. Where it is not proven these columns are blank."
     },
     {
       "name": "ai-law-sentences",
@@ -15995,8 +16041,8 @@
       "path": "data/tables/ai-law-sentences.csv",
       "about": "data/tables/ai-law-sentences.md",
       "rows": 4019,
-      "bytes": 1748619,
-      "sha256": "2db06de4685384de0a157ab6bcc1e8bb2afb4cd8f80b2ece906408590cc45585",
+      "bytes": 2023710,
+      "sha256": "72688f5b34e3cec5250bfdbed37d13545e67e82028c6a93a80d78e604ebe5a72",
       "key": [
         "sentence_key"
       ],
@@ -16029,6 +16075,11 @@
           "name": "sentence",
           "type": "string",
           "meaning": "The sentence or numbered part, as cut from the text."
+        },
+        {
+          "name": "stands_under",
+          "type": "string",
+          "meaning": "The line of the bill that opens the list the sentence stands in, such as “does not include any of the following”; several lines, outermost first, with > between them. Without it an exclusion reads as its opposite. Blank if the sentence is no item of a list or no line opens it. The words “not found” stand where the line was not found."
         },
         {
           "name": "origin",
@@ -16086,8 +16137,8 @@
       "path": "data/tables/traveling-sentences.csv",
       "about": "data/tables/traveling-sentences.md",
       "rows": 647,
-      "bytes": 242423,
-      "sha256": "6c87e97beaa7fd517611373ac5e557a0ee4b99838c84773277eae9d0e5edf60c",
+      "bytes": 311236,
+      "sha256": "54859453562a21c5f88618d127cb6dbcff95d1ece33a50933ae2fb96c39429c0",
       "key": [
         "family_key"
       ],
@@ -16102,6 +16153,11 @@
           "name": "sentence",
           "type": "string",
           "meaning": "The sentence as its earliest dated text has it."
+        },
+        {
+          "name": "stands_under",
+          "type": "string",
+          "meaning": "The line that opens the list the sentence stands in, in that earliest text, such as “does not include any of the following”; several lines, outermost first, with > between them. Without it an exclusion reads as its opposite. Blank if the sentence is no item of a list or no line opens it. The words “not found” stand where the line was not found."
         },
         {
           "name": "states",
@@ -30447,8 +30503,8 @@
       "path": "data/tables/ai-hearings-all.csv",
       "about": "data/tables/ai-hearings-all.md",
       "rows": 175,
-      "bytes": 70437,
-      "sha256": "64abf8d49b4e0b29efa944c33faf75a076bb2314062becbf7c2c3b4688aa7172",
+      "bytes": 70514,
+      "sha256": "fb15fd4d32f196a778f5e6c7a7676383aa2100b3f9edb4b7817e88d2a777a37c",
       "key": [
         "hearing_key"
       ],
@@ -30505,7 +30561,7 @@
         {
           "name": "title",
           "type": "string",
-          "meaning": "Title as the official page prints it, without outer quotation marks and labels such as “Field Hearing” or “Time change”."
+          "meaning": "Title as the official page prints it, without outer quotation marks and labels such as “Field Hearing” or “Time change”. Two hearings (May 7, 2021, and Jan. 14, 2026) have the title of the printed hearing, which differs."
         },
         {
           "name": "subject",
@@ -30563,8 +30619,8 @@
       "path": "data/tables/ai-hearing-witnesses.csv",
       "about": "data/tables/ai-hearing-witnesses.md",
       "rows": 667,
-      "bytes": 287147,
-      "sha256": "80b9cff79214137825c4be52951a09bc626b833c3c9a60f7ba259028278f0e87",
+      "bytes": 287148,
+      "sha256": "08f22333857e017f794236fe8430b9c4554bbcc6ee49db3c48170a1998893aca",
       "key": [
         "witness_key"
       ],
@@ -30669,7 +30725,7 @@
         {
           "name": "witness_name",
           "type": "string",
-          "meaning": "The same name without courtesy titles and degrees."
+          "meaning": "The same name without courtesy titles and degrees. Three names follow the spelling of the printed hearing, which differs from the committee's list."
         },
         {
           "name": "title",
@@ -34374,7 +34430,7 @@
           "meaning": "Date of the last counted line. Blank if there is none."
         }
       ],
-      "note": "Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. The nine kinds of one employer add up to its total in giving-by-employer. The kinds differ from the categories there. All joint fundraising committees stand together here, also those tied to a member."
+      "note": "Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. The nine kinds of one employer add up to its total dollars_usd in giving-by-employer. The kinds differ from the categories there. All joint fundraising committees stand together here, also those tied to a member."
     },
     {
       "name": "members-by-employers",
@@ -34624,7 +34680,7 @@
         {
           "name": "all_giving_usd",
           "type": "usd",
-          "meaning": "All federal giving by the employer’s people, the total in giving-by-employer."
+          "meaning": "All federal giving by the employer’s people, the study’s sum dollars_usd in giving-by-employer."
         }
       ],
       "note": "Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. A member counts at a line when gifts from the employer’s people to the member’s own committees come to that much in all, after refunds. The lines are this site’s choice. A giver is one name, ZIP code and state as filed, so one person can count twice. five_names_usd leaves out ZIP code and state, so one person with two addresses counts once and two people of one name count as one. ten_largest_percent is the share of members_usd that went to the ten members who received the most, rounded to a whole percent. all_giving_usd is the employer’s total in giving-by-employer."
@@ -48932,9 +48988,9 @@
       "page": "analysis/ai-companies-on-ai-bills",
       "path": "data/tables/ai-bill-positions.csv",
       "about": "data/tables/ai-bill-positions.md",
-      "rows": 3389,
-      "bytes": 1529689,
-      "sha256": "15bae433647e8f9e79ad33fbe39a3adc73f54812802d6386cc76c96f6b9ec490",
+      "rows": 3395,
+      "bytes": 1532075,
+      "sha256": "efe0cc8d44e5e735ee875f24581396419775ccfa37e77d4426aaac84ea2a09e8",
       "key": [
         "row_key"
       ],
@@ -48947,7 +49003,7 @@
           "to": [
             "organization_id"
           ],
-          "matched": 336,
+          "matched": 342,
           "unmatched": 0,
           "note": "Companies that have a page on this site."
         },
@@ -48959,7 +49015,7 @@
           "to": [
             "organization"
           ],
-          "matched": 3389,
+          "matched": 3395,
           "unmatched": 0,
           "note": "The counts of the same company or group."
         }
@@ -49067,7 +49123,7 @@
       "about": "data/tables/ai-bill-position-counts.md",
       "rows": 35,
       "bytes": 7817,
-      "sha256": "9cf2727117dc7a3fc1c666dbb49f5dbf2d584c674197a1d157a5eda95b805e75",
+      "sha256": "7107281e2f33a3ef109577b729117ff731c3e793e66c51dc612b8e5892c0d626",
       "key": [
         "organization"
       ],
@@ -49164,7 +49220,7 @@
         {
           "name": "congress_for",
           "type": "integer",
-          "meaning": "AI bills in Congress backed. Read for AI companies only. By name, the 33 bills in Congress are 27 acts."
+          "meaning": "AI bills in Congress backed. Read for AI companies only. By name, the 36 bills in Congress are 30 acts."
         },
         {
           "name": "congress_against",
@@ -51008,8 +51064,8 @@
       "path": "data/tables/state-ai-bills-lobbied.csv",
       "about": "data/tables/state-ai-bills-lobbied.md",
       "rows": 565,
-      "bytes": 216883,
-      "sha256": "ac8150c7345177622505ecdd163bf7a831ad3d2e8a25ccb3f7a9401cc0da927b",
+      "bytes": 216885,
+      "sha256": "14184a94a9f9b3fe80e1841d474dfbe31fba77ac7003907fde1ff3725be842d7",
       "key": [
         "bill_key"
       ],
@@ -51254,9 +51310,9 @@
       "page": "analysis/who-asked-for-ai-bills",
       "path": "data/tables/ai-bill-proposers.csv",
       "about": "data/tables/ai-bill-proposers.md",
-      "rows": 433,
-      "bytes": 222634,
-      "sha256": "da31584a5d139a7abc9207922fc1f7e574bf868b0e524cdd68b073f62dc1ff07",
+      "rows": 456,
+      "bytes": 234886,
+      "sha256": "6acc4bdb3fd9318e868802c03cb631362fe25bfec9aff517e28c1e58545e4f7d",
       "key": [
         "row_key"
       ],
@@ -51285,12 +51341,12 @@
         {
           "name": "role",
           "type": "string",
-          "meaning": "What the document says. Named as sponsor or source: California’s term for the group behind a bill. Asked for the bill: the bill’s papers say who proposed, sponsored or requested it. Named beside the bill: the papers print the name and nothing more. Worked on the text, or advised or helped: in the words shown. The bill uses its recommendations: the bill’s sponsor or the group says so. Says it advised on or promoted: Secure AI Project’s one general sentence over a list of bills it supports. It does not say what the group did on each."
+          "meaning": "What the document says. Named as sponsor or source: California’s term for the group behind a bill. Asked for the bill: the bill’s papers say who proposed, sponsored, recommended or requested it, or the body itself or the bill’s sponsor says that the body asked for it. Named beside the bill: the papers print the name and nothing more. Worked on the text, or advised or helped: in the words shown. The bill uses its recommendations: the bill’s sponsor or the group says so. Says it advised on or promoted: Secure AI Project’s one general sentence over a list of bills it supports. It does not say what the group did on each."
         },
         {
           "name": "place",
           "type": "string",
-          "meaning": "State, or Congress. Of the 178 AI bills in California, 149 have a report that names a source or sponsor."
+          "meaning": "State, or Congress. Of the 188 AI bills in California, 158 have a report that names a source or sponsor."
         },
         {
           "name": "bill",
@@ -51325,7 +51381,7 @@
         {
           "name": "record",
           "type": "string",
-          "meaning": "Kind of document. Not in the table: 46 bills name only a staff lawyer who wrote up the text, and 7 bills rest on press reports or outsiders."
+          "meaning": "Kind of document. Not in the table, as counted on Dec. 23, 2026: 46 bills name only a staff lawyer who wrote up the text, and 7 bills rest on press reports or outsiders."
         },
         {
           "name": "document_url",
@@ -51335,7 +51391,7 @@
         {
           "name": "organization_bills",
           "type": "integer",
-          "meaning": "AI bills on which a document names this group or office, from documents collected through Dec. 23, 2026."
+          "meaning": "AI bills on which a document names this group or office, from documents collected through Dec. 27, 2026."
         },
         {
           "name": "california_sponsor_bills",
@@ -51350,7 +51406,7 @@
         {
           "name": "organization_where",
           "type": "string",
-          "meaning": "The same by name. Papers that name who is behind an AI bill stand here for 19 of 53 states and territories. In five more the papers name only a staff lawyer, or only bills left out here."
+          "meaning": "The same by name. Papers that name who is behind an AI bill stand here for 20 of 53 states and territories. In five more the papers name only a staff lawyer, or only bills left out here. A body’s own page or a sponsor’s statement does not count as such a paper."
         },
         {
           "name": "organization_roles",
@@ -57013,7 +57069,7 @@
         {
           "name": "large_act",
           "type": "string",
-          "meaning": "yes for a budget, defense or like act on many subjects. 311 of the laws are also on this site’s list of state laws with a part on AI."
+          "meaning": "yes for a budget, defense or like act on many subjects. 308 of the laws are also on this site’s list of state laws with a part on AI."
         },
         {
           "name": "being_checked",
@@ -57446,7 +57502,7 @@
         {
           "name": "laws_changed",
           "type": "integer",
-          "meaning": "Laws whose words on AI changed. Another 57 laws have one version or none on file."
+          "meaning": "Laws whose words on AI changed, of 375 laws looked at. Another 57 laws have one version or none on file."
         },
         {
           "name": "with_a_paper",
@@ -57745,7 +57801,7 @@
       "about": "data/tables/ai-sentences-in-many-states.md",
       "rows": 24,
       "bytes": 12583,
-      "sha256": "e340f8c8a4e88a9cc5a35aa41bf0f98c9e82ae2b99a132d50ce8daf746c08885",
+      "sha256": "50813e87ed6fc09aeb5ea0e5e21cdb939bc709efafda9f536952924b8a140a8a",
       "key": [
         "sentence_key"
       ],
@@ -57818,7 +57874,7 @@
       "about": "data/tables/ai-shared-sentence-totals.md",
       "rows": 7,
       "bytes": 1098,
-      "sha256": "ac50aa0f183eb7b1b18abe1844a04150340b38d252902576dc3c3dec474981a7",
+      "sha256": "05472d3f5800e22d94c6299b95eaeda64acd0dc4912e53d192d74d3e44bdbc2b",
       "key": [
         "measure"
       ],
@@ -60773,8 +60829,8 @@
       "path": "data/tables/governor-ai-orders.csv",
       "about": "data/tables/governor-ai-orders.md",
       "rows": 58,
-      "bytes": 31559,
-      "sha256": "65a340ee7f4ecea780287c157828d35860f3813db59b1e40909f7c38b49f32b0",
+      "bytes": 31659,
+      "sha256": "571bd44589b16644ace03e17de3d8edb28c2202227b0b61a8b37909bc3e8a4ab",
       "key": [
         "order_id"
       ],
@@ -64538,9 +64594,9 @@
       "page": "analysis/state-lawmakers-behind-ai-laws",
       "path": "data/tables/state-ai-law-sponsors.csv",
       "about": "data/tables/state-ai-law-sponsors.md",
-      "rows": 375,
-      "bytes": 231217,
-      "sha256": "63077039064ee724ea7bfb92d3a42398dc7d6aeb02d48956602a82c193344e66",
+      "rows": 404,
+      "bytes": 250451,
+      "sha256": "c86c1d020be64da695833f76fe6fe556be1df7029bf4e0b88a330c463360451e",
       "key": [
         "law_id"
       ],
@@ -64553,7 +64609,7 @@
           "to": [
             "measure_key"
           ],
-          "matched": 375,
+          "matched": 404,
           "unmatched": 0,
           "note": "The law in the list of state bills."
         },
@@ -64565,7 +64621,7 @@
           "to": [
             "lawmaker_id"
           ],
-          "matched": 347,
+          "matched": 372,
           "unmatched": 0,
           "note": "The first sponsor. Blank for committees and governor’s bills."
         },
@@ -64577,7 +64633,7 @@
           "to": [
             "sponsor_group"
           ],
-          "matched": 375,
+          "matched": 404,
           "unmatched": 0,
           "note": "The party or kind of the first sponsor."
         }
@@ -64699,7 +64755,7 @@
           "meaning": "Last day the papers were read."
         }
       ],
-      "note": "Budgets and other broad acts are left out, as on the page on state AI laws. Only the first sponsor the paper prints is counted. Two bills with one text are two rows. Read to December 25, 2026."
+      "note": "Budgets and other broad acts are left out, as on the page on state AI laws. Only the first sponsor the paper prints is counted. Two bills with one text are two rows. Read to December 27, 2026."
     },
     {
       "name": "state-ai-law-lawmakers",
@@ -64708,9 +64764,9 @@
       "page": "analysis/state-lawmakers-behind-ai-laws",
       "path": "data/tables/state-ai-law-lawmakers.csv",
       "about": "data/tables/state-ai-law-lawmakers.md",
-      "rows": 256,
-      "bytes": 33760,
-      "sha256": "232828afaec63377d16c2a0bb1177685fa9315b587512862e8a9f79a346e890b",
+      "rows": 272,
+      "bytes": 35994,
+      "sha256": "aac05797c514cb8d92a8efb7c930f1662cd127f5f23ce252911c187d06dcd08e",
       "key": [
         "lawmaker_id"
       ],
@@ -64777,8 +64833,8 @@
       "path": "data/tables/state-ai-law-sponsor-groups.csv",
       "about": "data/tables/state-ai-law-sponsor-groups.md",
       "rows": 6,
-      "bytes": 705,
-      "sha256": "dab6370c39d9772f98de03e16aec0d7e0347365c25a4536393333a72e4e5146d",
+      "bytes": 706,
+      "sha256": "3e6c6e02eeb14da9850f283ead1502ee6a9c08ae9cf35fb0c83d6cd78a1d3534",
       "key": [
         "sponsor_group"
       ],
@@ -67031,8 +67087,8 @@
       "path": "data/tables/data-center-votes.csv",
       "about": "data/tables/data-center-votes.md",
       "rows": 33,
-      "bytes": 24401,
-      "sha256": "9b2c2210b796c3143c567b020ecf63734cfca8498dbbd15dbf1fd46b344fd894",
+      "bytes": 24674,
+      "sha256": "156da584e3da53cc24ac7cf412a2acd885369e77873f21e8af2a2f4695d213bc",
       "key": [
         "vote_id"
       ],
@@ -69032,9 +69088,9 @@
       "page": "analysis/ai-bills-governors-vetoed",
       "path": "data/tables/ai-bill-vetoes.csv",
       "about": "data/tables/ai-bill-vetoes.md",
-      "rows": 48,
-      "bytes": 36706,
-      "sha256": "8a4eb942792b8e58a9872a0c8656e62da5087f658fcc6b8a7c782201aeb61528",
+      "rows": 51,
+      "bytes": 41281,
+      "sha256": "817dfc4d8fe29f06b2bfcf32dd79b007ef3b455a9a1ad7e927fa411b445a2de8",
       "key": [
         "veto_key"
       ],
@@ -69047,7 +69103,7 @@
           "to": [
             "measure_key"
           ],
-          "matched": 48,
+          "matched": 51,
           "unmatched": 0,
           "note": "The full record of the vetoed bill."
         }
@@ -69076,7 +69132,7 @@
         {
           "name": "day",
           "type": "date",
-          "meaning": "Day of the veto."
+          "meaning": "Day of the veto. For Puerto Rico’s PS769 it is the date on the governor’s letter, June 2, 2026; the House stamped the letter on June 3."
         },
         {
           "name": "governor",
@@ -69169,7 +69225,7 @@
           "meaning": "The quote in quotation marks, or why there is none."
         }
       ],
-      "note": "Rows with counted yes are the number of the page. The others are broad acts, a joint resolution, bills whose passed text has no part on AI, and one that only prints older law on AI. A floor: the list starts from state-ai-measures, which leaves out most bills that name AI only somewhere in their text. New York’s S9934 of 2026 and Louisiana’s HB154 of 2024 were vetoed and are not in the table. The two of Maryland are vetoes that were overridden; state-ai-measures has them as became law. Vetoes of single budget lines are left out. The labels part and reason were given by an AI model. A second model gave the same reason for 35 of 37 counted bills with a message, and the same part for all."
+      "note": "Rows with counted yes are the number of the page. The others are broad acts, joint resolutions, bills whose passed text has no part on AI, and one that only prints older law on AI. A floor: the list starts from state-ai-measures, which leaves out most bills that name AI only somewhere in their text. New York’s S9934 of 2026 and Louisiana’s HB154 of 2024 were vetoed and are not in the table. The two of Maryland are vetoes that were overridden; state-ai-measures has them as became law. Vetoes of single budget lines are left out. The labels part and reason were given by an AI model. A second model gave the same reason for 35 of 37 counted bills with a message and the same part for all; it did not read Puerto Rico’s."
     },
     {
       "name": "ai-bill-vetoes-by-state",
@@ -69178,9 +69234,9 @@
       "page": "analysis/ai-bills-governors-vetoed",
       "path": "data/tables/ai-bill-vetoes-by-state.csv",
       "about": "data/tables/ai-bill-vetoes-by-state.md",
-      "rows": 17,
-      "bytes": 1506,
-      "sha256": "d57ba7ab8d9c7a46bfcacc0299d67dacc9f3938606c2e1bcbe60272eec54c8f6",
+      "rows": 18,
+      "bytes": 1609,
+      "sha256": "f6390e99eeeabf4cbcee75710943f098c534f953beea02490d647d8acefb37d1",
       "key": [
         "row_key"
       ],
@@ -69243,7 +69299,7 @@
       "about": "data/tables/ai-bill-veto-reasons.md",
       "rows": 9,
       "bytes": 500,
-      "sha256": "7bf8fed9387bd4e4e99138077fc5a3ad607dd239fd0ce81281e98bba4d37b720",
+      "sha256": "43062b463f041158feee5536944f56ea78b1736da23a0d576073a3f1c89aac77",
       "key": [
         "reason"
       ],
@@ -70787,8 +70843,8 @@
       "path": "data/tables/employer-giving-by-election.csv",
       "about": "data/tables/employer-giving-by-election.md",
       "rows": 60,
-      "bytes": 21411,
-      "sha256": "eef698ded324d264e07f21748b92d8a98177604776030406cc41a068d125c83f",
+      "bytes": 21409,
+      "sha256": "5186114ef0a057db4d73530e554b4345268e87f49b533b12afd0728e05cc5b66",
       "key": [
         "row_id"
       ],
@@ -70850,7 +70906,7 @@
         {
           "name": "usd",
           "type": "usd",
-          "meaning": "Gifts less refunds, whole dollars. For 2026 from reports received through Dec. 9, 2026, for xAI and Scale AI from the bulk file. Lines under $200 that a conduit such as ActBlue or WinRed reports are left out in every election. A gift in two reports counts once where the two could be matched. More likely too low than too high, because most misspelled company names are missed."
+          "meaning": "Gifts less refunds, whole dollars. For 2026 from reports received through Dec. 9, 2026, for xAI and Scale AI from the bulk file. Lines under $200 that a conduit such as ActBlue or WinRed reports are left out in every election. A gift in two reports counts once where the two could be matched. A refund is taken off where the reports tie it to a gift counted here. More likely too low than too high, because most misspelled company names are missed."
         },
         {
           "name": "gifts",
@@ -70988,8 +71044,8 @@
       "path": "data/tables/employer-giving-side-by-side.csv",
       "about": "data/tables/employer-giving-side-by-side.md",
       "rows": 10,
-      "bytes": 1839,
-      "sha256": "c9fc729916155fb5828d9ec407d8c20d5d82e185ef3dc87f74143958387f390f",
+      "bytes": 1838,
+      "sha256": "dcb7b131c81409438ad71412107a1cc65d0cb91ab67a1adacfd01274dd15a912",
       "key": [
         "company_key"
       ],
@@ -72180,9 +72236,9 @@
       "page": "analysis/export-license-requests-and-waits",
       "path": "data/tables/export-license-years.csv",
       "about": "data/tables/export-license-years.md",
-      "rows": 4,
-      "bytes": 3170,
-      "sha256": "9517ec075529c1e393e3621d6d710c848f6401b9e1bb23b733cad8f3ee8edbf7",
+      "rows": 9,
+      "bytes": 7404,
+      "sha256": "1555ffdb21afb9cf9972894f9ae31a9103705032b0db12852e1018cfb90f5c06",
       "key": [
         "year"
       ],
@@ -72216,7 +72272,7 @@
         {
           "name": "average_days",
           "type": "integer",
-          "meaning": "Average days to handle a request, as printed. The reports do not say whether requests denied or sent back are in it. Not the time to get a license."
+          "meaning": "Average days to handle a request, as printed. Only the report for fiscal 2021 says that requests denied or sent back are in it. Not the time to get a license."
         },
         {
           "name": "requests",
@@ -72294,7 +72350,7 @@
           "meaning": "What a reader should know about the numbers of this row."
         }
       ],
-      "note": "The years through 2023 are fiscal years; 2024 and 2025 are calendar years. A blank means that the report prints no number, not zero. The reports print one average and do not say whether requests denied or sent back are in it. Requests under the State Department’s arms rules are not included."
+      "note": "The years through 2023 are fiscal years; 2024 and 2025 are calendar years. A blank means that the report prints no number, not zero. The reports print one average. Only the one for fiscal 2021 says in so many words that requests denied or sent back are in it. Requests under the State Department’s arms rules are not included."
     },
     {
       "name": "export-license-statements",
@@ -72303,9 +72359,9 @@
       "page": "analysis/export-license-requests-and-waits",
       "path": "data/tables/export-license-statements.csv",
       "about": "data/tables/export-license-statements.md",
-      "rows": 18,
-      "bytes": 9134,
-      "sha256": "57165008d394daaa4fee55f7e7386c47bd8df524f12df2a18db023b38e4d76d3",
+      "rows": 21,
+      "bytes": 10658,
+      "sha256": "a015cf71e6e7c81044aa6d752f41909d68b330c07fa65e17e7e185f523785b16",
       "key": [
         "statement_id"
       ],
@@ -72376,9 +72432,9 @@
       "page": "analysis/export-license-requests-and-waits",
       "path": "data/tables/export-license-gaps.csv",
       "about": "data/tables/export-license-gaps.md",
-      "rows": 6,
-      "bytes": 1617,
-      "sha256": "51fc56095299bd55be450dd6f42e462343649f88f13c033414f99b5b6e5fafac",
+      "rows": 1,
+      "bytes": 325,
+      "sha256": "a8e21596237293cb8fb6ecdab3e982d67a43bc1c24657ff94e8cbd9dbcd106e0",
       "key": [
         "year"
       ],
@@ -72403,16 +72459,6 @@
           "name": "what_happened",
           "type": "string",
           "meaning": "What this site found there."
-        },
-        {
-          "name": "chart_requests",
-          "type": "integer",
-          "meaning": "Requests of that fiscal year, read by eye from a chart in the report for fiscal 2023. Blank if the chart does not have the year."
-        },
-        {
-          "name": "chart_requests_shown",
-          "type": "string",
-          "meaning": "The same as the page shows it."
         },
         {
           "name": "read_day",
@@ -73457,6 +73503,554 @@
       "note": "The lines at the top of each member’s page. Each count or sum comes from the table named in the column table, by the rule of the page named in the column page. Kinds overlap, so rows cannot be added. A kind without records has a row only where a reader would look for one: bills, votes, speeches and company PACs."
     },
     {
+      "name": "chip-bill-speakers",
+      "title": "Sponsors of chip export bills who spoke about them",
+      "one_row_is": "One House member who had signed a chip export bill and spoke about one, with their votes on two bills in December 2026.",
+      "page": "analysis/chip-bill-words-and-votes",
+      "path": "data/tables/chip-bill-speakers.csv",
+      "about": "data/tables/chip-bill-speakers.md",
+      "rows": 16,
+      "bytes": 3239,
+      "sha256": "3eaebe4f9b0df9db03d2d14c4b18ee795d220d63671eab552849913204df83c8",
+      "key": [
+        "bioguide"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "members",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 16,
+          "unmatched": 0,
+          "note": "The member."
+        }
+      ],
+      "columns": [
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member."
+        },
+        {
+          "name": "last_name",
+          "type": "string",
+          "meaning": "Last name of the member."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party in the House Clerk’s record."
+        },
+        {
+          "name": "state",
+          "type": "string",
+          "meaning": "Two-letter code of the state."
+        },
+        {
+          "name": "bills",
+          "type": "string",
+          "meaning": "Chip export bills the member’s statements are about."
+        },
+        {
+          "name": "signed",
+          "type": "string",
+          "meaning": "Which of the three earlier House bills the member had sponsored or cosponsored."
+        },
+        {
+          "name": "first_signed",
+          "type": "date",
+          "meaning": "Day the member first signed one of them."
+        },
+        {
+          "name": "statements",
+          "type": "integer",
+          "meaning": "Statements in the statements table. The member may have made more."
+        },
+        {
+          "name": "on_the_bill",
+          "type": "integer",
+          "meaning": "Statements that judge or recommend a bill; 0 where the only words listed speak of the aim."
+        },
+        {
+          "name": "first_said",
+          "type": "date",
+          "meaning": "Day of the earliest of them."
+        },
+        {
+          "name": "vote_dec16",
+          "type": "string",
+          "meaning": "Vote on H.R. 11244, the yearly defense bill, on Dec. 16, 2026: yes, no or not voting."
+        },
+        {
+          "name": "vote_dec21",
+          "type": "string",
+          "meaning": "Vote on S. 6088, the chip export bill, on Dec. 21, 2026: yes, no or not voting."
+        },
+        {
+          "name": "both_votes",
+          "type": "string",
+          "meaning": "The two votes in order: the defense bill, then the chip bill."
+        }
+      ],
+      "note": "Not a full list of sponsors or speakers. Nobody voted no on the chip bill. A vote on a whole bill shows no view on each part."
+    },
+    {
+      "name": "chip-bill-praise-and-votes",
+      "title": "Statements for chip export bills and later votes",
+      "one_row_is": "One statement by a House member for a chip export bill, with the member’s votes on two bills in December 2026.",
+      "page": "analysis/chip-bill-words-and-votes",
+      "path": "data/tables/chip-bill-praise-and-votes.csv",
+      "about": "data/tables/chip-bill-praise-and-votes.md",
+      "rows": 27,
+      "bytes": 10296,
+      "sha256": "3408c6ff41d2292ffcded6380f7327a425e7fa466f5bfc0b1b8e05f2b33cd4ae",
+      "key": [
+        "statement_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bioguide"
+          ],
+          "table": "chip-bill-speakers",
+          "to": [
+            "bioguide"
+          ],
+          "matched": 27,
+          "unmatched": 0,
+          "note": "The member."
+        }
+      ],
+      "columns": [
+        {
+          "name": "statement_id",
+          "type": "id",
+          "meaning": "Member, day and bill."
+        },
+        {
+          "name": "bioguide",
+          "type": "id",
+          "meaning": "Bioguide identifier of the member."
+        },
+        {
+          "name": "member",
+          "type": "string",
+          "meaning": "Name of the member."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party in the House Clerk’s record."
+        },
+        {
+          "name": "bills",
+          "type": "string",
+          "meaning": "Bill or bills the statement is about. The joint statement also names the Remote Access Security Act."
+        },
+        {
+          "name": "said_on",
+          "type": "date",
+          "meaning": "Day of the statement or release."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "The words, exactly as the record prints them."
+        },
+        {
+          "name": "spoken_by",
+          "type": "string",
+          "meaning": "the member, the member’s office, or joint statement."
+        },
+        {
+          "name": "about_the_bill",
+          "type": "string",
+          "meaning": "yes where the words judge or recommend the bill; no where they speak of the aim in a release about it."
+        },
+        {
+          "name": "vote_dec16",
+          "type": "string",
+          "meaning": "Vote on H.R. 11244, the yearly defense bill, on Dec. 16, 2026: yes, no or not voting."
+        },
+        {
+          "name": "vote_dec21",
+          "type": "string",
+          "meaning": "Vote on S. 6088, the chip export bill, on Dec. 21, 2026: yes, no or not voting."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record that holds the words."
+        }
+      ],
+      "note": "A joint statement by three chairmen has one row for each of them."
+    },
+    {
+      "name": "chip-votes-of-the-house",
+      "title": "Two House votes in December 2026, by party",
+      "one_row_is": "One party and one pair of votes: the defense bill on December 16 and the chip bill on December 21, 2026.",
+      "page": "analysis/chip-bill-words-and-votes",
+      "path": "data/tables/chip-votes-of-the-house.csv",
+      "about": "data/tables/chip-votes-of-the-house.md",
+      "rows": 12,
+      "bytes": 833,
+      "sha256": "039ae55fd8d307f6fe15de2a27498fd83a2032eeffa2edde0ee4bc75b8793901",
+      "key": [
+        "group_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "group_id",
+          "type": "id",
+          "meaning": "Party and the two votes."
+        },
+        {
+          "name": "party",
+          "type": "string",
+          "meaning": "Party in the House Clerk’s record."
+        },
+        {
+          "name": "vote_dec16",
+          "type": "string",
+          "meaning": "Vote on H.R. 11244, the yearly defense bill, on Dec. 16, 2026: yes, no or not voting."
+        },
+        {
+          "name": "vote_dec21",
+          "type": "string",
+          "meaning": "Vote on S. 6088, the chip export bill, on Dec. 21, 2026: yes, no or not voting."
+        },
+        {
+          "name": "members",
+          "type": "integer",
+          "meaning": "Members in this group."
+        },
+        {
+          "name": "signers",
+          "type": "integer",
+          "meaning": "Of these, members who had sponsored or cosponsored one of three earlier chip bills: H.R. 3447, H.R. 6875 or H.R. 8170."
+        }
+      ],
+      "note": "Not voting is no position."
+    },
+    {
+      "name": "chip-bill-status",
+      "title": "Status of the chip export bill",
+      "one_row_is": "What the official record of the chip export bill S. 6088 showed on the day it was read: before the President, signed, law without a signature or vetoed.",
+      "page": "analysis/chip-bill-words-and-votes",
+      "path": "data/tables/chip-bill-status.csv",
+      "about": "data/tables/chip-bill-status.md",
+      "rows": 1,
+      "bytes": 341,
+      "sha256": "a7e13521d0fb7e34b43381725ef5791d3ce4cb8ebdb1a5af00990922498572d2",
+      "key": [
+        "bill"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "bill",
+          "type": "id",
+          "meaning": "Number of the bill."
+        },
+        {
+          "name": "presented_on",
+          "type": "date",
+          "meaning": "Day the bill was presented to the President."
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "meaning": "presented (no signature shown), signed, unsigned (law without a signature) or vetoed."
+        },
+        {
+          "name": "status_day",
+          "type": "date",
+          "meaning": "Day of that event."
+        },
+        {
+          "name": "updated_on",
+          "type": "date",
+          "meaning": "Day the record itself was last changed, as it prints it."
+        },
+        {
+          "name": "read_on",
+          "type": "date",
+          "meaning": "Day this site read the record, in Central time."
+        },
+        {
+          "name": "sentence",
+          "type": "string",
+          "meaning": "The sentence on the page, made from status, status_day, updated_on and read_on."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record."
+        }
+      ],
+      "note": "Events after the day in read_on are not in it."
+    },
+    {
+      "name": "named-bill-testimony",
+      "title": "Witnesses who asked for a named AI bill",
+      "one_row_is": "One request by a hearing witness that Congress pass a named AI bill.",
+      "page": "analysis/witnesses-who-asked-for-a-bill",
+      "path": "data/tables/named-bill-testimony.csv",
+      "about": "data/tables/named-bill-testimony.md",
+      "rows": 10,
+      "bytes": 4745,
+      "sha256": "cda0075428260350d49b4df36cbf19cb4b68958698a4ccfd1f95abc6d31dd2ea",
+      "key": [
+        "request_id"
+      ],
+      "joins": [],
+      "columns": [
+        {
+          "name": "request_id",
+          "type": "id",
+          "meaning": "Key of the hearing and the witness in ai-hearing-witnesses; for the hearing outside that list, day, committee and name."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "Name of the witness."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "Organization the witness spoke for."
+        },
+        {
+          "name": "policy_group",
+          "type": "string",
+          "meaning": "yes where the organization is a policy group with a grant in this site’s tables policy-funding or ai-safety-grants."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the hearing."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee that held the hearing, in short form."
+        },
+        {
+          "name": "hearing",
+          "type": "string",
+          "meaning": "Title of the hearing."
+        },
+        {
+          "name": "bills",
+          "type": "string",
+          "meaning": "The named bill or bills, with their numbers."
+        },
+        {
+          "name": "measure_ids",
+          "type": "list",
+          "meaning": "Congress and bill of each, separated by “; ”."
+        },
+        {
+          "name": "form",
+          "type": "string",
+          "meaning": "aloud or in writing."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "The words, exactly as the record prints them."
+        },
+        {
+          "name": "in_printed_count",
+          "type": "string",
+          "meaning": "yes where the hearing is one of the printed hearings searched."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record that holds the words."
+        }
+      ],
+      "note": "Only rows marked yes in in_printed_count belong to the count over printed hearings. Requests for bills on other subjects are in other-bill-testimony."
+    },
+    {
+      "name": "other-bill-testimony",
+      "title": "Witnesses who asked for a named bill on another subject",
+      "one_row_is": "One witness at a searched AI or chip hearing who asked Congress to pass a named bill that is not in the table ai-bills.",
+      "page": "analysis/witnesses-who-asked-for-a-bill",
+      "path": "data/tables/other-bill-testimony.csv",
+      "about": "data/tables/other-bill-testimony.md",
+      "rows": 11,
+      "bytes": 5473,
+      "sha256": "4fafd7a1ac13aefab22f13605740a588cc20cd8d01ec295a1bcee67fe3b72fbd",
+      "key": [
+        "request_id"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "request_id"
+          ],
+          "table": "ai-hearing-witnesses",
+          "to": [
+            "witness_key"
+          ],
+          "matched": 11,
+          "unmatched": 0,
+          "note": "The witness in the list of hearing witnesses."
+        }
+      ],
+      "columns": [
+        {
+          "name": "request_id",
+          "type": "id",
+          "meaning": "Key of the hearing and the witness in ai-hearing-witnesses."
+        },
+        {
+          "name": "witness",
+          "type": "string",
+          "meaning": "Name of the witness."
+        },
+        {
+          "name": "organization",
+          "type": "string",
+          "meaning": "Organization the witness spoke for."
+        },
+        {
+          "name": "subject",
+          "type": "string",
+          "meaning": "What the bills are about, in a word or two."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the hearing."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee that held the hearing, in short form."
+        },
+        {
+          "name": "hearing",
+          "type": "string",
+          "meaning": "Title of the hearing."
+        },
+        {
+          "name": "bills",
+          "type": "string",
+          "meaning": "The named bill or bills."
+        },
+        {
+          "name": "form",
+          "type": "string",
+          "meaning": "aloud or in writing."
+        },
+        {
+          "name": "words",
+          "type": "string",
+          "meaning": "The words, exactly as the record prints them."
+        },
+        {
+          "name": "source_url",
+          "type": "url",
+          "meaning": "Address of the record that holds the words."
+        }
+      ],
+      "note": "These requests are not in the count of requests for AI bills."
+    },
+    {
+      "name": "ai-hearing-prints-searched",
+      "title": "Printed AI and chip hearings searched",
+      "one_row_is": "One AI or chip hearing since 2021 with an official printed record, searched for requests to pass a named AI bill.",
+      "page": "analysis/witnesses-who-asked-for-a-bill",
+      "path": "data/tables/ai-hearing-prints-searched.csv",
+      "about": "data/tables/ai-hearing-prints-searched.md",
+      "rows": 117,
+      "bytes": 31961,
+      "sha256": "a4b6dfdee18ac3b40091df8cc383018d6d05102324dfcd3cf328abfad5917127",
+      "key": [
+        "hearing_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "hearing_key"
+          ],
+          "table": "ai-hearings-all",
+          "to": [
+            "hearing_key"
+          ],
+          "matched": 117,
+          "unmatched": 0,
+          "note": "The hearing in the full list."
+        }
+      ],
+      "columns": [
+        {
+          "name": "hearing_key",
+          "type": "id",
+          "meaning": "Key of the hearing in ai-hearings-all, which lists 155 hearings since 2021."
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "meaning": "Day of the hearing."
+        },
+        {
+          "name": "committee",
+          "type": "string",
+          "meaning": "Committee that held the hearing, in short form."
+        },
+        {
+          "name": "title",
+          "type": "string",
+          "meaning": "Title of the hearing."
+        },
+        {
+          "name": "witnesses",
+          "type": "integer",
+          "meaning": "Witnesses listed for the hearing."
+        },
+        {
+          "name": "policy_group_witnesses",
+          "type": "integer",
+          "meaning": "Of these, witnesses from one of the nine policy groups with a grant in policy-funding or ai-safety-grants. Universities as a whole are not among them."
+        },
+        {
+          "name": "asked",
+          "type": "integer",
+          "meaning": "Witnesses who asked Congress to pass a named AI bill. Requests for bills on chips or other subjects are in other-bill-testimony."
+        },
+        {
+          "name": "print_id",
+          "type": "string",
+          "meaning": "Number of the printed record."
+        },
+        {
+          "name": "print_url",
+          "type": "url",
+          "meaning": "Address of the printed record."
+        },
+        {
+          "name": "list_read",
+          "type": "date",
+          "meaning": "Day on which this site compared its list of hearings with the Government Publishing Office’s own list of printed hearings."
+        }
+      ],
+      "note": "Witnesses are counted once for each hearing. The column asked counts requests for AI bills only, not for bills on chips or other subjects."
+    },
+    {
       "name": "outside-committees",
       "title": "Outside committees",
       "one_row_is": "One outside committee with super PAC receipts from Anthropic employees or receipts from Public First Action.",
@@ -74062,8 +74656,8 @@
       "path": "data/tables/giving-by-employer.csv",
       "about": "data/tables/giving-by-employer.md",
       "rows": 231,
-      "bytes": 18187,
-      "sha256": "6d5b99d29611e3e934e0d5a0d372ff46900d4a4a6da11e3aafa56cc74d1b8d05",
+      "bytes": 18372,
+      "sha256": "b2f7d1a195b2f029ca67ef67fdbe4dffba975431fefe306ba71a7a602c417eb0",
       "key": [
         "employer_key",
         "category"
@@ -74108,7 +74702,7 @@
         {
           "name": "counted_once_usd",
           "type": "usd",
-          "meaning": "The same sum with each gift counted once, on the ALL rows only. Where the committee’s report and the report of the service that passed the gift on name different employers, the committee’s own report decides. dollars_usd counts such a gift under both."
+          "meaning": "This site’s own sum, on the rows ALL and company_pac only: dollars_usd with each gift counted once, less refunds the study missed, plus refund lines it should not have taken off, most of them refunds taken off twice. Where the committee’s report and the report of the service that passed the gift on name different employers, the committee’s own report decides. dollars_usd counts such a gift under both."
         },
         {
           "name": "refund_lines",
@@ -74121,7 +74715,7 @@
           "meaning": "Matched refunds already deducted from dollars_usd, shown as positive amounts."
         }
       ],
-      "note": "The study groups personal gifts dated Jan. 1, 2025 or later by the company named in each filing received through Dec. 9, 2026. Each group includes some filings that name the company only in the occupation field. One $500,000 line lists Walmart under occupation and CEO under employer. Walmart ranks 10th as printed and would rank 13th without that line. OpenAI leads only if the two equal receipts on 2025-09-12 count separately as filed. Amounts are net of matched refunds. Known duplicates remain. Some refunds went unmatched and some gifts count under two employers. The 0.14% upper bound for possible duplicates applies across the comparison. Individual shares can be higher. WG2 uses each committee's FEC classification when the study counted the gifts. The super PAC and hybrid PAC category includes $149,012.28 given to 7 committees while they were candidate committees, including $14,125 from donors in the Anthropic group. Using the committee type on the gift date would change categories only. Totals and ranks stay the same. Keep this comparison separate from giving-by-category, the member ledger and the earlier member comparisons. WG2 uses the latest reports and excludes first-filed lines that amendments no longer link to Anthropic. Its limits explain the remaining differences in filing lines, memo entries, refunds and duplicate reports. [WG2 limits](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/WG2-all-federal-giving-21-employers-compared/LIMITS.md). Study files at 4d38614a95f778aabb6dc822adfae0c09779f8a5 with SHA-256. figures/WG2-all-federal-giving-21-employers-compared/tables/by_employer_category.tsv (f42828bc0e2d8a881e8856dc32fec6c7f07cd286a59bea7a8d71846260f71b47). figures/WG2-all-federal-giving-21-employers-compared/elements.tsv (a5b8c678972f1efaedceb01a1daca1972250d4ac594c0128ccc997fd400e427e). figures/WG2-all-federal-giving-21-employers-compared/LIMITS.md (a886da787822ddb6c9e9b88481d069d1d541fefb1dc2b1ca5ac16c6bea3b307d)."
+      "note": "The study groups personal gifts dated Jan. 1, 2025 or later by the company named in each filing received through Dec. 9, 2026. Each group includes some filings that name the company only in the occupation field. One $500,000 line lists Walmart under occupation and CEO under employer. Walmart ranks 10th as printed and would rank 13th without that line. OpenAI leads only if the two equal receipts on 2025-09-12 count separately as filed. Amounts are net of matched refunds. In dollars_usd known duplicates remain, some refunds went unmatched and some gifts count under two employers. counted_once_usd mends these where the reports show them, so it is the sum to use for one employer. The 0.14% upper bound for possible duplicates applies across the comparison. Individual shares can be higher. WG2 uses each committee's FEC classification when the study counted the gifts. The super PAC and hybrid PAC category includes $149,012.28 given to 7 committees while they were candidate committees, including $14,125 from donors in the Anthropic group. Using the committee type on the gift date would change categories only. Totals and ranks stay the same. Keep this comparison separate from giving-by-category, the member ledger and the earlier member comparisons. WG2 uses the latest reports and excludes first-filed lines that amendments no longer link to Anthropic. Its limits explain the remaining differences in filing lines, memo entries, refunds and duplicate reports. [WG2 limits](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/WG2-all-federal-giving-21-employers-compared/LIMITS.md). Study files at 4d38614a95f778aabb6dc822adfae0c09779f8a5 with SHA-256. figures/WG2-all-federal-giving-21-employers-compared/tables/by_employer_category.tsv (f42828bc0e2d8a881e8856dc32fec6c7f07cd286a59bea7a8d71846260f71b47). figures/WG2-all-federal-giving-21-employers-compared/elements.tsv (a5b8c678972f1efaedceb01a1daca1972250d4ac594c0128ccc997fd400e427e). figures/WG2-all-federal-giving-21-employers-compared/LIMITS.md (a886da787822ddb6c9e9b88481d069d1d541fefb1dc2b1ca5ac16c6bea3b307d)."
     },
     {
       "name": "giving-by-employer-facts",
@@ -74130,9 +74724,9 @@
       "page": "industry/giving",
       "path": "data/tables/giving-by-employer-facts.csv",
       "about": "data/tables/giving-by-employer-facts.md",
-      "rows": 107,
-      "bytes": 21769,
-      "sha256": "21a837c21ac7c67020f40366d629b34ba85c44f86c5f0a8f53cfbeddaf420b53",
+      "rows": 110,
+      "bytes": 22206,
+      "sha256": "3671cf92af7be250235d4d901ca39146b93251e1a9f2ab253f139417cddabb54",
       "key": [
         "fact"
       ],
@@ -74151,7 +74745,7 @@
         {
           "name": "entry",
           "type": "string",
-          "meaning": "Source entry of the gifts study. WG2 covers selected employers, EM12 the monthly pictures and EM13 the donor comparison."
+          "meaning": "Source entry of the gifts study. WG2 covers selected employers, EM12 the monthly pictures and EM13 the donor comparison. SITE is this site’s own list of lines counted twice and refunds."
         },
         {
           "name": "file",
@@ -76844,9 +77438,9 @@
       "page": "updates",
       "path": "data/tables/site-updates.csv",
       "about": "data/tables/site-updates.md",
-      "rows": 211,
-      "bytes": 55441,
-      "sha256": "73a61ae0dd9f761caf78d13d947d51edc6608e27c2d075611f63844f21048544",
+      "rows": 213,
+      "bytes": 56043,
+      "sha256": "b478e2e3caeae31e1e43ddc87c2d9c194f0437cda7f011bdac370465b0d56dc3",
       "key": [
         "page_key"
       ],
@@ -76897,9 +77491,9 @@
       "page": "updates",
       "path": "data/tables/site-corrections.csv",
       "about": "data/tables/site-corrections.md",
-      "rows": 332,
-      "bytes": 188742,
-      "sha256": "d6db7b44bb8055fa9715d83a59baeefebfe0993a8c5dada453b8931b3e4a8558",
+      "rows": 444,
+      "bytes": 250447,
+      "sha256": "3b0fd1812151ae9ce8df588e73605a9e234af5369e8b77c08adbb26c977b317b",
       "key": [
         "page_address",
         "what_it_said"
@@ -76957,7 +77551,8 @@
       "corrections.html",
       "corrections-2.html",
       "corrections-3.html",
-      "corrections-4.html"
+      "corrections-4.html",
+      "corrections-5.html"
     ],
     "feed": "updates.xml",
     "data": "data/updates.js",
@@ -77015,7 +77610,7 @@
       "directory-tables-3.html"
     ],
     "sha256": {
-      "directory.html": "ab4361bbad8aa669da52f95112dd1dd213ce59f930cba6c84d4a4a7637797215",
+      "directory.html": "816e8d0a3e3c502ab94460e5f84df98ae0110a6b0fb7a543c882977cc55bc393",
       "directory-members.html": "9edff944acb0b5685213c73de3c246422fc216c52cf2c2c2defdfea192cdea89",
       "directory-members-2.html": "2fee47854dffa52c5b0d6121ff83b02b467d157664558c96da5a84903bc78dd1",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -77045,7 +77640,7 @@
       "directory-statements-2.html": "c15866c57041aca2bae56c5119e64a8ae104fa24fd1266b8182593e081e6f34a",
       "directory-letters.html": "0faa272a31b68470df66b526a9c64d96f220011e157c5f598a1e6a6ef6a5ade0",
       "directory-organizations.html": "f6df8ac2591f2b615dc75fa4e27dd6ec34cc56c066c0b182c4a71e652993a370",
-      "directory-companies.html": "381749e2d8bbde2f021abaaf0f8f392ac485fbc3f3316145e62c14a8cb519434",
+      "directory-companies.html": "bfc6b4d8d54d51a74640966862b45b114e6138d500a7db8bb6d1b11aa0ea9b8a",
       "directory-background.html": "36cb25909ba4c3644f50f7ddf8ea901bc27c4c648ca354308a898d3bd70a142d",
       "directory-background-2.html": "b22aef166464b4819896d7e48c4758b0f63c7e74e150c33ec9d975fbae137cd2",
       "directory-background-3.html": "c274d2d19d18278fc9a79e3595e73f56570c0667226ff91f79c76bcf3b4265b5",
@@ -77053,15 +77648,15 @@
       "directory-background-5.html": "5cfefeda6f7c2979e857608443b7708faeb8a88ee327144e5f9ff6dcb5d32a1e",
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
-      "directory-analysis.html": "64c6f745ca14fe0cf231e36246da81ed6b86a07b8ebdb4f1324997ae0cf76b0d",
-      "directory-analysis-2.html": "68f3261ea5acb0aff906d7727973b1597ac41249bb292891caa1c16df1378b4f",
-      "directory-analysis-3.html": "c29b26e0fabb7afc46809613b509f7afe1a3966dabf1aa8937a5112b0fb13fb6",
-      "directory-analysis-4.html": "ec4f09065a9bf171542a1aa6200ccde79c25b1fefe7858523703019a00682680",
+      "directory-analysis.html": "26ef99f2f10c745f74b349a092ed15c79736076a4e090d14386f487f0516cc97",
+      "directory-analysis-2.html": "77c52dc2f1e1bf2d84a36b20941949df714c70579229c0b923a8869916e9c1ee",
+      "directory-analysis-3.html": "2abb77a62e7937bd0b26e52aaa70c6f7e47c2b68a02a337f51f14d81ae42e4de",
+      "directory-analysis-4.html": "4b5dda6d27638a542f8c5b5a54de2a429498f195b998a35d07ed044debe1a0ad",
       "directory-cards.html": "946d3857a7433217ae01618aea4447218cba62db6172022ad07151958e6e5aa2",
       "directory-pages.html": "f290e14ae0378efbd7f1a15eff9fb730df025bc87bcf29fbc572ea7f60e0a5b9",
-      "directory-tables.html": "31a59c135bf277ce974f98f5b42ba9cc3bc16b0ebc0b93033316a52a07c5dcdc",
-      "directory-tables-2.html": "888b49d766eaddd75f75efa57e4155b6dfbc42a6aee429a25ff837c07060b530",
-      "directory-tables-3.html": "380ef98299efd251368411a3eb055806b78661fe67e090dc310b1f654e4118b3"
+      "directory-tables.html": "a3b989d9ffa6600bb8b267429b59ee4babb9d3a4c2005cfb3c28d2b547f79b9a",
+      "directory-tables-2.html": "2e44b57025160a9b0754ca3d7c9cfad28be5ac3ffa955fe6808ff728602e5c26",
+      "directory-tables-3.html": "9a393c2b97c909b6cd247be61a25980ed67e03d02e049e59d4f0de2804635f4f"
     }
   },
   "profiles": {
@@ -77641,7 +78236,7 @@
           "house-china-huang-interview-record"
         ],
         "bytes": 33797,
-        "sha256": "50222c847064b29b75b3ccdbe03b68a44ac423039088c24dc6169c72ed74dde8"
+        "sha256": "df603078fdeed8298740e77bdf67026320272e28ad0994018ee55da39a3033c9"
       },
       {
         "subject": "lobbying",
@@ -77734,7 +78329,7 @@
           "think-tank-donor-listings"
         ],
         "bytes": 31299,
-        "sha256": "3069134f93252ba7f3e3d29f4fc6b9590940e203bebb2d7de8803fa1582e6b28"
+        "sha256": "9c1d572858d15e219c464d01412e304a228b525a4d428a9fca7663eb893479bb"
       },
       {
         "subject": "congress",
@@ -77766,6 +78361,7 @@
           "analysis/pause-bill-text.html",
           "analysis/ai-hearings-by-year.html",
           "analysis/who-testifies-on-ai.html",
+          "analysis/witnesses-who-asked-for-a-bill.html",
           "analysis/winning-ai-race-hearing.html",
           "analysis/rogue-ai-hearing.html",
           "analysis/ai-american-dream-hearing.html",
@@ -77834,6 +78430,9 @@
           "ai-hearings-all",
           "ai-witness-kinds",
           "ai-witness-organizations",
+          "named-bill-testimony",
+          "other-bill-testimony",
+          "ai-hearing-prints-searched",
           "winning-ai-race-witnesses",
           "rogue-ai-witnesses",
           "ai-american-dream-witnesses",
@@ -77876,8 +78475,8 @@
           "ai-projects-asked-for",
           "house-project-requests-by-party"
         ],
-        "bytes": 49459,
-        "sha256": "ec8f56618359a32dbf5c53dfc728ebcfb9d6831dbdd48f57736977693220f5c0"
+        "bytes": 50915,
+        "sha256": "6889e1659faf0e8089dcb4c404d57a03939a533bbe5e497ffeef35eb204bbc09"
       },
       {
         "subject": "chips",
@@ -77894,6 +78493,7 @@
           "analysis/who-met-on-the-diffusion-rule.html",
           "analysis/bis-funding-vote.html",
           "analysis/how-the-chip-bill-passed.html",
+          "analysis/chip-bill-words-and-votes.html",
           "analysis/chip-bill-versions.html",
           "analysis/chip-bill-in-committee.html",
           "analysis/entity-list-by-year.html",
@@ -77921,6 +78521,8 @@
           "bis-funding-amounts",
           "chip-bill-steps",
           "chip-bill-path",
+          "chip-bill-speakers",
+          "chip-bill-praise-and-votes",
           "chip-bill-versions",
           "chip-bill-in-committee",
           "chip-bill-dates",
@@ -77950,8 +78552,8 @@
           "computer-import-codes",
           "nvidia-ecosystem-warning"
         ],
-        "bytes": 24181,
-        "sha256": "ccf62c1c92252e7919b9e78e1d0aae5e7af6516e9b27a1bafe286e82c2b20703"
+        "bytes": 25476,
+        "sha256": "142447370db4d985c5a643a58a2a809cbb80ae9d54c2ba14efafc41a06eae857"
       },
       {
         "subject": "government",
@@ -78096,8 +78698,8 @@
           "data-center-votes",
           "data-center-votes-apart"
         ],
-        "bytes": 49820,
-        "sha256": "f465bf487ecdd1b2c2e277342db7de0b094539f64dd5dfb50e39c136c12a2a23"
+        "bytes": 49854,
+        "sha256": "8ff95201eb70e736554ac14489aab33207525184af812266e95c0da788c3c93c"
       },
       {
         "subject": "safety",
@@ -78284,7 +78886,7 @@
     ]
   },
   "table_guide": {
-    "count": 627,
+    "count": 634,
     "note": "Every table once, under the section of the site that shows it, with what one row is, its row count and addresses. A section is the first part of a table’s page; the empty name holds the study tables shown inside analysis pages.",
     "files": [
       {
@@ -78491,7 +79093,7 @@
           "ai-company-offices-as-printed"
         ],
         "bytes": 59738,
-        "sha256": "c41e0ae172ee6f49a5d199a42bd3c32d500ff05727eee82398def827bbb90927"
+        "sha256": "936451038bc6325f55d8e53a18da9adeffaa826444dc2cf54aa954798da823fe"
       },
       {
         "label": "Every table by section",
@@ -78699,7 +79301,7 @@
           "ai-chip-posts"
         ],
         "bytes": 59947,
-        "sha256": "91b86a8b236c7eb8ef842004c34f9157280b690086dafb75d382e0420fec5a99"
+        "sha256": "9c16b43718d5396089e3b8dceffedcf7e33fdaf51a5a79ae36f3201f656fa4da"
       },
       {
         "label": "Every table by section",
@@ -78735,11 +79337,7 @@
           "recipients",
           "release",
           "safety",
-          "staff",
-          "state-bills",
-          "statements",
-          "travel",
-          "updates"
+          "staff"
         ],
         "tables": [
           "ai-chip-post-nominations",
@@ -78839,6 +79437,13 @@
           "letters-to-ai-companies-by-signer",
           "defense-bill-ai-amendments-by-sponsor",
           "ai-bill-debate-speakers",
+          "chip-bill-speakers",
+          "chip-bill-praise-and-votes",
+          "chip-votes-of-the-house",
+          "chip-bill-status",
+          "named-bill-testimony",
+          "other-bill-testimony",
+          "ai-hearing-prints-searched",
           "ai-bill-prints",
           "ai-law-sentences",
           "traveling-sentences",
@@ -78925,17 +79530,10 @@
           "metr-companies",
           "metr-unknown",
           "metr-commitments",
-          "staff-moves",
-          "state-ai-measures",
-          "state-ai-measure-reasons",
-          "state-ai-records-by-state",
-          "statements",
-          "funded-travel",
-          "site-updates",
-          "site-corrections"
+          "staff-moves"
         ],
-        "bytes": 59056,
-        "sha256": "660a1d2717d9fe7cc4123bc3e262686adca81b4a8d0ad6dc0a8549b76059aaed"
+        "bytes": 59149,
+        "sha256": "34fc313bcf1592c727c5617184667154dcb33f1e455d4c9b2bd4c1da4499836f"
       },
       {
         "label": "Every table by section",
@@ -78943,9 +79541,20 @@
         "parts": 4,
         "path": "guides/tables-4.md",
         "sections": [
+          "state-bills",
+          "statements",
+          "travel",
+          "updates",
           ""
         ],
         "tables": [
+          "state-ai-measures",
+          "state-ai-measure-reasons",
+          "state-ai-records-by-state",
+          "statements",
+          "funded-travel",
+          "site-updates",
+          "site-corrections",
           "giving-by-category",
           "giving-by-donor",
           "giving-refunds",
@@ -78995,8 +79604,8 @@
           "anthropic-routes",
           "evaluation-records"
         ],
-        "bytes": 14506,
-        "sha256": "3322fa169b9d6c80ab1937235f4bf5fb59850f73f353cfa692e6f26d1632db16"
+        "bytes": 16690,
+        "sha256": "ca04ed1dd847e3bb06c994e90c9ff1fea5a8fafb180d43e2529c1d2b15e76c84"
       }
     ]
   },
@@ -79004,8 +79613,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 94541846,
-    "sha256": "21475c5f30c88849509fa004974f66860b7f6ce1a8cd8ddd6ed83b488eec496b",
+    "bytes": 95463980,
+    "sha256": "7a81db334e90930c1846e4fc8ec2c59b80064edb3bd369608a4a8ce168ed0c45",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

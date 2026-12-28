@@ -12,7 +12,7 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 Question: Do people at OpenAI or at Anthropic give more to federal politics?
 
-In a comparison of 21 employers, donors linked to OpenAI gave $26,534,391.02. Those linked to Anthropic gave $17,450,187.13 and those linked to Google gave $10,321,132.10. Each total reflects personal gifts after matched refunds.
+In a comparison of 21 employers, donors linked to OpenAI gave $26,526,891.02. Those linked to Anthropic gave $17,444,661.48 and those linked to Google gave $10,307,672.10. Each total reflects personal gifts after matched refunds.
 
 - Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
 

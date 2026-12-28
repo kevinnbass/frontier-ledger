@@ -1,35 +1,37 @@
 {
  "card": "state-lawmakers-behind-ai-laws",
  "files_read": {
-  "data/tables/state-ai-law-lawmakers.csv": "232828afaec63377d16c2a0bb1177685fa9315b587512862e8a9f79a346e890b",
-  "data/tables/state-ai-laws.csv": "8df61be3006b57ccb8b132773c92027858a9f0452526ff7a49e284d7b40040bc",
-  "data/tables/state-ai-law-sponsor-groups.csv": "dab6370c39d9772f98de03e16aec0d7e0347365c25a4536393333a72e4e5146d",
-  "data/tables/state-ai-law-sponsors.csv": "63077039064ee724ea7bfb92d3a42398dc7d6aeb02d48956602a82c193344e66"
+  "data/tables/state-ai-law-lawmakers.csv": "aac05797c514cb8d92a8efb7c930f1662cd127f5f23ce252911c187d06dcd08e",
+  "data/tables/state-ai-laws.csv": "11e4dacb3c4744eb6d36283ce3d0c0de40a7603ff07df266057d854e11c340af",
+  "data/tables/state-ai-law-sponsor-groups.csv": "3e6c6e02eeb14da9850f283ead1502ee6a9c08ae9cf35fb0c83d6cd78a1d3534",
+  "data/tables/state-ai-law-sponsors.csv": "c86c1d020be64da695833f76fe6fe556be1df7029bf4e0b88a330c463360451e"
  },
  "texts": [
   "State AI laws",
-  "Katie Hester of Maryland is first sponsor of seven state AI laws, the most",
-  "7",
-  "of the 375 state AI laws on this site’s list name Hester first",
+  "Katie Hester of Maryland is first sponsor of eight state AI laws, the most",
+  "8",
+  "of the 404 state AI laws on this site’s list name Hester first",
   "State AI laws by first sponsor, five or more",
   "Katie Hester, Maryland (D)",
+  "8",
+  "Marc Berman, California (D)",
   "7",
+  "Kristen Gonzalez, New York (D)",
+  "6",
   "Rebecca Bauer-Kahan, California (D)",
   "6",
   "Josh Becker, California (D)",
   "5",
-  "Kristen Gonzalez, New York (D)",
-  "5",
   "Steve Padilla, California (D)",
   "5",
-  "Bills and pages of the legislatures, read by Dec. 25, 2026. Of all 375, Democrats are first sponsors of 226, Republicans of 117, committees of 26.",
+  "Bills and pages of the legislatures, read by Dec. 27, 2026. Of all 404, Democrats are first sponsors of 243, Republicans of 122, committees of 30.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "h": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "state-ai-law-lawmakers",
    "rows": [
     "maryland-katie-hester"
@@ -37,9 +39,9 @@
    "arithmetic": "sum of laws over rows where {\"lawmaker_id\": \"maryland-katie-hester\"}"
   },
   "h_w": {
-   "value": 7,
+   "value": 8,
    "format": "words",
-   "shown": "seven",
+   "shown": "eight",
    "source": "state-ai-law-lawmakers",
    "rows": [
     "maryland-katie-hester"
@@ -47,9 +49,9 @@
    "arithmetic": "sum of laws over rows where {\"lawmaker_id\": \"maryland-katie-hester\"}"
   },
   "laws": {
-   "value": 375,
+   "value": 404,
    "format": "int",
-   "shown": "375",
+   "shown": "404",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"
@@ -57,9 +59,9 @@
    "arithmetic": "sum of ai_laws over rows where {\"group\": \"All\"}"
   },
   "d": {
-   "value": 226,
+   "value": 243,
    "format": "int",
-   "shown": "226",
+   "shown": "243",
    "source": "state-ai-law-sponsor-groups",
    "rows": [
     "Democratic"
@@ -67,9 +69,9 @@
    "arithmetic": "sum of laws over rows where {\"sponsor_group\": \"Democratic\"}"
   },
   "r": {
-   "value": 117,
+   "value": 122,
    "format": "int",
-   "shown": "117",
+   "shown": "122",
    "source": "state-ai-law-sponsor-groups",
    "rows": [
     "Republican"
@@ -77,9 +79,9 @@
    "arithmetic": "sum of laws over rows where {\"sponsor_group\": \"Republican\"}"
   },
   "com": {
-   "value": 26,
+   "value": 30,
    "format": "int",
-   "shown": "26",
+   "shown": "30",
    "source": "state-ai-law-sponsor-groups",
    "rows": [
     "Committee"
@@ -87,24 +89,38 @@
    "arithmetic": "sum of laws over rows where {\"sponsor_group\": \"Committee\"}"
   },
   "read": {
-   "value": "2026-12-25",
+   "value": "2026-12-27",
    "format": "date",
-   "shown": "Dec. 25, 2026",
+   "shown": "Dec. 27, 2026",
    "source": "state-ai-law-sponsors",
    "rows": [
     "md-2024-SB818",
+    "md-2025-SB360",
     "md-2025-SB705",
     "md-2025-SB655",
     "md-2026-SB141",
     "md-2026-SB8",
     "md-2026-SB597",
     "md-2026-SB720",
+    "ca-20192020-AB602",
+    "ca-20192020-AB730",
+    "ca-20212022-AB972",
+    "ca-20232024-AB2655",
+    "ca-20232024-AB1831",
+    "ca-20232024-AB2876",
+    "ca-20252026-AB686",
     "ca-20232024-AB1836",
     "ca-20232024-AB1008",
     "ca-20232024-AB2885",
     "ca-20252026-AB621",
     "ca-20252026-AB1405",
     "ca-20252026-AB2504",
+    "ny-20232024-S9678",
+    "ny-20232024-S7543",
+    "ny-20252026-S822",
+    "ny-20252026-S7599",
+    "ny-20252026-S8831",
+    "ny-20252026-S9051",
     "ca-20232024-SB942",
     "ca-20232024-SB1120",
     "ca-20232024-SB1288",
@@ -115,11 +131,10 @@
     "ca-20252026-SB243",
     "ca-20252026-SB1119",
     "ca-20252026-SB867",
-    "ny-20232024-S7543",
-    "ny-20252026-S822",
-    "ny-20252026-S7599",
-    "ny-20252026-S8831",
-    "ny-20252026-S9051",
+    "ca-20232024-AB2839",
+    "ca-20252026-AB723",
+    "ca-20252026-AB502",
+    "ca-20252026-AB2025",
     "co-2024-SB205",
     "co-2025-SB288",
     "co-2025s1-SB4",
@@ -132,18 +147,15 @@
     "ny-20252026-S8828",
     "ny-20252026-S9408",
     "ny-20252026-S6954",
-    "ca-20232024-AB2839",
-    "ca-20252026-AB723",
-    "ca-20252026-AB502",
-    "ca-20232024-AB2655",
-    "ca-20232024-AB1831",
-    "ca-20232024-AB2876",
     "de-20232024-HB333",
     "de-20232024-HB353",
     "de-20252026-HB16",
     "il-2019-HB2557",
     "il-20212022-HB53",
     "il-20232024-HB3773",
+    "mi-20232024-HB5141",
+    "mi-20232024-HB5144",
+    "mi-20252026-HB4048",
     "ri-2024-SB2500",
     "ri-2025-SB1039",
     "ri-2025-SB816",
@@ -153,6 +165,8 @@
     "wa-20232024-HB1999",
     "wa-20252026-SB5395",
     "wa-20252026-SB5105",
+    "ca-20232024-SB926",
+    "ca-20232024-SB1381",
     "ca-20252026-SB1050",
     "ca-20252026-SB1111",
     "ca-20252026-AB853",
@@ -185,8 +199,6 @@
     "me-20252026-LD2082",
     "md-2024-SB1068",
     "md-2026-SB114",
-    "mi-20232024-HB5141",
-    "mi-20252026-HB4048",
     "mt-2025-HB513",
     "mt-2025-HB514",
     "ny-20232024-S9832",
@@ -206,7 +218,6 @@
     "va-2025-HB1642",
     "va-2026-HB797",
     "al-2024-HB172",
-    "ca-20232024-SB1381",
     "ca-20252026-SB503",
     "ca-20232024-AB2602",
     "ca-20232024-SB896",
@@ -230,6 +241,7 @@
     "co-2024-HB1468",
     "co-2022-SB113",
     "co-2025-HB1153",
+    "co-2024-SB11",
     "co-2026-HB1195",
     "co-2021-SB169",
     "co-2025-SB240",
@@ -251,14 +263,18 @@
     "me-20252026-LD109",
     "md-2025-HB738",
     "md-2026-SB770",
+    "md-2025-SB294",
     "md-2025-HB956",
     "md-2024-SB541",
     "md-2026-HB1473",
     "md-2024-HB1390",
     "md-2023-HB622",
+    "md-2024-HB567",
     "md-2025-HB1316",
     "md-2025-HB820",
+    "mi-20232024-HB5145",
     "mn-20252026-HF3699",
+    "mn-20252026-HF1606",
     "mn-20232024-HF1370",
     "mt-2025-SB25",
     "mt-2025-SB413",
@@ -267,9 +283,11 @@
     "nh-2024-HB1596",
     "nh-2024-HB1319",
     "nh-2024-HB1688",
+    "nj-20262027-A4085",
     "nj-20242025-A3540",
     "nj-20242025-S3432",
     "nj-20242025-A5264",
+    "nj-20262027-A3497",
     "nm-2025-HB178",
     "nm-2024-HB182",
     "nm-2025-HB20",
@@ -314,6 +332,7 @@
     "va-2025-HB2124",
     "va-2026-HB1186",
     "va-2026-SB394",
+    "wa-20252026-HB1205",
     "wa-20252026-HB1170",
     "wa-20232024-SB5152",
     "wa-20232024-SB5838",
@@ -322,29 +341,31 @@
    "arithmetic": "largest of read_on over rows where {\"sponsor_group\": \"Democratic\"}"
   },
   "n": {
-   "value": 5,
+   "value": 6,
    "format": "int",
-   "shown": "5",
+   "shown": "6",
    "source": "state-ai-law-lawmakers",
    "rows": [
     "maryland-katie-hester",
+    "california-marc-berman",
+    "new-york-kristen-gonzalez",
     "california-rebecca-bauer-kahan",
     "california-josh-becker",
-    "new-york-kristen-gonzalez",
     "california-steve-padilla"
    ],
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 28,
+   "value": 37,
    "format": "int",
-   "shown": "28",
+   "shown": "37",
    "source": "state-ai-law-lawmakers",
    "rows": [
     "maryland-katie-hester",
+    "california-marc-berman",
+    "new-york-kristen-gonzalez",
     "california-rebecca-bauer-kahan",
     "california-josh-becker",
-    "new-york-kristen-gonzalez",
     "california-steve-padilla"
    ],
    "arithmetic": "sum of laws over all rows"
@@ -360,9 +381,9 @@
    "arithmetic": "column card_label of rank 1 by laws, descending"
   },
   "bar1.value": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "state-ai-law-lawmakers",
    "rows": [
     "maryland-katie-hester"
@@ -370,6 +391,46 @@
    "arithmetic": "column laws"
   },
   "bar2.label": {
+   "value": "Marc Berman, California (D)",
+   "format": "raw",
+   "shown": "Marc Berman, California (D)",
+   "source": "state-ai-law-lawmakers",
+   "rows": [
+    "california-marc-berman"
+   ],
+   "arithmetic": "column card_label of rank 2 by laws, descending"
+  },
+  "bar2.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "state-ai-law-lawmakers",
+   "rows": [
+    "california-marc-berman"
+   ],
+   "arithmetic": "column laws"
+  },
+  "bar3.label": {
+   "value": "Kristen Gonzalez, New York (D)",
+   "format": "raw",
+   "shown": "Kristen Gonzalez, New York (D)",
+   "source": "state-ai-law-lawmakers",
+   "rows": [
+    "new-york-kristen-gonzalez"
+   ],
+   "arithmetic": "column card_label of rank 3 by laws, descending"
+  },
+  "bar3.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "state-ai-law-lawmakers",
+   "rows": [
+    "new-york-kristen-gonzalez"
+   ],
+   "arithmetic": "column laws"
+  },
+  "bar4.label": {
    "value": "Rebecca Bauer-Kahan, California (D)",
    "format": "raw",
    "shown": "Rebecca Bauer-Kahan, California (D)",
@@ -377,9 +438,9 @@
    "rows": [
     "california-rebecca-bauer-kahan"
    ],
-   "arithmetic": "column card_label of rank 2 by laws, descending"
+   "arithmetic": "column card_label of rank 4 by laws, descending"
   },
-  "bar2.value": {
+  "bar4.value": {
    "value": 6,
    "format": "int",
    "shown": "6",
@@ -389,7 +450,7 @@
    ],
    "arithmetic": "column laws"
   },
-  "bar3.label": {
+  "bar5.label": {
    "value": "Josh Becker, California (D)",
    "format": "raw",
    "shown": "Josh Becker, California (D)",
@@ -397,9 +458,9 @@
    "rows": [
     "california-josh-becker"
    ],
-   "arithmetic": "column card_label of rank 3 by laws, descending"
+   "arithmetic": "column card_label of rank 5 by laws, descending"
   },
-  "bar3.value": {
+  "bar5.value": {
    "value": 5,
    "format": "int",
    "shown": "5",
@@ -409,27 +470,7 @@
    ],
    "arithmetic": "column laws"
   },
-  "bar4.label": {
-   "value": "Kristen Gonzalez, New York (D)",
-   "format": "raw",
-   "shown": "Kristen Gonzalez, New York (D)",
-   "source": "state-ai-law-lawmakers",
-   "rows": [
-    "new-york-kristen-gonzalez"
-   ],
-   "arithmetic": "column card_label of rank 4 by laws, descending"
-  },
-  "bar4.value": {
-   "value": 5,
-   "format": "int",
-   "shown": "5",
-   "source": "state-ai-law-lawmakers",
-   "rows": [
-    "new-york-kristen-gonzalez"
-   ],
-   "arithmetic": "column laws"
-  },
-  "bar5.label": {
+  "bar6.label": {
    "value": "Steve Padilla, California (D)",
    "format": "raw",
    "shown": "Steve Padilla, California (D)",
@@ -437,9 +478,9 @@
    "rows": [
     "california-steve-padilla"
    ],
-   "arithmetic": "column card_label of rank 5 by laws, descending"
+   "arithmetic": "column card_label of rank 6 by laws, descending"
   },
-  "bar5.value": {
+  "bar6.value": {
    "value": 5,
    "format": "int",
    "shown": "5",

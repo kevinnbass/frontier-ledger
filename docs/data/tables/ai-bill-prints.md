@@ -4,7 +4,7 @@ Table `ai-bill-prints` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One version of a bill or resolution that names AI in at least one of its versions.
 
-Note: Versions only: single amendments, adopted or failed, are left out. Days are those of the step that made the version, from a table read against the records; a blank day is not proven. Where the order of the versions is proven, each row adds up: ai_sentences of the version before, plus came_in, came_back, had_no_ai_word, from_earlier_sentences and older_law, less went_out, lost_ai_word and into_other_sentences, is ai_sentences. Where it is not proven these columns are blank.
+Note: Versions only: single amendments, adopted or failed, are left out. Text struck out in a print of Congress is not counted, by the marks in the official file. Days are those of the step that made the version, from a table read against the records; a blank day is not proven. Where the order of the versions is proven, each row adds up: ai_sentences of the version before, plus came_in, came_back, had_no_ai_word, from_earlier_sentences and older_law, less went_out, lost_ai_word and into_other_sentences, is ai_sentences. Where it is not proven these columns are blank.
 
 - Rows: 7736
 - CSV: [ai-bill-prints.csv](ai-bill-prints.csv)

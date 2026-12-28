@@ -1,8 +1,8 @@
 {
  "card": "ai-company-employees-giving-since-2016",
  "files_read": {
-  "data/tables/employer-giving-by-election.md": "d48fa0eebb42c2fe2911f81de445b4a60b761361c33afd10b43bc385a7bea562",
-  "data/tables/employer-giving-by-election.csv": "eef698ded324d264e07f21748b92d8a98177604776030406cc41a068d125c83f"
+  "data/tables/employer-giving-by-election.md": "6758c15904cbbbfb5d1e92eaf4a67e0ded4a9d8a5a753e57f409a48b014950e3",
+  "data/tables/employer-giving-by-election.csv": "5186114ef0a057db4d73530e554b4345268e87f49b533b12afd0728e05cc5b66"
  },
  "texts": [
   "Giving by employer",
@@ -21,8 +21,8 @@
   "2024",
   "$577,276",
   "2026, not finished",
-  "$43,946,824",
-  "Federal Election Commission, reports received through Dec. 9, 2026. Refunds taken off.",
+  "$43,946,298",
+  "Federal Election Commission, reports received through Dec. 9, 2026. Refunds tied to a counted gift are taken off.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -35,7 +35,7 @@
    "arithmetic": "the one match of /from reports received through (Dec\\. \\d+, \\d{4})/ in data/tables/employer-giving-by-election.md, read as a date"
   },
   "sum_now": {
-   "value": 43946824,
+   "value": 43946298,
    "format": "m1",
    "shown": "$43.9 million",
    "source": "employer-giving-by-election",
@@ -208,9 +208,9 @@
    "arithmetic": "column election_label"
   },
   "bar6.value": {
-   "value": 43946824,
+   "value": 43946298,
    "format": "dollars0",
-   "shown": "$43,946,824",
+   "shown": "$43,946,298",
    "source": "employer-giving-by-election",
    "rows": [
     "openai-2026",

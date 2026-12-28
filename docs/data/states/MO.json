@@ -1,6 +1,10 @@
 {"state": "MO", "name": "Missouri", "page": "https://kevinnbass.github.io/frontier-ledger/states/mo.html", "tables": {
 "state-ai-laws": [
-{"group": "State", "name": "Missouri", "bills_introduced": "44", "ai_laws": "0", "laws_from_an_earlier_text": "0"}
+{"group": "State", "name": "Missouri", "bills_introduced": "70", "ai_laws": "1", "laws_from_an_earlier_text": "0"}
+],
+
+"state-ai-law-sponsors": [
+{"law_id": "mo-2026-SB999", "state": "Missouri", "bill": "SB999", "title": "Modifies provisions relating to vulnerable persons", "law_day": "2026-07-13", "first_sponsor": "Brad Hudson", "sponsor_group": "Republican", "party_as_listed": "Republican", "does": "", "official_url": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2026&billid=290"}
 ],
 
 "state-ai-bills-2027-by-state": [
@@ -90,6 +94,7 @@
 ],
 
 "state-ai-measures": [
+{"measure_key": "mo-2027-HB120", "state": "Missouri", "session": "104th General Assembly, First Regular Session", "session_year": "2027", "number": "HB120", "title": "Creates the \"Artificial Intelligence Data Center Environmental Accountability Act\"", "kind": "Bill", "about": "AI", "status": "Introduced", "last_action_date": "2026-12-01", "read_on": "2026-12-24", "law_number": "", "subjects": "data centers and energy", "broad_act": "no", "counted_as": "mo-2027-HB120", "official_url": "https://documents.house.mo.gov/billtracking/bills271/hlrbillspdf/0608H.01I.pdf", "first_sponsor": "Marty Murray"},
 {"measure_key": "mo-2026-HB2239", "state": "Missouri", "session": "2026 Regular Session", "session_year": "2026", "number": "HB2239", "title": "Creates the Artificial Intelligence Data Center Environmental Accountability Act", "kind": "Bill", "about": "AI", "status": "Did not pass", "last_action_date": "2026-05-15", "read_on": "2026-12-23", "law_number": "", "subjects": "data centers and energy", "broad_act": "no", "counted_as": "mo-2026-HB2239", "official_url": "https://www.house.mo.gov/BillContent.aspx?bill=HB2239&year=2026&code=R&style=new", "first_sponsor": "Marty Murray"}
 ],
 

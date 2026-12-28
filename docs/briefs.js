@@ -953,4 +953,13 @@ ANALYSES_SHEETS.push(
   ["defense-bill-ai-amendments-by-sponsor", "Amendments to the defense bill that name AI, by member", "One amendment that names AI, offered to a yearly defense bill, and one member who filed or joined it."],
   ["ai-bill-debate-speakers", "Who spoke in House debates on AI bills", "One House debate before a vote on a bill about AI or chip exports and one member who spoke."],
   ["member-at-a-glance", "Members at a glance", "One sitting member of Congress and one kind of record on AI, as one sentence with its count and days."]);
+// From analyses_words44.py.
+ANALYSES_SHEETS.push(
+  ["chip-bill-speakers", "Sponsors of chip export bills who spoke about them", "One House member who had signed a chip export bill and spoke about one, with their votes on two bills in December 2026."],
+  ["chip-bill-praise-and-votes", "Statements for chip export bills and later votes", "One statement by a House member for a chip export bill, with the member’s votes on two bills in December 2026."],
+  ["chip-votes-of-the-house", "Two House votes in December 2026, by party", "One party and one pair of votes: the defense bill on December 16 and the chip bill on December 21, 2026."],
+  ["chip-bill-status", "Status of the chip export bill", "What the official record of the chip export bill S. 6088 showed on the day it was read: before the President, signed, law without a signature or vetoed."],
+  ["named-bill-testimony", "Witnesses who asked for a named AI bill", "One request by a hearing witness that Congress pass a named AI bill."],
+  ["other-bill-testimony", "Witnesses who asked for a named bill on another subject", "One witness at a searched AI or chip hearing who asked Congress to pass a named bill that is not in the table ai-bills."],
+  ["ai-hearing-prints-searched", "Printed AI and chip hearings searched", "One AI or chip hearing since 2021 with an official printed record, searched for requests to pass a named AI bill."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

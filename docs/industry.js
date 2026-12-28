@@ -336,7 +336,7 @@ const indPledge=c=>{
   const rows=c.key==='anthropic'?other.filter(r=>r.source==='pledge'):[],paid=rows.length?unique(indT('ai-committee-donors').filter(r=>r.donor===rows[0].recipient).map(r=>r.committee)):[];
   return {rows,text:paid.length?`${rows[0].name.replace(/ PBC$/,'')} announced ${indRoundBig(sum(rows))} for the nonprofit ${rows[0].recipient}, which gave to ${numberWord(paid.length)} of these committees. The filings do not trace the money.`:''};
 };
-const indPac=c=>c.emp?indCents(empData().byEmployer.find(r=>r.employer_key===c.emp&&r.category==='company_pac')?.dollars_usd)||0:0;
+const indPac=c=>c.emp?indCents(empData().byEmployer.find(r=>r.employer_key===c.emp&&r.category==='company_pac')?.counted_once_usd)||0:0;
 const indContractNotes=c=>{
   const a=c.facts.agency[0],big=a.scope!=='AI-first company',cer=indCerner(c),names=unique((indBeside().recipients[c.con]||[]).map(r=>r.name.replace(/\.$/,'')));
   return [c.con===c.name?'':`Only ${c.con} is counted, not the rest of ${c.name}.`,
