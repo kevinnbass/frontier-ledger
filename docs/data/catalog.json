@@ -17725,11 +17725,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "dc5f274a843583fe1c7988a3300b53490ad9d7366e98ae1f8ded6428df9c3914",
+  "data_sha256": "3ba4e437eca872e40d5e844ee4e1da389c9cffa64e2ab72167294b3edad57dae",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 13190385,
-    "sha256": "706ba389cdd1816ab2e0ba8a52704fbb33a33f46e7cca5f7fc084d9fdd7cc964"
+    "bytes": 13204104,
+    "sha256": "3ab29832dc179f36b16e0617420748714210c1c67f7fe012d2ff8fd9ad6fef7a"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -18866,8 +18866,8 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite",
-    "bytes": 103522304,
-    "sha256": "868e2aa1f693c99c513408019d9779a5adc5b36aabbec2f32bb13dd91de46898",
+    "bytes": 103636992,
+    "sha256": "a8f82324243c111e086395ae58cffa2e4adf21ac8d398a368a6dd735e2be7de2",
     "note": "Every table of data/tables in one SQLite file, under its name with - made _. Four more tables describe them: _about (the site, its address and its sources), _tables, _columns and _joins (as in this catalog)."
   },
   "pages": {
@@ -75448,8 +75448,8 @@
       "path": "data/tables/ai-company-party-group-gifts.csv",
       "about": "data/tables/ai-company-party-group-gifts.md",
       "rows": 452,
-      "bytes": 103010,
-      "sha256": "855f35ac42314b118de02a0fd090505b231a16bf86b87c279adbd864b93055b9",
+      "bytes": 103154,
+      "sha256": "cd929f57812e9791935b723b517657efaedbbaaa1042bfcb32a1c61be5f27458",
       "key": [
         "entry_id"
       ],
@@ -75526,7 +75526,7 @@
         {
           "name": "giver_open",
           "type": "string",
-          "meaning": "Why the giver is not settled. Blank for all other gifts."
+          "meaning": "What is unusual about the giver’s address: why the giver is not settled, or on what ground the gift counts. Blank for all other gifts."
         },
         {
           "name": "source_url",
@@ -75544,8 +75544,8 @@
       "path": "data/tables/ai-company-party-group-totals.csv",
       "about": "data/tables/ai-company-party-group-totals.md",
       "rows": 34,
-      "bytes": 3549,
-      "sha256": "2c12dfb2a11d0aa7078cb4bb9c17cb74175fb810f55f144d037dc989a1ddc43b",
+      "bytes": 3530,
+      "sha256": "e864bf8cdb1a25b48e09c41bfd414e4aa09313d0e7a1c9ddc34bf74980b6c93f",
       "key": [
         "company"
       ],
@@ -75607,7 +75607,7 @@
           "meaning": "From Meta to three of its own groups, those that report to the IRS, after money paid back. Its group for California is not in it. Not in the party sums."
         }
       ],
-      "note": "There may be more in every sum. Seven gifts whose giver is not settled stand apart: see counted in the table of gifts. Do not add them to the tables of company gifts in single states."
+      "note": "There may be more in every sum. Three gifts whose giver is not settled stand apart: see counted in the table of gifts. Do not add them to the tables of company gifts in single states."
     },
     {
       "name": "meta-state-groups-money",
@@ -75739,6 +75739,119 @@
         }
       ],
       "note": "In no sum of the companies’ gifts. Who gave the nonprofits the money is not in the file. The list may miss nonprofits."
+    },
+    {
+      "name": "inside-ai-law-prints",
+      "title": "AI laws, version by version",
+      "one_row_is": "One version of a state AI law on its way through the legislature, from the first draft to the law.",
+      "page": "inside",
+      "path": "data/tables/inside-ai-law-prints.csv",
+      "about": "data/tables/inside-ai-law-prints.md",
+      "rows": 481,
+      "bytes": 93675,
+      "sha256": "82682193024caccca951c43cefdefa678533f2b34c55d339c56b7d23c44955c3",
+      "key": [
+        "row_key"
+      ],
+      "joins": [
+        {
+          "columns": [
+            "bill_key"
+          ],
+          "table": "state-ai-measures",
+          "to": [
+            "measure_key"
+          ],
+          "matched": 481,
+          "unmatched": 0,
+          "note": "The law in the state list."
+        },
+        {
+          "columns": [
+            "bill_key"
+          ],
+          "table": "ai-law-first-versions",
+          "to": [
+            "bill_key"
+          ],
+          "matched": 454,
+          "unmatched": 27,
+          "note": "Four of the laws are not in that table. It counts sentences on AI only, by another rule."
+        }
+      ],
+      "columns": [
+        {
+          "name": "row_key",
+          "type": "id",
+          "meaning": "Key of the bill and number of the version."
+        },
+        {
+          "name": "bill_key",
+          "type": "string",
+          "meaning": "Key of the bill: state, session and number."
+        },
+        {
+          "name": "print",
+          "type": "integer",
+          "meaning": "Number of the version, in order of its day. 1 is the first draft held here."
+        },
+        {
+          "name": "prints",
+          "type": "integer",
+          "meaning": "Versions of this bill held here."
+        },
+        {
+          "name": "label",
+          "type": "string",
+          "meaning": "What the state calls this version, shortened."
+        },
+        {
+          "name": "print_day",
+          "type": "date",
+          "meaning": "Day of the version."
+        },
+        {
+          "name": "passages",
+          "type": "integer",
+          "meaning": "Sentences and numbered parts of the bill’s own text with five words or more, older law that the bill reprints included. Crossed-out words are left out."
+        },
+        {
+          "name": "in_first_draft",
+          "type": "integer",
+          "meaning": "Of these passages, how many have at least half of their runs of five words in the first draft."
+        },
+        {
+          "name": "word_for_word",
+          "type": "integer",
+          "meaning": "Of these passages, how many have all of their runs of five words in the first draft."
+        },
+        {
+          "name": "naming_ai",
+          "type": "integer",
+          "meaning": "Passages with a word for AI or one of its uses. Found by a word search that can miss some."
+        },
+        {
+          "name": "naming_ai_in_first_draft",
+          "type": "integer",
+          "meaning": "Of the passages that name AI, how many stood in the first draft."
+        },
+        {
+          "name": "new_in_this_print",
+          "type": "integer",
+          "meaning": "Passages that stand in no earlier version. Blank for the first draft."
+        },
+        {
+          "name": "cut_since_last_print",
+          "type": "integer",
+          "meaning": "Passages of the version before that do not stand in this one. Blank for the first draft."
+        },
+        {
+          "name": "print_url",
+          "type": "url",
+          "meaning": "Address of the version at the state, or of a saved copy."
+        }
+      ],
+      "note": "State laws on this site’s list of AI laws with at least four dated versions of the whole bill, no large acts. A passage stands in the first draft when at least half of its runs of five words stand there. Older law that a bill reprints counts too. It does not show who asked for a change."
     },
     {
       "name": "data-center-votes",
@@ -94496,9 +94609,9 @@
       "page": "organizations",
       "path": "data/tables/organizations.csv",
       "about": "data/tables/organizations.md",
-      "rows": 140,
-      "bytes": 48920,
-      "sha256": "b780b4d80bd004c5a1ddbcb77104fe629c41666a0f1dbcdbde82b3575ba09f52",
+      "rows": 141,
+      "bytes": 49330,
+      "sha256": "20fac91778713d858467f40afcc4f5185aa2b056774295d4d33778fc68460c60",
       "key": [
         "organization_id"
       ],
@@ -95674,9 +95787,9 @@
       "page": null,
       "path": "data/tables/state-gifts.csv",
       "about": "data/tables/state-gifts.md",
-      "rows": 572,
-      "bytes": 259172,
-      "sha256": "e64e9ff446c1de058af8cff1e7ed07238ea68e90206eb97676c023129b184327",
+      "rows": 576,
+      "bytes": 260491,
+      "sha256": "a95e377c1158b8859396babe55c79efa057eeaff9d9db47b0f9e909a7bdcc98a",
       "key": [
         "row"
       ],
@@ -95689,7 +95802,7 @@
           "to": [
             "organization_id"
           ],
-          "matched": 15,
+          "matched": 19,
           "unmatched": 0
         }
       ],
@@ -95702,7 +95815,7 @@
         {
           "name": "source",
           "type": "string",
-          "meaning": "Who gave: Individuals, Company, or Texas PAC. Not in the table: four gifts, $1,135,000 in all, that GOPAC reports in 2026 from a giver named Anthropic at an address in Tallahassee, Fla. The other national groups list the company in San Francisco. Also not in it: $75,000 of Sept. 28, 2026, that ActBlue took in from Anthropic. Its report does not name the final receiver."
+          "meaning": "Who gave: Individuals, Company, or Texas PAC. Since Dec. 29, 2026 the table holds four gifts, $1,135,000 in all, that GOPAC reports in 2026 from a giver named Anthropic at an address in Tallahassee, Fla. The other national groups list the company in San Francisco. Not in it: $75,000 of Sept. 28, 2026, that ActBlue took in from Anthropic. Its report does not name the final receiver."
         },
         {
           "name": "category",
@@ -96412,8 +96525,8 @@
       "path": "data/tables/site-updates.csv",
       "about": "data/tables/site-updates.md",
       "rows": 241,
-      "bytes": 63667,
-      "sha256": "b0a8caf50fa8ed4db43f047b972fb5b8d057e140d17b2c89d8bb197dcee00aaa",
+      "bytes": 63947,
+      "sha256": "35785db1763c43788d93c4fb9b07eb51a698d6a1cd239b53060f4eec02696a57",
       "key": [
         "page_key"
       ],
@@ -96464,9 +96577,9 @@
       "page": "updates",
       "path": "data/tables/site-corrections.csv",
       "about": "data/tables/site-corrections.md",
-      "rows": 830,
-      "bytes": 427153,
-      "sha256": "a0e701701171aa11bf97b88f23046d34e3de03b45ee6b088977a616014ab584b",
+      "rows": 841,
+      "bytes": 435339,
+      "sha256": "79040c47dd0b53bd2b648184642c64bb0a70085ea6e4a1364215138ab40b628b",
       "key": [
         "page_address",
         "what_it_said"
@@ -96586,7 +96699,7 @@
       "directory-tables-3.html"
     ],
     "sha256": {
-      "directory.html": "bb73f2d11671cb29c509db9b3112d414e12a50bc934b56b173f7e28d45580cc8",
+      "directory.html": "8a473f5783715b6739626bf2d2138a3647cfe083fe0178c5edcfc3b345f1443a",
       "directory-members.html": "0cfe723ef6d7d75271999b0883f4e2df4cf1f51bb1ceb52a48b751497dfa43a8",
       "directory-members-2.html": "67bb97d13cd2b586314ef74ba44fcd806cf2d805fe3d5644c898817eade1f140",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -96615,7 +96728,7 @@
       "directory-statements.html": "1862c84bc6e119a445125d829e686f0868bce6b3ab9a2dd36b301a06e5576218",
       "directory-statements-2.html": "c15866c57041aca2bae56c5119e64a8ae104fa24fd1266b8182593e081e6f34a",
       "directory-letters.html": "0faa272a31b68470df66b526a9c64d96f220011e157c5f598a1e6a6ef6a5ade0",
-      "directory-organizations.html": "f6df8ac2591f2b615dc75fa4e27dd6ec34cc56c066c0b182c4a71e652993a370",
+      "directory-organizations.html": "8876ac561bbf9150bb6d6896ca4218b687e91721648254055fb14ed753ce71ea",
       "directory-companies.html": "d4b87e848d9a825f671c8d8bc7ecfdc55a85bd313bcb5dbbbffa68233fa6bdd4",
       "directory-background.html": "36cb25909ba4c3644f50f7ddf8ea901bc27c4c648ca354308a898d3bd70a142d",
       "directory-background-2.html": "b22aef166464b4819896d7e48c4758b0f63c7e74e150c33ec9d975fbae137cd2",
@@ -96625,14 +96738,14 @@
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
       "directory-analysis.html": "8b1ec20bdd7ca28ae80e12b51d8a96c82ac73e5708c91913310a2db3687c4f86",
-      "directory-analysis-2.html": "a45593c0f5057ba463d0b0fc13ecc773029de7b5b4dee95f04c762000e04272d",
+      "directory-analysis-2.html": "353ce0bbc875967e3c8940857b438e18cd64193b75fac8e1069c260dcdf3a78b",
       "directory-analysis-3.html": "58b62af5fd175e1f892fd46194a53ff4bfb0620076d4ab450a919dbdefc0a8b0",
       "directory-analysis-4.html": "873cfcdaf731eea18d40210a558f5536660223c43142519532d9da47c91fe9e9",
       "directory-cards.html": "946d3857a7433217ae01618aea4447218cba62db6172022ad07151958e6e5aa2",
       "directory-pages.html": "f290e14ae0378efbd7f1a15eff9fb730df025bc87bcf29fbc572ea7f60e0a5b9",
       "directory-tables.html": "bf79f9aeee06bba42ecdc6bc3ecc7151609187db8c1b9c90d5551ccfd82cbb11",
       "directory-tables-2.html": "acd83e6791f16bf4e5999ee93a2d4edade917fbdedeca9322e4e3fb39b36f03b",
-      "directory-tables-3.html": "34468b512246ce49c453a6d00de47cfc0d46789b650c0997a7770cf7ab7261ab"
+      "directory-tables-3.html": "a15fb27275dadf286e369346488321803f3ae5d4989d4fbd0bc306281840ba8a"
     }
   },
   "profiles": {
@@ -97217,8 +97330,8 @@
           "house-china-huang-interview",
           "house-china-huang-interview-record"
         ],
-        "bytes": 35828,
-        "sha256": "fe9be640c5eefb0c56e600a8423378c8284762fef715b87c05ddc49609922209"
+        "bytes": 35734,
+        "sha256": "4b0dfc955e627a9bc26c0deaed4e3b8f01cc6da50ba14dc5a8402e8bf2d66bf7"
       },
       {
         "subject": "lobbying",
@@ -98010,7 +98123,7 @@
     ]
   },
   "table_guide": {
-    "count": 767,
+    "count": 768,
     "note": "Every table once, under the section of the site that shows it, with what one row is, its row count and addresses. A section is the first part of a table’s page; the empty name holds the study tables shown inside analysis pages.",
     "files": [
       {
@@ -98217,7 +98330,7 @@
           "ai-company-offices-as-printed"
         ],
         "bytes": 59691,
-        "sha256": "0be953da986d79d6890f53beea4ce4c9c8067d17e120c02f053217222adff350"
+        "sha256": "7154190282584737641822f2b7525979c2f60e35e7a47ec4abf865e4544f4263"
       },
       {
         "label": "Every table by section",
@@ -98424,7 +98537,7 @@
           "nyc-council-ai-bills"
         ],
         "bytes": 59823,
-        "sha256": "87d6e62aaf06612012a55947c901ee57c67858a2534567b07ba744d7ad4f2d7c"
+        "sha256": "83b75b6468c1066b02dc3ac583ab1375b1a890b96e8ccbff25067346cb758af2"
       },
       {
         "label": "Every table by section",
@@ -98632,7 +98745,7 @@
           "state-ai-lists"
         ],
         "bytes": 59786,
-        "sha256": "ceb76ec3f6171a0686db9407b796030c0de9ca722b5d03bc84b8510b715dda7a"
+        "sha256": "954e45694d664489c56f17920f2bcb6fdee40a1840064276f10111f55b1a72ee"
       },
       {
         "label": "Every table by section",
@@ -98651,6 +98764,7 @@
           "funds",
           "government",
           "industry",
+          "inside",
           "kinds",
           "ledger",
           "letters",
@@ -98754,6 +98868,7 @@
           "money-by-month",
           "average-per-donor",
           "two-companies-by-member",
+          "inside-ai-law-prints",
           "records-in-full",
           "contributions",
           "anthropic-gifts-by-route",
@@ -98862,8 +98977,8 @@
           "anthropic-routes",
           "evaluation-records"
         ],
-        "bytes": 54388,
-        "sha256": "f03ea5a918dd1cf1426b1f2e23c747946a26e49ed1ed733e5ed21a9cd8421b53"
+        "bytes": 54722,
+        "sha256": "3b96486d9b9bc65835a58da47b3efcd0f9051eab35a2bbb40c69a6f6c567eb2a"
       }
     ]
   },
@@ -98871,8 +98986,8 @@
     "path": "data/political-records.json",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 103133619,
-    "sha256": "f4d7c68590b99108ceb3e1e834a5f43fa9b600eeb73cfe6d5e24fd23929d530a",
+    "bytes": 103241320,
+    "sha256": "cd8cddc9671269d84446c9c3968136d67c18a5377381be2d1c413ea1749f4c16",
     "note": "Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates."
   }
 }

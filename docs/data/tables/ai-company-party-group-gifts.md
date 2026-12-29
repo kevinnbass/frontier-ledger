@@ -35,7 +35,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | group_ein | id | Tax number of the group. |
 | report | id | Number of the group’s report, Form 8872. |
 | counted | string | yes: in the sums for its side and company. no: in no sum, because the giver is not settled. |
-| giver_open | string | Why the giver is not settled. Blank for all other gifts. |
+| giver_open | string | What is unusual about the giver’s address: why the giver is not settled, or on what ground the gift counts. Blank for all other gifts. |
 | source_url | url | IRS download page. After the # sign: the numbers of the report and the entry. |
 
 ## Rows

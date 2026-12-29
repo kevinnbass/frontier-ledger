@@ -6,7 +6,7 @@ One row is: One organization in the site's directory, with its note and the stud
 
 Note: Keep FEC committee IDs, lobbying IDs and organization keys separate.
 
-- Rows: 140
+- Rows: 141
 - CSV: [organizations.csv](organizations.csv)
 - Key: `organization_id`
 - Shown on the site at: `#/organizations`
@@ -29,7 +29,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 140 rows.
+All 141 rows.
 
 | organization_id | organization | area | context | related | source |
 | --- | --- | --- | --- | --- | --- |
@@ -94,6 +94,7 @@ All 140 rows.
 | goodventures | Good Ventures Foundation | Research funding | Good Ventures is a grantmaking foundation. Its tax returns identify the payee, amount and purpose of grants. Coefficient Giving separately lists awards, sometimes for the same projects. | coefficient \| opaf | https://github.com/kevinnbass/nvidia-doj-letter-network/tree/bc5170103bb10365dc338917e59fa475dc1d3871 |
 | google | Google (Alphabet) | Technology companies | Google and Alphabet appear together in the FRONTIER Act search. The evaluator comparison also tracks Google as a signatory, with a separate entry for work specifically credited to Google DeepMind. |  | https://github.com/kevinnbass/ai-evaluator-ties/tree/78fa9c86b5c0ae9c0e9e086e02bf5db965e5e90d |
 | gdm | Google DeepMind | Technology companies | Google DeepMind develops models including Gemini. The evaluation study identifies work commissioned by the lab and keeps its model records separate from parent-company filings. | google | https://github.com/kevinnbass/ai-evaluator-ties/tree/78fa9c86b5c0ae9c0e9e086e02bf5db965e5e90d |
+| state-521237780 | GOPAC, Inc. | State politics | This national organization supports Republican candidates for state legislature. The state study groups its receipts under section 527 of the tax code. Giving to a national group does not identify an individual campaign as the beneficiary. |  | https://github.com/kevinnbass/anthropic-political-money-and-network/tree/d0b0a88362048bfe745facd6e3ddde09b616a275 |
 | govai | GovAI | Model evaluation | The Centre for the Governance of AI conducts policy research. The study includes its work as a subcontractor in a European evaluation program. A researcher affiliated with GovAI also signed the Nvidia letter. |  | https://github.com/kevinnbass/ai-evaluator-ties/tree/78fa9c86b5c0ae9c0e9e086e02bf5db965e5e90d |
 | grayswan | Gray Swan AI | Model evaluation | OpenAI identified Gray Swan AI as a red team for o1. The record connects the group to testing of a particular model. |  | https://github.com/kevinnbass/ai-evaluator-ties/tree/78fa9c86b5c0ae9c0e9e086e02bf5db965e5e90d |
 | client-74573 | GUARDRAILS ACTION, INC. | Lobbying clients | Port Side Strategies reported opposition to the FRONTIER Act for this advocacy client. Its language is one of the few explicit statements of position in the comparison. |  | https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/blob/4d38614a95f778aabb6dc822adfae0c09779f8a5/figures/ME3-frontier-act-who-named-it/record/clients_naming.tsv |

@@ -6,7 +6,7 @@ One row is: One state-level entry: a company, individual or Texas PAC gift.
 
 Note: State money, grant records, announcements and spending can overlap. Do not add across tables.
 
-- Rows: 572
+- Rows: 576
 - CSV: [state-gifts.csv](state-gifts.csv)
 - Key: `row`
 - Shown on the site at: no page of its own (a study table used inside analysis pages)
@@ -16,7 +16,7 @@ Note: State money, grant records, announcements and spending can overlap. Do not
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| organization_id | organizations | organization_id | 15 | 0 |
+| organization_id | organizations | organization_id | 19 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -25,7 +25,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | type | meaning |
 | --- | --- | --- |
 | date | date | Date of the state-level entry as filed. |
-| source | string | Who gave: Individuals, Company, or Texas PAC. Not in the table: four gifts, $1,135,000 in all, that GOPAC reports in 2026 from a giver named Anthropic at an address in Tallahassee, Fla. The other national groups list the company in San Francisco. Also not in it: $75,000 of Sept. 28, 2026, that ActBlue took in from Anthropic. Its report does not name the final receiver. |
+| source | string | Who gave: Individuals, Company, or Texas PAC. Since Dec. 29, 2026 the table holds four gifts, $1,135,000 in all, that GOPAC reports in 2026 from a giver named Anthropic at an address in Tallahassee, Fla. The other national groups list the company in San Francisco. Not in it: $75,000 of Sept. 28, 2026, that ActBlue took in from Anthropic. Its report does not name the final receiver. |
 | category | string | Kind of state money: state politics, ballot measures, or Section 527. |
 | recipient | string | The recipient as filed. |
 | amount_usd | usd | Amount of the entry as filed; the giver's money, by source. |
@@ -43,7 +43,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 572 rows. The whole table is the CSV.
+First 20 of 576 rows. The whole table is the CSV.
 
 | date | source | category | recipient | amount_usd | organization_id | giver_as_filed | employer_as_filed | register | governor_campaign | company_to_own_pac | office | election | detail | row | added |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

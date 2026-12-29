@@ -6,7 +6,7 @@ One row is: One statement on this site that was wrong after it was published, wi
 
 Note: Numbers that moved because new filings came in are not here. A later update can have changed the new words again. Slips of spelling and layout are left out.
 
-- Rows: 830
+- Rows: 841
 - CSV: [site-corrections.csv](site-corrections.csv)
 - Key: `page_address`, `what_it_said`
 - Shown on the site at: `#/updates`
@@ -31,7 +31,7 @@ No joins are declared for this table.
 
 ## Rows
 
-First 20 of 830 rows. The whole table is the CSV.
+First 20 of 841 rows. The whole table is the CSV.
 
 | date_corrected | page_title | page_address | what_it_said | what_it_says_now | why | source | first_published |
 | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1063,6 +1063,7 @@ capitol-ledger-ai-company-party-group-gifts.csv  452 rows
 capitol-ledger-ai-company-party-group-totals.csv  34 rows
 capitol-ledger-meta-state-groups-money.csv  21 rows
 capitol-ledger-ai-policy-nonprofit-gifts.csv  11 rows
+capitol-ledger-inside-ai-law-prints.csv  481 rows
 capitol-ledger-data-center-votes.csv  33 rows
 capitol-ledger-data-center-votes-apart.csv  32 rows
 capitol-ledger-tech-groups.csv  19 rows
@@ -1282,7 +1283,7 @@ capitol-ledger-network-index.csv  1,085 rows
 capitol-ledger-network-records.csv  10,532 rows
 capitol-ledger-background.csv  1,085 rows
 capitol-ledger-service.csv  3,485 rows
-capitol-ledger-organizations.csv  140 rows
+capitol-ledger-organizations.csv  141 rows
 capitol-ledger-registrations.csv  759 rows
 capitol-ledger-banking-hearing.csv  24 rows
 capitol-ledger-banking-comparison.csv  76 rows
@@ -1301,7 +1302,7 @@ capitol-ledger-data-centers.csv  42 rows
 capitol-ledger-chip-group.csv  124 rows
 capitol-ledger-ai-clients.csv  10 rows
 capitol-ledger-ai-measures.csv  8 rows
-capitol-ledger-state-gifts.csv  572 rows
+capitol-ledger-state-gifts.csv  576 rows
 capitol-ledger-signers.csv  15 rows
 capitol-ledger-policy-funding.csv  51 rows
 capitol-ledger-advocacy.csv  75 rows
@@ -1313,6 +1314,6 @@ capitol-ledger-anthropic-routes.csv  43 rows
 capitol-ledger-evaluation-records.csv  413 rows
 capitol-ledger-metr-commitments.csv  6 rows
 capitol-ledger-site-updates.csv  241 rows
-capitol-ledger-site-corrections.csv  830 rows
+capitol-ledger-site-corrections.csv  841 rows
 
 ```

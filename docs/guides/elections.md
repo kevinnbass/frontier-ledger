@@ -110,11 +110,11 @@ The study compared 16 companies. At none of the other 15 did even half of the PA
 - [employee-and-pac-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/employee-and-pac-gifts.md): One company, with the members its own PAC paid and how many of them also reached the gift line in personal gifts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employee-and-pac-gifts.csv), 19 rows)
 - [first-gifts-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/first-gifts-by-member.md): One member paid by AnthroPAC, with the first personal gift and the first PAC payment that stood. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/first-gifts-by-member.csv), 87 rows)
 
-### [AI and chip firms gave at least $16.86 million to each party’s state groups since January 2023](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-money-to-governors-groups.html)
+### [AI and chip firms gave at least $17.37 million to each party’s state groups since January 2023](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-money-to-governors-groups.html)
 
 Question: How much do AI and chip companies give to the parties’ state groups?
 
-Republican groups got at least $16,863,586 and Democratic groups at least $17,370,502. Another seven gifts, $1,185,600 in all, are not in the sums. It is not settled who gave them. The two largest gifts counted here came from OpenAI on one day: $2.5 million to the Republican governors’ group and $2.5 million to the Democratic one, on Oct. 12, 2026.
+Republican groups got at least $17,998,586 and Democratic groups at least $17,370,502. The two largest gifts counted here came from OpenAI on one day: $2.5 million to the Republican governors’ group and $2.5 million to the Democratic one, on Oct. 12, 2026.
 
 - [ai-company-party-group-totals](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-totals.md): One AI or chip company or unit that was looked for, with its gifts to the two parties’ state groups. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-totals.csv), 34 rows)
 - [ai-company-party-group-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-gifts.md): One entry of a gift from an AI or chip company to a political group that reports to the IRS, or of money paid back. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-party-group-gifts.csv), 452 rows)

@@ -8,5 +8,7 @@ const frontPicks={
     congress:['member-ai-trades','ai-bills-since-2013','letters-to-ai-companies'],states:['state-ai-laws','who-the-texas-data-centers-are-for','power-plants-ordered-to-stay-open','local-votes-on-data-centers','data-center-tax-breaks'],
     government:['government-ai-that-matches-faces','who-sells-ai-to-the-government','high-impact-ai-tools','watchdog-reports-on-ai'],chips:['the-ai-chip-tariff','approved-not-shipped','entity-list-by-year','where-us-computer-imports-come-from'],
     companies:['copyright-suits-against-ai-companies','sec-letters-to-ai-companies','how-many-us-firms-use-ai','big-tech-building-spending','driverless-car-crash-reports'],safety:['ai-grants-by-year','testing-group-grants','first-money']},
+  // the block on the front page (four) and the top of Anthropic's own page (three)
+  anthropic:['members-reached','ai-lobbying-growth','ai-committees-by-source','claude-sabotage-documents'],
   ask:['state-ai-that-decides-about-people','home-power-prices-and-data-centers','how-many-us-firms-use-ai','ai-reports-congress-ordered','campaigns-buy-ai','state-attorneys-general-on-ai','letters-to-ai-companies','how-many-ai-bills','ai-committees-and-the-new-congress','ai-lobbying-growth']
 };

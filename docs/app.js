@@ -7,7 +7,7 @@ const brand=()=>`<a class="brand" href="#/" aria-label="Frontier Ledger home"><i
 // The top bar holds the eight subjects and About (subjects.js), in their order (DESIGN.md). Clicking a subject opens its page. An entry
 // with tabs has a panel with exactly those tabs: on a desktop it opens while the item is pointed at or focused; on a phone the button beside
 // the name opens it in place. The footer draws the subjects and the record pages.
-const sectionPanel=s=>`<div class="nav-panel" id="nav-${s.key||s.path}" tabindex="-1">${s.tabs.map(t=>`<a href="${esc(href(t.path))}"${tabHere(t)?' aria-current="page"':''}><strong>${esc(t.label)}</strong><small>${esc(t.line())}</small></a>`).join('')}</div>`;
+const sectionPanel=s=>`<div class="nav-panel" id="nav-${s.key||s.path}" tabindex="-1">${s.tabs.map(t=>`<a href="${esc(href(t.path))}"${tabHere(t)&&(!menuOf()||menuOf().key===s.key)?' aria-current="page"':''}><strong>${esc(t.label)}</strong><small>${esc(t.line())}</small></a>`).join('')}</div>`;
 function sectionItem(s){
   const here=s.key?menuOf()?.key===s.key:sectionOf()===s, mark=here?(s.tabs?' aria-current="true"':' aria-current="page"'):'';
   // About has no page of its own: its name opens How this is made
@@ -469,7 +469,7 @@ const routes={
   funds:fundsPage,fund:()=>fundPage(fundIndex.get(param)),
   committees:committeesPage,committee:()=>panelPage(committees.get(param)),recipients:recipientsPage,
   recipient:()=>recipientPage(recipientMap.get(param)),donors:donorsPage,donor:()=>donorPage(donorMap.get(keptDonor('donor',param)||param)),
-  bills:billsPage,kinds:tiesPage,industry:industryPage,companies:companiesPage,company:companyRoute,'state-bills':()=>stateBills.page(),'state-bill':()=>stateBills.bill(),'bill-text':()=>billText.page(),bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
+  bills:billsPage,kinds:tiesPage,industry:industryPage,companies:companiesPage,company:companyRoute,'state-bills':()=>stateBills.page(),'state-bill':()=>stateBills.bill(),'bill-text':()=>billText.page(),inside:()=>insideLaw.page(),bill:()=>billPage(lawMap.get(param)),statements:statementsPage,patterns:patternsPage,letters:lettersPage,staff:staffPage,travel:travelPage,government:governmentPage,safety:safetyPage,chips:chipsPage,release:releasePage,people:peoplePage,person:()=>personPage(prsInfo.get(param)),ledger,outside:outsidePage,network:()=>param?wideMember(wide.people.get(param)):widePage(),
   data:()=>dataPage(),updates:()=>updatesPage(),analysis:()=>param?(postedIs(param)?postedPage(postedMap.get(param)):briefIs(param)?briefPage(briefOf(param)):storyPage(storyMap.get(param))):analysisPage(),methodology:methodsPage
 };
 const main=$('#main');bringAdded();
@@ -512,7 +512,7 @@ async function copyURL(){
 const parts=[[heldFacts()?.find||'./find.js',()=>typeof dataPage==='function','data updates'],
   // the two pictures of the published study on giving and lobbying, drawn from its tables (tools/figures.py); without the file the published pictures stand in
   [heldFacts()?.study||'./data/study.js',()=>data.study,'industry',true],['./data/updates.js',()=>data.updates,'updates data'],
-  ['./data/bill-text/map.js',()=>data.billwords,'bill-text bill state-bill'],['./billtext.js',()=>typeof billText==='object','bill-text data'],['./data/billtables.js',()=>data.billtables,'data']],partLoads=new Map();
+  ['./data/bill-text/map.js',()=>data.billwords,'bill-text bill state-bill inside'],['./data/inside/index.js',()=>window.LEDGER.insidelist,'inside bill-text state-bill'],['./inside.js',()=>typeof insideLaw==='object','inside bill-text'],['./billtext.js',()=>typeof billText==='object','bill-text data'],['./data/billtables.js',()=>data.billtables,'data']],partLoads=new Map();
 const partsOf=page=>parts.filter(([,ready,on])=>on.split(' ').includes(page)&&!ready());
 function loadPart([src,ready]){
   if(!partLoads.has(src))partLoads.set(src,new Promise((res,rej)=>{
@@ -638,6 +638,11 @@ async function render(options={}){
     try{await billText.need()();}
     catch(e){if(token===navToken)main.innerHTML=container(billText.failed(e));return;}
   }
+  if(page==='inside'&&insideLaw.need(param)){
+    main.innerHTML=container('<div class="loading" role="status">Opening the versions of this law…</div>');
+    try{await insideLaw.need(param)();}
+    catch(e){if(token===navToken)main.innerHTML=container(empty('The versions could not load','Check your connection and retry.','<button class="btn primary" data-action="retry">Try again</button> '+link('inside','All laws','btn subtle'),'h1'));return;}
+  }
   if(token!==navToken)return;
   return show(token,options,savedY);
 }
@@ -649,7 +654,7 @@ function show(token,options,savedY,arrived=false){
   try{
     main.innerHTML=Object.hasOwn(routes,page)?routes[page]():missing();
     shownPage=cleanURL();rendered=true;
-    if(page==='bill-text')billText.after();
+    if(page==='bill-text')billText.after();if(page==='inside')insideLaw.after();
     if(page==='state')stateMore();
     if(options.filter){
       const el=$('[data-field="'+options.filter+'"]',main);

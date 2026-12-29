@@ -87,11 +87,16 @@ const frontOpen=s=>anchor(href(s.open),'Open the records'+icon('next',15)+`<span
 const frontScreen=s=>s.sweep?`<section class="front-screen front-sweep" id="front-${s.id}"><div class="wrap"><div class="front-text"><h2 class="eyebrow">${esc(s.label)}</h2>${sweepBlock()}${frontOpen(s)}</div></div></section>`:
   `<section class="front-screen${s.figure?'':' front-wide'}" id="front-${s.id}"><div class="wrap"><div class="front-text"><h2 class="eyebrow">${esc(s.label)}</h2><div class="front-numbers">${s.numbers.map(frontNumber).join('')}</div>
   <p class="front-say">${esc(s.say)}</p>${frontOpen(s)}</div>${s.figure||''}</div></section>`;
-// Anthropic and its network: the study this site began with, whole. Until Dec. 28, 2026 it was the front page.
+// Anthropic: every finding that names it, by subject, then the study this site began with, one point a screen. Until Dec. 28, 2026 the study was the front page.
+const inHeadline=f=>/\b(?:Anthropic|AnthroPAC|Claude)\b/.test(f.headline)?1:0;
 function anthropicPage(){
-  setTitle('Anthropic and its network');
-  return container(headline('Companies','Anthropic and its network','Public records on Anthropic and its network of organizations in Washington: the money, the people and the rules, each line with its source.',[link('ledger','Gifts on record','btn primary')])+
-      `<nav class="linkset" aria-label="On this page">${frontScreens().map(x=>`<button type="button" class="textlink" data-action="jump" data-key="front-${x.id}">${esc(x.label)}</button>`).join('')}</nav>`)+
+  setTitle('Anthropic');
+  const all=findingsAnthropic(),groups=menu.map(m=>[m,shelfOrder(m,all.filter(f=>findingHome(f)===m)).sort((a,b)=>inHeadline(b)-inHeadline(a))]).filter(([,l])=>l.length),top=picked(frontPicks.anthropic,3);
+  return container(headline('One company','Anthropic',esc(anthropicMenu.line),[link('ledger','Gifts on record','btn primary')])+
+      `<div class="find-top">${top.map(b=>anchor(href('analysis/'+b.slug),`<span class="find-art">${briefDrawing(b)}</span>${bigNumber(b.headline)}<p>${esc(b.headline)}</p>`,'find-lead')).join('')}</div>`+
+      band('Findings that name Anthropic',`<span class="briefs-count">${wordCount(all.length,'finding')}</span>`)+`<div class="find-shelves">${groups.map(([m,l])=>`<section class="find-shelf" aria-labelledby="anthropic-${m.key}"><h3 id="anthropic-${m.key}">${esc(m.label)}</h3>${shelfLines(l,'anthropic-'+m.key,3,m.label)}</section>`).join('')}</div>`+
+      band('Look up the records')+recordGrid(anthropicMenu)+
+      band('The money and the people, point by point')+`<nav class="linkset" aria-label="On this page">${frontScreens().map(x=>`<button type="button" class="textlink" data-action="jump" data-key="front-${x.id}">${esc(x.label)}</button>`).join('')}</nav>`)+
     frontScreens().map(frontScreen).join('')+`
     <section class="front-screen front-checks" id="front-checks"><div class="wrap"><h2 class="eyebrow">How it is checked</h2>
       <ul><li>Records link to the filings and pages they come from.</li><li>Each new section is checked a second time against its sources before it goes out.</li><li>Every table can be downloaded.</li></ul>
@@ -110,7 +115,9 @@ function frontPage(){
   <div class="wrap home">
     <section class="home-start" aria-label="Start here"><div class="home-mine"><h2>Look up your own</h2>${stateSelect()}${memberSelect()}</div>
       <div class="home-asked"><h2>Questions people ask</h2><ul>${asked.map(b=>`<li>${link('analysis/'+b.slug,b.question,'textlink')}</li>`).join('')}</ul></div></section>
+    <section class="home-anthropic">${band('Anthropic',link('anthropic','All '+count(findingsAnthropic().length)+' findings about it','textlink'))}<div class="find-cards">${picked(frontPicks.anthropic,4).map(b=>findingCard({slug:b.slug,brief:b,headline:b.headline},findingHome(findings().find(f=>f.slug===b.slug)).label)).join('')}</div></section>
     <section>${band('What the records show',link('analysis','All '+count(findings().length)+' findings','textlink'))}<div class="find-cards">${shown.map(([m,b])=>findingCard({slug:b.slug,brief:b,headline:b.headline},m.label)).join('')}</div></section>
+    <section class="home-inside">${band('Inside an AI law',link('inside','All laws','textlink'))}<p>${link('inside/ca-20252026-SB53','Slide through California’s SB 53','textlink')}, the law on large AI developers, from its first draft to the enacted text, and see which words came in when.</p></section>
     <section>${band('Every subject')}${subjectTiles()}</section>
     ${briefsNewest()}
     <section class="home-honest">${band('How far you can trust this')}<div><p>${link('updates','What we got wrong','textlink')}${wrong?': '+wordCount(wrong,'statement')+' on this site '+(wrong===1?'was':'were')+' wrong or left out something that mattered. Each is listed with the old words and the new ones.':''}</p>

@@ -2,7 +2,7 @@
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 767 tables in 34 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 768 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -119,6 +119,10 @@ The link on a table’s name opens a page that explains every column and shows r
 - [average-per-donor](https://kevinnbass.github.io/frontier-ledger/data/tables/average-per-donor.md): One employer or the pool of 12 others on one of EM13's two bases for personal gifts to member-linked committees. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/average-per-donor.csv), 28 rows)
 - [two-companies-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/two-companies-by-member.md): One member on the November 26, 2026 roster. All 533 members appear, including those with zero in either or both employee gift columns. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/two-companies-by-member.csv), 533 rows)
 
+### inside (`#/inside`)
+
+- [inside-ai-law-prints](https://kevinnbass.github.io/frontier-ledger/data/tables/inside-ai-law-prints.md): One version of a state AI law on its way through the legislature, from the first draft to the law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/inside-ai-law-prints.csv), 481 rows)
+
 ### kinds (`#/kinds`)
 
 - [records-in-full](https://kevinnbass.github.io/frontier-ledger/data/tables/records-in-full.md): One member and one kind of record, in one of the two views of the chamber of dots. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/records-in-full.csv), 1892 rows)
@@ -159,7 +163,7 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### organizations (`#/organizations`)
 
-- [organizations](https://kevinnbass.github.io/frontier-ledger/data/tables/organizations.md): One organization in the site's directory, with its note and the study behind it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/organizations.csv), 140 rows)
+- [organizations](https://kevinnbass.github.io/frontier-ledger/data/tables/organizations.md): One organization in the site's directory, with its note and the study behind it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/organizations.csv), 141 rows)
 
 ### outside (`#/outside`)
 
@@ -242,7 +246,7 @@ The link on a table’s name opens a page that explains every column and shows r
 ### updates (`#/updates`)
 
 - [site-updates](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.csv), 241 rows)
-- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 830 rows)
+- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 841 rows)
 
 ### Study tables shown inside analysis pages
 
@@ -284,7 +288,7 @@ The link on a table’s name opens a page that explains every column and shows r
 - [chip-group](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-group.md): One member meeting the chip group's bill or public statement rule. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chip-group.csv), 124 rows)
 - [ai-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-clients.md): One year with counts of AI lobbying clients and reports by two text rules. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-clients.csv), 10 rows)
 - [ai-measures](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-measures.md): One quarter with counts of AI bills and resolutions. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-measures.csv), 8 rows)
-- [state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-gifts.csv), 572 rows)
+- [state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-gifts.csv), 576 rows)
 - [signers](https://kevinnbass.github.io/frontier-ledger/data/tables/signers.md): One signer of the November 18 letter, with printed role and funding classification. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/signers.csv), 15 rows)
 - [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows)
 - [advocacy](https://kevinnbass.github.io/frontier-ledger/data/tables/advocacy.md): One entry by one organization in the chip policy publication count (its own publication, a signature, a repost or a staff signature), or one of four alternative arguments outside that count (included is false). ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/advocacy.csv), 75 rows)

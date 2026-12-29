@@ -1,17 +1,20 @@
 {
  "card": "states",
  "files_read": {
-  "studies.js": "a032d96034d227ca8a2197295c1134407ac75dd4afb8eeacee997be32be43691",
-  "data/tables/state-gifts.csv": "e64e9ff446c1de058af8cff1e7ed07238ea68e90206eb97676c023129b184327"
+  "studies.js": "b42f331c0507f5e0b54d21b9be8649a7efd4f13c8f64b90b4bb4a9172feea116",
+  "data/tables/state-gifts.csv": "c327011ba336d41fe01782f1b49e2cbfe0cacf2f214ea34dafd95ec5e51b9e57"
  },
  "texts": [
   "Beyond Congress",
   "Anthropic gave the Republican governors association $850,000 and the Democratic one $750,000",
   "$850,000",
   "To the Republican Governors Association, from the company",
-  "$7,867,262.77",
-  "All 260 company entries in the state records, March 23, 2026 to Dec. 18, 2026",
-  "Company payments to six national groups in Section 527 records",
+  "$9,002,262.77",
+  "All 264 company entries in the state records, March 23, 2026 to Dec. 18, 2026",
+  "Company payments to seven national groups in Section 527 records",
+  "GOPAC",
+  "four entries",
+  "$1,135,000",
   "Republican Governors Association",
   "three entries",
   "$850,000",
@@ -30,7 +33,7 @@
   "Republican State Leadership Committee",
   "four entries",
   "$200,000",
-  "These totals cover company payments only. Gifts that GOPAC reports from an Anthropic in Florida are not counted. Personal gifts, the Texas PAC and congressional receipts have separate records.",
+  "These totals cover company payments only. Personal gifts, the Texas PAC and congressional receipts have separate records.",
   "State study and official registers, company entries from March 23, 2026 to Dec. 18, 2026. Search coverage and state rules differ.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -44,9 +47,9 @@
    "arithmetic": "the one match of /Section (\\d+) receipts in the company series/ in studies.js"
   },
   "co_total": {
-   "value": 7867262.77,
+   "value": 9002262.77,
    "format": "cash",
-   "shown": "$7,867,262.77",
+   "shown": "$9,002,262.77",
    "source": "state-gifts",
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L303",
@@ -308,14 +311,18 @@
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
-    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
    ],
    "arithmetic": "sum of amount_usd over rows where {\"source\": \"Company\"}"
   },
   "co_n": {
-   "value": 260,
+   "value": 264,
    "format": "int",
-   "shown": "260",
+   "shown": "264",
    "source": "state-gifts",
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L303",
@@ -577,7 +584,11 @@
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
-    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
    ],
    "arithmetic": "count of rows over rows where {\"source\": \"Company\"}"
   },
@@ -846,7 +857,11 @@
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
-    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
    ],
    "arithmetic": "smallest of date over rows where {\"source\": \"Company\"}"
   },
@@ -1115,14 +1130,18 @@
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729180",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6729752",
     "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730063",
-    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064"
+    "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx#receipt-6730064",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
    ],
    "arithmetic": "largest of date over rows where {\"source\": \"Company\"}"
   },
   "n": {
-   "value": 6,
+   "value": 7,
    "format": "int",
-   "shown": "6",
+   "shown": "7",
    "source": "state-gifts",
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L304",
@@ -1139,11 +1158,67 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L365",
     "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350",
-    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
    ],
    "arithmetic": "count of distinct recipient"
   },
   "bar1.label": {
+   "value": "GOPAC, Inc. (EIN 521237780)",
+   "format": "raw",
+   "shown": "GOPAC, Inc. (EIN 521237780)",
+   "source": "state-gifts",
+   "rows": [
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
+   ],
+   "arithmetic": "value of recipient, rank 1 by size"
+  },
+  "bar1.words": {
+   "value": "GOPAC",
+   "format": "raw",
+   "shown": "GOPAC",
+   "source": "state-gifts",
+   "rows": [
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
+   ],
+   "arithmetic": "the words the spec gives recipient value GOPAC, Inc. (EIN 521237780)"
+  },
+  "bar1.value": {
+   "value": 1135000.0,
+   "format": "cash",
+   "shown": "$1,135,000",
+   "source": "state-gifts",
+   "rows": [
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
+   ],
+   "arithmetic": "sum of amount_usd where recipient is GOPAC, Inc. (EIN 521237780)"
+  },
+  "bar1.count": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "state-gifts",
+   "rows": [
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840493",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9772787-164840494",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9776453-167304489",
+    "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778767-168552574"
+   ],
+   "arithmetic": "count of rows where recipient is GOPAC, Inc. (EIN 521237780)"
+  },
+  "bar2.label": {
    "value": "Republican Governors Association (EIN 113655877)",
    "format": "raw",
    "shown": "Republican Governors Association (EIN 113655877)",
@@ -1153,9 +1228,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L358",
     "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778736-168547350"
    ],
-   "arithmetic": "value of recipient, rank 1 by size"
+   "arithmetic": "value of recipient, rank 2 by size"
   },
-  "bar1.words": {
+  "bar2.words": {
    "value": "Republican Governors Association",
    "format": "raw",
    "shown": "Republican Governors Association",
@@ -1167,7 +1242,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Republican Governors Association (EIN 113655877)"
   },
-  "bar1.value": {
+  "bar2.value": {
    "value": 850000.0,
    "format": "cash",
    "shown": "$850,000",
@@ -1179,7 +1254,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Republican Governors Association (EIN 113655877)"
   },
-  "bar1.count": {
+  "bar2.count": {
    "value": 3,
    "format": "int",
    "shown": "3",
@@ -1203,7 +1278,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Republican Governors Association (EIN 113655877)"
   },
-  "bar2.label": {
+  "bar3.label": {
    "value": "Democratic Governors Association (EIN 521304889)",
    "format": "raw",
    "shown": "Democratic Governors Association (EIN 521304889)",
@@ -1213,9 +1288,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L351",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L365"
    ],
-   "arithmetic": "value of recipient, rank 2 by size"
+   "arithmetic": "value of recipient, rank 3 by size"
   },
-  "bar2.words": {
+  "bar3.words": {
    "value": "Democratic Governors Association",
    "format": "raw",
    "shown": "Democratic Governors Association",
@@ -1227,7 +1302,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Democratic Governors Association (EIN 521304889)"
   },
-  "bar2.value": {
+  "bar3.value": {
    "value": 750000.0,
    "format": "cash",
    "shown": "$750,000",
@@ -1239,7 +1314,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Governors Association (EIN 521304889)"
   },
-  "bar2.count": {
+  "bar3.count": {
    "value": 3,
    "format": "int",
    "shown": "3",
@@ -1263,7 +1338,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Governors Association (EIN 521304889)"
   },
-  "bar3.label": {
+  "bar4.label": {
    "value": "Democratic Legislative Campaign Committee (EIN 521870839)",
    "format": "raw",
    "shown": "Democratic Legislative Campaign Committee (EIN 521870839)",
@@ -1272,9 +1347,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L331",
     "https://forms.irs.gov/app/pod/dataDownload/dataDownload#9778532-168487932"
    ],
-   "arithmetic": "value of recipient, rank 3 by size"
+   "arithmetic": "value of recipient, rank 4 by size"
   },
-  "bar3.words": {
+  "bar4.words": {
    "value": "Democratic Legislative Campaign Committee",
    "format": "raw",
    "shown": "Democratic Legislative Campaign Committee",
@@ -1285,7 +1360,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Democratic Legislative Campaign Committee (EIN 521870839)"
   },
-  "bar3.value": {
+  "bar4.value": {
    "value": 500000.0,
    "format": "cash",
    "shown": "$500,000",
@@ -1296,7 +1371,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Legislative Campaign Committee (EIN 521870839)"
   },
-  "bar3.count": {
+  "bar4.count": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -1307,7 +1382,7 @@
    ],
    "arithmetic": "count of rows where recipient is Democratic Legislative Campaign Committee (EIN 521870839)"
   },
-  "bar4.label": {
+  "bar5.label": {
    "value": "Republican Attorneys General Association (EIN 464501717)",
    "format": "raw",
    "shown": "Republican Attorneys General Association (EIN 464501717)",
@@ -1316,9 +1391,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L305",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L317"
    ],
-   "arithmetic": "value of recipient, rank 4 by size"
+   "arithmetic": "value of recipient, rank 5 by size"
   },
-  "bar4.words": {
+  "bar5.words": {
    "value": "Republican Attorneys General Association",
    "format": "raw",
    "shown": "Republican Attorneys General Association",
@@ -1329,7 +1404,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Republican Attorneys General Association (EIN 464501717)"
   },
-  "bar4.value": {
+  "bar5.value": {
    "value": 300000.0,
    "format": "cash",
    "shown": "$300,000",
@@ -1340,7 +1415,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Republican Attorneys General Association (EIN 464501717)"
   },
-  "bar4.count": {
+  "bar5.count": {
    "value": 2,
    "format": "int",
    "shown": "2",
@@ -1351,7 +1426,7 @@
    ],
    "arithmetic": "count of rows where recipient is Republican Attorneys General Association (EIN 464501717)"
   },
-  "bar5.label": {
+  "bar6.label": {
    "value": "Democratic Attorneys General Association, Inc. (EIN 134220019)",
    "format": "raw",
    "shown": "Democratic Attorneys General Association, Inc. (EIN 134220019)",
@@ -1359,9 +1434,9 @@
    "rows": [
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L332"
    ],
-   "arithmetic": "value of recipient, rank 5 by size"
+   "arithmetic": "value of recipient, rank 6 by size"
   },
-  "bar5.words": {
+  "bar6.words": {
    "value": "Democratic Attorneys General Association",
    "format": "raw",
    "shown": "Democratic Attorneys General Association",
@@ -1371,7 +1446,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Democratic Attorneys General Association, Inc. (EIN 134220019)"
   },
-  "bar5.value": {
+  "bar6.value": {
    "value": 250000.0,
    "format": "cash",
    "shown": "$250,000",
@@ -1381,7 +1456,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Democratic Attorneys General Association, Inc. (EIN 134220019)"
   },
-  "bar5.count": {
+  "bar6.count": {
    "value": 1,
    "format": "int",
    "shown": "1",
@@ -1391,7 +1466,7 @@
    ],
    "arithmetic": "count of rows where recipient is Democratic Attorneys General Association, Inc. (EIN 134220019)"
   },
-  "bar6.label": {
+  "bar7.label": {
    "value": "Republican State Leadership Committee - RSLC (EIN 050532524)",
    "format": "raw",
    "shown": "Republican State Leadership Committee - RSLC (EIN 050532524)",
@@ -1402,9 +1477,9 @@
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L339",
     "https://github.com/kevinnbass/anthropic-political-money-and-network/blob/d0b0a88362048bfe745facd6e3ddde09b616a275/tables/state_lines.tsv#L340"
    ],
-   "arithmetic": "value of recipient, rank 6 by size"
+   "arithmetic": "value of recipient, rank 7 by size"
   },
-  "bar6.words": {
+  "bar7.words": {
    "value": "Republican State Leadership Committee",
    "format": "raw",
    "shown": "Republican State Leadership Committee",
@@ -1417,7 +1492,7 @@
    ],
    "arithmetic": "the words the spec gives recipient value Republican State Leadership Committee - RSLC (EIN 050532524)"
   },
-  "bar6.value": {
+  "bar7.value": {
    "value": 200000.0,
    "format": "cash",
    "shown": "$200,000",
@@ -1430,7 +1505,7 @@
    ],
    "arithmetic": "sum of amount_usd where recipient is Republican State Leadership Committee - RSLC (EIN 050532524)"
   },
-  "bar6.count": {
+  "bar7.count": {
    "value": 4,
    "format": "int",
    "shown": "4",

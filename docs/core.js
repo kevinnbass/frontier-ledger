@@ -281,6 +281,8 @@ function link(path,title,cls='',q={}){return `<a class="${cls}" href="${esc(href
 const mlink=(m,query={})=>href('member/'+m.key,query);
 // The page with the words of a bill (billtext.js), named only for a bill that data/bill-text/map.js holds
 const wordsLink=key=>{const i=key.lastIndexOf('-');return (' '+(data.billwords?.[key.slice(0,i)]||'')).includes(' '+key.slice(i+1)+'.')?`<p class="note">${link('bill-text/'+key.replaceAll('?','%3F'),'Its words, sentence by sentence','textlink')}</p>`:'';};
+// The page that slides through every version of a law (inside.js), named only for a law on its list (data/inside/index.js)
+const insideLink=key=>(window.LEDGER.insidelist||[]).some(r=>r[0]===key)?`<p class="note">${link('inside/'+key,'Inside this law: slide through it, version by version','textlink')}</p>`:'';
 const plink=p=>href('committee/'+p.id);
 const dlink=d=>href('donor/'+d.id);
 const rlink=r=>href('recipient/'+r.id);
@@ -331,7 +333,7 @@ const sections=[
   {path:'chips',label:'Chips',scope:['industry'],owns:'chips'},
   {path:'release',label:'Rules',scope:['industry'],alias:true,owns:'release'},
   {path:'bills',label:'Bills in Congress',scope:['industry'],alias:true,owns:'bills bill'},
-  {path:'state-bills',label:'State bills',scope:['industry'],scoped:true,owns:'state-bills state-bill bill-text',tabs:[{path:'state-bills',label:'State bills',line:()=>'Bills, rules and orders of the states on AI'},{path:'bill-text',label:'Bill text',line:()=>'Where each sentence on AI came from'}]},
+  {path:'state-bills',label:'State bills',scope:['industry'],scoped:true,owns:'state-bills state-bill bill-text inside',tabs:[{path:'state-bills',label:'State bills',line:()=>'Bills, rules and orders of the states on AI'},{path:'bill-text',label:'Bill text',line:()=>'Where each sentence on AI came from'}]},
   {path:'people',label:'People',scope:['network'],owns:'people person'},{path:'organizations',label:'Organizations',scope:['network'],owns:'organizations organization'},
   {path:'analysis',label:'Analysis',scope:['network','industry'],owns:'analysis release'},{path:'methodology',label:'Methodology',scope:['network','industry'],owns:'methodology'}];
 // Two scopes of one site, chosen at the top left beside the wordmark. A section belongs to one scope or both; an alias section (Rules, Bills
@@ -357,11 +359,11 @@ function pageScope(p=page,was=siteScope){
 }
 // The two industry sections (scoped) stand in the bar of their scope and in the footer. With the switch off the bar leaves them out; their pages still open.
 // Since Dec. 29, 2026 the bar draws the subjects of subjects.js; the sections here are the record pages with their tabs, and the footer.
-const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):[...menu.map(m=>({...m,path:'subject/'+m.key,tabs:menuRecords(m)})),aboutMenu];
+const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):[...menu.map(m=>({...m,path:'subject/'+m.key,tabs:menuRecords(m)})),{...anthropicMenu,tabs:menuRecords(anthropicMenu)},aboutMenu];
 const sectionOf=(p=page)=>{const own=s=>s.owns.split(' ').includes(p);return (SCOPES_ON?navSections().find(own):null)||siteSections().find(own);};
 // The entry of the bar that the page shown belongs to: its own address first (industry/lobbying), then its page; an analysis by its shelf
 function menuOf(p=page,a=param){
-  const owner=x=>[...menu,aboutMenu].find(m=>m.owns.split(' ').includes(x));
+  const owner=x=>[...menu,anthropicMenu,aboutMenu].find(m=>m.owns.split(' ').includes(x));
   if(p==='subject')return menuNamed(a);
   if(p==='analysis'&&a){const f=findings().find(x=>x.slug===a);return owner(p+'/'+a)||(f?findingHome(f):null);}
   return (a&&owner(p+'/'+a))||owner(p)||null;
@@ -379,7 +381,7 @@ function setTitle(title){document.title=title+' · Frontier Ledger';}
 function bread(items){
   // Companies, under Companies: said once
   if(items.length>1&&items[0][1]===menuOf()?.label)items=items.slice(1);
-  return `<nav class="crumbs" aria-label="Breadcrumb">${[menuOf()&&page!=='subject'&&!aboutMenu.owns.split(' ').includes(page)?['subject/'+menuOf().key,menuOf().label]:['','Frontier Ledger'],...items].map(([path,label],i)=>`${i?icon('next',13):''}${path==null?`<span aria-current="page">${esc(label)}</span>`:link(path,label)}`).join('')}</nav>`;
+  return `<nav class="crumbs" aria-label="Breadcrumb">${[menuOf()&&page!=='subject'&&!aboutMenu.owns.split(' ').includes(page)?[menuOf().path||'subject/'+menuOf().key,menuOf().label]:['','Frontier Ledger'],...items].map(([path,label],i)=>`${i?icon('next',13):''}${path==null?`<span aria-current="page">${esc(label)}</span>`:link(path,label)}`).join('')}</nav>`;
 }
 const anchor=(href,html,cls='')=>`<a class="${esc(cls)}" href="${esc(href)}">${html}</a>`;
 const shared=(label='Copy link')=>`<button class="btn subtle small" data-action="copy">${icon('link',16)}${label}</button>`;

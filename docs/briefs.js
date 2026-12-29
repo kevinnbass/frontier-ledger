@@ -808,6 +808,9 @@ ANALYSES_SHEETS.push(
   ["ai-company-party-group-totals", "Gifts to the parties’ state groups by company", "One AI or chip company or unit that was looked for, with its gifts to the two parties’ state groups."],
   ["meta-state-groups-money", "Money of Meta’s state groups", "One payment into, between or out of the three state groups connected with Meta."],
   ["ai-policy-nonprofit-gifts", "Gifts of AI-policy nonprofits to state political groups", "One gift by a nonprofit that works on AI policy to a political group that reports to the IRS."]);
+// Every print of AI laws side by side, from inside57.py; its page is Inside an AI law (inside.js).
+ANALYSES_SHEETS.push(
+  ["inside-ai-law-prints", "AI laws, version by version", "One version of a state AI law on its way through the legislature, with how much of it stood in the first draft."]);
 // Local votes on data centers, from analyses_localvotes53.py.
 ANALYSES_SHEETS.push(
   ["data-center-votes", "Local votes on data centers", "One local vote of 2026 on data centers: the place, what was asked, the votes for yes and no, and the side that won."],

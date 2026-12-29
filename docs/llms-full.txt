@@ -69,15 +69,15 @@ Each line gives a question, the one table that answers it, its columns, and what
 - [Questions](questions.html): each short analysis as one plain question with its answer, by subject. [Part 2](questions-2.html) [Part 3](questions-3.html) [Part 4](questions-4.html)
 - [AI bills in Congress](bills/index.html): one page an AI or AI chip bill, by how far it got: status, sponsors, votes, objections, other versions, who supports or opposes it, lobbying reports, cost. For a bill read bills/{congress}-{type}{number}.html, such as bills/119-hr1.html; its rows are data/bills/119-hr1.json.
 - [What was added when](updates.html): each update with its new analyses and tables, newest first. [Feed](updates.xml).
-- [Corrections](corrections.html): 830 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
+- [Corrections](corrections.html): 841 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (103133619 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (103522304 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 767 tables.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (103241320 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (103636992 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 768 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 85 tables).
 
 ## Joining and adding up
@@ -88,7 +88,7 @@ Each line gives a question, the one table that answers it, its columns, and what
 - `member_key` joins 11 tables to [members](data/tables/members.md).
 - `person_id` joins 10 tables to [people](data/tables/people.md).
 - `congress` and `bill` together join 9 tables to [ai-bills](data/tables/ai-bills.md).
-- `sponsor_id` to `bioguide` joins 8 tables to [members](data/tables/members.md).
+- `bill_key` to `measure_key` joins 8 tables to [state-ai-measures](data/tables/state-ai-measures.md).
 - The federal giving lines, member ledger and employer comparisons cover overlapping groups under different rules. Keep personal gifts, PAC payments and independent spending separate.
 
 ## Start here
@@ -806,6 +806,10 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 - [average-per-donor](data/tables/average-per-donor.md): One employer or the pool of 12 others on one of EM13's two bases for personal gifts to member-linked committees. ([CSV](data/tables/average-per-donor.csv), 28 rows)
 - [two-companies-by-member](data/tables/two-companies-by-member.md): One member on the November 26, 2026 roster. All 533 members appear, including those with zero in either or both employee gift columns. ([CSV](data/tables/two-companies-by-member.csv), 533 rows)
 
+### inside (`#/inside`)
+
+- [inside-ai-law-prints](data/tables/inside-ai-law-prints.md): One version of a state AI law on its way through the legislature, from the first draft to the law. ([CSV](data/tables/inside-ai-law-prints.csv), 481 rows)
+
 ### kinds (`#/kinds`)
 
 - [records-in-full](data/tables/records-in-full.md): One member and one kind of record, in one of the two views of the chamber of dots. ([CSV](data/tables/records-in-full.csv), 1892 rows)
@@ -846,7 +850,7 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 
 ### organizations (`#/organizations`)
 
-- [organizations](data/tables/organizations.md): One organization in the site's directory, with its note and the study behind it. ([CSV](data/tables/organizations.csv), 140 rows)
+- [organizations](data/tables/organizations.md): One organization in the site's directory, with its note and the study behind it. ([CSV](data/tables/organizations.csv), 141 rows)
 
 ### outside (`#/outside`)
 
@@ -929,7 +933,7 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 ### updates (`#/updates`)
 
 - [site-updates](data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](data/tables/site-updates.csv), 241 rows)
-- [site-corrections](data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](data/tables/site-corrections.csv), 830 rows)
+- [site-corrections](data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](data/tables/site-corrections.csv), 841 rows)
 
 ### Study tables shown inside analysis pages
 
@@ -971,7 +975,7 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 - [chip-group](data/tables/chip-group.md): One member meeting the chip group's bill or public statement rule. ([CSV](data/tables/chip-group.csv), 124 rows)
 - [ai-clients](data/tables/ai-clients.md): One year with counts of AI lobbying clients and reports by two text rules. ([CSV](data/tables/ai-clients.csv), 10 rows)
 - [ai-measures](data/tables/ai-measures.md): One quarter with counts of AI bills and resolutions. ([CSV](data/tables/ai-measures.csv), 8 rows)
-- [state-gifts](data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](data/tables/state-gifts.csv), 572 rows)
+- [state-gifts](data/tables/state-gifts.md): One state-level entry: a company, individual or Texas PAC gift. ([CSV](data/tables/state-gifts.csv), 576 rows)
 - [signers](data/tables/signers.md): One signer of the November 18 letter, with printed role and funding classification. ([CSV](data/tables/signers.csv), 15 rows)
 - [policy-funding](data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](data/tables/policy-funding.csv), 51 rows)
 - [advocacy](data/tables/advocacy.md): One entry by one organization in the chip policy publication count (its own publication, a signature, a repost or a staff signature), or one of four alternative arguments outside that count (included is false). ([CSV](data/tables/advocacy.csv), 75 rows)
@@ -1002,7 +1006,7 @@ Gifts, refunds and ads in campaign records, and who received the money.
 - [A change to the donor list moved Mark R. Warner from No. 4 to No. 3 in the September study](analysis/september-gift-revision.html): September archive. Table [september-gift-revision](data/tables/september-gift-revision.md). Question: Why did Mark Warner’s place change in the study of Anthropic gifts?
 - [Since it began giving June 29, Anthropic’s PAC paid committees of 87 members of Congress; Google’s paid 111](analysis/ai-company-pac-reach.html): Company PACs. Table [ai-company-pac-reach](data/tables/ai-company-pac-reach.md). Question: How many members of Congress get money from Anthropic’s PAC, and from Google’s?
 - [74 of 87 members paid by AnthroPAC also drew $1,000 or more from Anthropic employees](analysis/employee-and-pac-gifts.html): Employee gifts and company PACs. Table [employee-and-pac-gifts](data/tables/employee-and-pac-gifts.md). Question: Do Anthropic’s PAC and its employees give to the same members?
-- [AI and chip firms gave at least $16.86 million to each party’s state groups since January 2023](analysis/ai-company-money-to-governors-groups.html): Company money in state elections. Table [ai-company-party-group-totals](data/tables/ai-company-party-group-totals.md). Question: How much do AI and chip companies give to the parties’ state groups?
+- [AI and chip firms gave at least $17.37 million to each party’s state groups since January 2023](analysis/ai-company-money-to-governors-groups.html): Company money in state elections. Table [ai-company-party-group-totals](data/tables/ai-company-party-group-totals.md). Question: How much do AI and chip companies give to the parties’ state groups?
 - [Six tech companies gave $60.2 million to California politics since 2025, up from $3.9 million in 2023 and 2024](analysis/company-money-in-california.html): Company money in California. Table [california-company-committees](data/tables/california-company-committees.md). Question: How much do tech companies spend on California politics?
 - [Microsoft gave $7.6 million to Washington State politics since 2025, most of it in two payments](analysis/company-money-in-other-states.html): Company money in five states. Table [company-state-gifts-by-state](data/tables/company-state-gifts-by-state.md). Question: How much has Microsoft given to politics in Washington State?
 - [All six national Democratic and Republican committees paid Anthropic; at least 160 committees bought AI tools](analysis/campaigns-buy-ai.html): AI bought with campaign money. Table [campaign-ai-buyers](data/tables/campaign-ai-buyers.md). Question: Do political parties and campaigns buy AI tools?

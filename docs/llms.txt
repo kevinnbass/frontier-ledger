@@ -69,15 +69,15 @@ Each line gives a question, the one table that answers it, its columns, and what
 - [Questions](questions.html): each short analysis as one plain question with its answer, by subject. [Part 2](questions-2.html) [Part 3](questions-3.html) [Part 4](questions-4.html)
 - [AI bills in Congress](bills/index.html): one page an AI or AI chip bill, by how far it got: status, sponsors, votes, objections, other versions, who supports or opposes it, lobbying reports, cost. For a bill read bills/{congress}-{type}{number}.html, such as bills/119-hr1.html; its rows are data/bills/119-hr1.json.
 - [What was added when](updates.html): each update with its new analyses and tables, newest first. [Feed](updates.xml).
-- [Corrections](corrections.html): 830 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
+- [Corrections](corrections.html): 841 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (103133619 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (103522304 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 767 tables.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (103241320 bytes). Cells are strings in column order. [Python example](data/README.md).
+- [SQLite](data/frontier-ledger.sqlite) (103636992 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 768 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 85 tables).
 
 ## Joining and adding up
@@ -88,7 +88,7 @@ Each line gives a question, the one table that answers it, its columns, and what
 - `member_key` joins 11 tables to [members](data/tables/members.md).
 - `person_id` joins 10 tables to [people](data/tables/people.md).
 - `congress` and `bill` together join 9 tables to [ai-bills](data/tables/ai-bills.md).
-- `sponsor_id` to `bioguide` joins 8 tables to [members](data/tables/members.md).
+- `bill_key` to `measure_key` joins 8 tables to [state-ai-measures](data/tables/state-ai-measures.md).
 - The federal giving lines, member ledger and employer comparisons cover overlapping groups under different rules. Keep personal gifts, PAC payments and independent spending separate.
 
 ## Start here
@@ -124,6 +124,7 @@ The guide to all tables, [guides/tables.md](https://kevinnbass.github.io/frontie
 - funds (`#/funds`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)
 - government (`#/government`): 6 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)
 - industry (`#/industry`): 6 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)
+- inside (`#/inside`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)
 - kinds (`#/kinds`): 1 table, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)
 - ledger (`#/ledger`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)
 - letters (`#/letters`): 2 tables, [list](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md)

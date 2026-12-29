@@ -212,7 +212,7 @@ const stateBills=(()=>{
     const intro=[r.status?esc(r.status)+(r.status_date?' '+onDay(r,longDate):r.last_action_date?'. Last action on '+longDate(r.last_action_date):'')+(r.law_number?' ('+esc(r.law_number)+')':'')+'.'+(r.session_ended?' The session ended on '+longDate(r.session_ended)+'.'+(r.last_action_date>r.session_ended?' The record was closed after the last sitting day.':''):''):why(r.status_reason_id),statusWords[r.status]||''].filter(Boolean).join(' ');
     return container(bread([['state-bills','State bills'],['state-bills/'+r.code,r.state],[null,numberOf(r)]])+
       headline([numberOf(r),placeOf(r),r.session].join('  /  '),clip(r.title,220),intro,[r.official_url?external(r.official_url,opens,'btn primary'):'',shared()])+
-      wordsLink(r.measure_key)+
+      wordsLink(r.measure_key)+insideLink(r.measure_key)+
       pairs.map(x=>info(x)).join('')+
       fieldList([['Full title',r.title.length>220?r.title:''],['Kind',r.kind],['Issued or handled by',['State agency rule','Governor’s order'].includes(r.kind)?r.place:''],['Latest action, as printed',r.status_as_printed+(r.status_date&&r.status_date!==r.last_action_date?' ('+longDate(r.last_action_date)+')':'')],['Status read on',r.read_on?longDate(r.read_on):''],['Filed as',r.docket_number.replace(/^([A-Z]+)/,'$1 ')],
         ['AI part in the final text',r.ai_part_in_final_text?cap(finalWords[r.ai_part_in_final_text])+(r.final_text_note?'. '+r.final_text_note:''):''],['Subjects',r.subjectList.length?r.subjectList.map(s=>link('state-bills',cap(s),'textlink',{subject:s})).join(', '):r.subjects_reason_id?why(r.subjects_reason_id):'None of the 46 subjects of the list',true],
