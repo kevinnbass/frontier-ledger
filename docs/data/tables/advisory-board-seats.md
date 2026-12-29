@@ -2,11 +2,11 @@
 
 Table `advisory-board-seats` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One person on one federal board that advises on AI, chips or science, with the employer an official paper prints.
+One row is: One person on one federal board that advises on AI, chips or science, with the main affiliation counted.
 
-Note: Rosters as of the papers read on Dec. 24, 2026. A person on two boards has two rows. A blank employer means that no paper read prints one, not that the person has none.
+Note: Rosters as of the papers read on Dec. 24, 2026. A person on two boards has two rows. A blank indicates no main affiliation counted.
 
-- Rows: 238
+- Rows: 240
 - CSV: [advisory-board-seats.csv](advisory-board-seats.csv)
 - Key: `seat_id`
 - Shown on the site at: `#/analysis/who-advises-the-government-on-ai`
@@ -16,8 +16,8 @@ Note: Rosters as of the papers read on Dec. 24, 2026. A person on two boards has
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| board_id | advisory-boards | board_id | 238 | 0 |
-| company | advisory-board-companies | company | 83 | 0 |
+| board_id | advisory-boards | board_id | 240 | 0 |
+| company | advisory-board-companies | company | 84 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -29,25 +29,25 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | board_id | id | Short name of the board. |
 | board | string | Name of the board; a year in brackets is added by this site. |
 | name | string | Name as printed, without titles. |
-| employer | string | Employer as an official paper prints it. Blank where the papers read print none. |
+| employer | string | Main affiliation counted, possibly from an earlier record or founding role. Blank if unclassified. |
 | kind | string | Kind of employer, sorted by this site by the rule in the source note. |
 | company | string | Company under one common name, so that its seats can be counted. |
 | company_or_investor | string | Yes where the employer is a company or an investment firm. |
-| first_roster | string | No for two members who joined the council of 2021 later. |
+| first_roster | string | No for identified later additions to the initial science council and chip rosters. Otherwise Yes. |
 | appointed | string | Day the appointment was announced or the term began, or the month. Blank where no paper read gives it. |
 | ended | string | Day, month or year the seat itself ended. Blank where no paper read gives it. The day a board ended stands in the table of boards. |
-| employer_basis | string | How the employer is known: the paper that prints it, with its number and day where it is not the board’s own. |
+| employer_basis | string | Record behind the classification, or indication that no affiliation was counted. |
 | also | string | What else a paper says of the seat, such as a title or a seat on a company’s board. |
-| owner_of | string | Investment firm whose adviser filing of 2026 lists the member as an owner. Looked up only for members of the council of 2026 without a printed employer. Not counted as an employer. |
+| owner_of | string | Firm whose ownership schedule lists the person, including trustees. This alone does not establish personal ownership or a job. |
 | words | string | Exact words of the paper. An ellipsis marks words left out. |
 | url | url | Address of the paper that names the member. |
-| employer_url | url | Paper that prints the employer, or the adviser filing that lists the member as an owner. Blank where there is none or its page did not open. |
+| employer_url | url | Link to the affiliation record or ownership schedule where available. |
 | read_day | date | Day the paper was read. |
 | source_sha256 | string | Checksum of the saved copy. |
 
 ## Rows
 
-First 20 of 238 rows. The whole table is the CSV.
+First 20 of 240 rows. The whole table is the CSV.
 
 | seat_id | board_id | board | name | employer | kind | company | company_or_investor | first_roster | appointed | ended | employer_basis | also | owner_of | words | url | employer_url | read_day | source_sha256 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ First 20 of 238 rows. The whole table is the CSV.
 | pcast-2021-lisa-a-cooper | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | Lisa A. Cooper | Johns Hopkins University | University or research lab |  | No | Yes | 2021-09-22 |  | The board’s own paper |  |  | She serves as the Bloomberg Distinguished Professor of Equity in Health and Healthcare at Johns Hopkins University | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
 | pcast-2021-john-o-dabiri | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | John O. Dabiri | California Institute of Technology | University or research lab |  | No | Yes | 2021-09-22 |  | The board’s own paper |  |  | he is the Centennial Professor of Aeronautics and Mechanical Engineering at the California Institute of Technology | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
 | pcast-2021-william-dally | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | William Dally | NVIDIA | Tech or chip company | Nvidia | Yes | Yes | 2021-09-22 |  | The board’s own paper |  |  | he is the Chief Scientist and Senior Vice President for Research at NVIDIA | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
-| pcast-2021-sue-desmond-hellmann | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | Sue Desmond-Hellmann |  | No employer printed |  | No | Yes | 2021-09-22 |  | None printed in the papers read |  |  | She is the former CEO of the Bill & Melinda Gates Foundation | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ |  | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
+| pcast-2021-sue-desmond-hellmann | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | Sue Desmond-Hellmann |  | No main affiliation counted |  | No | Yes | 2021-09-22 |  | No main affiliation counted |  |  | She is the former CEO of the Bill & Melinda Gates Foundation | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ |  | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
 | pcast-2021-inez-fung | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | Inez Fung | University of California, Berkeley | University or research lab |  | No | Yes | 2021-09-22 |  | The board’s own paper |  |  | she is a Professor of Atmospheric Science at the University of California, Berkeley | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
 | pcast-2021-andrea-goldsmith | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | Andrea Goldsmith | Princeton University | University or research lab |  | No | Yes | 2021-09-22 |  | The board’s own paper |  |  | She is the Dean of the School of Engineering and Applied Science and the Arthur LeGrand Doty Professor of Electrical and Computer Engineering at Princeton University | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |
 | pcast-2021-laura-h-greene | pcast-2021 | President’s Council of Advisors on Science and Technology (2021) | Laura H. Greene | Florida State University | University or research lab |  | No | Yes | 2021-09-22 |  | The board’s own paper |  |  | She is the Chief Scientist of the National High Magnetic Field Laboratory (at Florida State University | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2021/09/22/president-biden-announces-members-of-presidents-council-of-advisors-on-science-and-technology/ | 2026-12-24 | 1272797886ff07d92f840be9ceb358dcda50c63fb92ce7f9c941d6070b060911 |

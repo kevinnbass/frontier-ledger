@@ -1,0 +1,289 @@
+{
+ "card": "ai-laws-for-schools",
+ "files_read": {
+  "data/tables/school-ai-by-state.csv": "6e93a95f97a31c9e70b42c5e039accf7f4643e185305c6daae3bde6c20687339",
+  "data/tables/school-ai-laws.csv": "d91c17b1f65157d6080d2fc25e644bdf9d4d87d7ebe03ef8f601925e9011df32",
+  "data/tables/school-ai-policy-groups.csv": "855f02fb6324e430bd3da86d0624a42213a9c3235752d1cda9dd6916ade5b506"
+ },
+ "texts": [
+  "AI in schools and colleges",
+  "At least 7 states require local school policies on AI use",
+  "8",
+  "bills require a policy. Virginia passed 2 with the same duty.",
+  "Education bills that became law, by state",
+  "Local AI policy",
+  "7",
+  "Other classroom duty",
+  "5",
+  "Other tagged acts",
+  "12",
+  "No tagged act",
+  "26",
+  "State legislative texts · This site’s education list, Dec. 27, 2026 · 50 states",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "req": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "school-ai-by-state",
+   "rows": [
+    "Idaho",
+    "Maryland",
+    "Ohio",
+    "Oklahoma",
+    "Tennessee",
+    "Utah",
+    "Virginia"
+   ],
+   "arithmetic": "count of rows over rows where {\"group_name\": \"Local AI policy\"}"
+  },
+  "pol": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "school-ai-laws",
+   "rows": [
+    "id-2026-S1227",
+    "md-2026-SB720",
+    "oh-20252026-HB96",
+    "ok-2026-SB1734",
+    "tn-20232024-SB1711",
+    "ut-2026-HB273",
+    "va-2026-HB1186",
+    "va-2026-SB394"
+   ],
+   "arithmetic": "count of rows over rows where {\"policy\": \"yes\"}"
+  },
+  "va": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "school-ai-laws",
+   "rows": [
+    "va-2026-HB1186",
+    "va-2026-SB394"
+   ],
+   "arithmetic": "count of rows over rows where {\"policy\": \"yes\", \"state\": \"Virginia\"}"
+  },
+  "edition": {
+   "value": "2026-12-27",
+   "format": "date",
+   "shown": "Dec. 27, 2026",
+   "source": "school-ai-laws",
+   "rows": [
+    "al-2024-HB168",
+    "al-2026-HB238",
+    "ca-20232024-AB2370",
+    "ca-20232024-AB2876",
+    "ca-20232024-SB1288",
+    "ca-20252026-AB1159",
+    "ca-20252026-AB1766",
+    "ca-20252026-AB2148",
+    "ca-20252026-AB2392",
+    "ca-20252026-AB2504",
+    "ca-20252026-SB103",
+    "ca-20252026-SB241",
+    "ca-20252026-SB928",
+    "co-2022-SB113",
+    "ct-2024-HB5524",
+    "ct-2024-SB5",
+    "ct-2026-SB5",
+    "fl-2024-HB1361",
+    "ia-20232024-SF2435",
+    "ia-20252026-SF647",
+    "id-2026-S1227",
+    "il-20252026-HB1859",
+    "il-20252026-HB3851",
+    "il-20252026-SB1920",
+    "il-20252026-SB2909",
+    "la-2026-SB346",
+    "la-2026-SB347",
+    "md-2024-HB1390",
+    "md-2024-SB360",
+    "md-2025-HB1316",
+    "md-2025-HB504",
+    "md-2025-HB782",
+    "md-2026-SB198",
+    "md-2026-SB597",
+    "md-2026-SB720",
+    "mi-20232024-HB5507",
+    "mi-20252026-SB166",
+    "mo-2025-HB2",
+    "ms-2026-SB2294",
+    "nc-20232024-HB259",
+    "nc-20232024-SB382",
+    "nc-20252026-HB268",
+    "ne-20232024-LB1284",
+    "nj-20242025-A4700",
+    "nj-20242025-S2026",
+    "nv-2025-AB406",
+    "ny-20252026-A10000",
+    "oh-20252026-HB96",
+    "ok-2026-SB1734",
+    "pr-20252028-PC824",
+    "sc-20232024-H5100",
+    "tn-20232024-SB1711",
+    "tn-20252026-HB825",
+    "tn-20252026-SB677",
+    "ut-2023-HB61",
+    "ut-2024-SB84",
+    "ut-2026-HB273",
+    "ut-2026-HB44",
+    "ut-2026-SB2",
+    "va-2026-HB1186",
+    "va-2026-HB171",
+    "va-2026-SB394"
+   ],
+   "arithmetic": "largest of edition"
+  },
+  "total": {
+   "value": 50,
+   "format": "int",
+   "shown": "50",
+   "source": "school-ai-by-state",
+   "rows": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar1.label": {
+   "value": "Local AI policy",
+   "format": "raw",
+   "shown": "Local AI policy",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "Local AI policy"
+   ],
+   "arithmetic": "column group_name"
+  },
+  "bar1.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "Local AI policy"
+   ],
+   "arithmetic": "sum of states over rows where {\"group_name\": \"Local AI policy\"}"
+  },
+  "bar2.label": {
+   "value": "Other classroom duty",
+   "format": "raw",
+   "shown": "Other classroom duty",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "Other classroom duty"
+   ],
+   "arithmetic": "column group_name"
+  },
+  "bar2.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "Other classroom duty"
+   ],
+   "arithmetic": "sum of states over rows where {\"group_name\": \"Other classroom duty\"}"
+  },
+  "bar3.label": {
+   "value": "Other tagged acts",
+   "format": "raw",
+   "shown": "Other tagged acts",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "Other tagged acts"
+   ],
+   "arithmetic": "column group_name"
+  },
+  "bar3.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "Other tagged acts"
+   ],
+   "arithmetic": "sum of states over rows where {\"group_name\": \"Other tagged acts\"}"
+  },
+  "bar4.label": {
+   "value": "No tagged act",
+   "format": "raw",
+   "shown": "No tagged act",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "No tagged act"
+   ],
+   "arithmetic": "column group_name"
+  },
+  "bar4.value": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "school-ai-policy-groups",
+   "rows": [
+    "No tagged act"
+   ],
+   "arithmetic": "sum of states over rows where {\"group_name\": \"No tagged act\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "school-ai-policy-groups",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

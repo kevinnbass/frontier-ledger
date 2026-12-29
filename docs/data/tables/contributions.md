@@ -4,9 +4,9 @@ Table `contributions` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member.
 
-Note: Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. The study links donors in its employee series to Anthropic through their reported work. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table.
+Note: Sum amount_usd, including negative adjustments, by bioguide and source. Keep employees, AnthroPAC and lobbyists separate. The study links donors in its employee series to Anthropic through their reported work. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. On Dec. 27, 2026 this site added seven small gifts ($1,167.31) and one member’s share of a joint gift ($5,000) that the study counts in its table of all federal giving but not in its list of gifts to members.
 
-- Rows: 2100
+- Rows: 2108
 - CSV: [contributions.csv](contributions.csv)
 - Key: `record_key`
 - Shown on the site at: `#/ledger`
@@ -16,10 +16,10 @@ Note: Sum amount_usd, including negative adjustments, by bioguide and source. Ke
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bioguide | members | bioguide | 2100 | 0 |
-| donor_key | donors | donor_key | 2100 | 0 |
-| recipient_key | recipients | recipient_key | 2100 | 0 |
-| payee_id | registrations | committee_id | 1594 | 8 |
+| bioguide | members | bioguide | 2108 | 0 |
+| donor_key | donors | donor_key | 2108 | 0 |
+| recipient_key | recipients | recipient_key | 2108 | 0 |
+| payee_id | registrations | committee_id | 1602 | 8 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -69,7 +69,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | sub_id | id | FEC sub ID of the line, where the study gives it. |
 | item | id | For LD-203 entries, the disclosure item identifier; several member shares can share one item. |
 | pack_references | list | The research pack's row references for this entry, separated by semicolons. |
-| source_table | url | Address of the study table row this entry was read from. |
+| source_table | url | Address of the study table row this entry was read from. Blank for the one share the study holds only at the joint committee. |
 | filing_url | url | Address of the primary filing for the entry (FEC report or lobbying disclosure). |
 | source_url | url | Address of the source record as the study gives it (FEC image, lobbying API record or query). |
 | lobbying_filing | url | For FEC lobbyist rows, address of the lobbying report that names the lobbyist for Anthropic. |
@@ -95,7 +95,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 2100 rows. The whole table is the CSV.
+First 20 of 2108 rows. The whole table is the CSV.
 
 | date | amount_usd | source | bioguide | member_key | member | state | seat | chamber | party | contributor | name_as_filed | donor_key | donor_group | registrant | employer | occupation | city | donor_state | payee | recipient_key | payee_id | type | attribution | allocation | via | owned_usd | other_usd | untraced_usd | report | refund | reversed | purpose | honoree | filer | file_number | filing_line | schedule | transaction | sub_id | item | pack_references | source_table | filing_url | source_url | lobbying_filing | record_key | related | archive_day | archive_url | archive_bytes | ld203_coverage | memo_code | study_rule | original_ld203_usd | matching_basis | supporting_filer | supporting_date | supporting_file | supporting_line | supporting_schedule | supporting_transaction | supporting_usd | supporting_filing | supporting_archive |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

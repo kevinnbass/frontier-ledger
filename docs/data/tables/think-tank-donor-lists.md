@@ -2,7 +2,7 @@
 
 Table `think-tank-donor-lists` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One large policy institute in or near Washington, with the companies on its newest donor list.
+One row is: One large policy institute in or near Washington, with the companies on the funding list read here.
 
 Note: A company cell is blank where no list was read. “Not listed” does not prove that nothing was given. “Page did not open” does not mean that there is no list.
 
@@ -22,10 +22,10 @@ No joins are declared for this table.
 | --- | --- | --- |
 | list_id | id | Short name of the institute. |
 | institute | string | Name of the institute. |
-| income_usd | number | Total revenue in the newest full tax return found, in dollars. |
+| income_usd | number | Total revenue in dollars on the return used, for a tax year ending in 2024 or 2025. |
 | return_ends | date | Last day of that tax year. |
 | return_url | url | Tax returns of the institute. |
-| status | string | List read, No list found, Page did not open, or Stopped publishing. |
+| status | string | List read, No list found on pages checked, Page did not open, or Temporarily suspended. |
 | list_from | date | First day the list covers. Blank if not printed. |
 | list_to | date | Last day the list covers. Blank if not printed. |
 | what_we_saw | string | Time the list covers, or what was found instead. |
@@ -45,7 +45,7 @@ No joins are declared for this table.
 | oracle | string | Range printed for Oracle. Several entries are kept apart, each with its printed name. |
 | palantir | string | Range printed for Palantir. Several entries are kept apart, each with its printed name. |
 | companies_listed | integer | Companies of the fixed fourteen on the list. Blank where no list was read. |
-| ranking_year | integer | Year of the outside ranking that sets the field. |
+| ranking_year | integer | Year of the Penn ranking used to select institutes. Brookings is listed separately as a Center of Excellence. |
 | income_floor_usd | number | Lowest income for the field, in dollars. |
 | read_on | date | Day the page was read. |
 
@@ -70,12 +70,12 @@ All 33 rows.
 | csis | Center for Strategic and International Studies | 59828961 | 2024-09-30 | https://projects.propublica.org/nonprofits/organizations/521501082 | List read | 2024-10-01 | 2025-09-30 | October 2024 to September 2025 | https://www.csis.org/about/financial-information/donors/corporations | $100,000 - $249,999 | Not listed | $50,000 - $99,999 | $100,000 - $249,999 | $50,000 - $99,999 | $250,000 and up (Amazon.com, Inc.); $5,000 - $49,999 (Amazon Web Services) | Not listed | $250,000 and up | $5,000 - $49,999 | Not listed | Not listed | $100,000 - $249,999 | $5,000 - $49,999 | $50,000 - $99,999 | 10 | 2020 | 10000000 | 2026-12-25 |
 | carnegie | Carnegie Endowment for International Peace | 57574887 | 2025-06-30 | https://projects.propublica.org/nonprofits/organizations/130552040 | List read | 2024-07-01 | 2025-06-30 | July 2024 to June 2025 | https://assets.production.carnegie.fusionary.io/files/2025_AnnualReport_final-1.pdf | Not listed | Not listed | $100,000 to $249,999 (Google); $25,000 to $99,999 (Google India Private Ltd.) | $25,000 to $99,999 (Facebook India Online Services Pvt. Ltd.); $25,000 to $99,999 (Meta Platform Inc.) | $25,000 to $99,999 (Microsoft Corporation (India) Private Limited); $25,000 to $99,999 (LinkedIn Technologies Information Private Limited) | $25,000 to $99,999 (Amazon Web Services, Japan); $5,000 to $24,999 (Amazon Internet Services Private Limited) | Not listed | Not listed | Not listed | Not listed | Not listed | $5,000 to $24,999 | Not listed | Not listed | 5 | 2020 | 10000000 | 2026-12-25 |
 | cbpp | Center on Budget and Policy Priorities | 52523656 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/521234565 | Page did not open |  |  | The site refused this site’s program | https://www.cbpp.org/about/our-funders |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
-| pew | Pew Research Center | 46735865 | 2024-06-30 | https://projects.propublica.org/nonprofits/organizations/200881724 | No list found |  |  | The page on funding holds no list of donors | https://www.pewresearch.org/about/our-funding/ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
+| pew | Pew Research Center | 46735865 | 2024-06-30 | https://projects.propublica.org/nonprofits/organizations/200881724 | Page did not open |  |  | The funding page opened but the linked pages did not | https://www.pewresearch.org/about/our-funding/ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
 | mercatus | Mercatus Center | 39338379 | 2024-08-31 | https://projects.propublica.org/nonprofits/organizations/541436224 | Page did not open |  |  | The site refused this site’s program | https://www.mercatus.org/about/financials |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
 | gmf | German Marshall Fund | 38434390 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/520954751 | List read | 2024-01-01 | 2024-12-31 | Calendar 2024 | https://www.gmfus.org/about/our-donors | Not listed | Not listed | $100,000 - $999,999; $10,000 - $99,999 | Not listed | $10,000 - $99,999 | $10,000 - $99,999 | Not listed | Not listed | Not listed | Not listed | $10,000 - $99,999 | Not listed | $10,000 - $99,999 | Not listed | 5 | 2020 | 10000000 | 2026-12-25 |
 | bpc | Bipartisan Policy Center | 37835818 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/731628382 | List read | 2025-01-01 | 2025-12-31 | Calendar 2025 | https://bipartisanpolicy.org/support-bpc/honor-roll/ | Not listed | $10,000–$24,999 | $1,000,000+ | $100,000–$249,999 | $100,000–$249,999 | $500,000–$999,999 | Not listed | $100,000–$249,999 | $50,000–$99,999 | Not listed | Not listed | Not listed | Not listed | Not listed | 7 | 2020 | 10000000 | 2026-12-25 |
-| cap | Center for American Progress | 37377429 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/300126510 | Stopped publishing |  |  | It says it decided “early in 2025 to no longer publish a donor honor roll” | https://www.americanprogress.org/c3-our-supporters/ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
-| newamerica | New America | 37233867 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/522096845 | List read | 2026-01-01 | 2026-12-31 | 2026 | https://www.newamerica.org/our-funding/our-funders/ | Not listed | $10,000-$24,999 | $1,000,000+ | $50,000-$99,999 | Not listed | $250,000-$999,999 | Not listed | Not listed | $50,000-$99,999 | Not listed | Not listed | Not listed | Not listed | Not listed | 5 | 2020 | 10000000 | 2026-12-25 |
+| cap | Center for American Progress | 37377429 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/300126510 | Temporarily suspended |  |  | It calls the pause a “temporary protective step” | https://www.americanprogress.org/c3-our-supporters/ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
+| newamerica | New America | 37233867 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/522096845 | List read |  |  | 2026 | https://www.newamerica.org/our-funding/our-funders/ | Not listed | $10,000-$24,999 | $1,000,000+ | $50,000-$99,999 | Not listed | $250,000-$999,999 | Not listed | Not listed | $50,000-$99,999 | Not listed | Not listed | Not listed | Not listed | Not listed | 5 | 2020 | 10000000 | 2026-12-25 |
 | thirdway | Third Way | 31698898 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/201734070 | No list found |  |  | The page about the group holds no list of donors | https://www.thirdway.org/about |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
 | atlas | Atlas Network | 24269887 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/942763845 | No list found |  |  | The page on finances holds no list of donors | https://www.atlasnetwork.org/financials |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |
 | cgd | Center for Global Development | 23575821 | 2024-12-31 | https://projects.propublica.org/nonprofits/organizations/522351337 | Page did not open |  |  | The site refused this site’s program | https://www.cgdev.org/funding |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 2020 | 10000000 | 2026-12-25 |

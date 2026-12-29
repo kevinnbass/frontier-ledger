@@ -35,4 +35,4 @@ All 4 rows.
 | Amended by the bill’s own author | 35 | 59 | 160 | 149 |
 | Amended by a committee | 34 | 59 | 100 | 100 |
 | Amended on the floor, after the third reading | 24 | 59 | 258 | 162 |
-| Amended at the second reading | 1 | 59 | 1 | 1 |
+| Second reading without a named author or committee | 1 | 59 | 1 | 1 |

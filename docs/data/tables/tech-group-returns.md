@@ -31,12 +31,12 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | fiscal_year | string | Year in which the return’s period ends. |
 | year_begin | date | First day of the period. |
 | year_end | date | Last day of the period. |
-| months | integer | Months the return covers. |
+| months | integer | Calendar months touched, including partial months. Use year_begin and year_end for exact dates. |
 | form | string | IRS form: 990 or the short form 990-EZ. |
 | tax_section | string | Section of the tax code. 501(c)(6): trade association. 501(c)(4): advocacy nonprofit. 501(c)(3): charity. |
 | income_usd | number | Total revenue of the year, in dollars. |
 | income_label | string | Total revenue in words. |
-| gifts_usd | number | The part of it filed as contributions and grants. Some trade groups file dues here, others as program income. |
+| gifts_usd | number | The part of it filed as contributions and grants. Some trade groups file dues here, others as program income. A separate grant on CCIA’s 2022 Schedule I shows $518,750 to NetChoice for platform litigation. |
 | spending_usd | number | Total expenses. |
 | net_assets_usd | number | What the group owned less what it owed at the end of the period. |
 | largest_line | string | Largest single line of program income, in the return’s words. Blank where there is none. |
@@ -46,7 +46,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | chief_hours | string | Hours a week for this group, as printed. |
 | chief_pay_usd | number | Taxable pay from the group and from related organizations. |
 | chief_pay_related_usd | number | The part from related organizations. |
-| chief_other_usd | number | Other compensation, such as benefits. Not in the pay. |
+| chief_other_usd | number | Other compensation outside reported taxable pay, such as nontaxable benefits. |
 | pay_year | string | Calendar year of the pay. |
 | amended | string | Yes where the return used is marked as amended. |
 | versions | integer | How many returns were filed for the period. The last one filed is used. |

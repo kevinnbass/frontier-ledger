@@ -1,65 +1,57 @@
 {
  "card": "what-ai-companies-say-they-trained-on",
  "files_read": {
-  "data/tables/ai-training-data-companies.csv": "c091f53c94e0f098a9eb39ed5fc6c028aaf937d8d001c69d44ae00d3affd5f59"
+  "data/tables/ai-training-data-companies.csv": "abe3d8dd3dc107e2436767efe0badd9b277ef5cfb3b47be5ef2204ad28c37dfa"
  },
  "texts": [
   "AI training data",
-  "At least six of 13 AI companies posted papers for California’s training data law",
-  "6",
-  "at least, of the 13 checked. This site could open four of the six. The law asks makers of AI to sum up what their models learned from.",
+  "Papers by OpenAI, Anthropic, Google and xAI name no dataset they trained on",
+  "4",
+  "papers read, of 13 companies checked. A court brief reports a fifth, and a web address points to a sixth.",
   "Company",
-  "There since",
+  "Evidence by",
   "OpenAI",
   "By Jan. 16, 2026",
   "Anthropic",
   "By Jan. 16, 2026",
   "Google",
-  "Jan. 6, 2026",
+  "By Jan. 26, 2026",
   "xAI",
   "Dec. 30, 2025",
-  "Midjourney",
-  "Not known",
-  "Character.AI",
-  "Not known",
   "The companies’ websites, court papers and a law firm’s note, read Dec. 25, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "n": {
-   "value": 6,
+   "value": 4,
    "format": "int",
-   "shown": "6",
+   "shown": "4",
    "source": "ai-training-data-companies",
    "rows": [
     "OpenAI",
     "Anthropic",
     "Google",
-    "xAI",
-    "Midjourney",
-    "Character.AI"
+    "xAI"
    ],
    "arithmetic": "count of rows over rows where {\"paper_kind\": \"Paper for the California law\"}"
   },
   "w": {
-   "value": 6,
+   "value": 4,
    "format": "words",
-   "shown": "six",
+   "shown": "four",
    "source": "ai-training-data-companies",
    "rows": [
     "OpenAI",
     "Anthropic",
     "Google",
-    "xAI",
-    "Midjourney",
-    "Character.AI"
+    "xAI"
    ],
    "arithmetic": "count of rows over rows where {\"paper_kind\": \"Paper for the California law\"}"
   },
   "r": {
    "value": 4,
-   "format": "words",
-   "shown": "four",
+   "format": "int",
+   "shown": "4",
    "source": "ai-training-data-companies",
    "rows": [
     "OpenAI",
@@ -164,9 +156,9 @@
    "arithmetic": "column company of row 3 in the table's order"
   },
   "r3.known_since": {
-   "value": "Jan. 6, 2026",
+   "value": "By Jan. 26, 2026",
    "format": "raw",
-   "shown": "Jan. 6, 2026",
+   "shown": "By Jan. 26, 2026",
    "source": "ai-training-data-companies",
    "rows": [
     "Google"
@@ -192,46 +184,6 @@
     "xAI"
    ],
    "arithmetic": "column known_since of row 4 in the table's order"
-  },
-  "r5.company": {
-   "value": "Midjourney",
-   "format": "raw",
-   "shown": "Midjourney",
-   "source": "ai-training-data-companies",
-   "rows": [
-    "Midjourney"
-   ],
-   "arithmetic": "column company of row 5 in the table's order"
-  },
-  "r5.known_since": {
-   "value": "Not known",
-   "format": "raw",
-   "shown": "Not known",
-   "source": "ai-training-data-companies",
-   "rows": [
-    "Midjourney"
-   ],
-   "arithmetic": "column known_since of row 5 in the table's order"
-  },
-  "r6.company": {
-   "value": "Character.AI",
-   "format": "raw",
-   "shown": "Character.AI",
-   "source": "ai-training-data-companies",
-   "rows": [
-    "Character.AI"
-   ],
-   "arithmetic": "column company of row 6 in the table's order"
-  },
-  "r6.known_since": {
-   "value": "Not known",
-   "format": "raw",
-   "shown": "Not known",
-   "source": "ai-training-data-companies",
-   "rows": [
-    "Character.AI"
-   ],
-   "arithmetic": "column known_since of row 6 in the table's order"
   }
  }
 }

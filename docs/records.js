@@ -37,7 +37,8 @@ const ldaView=url=>{
 };
 const billUrl=b=>{const [congress,type,number]=billParts(b.id);return 'https://www.congress.gov/bill/'+congress+'th-congress/'+billTypes[type][1]+'/'+number;};
 const fmtReported=str=>str&&str===str.toUpperCase()?titleName(str):str;
-const sourceTable=r=>r.late?studyFile(sources.corrected.path+'/employee_gifts.tsv',r.correctedRow):
+// An entry marked found has its row in the study's count of all federal giving, or none (a share the study held at the joint committee only).
+const sourceTable=r=>r.found?r.study||'':r.late?studyFile(sources.corrected.path+'/employee_gifts.tsv',r.correctedRow):
   sourcePaths[r.source]?studyFile(sourcePaths[r.source],r.row):fectable[r.channel]?networkFile(fectable[r.channel]):'';
 const primaryFiling=r=>r.source==='expense'?ldaForm(r.uid):r.file&&(r.filer||r.cid)?fecPdf(r.filer||r.cid,r.file):ldaView(r.url)||'';
 const recipientLink=r=>r.payee?link('recipient/'+r.payee,r.recipient,'textlink'):r.source&&fundIndex.has(r.cid)?link('fund/'+r.cid,r.recipient,'textlink'):r.cid?.match(/^C\d{8}$/)?external(fecCommittee(r.cid),r.recipient||r.cid):esc(r.recipient);
@@ -49,7 +50,7 @@ function filingLinks(r){
   const ref=r.payerId?.match(/^C\d{8}$/);
   const urlName=r.source==='pledge'?'Anthropic statement':r.source==='expense'?'LD-2 report':r.file?'FEC filing '+r.file:r.url?.includes('lda.')?'Lobbyist disclosure':fed?'OpenFEC query (key required)':'Original document';
   return links([
-    table?external(table,r.correctedRow?'Corrected study row '+count(r.correctedRow):r.row?'Study row '+count(r.row):'Network table'):'',
+    table?external(table,r.found?'Study row '+count(+table.split('#L')[1]):r.correctedRow?'Corrected study row '+count(r.correctedRow):r.row?'Study row '+count(r.row):'Network table'):'',
     primary&&!fed?external(primary,urlName):'',
     doc&&primary!==r.url?external(r.url,'FEC image'):'',
     r.file?external(filingDirectory(r.filer||r.cid),'Filing index'):'',
@@ -196,6 +197,8 @@ function amendedHearing(roster){
 
 function noteFor(r){
   if(r.refund==='conduit'||r.reversed==='conduit')return 'The conduit reversed this earmark on the same day. The paired entries net to zero. The evidence does not show that the campaign received this money.';
+  if(r.found)return r.allocation==='share'?'The member’s share of a gift to a joint fundraising committee, as the member’s leadership PAC reported it. The study counted the whole gift at the joint committee. This site moved the share here on Dec. 27, 2026.':
+    'Added on Dec. 27, 2026. The study counts this gift in its table of all federal giving but not in its list of gifts to members. '+(r.date>='2026-11-01'?'The report that shows it reached the FEC in December.':'The FEC’s bulk file leaves this small gift out. It stands in the conduit’s own report.');
   if(r.late)return 'First filed in a report received Nov. 29 to Dec. 9, 2026. This entry comes from '+correctedSay()+'.'+(r.basis==='joint'?' This edition counts the whole gift at the joint committee. Some of it may have gone to other participants.':'');
   if(r.added)return 'Refund added from the committee’s filing; the study’s table does not hold it yet. The amount here is negative so it reduces the balance for this donor and committee.';
   if(r.refund==='recipient')return 'The receiving committee filed a refund. The amount here is negative so it reduces the balance for this donor and committee.';

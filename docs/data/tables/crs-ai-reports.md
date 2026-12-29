@@ -4,7 +4,7 @@ Table `crs-ai-reports` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One report of the Congressional Research Service whose title was read.
 
-Note: group=Counted marks the reports on the subject that began since 2021. The others stand here with the reason they are left out. Days are those of the versions in a public copy, read to Dec. 23, 2026.
+Note: group=Counted marks the reports on the subject whose oldest saved version dates from 2021 onward. The others stand here with the reason they are left out. Days are those of the versions in a public copy, read to Dec. 23, 2026.
 
 - Rows: 97
 - CSV: [crs-ai-reports.csv](crs-ai-reports.csv)
@@ -32,7 +32,7 @@ No joins are declared for this table.
 | names_data_centers | string | yes where the title names data centers. |
 | oldest_is_first_version | string | yes where the oldest version in the copy carries version number 1; no where it carries a higher one; not said where the file has no number. |
 | first_title | string | Title of the oldest version where it differs. |
-| official_url | url | The report on congress.gov. The titles were compared with the official list there on Dec. 25, 2026. |
+| official_url | url | Report link at congress.gov. The API response was rate limited on Dec. 25, 2026. |
 | copy_url | url | The report in the public copy. |
 
 ## Rows

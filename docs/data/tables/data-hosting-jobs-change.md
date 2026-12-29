@@ -2,7 +2,7 @@
 
 Table `data-hosting-jobs-change` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One state or territory with its private jobs in data processing and hosting in 2023 and 2025.
+One row is: One state or territory with its covered private jobs in data processing and hosting in 2023 and 2025.
 
 Note: Puerto Rico and the Virgin Islands are not in the total for the United States.
 

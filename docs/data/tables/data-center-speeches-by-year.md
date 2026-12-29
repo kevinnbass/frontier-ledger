@@ -2,7 +2,7 @@
 
 Table `data-center-speeches-by-year` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One year of the Congressional Record, with the floor speeches that speak of data centers.
+One row is: One year of the Congressional Record, with the floor speeches containing the search terms.
 
 Note: 2026 runs through December 21. Speeches, not mentions.
 
@@ -21,7 +21,7 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | year | year | Calendar year. 2026 runs through December 21, 2026. |
-| floor_speeches | integer | Speeches on the House and Senate floor that speak of data centers. |
+| floor_speeches | integer | House and Senate floor remarks containing the search terms. |
 | house | integer | Of these, on the House floor. |
 | senate | integer | Of these, on the Senate floor. |
 | by_democrats | integer | Of these, by Democrats, by the party of the day. |

@@ -1,0 +1,167 @@
+{
+ "card": "openai-nonprofit-return",
+ "files_read": {
+  "data/tables/openai-nonprofit-holdings.csv": "7df9708f25520c38ab1125ac3b0c535c66ef14a879f8629e91c4e645362ee97d",
+  "data/tables/openai-nonprofit-years.csv": "0530baa8581b5fd09cd1e6aa717e2745eb118dc603fa908b32e6e664f3645380"
+ },
+ "texts": [
+  "OpenAI’s nonprofit · Dec. 31, 2025",
+  "OpenAI’s nonprofit lists its OpenAI shares at cost, $0. A note says $140.2 billion",
+  "$140.2 billion",
+  "the return’s own estimate, for Dec. 31, 2025. It is not in total assets.",
+  "The same holdings, two ways",
+  "Shares: on the books",
+  "$0",
+  "Shares: in the note",
+  "$140.2 billion",
+  "Warrant: on the books",
+  "$26.83 billion",
+  "Everything else: on the books",
+  "$19.9 million",
+  "A warrant is a right to more shares later. Shares are booked at cost, which the return gives as zero.",
+  "Tax return of the OpenAI Foundation, signed Nov. 13, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "sh_book": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI"
+   ],
+   "arithmetic": "sum of book_usd over rows where {\"holding\": \"Shares in OpenAI\"}"
+  },
+  "sh_note": {
+   "value": 140200000000,
+   "format": "b1",
+   "shown": "$140.2 billion",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI"
+   ],
+   "arithmetic": "sum of note_usd over rows where {\"holding\": \"Shares in OpenAI\"}"
+  },
+  "w_book": {
+   "value": 26830000000,
+   "format": "b2",
+   "shown": "$26.83 billion",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Warrant for more shares"
+   ],
+   "arithmetic": "sum of book_usd over rows where {\"holding\": \"Warrant for more shares\"}"
+  },
+  "day": {
+   "value": "2025-12-31",
+   "format": "date",
+   "shown": "Dec. 31, 2025",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI",
+    "Warrant for more shares",
+    "Everything else"
+   ],
+   "arithmetic": "the one value of day"
+  },
+  "signed": {
+   "value": "2026-11-13",
+   "format": "date",
+   "shown": "Nov. 13, 2026",
+   "source": "openai-nonprofit-years",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of signed over rows where {\"tax_year\": \"2025\"}"
+  },
+  "bar1.label": {
+   "value": "Shares: on the books",
+   "format": "raw",
+   "shown": "Shares: on the books",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"holding\": \"Shares in OpenAI\"}"
+  },
+  "bar1.value": {
+   "value": 0,
+   "format": "cash",
+   "shown": "$0",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI"
+   ],
+   "arithmetic": "sum of book_usd over rows where {\"holding\": \"Shares in OpenAI\"}"
+  },
+  "bar2.label": {
+   "value": "Shares: in the note",
+   "format": "raw",
+   "shown": "Shares: in the note",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"holding\": \"Shares in OpenAI\"}"
+  },
+  "bar2.value": {
+   "value": 140200000000,
+   "format": "b1",
+   "shown": "$140.2 billion",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Shares in OpenAI"
+   ],
+   "arithmetic": "sum of note_usd over rows where {\"holding\": \"Shares in OpenAI\"}"
+  },
+  "bar3.label": {
+   "value": "Warrant: on the books",
+   "format": "raw",
+   "shown": "Warrant: on the books",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Warrant for more shares"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"holding\": \"Warrant for more shares\"}"
+  },
+  "bar3.value": {
+   "value": 26830000000,
+   "format": "b2",
+   "shown": "$26.83 billion",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Warrant for more shares"
+   ],
+   "arithmetic": "sum of book_usd over rows where {\"holding\": \"Warrant for more shares\"}"
+  },
+  "bar4.label": {
+   "value": "Everything else: on the books",
+   "format": "raw",
+   "shown": "Everything else: on the books",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Everything else"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"holding\": \"Everything else\"}"
+  },
+  "bar4.value": {
+   "value": 19869634,
+   "format": "m1",
+   "shown": "$19.9 million",
+   "source": "openai-nonprofit-holdings",
+   "rows": [
+    "Everything else"
+   ],
+   "arithmetic": "sum of book_usd over rows where {\"holding\": \"Everything else\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "openai-nonprofit-holdings",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

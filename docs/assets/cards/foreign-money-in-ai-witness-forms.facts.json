@@ -1,0 +1,198 @@
+{
+ "card": "foreign-money-in-ai-witness-forms",
+ "files_read": {
+  "data/tables/ai-witness-answers.csv": "91de02d67f37954bd9eec0ee5d039ffed8bc6a52dac8b30beb8730f16bba9efd"
+ },
+ "texts": [
+  "Witness disclosure forms",
+  "On foreign governments, 22 of 161 House AI witness forms describe customers or payments",
+  "22",
+  "of 161 describe customers or payments; 115 say none or not applicable",
+  "Answers on money from foreign governments",
+  "Say none or not applicable",
+  "115",
+  "Describe some",
+  "22",
+  "Left blank",
+  "20",
+  "Not asked",
+  "3",
+  "Point to another document or person",
+  "1",
+  "Hearings from Feb. 12, 2025, through Dec. 10, 2026.",
+  "Truth in Testimony forms, House Committee Repository.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "d": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-witness-answers",
+   "rows": [
+    "describes"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"describes\"}"
+  },
+  "all": {
+   "value": 161,
+   "format": "int",
+   "shown": "161",
+   "source": "ai-witness-answers",
+   "rows": [
+    "none",
+    "describes",
+    "blank",
+    "not asked",
+    "other"
+   ],
+   "arithmetic": "sum of foreign"
+  },
+  "none": {
+   "value": 115,
+   "format": "int",
+   "shown": "115",
+   "source": "ai-witness-answers",
+   "rows": [
+    "none"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"none\"}"
+  },
+  "first": {
+   "value": "2025-02-12",
+   "format": "date",
+   "shown": "Feb. 12, 2025",
+   "source": "ai-witness-answers",
+   "rows": [
+    "none",
+    "describes",
+    "blank",
+    "not asked",
+    "other"
+   ],
+   "arithmetic": "smallest of first_day"
+  },
+  "last": {
+   "value": "2026-12-10",
+   "format": "date",
+   "shown": "Dec. 10, 2026",
+   "source": "ai-witness-answers",
+   "rows": [
+    "none",
+    "describes",
+    "blank",
+    "not asked",
+    "other"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "bar1.label": {
+   "value": "Say none or not applicable",
+   "format": "raw",
+   "shown": "Say none or not applicable",
+   "source": "ai-witness-answers",
+   "rows": [
+    "none"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar1.value": {
+   "value": 115,
+   "format": "int",
+   "shown": "115",
+   "source": "ai-witness-answers",
+   "rows": [
+    "none"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"none\"}"
+  },
+  "bar2.label": {
+   "value": "Describe some",
+   "format": "raw",
+   "shown": "Describe some",
+   "source": "ai-witness-answers",
+   "rows": [
+    "describes"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar2.value": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-witness-answers",
+   "rows": [
+    "describes"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"describes\"}"
+  },
+  "bar3.label": {
+   "value": "Left blank",
+   "format": "raw",
+   "shown": "Left blank",
+   "source": "ai-witness-answers",
+   "rows": [
+    "blank"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar3.value": {
+   "value": 20,
+   "format": "int",
+   "shown": "20",
+   "source": "ai-witness-answers",
+   "rows": [
+    "blank"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"blank\"}"
+  },
+  "bar4.label": {
+   "value": "Not asked",
+   "format": "raw",
+   "shown": "Not asked",
+   "source": "ai-witness-answers",
+   "rows": [
+    "not asked"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar4.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-witness-answers",
+   "rows": [
+    "not asked"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"not asked\"}"
+  },
+  "bar5.label": {
+   "value": "Point to another document or person",
+   "format": "raw",
+   "shown": "Point to another document or person",
+   "source": "ai-witness-answers",
+   "rows": [
+    "other"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar5.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "ai-witness-answers",
+   "rows": [
+    "other"
+   ],
+   "arithmetic": "sum of foreign over rows where {\"answer\": \"other\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-witness-answers",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

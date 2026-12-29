@@ -33,14 +33,14 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | old_title | string | Title of the older bill; very long ones are cut. |
 | old_sponsor_id | id | Bioguide identifier of the sponsor of the older bill. |
 | old_sponsor | string | Sponsor as the official file prints the name, with party, state and district. |
-| old_result | string | Furthest step of the older bill. |
+| old_result | string | Furthest step of the older bill. No committee vote means no full committee approval or passage recorded. Subcommittees may have voted. |
 | old_introduced | date | Day on which the older bill was introduced. |
 | new_id | id | Congress and number of the newer bill. |
 | new_bill | string | Number of the bill, such as H.R. 8989. |
 | new_title | string | Title of the newer bill; very long ones are cut. |
 | new_sponsor_id | id | Bioguide identifier of the sponsor of the newer bill. |
 | new_sponsor | string | Sponsor as the official file prints the name, with party, state and district. |
-| new_result | string | Furthest step, such as No committee vote or Became law. Waits for a signature: both chambers had passed it by Dec. 24, 2026. |
+| new_result | string | Furthest step, such as No committee vote or Became law. Waits for a signature: both chambers had passed it by Dec. 24, 2026. No committee vote means no full committee approval or passage recorded. Subcommittees may have voted. |
 | new_introduced | date | Day on which the newer bill was introduced. |
 | days_after | integer | Days from the start of the new Congress, January 3, to that day. |
 | found_by | string | First sign that holds. Official link: a status file names the other bill. Same title: same title and at least 5 percent of the wording, or same short title and sponsor. Shared wording: at least half, both ways. Reading: added by hand, because the main proposal is the same. |
@@ -50,7 +50,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | first_return | string | yes for the first newer bill of each older one. |
 | returns | integer | Newer bills that brought the older one back. |
 | same_sponsor_again | string | yes where any of them has the older bill’s sponsor. |
-| furthest_now | string | Furthest step of any of them. |
+| furthest_now | string | Furthest step of any of them. No committee vote means no full committee approval or passage recorded. Subcommittees may have voted. |
 | family_id | id | Proposal to which both belong. |
 | old_url | url | Address of the older bill on congress.gov. |
 | new_url | url | Address of the newer bill on congress.gov. |

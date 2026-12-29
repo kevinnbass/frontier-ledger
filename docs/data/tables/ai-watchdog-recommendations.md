@@ -33,7 +33,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | subject | string | Subject of the report. |
 | exact_words | string | The recommendation, word for word. |
 | state | string | Open; Closed as carried out; Closed, on the day of the report; No longer listed as open; Not told apart in the list, where the watchdog prints only how many are open; or No later state read. |
-| state_day | date | Day of that state. |
+| state_day | date | Date of status or, at Veterans Affairs, day checked rather than closure date. |
 | state_day_in_words | string | The same in words. |
 | state_url | url | Where the watchdog prints it. |
 | report_url | url | Address of the report. |

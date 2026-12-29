@@ -2,7 +2,7 @@
 
 Table `house-members-ai-shares` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One holding of shares, options or stock units in a listed AI or chip company in a House member’s report for 2025.
+One row is: One reported row of shares, options or stock units in a listed AI or chip company in a House member’s report for 2025.
 
 Note: Say “listed in the report of” the member and give the owner. A holding can belong to a spouse or child. Values are ranges at the end of 2025. Never add them up. Funds are left out. The Senate is not covered.
 
@@ -35,12 +35,12 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | company | string | Company on the fixed list of member-ai-trades. |
 | ticker | string | Stock symbol the report prints. Blank if it prints none. DVMT is an older class of Dell shares. |
 | asset_as_filed | string | Name of the asset as the report prints it. |
-| kind | string | Share, option or restricted stock unit. Bonds, funds and company pension or savings plans are left out. |
+| kind | string | Share, option or restricted stock unit. Individual shares inside plans count. Plans themselves, funds and bonds are excluded. |
 | option_details | string | The report’s own words on an option. Blank for other lines. |
-| owner | string | Owner as filed: spouse, joint or dependent child. “Not stated” means the report leaves the field blank. The form does not require an entry. |
+| owner | string | Asset row owner if given. One Microsoft row is classified as joint from its account heading. Other blank rows stay unassigned even where the account names a spouse. |
 | value_as_filed | string | Value at the end of 2025 as the report prints it, in most reports a range. Never add these up. |
 | account_as_filed | string | Account the report names above the asset. Accounts inside others are joined by an arrow. Blank if none is named. |
-| retirement_account | string | Yes if the account name says so, such as IRA or 401(k). No if the name does not. Not stated if no account is named. |
+| retirement_account | string | Yes for a retirement account in the account heading. No for another heading. Not stated without a heading. Descriptions are excluded. |
 | report_id | id | House document number. |
 | report_type | string | Annual report, or the latest amendment that replaces it. |
 | report_date | date | Date the report was filed, from the House index. |

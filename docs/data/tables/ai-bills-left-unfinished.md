@@ -31,14 +31,14 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | title | string | Title as the official status file displays it; very long ones are cut. |
 | sponsor_id | id | Bioguide identifier of the sponsor. |
 | sponsor | string | Sponsor as the official file prints the name, with party, state and district. |
-| result | string | Furthest step in its own Congress. |
+| result | string | Furthest step in its own Congress. No committee vote means no full committee approval or passage recorded. Subcommittees may have voted. |
 | came_back | string | yes where a bill of the next Congress is the same by the rule or by reading, and reading did not rule it out. |
 | first_as | string | First bill of the next Congress that brought it back. |
 | first_id | id | Congress and number of that bill. |
 | first_day | date | Day on which that bill was introduced. |
 | days_after | integer | Days from the start of the new Congress, January 3, to that day. |
 | same_sponsor_again | string | yes where any returned version has the same sponsor. |
-| result_again | string | Furthest step, such as No committee vote or Became law. Waits for a signature: both chambers had passed it by Dec. 24, 2026. The best of all returned versions. |
+| result_again | string | Furthest step, such as No committee vote or Became law. Waits for a signature: both chambers had passed it by Dec. 24, 2026. The best of all returned versions. No committee vote means no full committee approval or passage recorded. Subcommittees may have voted. |
 | than_before | string | That step beside the older bill’s own: Further, Same step or Less far. |
 | ai_again | string | yes where a returned version is on the site’s list of AI bills. |
 | inside_law | string | Law that holds at least 30 percent of the wording of the bill or of a returned version, where no version became law itself. |

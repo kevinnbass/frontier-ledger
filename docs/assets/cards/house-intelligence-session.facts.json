@@ -1,11 +1,11 @@
 {
  "card": "house-intelligence-session",
  "files_read": {
-  "data/tables/contributions.csv": "4489ad0ec4e3a88f7275734da094e45bc89acccb86818328c188076aeabe6470",
-  "data/tables/published-money-facts.csv": "d41364dcfd82c66c18a05f158295e2e1b33b3a50523a9094c1952fc96239f277",
-  "data/tables/members.csv": "c06d971adfbe74cbea7ff3edd95911b4e80d4ec0caf8d3eea5a3a9c90def24dc",
+  "data/tables/contributions.csv": "251a43a63ebb016de77fb0b11242008f67655ca76eb6cd02e5ee3b93a358ef3c",
+  "data/tables/published-money-facts.csv": "1c8b968d52aff5f35cf5c10f422e7a1c24694ea54a17be3cf272b83af4237091",
+  "data/tables/members.csv": "96b9de1b64bdce11a28a33ce1ab75bf94b2d032a9a8164c7eda4a18ff200b616",
   "data/tables/house-intelligence-gifts.csv": "cabe286884d0c17847d5bf90d395a2856ba91d83751597b0cd0c25b07755e43c",
-  "data/tables/giving-by-category.csv": "bfae58f86b953deb35d57733c5050412bcd5c352e86df22b1c2d63d6c9efb5ce"
+  "data/tables/giving-by-category.csv": "15e421b530fcf809b20b9409b0a174e8c53396ff13a07ae819dc155da57801d7"
  },
  "texts": [
   "House Intelligence and the House",
@@ -14,8 +14,8 @@
   "12 of 25",
   "48.0%",
   "House Intelligence on Dec. 7, 2026. The gifts totaled $261,892.14.",
-  "153 of 433",
-  "35.3%",
+  "154 of 433",
+  "35.6%",
   "Full House on Nov. 26, 2026, including the panel",
   "Gifts study, filings on file Nov. 26, 2026. House ledger includes filings through Dec. 9, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
@@ -653,6 +653,7 @@
     "n-2053516-11569499",
     "n-2053516-11569520",
     "n-2052617-SA11AI.5340",
+    "n-2057183-8522651",
     "n-2052617-SA11AI.5349",
     "n-2058894-10424626"
    ],
@@ -1868,9 +1869,9 @@
    "arithmetic": "count of rows where {\"where\": {\"chamber\": \"House\"}}"
   },
   "house.n": {
-   "value": 153,
+   "value": 154,
    "format": "int",
-   "shown": "153",
+   "shown": "154",
    "source": "members",
    "rows": [
     "A000148",
@@ -1935,6 +1936,7 @@
     "H001072",
     "H001081",
     "H001082",
+    "H001090",
     "H001091",
     "H001093",
     "H001096",
@@ -2030,9 +2032,9 @@
    "arithmetic": "count of those rows where {\"any_positive\": [\"employee_net_usd\"]}"
   },
   "house.share": {
-   "value": 0.3533487297921478,
+   "value": 0.3556581986143187,
    "format": "pct1",
-   "shown": "35.3%",
+   "shown": "35.6%",
    "source": "members",
    "rows": [
     "A000148",
@@ -2097,6 +2099,7 @@
     "H001072",
     "H001081",
     "H001082",
+    "H001090",
     "H001091",
     "H001093",
     "H001096",
@@ -2192,9 +2195,9 @@
    "arithmetic": "house.n / house.of"
   },
   "house_employee_members": {
-   "value": 153,
+   "value": 154,
    "format": "int",
-   "shown": "153",
+   "shown": "154",
    "source": "members",
    "rows": [
     "A000148",
@@ -2259,6 +2262,7 @@
     "H001072",
     "H001081",
     "H001082",
+    "H001090",
     "H001091",
     "H001093",
     "H001096",
@@ -2796,9 +2800,9 @@
    "arithmetic": "count of rows where {\"where\": {\"chamber\": \"House\"}}"
   },
   "house_employee_share_pct": {
-   "value": 0.3533487297921478,
+   "value": 0.3556581986143187,
    "format": "pct1",
-   "shown": "35.3%",
+   "shown": "35.6%",
    "source": "members",
    "rows": [
     "A000148",
@@ -2863,6 +2867,7 @@
     "H001072",
     "H001081",
     "H001082",
+    "H001090",
     "H001091",
     "H001093",
     "H001096",

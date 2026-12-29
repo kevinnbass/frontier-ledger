@@ -27,12 +27,12 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | form_id | id | Number of the trip’s travel form in the table house-technology-trips. |
 | name | string | AI company or AI group named in the form. Google DeepMind counts for Google and for DeepMind. |
 | name_kind | string | AI company or AI group. |
-| named_as | string | The closest tie in the form: sponsor, visit, speaker, meeting, or only in passing. A speaker can also be a listed guest. |
+| named_as | string | One role coded per name, including sponsor, visit, speaker, listed attendee, meeting or passing mention. Sponsor can mask a visit. |
 | traveler_role | string | member or staff. |
-| sponsor | string | Sponsor of the trip under one spelling. |
+| sponsor | string | Sponsor or program grouping used here. A trip may have several sponsors. |
 | program | string | What the trip was, in this site’s words. |
 | place | string | Place as the Clerk’s file prints it. |
-| start | date | First day of the trip. |
+| start | date | First day in the Clerk’s index. |
 | page | number | Page of the form that shows the name. Blank when only the sponsor line of the Clerk’s list was read. |
 | form_url | url | The travel form at the Clerk of the House. |
 

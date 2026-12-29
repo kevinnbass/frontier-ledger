@@ -25,7 +25,7 @@ No joins are declared for this table.
 | state | string | State or territory. |
 | party | string | Party on the roster read. |
 | chamber | string | Chamber or chambers of the bills. |
-| laws | integer | Laws with a part on AI of which the lawmaker is first sponsor. |
+| laws | integer | Listed laws attributed to the member, including provisional Delaware attributions. |
 | laws_changing_own | integer | Of these, laws that change, add to or replace an earlier one of the same lawmaker. Looked for only among lawmakers with four or more laws; blank for the others. |
 | years | string | First and last year in which the laws were made. Blank where the list has no day. |
 | bills | string | Numbers of the bills. |
@@ -283,7 +283,7 @@ All 272 rows.
 | new-york-phil-steck | Phil Steck | New York | Democratic | Assembly | 1 |  | 2026 | A8022 | Phil Steck, New York (D) |
 | minnesota-zack-stephenson | Zack Stephenson | Minnesota | Democratic | House | 1 |  | 2023 | HF1370 | Zack Stephenson, Minnesota (D) |
 | louisiana-jeremy-stine | Jeremy Stine | Louisiana | Republican | Senate | 1 |  | 2023 | SB175 | Jeremy Stine, Louisiana (R) |
-| guam-telo-t-taitague | Telo T. Taitague | Guam | Republican | Legislature (one chamber) | 1 |  |  | B38 | Telo T. Taitague, Guam (R) |
+| guam-telo-t-taitague | Telo T. Taitague | Guam | Republican | Legislature (one chamber) | 1 |  |  | 64-38 (COR) | Telo T. Taitague, Guam (R) |
 | hawaii-gregg-takayama | Gregg Takayama | Hawaii | Democratic | House | 1 |  | 2025 | HB718 | Gregg Takayama, Hawaii (D) |
 | rhode-island-teresa-tanzi | Teresa Tanzi | Rhode Island | Democratic | House | 1 |  | 2026 | HB7538 | Teresa Tanzi, Rhode Island (D) |
 | florida-john-temple | John Temple | Florida | Republican | House | 1 |  | 2024 | HB1361 | John Temple, Florida (R) |

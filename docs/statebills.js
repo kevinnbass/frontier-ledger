@@ -120,11 +120,11 @@ const stateBills=(()=>{
     const each=S.states.map(s=>{const n=one(r=>r.state===s);return anchor(href('state-bills/'+codeOf(s)),`<span><strong>${esc(s)}</strong><small>${esc(wordCount(n,'measure'))}</small></span>${icon('next',16)}`);});
     if(query.view==='states'){
       setTitle('State bills on AI, by state');
-      return container(bread([['state-bills','State bills'],[null,'By state']])+headline('AI industry  /  State bills','AI bills, state by state','Choose a state to see its bills, where they stand and what it prints about them.',[shared()])+`<div class="line-list">${each.join('')}</div>`+note(differ));
+      return container(bread([['state-bills','State bills'],[null,'By state']])+headline('States  /  State bills','AI bills, state by state','Choose a state to see its bills, where they stand and what it prints about them.',[shared()])+`<div class="line-list">${each.join('')}</div>`+note(differ));
     }
     setTitle('State bills on AI');
     const ways=`<p class="state-ways">${link('state-bills','Became law','textlink',{status:'Became law'})} · ${link('state-bills','Still moving','textlink',{status:'moving'})} · ${link('state-bills','By state','textlink',{view:'states'})}</p>`;
-    return container(headline('AI industry  /  State bills','State bills on AI',
+    return container(headline('States  /  State bills','State bills on AI',
         `Search ${esc(count(S.rows.length))} state and local measures on artificial intelligence: ${esc(count(legislatures))} bills and resolutions, ${esc(count(S.rows.length-legislatures-local))} state agency rules and governors’ orders, and ${esc(count(local))} measures of cities and counties. ${esc(count(one(r=>r.broad_act==='yes')))} of them are budgets and other broad acts with only a passage on AI, ${esc(count(one(r=>r.status==='Draft, not introduced')))} are drafts that no member has introduced, and ${esc(count(one(r=>r.about==='chip exports')))} are only about chip exports.`,[shared()])+
       ways+listing(S.rows,'state-bills',false)+note('“Still moving” and “In committee” say where a bill stood when its record was read, for nearly every bill between '+readSpan()+'. A bill still waiting when its legislature ends goes no further. '+countRule+' '+differ+' '+link('data','Download the whole table','textlink')+'.')+
       details('One page for each state',`<div class="line-list">${each.join('')}</div>`,false)+how());
@@ -162,7 +162,7 @@ const stateBills=(()=>{
     const records=S.coverage.filter(r=>r.state===state);
     const body=records.map(r=>`<tr><th scope="row">${esc(recordName[r.record])}</th><td data-label="By bill">${esc(cap(r.answer))}</td><td data-label="What is printed">${linked(r.what_is_printed)}</td>
       <td data-label="Found for">${esc(r.found)} of ${esc(r.bills_and_resolutions)}</td></tr>`).join('');
-    return container(bread([['state-bills','State bills'],[null,state]])+headline('AI industry  /  State bills',state,
+    return container(bread([['state-bills','State bills'],[null,state]])+headline('States  /  State bills',state,
         `${esc(wordCount(own.length,'bill or resolution','bills and resolutions'))} on AI from ${esc(wordCount(years,'session'))}`+(broad?`, ${esc(String(broad))} of them ${broad===1?'a broad act':'broad acts'} with a passage on it`:'')+`. Edition of ${esc(readDay())}.`,[shared()])+
       plainLink(state)+
       stats([entry('Bills',count(n('Bill'))),entry('Resolutions',count(n('Resolution'))),entry('State rules and orders',count(n('State agency rule')+n('Governor’s order'))),entry('City and county measures',count(n('Local measure')))])+
@@ -230,15 +230,18 @@ const stateBills=(()=>{
     make('State measures: why a record is unknown','One reason why a status, subject, position, witness or lobbying record of a state measure cannot be told.','state-ai-measure-reasons',data.statebills.reasons)+
     make('What each state prints about its bills','One kind of record in one state: whether testimony, positions or lobbying can be read by bill.','state-ai-records-by-state',data.statebills.coverage)+
     (data.statebills.laws.length?make('State laws with a part on AI','Bills introduced and laws with an AI part in the last text: in all places, or in one year, state or subject.','state-ai-laws',data.statebills.laws):'');
-  function searchHit(q){
+  // named: only an act or a bill by its name or number, which stands first
+  function searchHit(q,named1=false){
     const words=norm(q).split(' ').filter(Boolean), places=[...Object.values(stateNames),'District of Columbia','Puerto Rico','Guam'];
     const subject=words.some(x=>/^(bills?|laws?|legislation|legislatures?|ai|acts?)$/.test(x)), one=numberIn(q), state=words.some(x=>x==='state'||x==='states');
     const named=places.filter(s=>(' '+norm(q)+' ').includes(' '+norm(s)+' ')).sort((a,b)=>b.length-a.length)[0];
     const act=!one&&words.length>1&&known.find(k=>norm(k[1]).includes(norm(q))), congress=one&&/^(S|HR|H|HRES|SRES|HJRES|SJRES|HCONRES|SCONRES)\d/.test(one[0]);
     const all=count(index().measures)+' bills, rules, orders and local measures', said=String(q).trim();
+    const seat=/^([a-z]{2})[ -]?\d{1,2}$/i.exec(said.trim())?.[1].toUpperCase();  // NJ 7 is a seat of the House first, O000174 a member's own number, C00946111 a committee's
+    if(named1!==!!(act||one&&!congress&&!stateNames[seat]&&!/^([a-z]\d{6,}|[hsp]\d[a-z]{2}\d{5})$/i.test(said.trim())))return '';
     const hit=act?[href('state-bill/'+act[0]),act[1],act[2]]:one&&!congress?[href('state-bills',{q:said}),'Search state bills for “'+said+'”',all]:subject&&(state||named)?
       [href(named?'state-bills/'+codeOf(named):'state-bills'),named?named+': state bills on AI':'State bills on AI',all]:null;
-    return hit?searchSection('State bills',[1],()=>found(...hit,'file')+(plainURL(named)?found(plainURL(named),named+' and AI on one plain page','Laws, bills, vetoes, lobbying, company money, data centers, members of Congress','file'):''),'',q,1):'';
+    return hit?searchSection('State bills',[1],()=>found(...hit,'file'),'',q,1):'';
   }
   const page=()=>param?statePage(param):listPage(), bill=()=>billPage(param);
   return {owns,ready,load,all,page,bill,sheet,searchHit,index,codeOf,pathOf};

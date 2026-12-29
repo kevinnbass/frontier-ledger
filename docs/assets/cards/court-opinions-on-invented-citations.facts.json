@@ -1,0 +1,394 @@
+{
+ "card": "court-opinions-on-invented-citations",
+ "files_read": {
+  "data/tables/federal-opinions-chatgpt-by-year.csv": "9909e7de54ded033602068510ec8129072c096139e6a1c3aee33d651469488ca",
+  "data/tables/appeals-court-ai-citations.csv": "cde94674652dd156e87399baf1be364a8789ca53a5e981f48ac78b3197037097"
+ },
+ "texts": [
+  "Fake citations in federal appeals courts",
+  "Appeals courts found fake citations and named AI in at least 27 cases",
+  "27",
+  "cases among 16,122 opinions and orders in 2026, through Dec. 23, 2026. There were 4 in 2025 and 1 in 2024",
+  "What followed for the person who filed the paper",
+  "Warning",
+  "10",
+  "Money to pay",
+  "6",
+  "Lawyer discipline",
+  "6",
+  "No penalty",
+  "5",
+  "Opinions of the federal appeals courts in CourtListener.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n26": {
+   "value": "27",
+   "format": "int",
+   "shown": "27",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of cases_ai_named over rows where {\"year\": \"2026\"}"
+  },
+  "n25": {
+   "value": "4",
+   "format": "int",
+   "shown": "4",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of cases_ai_named over rows where {\"year\": \"2025\"}"
+  },
+  "n24": {
+   "value": "1",
+   "format": "int",
+   "shown": "1",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "the one value of cases_ai_named over rows where {\"year\": \"2024\"}"
+  },
+  "op26": {
+   "value": "16122",
+   "format": "int",
+   "shown": "16,122",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of appeals_opinions over rows where {\"year\": \"2026\"}"
+  },
+  "last": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of last_day over rows where {\"year\": \"2026\"}"
+  },
+  "y24": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2024\"}"
+  },
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2025\"}"
+  },
+  "y26": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "federal-opinions-chatgpt-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of year over rows where {\"year\": \"2026\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca7-25-1251",
+    "ca10-25-4123",
+    "ca10-24-1391",
+    "ca10-25-7021",
+    "ca10-25-9530",
+    "ca5-25-20086",
+    "ca4-25-9517",
+    "ca6-25-5425",
+    "ca5-25-20441",
+    "ca7-25-2417",
+    "ca6-25-5623",
+    "cafc-25-1822",
+    "ca7-25-2231",
+    "ca7-25-1988",
+    "ca9-24-4790",
+    "ca10-25-3205",
+    "ca10-24-3175",
+    "ca11-24-11033",
+    "ca11-25-11166",
+    "ca10-25-4135",
+    "ca10-25-6143",
+    "ca5-26-60275",
+    "ca10-26-4056",
+    "ca10-25-9591",
+    "ca10-25-9577",
+    "cafc-25-1403",
+    "ca1-25-2091"
+   ],
+   "arithmetic": "count of distinct consequence"
+  },
+  "bar1.label": {
+   "value": "Warning",
+   "format": "raw",
+   "shown": "Warning",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-25-7021",
+    "ca10-25-9530",
+    "ca5-25-20441",
+    "cafc-25-1822",
+    "ca10-25-3205",
+    "ca10-24-3175",
+    "ca5-26-60275",
+    "ca10-26-4056",
+    "ca10-25-9577",
+    "cafc-25-1403"
+   ],
+   "arithmetic": "value of consequence, place 1 in the order the spec gives"
+  },
+  "bar1.words": {
+   "value": "Warning",
+   "format": "raw",
+   "shown": "Warning",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-25-7021",
+    "ca10-25-9530",
+    "ca5-25-20441",
+    "cafc-25-1822",
+    "ca10-25-3205",
+    "ca10-24-3175",
+    "ca5-26-60275",
+    "ca10-26-4056",
+    "ca10-25-9577",
+    "cafc-25-1403"
+   ],
+   "arithmetic": "the words the spec gives consequence value Warning"
+  },
+  "bar1.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-25-7021",
+    "ca10-25-9530",
+    "ca5-25-20441",
+    "cafc-25-1822",
+    "ca10-25-3205",
+    "ca10-24-3175",
+    "ca5-26-60275",
+    "ca10-26-4056",
+    "ca10-25-9577",
+    "cafc-25-1403"
+   ],
+   "arithmetic": "count of rows where consequence is Warning"
+  },
+  "bar1.count": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-25-7021",
+    "ca10-25-9530",
+    "ca5-25-20441",
+    "cafc-25-1822",
+    "ca10-25-3205",
+    "ca10-24-3175",
+    "ca5-26-60275",
+    "ca10-26-4056",
+    "ca10-25-9577",
+    "cafc-25-1403"
+   ],
+   "arithmetic": "count of rows where consequence is Warning"
+  },
+  "bar2.label": {
+   "value": "Money to pay",
+   "format": "raw",
+   "shown": "Money to pay",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-24-1391",
+    "ca5-25-20086",
+    "ca6-25-5425",
+    "ca7-25-1988",
+    "ca9-24-4790",
+    "ca11-25-11166"
+   ],
+   "arithmetic": "value of consequence, place 2 in the order the spec gives"
+  },
+  "bar2.words": {
+   "value": "Money to pay",
+   "format": "raw",
+   "shown": "Money to pay",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-24-1391",
+    "ca5-25-20086",
+    "ca6-25-5425",
+    "ca7-25-1988",
+    "ca9-24-4790",
+    "ca11-25-11166"
+   ],
+   "arithmetic": "the words the spec gives consequence value Money to pay"
+  },
+  "bar2.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-24-1391",
+    "ca5-25-20086",
+    "ca6-25-5425",
+    "ca7-25-1988",
+    "ca9-24-4790",
+    "ca11-25-11166"
+   ],
+   "arithmetic": "count of rows where consequence is Money to pay"
+  },
+  "bar2.count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca10-24-1391",
+    "ca5-25-20086",
+    "ca6-25-5425",
+    "ca7-25-1988",
+    "ca9-24-4790",
+    "ca11-25-11166"
+   ],
+   "arithmetic": "count of rows where consequence is Money to pay"
+  },
+  "bar3.label": {
+   "value": "Reprimand, referral or course",
+   "format": "raw",
+   "shown": "Reprimand, referral or course",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca4-25-9517",
+    "ca7-25-2417",
+    "ca6-25-5623",
+    "ca7-25-2231",
+    "ca11-24-11033",
+    "ca1-25-2091"
+   ],
+   "arithmetic": "value of consequence, place 3 in the order the spec gives"
+  },
+  "bar3.words": {
+   "value": "Lawyer discipline",
+   "format": "raw",
+   "shown": "Lawyer discipline",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca4-25-9517",
+    "ca7-25-2417",
+    "ca6-25-5623",
+    "ca7-25-2231",
+    "ca11-24-11033",
+    "ca1-25-2091"
+   ],
+   "arithmetic": "the words the spec gives consequence value Reprimand, referral or course"
+  },
+  "bar3.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca4-25-9517",
+    "ca7-25-2417",
+    "ca6-25-5623",
+    "ca7-25-2231",
+    "ca11-24-11033",
+    "ca1-25-2091"
+   ],
+   "arithmetic": "count of rows where consequence is Reprimand, referral or course"
+  },
+  "bar3.count": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca4-25-9517",
+    "ca7-25-2417",
+    "ca6-25-5623",
+    "ca7-25-2231",
+    "ca11-24-11033",
+    "ca1-25-2091"
+   ],
+   "arithmetic": "count of rows where consequence is Reprimand, referral or course"
+  },
+  "bar4.label": {
+   "value": "No penalty",
+   "format": "raw",
+   "shown": "No penalty",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca7-25-1251",
+    "ca10-25-4123",
+    "ca10-25-4135",
+    "ca10-25-6143",
+    "ca10-25-9591"
+   ],
+   "arithmetic": "value of consequence, place 4 in the order the spec gives"
+  },
+  "bar4.words": {
+   "value": "No penalty",
+   "format": "raw",
+   "shown": "No penalty",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca7-25-1251",
+    "ca10-25-4123",
+    "ca10-25-4135",
+    "ca10-25-6143",
+    "ca10-25-9591"
+   ],
+   "arithmetic": "the words the spec gives consequence value No penalty"
+  },
+  "bar4.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca7-25-1251",
+    "ca10-25-4123",
+    "ca10-25-4135",
+    "ca10-25-6143",
+    "ca10-25-9591"
+   ],
+   "arithmetic": "count of rows where consequence is No penalty"
+  },
+  "bar4.count": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "appeals-court-ai-citations",
+   "rows": [
+    "ca7-25-1251",
+    "ca10-25-4123",
+    "ca10-25-4135",
+    "ca10-25-6143",
+    "ca10-25-9591"
+   ],
+   "arithmetic": "count of rows where consequence is No penalty"
+  }
+ }
+}

@@ -46,22 +46,6 @@ function postingByGiftSize(){
 }
 
 const studyViews={hearing:hearingStudy,chairs:chairsStudy,'same-day':daysStudy,chips:chipsStudy,frontier:frontierStudy,commerce:commerceStudy,advisers:lobbyStudy,pauses:pausesStudy,activity:activityStudy,states:statesStudy,letter:letterStudy,advocacy:advocacyStudy,journalism:journalismStudy,evaluators:testingStudy,routes:routesStudy,metr:metrStudy};
-const topics={
-  gifts:['same-day','timing','parties','concentration','employers','seats','identities','joint','overlap','refunds'],
-  government:['hearing','chairs','chips','commerce','frontier','advisers','activity','pauses','lobbying','posts'],
-  public:['states','public-first','letter','advocacy','journalism'],
-  testing:['evaluators','routes','metr']
-};
-const topicNames={all:'All analysis',gifts:'Campaign giving',government:'Congress & policy',public:'Beyond Congress',testing:'AI evaluation'};
-function gallery(){
-  const list=scopeStories(), names=Object.fromEntries(Object.entries(topicNames).filter(([k])=>k==='all'||list.some(s=>topics[k].includes(s.id))));
-  const view=pick(names,query.topic,'all');
-  const needle=query.q||'';
-  const match=list.filter(s=>(view==='all'||topics[view].includes(s.id))&&finds(s.search,needle));
-  return filterbar([filter('Find a topic or title'),select('topic','Subject',names,view)])+
-    (needle?foundLine(match.length):resultbar(match.length,'of '+list.length+' analyses',view!=='all'?resetLink():''))+
-    (match.length?`<div class="story-grid">${match.map(s=>featureLink(s,true)).join('')}</div>`:needle?'':noResults());
-}
 function coverArt(id,draw){
   const {dark,accent,faint,teal,blue,paper}=palette;
   const {rect:R,line:L,dot:D,repeat:N}=draw;

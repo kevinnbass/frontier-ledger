@@ -1,18 +1,18 @@
 {
  "card": "who-advises-the-government-on-ai",
  "files_read": {
-  "data/tables/advisory-board-seats.csv": "63029c71d0d6aa7bf61da0b0cb99957eda6d2d6caae511aa6556a517b9ffc38d"
+  "data/tables/advisory-board-seats.csv": "0668cbe435deaa415180bd93f3e61f4f1f4855b842a27bd2f9d40dfc3502e5c2"
  },
  "texts": [
   "The president’s science council",
-  "Company people hold at least 8 of 16 seats; in 2021, 7 of 30",
+  "At least 8 of 16 science advisers came from companies",
   "8 of 16",
   "50.0%",
-  "of today’s members work for a company, by official papers",
+  "of those listed have earlier company posts on record",
   "7 of 30",
   "23.3%",
-  "of the members named in 2021 did, by the same kind of papers",
-  "Companies include investment firms. For 7 of today’s members, the papers read print no employer.",
+  "of those named in 2021 had documented company ties, at a minimum",
+  "Includes investment firms. No main affiliation counted for 7 on the later list.",
   "White House, SEC and House papers, read Dec. 24, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -41,7 +41,7 @@
     "pcast-2026-david-sacks",
     "pcast-2026-pam-bondi"
    ],
-   "arithmetic": "count of rows over rows where {\"board_id\": \"pcast-2026\", \"kind\": \"No employer printed\"}"
+   "arithmetic": "count of rows over rows where {\"board_id\": \"pcast-2026\", \"employer\": \"\"}"
   },
   "read": {
    "value": "2026-12-24",
@@ -286,7 +286,9 @@
     "ai-commission-william-mark",
     "ai-commission-jason-matheny",
     "ai-commission-katharina-mcfarland",
-    "ai-commission-andrew-moore"
+    "ai-commission-andrew-moore",
+    "chips-elif-balkas",
+    "dhs-ai-alejandro-mayorkas"
    ],
    "arithmetic": "largest of read_day"
   },
@@ -313,7 +315,7 @@
     "pcast-2026-michael-kratsios",
     "pcast-2026-pam-bondi"
    ],
-   "arithmetic": "count of rows where {\"where\": {\"board_id\": \"pcast-2026\", \"first_roster\": \"Yes\"}}"
+   "arithmetic": "count of rows where {\"where\": {\"board_id\": \"pcast-2026\"}}"
   },
   "now.n": {
    "value": 8,
@@ -389,7 +391,7 @@
     "pcast-2026-michael-kratsios",
     "pcast-2026-pam-bondi"
    ],
-   "arithmetic": "count of rows where {\"where\": {\"board_id\": \"pcast-2026\", \"first_roster\": \"Yes\"}}"
+   "arithmetic": "count of rows where {\"where\": {\"board_id\": \"pcast-2026\"}}"
   },
   "then.of": {
    "value": 30,

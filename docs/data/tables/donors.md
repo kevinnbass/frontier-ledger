@@ -6,7 +6,7 @@ One row is: One donor group the study counts: an Anthropic employee, AnthroPAC, 
 
 Note: A donor group can hold several spellings of one person's name as filed, so count people by donor_key, not by name.
 
-- Rows: 130
+- Rows: 133
 - CSV: [donors.csv](donors.csv)
 - Key: `donor_key`
 - Shown on the site at: `#/donors`
@@ -32,7 +32,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 130 rows.
+All 133 rows.
 
 | donor_key | name | source | source_group | as_filed | firm | members_net_positive | records | net_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ All 130 rows.
 | e-hubinger-evan | Evan Hubinger | Employees | HUBINGER,EVAN | Hubinger, Evan |  | 23 | 32 | 193000.00 |
 | e-sills-ian | Ian Sills | Employees | SILLS,IAN | SILLS, IAN |  | 1 | 1 | 10.00 |
 | e-johnston-scott | Scott Johnston | Employees | JOHNSTON,SCOTT | JOHNSTON, SCOTT \| Johnston, Scott \| "JOHNSTON", "SCOTT" |  | 24 | 32 | 206000.00 |
-| e-edwardsappell-elizabeth | Elizabeth Edwards-Appell | Employees | EDWARDSAPPELL,ELIZABETH | EDWARDS-APPELL, ELIZABETH \| Edwards-Appell, Elizabeth \| EdwardsAppell, Elizabeth \| EDWARDSAPPELL, ELIZABETH \| "EDWARDS-APPELL", "ELIZABETH" \| APPELL, ELIZABETH EDWARDS \| APPELL, ELIZABETH \| EDWARDS, APPELL ELIZABETH \| Edwards Appell, Elizabeth |  | 25 | 37 | 205513.22 |
+| e-edwardsappell-elizabeth | Elizabeth Edwards-Appell | Employees | EDWARDSAPPELL,ELIZABETH | EDWARDS-APPELL, ELIZABETH \| Edwards-Appell, Elizabeth \| EdwardsAppell, Elizabeth \| EDWARDSAPPELL, ELIZABETH \| "EDWARDS-APPELL", "ELIZABETH" \| APPELL, ELIZABETH EDWARDS \| APPELL, ELIZABETH \| EDWARDS, APPELL ELIZABETH \| Edwards Appell, Elizabeth |  | 26 | 38 | 205563.22 |
 | e-maxwell-timothy | Timothy Maxwell | Employees | MAXWELL,TIMOTHY | Maxwell, Timothy \| MAXWELL, TIMOTHY |  | 20 | 27 | 128500.00 |
 | e-saunders-william | William Saunders | Employees | SAUNDERS,WILLIAM | Saunders, William |  | 38 | 43 | 183300.00 |
 | e-joseph-nicholas | Nicholas Joseph | Employees | JOSEPH,NICHOLAS | Joseph, Nicholas |  | 7 | 13 | 45500.00 |
@@ -126,7 +126,7 @@ All 130 rows.
 | e-weinberg-gavin | Gavin Weinberg | Employees | WEINBERG,GAVIN | Weinberg, Gavin |  | 1 | 1 | 1000.00 |
 | e-callahan-andrew | Andrew Callahan | Employees | CALLAHAN,ANDREW | Callahan, Andrew \| CALLAHAN, ANDREW |  | 25 | 30 | 229500.00 |
 | e-liddell-christopher | Christopher Liddell | Employees | LIDDELL,CHRISTOPHER | Liddell, Christopher |  | 1 | 1 | 3500.00 |
-| e-lucy-michael | Michael Lucy | Employees | LUCY,MICHAEL | Lucy, Michael \| LUCY, MICHAEL |  | 11 | 15 | 86900.00 |
+| e-lucy-michael | Michael Lucy | Employees | LUCY,MICHAEL | Lucy, Michael \| LUCY, MICHAEL |  | 11 | 16 | 91900.00 |
 | e-sohldickstein-jascha | Jascha Sohl-Dickstein | Employees | SOHLDICKSTEIN,JASCHA | SOHLDICKSTEIN, JASCHA \| Sohl-Dickstein, Jascha \| Sohldicks,  Jascha \| SohlDickstein, Jascha \| SOHL-DICKSTEIN, JASCHA |  | 13 | 14 | 108000.00 |
 | e-nordby-ross | Ross Nordby | Employees | NORDBY,ROSS | Nordby, Ross \| NORDBY, ROSS |  | 19 | 19 | 139500.00 |
 | e-aldous-sally | Sally Aldous | Employees | ALDOUS,SALLY | ALDOUS, SALLY |  | 1 | 1 | 100.00 |
@@ -148,21 +148,24 @@ All 130 rows.
 | e-ballinger-thomas | Thomas Ballinger | Employees | BALLINGER,THOMAS | Ballinger, Thomas |  | 4 | 4 | 15500.00 |
 | e-librande-jordan | Jordan Librande | Employees | LIBRANDE,JORDAN | Librande, Jordan |  | 7 | 7 | 51500.00 |
 | e-norell-thomas | Thomas Norell | Employees | NORELL,THOMAS | Norell, Thomas \| NORELL, THOMAS |  | 11 | 16 | 68500.00 |
-| e-klein-jacob | Jacob Klein | Employees | KLEIN,JACOB | Klein, Jacob \| KLEIN, JACOB |  | 4 | 4 | 1500.00 |
+| e-klein-jacob | Jacob Klein | Employees | KLEIN,JACOB | Klein, Jacob \| KLEIN, JACOB |  | 6 | 6 | 1700.00 |
 | e-kornblith-simon | Simon Kornblith | Employees | KORNBLITH,SIMON | Kornblith, Simon |  | 1 | 1 | 1000.00 |
 | e-aschenbrenner-avital | Avital Aschenbrenner | Employees | ASCHENBRENNER,AVITAL | Aschenbrenner, Avital |  | 1 | 1 | 2826.50 |
 | e-sachan-kshitij | Kshitij Sachan | Employees | SACHAN,KSHITIJ | Sachan, Kshitij |  | 10 | 12 | 46500.00 |
 | e-jandali-abdul | Abdul Jandali | Employees | JANDALI,ABDUL | Jandali, Abdul Rahman |  | 1 | 3 | 3500.00 |
 | e-hydrie-alexander | Alexander Hydrie | Employees | HYDRIE,ALEXANDER | HYDRIE, ALEXANDER \| Hydrie, Alexander |  | 6 | 8 | 32500.00 |
 | e-krieger-mike | Mike Krieger | Employees | KRIEGER,MIKE | Krieger, Mike |  | 1 | 1 | 5000.00 |
-| e-wong-christopher | Christopher Wong | Employees | WONG,CHRISTOPHER | Wong, Christopher |  | 1 | 1 | 400.00 |
+| e-wong-christopher | Christopher Wong | Employees | WONG,CHRISTOPHER | Wong, Christopher \| WONG, CHRISTOPHER |  | 2 | 2 | 600.00 |
 | e-roberts-josiah | Josiah Roberts | Employees | ROBERTS,JOSIAH | ROBERTS, JOSIAH \| Roberts, Josiah |  | 2 | 2 | 8000.00 |
 | e-lee-zakery | Zakery Lee | Employees | LEE,ZAKERY | Lee, Zakery |  | 1 | 1 | 5000.00 |
 | e-huang-sihao | Sihao Huang | Employees | HUANG,SIHAO | HUANG, SIHAO \| Huang, Sihao |  | 2 | 2 | 750.00 |
 | e-jones-andrew-2 | Andrew Jones | Employees | JONES,ANDREW#2 | JONES, ANDREW LAWRENCE |  | 1 | 1 | 100000.00 |
 | e-burns-collin | Collin Burns | Employees | BURNS,COLLIN | BURNS, COLLIN \| Burns, Collin |  | 2 | 2 | 7000.00 |
+| e-lewenstein-joel | Joel Lewenstein | Employees | LEWENSTEIN,JOEL | LEWENSTEIN, JOEL |  | 1 | 1 | 192.31 |
 | e-raible-rebecca | Rebecca Raible | Employees | RAIBLE,REBECCA | Raible, Rebecca |  | 4 | 4 | 24000.00 |
+| e-surraco-francesca | Francesca Surraco | Employees | SURRACO,FRANCESCA | SURRACO, FRANCESCA |  | 1 | 1 | 25.00 |
 | e-judd-david | David Judd | Employees | JUDD,DAVID | Judd, David |  | 7 | 7 | 24500.00 |
 | e-othman-dlshad | Dlshad Othman | Employees | OTHMAN,DLSHAD | OTHMAN, DLSHAD |  | 1 | 1 | 100.00 |
 | e-hardy-rob | Rob Hardy | Employees | HARDY,ROB | HARDY, ROB |  | 1 | 1 | 50.00 |
 | e-dorfman-eleanor | Eleanor Dorfman | Employees | DORFMAN,ELEANOR | DORFMAN, ELEANOR |  | 1 | 1 | 50.00 |
+| e-updegrove-laura | Laura Updegrove | Employees | UPDEGROVE,LAURA | Updegrove, Laura |  | 1 | 1 | 500.00 |

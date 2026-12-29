@@ -1,14 +1,15 @@
 {
  "card": "who-licenses-ai-chip-exports",
  "files_read": {
-  "data/tables/ai-chip-post-nominations.csv": "0fe84c505368e7d6cf3a1e203c4fc2a963532db12184a1af0cb6de11110b68ab",
-  "data/tables/ai-chip-posts.csv": "5fa8ec6ed459ea98bf0df8e7ee0ffd52eecb6cb0e52e3beee782f66b01870aa1"
+  "data/tables/ai-chip-post-nominations.md": "a69ceaec474d9169c65d899db84ea07628e09d43c40bbc4dd5e606bbf9c29ef1",
+  "data/tables/ai-chip-post-nominations.csv": "66b9f81662c5723ccb1fe83be0d9f09c3847a30ec794f9797dc7d818f14b0b03",
+  "data/tables/ai-chip-posts.csv": "8c41d508c85fdc9cf0560d45b58f92ac4300d7b3160d2c3fe63258ae1ec16879"
  },
  "texts": [
   "AI and chip posts",
   "Export license post: two nominees since January 2025, none confirmed by Dec. 25, 2026",
   "0 of 2",
-  "nominees confirmed for the post that oversees export licenses, January 2025 to Dec. 25, 2026. The last confirmation was on Dec. 14, 2021.",
+  "nominees found for the post that oversees export licenses were confirmed, January 2025 to Dec. 25, 2026. The last confirmation found was on Dec. 14, 2021.",
   "Post",
   "Nominee",
   "Result",
@@ -36,10 +37,18 @@
   "Standards chief",
   "Arvind Raman",
   "Confirmed May 18, 2026",
-  "U.S. Senate nomination and vote lists, through Dec. 25, 2026.",
+  "Senate nominations checked Dec. 25, 2026, roll calls through Dec. 20, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
+  "roll": {
+   "value": "Dec. 20, 2026",
+   "format": "raw",
+   "shown": "Dec. 20, 2026",
+   "source": "data/tables/ai-chip-post-nominations.md",
+   "rows": [],
+   "arithmetic": "the one match of /vote lists end on (Dec\\. 20, 2026)/ in data/tables/ai-chip-post-nominations.md"
+  },
   "n2": {
    "value": 2,
    "format": "words",

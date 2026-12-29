@@ -1,0 +1,346 @@
+{
+ "card": "state-ai-that-decides-about-people",
+ "files_read": {
+  "data/tables/state-ai-about-people.csv": "08ed7ea0df9fe654ab5518c2e702a680fa309793e26e926890c71abc91cdb6d0",
+  "data/tables/state-ai-lists.csv": "ff7a8a84dfe2442871f94a2e6df5fb8a8af473c155eea3d6b86752f5f039bcc9"
+ },
+ "texts": [
+  "AI in state government",
+  "California first reported no high-risk decision systems. Now it lists eight",
+  "6",
+  "of the 8 were in use in the report of June 2026. 175 agencies answered. The report of January 2025 had none",
+  "System",
+  "What it does",
+  "Stage",
+  "COMPAS",
+  "Rates what help a prisoner needs",
+  "In use",
+  "Static Risk Assessment",
+  "Predicts arrests after release",
+  "In use",
+  "Parole tracking system",
+  "Suggests sanctions and discharge",
+  "In use",
+  "Proctorio",
+  "Flags possible cheating in exams",
+  "In use",
+  "Turnitin",
+  "Flags essays that AI may have written",
+  "In use",
+  "Fraud Detect",
+  "Sorts jobless claims by fraud risk",
+  "In use",
+  "Cannabis image check",
+  "Checks packages for appeal to children",
+  "In development",
+  "Job application chatbot",
+  "Looked for applicants who qualify",
+  "Stopped",
+  "California Department of Technology, reports to the legislature.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "ca": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-1",
+    "CA-2",
+    "CA-3",
+    "CA-4",
+    "CA-5",
+    "CA-6",
+    "CA-7",
+    "CA-8"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"California\"}"
+  },
+  "use": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-1",
+    "CA-2",
+    "CA-3",
+    "CA-4",
+    "CA-5",
+    "CA-6"
+   ],
+   "arithmetic": "count of rows over rows where {\"state\": \"California\", \"stage\": \"In use\"}"
+  },
+  "d1": {
+   "value": "January 2025",
+   "format": "raw",
+   "shown": "January 2025",
+   "source": "state-ai-lists",
+   "rows": [
+    "California"
+   ],
+   "arithmetic": "the one value of before_day_words over rows where {\"state\": \"California\"}"
+  },
+  "d2": {
+   "value": "June 2026",
+   "format": "raw",
+   "shown": "June 2026",
+   "source": "state-ai-lists",
+   "rows": [
+    "California"
+   ],
+   "arithmetic": "the one value of list_day_words over rows where {\"state\": \"California\"}"
+  },
+  "ans": {
+   "value": "175",
+   "format": "raw",
+   "shown": "175",
+   "source": "state-ai-lists",
+   "rows": [
+    "California"
+   ],
+   "arithmetic": "the one value of agencies_answered over rows where {\"state\": \"California\"}"
+  },
+  "r1.card_name": {
+   "value": "COMPAS",
+   "format": "raw",
+   "shown": "COMPAS",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-1"
+   ],
+   "arithmetic": "column card_name of row 1 in the table's order"
+  },
+  "r1.card_line": {
+   "value": "Rates what help a prisoner needs",
+   "format": "raw",
+   "shown": "Rates what help a prisoner needs",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-1"
+   ],
+   "arithmetic": "column card_line of row 1 in the table's order"
+  },
+  "r1.stage": {
+   "value": "In use",
+   "format": "raw",
+   "shown": "In use",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-1"
+   ],
+   "arithmetic": "column stage of row 1 in the table's order"
+  },
+  "r2.card_name": {
+   "value": "Static Risk Assessment",
+   "format": "raw",
+   "shown": "Static Risk Assessment",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-2"
+   ],
+   "arithmetic": "column card_name of row 2 in the table's order"
+  },
+  "r2.card_line": {
+   "value": "Predicts arrests after release",
+   "format": "raw",
+   "shown": "Predicts arrests after release",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-2"
+   ],
+   "arithmetic": "column card_line of row 2 in the table's order"
+  },
+  "r2.stage": {
+   "value": "In use",
+   "format": "raw",
+   "shown": "In use",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-2"
+   ],
+   "arithmetic": "column stage of row 2 in the table's order"
+  },
+  "r3.card_name": {
+   "value": "Parole tracking system",
+   "format": "raw",
+   "shown": "Parole tracking system",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-3"
+   ],
+   "arithmetic": "column card_name of row 3 in the table's order"
+  },
+  "r3.card_line": {
+   "value": "Suggests sanctions and discharge",
+   "format": "raw",
+   "shown": "Suggests sanctions and discharge",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-3"
+   ],
+   "arithmetic": "column card_line of row 3 in the table's order"
+  },
+  "r3.stage": {
+   "value": "In use",
+   "format": "raw",
+   "shown": "In use",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-3"
+   ],
+   "arithmetic": "column stage of row 3 in the table's order"
+  },
+  "r4.card_name": {
+   "value": "Proctorio",
+   "format": "raw",
+   "shown": "Proctorio",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-4"
+   ],
+   "arithmetic": "column card_name of row 4 in the table's order"
+  },
+  "r4.card_line": {
+   "value": "Flags possible cheating in exams",
+   "format": "raw",
+   "shown": "Flags possible cheating in exams",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-4"
+   ],
+   "arithmetic": "column card_line of row 4 in the table's order"
+  },
+  "r4.stage": {
+   "value": "In use",
+   "format": "raw",
+   "shown": "In use",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-4"
+   ],
+   "arithmetic": "column stage of row 4 in the table's order"
+  },
+  "r5.card_name": {
+   "value": "Turnitin",
+   "format": "raw",
+   "shown": "Turnitin",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-5"
+   ],
+   "arithmetic": "column card_name of row 5 in the table's order"
+  },
+  "r5.card_line": {
+   "value": "Flags essays that AI may have written",
+   "format": "raw",
+   "shown": "Flags essays that AI may have written",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-5"
+   ],
+   "arithmetic": "column card_line of row 5 in the table's order"
+  },
+  "r5.stage": {
+   "value": "In use",
+   "format": "raw",
+   "shown": "In use",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-5"
+   ],
+   "arithmetic": "column stage of row 5 in the table's order"
+  },
+  "r6.card_name": {
+   "value": "Fraud Detect",
+   "format": "raw",
+   "shown": "Fraud Detect",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-6"
+   ],
+   "arithmetic": "column card_name of row 6 in the table's order"
+  },
+  "r6.card_line": {
+   "value": "Sorts jobless claims by fraud risk",
+   "format": "raw",
+   "shown": "Sorts jobless claims by fraud risk",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-6"
+   ],
+   "arithmetic": "column card_line of row 6 in the table's order"
+  },
+  "r6.stage": {
+   "value": "In use",
+   "format": "raw",
+   "shown": "In use",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-6"
+   ],
+   "arithmetic": "column stage of row 6 in the table's order"
+  },
+  "r7.card_name": {
+   "value": "Cannabis image check",
+   "format": "raw",
+   "shown": "Cannabis image check",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-7"
+   ],
+   "arithmetic": "column card_name of row 7 in the table's order"
+  },
+  "r7.card_line": {
+   "value": "Checks packages for appeal to children",
+   "format": "raw",
+   "shown": "Checks packages for appeal to children",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-7"
+   ],
+   "arithmetic": "column card_line of row 7 in the table's order"
+  },
+  "r7.stage": {
+   "value": "In development",
+   "format": "raw",
+   "shown": "In development",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-7"
+   ],
+   "arithmetic": "column stage of row 7 in the table's order"
+  },
+  "r8.card_name": {
+   "value": "Job application chatbot",
+   "format": "raw",
+   "shown": "Job application chatbot",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-8"
+   ],
+   "arithmetic": "column card_name of row 8 in the table's order"
+  },
+  "r8.card_line": {
+   "value": "Looked for applicants who qualify",
+   "format": "raw",
+   "shown": "Looked for applicants who qualify",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-8"
+   ],
+   "arithmetic": "column card_line of row 8 in the table's order"
+  },
+  "r8.stage": {
+   "value": "Stopped",
+   "format": "raw",
+   "shown": "Stopped",
+   "source": "state-ai-about-people",
+   "rows": [
+    "CA-8"
+   ],
+   "arithmetic": "column stage of row 8 in the table's order"
+  }
+ }
+}

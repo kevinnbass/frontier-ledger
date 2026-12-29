@@ -23,10 +23,10 @@ No joins are declared for this table.
 | fiscal_year | integer | Fiscal year the bill covers. |
 | bill | string | Number of the House bill. |
 | house_majority | string | Party with the House majority when the bill was debated. |
-| ai_filed | integer | Amendments about AI filed. |
-| ai_allowed | integer | Those let onto the floor. |
+| ai_filed | integer | Minimum filed about AI, found in Rules Committee summaries. |
+| ai_allowed | integer | Minimum allowed among AI amendments found in the summaries. |
 | ai_withdrawn | integer | Those the sponsors withdrew. |
-| ai_allowed_pct | integer | Percent of the AI amendments let onto the floor. |
+| ai_allowed_pct | integer | Percent allowed among AI amendments found by summary. |
 | all_filed | integer | Amendments on all subjects filed. |
 | all_allowed | integer | Those let onto the floor. |
 | all_allowed_pct | integer | Percent of all amendments let onto the floor. |

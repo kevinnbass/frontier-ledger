@@ -1,0 +1,145 @@
+{
+ "card": "medicares-ai-assisted-review",
+ "files_read": {
+  "data/tables/wiser-decisions.csv": "0b56c8b2370efab430d7f727f9f1dc213eec7fb8a52198e9116c7a91cb16da69"
+ },
+ "texts": [
+  "Medicare’s WISeR trial",
+  "Medicare’s WISeR trial recorded 45,329 negative decisions in 206,369 reviews",
+  "31,442",
+  "resubmissions included in the total. Decisions from Jan. 5, 2026 through June 30, 2026.",
+  "Share with a negative decision, by review stage",
+  "Before treatment",
+  "16%",
+  "Before payment",
+  "73%",
+  "Both routes",
+  "22%",
+  "Medicare, WISeR interim results · Advance refusals can be resubmitted.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "allreviews": {
+   "value": 206369,
+   "format": "int",
+   "shown": "206,369",
+   "source": "wiser-decisions",
+   "rows": [
+    "Both routes"
+   ],
+   "arithmetic": "sum of decisions over rows where {\"route\": \"Both routes\"}"
+  },
+  "negative": {
+   "value": 45329,
+   "format": "int",
+   "shown": "45,329",
+   "source": "wiser-decisions",
+   "rows": [
+    "Both routes"
+   ],
+   "arithmetic": "sum of negative over rows where {\"route\": \"Both routes\"}"
+  },
+  "first": {
+   "value": "2026-01-05",
+   "format": "date",
+   "shown": "Jan. 5, 2026",
+   "source": "wiser-decisions",
+   "rows": [
+    "Before treatment",
+    "Before payment",
+    "Both routes"
+   ],
+   "arithmetic": "the one value of begin"
+  },
+  "last": {
+   "value": "2026-06-30",
+   "format": "date",
+   "shown": "June 30, 2026",
+   "source": "wiser-decisions",
+   "rows": [
+    "Before treatment",
+    "Before payment",
+    "Both routes"
+   ],
+   "arithmetic": "the one value of end"
+  },
+  "more": {
+   "value": 31442,
+   "format": "int",
+   "shown": "31,442",
+   "source": "wiser-decisions",
+   "rows": [
+    "Both routes"
+   ],
+   "arithmetic": "sum of repeats over rows where {\"route\": \"Both routes\"}"
+  },
+  "bar1.label": {
+   "value": "Before treatment",
+   "format": "raw",
+   "shown": "Before treatment",
+   "source": "wiser-decisions",
+   "rows": [
+    "Before treatment"
+   ],
+   "arithmetic": "column route"
+  },
+  "bar1.value": {
+   "value": 0.16035567286317737,
+   "format": "pct0",
+   "shown": "16%",
+   "source": "wiser-decisions",
+   "rows": [
+    "Before treatment"
+   ],
+   "arithmetic": "sum of negative_rate over rows where {\"route\": \"Before treatment\"}"
+  },
+  "bar2.label": {
+   "value": "Before payment",
+   "format": "raw",
+   "shown": "Before payment",
+   "source": "wiser-decisions",
+   "rows": [
+    "Before payment"
+   ],
+   "arithmetic": "column route"
+  },
+  "bar2.value": {
+   "value": 0.7300279329608939,
+   "format": "pct0",
+   "shown": "73%",
+   "source": "wiser-decisions",
+   "rows": [
+    "Before payment"
+   ],
+   "arithmetic": "sum of negative_rate over rows where {\"route\": \"Before payment\"}"
+  },
+  "bar3.label": {
+   "value": "Both routes",
+   "format": "raw",
+   "shown": "Both routes",
+   "source": "wiser-decisions",
+   "rows": [
+    "Both routes"
+   ],
+   "arithmetic": "column route"
+  },
+  "bar3.value": {
+   "value": 0.21965023816561596,
+   "format": "pct0",
+   "shown": "22%",
+   "source": "wiser-decisions",
+   "rows": [
+    "Both routes"
+   ],
+   "arithmetic": "sum of negative_rate over rows where {\"route\": \"Both routes\"}"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "wiser-decisions",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

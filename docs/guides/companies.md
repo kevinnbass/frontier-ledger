@@ -2,7 +2,7 @@
 
 > Who owns the companies, what they promise and pay, how firms use AI, and the lawsuits and penalties.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 27 short analyses, each with the tables behind it. This guide lists 60 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 33 short analyses, each with the tables behind it. This guide lists 87 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -28,14 +28,14 @@ Not all of it is for artificial intelligence: the same line in their reports pay
 - [big-tech-spending-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.md): One of five technology companies, with its spending on property and equipment by fiscal year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.csv), 5 rows)
 - [big-tech-spending-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.md): One amount a company reported for property and equipment: a fiscal year, or the months since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.csv), 32 rows)
 
-### [Jobs at data hosting firms were flat from 2023 to 2025. Big tech’s building bill rose to $378.7 billion](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-jobs.html)
+### [Data hosting jobs stayed flat from 2023 to 2025. Big tech paid $378.7 billion for buildings and equipment](https://kevinnbass.github.io/frontier-ledger/analysis/data-center-jobs.html)
 
 Question: Has the number of jobs at data hosting firms grown?
 
-Amazon, Alphabet, Microsoft, Meta and Oracle spent $378.7 billion on buildings and machines in fiscal 2025, up from $148.8 billion in 2023. The job count holds everyone at private firms and offices whose main business is hosting or processing data; it leaves out construction workers and data centers that their owner files under another business. The two lines stand side by side here, and nothing shows that one moved the other.
+Amazon, Alphabet, Microsoft, Meta and Oracle paid $378.7 billion for buildings and equipment in fiscal 2025, up from $148.8 billion in 2023. The job count takes in private workplaces whose main business is hosting or processing data. It leaves out outside builders, and data centers that their owner files under another business. Nothing here shows that one number moved the other.
 
-- [data-hosting-jobs-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-by-year.md): One year of private jobs in data processing and hosting in the United States, beside the spending of five technology companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-by-year.csv), 7 rows)
-- [data-hosting-jobs-change](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-change.md): One state or territory with its private jobs in data processing and hosting in 2023 and 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-change.csv), 53 rows)
+- [data-hosting-jobs-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-by-year.md): One year of covered private jobs in data processing and hosting in the United States, beside the spending of five technology companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-by-year.csv), 7 rows)
+- [data-hosting-jobs-change](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-change.md): One state or territory with its covered private jobs in data processing and hosting in 2023 and 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-hosting-jobs-change.csv), 53 rows)
 
 ### [California layoff notices since July 2022 name 9,616 workers at Meta and 9,366 at Amazon](https://kevinnbass.github.io/frontier-ledger/analysis/tech-layoff-notices-in-california.html)
 
@@ -56,16 +56,39 @@ Companies state yearly pay to the Labor Department when they ask to employ forei
 - [ai-company-visa-pay](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-pay.md): One AI company in one year of visa filings. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-pay.csv), 33 rows)
 - [ai-company-visa-job-titles](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-job-titles.md): One job title of one AI company with at least three visa filings in 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-visa-job-titles.csv), 932 rows)
 
-### [In 2026, 36 companies named Anthropic in their yearly report and 65 named OpenAI. In 2023 it was none and nine](https://kevinnbass.github.io/frontier-ledger/analysis/yearly-reports-that-name-ai-labs.html)
+### [In 2026, at least 36 companies named Anthropic in their yearly report and 65 OpenAI. In 2023: none and nine](https://kevinnbass.github.io/frontier-ledger/analysis/yearly-reports-that-name-ai-labs.html)
 
 Question: How many companies name Anthropic or OpenAI in their yearly reports?
 
-The reports are those that companies must file each year with the Securities and Exchange Commission, the stock market regulator. They are counted by the year of filing, up to Dec. 24, 2026. Most of the companies that name a lab in 2026 say that they use its models or work with it. Few own a stake in it or sell to it.
+Companies with stock on the market file a yearly report, the 10-K, with the Securities and Exchange Commission. They are counted here by the year of filing, through Dec. 23, 2026. Most of those that name a lab in 2026 use its models, connect a product to them or work with it.
 
 - [yearly-report-names-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-names-by-year.md): One year and one form, with the number of companies that name each lab or model. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-names-by-year.csv), 8 rows)
 - [yearly-report-names-by-kind](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-names-by-kind.md): One kind of mention in reports filed in 2026, with the number of operating companies for each lab. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-names-by-kind.csv), 14 rows)
 - [yearly-report-amounts](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-amounts.md): One dollar amount that a yearly report prints in connection with Anthropic or OpenAI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-amounts.csv), 20 rows)
 - [yearly-report-passages](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-passages.md): One passage of a yearly report that names Anthropic, or OpenAI in a report filed in 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/yearly-report-passages.csv), 312 rows)
+
+### [An estimated 158.3 million U.S. adults reported using AI in the past two months](https://kevinnbass.github.io/frontier-ledger/analysis/how-americans-use-ai.html)
+
+Question: How many American adults use AI and what do they use it for?
+
+In an experimental Census Bureau survey from Oct. 26, 2026 through Nov. 23, 2026, that was 60.5% of 261.5 million adults. Among the 246.3 million who answered the question, the share was 64.3%.
+
+- [adult-ai-use](https://kevinnbass.github.io/frontier-ledger/data/tables/adult-ai-use.md): A Census response or union of responses within an adult group. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/adult-ai-use.csv), 518 rows)
+- [ai-in-paid-work](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-in-paid-work.md): A possible response for workers or for users at work. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-in-paid-work.csv), 31 rows)
+
+### [At least 6,148 copyright registrations of 2025 say AI generated part of the work, up from 392 in 2023](https://kevinnbass.github.io/frontier-ledger/analysis/works-registered-as-made-with-ai.html)
+
+Question: How many works registered for copyright say that AI made part of them?
+
+That is 1.32% of the 465,162 registrations of 2025. In 2026 it is 5,796 of 318,888 so far, through Dec. 23, 2026.
+
+- [ai-copyright-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-year.md): One year, with the copyright registrations that say AI generated some of the material and all registrations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-year.csv), 6 rows)
+- [ai-copyright-by-kind](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-kind.md): One kind of work, with the copyright registrations that say AI generated some of the material and all registrations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-kind.csv), 11 rows)
+- [ai-copyright-notes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-notes.md): One of the ten most common notes on what a copyright claim leaves out as made by AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-notes.csv), 10 rows)
+- [ai-copyright-claimants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-claimants.md): One organization with at least 40 copyright registrations that say AI generated some of the material. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-claimants.csv), 6 rows)
+- [ai-copyright-by-month](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-month.md): One month since January 2025, with the copyright registrations that say AI generated some of the material and all registrations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-month.csv), 24 rows)
+- [ai-copyright-rule](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-rule.md): One passage of the Copyright Office’s policy or of the law on registering works with AI material. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-rule.csv), 5 rows)
+- [ai-copyright-registrations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-registrations.md): One copyright registration that names AI-generated material, counted or left out with the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-registrations.csv), 14617 rows)
 
 ### [Public records name at least 234 holders of Anthropic stakes and 112 of OpenAI](https://kevinnbass.github.io/frontier-ledger/analysis/lab-shareholders.html)
 
@@ -137,6 +160,30 @@ The 15 foundations gave $9.5 billion in their newest year on file, $6.7 billion 
 - [founder-foundations](https://kevinnbass.github.io/frontier-ledger/data/tables/founder-foundations.md): One foundation of a founder or chief of an AI or chip company, with its newest yearly return and the one three years before. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/founder-foundations.csv), 26 rows)
 - [founder-foundation-recipients](https://kevinnbass.github.io/frontier-ledger/data/tables/founder-foundation-recipients.md): One of the five largest recipients of a foundation in one of its two years. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/founder-foundation-recipients.csv), 137 rows)
 
+### [OpenAI’s nonprofit lists its OpenAI shares at their cost, $0, and in a note at $140.2 billion](https://kevinnbass.github.io/frontier-ledger/analysis/openai-nonprofit-return.html)
+
+Question: What is OpenAI’s nonprofit worth, and what does it do with its money?
+
+Both figures are for Dec. 31, 2025, from the tax return signed on Nov. 13, 2026. The return also counts a warrant, a right to more shares later, at $26.83 billion. A year before, its total assets on the books were $14.7 million.
+
+- [openai-nonprofit-holdings](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-holdings.md): One thing the OpenAI Foundation held at the end of 2025, with its amount on the books and in the notes. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-holdings.csv), 3 rows)
+- [openai-nonprofit-years](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-years.md): One yearly tax return of OpenAI’s nonprofit, for 2023, 2024 or 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-years.csv), 3 rows)
+- [openai-nonprofit-pay](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-pay.md): One person listed in a return of OpenAI’s nonprofit, with pay from it and from related organizations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-pay.csv), 36 rows)
+- [openai-nonprofit-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-grants.md): One grant line to a U.S. organization in a return of OpenAI’s nonprofit. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/openai-nonprofit-grants.csv), 242 rows)
+- [nonprofit-returns-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/nonprofit-returns-by-company.md): One AI company and whether a nonprofit’s yearly tax return was found for it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nonprofit-returns-by-company.csv), 4 rows)
+
+### [SEC staff sent Anthropic 133 comments before its first share sale, SpaceX 96 and CoreWeave 41](https://kevinnbass.github.io/frontier-ledger/analysis/sec-letters-to-ai-companies.html)
+
+Question: What did the SEC ask Anthropic, SpaceX and CoreWeave before they sold shares?
+
+Such comments are routine questions, not findings. Circle drew the most, 150, among 25 first share sales of $1 billion or more since Jan. 1, 2025 (public file read Dec. 26, 2026).
+
+- [sec-letters-quotes](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-quotes.md): One quoted SEC staff comment and what the company answered. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-quotes.csv), 15 rows)
+- [sec-letters-letters](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-letters.md): One SEC staff letter with comments to a company before its first share sale. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-letters.csv), 60 rows)
+- [sec-letters-subjects](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-subjects.md): One subject, with the number of SEC staff comments to Anthropic, SpaceX and CoreWeave that name it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-subjects.csv), 6 rows)
+- [sec-letters-listings](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-listings.md): One first share sale of $1 billion or more since January 2025, with the SEC staff letters on file. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-listings.csv), 25 rows)
+- [sec-letters-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-by-year.md): One year, with all SEC staff letters and those that name AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/sec-letters-by-year.csv), 7 rows)
+
 ### [Of 10 AI companies, at least eight post a safety framework; of those, three name California’s law in it](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-safety-laws-make-companies-publish.html)
 
 Question: Do AI companies publish safety plans, as state laws ask?
@@ -148,11 +195,11 @@ California’s law has been in force since Jan. 1, 2026. New York’s starts on 
 - [ai-safety-law-duties](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-law-duties.md): One duty of California’s S.B. 53 or New York’s RAISE Act. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-law-duties.csv), 24 rows)
 - [ai-safety-framework-changes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-framework-changes.md): One new version of a company’s safety framework since January 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-framework-changes.csv), 11 rows)
 
-### [At least six of 13 AI companies checked have a paper for California’s law on AI training data](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-companies-say-they-trained-on.html)
+### [Papers by OpenAI, Anthropic, Google and xAI on what their AI learned from do not name a single dataset](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-companies-say-they-trained-on.html)
 
 Question: Do AI companies say what data they trained their models on?
 
-The law has been in force since Jan. 1, 2026. This site could open four of the six papers. None of the four names a dataset; the law asks only for a summary.
+California’s law has asked for such papers since Jan. 1, 2026. This site checked 13 AI companies and could read four papers. A court brief reports a fifth, and a web address points to a sixth. The law asks for a summary on 12 topics, and how much detail it needs is disputed.
 
 - [ai-training-data-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-training-data-companies.md): One of 13 AI companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-training-data-companies.csv), 13 rows)
 - [ai-training-data-answers](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-training-data-answers.md): One item of the law in the paper of one company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-training-data-answers.csv), 156 rows)
@@ -209,6 +256,16 @@ The July–December 2025 report listed 1.45 million. Both reports used the same 
 
 - [anthropic-account-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-account-reports.md): One half-year of banned accounts, appeals and appeal overturns as Anthropic reported them. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-account-reports.csv), 4 rows)
 
+### [FBI complaints mentioning AI in 2025 reported $893,346,472 in losses](https://kevinnbass.github.io/frontier-ledger/analysis/losses-to-ai-scams-reported-to-the-fbi.html)
+
+Question: How much did people report losing in complaints to the FBI that mentioned AI?
+
+Investment complaints accounted for $632,041,188 of that money, or 70.7%. The FBI’s Internet Crime Complaint Center recorded 22,364 complaints mentioning AI out of 1,008,597 in all. A reference to AI is enough for the label.
+
+- [fbi-ai-age](https://kevinnbass.github.io/frontier-ledger/data/tables/fbi-ai-age.md): One total or age group in the Internet Crime Complaint Center annual report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/fbi-ai-age.csv), 3 rows)
+- [fbi-ai-crime-types](https://kevinnbass.github.io/frontier-ledger/data/tables/fbi-ai-crime-types.md): One crime type in the annual report’s AI table, beside that type in the overall table. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/fbi-ai-crime-types.csv), 26 rows)
+- [fbi-ai-locations](https://kevinnbass.github.io/frontier-ledger/data/tables/fbi-ai-locations.md): One place in the FBI’s state reports, using the victim tables. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/fbi-ai-locations.csv), 57 rows)
+
 ### [Reports describe restored Claude access in three of seven selected cases](https://kevinnbass.github.io/frontier-ledger/analysis/anthropic-access-cases.html)
 
 Question: Did customers who lost access to Claude get it back?
@@ -256,6 +313,18 @@ Amazon, with about 1,576,000 workers worldwide, is named in 593 of the 775 charg
 - [labor-board-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/labor-board-companies.md): One of 33 AI, chip and big tech companies, with or without a charge. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/labor-board-companies.csv), 33 rows)
 - [labor-board-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/labor-board-outcomes.md): One group of employers, with what became of the charges against them. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/labor-board-outcomes.csv), 4 rows)
 - [labor-board-cases](https://kevinnbass.github.io/frontier-ledger/data/tables/labor-board-cases.md): One charge or petition at a company on the list of 33, or at a firm it owns. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/labor-board-cases.csv), 818 rows)
+
+### [AI companies have drawn at least 172 federal copyright suits over AI, and 155 are pending](https://kevinnbass.github.io/frontier-ledger/analysis/copyright-suits-against-ai-companies.html)
+
+Question: How many copyright suits do AI companies face, and how have they ended?
+
+Many of them run together: with each joined group counted once, 131 are left. OpenAI is named most often, in 39 suits (dockets read Dec. 26, 2026).
+
+- [ai-copyright-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-companies.md): One AI company, with the copyright suits over AI that name it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-companies.csv), 41 rows)
+- [ai-copyright-suits](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-suits.md): One federal copyright suit over AI against an AI company, with its state on Dec. 26, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-suits.csv), 172 rows)
+- [ai-copyright-kinds](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-kinds.md): One kind of works, with the copyright suits against AI companies over it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-kinds.csv), 8 rows)
+- [ai-copyright-courts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-courts.md): One federal district court, with its copyright suits against AI companies and the newest docket entry seen. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-courts.csv), 16 rows)
+- [ai-copyright-left-out](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-left-out.md): One suit that was read and not counted, with the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-left-out.csv), 56 rows)
 
 ## Other subjects
 

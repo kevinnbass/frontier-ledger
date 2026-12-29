@@ -2,9 +2,9 @@
 
 Table `ai-bill-veto-reasons` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One reason, with the number of vetoed bills whose message gives it first.
+One row is: One reason, with the number of vetoed bills assigned to it by one AI model.
 
-Note: A message can give several reasons; only the first is counted. The reading of one person.
+Note: A message can give several reasons; one AI model chose one per message.
 
 - Rows: 9
 - CSV: [ai-bill-veto-reasons.csv](ai-bill-veto-reasons.csv)
@@ -22,7 +22,7 @@ No joins are declared for this table.
 | --- | --- | --- |
 | reason | id | Short name of the reason. |
 | reason_words | string | The reason in plain words. |
-| vetoes | integer | Vetoed bills whose message gives it first. |
+| vetoes | integer | Listed vetoes assigned this reason by one AI model. |
 
 ## Rows
 
@@ -30,7 +30,7 @@ All 9 rows.
 
 | reason | reason_words | vetoes |
 | --- | --- | --- |
-| not needed | Not needed: already covered, possible without a new law, or no problem to solve | 9 |
+| not needed | Not needed: overlap with a law or proposal, possible without a new law, or no problem to solve | 9 |
 | cost or burden | Cost, or a burden on agencies or business | 8 |
 | too broad or unclear | Too broad or unclear | 8 |
 | would not work | Would not do what it is meant to do | 7 |

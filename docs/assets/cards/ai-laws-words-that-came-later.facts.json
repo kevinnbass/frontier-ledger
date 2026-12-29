@@ -1,36 +1,146 @@
 {
  "card": "ai-laws-words-that-came-later",
  "files_read": {
-  "data/tables/ai-law-first-versions-totals.csv": "b3a5357ecf10a6f1e34bc4aaa2dbc851e9a25b8bde19cd9747346764cfd8b4e2",
-  "data/tables/ai-law-first-versions.csv": "021bdb64c7c22fa4018ddd04479c35dffdad0caad8ab62dc74a06d16f4aeaecc",
-  "data/tables/ai-law-sentence-origins.csv": "60dcf5981465a547a1dfdd6490a1d3eb98eeb4233431d3cf880f2c60de1c54e5"
+  "data/tables/ai-law-first-versions.csv": "f006fd281a0ed9ba786046285f537aef05e79d4bdb88b004b25e42d577eef1a5",
+  "data/tables/ai-law-first-versions-totals.csv": "bbf1246164dabaacd9d45868dc4cc59cd407c1b5f591d12de9620333abaaba09",
+  "data/tables/ai-law-sentence-origins.csv": "207ab726d5a0e1fa4dc9d864c574ad818d8b48ab12a357511e545e810aa4959d"
  },
  "texts": [
   "The words of AI laws",
-  "Of AI sentences in 341 laws, 39% stood word for word in first versions",
-  "1,316",
-  "of 3,404 sentences on AI in the final laws stood word for word in the first version of the bill. In 120 of the 341 laws, none did",
-  "The 3,404 sentences on AI in the final laws",
+  "In 341 laws, 39% of AI sentences match the first draft word for word",
+  "1,317",
+  "of 3,404 passages found in the last prints match the first version. In 119 of 341 laws the search found no match.",
+  "The 3,404 AI passages in the last versions",
   "In the first version",
-  "1,316",
+  "1,317",
   "39%",
   "Changed on the way",
-  "796",
-  "23%",
+  "829",
+  "24%",
   "New in a later version",
-  "1,122",
-  "33%",
+  "1,089",
+  "32%",
   "Older law, or cannot be told",
-  "170",
+  "169",
   "5%",
-  "Bill texts of the states and Congress, the newest of Sept. 30, 2026. Another 102 large acts are counted apart. With them it is 28%.",
+  "Last prints through Sept. 30, 2026. With 101 large acts through Dec. 11, 2026, the share is 29%. The search can miss abbreviations.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
+  "bdate": {
+   "value": "2026-12-11",
+   "format": "date",
+   "shown": "Dec. 11, 2026",
+   "source": "ai-law-first-versions",
+   "rows": [
+    "ak-20252026-HB53",
+    "al-2026-HB238",
+    "ca-20232024-AB107",
+    "ca-20232024-SB108",
+    "ca-20252026-AB102",
+    "ca-20252026-SB101",
+    "ca-20252026-SB103",
+    "ct-2024-HB5524",
+    "ct-2025-HB7287",
+    "ct-2026-HB5222",
+    "fl-2025-HB1103",
+    "fl-2025-SB2500",
+    "il-20232024-HB4844",
+    "il-20232024-HB5395",
+    "il-20252026-SB2394",
+    "il-20252026-SB2510",
+    "in-2025-HB1050",
+    "ks-20252026-SB125",
+    "la-2025-HB1",
+    "ma-20232024-H4885",
+    "ma-20232024-H5100",
+    "md-2024-SB360",
+    "md-2025-HB351",
+    "md-2025-HB504",
+    "mi-20232024-HB5507",
+    "mi-20252026-SB166",
+    "mn-20232024-HF4757",
+    "mn-20232024-HF4772",
+    "mn-20232024-SF2909",
+    "mn-20232024-SF4097",
+    "mn-20252026-HF2432",
+    "mo-2026-HB2011",
+    "nc-20232024-HB259",
+    "nc-20232024-SB382",
+    "nc-20232024-SB508",
+    "nc-20252026-HB125",
+    "nc-20252026-HB268",
+    "ne-20252026-LB383",
+    "nj-20242025-A4700",
+    "nj-20242025-S2026",
+    "nj-20242025-S4135",
+    "nm-2023-SB192",
+    "ny-2019-S7508",
+    "ny-20232024-A8804",
+    "ny-20232024-A8808",
+    "ny-20232024-S8300",
+    "ny-20252026-A10000",
+    "ny-20252026-A10004",
+    "ny-20252026-A10008",
+    "ny-20252026-A3000",
+    "ny-20252026-A3307",
+    "ny-20252026-S3004",
+    "ny-20252026-S3006",
+    "ny-20252026-S3008",
+    "ny-20252026-S9003",
+    "oh-20212022-HB110",
+    "oh-20252026-HB96",
+    "or-2024-SB5701",
+    "tn-20252026-HB1409",
+    "tn-20252026-SB2690",
+    "us-104-S1124",
+    "us-106-HR3194",
+    "us-115-HR302",
+    "us-115-HR5515",
+    "us-116-HR133",
+    "us-116-HR6395",
+    "us-116-S1790",
+    "us-117-HR2471",
+    "us-117-HR2617",
+    "us-117-HR4346",
+    "us-117-HR7776",
+    "us-117-S1605",
+    "us-118-HR2670",
+    "us-118-HR3935",
+    "us-118-HR5009",
+    "us-118-HR815",
+    "us-119-HR1",
+    "us-119-HR1520",
+    "us-119-HR2347",
+    "us-119-S1071",
+    "ut-2024-HB3",
+    "ut-2024-HB534",
+    "ut-2024-SB84",
+    "ut-2024s3-HB3005",
+    "ut-2025-HB163",
+    "ut-2025-HB368",
+    "ut-2025-HB496",
+    "ut-2025-SB3",
+    "ut-2026-HB289",
+    "ut-2026-HB3",
+    "ut-2026-HB8",
+    "va-2024s1-HB6001",
+    "vt-20252026-H927",
+    "vt-20252026-S71",
+    "wa-20212022-SB5092",
+    "wa-20212022-SB5693",
+    "wa-20232024-SB5187",
+    "wa-20232024-SB5950",
+    "wa-20252026-SB5167",
+    "wa-20252026-SB5998",
+    "wy-2024-HB1"
+   ],
+   "arithmetic": "largest of last_version_day over rows where {\"large_act\": \"yes\"}"
+  },
   "none": {
-   "value": 120,
+   "value": 119,
    "format": "int",
-   "shown": "120",
+   "shown": "119",
    "source": "ai-law-first-versions-totals",
    "rows": [
     "All|All laws but the large acts"
@@ -38,7 +148,7 @@
    "arithmetic": "sum of laws_with_none_in_first_version over rows where {\"row_key\": \"All|All laws but the large acts\"}"
   },
   "share": {
-   "value": 0.3866,
+   "value": 0.3869,
    "format": "pct0",
    "shown": "39%",
    "source": "ai-law-first-versions-totals",
@@ -68,9 +178,9 @@
    "arithmetic": "sum of ai_sentences over rows where {\"row_key\": \"All|All laws but the large acts\"}"
   },
   "big": {
-   "value": 102,
+   "value": 101,
    "format": "int",
-   "shown": "102",
+   "shown": "101",
    "source": "ai-law-first-versions-totals",
    "rows": [
     "All|Large acts on many subjects"
@@ -78,9 +188,9 @@
    "arithmetic": "sum of laws over rows where {\"row_key\": \"All|Large acts on many subjects\"}"
   },
   "withp": {
-   "value": 0.2848,
+   "value": 0.2852,
    "format": "pct0",
-   "shown": "28%",
+   "shown": "29%",
    "source": "ai-law-first-versions-totals",
    "rows": [
     "All|All laws with the large acts"
@@ -88,9 +198,9 @@
    "arithmetic": "sum of share_in_first_version over rows where {\"row_key\": \"All|All laws with the large acts\"}"
   },
   "inf": {
-   "value": 1316,
+   "value": 1317,
    "format": "int",
-   "shown": "1,316",
+   "shown": "1,317",
    "source": "ai-law-first-versions-totals",
    "rows": [
     "All|All laws but the large acts"
@@ -462,9 +572,9 @@
    "arithmetic": "sum of sentences over rows where {\"group\": \"Sentences in the laws\"}"
   },
   "a": {
-   "value": 1316,
+   "value": 1317,
    "format": "int",
-   "shown": "1,316",
+   "shown": "1,317",
    "source": "ai-law-sentence-origins",
    "rows": [
     "law|In the first version"
@@ -472,7 +582,7 @@
    "arithmetic": "sum of sentences where {\"outcome\": \"In the first version\"}"
   },
   "a_share": {
-   "value": 0.38660399529964745,
+   "value": 0.38689776733254994,
    "format": "pct0",
    "shown": "39%",
    "source": "ai-law-sentence-origins",
@@ -480,9 +590,9 @@
    "arithmetic": "a / total"
   },
   "ch": {
-   "value": 796,
+   "value": 829,
    "format": "int",
-   "shown": "796",
+   "shown": "829",
    "source": "ai-law-sentence-origins",
    "rows": [
     "law|Changed from an earlier version"
@@ -490,17 +600,17 @@
    "arithmetic": "sum of sentences where {\"outcome\": \"Changed from an earlier version\"}"
   },
   "ch_share": {
-   "value": 0.23384253819036427,
+   "value": 0.2435370152761457,
    "format": "pct0",
-   "shown": "23%",
+   "shown": "24%",
    "source": "ai-law-sentence-origins",
    "rows": [],
    "arithmetic": "ch / total"
   },
   "nw": {
-   "value": 1122,
+   "value": 1089,
    "format": "int",
-   "shown": "1,122",
+   "shown": "1,089",
    "source": "ai-law-sentence-origins",
    "rows": [
     "law|New in a later version"
@@ -508,17 +618,17 @@
    "arithmetic": "sum of sentences where {\"outcome\": \"New in a later version\"}"
   },
   "nw_share": {
-   "value": 0.3296122209165687,
+   "value": 0.3199177438307873,
    "format": "pct0",
-   "shown": "33%",
+   "shown": "32%",
    "source": "ai-law-sentence-origins",
    "rows": [],
    "arithmetic": "nw / total"
   },
   "rest": {
-   "value": 170,
+   "value": 169,
    "format": "int",
-   "shown": "170",
+   "shown": "169",
    "source": "ai-law-sentence-origins",
    "rows": [
     "law|From an older law",
@@ -527,7 +637,7 @@
    "arithmetic": "sum of sentences over the rows no part takes"
   },
   "rest_share": {
-   "value": 0.0499412455934195,
+   "value": 0.04964747356051704,
    "format": "pct0",
    "shown": "5%",
    "source": "ai-law-sentence-origins",

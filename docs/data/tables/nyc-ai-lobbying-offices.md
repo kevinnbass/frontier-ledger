@@ -4,7 +4,7 @@ Table `nyc-ai-lobbying-offices` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One city office or council member named in the reports of the listed companies.
 
-Note: A report that names several offices counts once for each. Contacts through staff count.
+Note: A report that names several offices counts once for each. Targets can include staff and decision makers.
 
 - Rows: 145
 - CSV: [nyc-ai-lobbying-offices.csv](nyc-ai-lobbying-offices.csv)
@@ -27,7 +27,7 @@ No joins are declared for this table.
 | companies | integer | Companies in those reports. |
 | reports_2026 | integer | Reports of 2026. |
 | companies_2026 | integer | Companies in 2026. |
-| company_names_2026 | string | Names of the companies that named it in 2026. |
+| company_names_2026 | string | Companies in reports naming this target in 2026. |
 | first_year | year | First year it is named. |
 
 ## Rows

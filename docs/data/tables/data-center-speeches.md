@@ -2,7 +2,7 @@
 
 Table `data-center-speeches` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One speech or statement by a member of Congress that speaks of data centers.
+One row is: One speech or statement by a member of Congress containing the search terms.
 
 Note: Extensions of Remarks are in the table and not in the floor counts. To speak of data centers is not to take a side. The topics are this site’s reading. Read to December 21, 2026.
 
@@ -34,13 +34,13 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | party | string | Party in the official list of speakers of that day. |
 | state | string | State in that list. |
 | seat | string | Party and state. |
-| mentions | integer | Times the member’s own words say data center or datacenter, one or many. Letters, articles and bill texts set in small type are left out. |
+| mentions | integer | Mentions including inline quotations. Letters, articles and bill texts set in small type are excluded. |
 | topics | string | What the paragraphs with the words speak of, with a semicolon between topics. Whether a pause or a ban is a topic was read in the whole speech. This site’s reading. Two AI models gave the same answer for 131 of 143 speeches. |
 | pause | string | Where a pause or a ban on building is a topic: whether the member asks for one, speaks against one or only speaks of one. Blank for the others. |
 | most_in_group | string | yes for the speech that says the words most often among House Democrats, House Republicans, Senate Democrats, Senate Republicans and independents. |
-| quote | string | The first sentence with the words, as the Record prints it, at most 45 words. For the five speeches marked yes in most_in_group this site chose the sentence. |
+| quote | string | Excerpt from the first matching sentence, up to 45 words. For the five marked yes in most_in_group this site chose the passage. |
 | item_title | string | Title the Government Publishing Office gives the item. It can be the title of the speech before. |
-| page | string | Page of the Record where the paragraph with the quoted sentence begins. H is the House, S the Senate, E the Extensions. |
+| page | string | Page of the quoted mention in the Record. H is House, S Senate and E Extensions. |
 | url | url | Address of the item at the Government Publishing Office. |
 
 ## Rows

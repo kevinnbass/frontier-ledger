@@ -4,7 +4,7 @@ Table `members` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One sitting member of the 119th Congress on the November 26, 2026 roster, with net amounts by source.
 
-Note: A zero indicates no positive net amount in this series. The three money columns are about Anthropic alone. For people at other companies see employer-gifts-by-member.
+Note: A zero indicates no positive net amount in this series. The employee column is the study’s series plus the eight entries this site added to contributions on Dec. 27, 2026. The three money columns are about Anthropic alone. For people at other companies see employer-gifts-by-member.
 
 - Rows: 533
 - CSV: [members.csv](members.csv)
@@ -27,7 +27,7 @@ No joins are declared for this table.
 | seat | string | The member's seat on the November 26, 2026 roster: state and district for representatives (AL-04), state and Senate class for senators (CA-S3). |
 | chamber | string | The chamber the member sits in: House or Senate. |
 | party | string | The member's party letter: D, R or I. |
-| employee_net_usd | usd | Net personal gifts to this member’s committees in the study’s Anthropic employee series after refunds and reversals. Zero means no positive net amount. Includes gifts through joint fundraising committees, part of which can go to party groups or others. anthropic-gifts-by-route tells the two ways apart. |
+| employee_net_usd | usd | Net personal gifts to this member’s committees in the study’s Anthropic employee series after refunds and reversals. Zero means no positive net amount. Includes gifts through joint fundraising committees, part of which can go to party groups or others. Also includes the entries this site added on Dec. 27, 2026. anthropic-gifts-by-route tells the two ways apart. |
 | pac_net_usd | usd | Net total of AnthroPAC's own disbursements to this member's committees, its void entries subtracted; zero means no positive net amount. Includes one $3,500 payment to a member’s joint fundraising committee, which ai-company-pac-reach counts under joint_usd. |
 | lobbyist_net_usd | usd | Net total of personal gifts by lobbyists named for Anthropic in the quarter of the gift, to this member's committees, partial refunds subtracted; each lobbyist's gift is that lobbyist's own. |
 | records | integer | Number of rows of the contributions table that belong to this member. |

@@ -36,6 +36,6 @@ All 5 rows.
 | --- | --- | --- | --- | --- | --- | --- |
 | Leave state AI laws alone | 5 | 4 | 1 | 4 | 3 | 1 |
 | Set national AI rules or limits | 4 | 4 | 1 | 4 | 1 | 2 |
-| Outlaw deepfakes and copies of a person | 4 | 2 | 0 | 2 | 3 | 1 |
+| Restrict intimate deepfakes shared without consent or unauthorized replicas | 4 | 2 | 0 | 2 | 3 | 1 |
 | Protect creative workers in copyright law | 2 | 1 | 0 | 1 | 2 | 0 |
 | Begin to discuss AI | 2 | 1 | 2 | 1 | 2 | 0 |

@@ -225,11 +225,11 @@ const billText=(()=>{
   const C=()=>info().counts;
   const door=(view,n,title,line)=>anchor(href('bill-text',{view}),`<b>${count(n)}</b><strong>${esc(title)}</strong><span>${esc(line)}</span>`,'bt-door');
   const searchField=()=>`<form class="bt-search" data-words-form><label class="filter-search">${icon('search',20)}<input type="search" id="bt-q" aria-label="A bill number, a name or words of a sentence" placeholder="SB 205, or words such as hiring" value="${esc(query.q||'')}" autocomplete="off"></label><button class="btn primary" type="submit">Search</button></form>`;
-  const head=(title,lead)=>bread([['bill-text','The words of AI bills'],[null,title]])+headline('AI industry  /  The words of AI bills',title,lead,[shared()]);
+  const head=(title,lead)=>bread([['bill-text','The words of AI bills'],[null,title]])+headline('States  /  The words of AI bills',title,lead,[shared()]);
   const startLaw=([key,title,year,first,n])=>`<li>${anchor(href(pathOf(key)),`<strong>${esc(shortName(key).replace(/ \([^)]*\)$/,''))}</strong> <span>${esc(title)}, ${year}</span><small>${first?count(first)+' of '+wordCount(n,'AI sentence'):'None of its '+wordCount(n,'AI sentence')} stood in the first version</small>`)}</li>`;
   function startPage(){
     const c=C();setTitle('The words of AI bills');
-    return container(headline('AI industry  /  Bill text','The words of AI bills','Pick a bill. See which sentences on AI were there from the start, which came later, and who is on record asking for them.')+
+    return container(headline('States  /  Bill text','The words of AI bills','Pick a bill. See which sentences on AI were there from the start, which came later, and who is on record asking for them.')+
       searchField()+`<div id="bt-results" aria-live="polite"></div>`+
       (query.q?'':`<div class="bt-doors">${door('laws',c.laws_none_in_first,'laws where no sentence on AI stood word for word in the first version',`${count(c.laws_compared)} laws that mention AI were compared, by the last version we hold.`)}
         ${door('travel',c.families,'sentences that travel from state to state','The same sentence on AI, or nearly the same, stands in bills of three states or more.')}

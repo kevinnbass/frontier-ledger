@@ -2,7 +2,7 @@
 
 Table `ai-committee-seats-2027` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One voting member’s seat on one of these committees on Dec. 24, 2026, with whether its holder sits in the next Congress.
+One row is: One Nov. 26, 2026 ledger member’s seat on one of these committees on Dec. 24, 2026, with whether its holder sits in the next Congress.
 
 Note: A member on two committees has two rows.
 

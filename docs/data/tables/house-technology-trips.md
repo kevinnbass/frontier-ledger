@@ -4,7 +4,7 @@ Table `house-technology-trips` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One trip of a House member or staff member since 2023 that a technology sponsor paid for.
 
-Note: House rules allow these trips and the ethics committee approves them beforehand. Costs were read for all members and for 60 staff trips drawn at random, so never add them up as the cost of all trips. Senate trips are not here.
+Note: House rules permit qualifying travel with prior ethics approval and other conditions. Costs were read for all members and for 60 staff trips drawn at random, so never add them up as the cost of all trips. Senate trips are not here.
 
 - Rows: 541
 - CSV: [house-technology-trips.csv](house-technology-trips.csv)
@@ -19,7 +19,7 @@ Note: House rules allow these trips and the ethics committee approves them befor
 | sponsor | house-trip-sponsors | sponsor | 541 | 0 |
 | bioguide | members | bioguide | 23 | 0 |
 | form_url | funded-travel | form_url | 28 | 513 |
-| office_bioguide | members | bioguide | 488 | 52 |
+| office_bioguide | members | bioguide | 489 | 52 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -28,26 +28,26 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | name | type | meaning |
 | --- | --- | --- |
 | form_id | id | Number of the travel form at the Clerk of the House. Of several reports of one trip, the last. |
-| traveler | string | Traveler as the Clerk prints the name. |
-| traveler_role | string | member or staff, from the folder in which the Clerk keeps the form. |
-| office | string | Member whose office the Clerk lists. For committee staff it is a member who signed for the committee. |
+| traveler | string | Name in the index, corrected from the form where identified. |
+| traveler_role | string | Member or staff from the folder unless corrected from a form. |
+| office | string | Member’s office, corrected from the form where identified. For committees the member signed for the committee. |
 | state | string | Postal code of that member’s state. |
 | district | string | House district of that member. |
 | bioguide | id | Biographical Directory ID of a member who traveled. Blank for staff. |
-| sponsor | string | Sponsor of the trip under one spelling. |
-| sponsor_kind | string | Company, Trade group, Policy group or University program. |
+| sponsor | string | Sponsor or program grouping used here. A trip may have several sponsors. |
+| sponsor_kind | string | Company, trade group, policy group, foundation or university program. |
 | sponsor_as_listed | string | Sponsor as the Clerk’s file of Dec. 23, 2026 prints it. |
 | program | string | What the trip was, in this site’s words, from the forms and agendas read. For Stanford and MIT each program was read or matched by its days. |
 | place | string | Place as the Clerk’s file prints it. |
-| start | date | First day of the trip. |
-| end | date | Last day of the trip. It can include days the traveler paid for. |
-| days | number | Days from the first to the last, both counted. |
+| start | date | First day in the Clerk’s index. |
+| end | date | Last day in the Clerk’s index. |
+| days | number | Inclusive days, including personal time. Five durations use the traveler’s return date instead of the index. |
 | reports | number | Reports filed for this trip, amendments included. |
 | cost_read | string | yes when this site read the costs in the form: every trip of a member and 60 staff trips drawn at random. |
 | transport_usd | usd | Transport the sponsor paid for the traveler. Blank when the form was not read or leaves it blank. |
 | lodging_usd | usd | Lodging the sponsor paid for the traveler. |
 | meals_usd | usd | Meals the sponsor paid for the traveler. |
-| other_usd | usd | Other costs, such as an entry fee. Blank when the form gives them only for the group. |
+| other_usd | usd | Other expenses. Blank if omitted or given only for a group. Explicit N/A counts as zero. |
 | traveler_usd | usd | The four parts added. Blank when one is blank. |
 | family_usd | usd | What the sponsor paid for a family member who came along. |
 | cost_note | string | What the form leaves open about the costs. |
@@ -71,7 +71,7 @@ First 20 of 541 rows. The whole table is the CSV.
 | 500031241 | James Baird | member | James Baird | IN | 04 | B001307 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 7662.00 | 1440.00 | 494.00 | 287.00 | 9883.00 | 8306.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031241.pdf | B001307 |
 | 500031270 | James P. McGovern | member | James McGovern | MA | 02 | M000312 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 6825.00 | 1440.00 | 494.00 | 287.00 | 9046.00 | 7585.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031270.pdf | M000312 |
 | 500031247 | Jay Obernolte | member | Jay Obernolte | CA | 23 | O000019 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 7591.00 | 1440.00 | 494.00 | 287.00 | 9812.00 | 8098.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031247.pdf | O000019 |
-| 500031242 | John Joyce | member | John Joyce | PA | 13 | J000302 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 5814.00 | 1040.00 | 369.00 | 287.00 | 7510.00 | 0.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031242.pdf | J000302 |
+| 500031242 | John Joyce | member | John Joyce | PA | 13 | J000302 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 5 | 1 | yes | 5814.00 | 1040.00 | 369.00 | 287.00 | 7510.00 | 0.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031242.pdf | J000302 |
 | 500031303 | Neal P. Dunn | member | Neal Dunn | FL | 02 | D000628 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 7588.00 | 1440.00 | 494.00 | 287.00 | 9809.00 | 8232.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031303.pdf | D000628 |
 | 500031283 | Pete Aguilar | member | Peter Aguilar | CA | 33 | A000371 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 7544.00 | 1440.00 | 494.00 | 287.00 | 9765.00 | 8051.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031283.pdf | A000371 |
 | 500031286 | Rick Larsen | member | Richard Larsen | WA | 02 | L000560 | Aspen Institute and Center for Responsible Innovation | Policy group | Aspen Institute, Inc., and Center for Responsible Innovation | Conference on AI | Spain | 2025-05-26 | 2025-05-31 | 6 | 1 | yes | 6044.00 | 1440.00 | 494.00 | 287.00 | 8265.00 | 6551.00 |  |  |  | yes | read by eye | https://disclosures-clerk.house.gov/gtimages/MT/2025/500031286.pdf | L000560 |

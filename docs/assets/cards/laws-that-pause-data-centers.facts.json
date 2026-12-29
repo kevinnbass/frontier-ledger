@@ -1,0 +1,353 @@
+{
+ "card": "laws-that-pause-data-centers",
+ "files_read": {
+  "data/tables/data-center-pause-results.csv": "089716ce1c8b70817625547a9f2aacf1321030518267af2ca7bedc96b820655d",
+  "data/tables/data-center-pause-bills.csv": "30a4de2369f8975dc999ddd27d7721f2110de3b62d4a70ea81f218782009730e"
+ },
+ "texts": [
+  "State laws on data centers",
+  "New York is the first state found to pause large data centers by law",
+  "29",
+  "state proposals to pause new data centers, found through Dec. 26, 2026. They are 37 bills in 19 states. New York’s, signed Dec. 23, 2026, is law; 9 can still move",
+  "What became of the 29 proposals",
+  "Became law",
+  "New York",
+  "1",
+  "Can still move in 2027",
+  "Missouri, New Jersey, South Carolina, Texas, Virginia",
+  "9",
+  "In committee as the session ends",
+  "Illinois, Michigan, New York",
+  "3",
+  "Passed, then vetoed",
+  "Maine",
+  "1",
+  "Voted down",
+  "New Hampshire, South Dakota",
+  "3",
+  "Ended without passing",
+  "Delaware, Georgia, Maryland, Minnesota, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
+  "12",
+  "State legislatures’ records and bill texts.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "last": {
+   "value": "2026-12-26",
+   "format": "date",
+   "shown": "Dec. 26, 2026",
+   "source": "data-center-pause-results",
+   "rows": [
+    "law"
+   ],
+   "arithmetic": "the one value of checked over rows where {\"row_id\": \"law\"}"
+  },
+  "props": {
+   "value": 29,
+   "format": "int",
+   "shown": "29",
+   "source": "data-center-pause-bills",
+   "rows": [
+    "new-york-a11560",
+    "missouri-sb-73",
+    "new-jersey-s-4659",
+    "new-jersey-a-5482",
+    "south-carolina-h-3255",
+    "south-carolina-h-3316",
+    "south-carolina-h-3688",
+    "texas-sb-296",
+    "virginia-sb-843",
+    "virginia-sb-850",
+    "illinois-hb-5844",
+    "michigan-hb-5594",
+    "new-york-a10141",
+    "maine-ld-307",
+    "new-hampshire-hb-1265",
+    "south-dakota-sb-232",
+    "south-dakota-hb-1301",
+    "delaware-sb-353",
+    "georgia-hb-1012",
+    "georgia-hb-1059",
+    "maryland-hb-120",
+    "minnesota-hf-4888",
+    "oklahoma-sb-1488",
+    "pennsylvania-sb-1359",
+    "south-carolina-h-5286",
+    "south-carolina-h-5526",
+    "vermont-s205",
+    "virginia-hb-1515",
+    "wisconsin-ab-1099"
+   ],
+   "arithmetic": "count of rows over rows where {\"level\": \"State\"}"
+  },
+  "states": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "data-center-pause-bills",
+   "rows": [
+    "new-york-a11560",
+    "missouri-sb-73",
+    "new-jersey-s-4659",
+    "new-jersey-a-5482",
+    "south-carolina-h-3255",
+    "south-carolina-h-3316",
+    "south-carolina-h-3688",
+    "texas-sb-296",
+    "virginia-sb-843",
+    "virginia-sb-850",
+    "illinois-hb-5844",
+    "michigan-hb-5594",
+    "new-york-a10141",
+    "maine-ld-307",
+    "new-hampshire-hb-1265",
+    "south-dakota-sb-232",
+    "south-dakota-hb-1301",
+    "delaware-sb-353",
+    "georgia-hb-1012",
+    "georgia-hb-1059",
+    "maryland-hb-120",
+    "minnesota-hf-4888",
+    "oklahoma-sb-1488",
+    "pennsylvania-sb-1359",
+    "south-carolina-h-5286",
+    "south-carolina-h-5526",
+    "vermont-s205",
+    "virginia-hb-1515",
+    "wisconsin-ab-1099"
+   ],
+   "arithmetic": "distinct state over rows where {\"level\": \"State\"}"
+  },
+  "bills": {
+   "value": 37,
+   "format": "int",
+   "shown": "37",
+   "source": "data-center-pause-results",
+   "rows": [
+    "law",
+    "can-move-in-2027",
+    "session-about-to-end",
+    "vetoed",
+    "voted-down",
+    "ended-without-passing"
+   ],
+   "arithmetic": "sum of bills"
+  },
+  "open": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "data-center-pause-bills",
+   "rows": [
+    "missouri-sb-73",
+    "new-jersey-s-4659",
+    "new-jersey-a-5482",
+    "south-carolina-h-3255",
+    "south-carolina-h-3316",
+    "south-carolina-h-3688",
+    "texas-sb-296",
+    "virginia-sb-843",
+    "virginia-sb-850"
+   ],
+   "arithmetic": "count of rows over rows where {\"level\": \"State\", \"result\": \"Can move in 2027\"}"
+  },
+  "sign": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "data-center-pause-bills",
+   "rows": [
+    "new-york-a11560"
+   ],
+   "arithmetic": "the one value of latest_day over rows where {\"row_id\": \"new-york-a11560\"}"
+  },
+  "bar1.label": {
+   "value": "Became law",
+   "format": "raw",
+   "shown": "Became law",
+   "source": "data-center-pause-results",
+   "rows": [
+    "law"
+   ],
+   "arithmetic": "column outcome"
+  },
+  "bar1.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "data-center-pause-results",
+   "rows": [
+    "law"
+   ],
+   "arithmetic": "sum of proposals over rows where {\"row_id\": \"law\"}"
+  },
+  "bar1.sub": {
+   "value": "New York",
+   "format": "raw",
+   "shown": "New York",
+   "source": "data-center-pause-results",
+   "rows": [
+    "law"
+   ],
+   "arithmetic": "column places"
+  },
+  "bar2.label": {
+   "value": "Can still move in 2027",
+   "format": "raw",
+   "shown": "Can still move in 2027",
+   "source": "data-center-pause-results",
+   "rows": [
+    "can-move-in-2027"
+   ],
+   "arithmetic": "column outcome"
+  },
+  "bar2.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "data-center-pause-results",
+   "rows": [
+    "can-move-in-2027"
+   ],
+   "arithmetic": "sum of proposals over rows where {\"row_id\": \"can-move-in-2027\"}"
+  },
+  "bar2.sub": {
+   "value": "Missouri, New Jersey, South Carolina, Texas, Virginia",
+   "format": "raw",
+   "shown": "Missouri, New Jersey, South Carolina, Texas, Virginia",
+   "source": "data-center-pause-results",
+   "rows": [
+    "can-move-in-2027"
+   ],
+   "arithmetic": "column places"
+  },
+  "bar3.label": {
+   "value": "In committee as the session ends",
+   "format": "raw",
+   "shown": "In committee as the session ends",
+   "source": "data-center-pause-results",
+   "rows": [
+    "session-about-to-end"
+   ],
+   "arithmetic": "column outcome"
+  },
+  "bar3.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "data-center-pause-results",
+   "rows": [
+    "session-about-to-end"
+   ],
+   "arithmetic": "sum of proposals over rows where {\"row_id\": \"session-about-to-end\"}"
+  },
+  "bar3.sub": {
+   "value": "Illinois, Michigan, New York",
+   "format": "raw",
+   "shown": "Illinois, Michigan, New York",
+   "source": "data-center-pause-results",
+   "rows": [
+    "session-about-to-end"
+   ],
+   "arithmetic": "column places"
+  },
+  "bar4.label": {
+   "value": "Passed, then vetoed",
+   "format": "raw",
+   "shown": "Passed, then vetoed",
+   "source": "data-center-pause-results",
+   "rows": [
+    "vetoed"
+   ],
+   "arithmetic": "column outcome"
+  },
+  "bar4.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "data-center-pause-results",
+   "rows": [
+    "vetoed"
+   ],
+   "arithmetic": "sum of proposals over rows where {\"row_id\": \"vetoed\"}"
+  },
+  "bar4.sub": {
+   "value": "Maine",
+   "format": "raw",
+   "shown": "Maine",
+   "source": "data-center-pause-results",
+   "rows": [
+    "vetoed"
+   ],
+   "arithmetic": "column places"
+  },
+  "bar5.label": {
+   "value": "Voted down",
+   "format": "raw",
+   "shown": "Voted down",
+   "source": "data-center-pause-results",
+   "rows": [
+    "voted-down"
+   ],
+   "arithmetic": "column outcome"
+  },
+  "bar5.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "data-center-pause-results",
+   "rows": [
+    "voted-down"
+   ],
+   "arithmetic": "sum of proposals over rows where {\"row_id\": \"voted-down\"}"
+  },
+  "bar5.sub": {
+   "value": "New Hampshire, South Dakota",
+   "format": "raw",
+   "shown": "New Hampshire, South Dakota",
+   "source": "data-center-pause-results",
+   "rows": [
+    "voted-down"
+   ],
+   "arithmetic": "column places"
+  },
+  "bar6.label": {
+   "value": "Ended without passing",
+   "format": "raw",
+   "shown": "Ended without passing",
+   "source": "data-center-pause-results",
+   "rows": [
+    "ended-without-passing"
+   ],
+   "arithmetic": "column outcome"
+  },
+  "bar6.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "data-center-pause-results",
+   "rows": [
+    "ended-without-passing"
+   ],
+   "arithmetic": "sum of proposals over rows where {\"row_id\": \"ended-without-passing\"}"
+  },
+  "bar6.sub": {
+   "value": "Delaware, Georgia, Maryland, Minnesota, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
+   "format": "raw",
+   "shown": "Delaware, Georgia, Maryland, Minnesota, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
+   "source": "data-center-pause-results",
+   "rows": [
+    "ended-without-passing"
+   ],
+   "arithmetic": "column places"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "data-center-pause-results",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

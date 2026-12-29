@@ -27,8 +27,8 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | row_id | id | Fiscal year and kind of sponsor. |
 | fiscal_year | integer | Fiscal year the bill covers. |
 | sponsors | string | Republicans, Democrats or Both parties. |
-| ai_filed | integer | Amendments about AI filed. |
-| ai_allowed | integer | Those let onto the floor. |
+| ai_filed | integer | Minimum filed about AI, found in Rules Committee summaries. |
+| ai_allowed | integer | Minimum allowed among AI amendments found in the summaries. |
 | all_filed | integer | Amendments on all subjects filed. |
 | all_allowed | integer | Those let onto the floor. |
 | all_allowed_pct | integer | Percent of all amendments let onto the floor. |

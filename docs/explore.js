@@ -1,7 +1,7 @@
 'use strict';
 // Missing under an index.html kept from before this edition (rows.js, first lines)
 if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
-bringGained('core.js');
+if(typeof bringGained!=='undefined')bringGained('core.js');  // a rows.js kept from before has it not: core.js asks for the new page then
 // The roster, panel snapshots, contribution payees and donor keys are separate indexes.
 const commonFilters=()=>[fchamber(),fparty(),fstate()];
 const seatFlags={ex:'Ex officio',delegate:'Delegate or resident commissioner',outside:'Outside the main roster',unmatched:'Unmatched name on the joint panel'};
@@ -238,19 +238,19 @@ function memberPage(m){
     `<div class="profile-intro">${face(m,116,false)}<div>${stamp(chamberNames[m.chamber]+'  /  '+shortSeat(m))}
     <h1>${esc(m.name)}</h1><div class="identity">${party(m)} ${parties[m.party]} <span>·</span> ${esc(stateNames[m.state])} <span>·</span> ${district(m)}</div></div>
     ${links([link('compare','Compare','btn subtle small',{m0:m.key,m1:comp.key}),shared()],'actions')}</div>`+
-    caption('Seat and party on Nov 26, 2026. '+decNote(m))+patternsBlock(m)+
+    caption('Seat and party on Nov 26, 2026. '+decNote(m))+
     channelTally(m.items,{to:k=>mlink(m,{view:'records',by:k}),sub:(k,rows)=>{
       const pos=standing(m,people,k);
       return (pos?'Rank '+pos+' of '+people.length:'No net amount')+' · '+wordCount(rows.length,'record');
-    }})+memberNav(m,view)+federal.memberLink(m);
+    }})+memberNav(m,view);
   const extras={view:'records'};
   let html;
   if(view==='panels')html=memberPanels(m);
   else if(view==='bills')html=memberBills(m);
   else if(view==='public')html=memberPublic(m);
   else if(view==='sources')html=memberSources(m);
-  else if(view==='records')html=band('Contribution records')+(m.n?giftTable(m.items,{path:'member/'+m.key,extras,file:'member-'+m.key,member:m}):noMoney(m));
-  else html=memberGlance(m)+career(m)+memberTrades(m)+memberSummary(m);
+  else if(view==='records')html=federal.memberLink(m)+band('Contribution records')+(m.n?giftTable(m.items,{path:'member/'+m.key,extras,file:'member-'+m.key,member:m}):noMoney(m));
+  else html=memberGlance(m)+patternsBlock(m)+federal.memberLink(m)+career(m)+memberTrades(m)+memberSummary(m);
   return container(main+html+
     `<aside class="endcap"><div>${stamp('Separate dataset')}<h3>Wider network history</h3>${caption('Earlier research covers a broader set of donors and outside spending. Its records overlap with this profile.')}</div>
     ${link('network/'+m.id,'Explore the network','btn subtle')}</aside>`);

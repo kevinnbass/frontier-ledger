@@ -2,7 +2,7 @@
 
 Table `data-hosting-jobs-by-month` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One month of private jobs in data processing and hosting in the United States.
+One row is: One month of covered private jobs in data processing and hosting in the United States.
 
 Note: Holds the months around the change of the industry list, the second quarters of 2023 and 2024, and the months from January 2025.
 
@@ -22,7 +22,7 @@ No joins are declared for this table.
 | --- | --- | --- |
 | month | string | Year and month. |
 | month_name | string | Month in words. |
-| jobs | integer | Jobs at private employers in the month. |
+| jobs | integer | Covered private jobs at workplaces in this industry in the month. |
 | file_url | url | Address of the Bureau’s file. |
 
 ## Rows

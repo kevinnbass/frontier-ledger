@@ -6,7 +6,7 @@ One row is: One recipient of the ledger's entries: an FEC committee, or an LD-20
 
 Note: Rows are recipient keys, not a count of different committees: an LD-203 payee kept under its name can be the same committee as an FEC row.
 
-- Rows: 752
+- Rows: 753
 - CSV: [recipients.csv](recipients.csv)
 - Key: `recipient_key`
 - Shown on the site at: `#/recipients`
@@ -33,7 +33,7 @@ No joins are declared for this table.
 
 ## Rows
 
-First 20 of 752 rows. The whole table is the CSV.
+First 20 of 753 rows. The whole table is the CSV.
 
 | recipient_key | name | committee_id | aliases | kind | records | members | employee_net_usd | pac_net_usd | lobbyist_net_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

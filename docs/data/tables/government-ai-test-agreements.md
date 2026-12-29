@@ -4,7 +4,7 @@ Table `government-ai-test-agreements` of Frontier Ledger. Roster as of 2026-11-2
 
 One row is: One AI company with an agreement on tests that the center at NIST has announced.
 
-Note: An agreement is not a test, and a result need not be published. The texts of the agreements are not public.
+Note: An agreement is not a test, and the notices promise no public results. This site found no public text of the agreements.
 
 - Rows: 5
 - CSV: [government-ai-test-agreements.csv](government-ai-test-agreements.csv)

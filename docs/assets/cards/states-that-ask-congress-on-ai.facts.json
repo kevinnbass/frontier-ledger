@@ -1,28 +1,28 @@
 {
  "card": "states-that-ask-congress-on-ai",
  "files_read": {
-  "data/tables/state-resolutions-on-ai-by-request.csv": "a3856e45e093582d54d463935f018ee107bb7e53bc2518846faf79d347458934",
-  "data/tables/state-resolutions-to-congress-on-ai.csv": "8714a55a1cc6673553251e63cc7f34ff0cc4df3fdb22a0ffa8a1670a9795ed25"
+  "data/tables/state-resolutions-on-ai-by-request.csv": "c8fe528aa39c24066854b22f30caa8addcc7a63506485d3ee88e027c3cb4966c",
+  "data/tables/state-resolutions-to-congress-on-ai.csv": "9eea2e571f3fea1a484b9123bfb4e0ef058920172a7d33867871f1def3c8afd1"
  },
  "texts": [
   "States and Congress",
-  "At least 17 resolutions ask Congress to act, or not act, on AI",
+  "At least 17 state resolutions tell Washington what to do about AI",
   "5",
-  "say: leave state AI laws alone",
+  "oppose federal limits on state AI laws",
   "4",
   "of 17 were adopted, 3 of them by one chamber alone",
-  "Resolutions by what they ask of Congress",
+  "Resolutions by what they ask for",
   "Leave state AI laws alone",
   "5",
   "Set national AI rules or limits",
   "4",
-  "Outlaw deepfakes and copies of a person",
+  "Restrict intimate deepfakes shared without consent or unauthorized replicas",
   "4",
   "Protect creative workers in copyright law",
   "2",
   "Begin to discuss AI",
   "2",
-  "Resolutions filed in state legislatures and Puerto Rico since 2023; last step Oct. 7, 2026. They bind nobody.",
+  "Resolutions filed in state legislatures and Puerto Rico since 2023; last step Oct. 7, 2026. These requests do not bind Congress.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -34,7 +34,7 @@
    "rows": [
     "Leave state AI laws alone",
     "Set national AI rules or limits",
-    "Outlaw deepfakes and copies of a person",
+    "Restrict intimate deepfakes shared without consent or unauthorized replicas",
     "Protect creative workers in copyright law",
     "Begin to discuss AI"
    ],
@@ -48,7 +48,7 @@
    "rows": [
     "Leave state AI laws alone",
     "Set national AI rules or limits",
-    "Outlaw deepfakes and copies of a person",
+    "Restrict intimate deepfakes shared without consent or unauthorized replicas",
     "Protect creative workers in copyright law",
     "Begin to discuss AI"
    ],
@@ -169,14 +169,14 @@
    "arithmetic": "sum of resolutions over rows where {\"ask\": \"Set national AI rules or limits\"}"
   },
   "bar3.label": {
-   "value": "Outlaw deepfakes and copies of a person",
+   "value": "Restrict intimate deepfakes shared without consent or unauthorized replicas",
    "format": "raw",
-   "shown": "Outlaw deepfakes and copies of a person",
+   "shown": "Restrict intimate deepfakes shared without consent or unauthorized replicas",
    "source": "state-resolutions-on-ai-by-request",
    "rows": [
-    "Outlaw deepfakes and copies of a person"
+    "Restrict intimate deepfakes shared without consent or unauthorized replicas"
    ],
-   "arithmetic": "column ask"
+   "arithmetic": "the label the spec gives rows where {\"ask\": \"Restrict intimate deepfakes shared without consent or unauthorized replicas\"}"
   },
   "bar3.value": {
    "value": 4,
@@ -184,9 +184,9 @@
    "shown": "4",
    "source": "state-resolutions-on-ai-by-request",
    "rows": [
-    "Outlaw deepfakes and copies of a person"
+    "Restrict intimate deepfakes shared without consent or unauthorized replicas"
    ],
-   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Outlaw deepfakes and copies of a person\"}"
+   "arithmetic": "sum of resolutions over rows where {\"ask\": \"Restrict intimate deepfakes shared without consent or unauthorized replicas\"}"
   },
   "bar4.label": {
    "value": "Protect creative workers in copyright law",

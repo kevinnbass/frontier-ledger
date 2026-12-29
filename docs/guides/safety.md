@@ -16,7 +16,7 @@ The list of that day has 639 grants from 2015 on; the largest year is 2025, at $
 
 The table goes on in [Part 2](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-2.html) [Part 3](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-3.html).
 
-- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 ### [10 names have half of the $1.17 billion that Coefficient Giving has committed to AI](https://kevinnbass.github.io/frontier-ledger/analysis/safety-nonprofits-record.html)
 
@@ -81,15 +81,15 @@ Question: Who awards grants to the groups that test AI models?
 
 The sum covers 104 grants on any subject since 2017, $411.1 million of it for work on advanced AI; METR, another testing group, is not among the 16.
 
-- Shows [testing-groups-paid](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.csv), 16 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+- Shows [testing-groups-paid](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.md): One of 16 testing groups with grants from the funder, on any subject, and what it did with Anthropic. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/testing-groups-paid.csv), 16 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
-### [The government’s AI center has published eight model tests. The six since 2025 are all of Chinese models](https://kevinnbass.github.io/frontier-ledger/analysis/government-ai-model-tests.html)
+### [The government’s AI center has published eight AI test reports. The six since 2025 are all on Chinese models](https://kevinnbass.github.io/frontier-ledger/analysis/government-ai-model-tests.html)
 
 Question: Does the government test AI models?
 
-A center at NIST, the government’s standards agency, does the tests. It also has test agreements with five companies, all American or American-owned: Anthropic, OpenAI, Google DeepMind, Microsoft and xAI. The notices promise no public results.
+A center at NIST, the government’s standards agency, does the tests. It has announced test agreements with five companies, all American or American-owned: Anthropic, OpenAI, Google DeepMind, Microsoft and xAI. The notices promise no public results.
 
-- [government-ai-model-tests](https://kevinnbass.github.io/frontier-ledger/data/tables/government-ai-model-tests.md): One test of a named AI model that the center at NIST has published. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/government-ai-model-tests.csv), 8 rows)
+- [government-ai-model-tests](https://kevinnbass.github.io/frontier-ledger/data/tables/government-ai-model-tests.md): One report that the center at NIST has published on tests of a named AI model, or of several by one maker. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/government-ai-model-tests.csv), 8 rows)
 - [government-ai-test-agreements](https://kevinnbass.github.io/frontier-ledger/data/tables/government-ai-test-agreements.md): One AI company with an agreement on tests that the center at NIST has announced. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/government-ai-test-agreements.csv), 5 rows)
 
 ### [METR says Anthropic’s AI agents carried out all the experiments in its alignment report on Anthropic’s models](https://kevinnbass.github.io/frontier-ledger/analysis/metr-published-record.html)
@@ -117,7 +117,7 @@ Question: Who funds Georgetown’s CSET?
 Coefficient Giving's lists show $107.75 million in awards to CSET on all subjects and $104.42 million for advanced AI, under titles that also stand on the longer list. The three figures can cover the same grants and are not added.
 
 - Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
-- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+- Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 ### [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](https://kevinnbass.github.io/frontier-ledger/analysis/frontier-supporters-funding.html)
 

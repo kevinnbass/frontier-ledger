@@ -24,8 +24,8 @@ No joins are declared for this table.
 | group | string | All, State or Group. |
 | name | string | Name of the place or group. |
 | governors | string | Governors who vetoed the counted bills. Blank for groups. |
-| vetoes | integer | Vetoed bills with a part on AI. |
-| ai_laws | integer | Laws with a part on AI. |
+| vetoes | integer | Vetoed bills on this list. |
+| ai_laws | integer | Laws counted here, some on earlier wording or a title. |
 | overridden | integer | Of the vetoes, those that were overridden. |
 | first_day | date | Day of the first counted veto. |
 | last_day | date | Day of the last counted veto. |

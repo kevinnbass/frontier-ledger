@@ -26,8 +26,8 @@ No joins are declared for this table.
 | awards_with_action | integer | Contracts with at least one action in the year. |
 | awards_signed | integer | Contracts whose first action is in the year. |
 | obligated_usd | usd | Net obligations of the year. |
-| defense_usd | usd | Of these, in contracts that the Defense Department signed. |
-| defense_money_usd | usd | Of these, paid with Defense Department money, whichever agency signed. |
+| defense_usd | usd | Net obligations on Defense awards, including awards made earlier. |
+| defense_money_usd | usd | Net obligations funded by Defense, whichever agency made the award. |
 | read_on | date | Day the records were read. |
 
 ## Rows

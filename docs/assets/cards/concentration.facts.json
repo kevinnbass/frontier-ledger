@@ -1,23 +1,23 @@
 {
  "card": "concentration",
  "files_read": {
-  "data/tables/donors.csv": "987c684977a64544b47769b427cb340f1298fb8a6a84b1d3491a4ce95503b395",
-  "data/tables/contributions.csv": "4489ad0ec4e3a88f7275734da094e45bc89acccb86818328c188076aeabe6470"
+  "data/tables/donors.csv": "34d9fca076494385b020a4bc40aba70dd9e35f049f6ec4976756d5f09bb4d25d",
+  "data/tables/contributions.csv": "251a43a63ebb016de77fb0b11242008f67655ca76eb6cd02e5ee3b93a358ef3c"
  },
  "texts": [
   "Donor concentration",
-  "Nine donor groups account for 52.2% of employee contributions in member profiles",
+  "Nine donor groups account for 52.1% of employee contributions in member profiles",
   "$3,884,608.69",
-  "Net contributions from the nine largest of 98 employee donor groups",
-  "$3,562,439.29",
-  "From the other donor groups, the remaining 47.8%",
-  "Each group’s share of $7,447,047.98 in net employee contributions",
+  "Net contributions from the nine largest of 101 employee donor groups",
+  "$3,568,606.60",
+  "From the other donor groups, the remaining 47.9%",
+  "Each group’s share of $7,453,215.29 in net employee contributions",
   "The nine largest donor groups",
   "$3,884,608.69",
-  "52.2%",
+  "52.1%",
   "All other employee donor groups",
-  "$3,562,439.29",
-  "47.8%",
+  "$3,568,606.60",
+  "47.9%",
   "The study links donors to Anthropic by employer. Grouping similar names can combine different people or split one person’s gifts.",
   "FEC records. Gifts dated Oct. 2022 through Nov. 2026, net of documented refunds.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
@@ -42,9 +42,9 @@
    "arithmetic": "count of rows over rows where {\"source\": \"Employees\", \"donor_key\": [\"e-lofgren-peter\", \"e-ziegler-daniel\", \"e-bills-steven\", \"e-markov-todor\", \"e-ehrlich-jacob\", \"e-denison-carson\", \"e-lin-tao\", \"e-gupta-rishi\", \"e-callahan-andrew\"]}"
   },
   "groups": {
-   "value": 98,
+   "value": 101,
    "format": "int",
-   "shown": "98",
+   "shown": "101",
    "source": "donors",
    "rows": [
     "e-kingsland-neerav",
@@ -140,11 +140,14 @@
     "e-huang-sihao",
     "e-jones-andrew-2",
     "e-burns-collin",
+    "e-lewenstein-joel",
     "e-raible-rebecca",
+    "e-surraco-francesca",
     "e-judd-david",
     "e-othman-dlshad",
     "e-hardy-rob",
-    "e-dorfman-eleanor"
+    "e-dorfman-eleanor",
+    "e-updegrove-laura"
    ],
    "arithmetic": "count of rows over rows where {\"source\": \"Employees\"}"
   },
@@ -825,6 +828,7 @@
     "e-M001244-15",
     "e-M001244-16",
     "e-S001150-6",
+    "n-2053194-AD0DE4F12A1244FB09F2",
     "e-C001098-1",
     "e-H001047-5",
     "e-L000397-3",
@@ -959,6 +963,8 @@
     "e-M001196-2",
     "e-M001237-2",
     "e-P000614-9",
+    "n-2034271-SA11AI_823600746",
+    "n-2034271-SA11AI_823601036",
     "e-B001318-1",
     "e-B001318-2",
     "e-G000558-14",
@@ -1173,6 +1179,7 @@
     "e-V000136-6",
     "e-H000273-9",
     "e-P000614-16",
+    "n-2033365-SA11AI_834377813",
     "e-A000148-4",
     "e-C001125-6",
     "e-H000273-10",
@@ -1252,6 +1259,7 @@
     "e-B001319-8",
     "e-K000389-16",
     "e-K000389-17",
+    "n-2033365-SA11AI_837235722",
     "r-SB28A_837257201",
     "e-B001319-9",
     "e-B001321-3",
@@ -1388,11 +1396,13 @@
     "e-W000790-4",
     "e-C001063-7",
     "e-W000790-5",
+    "n-2038132-SA11AI_845964746",
     "e-H001066-6",
     "e-M000133-3",
     "e-H001091-2",
     "e-W000790-6",
     "e-W000790-7",
+    "n-2038132-SA11AI_847094978",
     "e-B001288-8",
     "e-B001288-9",
     "e-C001131-9",
@@ -1515,6 +1525,7 @@
     "r-500203626",
     "r-500691050",
     "n-2056716-SA11A.495762",
+    "n-2057183-8522651",
     "n-2050807-A43F60F2BF77D4B5083A",
     "n-2052617-SA11AI.5349",
     "n-2058894-10424626"
@@ -2198,6 +2209,7 @@
     "e-M001244-15",
     "e-M001244-16",
     "e-S001150-6",
+    "n-2053194-AD0DE4F12A1244FB09F2",
     "e-C001098-1",
     "e-H001047-5",
     "e-L000397-3",
@@ -2332,6 +2344,8 @@
     "e-M001196-2",
     "e-M001237-2",
     "e-P000614-9",
+    "n-2034271-SA11AI_823600746",
+    "n-2034271-SA11AI_823601036",
     "e-B001318-1",
     "e-B001318-2",
     "e-G000558-14",
@@ -2546,6 +2560,7 @@
     "e-V000136-6",
     "e-H000273-9",
     "e-P000614-16",
+    "n-2033365-SA11AI_834377813",
     "e-A000148-4",
     "e-C001125-6",
     "e-H000273-10",
@@ -2625,6 +2640,7 @@
     "e-B001319-8",
     "e-K000389-16",
     "e-K000389-17",
+    "n-2033365-SA11AI_837235722",
     "r-SB28A_837257201",
     "e-B001319-9",
     "e-B001321-3",
@@ -2761,11 +2777,13 @@
     "e-W000790-4",
     "e-C001063-7",
     "e-W000790-5",
+    "n-2038132-SA11AI_845964746",
     "e-H001066-6",
     "e-M000133-3",
     "e-H001091-2",
     "e-W000790-6",
     "e-W000790-7",
+    "n-2038132-SA11AI_847094978",
     "e-B001288-8",
     "e-B001288-9",
     "e-C001131-9",
@@ -2888,6 +2906,7 @@
     "r-500203626",
     "r-500691050",
     "n-2056716-SA11A.495762",
+    "n-2057183-8522651",
     "n-2050807-A43F60F2BF77D4B5083A",
     "n-2052617-SA11AI.5349",
     "n-2058894-10424626"
@@ -2895,9 +2914,9 @@
    "arithmetic": "largest of date over rows where {\"source\": \"Employees\"}"
   },
   "total": {
-   "value": 7447047.98,
+   "value": 7453215.29,
    "format": "cash",
-   "shown": "$7,447,047.98",
+   "shown": "$7,453,215.29",
    "source": "donors",
    "rows": [
     "e-kingsland-neerav",
@@ -2993,11 +3012,14 @@
     "e-huang-sihao",
     "e-jones-andrew-2",
     "e-burns-collin",
+    "e-lewenstein-joel",
     "e-raible-rebecca",
+    "e-surraco-francesca",
     "e-judd-david",
     "e-othman-dlshad",
     "e-hardy-rob",
-    "e-dorfman-eleanor"
+    "e-dorfman-eleanor",
+    "e-updegrove-laura"
    ],
    "arithmetic": "sum of net_usd over rows where {\"source\": \"Employees\"}"
   },
@@ -3020,17 +3042,17 @@
    "arithmetic": "sum of net_usd where {\"donor_key\": [\"e-lofgren-peter\", \"e-ziegler-daniel\", \"e-bills-steven\", \"e-markov-todor\", \"e-ehrlich-jacob\", \"e-denison-carson\", \"e-lin-tao\", \"e-gupta-rishi\", \"e-callahan-andrew\"]}"
   },
   "top_share": {
-   "value": 0.521630678415476,
+   "value": 0.5211990448219026,
    "format": "pct1",
-   "shown": "52.2%",
+   "shown": "52.1%",
    "source": "donors",
    "rows": [],
    "arithmetic": "top / total"
   },
   "rest": {
-   "value": 3562439.29,
+   "value": 3568606.6,
    "format": "cash",
-   "shown": "$3,562,439.29",
+   "shown": "$3,568,606.60",
    "source": "donors",
    "rows": [
     "e-kingsland-neerav",
@@ -3117,18 +3139,21 @@
     "e-huang-sihao",
     "e-jones-andrew-2",
     "e-burns-collin",
+    "e-lewenstein-joel",
     "e-raible-rebecca",
+    "e-surraco-francesca",
     "e-judd-david",
     "e-othman-dlshad",
     "e-hardy-rob",
-    "e-dorfman-eleanor"
+    "e-dorfman-eleanor",
+    "e-updegrove-laura"
    ],
    "arithmetic": "sum of net_usd over the rows no part takes"
   },
   "rest_share": {
-   "value": 0.478369321584524,
+   "value": 0.4788009551780974,
    "format": "pct1",
-   "shown": "47.8%",
+   "shown": "47.9%",
    "source": "donors",
    "rows": [],
    "arithmetic": "rest / total"

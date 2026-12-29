@@ -2,7 +2,7 @@
 
 Table `crs-ai-reports-by-year` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One year in which counted reports began.
+One row is: Year of the oldest saved version.
 
 Note: 2026 ends with Dec. 23. A title can name two subjects, so the parts can add up to more than the reports.
 
@@ -20,9 +20,9 @@ No joins are declared for this table.
 
 | name | type | meaning |
 | --- | --- | --- |
-| year | year | Year of the first version. |
-| reports | integer | Counted reports that began in the year. |
-| name_ai | integer | Those that name AI in the title. |
+| year | year | Year of oldest version in the copy. |
+| reports | integer | Reports counted by oldest version in the copy. |
+| name_ai | integer | Titles naming AI, a kind of AI or an AI company. |
 | name_chips | integer | Those that name chips. A title can name two subjects. |
 | name_data_centers | integer | Those that name data centers. |
 | through_day | date | Last day covered. |

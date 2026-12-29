@@ -2,9 +2,9 @@
 
 Table `high-impact-ai-safeguards` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One safeguard at one agency, with the answers for its AI tools of high impact in use.
+One row is: One safeguard at one agency, with the answers for its entries marked deployed and high-impact.
 
-Note: The eight rows of an agency count the same tools. Never add them.
+Note: The eight rows of an agency count the same entries. Never add them.
 
 - Rows: 80
 - CSV: [high-impact-ai-safeguards.csv](high-impact-ai-safeguards.csv)
@@ -26,14 +26,14 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | --- | --- | --- |
 | agency | string | Name of the agency. |
 | safeguard | string | Safeguard the form asks about, in this site’s words. |
-| in_use | integer | Tools in use and of high impact. |
-| yes | integer | Tools with yes. |
-| in_progress | integer | Tools with in progress. |
-| waived | integer | Tools for which the agency’s AI chief waived it. |
-| not_applicable | integer | Tools with not applicable. |
-| ruled_out_by_law | integer | Tools for which law or rules leave no room for an appeal. |
-| other_answer | integer | Tools whose answer does not fit the question. |
-| no_answer | integer | Tools with a blank. |
+| in_use | integer | Entries marked deployed and of high impact. |
+| yes | integer | Entries with yes. |
+| in_progress | integer | Entries with in progress. |
+| waived | integer | Entries for which the agency’s AI chief waived it. |
+| not_applicable | integer | Entries with not applicable. |
+| ruled_out_by_law | integer | Precluded by law, operational limits or guidance. |
+| other_answer | integer | Other alone on feedback, or an answer that does not fit the question. |
+| no_answer | integer | Entries with a blank. |
 
 ## Rows
 
@@ -48,7 +48,7 @@ All 80 rows.
 | Department of Veterans Affairs | Training of the staff who use it | 90 | 90 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Veterans Affairs | Fail-safe against serious harm | 90 | 86 | 0 | 0 | 4 | 0 | 0 | 0 |
 | Department of Veterans Affairs | Way to appeal | 90 | 79 | 0 | 0 | 11 | 0 | 0 | 0 |
-| Department of Veterans Affairs | Feedback from users or the public | 90 | 90 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Department of Veterans Affairs | Feedback from users or the public | 90 | 19 | 0 | 0 | 0 | 0 | 71 | 0 |
 | Department of Justice | Test before use | 73 | 0 | 73 | 0 | 0 | 0 | 0 | 0 |
 | Department of Justice | Study of the effects on people | 73 | 0 | 73 | 0 | 0 | 0 | 0 | 0 |
 | Department of Justice | Independent review | 73 | 0 | 73 | 0 | 0 | 0 | 0 | 0 |
@@ -64,7 +64,7 @@ All 80 rows.
 | Department of Homeland Security | Training of the staff who use it | 35 | 35 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Homeland Security | Fail-safe against serious harm | 35 | 35 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Homeland Security | Way to appeal | 35 | 15 | 0 | 0 | 18 | 2 | 0 | 0 |
-| Department of Homeland Security | Feedback from users or the public | 35 | 35 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Department of Homeland Security | Feedback from users or the public | 35 | 17 | 0 | 0 | 0 | 0 | 18 | 0 |
 | Social Security Administration | Test before use | 8 | 7 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Social Security Administration | Study of the effects on people | 8 | 7 | 1 | 0 | 0 | 0 | 0 | 0 |
 | Social Security Administration | Independent review | 8 | 7 | 0 | 0 | 0 | 0 | 0 | 1 |
@@ -72,7 +72,7 @@ All 80 rows.
 | Social Security Administration | Training of the staff who use it | 8 | 7 | 0 | 0 | 0 | 0 | 0 | 1 |
 | Social Security Administration | Fail-safe against serious harm | 8 | 7 | 0 | 0 | 1 | 0 | 0 | 0 |
 | Social Security Administration | Way to appeal | 8 | 3 | 0 | 0 | 4 | 1 | 0 | 0 |
-| Social Security Administration | Feedback from users or the public | 8 | 8 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Social Security Administration | Feedback from users or the public | 8 | 2 | 0 | 0 | 0 | 0 | 6 | 0 |
 | Department of State | Test before use | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of State | Study of the effects on people | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | Department of State | Independent review | 2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
@@ -88,7 +88,7 @@ All 80 rows.
 | Department of Agriculture | Training of the staff who use it | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Agriculture | Fail-safe against serious harm | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Agriculture | Way to appeal | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Department of Agriculture | Feedback from users or the public | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Department of Agriculture | Feedback from users or the public | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | Department of Labor | Test before use | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Labor | Study of the effects on people | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Department of Labor | Independent review | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 |

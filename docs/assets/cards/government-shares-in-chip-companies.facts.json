@@ -1,16 +1,16 @@
 {
  "card": "government-shares-in-chip-companies",
  "files_read": {
-  "data/tables/government-chip-stakes.csv": "320e2214209673c94560ab3c1359ade7d4894979a651008dadf89ea9e4f34e40",
-  "data/tables/chips-act-totals.csv": "b98feb5979b2dcaf897484306d3774363942e06766da471132e1ef22c7711ccc"
+  "data/tables/government-chip-stakes.csv": "7b43ed6202fbeecebf2c2292228536c5b281d4248ec504aa88bdb2c0da14cd56",
+  "data/tables/chips-act-totals.csv": "3d3d5e3c0ac54fe6b219674ebe791b3c9dfcf6bd0de7cd4c82f08d65a397daa7"
  },
  "texts": [
   "Stakes and chip awards",
   "The U.S. took stakes in at least nine companies with CHIPS Act awards",
   "9",
   "or more companies gave the government a stake for an award",
-  "Company",
-  "Shares given",
+  "Company group",
+  "Initial shares",
   "Award money received",
   "Intel",
   "274,583,000",
@@ -30,7 +30,7 @@
   "Quantinuum",
   "2,369,528",
   "None",
-  "The table shows the six companies whose papers give a number of shares. None was found for I-Pulse, Crucible Metals and Vulcan Elements.",
+  "The table shows the six groups whose papers give a number of shares. None was found for I-Pulse, Crucible Metals and Vulcan Elements.",
   "Company reports and government auditors, Aug. 27, 2025 to Sept. 30, 2026. At least four had received no award money by then; three of those had signed only that month. By December, 11 more had letters of intent.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -94,7 +94,7 @@
     "d-wave",
     "quantinuum"
    ],
-   "arithmetic": "count of rows over rows where {\"state\": \"stake received\", \"received_usd\": \"0\", \"day\": [\"2026-09-08\"]}"
+   "arithmetic": "count of rows over rows where {\"state\": \"stake received\", \"received_usd\": \"0\", \"day\": [\"2026-09-08\", \"2026-09-09\"]}"
   },
   "end": {
    "value": "2026-09-30",

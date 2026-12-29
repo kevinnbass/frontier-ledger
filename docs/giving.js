@@ -24,15 +24,17 @@ const givReceived='in filings received to '+givDate(givQ.received), givLate='rep
 // the cent (tools/wide.py stops the build otherwise; this page stops too).
 function givReconcile(){
   const own=sum(gifts.filter(r=>r.channel==='employee')),m=givRow('members').record,late=givRow('members').late;
-  return {own,members:m,early:giving.early,late,equal:own===m+giving.early+late};
+  const here=giving.foundHere;   // gifts of the study’s other columns that this ledger has held since Dec. 27, 2026 (tools/late.py)
+  return {own,members:m,early:giving.early,late,here:here.usd,equal:own===m+giving.early+late+here.usd};
 }
 const givList=xs=>xs.length<2?xs.join(''):xs.slice(0,-1).join(', ')+' and '+xs.at(-1);
 function givReconcileSay(){
   const g=givReconcile();if(!g.equal)throw new Error('The two counts of gifts to members do not reconcile');
   const n=giving.lateNew;
   return `The record’s donors gave members’ committees ${cash(g.members)} from 2025 on, refunds taken out; ${cash(g.early)} is on lines dated before 2025; and gifts first filed in ${givLate} come to ${cash(g.late)}`+
-    (n.givers?`, of it ${cash(n.usd)} from ${wordCount(n.givers,'person','people')} outside the record`:'')+`. Together: ${cash(g.members+g.early+g.late)}, this site’s own figure for employees’ gifts to members’ committees after refunds. `+
-    `The table’s Members row also holds other gifts of people outside the record (${cash(givRow('members').outside)}) and what the study’s reconciliation of ${givDate(givQ.ruled)} found (${cash(givRow('members').found)}), which this site’s employee contribution records do not hold.`;
+    (n.givers?`, of it ${cash(n.usd)} from ${wordCount(n.givers,'person','people')} outside the record`:'')+`. ${capital(numberWord(giving.foundHere.lines))} small gifts from the table’s other columns, added to this site’s records on ${givDate(giving.foundHere.day)}, come to ${cash(g.here)}. Together: ${cash(g.members+g.early+g.late+g.here)}, this site’s own figure for employees’ gifts to members’ committees after refunds. `+
+    `The table’s Members row also holds ${cash(giving.quoted.lobbyistUsd)} from the company’s registered in-house lobbyist, which this site counts under Lobbyists, and ${numberWord(giving.foundHere.cents)} cents the study restored to a gift. `+
+    `On the same day this site moved ${cash(giving.foundHere.moved)} from the row of joint fundraising committees to the Members row: one member’s share of a gift, which the member’s leadership PAC reports. The sum of all federal giving stays the same.`;
 }
 function givRefundsSay(){
   const r=giving.refunded,by=r.by;
@@ -153,7 +155,9 @@ function givingDonor(d){
   const list=givDonorRows(d);if(!list)return '';
   const rows=givDonorTable(list),leads=list.filter(r=>r.b==='lead'),bases=givBases.filter(([b])=>rows.some(r=>r[b]));
   const members=sum(list.filter(r=>r.k==='members'&&r.p!=='found'&&givCounted.includes(r.b)),r=>r.usd),pages=givSamePerson(d),late=rows.some(r=>r.p==='late'),found=rows.some(r=>r.p==='found');
-  if(members!==sum(pages,x=>x.amount))throw new Error('A donor’s gifts to members do not reconcile: '+d.id);
+  // gifts the study holds in its other columns and this site’s records hold too since Dec. 27, 2026
+  const here=sum(pages.flatMap(x=>x.items).filter(r=>r.found&&r.allocation!=='share'));
+  if(members+here!==sum(pages,x=>x.amount)||here>sum(list.filter(r=>r.k==='members'&&r.p==='found'),r=>r.usd))throw new Error('A donor’s gifts to members do not reconcile: '+d.id);
   const cells=r=>bases.map(([b,label])=>`<td data-label="${label}" class="moneycol">${moneyCell(r[b])}</td>`).join('');
   const total=Object.fromEntries(bases.map(([b])=>[b,sum(rows,r=>r[b])]));
   return `<section class="giving-donor">${band('All federal giving on file, by category')}
@@ -163,12 +167,12 @@ function givingDonor(d){
     ${givMerged(d).length?note('The filings give this name two ways, and the study counts both as one person: '+[d.group,...givMerged(d)].map(k=>esc(k)).join(' and ')+'. This page holds the gifts filed under both; the address of the other page leads here.'):''}
     ${pages.length>1?note('The filings give this name two ways, and the study counts both as one person. The figures here are for both pages together: '+pages.map(x=>link('donor/'+x.id,x.name,'textlink')+' ('+esc(x.group)+')').join(' and ')+'.'):''}
     ${late?note(`The rows marked “first filed” are gifts first filed in ${givLate}.${rows.some(r=>r.p==='late'&&r.k==='members')?` For gifts to members’ committees, the contribution list on this page draws on ${correctedSay()}.`:''}`):''}
-    ${found?note(`The rows marked “found by the reconciliation” are what the study found on ${givDate(givQ.ruled)} when it matched its table line by line against a count made by one method: lines naming Anthropic its tables lacked, refunds of those gifts, and the filed cents where its tables held whole dollars. They are not in this page’s contribution records.`):''}
+    ${found?note(`The rows marked “found by the reconciliation” are what the study found on ${givDate(givQ.ruled)} when it matched its table line by line against a count made by one method: lines naming Anthropic its tables lacked, refunds of those gifts, and the filed cents where its tables held whole dollars. ${here?`Of them, ${cash(here)} to members’ committees is in this page’s contribution records since ${givDate(giving.foundHere.day)}; the rest is not.`:'They are not in this page’s contribution records.'}`):''}
     ${table(th('Category','namecol')+bases.map(([,label])=>th(label,'moneycol')).join(''),
       rows.map(r=>`<tr data-giving="${r.p==='now'?'':r.p+'-'}${r.k}"><th scope="row"><span class="table-name"><strong>${esc(r.name)}</strong>${r.k==='super_hybrid'?`<small>${givLimit}</small>`:''}</span></th>${cells(r)}</tr>`).join('')+
       `<tr data-giving="all" class="giving-total"><th scope="row"><span class="table-name"><strong>All federal, each column</strong></span></th>${cells(total)}</tr>`,'directory giving-grid')}
-    ${note('For the Members of Congress row'+(late&&rows.some(r=>r.p==='late'&&r.k==='members')?', with the rows marked “first filed”':'')+(rows.some(r=>r.p==='found'&&r.k==='members')?', without the row marked “found by the reconciliation”':'')+', the amounts in the study’s “Names Anthropic on the line” column'+(list.some(r=>r.k==='members'&&r.p!=='found'&&r.b==='back')?' less the refunded money':'')+' equal '+(pages.length>1?'the net amounts to members’ committees on the two pages, '+pages.map(x=>cash(x.amount)).join(' and ')+'.':'this page’s net amount to members’ committees.'))}
-    ${list.some(r=>r.b==='share')?note('<b>A campaign’s share of a gift to its joint committee, held on a second line, taken out.</b> The study found the campaign’s share of this person’s gift to a joint fundraising committee also on a 48-hour notice line of the campaign, so the money stood twice; the gift stays whole at the joint committee and the share comes out in its own column ('+cash(sum(list.filter(r=>r.b==='share'),r=>r.usd))+'), as the study ruled on '+givDate(givQ.ruled)+'.'):''}
+    ${note('For the Members of Congress row'+(late&&rows.some(r=>r.p==='late'&&r.k==='members')?', with the rows marked “first filed”':'')+(rows.some(r=>r.p==='found'&&r.k==='members')?', without the row marked “found by the reconciliation”':'')+', the amounts in the study’s “Names Anthropic on the line” column'+(list.some(r=>r.k==='members'&&r.p!=='found'&&r.b==='back')?' less the refunded money':'')+(here?' plus the '+cash(here)+' from the reconciliation':'')+' equal '+(pages.length>1?'the net amounts to members’ committees on the two pages, '+pages.map(x=>cash(x.amount)).join(' and ')+'.':'this page’s net amount to members’ committees.'))}
+    ${list.some(r=>r.b==='share')?note('<b>A campaign’s share of a gift to its joint committee, held on a second line, taken out.</b> The study found the campaign’s share of this person’s gift to a joint fundraising committee also on a 48-hour notice line of the campaign, so the money stood twice; the gift stays whole at the joint committee and the share comes out in its own column ('+cash(sum(list.filter(r=>r.b==='share'),r=>r.usd))+'), as the study ruled on '+givDate(givQ.ruled)+'.'+(pages.some(x=>x.items.some(r=>r.found&&r.allocation==='share'))?' On '+givDate(giving.foundHere.day)+' this site did the same with '+cash(giving.foundHere.moved)+' of it, a share that a member’s leadership PAC reports.':'')):''}
     ${leads.length?note(`<b>Apart, never added.</b> ${cash(sum(leads,r=>r.usd))} in leads: ${wordCount(sum(leads,r=>r.lines),'line')} that may or may not be this person’s.`):''}</section>`;
 }
 // the bases the table sums: the study’s “on” entries, refunded money taken out, (section 18) a campaign's share held on a second line, taken out,

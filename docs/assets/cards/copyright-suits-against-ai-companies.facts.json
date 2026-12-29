@@ -1,0 +1,415 @@
+{
+ "card": "copyright-suits-against-ai-companies",
+ "files_read": {
+  "data/tables/ai-copyright-suits.csv": "a820e9e9d32721fb4ba26aedda9078235cde953ce3230c6d268b10acc2191617",
+  "data/tables/ai-copyright-facts.csv": "4136a2e5f86b532b314d6bacc095820004f6b7bec1439a2e8c826bd7eb749c68",
+  "data/tables/ai-copyright-companies.csv": "e5b2357a38428efd1149d0e6984669624fb81da5b01fdb3237a511c5c98ae043"
+ },
+ "texts": [
+  "Copyright in court",
+  "At least 172 federal copyright suits target AI companies, and 155 are pending",
+  "172",
+  "suits over AI, or 131 with each joined group counted once",
+  "The companies named most often",
+  "OpenAI",
+  "39",
+  "Meta",
+  "23",
+  "Microsoft",
+  "22",
+  "Anthropic",
+  "21",
+  "xAI",
+  "15",
+  "Suno",
+  "12",
+  "Google",
+  "10",
+  "Nvidia",
+  "9",
+  "A suit can name several companies. Dockets read Dec. 26, 2026.",
+  "Dockets and complaints of the federal courts.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "suits": {
+   "value": 172,
+   "format": "int",
+   "shown": "172",
+   "source": "ai-copyright-suits",
+   "rows": [
+    "cand-3-26-cv-16794",
+    "cand-3-26-cv-16791",
+    "cand-3-26-cv-16749",
+    "cand-3-26-cv-16741",
+    "cand-3-26-cv-16726",
+    "cand-5-26-cv-16471",
+    "cand-4-26-cv-16450",
+    "nysd-1-26-cv-11125",
+    "ilnd-1-26-cv-15757",
+    "nysd-1-26-cv-11111",
+    "cand-3-26-cv-15839",
+    "cand-3-26-cv-15679",
+    "cand-5-26-cv-15533",
+    "iasd-4-26-cv-00528",
+    "ded-1-26-cv-01591",
+    "cand-3-26-cv-14248",
+    "cand-3-26-cv-13399",
+    "cand-3-26-cv-13398",
+    "cand-3-26-cv-13189",
+    "cand-3-26-cv-13188",
+    "cand-3-26-cv-13187",
+    "nysd-1-26-cv-09554",
+    "nysd-1-26-cv-09549",
+    "mssd-3-26-cv-00950",
+    "cacd-5-26-cv-06428",
+    "cand-5-26-cv-12473",
+    "cand-5-26-cv-12308",
+    "cand-3-26-cv-12305",
+    "nyed-1-26-cv-06737",
+    "cand-3-26-cv-12137",
+    "cand-3-26-cv-12131",
+    "cand-3-26-cv-12126",
+    "cand-3-26-cv-12115",
+    "cand-3-26-cv-12100",
+    "nysd-1-26-cv-08892",
+    "nysd-1-26-cv-10941",
+    "mad-1-26-cv-14275",
+    "nysd-1-26-cv-08082",
+    "nysd-1-26-cv-07644",
+    "cand-3-26-cv-09248",
+    "cand-5-26-cv-09217",
+    "cacd-2-26-cv-09474",
+    "nysd-1-26-cv-07171",
+    "cand-5-26-cv-08507",
+    "cand-5-26-cv-08505",
+    "nysd-1-26-cv-06966",
+    "cacd-2-26-cv-08408",
+    "nysd-1-26-cv-06120",
+    "nysd-1-26-cv-05870",
+    "cand-5-26-cv-07013",
+    "cand-3-26-cv-06793",
+    "cacd-2-26-cv-07201",
+    "mad-1-26-cv-12966",
+    "nysd-1-26-cv-05320",
+    "cand-5-26-cv-11754",
+    "scd-0-26-cv-02425",
+    "cand-5-26-cv-05931",
+    "cand-5-26-cv-05582",
+    "nysd-1-26-cv-04427",
+    "mad-3-26-cv-30081",
+    "cand-3-26-cv-11420",
+    "cand-3-26-cv-04712",
+    "cand-5-26-cv-04649",
+    "cand-3-26-cv-04482",
+    "nysd-1-26-cv-03921",
+    "cand-5-26-cv-04218",
+    "cand-3-26-cv-11415",
+    "cand-4-26-cv-04056",
+    "cand-3-26-cv-04053",
+    "wawd-2-26-cv-01134",
+    "cand-3-26-cv-02936",
+    "cand-3-26-cv-02935",
+    "wawd-2-26-cv-01031",
+    "cand-5-26-cv-02642",
+    "cand-3-26-cv-02647",
+    "cand-3-26-cv-02632",
+    "utd-2-26-cv-00221",
+    "cand-5-26-cv-02334",
+    "cand-3-26-cv-02333",
+    "nysd-1-26-cv-02097",
+    "nysd-1-26-cv-01947",
+    "ilnd-1-26-cv-02582",
+    "nysd-1-26-cv-01655",
+    "nysd-1-26-cv-04360",
+    "nysd-1-26-cv-01362",
+    "cacd-2-26-cv-01732",
+    "cand-5-26-cv-01218",
+    "cand-3-26-cv-01100",
+    "cand-5-26-cv-00916",
+    "cand-5-26-cv-00880",
+    "cacd-2-26-cv-00754",
+    "cand-3-26-cv-01303",
+    "cand-3-26-cv-00174",
+    "ncwd-1-25-cv-00451",
+    "cand-4-25-cv-10931",
+    "cand-3-25-cv-10933",
+    "nysd-1-26-cv-03625",
+    "cand-5-25-cv-10897",
+    "cand-3-26-cv-03725",
+    "ilnd-1-25-cv-15354",
+    "cand-3-25-cv-10732",
+    "nysd-1-25-cv-10106",
+    "nysd-1-25-cv-10094",
+    "nysd-1-25-cv-09912",
+    "nysd-1-25-cv-09904",
+    "cand-5-25-cv-10287",
+    "mtd-2-25-cv-00108",
+    "cand-3-25-cv-09579",
+    "cand-3-25-cv-09578",
+    "cand-3-25-cv-09560",
+    "mied-2-25-cv-13475",
+    "cand-4-25-cv-09361",
+    "nysd-1-25-cv-08736",
+    "cand-4-25-cv-09090",
+    "ilnd-1-25-cv-12684",
+    "nysd-1-26-cv-07968",
+    "cand-3-25-cv-08862",
+    "cand-4-25-cv-08695",
+    "cacd-2-25-cv-08768",
+    "nysd-1-25-cv-07546",
+    "cand-4-25-cv-07558",
+    "cacd-2-25-cv-08376",
+    "vaed-1-25-cv-01258",
+    "cand-5-25-cv-06213",
+    "cand-3-25-cv-06327",
+    "cand-4-25-cv-06328",
+    "nysd-1-25-cv-06286",
+    "nysd-1-25-cv-05282",
+    "nysd-1-25-cv-05026",
+    "mad-1-25-cv-11739",
+    "cacd-2-25-cv-05275",
+    "nysd-1-25-cv-04315",
+    "nysd-1-25-cv-01305",
+    "nysd-1-24-cv-07984",
+    "cacd-2-24-cv-09033",
+    "cand-3-24-cv-06893",
+    "ded-1-24-cv-00987",
+    "cand-4-24-cv-05417",
+    "cand-5-24-cv-05157",
+    "nysd-1-25-cv-03297",
+    "cand-5-24-cv-04708",
+    "cacd-2-24-cv-05964",
+    "nysd-1-24-cv-04872",
+    "nysd-1-24-cv-04777",
+    "mad-1-24-cv-11611",
+    "nysd-1-24-cv-03770",
+    "cand-4-24-cv-02655",
+    "cand-3-24-cv-02653",
+    "nysd-1-24-cv-03285",
+    "cand-5-24-cv-02531",
+    "cand-4-24-cv-01454",
+    "cand-3-24-cv-01451",
+    "nysd-1-24-cv-01515",
+    "nysd-1-24-cv-01514",
+    "nysd-1-24-cv-00084",
+    "nysd-1-23-cv-11195",
+    "nysd-1-23-cv-10211",
+    "cand-5-24-cv-03811",
+    "nysd-1-23-cv-09152",
+    "cand-3-23-cv-06663",
+    "nysd-1-23-cv-08292",
+    "cand-3-23-cv-04663",
+    "nysd-1-25-cv-03291",
+    "cand-5-23-cv-03440",
+    "nysd-1-25-cv-03483",
+    "cand-3-23-cv-03417",
+    "nysd-1-25-cv-03482",
+    "cand-3-25-cv-06891",
+    "cand-3-23-cv-00201",
+    "cand-4-22-cv-07074",
+    "cand-4-22-cv-06823",
+    "ded-1-20-cv-00613"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "pending": {
+   "value": 155,
+   "format": "int",
+   "shown": "155",
+   "source": "ai-copyright-facts",
+   "rows": [
+    "pending"
+   ],
+   "arithmetic": "sum of value over rows where {\"key\": \"pending\"}"
+  },
+  "groups": {
+   "value": 131,
+   "format": "int",
+   "shown": "131",
+   "source": "ai-copyright-facts",
+   "rows": [
+    "groups"
+   ],
+   "arithmetic": "sum of value over rows where {\"key\": \"groups\"}"
+  },
+  "read": {
+   "value": "2026-12-26",
+   "format": "date",
+   "shown": "Dec. 26, 2026",
+   "source": "ai-copyright-facts",
+   "rows": [
+    "read"
+   ],
+   "arithmetic": "the one value of value over rows where {\"key\": \"read\"}"
+  },
+  "bar1.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar1.value": {
+   "value": 39,
+   "format": "int",
+   "shown": "39",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"OpenAI\"}"
+  },
+  "bar2.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar2.value": {
+   "value": 23,
+   "format": "int",
+   "shown": "23",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"Meta\"}"
+  },
+  "bar3.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar3.value": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"Microsoft\"}"
+  },
+  "bar4.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar4.value": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"Anthropic\"}"
+  },
+  "bar5.label": {
+   "value": "xAI",
+   "format": "raw",
+   "shown": "xAI",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "xAI"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar5.value": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "xAI"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"xAI\"}"
+  },
+  "bar6.label": {
+   "value": "Suno",
+   "format": "raw",
+   "shown": "Suno",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Suno"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar6.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Suno"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"Suno\"}"
+  },
+  "bar7.label": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar7.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"Google\"}"
+  },
+  "bar8.label": {
+   "value": "Nvidia",
+   "format": "raw",
+   "shown": "Nvidia",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Nvidia"
+   ],
+   "arithmetic": "column company"
+  },
+  "bar8.value": {
+   "value": 9,
+   "format": "int",
+   "shown": "9",
+   "source": "ai-copyright-companies",
+   "rows": [
+    "Nvidia"
+   ],
+   "arithmetic": "sum of suits over rows where {\"company\": \"Nvidia\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-copyright-companies",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

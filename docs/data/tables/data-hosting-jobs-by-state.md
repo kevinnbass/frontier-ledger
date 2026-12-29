@@ -2,7 +2,7 @@
 
 Table `data-hosting-jobs-by-state` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One state or territory and year of private jobs in data processing and hosting.
+One row is: One state or territory and year of covered private jobs in data processing and hosting.
 
 Note: Blank jobs were held back by the Bureau of Labor Statistics.
 

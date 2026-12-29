@@ -214,7 +214,7 @@ const periodDirectory=(()=>{
       nav+browse('Find a committee'),'fed cp');
   }
   // Keep the selected pair ahead of the longer navigation lists on a phone.
-  const heading=(kicker,title,intro,buttons)=>'<div class="page-intro"><div>'+stamp(ledgerLabel()+kicker)+
+  const heading=(kicker,title,intro,buttons)=>'<div class="page-intro"><div>'+stamp(kicker)+
     '<h1>'+esc(title)+'</h1>'+(intro?'<p class="lead">'+esc(intro)+'</p>':'')+'</div>'+links(buttons,'actions')+'</div>';
   const more=nav=>details('Other money and Congress pages',sectionTabs()+nav);
   function profile(nav,id){

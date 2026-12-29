@@ -1,0 +1,153 @@
+/* The subjects, the front page, the list of all findings and the pages of the states (subjects.js, front.js) */
+.find-art{display:block;background:var(--alt);border-radius:4px;overflow:hidden}
+.find-art img,.find-art svg{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+.find-art>.icon,.find-art>svg:not(.storyart){width:22px;height:auto;aspect-ratio:1;margin:0;color:var(--muted)}
+.find-art:has(>svg:not(.storyart)){display:grid;place-items:center;aspect-ratio:3/2}
+/* the front page */
+.home-hero .hero-main{min-height:0;padding-block:clamp(36px,4.6vw,66px)}
+.home-hero h1{font-size:clamp(46px,5.4vw,78px);line-height:1;letter-spacing:-.045em;margin:0 0 16px}
+.home-hero .hero-content{width:56%;max-width:640px}
+.home-hero .hero-content p{max-width:32em}
+.home-hero .search-open{width:min(100%,560px);height:60px}
+.home-hero .search-open span{font-size:16px}
+.home-hero .hero-image{inset:0 0 auto auto;width:44%;height:100%}
+.home>section{margin-top:clamp(40px,4.4vw,60px)}
+.home{padding-bottom:64px}
+.home h2{letter-spacing:-.03em}
+.home>.home-start{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,4vw,64px);margin-top:0;padding-block:26px 30px;border-block:1px solid var(--line)}
+.home-start h2{font:600 15px/1.35 var(--sans);letter-spacing:-.01em;margin-bottom:12px}
+.home-mine{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.home-mine h2{margin-bottom:2px}
+.home-asked ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 28px}
+.home-asked li{font-size:15px;line-height:1.4}
+.go-select{min-height:52px;background:var(--soft)}
+.go-select>span:first-child{position:absolute;left:14px;top:7px;font-size:12px;font-weight:600;color:var(--muted);pointer-events:none}
+.go-select select{height:52px;padding-top:23px;padding-bottom:5px;font-size:15px}
+/* a finding with its picture; as a line */
+.find-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 24px;margin-top:20px}
+.find-card{display:flex;flex-direction:column;gap:12px;min-width:0}
+.find-words{display:block;min-width:0}
+.find-card h3{font-size:21px;line-height:1.18;font-weight:520;letter-spacing:-.022em;margin-top:5px;text-wrap:pretty}
+.find-card:hover h3,.find-line:hover :is(h2,h3,h4),.find-lead:hover p{color:var(--accent)}
+.find-line{display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;padding-block:11px 12px;border-top:1px solid var(--line);align-items:start}
+.find-line small{display:block;font-size:13px;line-height:1.35;color:var(--muted)}
+.find-line :is(h2,h3,h4){font:520 18px/1.24 var(--serif);letter-spacing:-.016em;margin:3px 0 0;text-wrap:pretty}
+.find-line .find-why{margin-top:5px;color:var(--body)}
+.briefs-more.textlink{display:block;margin:2px 0 0 108px;padding:6px 0;font-size:14px;font-weight:560}
+.find-found{max-width:900px}
+.find-shelves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(32px,4.4vw,64px);align-items:start;margin-top:14px}
+.find-shelf{min-width:0;scroll-margin-top:92px}
+.find-shelf>h3{font:600 16px/1.35 var(--sans);letter-spacing:-.01em;margin-bottom:10px}
+.find-shelf .briefs-asked{margin:0}
+.find-group{scroll-margin-top:92px;margin-top:36px}
+.find-group>.band{border-bottom:1px solid var(--ink);padding-bottom:8px}
+.find-group h2{font-size:32px}
+.find-order{margin-block:4px 18px;border-bottom:1px solid var(--line)}
+/* the three newest side by side */
+.find-newest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:14px}
+/* subjects with their number of findings, and the record lists */
+.find-subjects,.find-records{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin-top:16px}
+.find-records{grid-template-columns:repeat(3,minmax(0,1fr))}
+.find-subjects a,.find-records a{display:flex;flex-direction:column;gap:4px;padding:16px 0 20px;border-top:1px solid var(--line);min-width:0}
+.find-subjects strong{font:530 23px/1.15 var(--serif);letter-spacing:-.025em}
+.find-records strong{font-weight:580;font-size:15px}
+.find-subjects small,.find-records small{font-size:14px;line-height:1.42;color:var(--muted)}
+.find-subjects b{font-weight:560;font-size:13px;color:var(--accent);margin-top:auto;padding-top:6px}
+.find-subjects a:hover strong,.find-records a:hover strong{color:var(--accent)}
+/* the top of a subject */
+.find-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:8px 0 6px;padding-block:22px 26px;border-block:1px solid var(--line)}
+.find-lead{display:block;min-width:0}
+.find-number{display:block;font:500 clamp(34px,3.3vw,45px)/1.04 var(--serif);letter-spacing:-.04em;margin:16px 0 8px;font-variant-numeric:lining-nums}
+.find-number small,.find-number span{display:inline;font-size:.44em;letter-spacing:-.015em;color:var(--muted)}
+.find-lead p{font-size:15px;line-height:1.45;color:var(--body)}
+.find-choose{max-width:420px;margin:-6px 0 26px}
+.find-choose .go-select{width:100%}
+.home-honest>div:last-child{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:14px}
+.home-honest p{font-size:15px;line-height:1.55;color:var(--body)}
+/* a state */
+.state-members{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:12px}
+.state-members>a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line);min-width:0}
+.state-members>a:hover strong{color:var(--accent)}
+.state-members b{font-weight:600;font-size:15px;white-space:nowrap}
+.state-lead .lead{margin-bottom:18px}
+.state-lead .briefs-subjects button{padding:7px 12px;border:1px solid var(--line);background:var(--soft);font-size:14px;line-height:1.35;color:var(--ink);cursor:pointer}
+.state-lead .briefs-subjects button:hover{border-color:var(--accent);color:var(--accent)}
+.state-more{overflow-wrap:anywhere}
+.state-more table{display:block;width:max-content;max-width:100%;overflow-x:auto;overflow-wrap:normal;border-collapse:collapse;margin:12px 0 14px;font-size:14px}
+.state-more :is(th,td){padding:7px 18px 7px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.state-more section{margin-top:42px;scroll-margin-top:92px;max-width:860px;outline:0}
+.state-more :is(p,li){font-size:15px;line-height:1.58;color:var(--body)}
+.state-more ul{padding-left:20px;margin:10px 0 14px}
+.state-more li{margin-bottom:8px}
+.state-more h3{font:600 16px/1.35 var(--sans);margin:18px 0 6px}
+.state-more .note{font-size:14px;color:var(--muted)}
+.state-more .briefs-more.textlink{margin:0 0 14px 20px}
+.state-more ul[id^=more-]{margin-top:-6px}
+/* a long table of a finding: ten rows, the others behind the button (briefTable, briefs.js); its pages of rows come with them; paper prints all */
+.brief-table tbody[hidden]{display:none!important}
+.staff-group:has(tbody[hidden]) .pager{display:none}
+.staff-group>.briefs-more.textlink{margin:10px 0 0}
+@media print{.brief-table tbody[hidden]{display:table-row-group!important}.staff-group>.briefs-more{display:none}}
+/* the bar: eight subjects, About and the button */
+@media(min-width:1001px){.nav-item:nth-last-of-type(-n+4)>.nav-panel{left:auto;right:-14px}}
+.nav-panel{width:308px}
+.footer-main.footer-sections{grid-template-columns:repeat(5,minmax(0,1fr))}
+.footer-sections .footer-col .eyebrow{font-size:12px}
+@media(max-width:1250px){.home-hero .hero-content{width:60%}}
+@media(max-width:1000px){#topnav .nav-top{font-size:16px}#topnav .phone-links>a{order:-1}.find-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.find-subjects,.find-records{grid-template-columns:repeat(2,minmax(0,1fr))}.state-members{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .find-shelves{gap:30px 28px}.footer-main.footer-sections{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:730px){
+  .home-hero .hero-main{padding-block:26px 24px}
+  .home-hero h1{font-size:clamp(42px,12.4vw,58px);margin-bottom:12px}
+  .home-hero .hero-content{width:100%}
+  .home-hero .hero-image{display:none}
+  .home-hero .search-open{max-width:none;height:56px}
+  .find-newest{grid-template-columns:minmax(0,1fr)}
+  .home>.home-start{grid-template-columns:minmax(0,1fr);gap:24px;padding-block:20px 24px}
+  .home-asked ul{grid-template-columns:minmax(0,1fr);gap:11px}
+  .find-cards{grid-template-columns:minmax(0,1fr);gap:0;margin-top:14px}
+  .find-card{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:start;padding-block:14px;border-top:1px solid var(--line)}
+  .find-card h3{font-size:19px;margin-top:3px}
+  .find-card .eyebrow{font-size:12px}
+  .find-subjects,.find-records{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+  .find-subjects a,.find-records a{padding:12px 0 14px}
+  .find-subjects strong{font-size:21px}
+  .find-subjects small{display:none}
+  .find-records small{font-size:13px}
+  .find-shelves{grid-template-columns:minmax(0,1fr);gap:26px}
+  .find-line{grid-template-columns:72px minmax(0,1fr);gap:12px;padding-block:11px}
+  .find-line :is(h2,h3,h4){font-size:17px}
+  .briefs-more.textlink{margin-left:84px}
+  .footer-col:not(:last-child) a:not(.eyebrow){display:none}
+  .find-group{margin-top:34px}.find-group h2{font-size:28px}
+  .find-top{grid-template-columns:minmax(0,1fr);gap:0;padding-block:0}
+  .find-lead{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 14px;padding-block:14px;border-top:1px solid var(--line)}
+  .find-lead:first-child{border-top:0}
+  .find-lead .find-art{grid-row:1/3;align-self:start}
+  .find-number{font-size:32px;margin:0 0 4px}
+  .home-honest>div:last-child{grid-template-columns:minmax(0,1fr);gap:12px}
+  .state-members{grid-template-columns:minmax(0,1fr)}
+  .footer-main.footer-sections{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.find-choose,.go-select,.home-start{display:none!important}.find-card,.find-line,.find-lead{break-inside:avoid}}
+/* the search: the way to all results of a kind beside its heading */
+.result-group{position:relative}
+.result-group>.textlink{position:absolute;right:11px;top:9px;font-size:14px}
+.result-group+.result-group>.textlink{top:17px}
+/* The bar is one row since Dec. 29, 2026: 79 pixels at most, 63 on a phone */
+html{scroll-padding-top:92px}
+@media(max-width:730px){html{scroll-padding-top:74px}}
+/* The list of all findings, a little closer together */
+.findings-page .find-shelf .find-line{padding-block:8px 9px}
+/* a second line under a day may break: the day itself does not */
+@media(min-width:731px){.brief-table :is(.brief-date,.brief-short) small{white-space:normal}}
+#more-members .state-members{margin-top:0}
+.state-members~.briefs-more{margin-left:0}
+@media(max-width:730px){.findings-page .find-shelf .find-line{padding-block:5px 6px}.findings-page .find-shelf .find-line :is(h2,h3,h4){font-size:16px;margin-top:0}.findings-page .find-shelves{gap:12px}.findings-page .find-group{margin-top:20px}.findings-page .find-shelf>h3{margin-bottom:6px}}
+/* room for a finger: the footer's subjects and the way back at the top of a page */
+@media(max-width:730px){.footer-sections .footer-col>a{display:block;padding-block:4px}.crumbs a{padding-block:4px}.linkset a{padding-block:3px}}
+/* the list shows headlines; the questions have an order of their own */
+.findings-page .find-shelf .find-line small{display:none}
+@media(min-width:731px){.findings-page .find-shelves{row-gap:14px}.findings-page .find-shelf>h3{margin-bottom:6px}.findings-page .find-group{margin-top:26px}.findings-page .find-shelf .find-line :is(h2,h3,h4){margin-top:0}}
+/* the pages of records of a subject: on a phone one line that moves sideways */
+.subnav.section-tabs{gap:0 22px}
+@media(max-width:730px){.subnav.section-tabs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter)}.subnav.section-tabs::-webkit-scrollbar{display:none}.subnav.section-tabs a{flex:none}}

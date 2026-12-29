@@ -1,0 +1,351 @@
+{
+ "card": "what-government-pays-for-chatbots",
+ "files_read": {
+  "data/tables/university-chatbot-prices.csv": "2774ab84169b0a926a8d79e50296cf5ee0a1ab9d5ff3b5886b35dc66f22ab26b"
+ },
+ "texts": [
+  "Chatbots at public universities",
+  "The cheapest ChatGPT license costs $103.60 to $360 at 10 public universities checked",
+  "$360",
+  "a year for the cheapest ChatGPT license at the University of Maryland, College Park, the highest of the 10",
+  "Cheapest ChatGPT license, one person, one year",
+  "UCLA",
+  "$103.60",
+  "Illinois",
+  "$132",
+  "Iowa",
+  "$156",
+  "Missouri–Kansas City",
+  "$180",
+  "Boise State",
+  "$240",
+  "Georgia",
+  "$276",
+  "Washington",
+  "$276",
+  "Maryland",
+  "$360",
+  "The four lowest and the four highest of the 10. Claude costs $200 to $290 at the seven that sell it.",
+  "Price pages of the universities, read through Dec. 26, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "g_lo": {
+   "value": 103.6,
+   "format": "cash",
+   "shown": "$103.60",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "ucla-chatgpt-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"ucla-chatgpt-license\"}"
+  },
+  "g_hi": {
+   "value": 360,
+   "format": "cash",
+   "shown": "$360",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "umd-chatgpt-standard"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"umd-chatgpt-standard\"}"
+  },
+  "nu_gpt": {
+   "value": 10,
+   "format": "words",
+   "shown": "10",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "utd-chatgpt-plus-standard",
+    "umd-chatgpt-standard",
+    "iowa-chatgpt-annual-license",
+    "boise-chatgpt-license",
+    "uw-chatgpt-license",
+    "uconn-chatgpt-base",
+    "umkc-chatgpt-core",
+    "uiuc-chatgpt-license",
+    "uga-chatgpt-license",
+    "ucla-chatgpt-license"
+   ],
+   "arithmetic": "count of rows over rows where {\"cheapest\": \"yes\", \"tool\": \"ChatGPT\"}"
+  },
+  "nu_cl": {
+   "value": 7,
+   "format": "words",
+   "shown": "seven",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "utd-claude-standard",
+    "umd-claude-standard",
+    "iowa-claude-standard",
+    "uw-claude-standard",
+    "umkc-claude-standard",
+    "umb-claude-standard",
+    "fau-claude-standard"
+   ],
+   "arithmetic": "count of rows over rows where {\"cheapest\": \"yes\", \"tool\": \"Claude\"}"
+  },
+  "c_lo": {
+   "value": 200,
+   "format": "cash",
+   "shown": "$200",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "umb-claude-standard"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"umb-claude-standard\"}"
+  },
+  "c_hi": {
+   "value": 290,
+   "format": "cash",
+   "shown": "$290",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uw-claude-standard"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"uw-claude-standard\"}"
+  },
+  "r2": {
+   "value": "2026-12-26",
+   "format": "date",
+   "shown": "Dec. 26, 2026",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "utd-claude-standard",
+    "utd-claude-premium",
+    "utd-chatgpt-plus-standard",
+    "utd-chatgpt-pro-premium",
+    "umd-claude-standard",
+    "umd-claude-premium",
+    "umd-chatgpt-standard",
+    "umd-chatgpt-power",
+    "umd-chatgpt-max",
+    "umd-chatgpt-ultra",
+    "iowa-claude-standard",
+    "iowa-claude-premium",
+    "iowa-chatgpt-annual-license",
+    "iowa-copilot-annual-license",
+    "boise-chatgpt-license",
+    "boise-gemini-license",
+    "uw-chatgpt-license",
+    "uw-claude-standard",
+    "uw-claude-premium",
+    "uconn-chatgpt-base",
+    "uconn-chatgpt-power",
+    "umkc-chatgpt-core",
+    "umkc-chatgpt-plus",
+    "umkc-chatgpt-power",
+    "umkc-claude-standard",
+    "umkc-claude-premium",
+    "umkc-claude-standard-for-health-data",
+    "umkc-claude-premium-for-health-data",
+    "umkc-copilot-premium",
+    "utd-copilot-bundle",
+    "umd-copilot-license",
+    "iowa-copilot-basic",
+    "uw-copilot-basic",
+    "boise-gemini-basic",
+    "umkc-copilot-basic",
+    "umkc-gemini-basic",
+    "utd-copilot-basic",
+    "uiuc-chatgpt-license",
+    "uiuc-copilot-add-on",
+    "uga-chatgpt-license",
+    "uga-gemini-license",
+    "uga-copilot-license",
+    "uga-claude-license",
+    "ucla-chatgpt-license",
+    "ucla-copilot-license",
+    "ucla-chatgpt-license-older-page",
+    "umb-claude-standard",
+    "umb-claude-premium",
+    "umb-copilot-license-school-of-medicine-page",
+    "umb-claude-license-school-of-medicine-page",
+    "fau-claude-standard",
+    "fau-claude-premium",
+    "msu-chatgpt-license",
+    "uab-chatgpt-basic",
+    "uab-chatgpt-intermediate",
+    "uab-chatgpt-advanced",
+    "uab-claude-standard",
+    "uab-claude-premium",
+    "uab-gemini-pro",
+    "uiuc-gemini-basic",
+    "uga-copilot-basic",
+    "uga-gemini-basic",
+    "ucla-gemini-basic",
+    "ucla-copilot-basic",
+    "umb-copilot-basic"
+   ],
+   "arithmetic": "largest of read_day"
+  },
+  "bar1.label": {
+   "value": "UCLA",
+   "format": "raw",
+   "shown": "UCLA",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "ucla-chatgpt-license"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"ucla-chatgpt-license\"}"
+  },
+  "bar1.value": {
+   "value": 103.6,
+   "format": "cash",
+   "shown": "$103.60",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "ucla-chatgpt-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"ucla-chatgpt-license\"}"
+  },
+  "bar2.label": {
+   "value": "Illinois",
+   "format": "raw",
+   "shown": "Illinois",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uiuc-chatgpt-license"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"uiuc-chatgpt-license\"}"
+  },
+  "bar2.value": {
+   "value": 132,
+   "format": "cash",
+   "shown": "$132",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uiuc-chatgpt-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"uiuc-chatgpt-license\"}"
+  },
+  "bar3.label": {
+   "value": "Iowa",
+   "format": "raw",
+   "shown": "Iowa",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "iowa-chatgpt-annual-license"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"iowa-chatgpt-annual-license\"}"
+  },
+  "bar3.value": {
+   "value": 156,
+   "format": "cash",
+   "shown": "$156",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "iowa-chatgpt-annual-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"iowa-chatgpt-annual-license\"}"
+  },
+  "bar4.label": {
+   "value": "Missouri–Kansas City",
+   "format": "raw",
+   "shown": "Missouri–Kansas City",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "umkc-chatgpt-core"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"umkc-chatgpt-core\"}"
+  },
+  "bar4.value": {
+   "value": 180,
+   "format": "cash",
+   "shown": "$180",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "umkc-chatgpt-core"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"umkc-chatgpt-core\"}"
+  },
+  "bar5.label": {
+   "value": "Boise State",
+   "format": "raw",
+   "shown": "Boise State",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "boise-chatgpt-license"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"boise-chatgpt-license\"}"
+  },
+  "bar5.value": {
+   "value": 240,
+   "format": "cash",
+   "shown": "$240",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "boise-chatgpt-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"boise-chatgpt-license\"}"
+  },
+  "bar6.label": {
+   "value": "Georgia",
+   "format": "raw",
+   "shown": "Georgia",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uga-chatgpt-license"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"uga-chatgpt-license\"}"
+  },
+  "bar6.value": {
+   "value": 276,
+   "format": "cash",
+   "shown": "$276",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uga-chatgpt-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"uga-chatgpt-license\"}"
+  },
+  "bar7.label": {
+   "value": "Washington",
+   "format": "raw",
+   "shown": "Washington",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uw-chatgpt-license"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"uw-chatgpt-license\"}"
+  },
+  "bar7.value": {
+   "value": 276,
+   "format": "cash",
+   "shown": "$276",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "uw-chatgpt-license"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"uw-chatgpt-license\"}"
+  },
+  "bar8.label": {
+   "value": "Maryland",
+   "format": "raw",
+   "shown": "Maryland",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "umd-chatgpt-standard"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"price_id\": \"umd-chatgpt-standard\"}"
+  },
+  "bar8.value": {
+   "value": 360,
+   "format": "cash",
+   "shown": "$360",
+   "source": "university-chatbot-prices",
+   "rows": [
+    "umd-chatgpt-standard"
+   ],
+   "arithmetic": "sum of year_usd over rows where {\"price_id\": \"umd-chatgpt-standard\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "university-chatbot-prices",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

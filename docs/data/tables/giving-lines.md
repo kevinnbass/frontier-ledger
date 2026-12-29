@@ -4,9 +4,9 @@ Table `giving-lines` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One gift line or signed adjustment in the study’s count of federal gifts linked to Anthropic through donors’ reported work.
 
-Note: Gifts are personal funds. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. Count the 3,227 gift lines, including three at zero dollars. Sum usd_counted across all 3,398 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published. See also line 1361 for another nominee earmark under members_other_lines.
+Note: Gifts are personal funds. Some entries list Anthropic under occupation or use a variant spelling. Others leave both employer and occupation blank in the study table. Coverage starts Jan. 1, 2025, in filings received through Dec. 9, 2026. WG1 dates gift 3243 June 15, 2026. Of two $5,000 gifts from Steven Bills to C00409730, the filings point to April 30 as the date of the gift the fund kept. The fund recorded receipts 20051279 on April 30 and 20229768 on June 15. ActBlue used suffix 795939335 in April and 808204481 for the June gift, June 21 payment to the fund, June 26 refund to Bills and June 28 return from the fund. The fund’s June 29 refund 500485383 cites its June 22 memo date without the original receipt ID. Count one gift. See FEC filings 1977074, 2000502, 2034260 and 2034264. Gift 1752 counts one $3,500 receipt reported by Alex Bores for NY from Jonathan Marcus of New York. Of the June 1, 2026 payments in ActBlue filing 2034264, ActBlue refunded 804701921 on June 2 and forwarded 804701779 on June 3. Campaign filing 1982842 links receipt 10066410 to memo 10066410E without the ActBlue suffix. WG1 section 19 identifies the returned payment in section19_refunds_not_taken.tsv, line 2. The forwarded payment lists P2025 in the election field. The campaign receipt and memo list P2026. Both ActBlue receipts leave the field blank. Rows 3399 and 3400 are this site’s, not the study’s: since Dec. 27, 2026 they move $5,000, one member’s share of a gift to a joint committee, from joint_other to members, and the total stays the same. Count the 3,228 gift lines, including three at zero dollars. Sum usd_counted across all 3,400 rows to include refunds, duplicate shares taken out and cents corrections. This is the detail behind giving-by-category. The whole-person and employer-comparison tables use separate rules. The gift source is WG1 at 0f689c336143c80369e2b74cca0f3b345b7da8db. The study specifies committee type on the gift date. Three June 2026 gifts to Graham for Maine (C00916437) remain in Other PACs as published. Its Senate campaign designation changed in October. See FEC files 1923912, 1997298 and 2027026. The study count includes gift 3343. ActBlue reported a full refund in filing 2034267, line 9894482, that the study did not deduct. The nominee category cannot establish a balance. Zinc’s service memos in 2029278 repeat names from 2013337 without linking transactions. McBride’s first filing 2010744 and ActBlue filing 2034271 list the same earmark. Amendment 2047378 omits the receipt. Line 1360 counts once as published. See also line 1361 for another nominee earmark under members_other_lines.
 
-- Rows: 3398
+- Rows: 3400
 - CSV: [giving-lines.csv](giving-lines.csv)
 - Key: `line_no`
 - Shown on the site at: `#/federal`
@@ -16,13 +16,13 @@ Note: Gifts are personal funds. Some entries list Anthropic under occupation or 
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| category | giving-by-category | category_key | 3398 | 0 |
-| giver_id | giving-givers | giver_id | 3398 | 0 |
-| recipient_id | giving-recipients | recipient_id | 3389 | 0 |
-| bioguide | members | bioguide | 1358 | 0 |
-| recipient_id | committee-period-totals | committee_id | 3389 | 0 |
-| fec_filer_id | committee-period-totals | committee_id | 3398 | 0 |
-| fec_filer_id,fec_file_number | committee-period-totals | committee_id,file_number | 3230 | 168 |
+| category | giving-by-category | category_key | 3400 | 0 |
+| giver_id | giving-givers | giver_id | 3400 | 0 |
+| recipient_id | giving-recipients | recipient_id | 3391 | 0 |
+| bioguide | members | bioguide | 1359 | 0 |
+| recipient_id | committee-period-totals | committee_id | 3391 | 0 |
+| fec_filer_id | committee-period-totals | committee_id | 3400 | 0 |
+| fec_filer_id,fec_file_number | committee-period-totals | committee_id,file_number | 3232 | 168 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -41,16 +41,16 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | occupation_as_filed | string | Occupation as carried by the source, blank where unavailable. |
 | date | date | Gift date or, for a refund, the date of the refund. |
 | year | year | Year of the date column. |
-| usd_counted | usd | Signed amount in the study. Sum once with its adjustments. The missing refund of gift 3343 is outside these rows. |
+| usd_counted | usd | Signed amount in the study, or this site’s on rows 3399 and 3400. Sum once with its adjustments. The missing refund of gift 3343 is outside these rows. |
 | usd_as_filed | usd | The study’s reference amount, where supplied. A share or adjusted balance can differ from the full transaction on the filing. Sum usd_counted only. |
-| note | string | Study explanation of an adjustment, a partial amount or an assigned committee ID. |
+| note | string | Explanation of an adjustment, a partial amount or an assigned committee ID. |
 | committee_id | id | Original committee field, including seven question marks and nine blanks. See recipient_id for the supported committee link. |
 | committee_name | string | Original receipt committee label. Some rows have a blank or repeat the ID. |
 | member_key | id | Study member key on a Members row. |
 | filing | id | FEC file number when supplied by the source. |
 | filing_line_or_transaction | string | Within-report line or transaction reference, or the original filing pointer. |
-| in_public_file | string | File-level index supplied by the study. The source_url column points to the matched public row. |
-| source_url | url | Exact WG1 study table row at the pinned public revision, including the counted adjustment when applicable. |
+| in_public_file | string | File-level index supplied by the study. Blank on rows 3399 and 3400. The source_url column points to the matched public row. |
+| source_url | url | Exact WG1 study table row at the pinned public revision, including the counted adjustment when applicable. On rows 3399 and 3400 the committee’s filing. |
 | fec_url | url | Public FEC filing, image or API reference. Two API references may require an FEC key. |
 | recipient_id | id | Committee ID used to group this line. Blank when the study leaves the committee uncertain. |
 | recipient_status | string | Reported means a gift with an ID on the source. Study marks an assigned ID or an adjustment. Conduit marks seven gifts identified by the reporting committee and the study's ActBlue category. Unresolved marks the nine cents corrections without a unique committee. |
@@ -73,7 +73,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 3398 rows. The whole table is the CSV.
+First 20 of 3400 rows. The whole table is the CSV.
 
 | line_no | category | category_name | kind_of_row | part | giver_key | name_as_filed | employer_as_filed | occupation_as_filed | date | year | usd_counted | usd_as_filed | note | committee_id | committee_name | member_key | filing | filing_line_or_transaction | in_public_file | source_url | fec_url | recipient_id | recipient_status | giver_id | bioguide | site_category | recipient_name | fec_file_number | fec_filer_id | fec_form | fec_report_code | fec_report_type | fec_transaction_id | fec_item_date | fec_image_scope | fec_image_number | fec_image_url | fec_report_url | fec_index_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

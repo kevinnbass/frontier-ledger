@@ -16,7 +16,7 @@ Note: Committees can appear in more than one category. A conduit may hold money 
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| payee_key | recipients | recipient_key | 335 | 0 |
+| payee_key | recipients | recipient_key | 336 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

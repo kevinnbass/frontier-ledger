@@ -2,7 +2,7 @@
 
 Table `air-permit-data-centers-by-state` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One state with its sites marked as operating in the air permit file.
+One row is: One state with its entries marked as operating in the air permit file.
 
 Note: States report unevenly: the numbers do not rank them. Five years are Dec. 21, 2021 to Dec. 20, 2026.
 
@@ -21,13 +21,13 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | state | id | State where the sites are. |
-| entries | integer | Sites marked as operating that the page counts. |
+| entries | integer | Matching entries marked as operating in this count. |
 | major | integer | Of these, major sources. |
 | held_below_major | integer | Of these, held below major by the permit. |
 | minor | integer | Of these, minor sources. |
 | size_not_stated | integer | Of these, without a size class in the file. |
-| inspected_in_full | integer | Of these, with a full compliance evaluation in the five years. |
-| orders | integer | Formal enforcement actions in the five years. |
+| inspected_in_full | integer | Entries with a recorded full evaluation, including linked repeats. |
+| orders | integer | Formal actions with a settlement recorded in the five years. |
 | penalties_usd | usd | Penalties in these actions. |
 | window_start | date | First day of the five years. |
 | window_end | date | Last day of the five years and day of the file. |
@@ -73,7 +73,7 @@ All 40 rows.
 | Connecticut | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |
 | Florida | 1 | 0 | 1 | 0 | 0 | 1 | 1 | 1749.25 | 2021-12-21 | 2026-12-20 |
 | Kansas | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |
-| Kentucky | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |
+| Kentucky | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |
 | Maine | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |
 | Oregon | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |
 | South Carolina | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0.00 | 2021-12-21 | 2026-12-20 |

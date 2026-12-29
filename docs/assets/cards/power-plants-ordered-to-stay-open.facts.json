@@ -1,0 +1,493 @@
+{
+ "card": "power-plants-ordered-to-stay-open",
+ "files_read": {
+  "data/tables/plants-ordered-to-stay-open.csv": "2011c775526ce1a07106531a3b4c13ba934ead1163f71dd0180f63b27d1b61a8",
+  "data/tables/emergency-power-orders.csv": "846c2483c3ee164a2c7d7987063c124fccc931b33a16fe770af5ae3531155fef",
+  "data/tables/emergency-power-orders-by-year.csv": "4ee0f58b9b0707322aca358f5f2665dcb1de5794ea608721be0bf2b6e3719523"
+ },
+ "texts": [
+  "Emergency orders for power plants",
+  "Eight plants due to close were ordered to stay open, in 38 federal orders",
+  "30",
+  "of the 38 orders were renewals. Counted from May 23, 2025, to Dec. 18, 2026",
+  "Orders for each plant",
+  "J.H. Campbell",
+  "Due to close May 31, 2025",
+  "7",
+  "Eddystone Units 3 and 4",
+  "Due to close May 31, 2025",
+  "7",
+  "Centralia Unit 2",
+  "Due to close December 2025",
+  "5",
+  "R.M. Schahfer Units 17 and 18",
+  "Due to close December 2025",
+  "5",
+  "F.B. Culley Unit 2",
+  "Due to close December 2025",
+  "5",
+  "Craig Unit 1",
+  "Due to close December 2025",
+  "5",
+  "Stanton Unit 1",
+  "Due to close by 2025",
+  "3",
+  "Sherburne County Unit 1",
+  "Due to close Dec. 31, 2026",
+  "1",
+  "Energy Department orders under the Federal Power Act, read Dec. 26, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "plants": {
+   "value": 8,
+   "format": "cwords",
+   "shown": "Eight",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell",
+    "Eddystone Units 3 and 4",
+    "Centralia Unit 2",
+    "R.M. Schahfer Units 17 and 18",
+    "F.B. Culley Unit 2",
+    "Craig Unit 1",
+    "Stanton Unit 1",
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "orders": {
+   "value": 38,
+   "format": "int",
+   "shown": "38",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell",
+    "Eddystone Units 3 and 4",
+    "Centralia Unit 2",
+    "R.M. Schahfer Units 17 and 18",
+    "F.B. Culley Unit 2",
+    "Craig Unit 1",
+    "Stanton Unit 1",
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "sum of orders"
+  },
+  "ren": {
+   "value": 30,
+   "format": "int",
+   "shown": "30",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell",
+    "Eddystone Units 3 and 4",
+    "Centralia Unit 2",
+    "R.M. Schahfer Units 17 and 18",
+    "F.B. Culley Unit 2",
+    "Craig Unit 1",
+    "Stanton Unit 1",
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "sum of renewals"
+  },
+  "day": {
+   "value": "2026-12-18",
+   "format": "date",
+   "shown": "Dec. 18, 2026",
+   "source": "emergency-power-orders",
+   "rows": [
+    "202-26-59",
+    "202-26-58",
+    "202-26-57",
+    "202-26-56",
+    "202-26-55",
+    "202-26-54",
+    "202-26-53",
+    "202-26-52",
+    "202-26-25B",
+    "202-26-51",
+    "202-25-02F",
+    "202-25-01F",
+    "202-26-50",
+    "202-26-49",
+    "202-26-48",
+    "202-26-47",
+    "202-26-46",
+    "202-26-45",
+    "202-26-44",
+    "202-26-43",
+    "202-26-42",
+    "202-26-41",
+    "202-26-40",
+    "202-26-25A",
+    "202-26-39",
+    "202-25-02E",
+    "202-25-01E",
+    "202-26-38",
+    "202-26-37A",
+    "202-26-37",
+    "202-26-36",
+    "202-26-35",
+    "202-26-33A",
+    "202-26-34",
+    "202-26-32A",
+    "202-26-33",
+    "202-26-32",
+    "202-26-31",
+    "202-26-30",
+    "202-26-29",
+    "202-26-28",
+    "202-26-27",
+    "202-26-26",
+    "202-26-25",
+    "202-26-24",
+    "202-26-23",
+    "202-26-22",
+    "202-25-02D",
+    "202-25-01D",
+    "202-26-21",
+    "202-26-20",
+    "202-26-19",
+    "202-26-18",
+    "202-26-17",
+    "202-26-16",
+    "202-25-02C",
+    "202-25-01C",
+    "202-26-15",
+    "202-26-14",
+    "202-26-13",
+    "202-26-12",
+    "202-26-11",
+    "202-26-10",
+    "202-26-09",
+    "202-26-07A",
+    "202-26-03A",
+    "202-26-06A",
+    "202-26-05A",
+    "202-26-02A",
+    "202-26-08",
+    "202-26-07",
+    "202-26-06",
+    "202-26-05",
+    "202-26-04",
+    "202-26-03",
+    "202-26-02",
+    "202-26-01",
+    "202-25-14",
+    "202-25-13",
+    "202-25-12",
+    "202-25-11",
+    "202-25-10",
+    "202-25-09",
+    "202-25-02B",
+    "202-25-01B",
+    "202-25-06A",
+    "202-25-08",
+    "202-25-07",
+    "202-25-02A",
+    "202-25-01A",
+    "202-25-06",
+    "202-25-05",
+    "202-25-04",
+    "202-25-03",
+    "202-25-02",
+    "202-25-01",
+    "202-24-1",
+    "202-23-1",
+    "202-22-4",
+    "202-22-3",
+    "202-22-2 amendment 1",
+    "202-22-1 amendment 2",
+    "202-22-1 amendment 1",
+    "202-22-2",
+    "202-22-1",
+    "202-21-2",
+    "202-21-1",
+    "202-20-2",
+    "202-20-1"
+   ],
+   "arithmetic": "largest of issued"
+  },
+  "first": {
+   "value": "2025-05-23",
+   "format": "date",
+   "shown": "May 23, 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell",
+    "Eddystone Units 3 and 4",
+    "Centralia Unit 2",
+    "R.M. Schahfer Units 17 and 18",
+    "F.B. Culley Unit 2",
+    "Craig Unit 1",
+    "Stanton Unit 1",
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "smallest of first_issued"
+  },
+  "read": {
+   "value": "2026-12-26",
+   "format": "date",
+   "shown": "Dec. 26, 2026",
+   "source": "emergency-power-orders-by-year",
+   "rows": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "arithmetic": "the one value of read_on"
+  },
+  "bar1.label": {
+   "value": "J.H. Campbell",
+   "format": "raw",
+   "shown": "J.H. Campbell",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar1.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"J.H. Campbell\"}"
+  },
+  "bar1.sub": {
+   "value": "Due to close May 31, 2025",
+   "format": "raw",
+   "shown": "Due to close May 31, 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "J.H. Campbell"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar2.label": {
+   "value": "Eddystone Units 3 and 4",
+   "format": "raw",
+   "shown": "Eddystone Units 3 and 4",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Eddystone Units 3 and 4"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar2.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Eddystone Units 3 and 4"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"Eddystone Units 3 and 4\"}"
+  },
+  "bar2.sub": {
+   "value": "Due to close May 31, 2025",
+   "format": "raw",
+   "shown": "Due to close May 31, 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Eddystone Units 3 and 4"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar3.label": {
+   "value": "Centralia Unit 2",
+   "format": "raw",
+   "shown": "Centralia Unit 2",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Centralia Unit 2"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar3.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Centralia Unit 2"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"Centralia Unit 2\"}"
+  },
+  "bar3.sub": {
+   "value": "Due to close December 2025",
+   "format": "raw",
+   "shown": "Due to close December 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Centralia Unit 2"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar4.label": {
+   "value": "R.M. Schahfer Units 17 and 18",
+   "format": "raw",
+   "shown": "R.M. Schahfer Units 17 and 18",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "R.M. Schahfer Units 17 and 18"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar4.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "R.M. Schahfer Units 17 and 18"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"R.M. Schahfer Units 17 and 18\"}"
+  },
+  "bar4.sub": {
+   "value": "Due to close December 2025",
+   "format": "raw",
+   "shown": "Due to close December 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "R.M. Schahfer Units 17 and 18"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar5.label": {
+   "value": "F.B. Culley Unit 2",
+   "format": "raw",
+   "shown": "F.B. Culley Unit 2",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "F.B. Culley Unit 2"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar5.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "F.B. Culley Unit 2"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"F.B. Culley Unit 2\"}"
+  },
+  "bar5.sub": {
+   "value": "Due to close December 2025",
+   "format": "raw",
+   "shown": "Due to close December 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "F.B. Culley Unit 2"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar6.label": {
+   "value": "Craig Unit 1",
+   "format": "raw",
+   "shown": "Craig Unit 1",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Craig Unit 1"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar6.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Craig Unit 1"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"Craig Unit 1\"}"
+  },
+  "bar6.sub": {
+   "value": "Due to close December 2025",
+   "format": "raw",
+   "shown": "Due to close December 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Craig Unit 1"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar7.label": {
+   "value": "Stanton Unit 1",
+   "format": "raw",
+   "shown": "Stanton Unit 1",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Stanton Unit 1"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar7.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Stanton Unit 1"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"Stanton Unit 1\"}"
+  },
+  "bar7.sub": {
+   "value": "Due to close by 2025",
+   "format": "raw",
+   "shown": "Due to close by 2025",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Stanton Unit 1"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "bar8.label": {
+   "value": "Sherburne County Unit 1",
+   "format": "raw",
+   "shown": "Sherburne County Unit 1",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "column plant"
+  },
+  "bar8.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "sum of orders over rows where {\"plant\": \"Sherburne County Unit 1\"}"
+  },
+  "bar8.sub": {
+   "value": "Due to close Dec. 31, 2026",
+   "format": "raw",
+   "shown": "Due to close Dec. 31, 2026",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [
+    "Sherburne County Unit 1"
+   ],
+   "arithmetic": "column closing_label"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "plants-ordered-to-stay-open",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

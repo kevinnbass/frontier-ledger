@@ -1,15 +1,15 @@
 {
  "card": "ai-amendments-to-the-defense-bill",
  "files_read": {
-  "data/tables/defense-bill-house-ai-amendments.csv": "ef921250440a8edd590d43cef24483ef28f90fa1fa0700ef4705deaa1c3f3876",
+  "data/tables/defense-bill-house-ai-amendments.csv": "820557a7727b1cdb2dffe3d5d6e0590d24c9f1da6fa8fe4033afd2a98503a4b3",
   "data/tables/defense-bill-amendments-by-year.csv": "d95637207aa36a7bc8006b30d7ea9672fe5a0b821eaafa45fb1eee7131ca2dde"
  },
  "texts": [
   "AI in the defense bill",
-  "Nine of 43 AI amendments to the defense bill cleared for the House floor",
+  "At least nine of 43 AI amendments were let onto the House floor",
   "21%",
-  "of the AI amendments to the bill for 2027 were let through. Counted by the committee’s short summaries. For amendments on all subjects it was 23%.",
-  "AI amendments filed in the House, by fiscal year of the bill",
+  "of the 43 AI amendments found for 2027 were let through, against 23% on all subjects.",
+  "AI amendments filed in the House, and those let through, as found by fiscal year",
   "Not let through or withdrawn",
   "Let onto the floor",
   "2",
@@ -34,8 +34,8 @@
  "facts": {
   "a27": {
    "value": 9,
-   "format": "cwords",
-   "shown": "Nine",
+   "format": "words",
+   "shown": "nine",
    "source": "defense-bill-house-ai-amendments",
    "rows": [
     "2027-114",

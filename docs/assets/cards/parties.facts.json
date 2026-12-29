@@ -1,22 +1,22 @@
 {
  "card": "parties",
  "files_read": {
-  "data/tables/contributions.csv": "c1c78041a74f02d517da80bc358dcf0115616eec4807748d90bafba8f09faf9f",
-  "data/tables/members.csv": "c06d971adfbe74cbea7ff3edd95911b4e80d4ec0caf8d3eea5a3a9c90def24dc"
+  "data/tables/contributions.csv": "251a43a63ebb016de77fb0b11242008f67655ca76eb6cd02e5ee3b93a358ef3c",
+  "data/tables/members.csv": "96b9de1b64bdce11a28a33ce1ab75bf94b2d032a9a8164c7eda4a18ff200b616"
  },
  "texts": [
   "The party split",
-  "Employees’ gifts split almost evenly by party but reached 127 Democrats, 88 Republicans",
-  "127 of 259",
+  "Employees’ gifts split almost evenly by party but reached 128 Democrats, 88 Republicans",
+  "128 of 259",
   "Democrats with employee contributions in their records",
   "88 of 271",
   "Republicans with employee contributions in their records",
-  "Net employee contributions, $7,447,047.98 in all, by the party of each member’s seat; share of that total",
+  "Net employee contributions, $7,453,215.29 in all, by the party of each member’s seat; share of that total",
   "Democrats",
-  "$3,718,296.01",
+  "$3,719,463.32",
   "49.9%",
   "Republicans",
-  "$3,723,741.97",
+  "$3,728,741.97",
   "50.0%",
   "Independents",
   "$5,010",
@@ -27,9 +27,9 @@
  ],
  "facts": {
   "dem_n": {
-   "value": 127,
+   "value": 128,
    "format": "int",
-   "shown": "127",
+   "shown": "128",
    "source": "contributions",
    "rows": [
     "P000145",
@@ -500,6 +500,8 @@
     "M001196",
     "M001237",
     "P000614",
+    "H001090",
+    "O000174",
     "B001318",
     "B001318",
     "M001111",
@@ -644,6 +646,7 @@
     "V000136",
     "H000273",
     "P000614",
+    "O000174",
     "A000148",
     "C001125",
     "H000273",
@@ -691,6 +694,7 @@
     "B001303",
     "K000389",
     "K000389",
+    "G000604",
     "B001303",
     "H000273",
     "O000174",
@@ -782,10 +786,12 @@
     "W000790",
     "C001063",
     "W000790",
+    "C001066",
     "H001066",
     "M000133",
     "W000790",
     "W000790",
+    "O000173",
     "B001288",
     "B001288",
     "C001131",
@@ -883,6 +889,7 @@
     "G000606",
     "M001163",
     "M000133",
+    "S001208",
     "W000790"
    ],
    "arithmetic": "distinct bioguide over rows where {\"party\": \"D\", \"source\": \"Employees\"}"
@@ -1166,6 +1173,7 @@
     "M001244",
     "M001244",
     "M001244",
+    "S001198",
     "C001098",
     "L000585",
     "L000585",
@@ -2631,6 +2639,7 @@
     "M001244",
     "M001244",
     "S001150",
+    "S001198",
     "C001098",
     "H001047",
     "L000397",
@@ -2765,6 +2774,8 @@
     "M001196",
     "M001237",
     "P000614",
+    "H001090",
+    "O000174",
     "B001318",
     "B001318",
     "G000558",
@@ -2979,6 +2990,7 @@
     "V000136",
     "H000273",
     "P000614",
+    "O000174",
     "A000148",
     "C001125",
     "H000273",
@@ -3058,6 +3070,7 @@
     "B001319",
     "K000389",
     "K000389",
+    "G000604",
     "B001303",
     "B001319",
     "B001321",
@@ -3194,11 +3207,13 @@
     "W000790",
     "C001063",
     "W000790",
+    "C001066",
     "H001066",
     "M000133",
     "H001091",
     "W000790",
     "W000790",
+    "O000173",
     "B001288",
     "B001288",
     "C001131",
@@ -3321,6 +3336,7 @@
     "M001163",
     "M000133",
     "M001242",
+    "S001208",
     "L000577",
     "B001261",
     "W000790"
@@ -4004,6 +4020,7 @@
     "M001244",
     "M001244",
     "S001150",
+    "S001198",
     "C001098",
     "H001047",
     "L000397",
@@ -4138,6 +4155,8 @@
     "M001196",
     "M001237",
     "P000614",
+    "H001090",
+    "O000174",
     "B001318",
     "B001318",
     "G000558",
@@ -4352,6 +4371,7 @@
     "V000136",
     "H000273",
     "P000614",
+    "O000174",
     "A000148",
     "C001125",
     "H000273",
@@ -4431,6 +4451,7 @@
     "B001319",
     "K000389",
     "K000389",
+    "G000604",
     "B001303",
     "B001319",
     "B001321",
@@ -4567,11 +4588,13 @@
     "W000790",
     "C001063",
     "W000790",
+    "C001066",
     "H001066",
     "M000133",
     "H001091",
     "W000790",
     "W000790",
+    "O000173",
     "B001288",
     "B001288",
     "C001131",
@@ -4694,6 +4717,7 @@
     "M001163",
     "M000133",
     "M001242",
+    "S001208",
     "L000577",
     "B001261",
     "W000790"
@@ -5243,9 +5267,9 @@
    "arithmetic": "the one value of roster_date"
   },
   "total": {
-   "value": 7447047.98,
+   "value": 7453215.29,
    "format": "cash",
-   "shown": "$7,447,047.98",
+   "shown": "$7,453,215.29",
    "source": "members",
    "rows": [
     "A000055",
@@ -5785,9 +5809,9 @@
    "arithmetic": "sum of employee_net_usd over rows where null"
   },
   "dem": {
-   "value": 3718296.01,
+   "value": 3719463.32,
    "format": "cash",
-   "shown": "$3,718,296.01",
+   "shown": "$3,719,463.32",
    "source": "members",
    "rows": [
     "A000148",
@@ -6053,7 +6077,7 @@
    "arithmetic": "sum of employee_net_usd where {\"party\": \"D\"}"
   },
   "dem_share": {
-   "value": 0.4992979795465209,
+   "value": 0.49904144389742966,
    "format": "pct1",
    "shown": "49.9%",
    "source": "members",
@@ -6061,9 +6085,9 @@
    "arithmetic": "dem / total"
   },
   "rep": {
-   "value": 3723741.97,
+   "value": 3728741.97,
    "format": "cash",
-   "shown": "$3,723,741.97",
+   "shown": "$3,728,741.97",
    "source": "members",
    "rows": [
     "A000055",
@@ -6341,7 +6365,7 @@
    "arithmetic": "sum of employee_net_usd where {\"party\": \"R\"}"
   },
   "rep_share": {
-   "value": 0.5000292706587343,
+   "value": 0.5002863629879126,
    "format": "pct1",
    "shown": "50.0%",
    "source": "members",
@@ -6361,7 +6385,7 @@
    "arithmetic": "sum of employee_net_usd over the rows no part takes"
   },
   "ind_share": {
-   "value": 0.0006727497947448432,
+   "value": 0.0006721931146577681,
    "format": "pct1",
    "shown": "0.1%",
    "source": "members",

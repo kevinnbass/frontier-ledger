@@ -1,0 +1,1 @@
+window.ledgerPut("ai-copyright-kinds",{"~o":["kind","suits","pending","ended","counted_once"],"n":8,"c":[["Books and other writing","Music","News","Film and video","Pictures","Code","Voices","Other"],["75","30","24","22","11","2","2","6"],["71","27","24","18","11","2","1","1"],["4","3","0","4","0","0","1","5"],["55","30","11","18","11","1","2","6"]]});

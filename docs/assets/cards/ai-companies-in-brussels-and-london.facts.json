@@ -1,0 +1,257 @@
+{
+ "card": "ai-companies-in-brussels-and-london",
+ "files_read": {
+  "data/tables/ai-europe-companies.csv": "31567ae0fd104da9c650c869b8d4f8488fc974806a7dbe5038e1f76a2eebebd2",
+  "data/tables/ai-europe-meeting-files.csv": "5952efc1dd820dda226590341ca19b1c4d4bffb77de6011a8f33b2546de5d40d"
+ },
+ "texts": [
+  "AI companies in Brussels and London",
+  "Google and DeepMind in British technology ministers’ meeting records",
+  "17 of 515",
+  "Entries, January through June 2026 · five also list others",
+  "Entries naming each company, including groups",
+  "Google / DeepMind",
+  "17",
+  "Apple",
+  "7",
+  "Meta",
+  "7",
+  "Anthropic",
+  "6",
+  "Microsoft",
+  "6",
+  "TikTok",
+  "6",
+  "Amazon",
+  "4",
+  "OpenAI",
+  "3",
+  "UK Department for Science, Innovation and Technology · Checked Dec. 28, 2026",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "goog": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Google\"}"
+  },
+  "uk_total": {
+   "value": 515,
+   "format": "int",
+   "shown": "515",
+   "source": "ai-europe-meeting-files",
+   "rows": [
+    "eur-uk-1",
+    "eur-uk-q2-by-content"
+   ],
+   "arithmetic": "sum of included over rows where {\"body\": \"UK\"}"
+  },
+  "year": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "ai-europe-meeting-files",
+   "rows": [
+    "eur-uk-1",
+    "eur-uk-q2-by-content",
+    "eur-office"
+   ],
+   "arithmetic": "the one value of year"
+  },
+  "checkday": {
+   "value": "2026-12-28",
+   "format": "date",
+   "shown": "Dec. 28, 2026",
+   "source": "ai-europe-meeting-files",
+   "rows": [
+    "eur-uk-1",
+    "eur-uk-q2-by-content",
+    "eur-office"
+   ],
+   "arithmetic": "the one value of checked"
+  },
+  "groups": {
+   "value": 5,
+   "format": "words",
+   "shown": "five",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of grouped over rows where {\"firm\": \"Google\"}"
+  },
+  "bar1.label": {
+   "value": "Google / DeepMind",
+   "format": "raw",
+   "shown": "Google / DeepMind",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar1.value": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Google\"}"
+  },
+  "bar2.label": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar2.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Apple\"}"
+  },
+  "bar3.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar3.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Meta\"}"
+  },
+  "bar4.label": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar4.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Anthropic\"}"
+  },
+  "bar5.label": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar5.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Microsoft\"}"
+  },
+  "bar6.label": {
+   "value": "TikTok",
+   "format": "raw",
+   "shown": "TikTok",
+   "source": "ai-europe-companies",
+   "rows": [
+    "TikTok"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar6.value": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-europe-companies",
+   "rows": [
+    "TikTok"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"TikTok\"}"
+  },
+  "bar7.label": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar7.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-europe-companies",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"Amazon\"}"
+  },
+  "bar8.label": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-europe-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column chart_label"
+  },
+  "bar8.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-europe-companies",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "sum of uk over rows where {\"firm\": \"OpenAI\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "ai-europe-companies",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -1,17 +1,17 @@
 {
  "card": "who-backs-ai-bills-in-congress",
  "files_read": {
-  "data/tables/congress-ai-bill-counts.csv": "e064e8dc3526716de49c3facd52788314241785d2c24aba4dad7a9cd07671373",
-  "data/tables/congress-ai-bill-backers.csv": "d883307ab5b8f0654dca544005711f009c3bf534ddae728151f2f286e9902b98"
+  "data/tables/congress-ai-bill-counts.csv": "f1b8ebec51bd4f04b0c45893adc1a194f48f191577f076b08963efef40b0217a",
+  "data/tables/congress-ai-bill-backers.csv": "275855b5705e43617f7abff4a17f4ad12668d71a8ac8ef0a78c255f7f3103123"
  },
  "texts": [
   "Backers of AI bills",
-  "At least 178 of 405 AI bills in this Congress have a named supporter",
-  "178 of 405",
-  "44.0%",
-  "AI bills have a company, union or group named as a supporter",
-  "One dot is one bill. Another 23 have groups only quoted with praise. At least 18 have a named opponent.",
-  "Releases, letters, statements and lobbying reports; bills at congress.gov. Counted Dec. 24, 2026.",
+  "At least 176 of 405 AI measures in Congress have a named supporter",
+  "176 of 405",
+  "43.5%",
+  "measures had a named supporter in the search",
+  "One dot per measure, including resolutions. Another 23 drew praise alone. Opponents appeared for 17 measures.",
+  "Releases, letters, statements and lobbying reports through Dec. 24, 2026. Searches continued the next day.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -25,30 +25,30 @@
    ],
    "arithmetic": "sum of only_praised"
   },
-  "witho": {
-   "value": 18,
+  "opposed": {
+   "value": 17,
    "format": "int",
-   "shown": "18",
+   "shown": "17",
    "source": "congress-ai-bill-counts",
    "rows": [
     "2026-12-24"
    ],
    "arithmetic": "sum of with_opponent"
   },
-  "rn": {
-   "value": 151,
+  "matched": {
+   "value": 156,
    "format": "int",
-   "shown": "151",
+   "shown": "156",
    "source": "congress-ai-bill-counts",
    "rows": [
     "2026-12-24"
    ],
    "arithmetic": "sum of release_no_group"
   },
-  "nr": {
-   "value": 53,
+  "outside": {
+   "value": 50,
    "format": "int",
-   "shown": "53",
+   "shown": "50",
    "source": "congress-ai-bill-counts",
    "rows": [
     "2026-12-24"
@@ -480,9 +480,9 @@
    "arithmetic": "count of rows where {\"nonempty\": \"bill_key\"}"
   },
   "sup.n": {
-   "value": 178,
+   "value": 176,
    "format": "int",
-   "shown": "178",
+   "shown": "176",
    "source": "congress-ai-bill-backers",
    "rows": [
     "us-119-S1748",
@@ -518,7 +518,6 @@
     "us-119-HR9915",
     "us-119-HR7209",
     "us-119-HR8965",
-    "us-119-HR9253",
     "us-119-S4915",
     "us-119-HR9914",
     "us-119-HR10719",
@@ -592,7 +591,6 @@
     "us-119-S3468",
     "us-119-S4378",
     "us-119-S4774",
-    "us-119-S4952",
     "us-119-S5604",
     "us-119-HR8560",
     "us-119-HR9686",
@@ -667,9 +665,9 @@
    "arithmetic": "count of those rows where {\"where\": {\"standing\": \"A group says it supports it\"}}"
   },
   "sup.share": {
-   "value": 0.43950617283950616,
+   "value": 0.4345679012345679,
    "format": "pct1",
-   "shown": "44.0%",
+   "shown": "43.5%",
    "source": "congress-ai-bill-backers",
    "rows": [
     "us-119-S1748",
@@ -705,7 +703,6 @@
     "us-119-HR9915",
     "us-119-HR7209",
     "us-119-HR8965",
-    "us-119-HR9253",
     "us-119-S4915",
     "us-119-HR9914",
     "us-119-HR10719",
@@ -779,7 +776,6 @@
     "us-119-S3468",
     "us-119-S4378",
     "us-119-S4774",
-    "us-119-S4952",
     "us-119-S5604",
     "us-119-HR8560",
     "us-119-HR9686",
@@ -853,10 +849,10 @@
    ],
    "arithmetic": "sup.n / sup.of"
   },
-  "withb": {
-   "value": 178,
+  "backed": {
+   "value": 176,
    "format": "int",
-   "shown": "178",
+   "shown": "176",
    "source": "congress-ai-bill-backers",
    "rows": [
     "us-119-S1748",
@@ -892,7 +888,6 @@
     "us-119-HR9915",
     "us-119-HR7209",
     "us-119-HR8965",
-    "us-119-HR9253",
     "us-119-S4915",
     "us-119-HR9914",
     "us-119-HR10719",
@@ -966,7 +961,6 @@
     "us-119-S3468",
     "us-119-S4378",
     "us-119-S4774",
-    "us-119-S4952",
     "us-119-S5604",
     "us-119-HR8560",
     "us-119-HR9686",

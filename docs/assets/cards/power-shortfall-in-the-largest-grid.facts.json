@@ -1,0 +1,217 @@
+{
+ "card": "power-shortfall-in-the-largest-grid",
+ "files_read": {
+  "data/tables/pjm-capacity-auctions.csv": "5567ec4e8d3421fd91bcbd5e9c8a3c6c0c66f2b71948ab9f978dcbdb0bab32e3"
+ },
+ "texts": [
+  "Power supply and data centers",
+  "New Jersey to Illinois grid sees too little power supply for 2029",
+  "16,313",
+  "megawatts short for June 2029 to May 2030. Reserve 8.0%, target 20.4%. A forecast, not a blackout. PJM report, Dec. 22, 2026",
+  "Megawatts short, by year",
+  "June 2026 to May 2027",
+  "18.9% reserve, target 19.1%",
+  "209",
+  "June 2027 to May 2028",
+  "14.9% reserve, target 20.0%",
+  "6,517",
+  "June 2028 to May 2029",
+  "14.7% reserve, target 20.0%",
+  "6,831",
+  "June 2029 to May 2030",
+  "8.0% reserve, target 20.4%",
+  "16,313",
+  "PJM auction reports.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "y": {
+   "value": "2029-06-01",
+   "format": "year",
+   "shown": "2029",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "the one value of year_start over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "s29": {
+   "value": "16313",
+   "format": "int",
+   "shown": "16,313",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "the one value of gap_whole_mw over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "l29": {
+   "value": "June 2029 to May 2030",
+   "format": "raw",
+   "shown": "June 2029 to May 2030",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "the one value of year_label over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "r29": {
+   "value": "8.0",
+   "format": "raw",
+   "shown": "8.0",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "the one value of reserve_pct over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "t29": {
+   "value": "20.4",
+   "format": "raw",
+   "shown": "20.4",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "the one value of target_pct over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "d29": {
+   "value": "2026-12-22",
+   "format": "date",
+   "shown": "Dec. 22, 2026",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "the one value of report_day over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "bar1.label": {
+   "value": "June 2026 to May 2027",
+   "format": "raw",
+   "shown": "June 2026 to May 2027",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2026/2027"
+   ],
+   "arithmetic": "column year_label"
+  },
+  "bar1.value": {
+   "value": 209,
+   "format": "int",
+   "shown": "209",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2026/2027"
+   ],
+   "arithmetic": "sum of gap_whole_mw over rows where {\"auction\": \"2026/2027\"}"
+  },
+  "bar1.sub": {
+   "value": "18.9% reserve, target 19.1%",
+   "format": "raw",
+   "shown": "18.9% reserve, target 19.1%",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2026/2027"
+   ],
+   "arithmetic": "column reserve_line"
+  },
+  "bar2.label": {
+   "value": "June 2027 to May 2028",
+   "format": "raw",
+   "shown": "June 2027 to May 2028",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2027/2028"
+   ],
+   "arithmetic": "column year_label"
+  },
+  "bar2.value": {
+   "value": 6517,
+   "format": "int",
+   "shown": "6,517",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2027/2028"
+   ],
+   "arithmetic": "sum of gap_whole_mw over rows where {\"auction\": \"2027/2028\"}"
+  },
+  "bar2.sub": {
+   "value": "14.9% reserve, target 20.0%",
+   "format": "raw",
+   "shown": "14.9% reserve, target 20.0%",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2027/2028"
+   ],
+   "arithmetic": "column reserve_line"
+  },
+  "bar3.label": {
+   "value": "June 2028 to May 2029",
+   "format": "raw",
+   "shown": "June 2028 to May 2029",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2028/2029"
+   ],
+   "arithmetic": "column year_label"
+  },
+  "bar3.value": {
+   "value": 6831,
+   "format": "int",
+   "shown": "6,831",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2028/2029"
+   ],
+   "arithmetic": "sum of gap_whole_mw over rows where {\"auction\": \"2028/2029\"}"
+  },
+  "bar3.sub": {
+   "value": "14.7% reserve, target 20.0%",
+   "format": "raw",
+   "shown": "14.7% reserve, target 20.0%",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2028/2029"
+   ],
+   "arithmetic": "column reserve_line"
+  },
+  "bar4.label": {
+   "value": "June 2029 to May 2030",
+   "format": "raw",
+   "shown": "June 2029 to May 2030",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "column year_label"
+  },
+  "bar4.value": {
+   "value": 16313,
+   "format": "int",
+   "shown": "16,313",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "sum of gap_whole_mw over rows where {\"auction\": \"2029/2030\"}"
+  },
+  "bar4.sub": {
+   "value": "8.0% reserve, target 20.4%",
+   "format": "raw",
+   "shown": "8.0% reserve, target 20.4%",
+   "source": "pjm-capacity-auctions",
+   "rows": [
+    "2029/2030"
+   ],
+   "arithmetic": "column reserve_line"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "pjm-capacity-auctions",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

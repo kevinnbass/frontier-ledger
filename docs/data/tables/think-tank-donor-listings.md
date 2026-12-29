@@ -29,7 +29,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | kind | string | Policy institute or Governors’ association. |
 | listed_by | string | Who prints the list. |
 | company | string | Company the entry counts for. |
-| printed_name | string | Name as printed. |
+| printed_name | string | Name as printed. At Resources for the Future a star marks a Business Leadership Council member. |
 | printed_range | string | Range or amount as printed, or the tier at the governors’ association. |
 | list_period | string | Time the list covers. |
 | list_url | url | Page or report that prints the entry. |
@@ -111,8 +111,8 @@ All 95 rows.
 | hudson-2 | hudson | Policy institute | Hudson Institute | Google | Google LLC | $100,000+ | 2025 | https://s3.us-east-1.amazonaws.com/media.hudson.org/050426_2025_Hudson_AR_Final_Web_Singles.pdf |  | 2026-12-25 |
 | hudson-3 | hudson | Policy institute | Hudson Institute | Palantir | Palantir Technologies Inc. | $100,000+ | 2025 | https://s3.us-east-1.amazonaws.com/media.hudson.org/050426_2025_Hudson_AR_Final_Web_Singles.pdf |  | 2026-12-25 |
 | hudson-4 | hudson | Policy institute | Hudson Institute | Meta | META Platforms Inc. | $50,000 –$100,000 | 2025 | https://s3.us-east-1.amazonaws.com/media.hudson.org/050426_2025_Hudson_AR_Final_Web_Singles.pdf |  | 2026-12-25 |
-| rff-1 | rff | Policy institute | Resources for the Future | Amazon | Amazon | Listed, no amount printed | No year printed | https://www.rff.org/donate/our-supporters/ |  | 2026-12-25 |
-| rff-2 | rff | Policy institute | Resources for the Future | Microsoft | Microsoft Corporation | Listed, no amount printed | No year printed | https://www.rff.org/donate/our-supporters/ |  | 2026-12-25 |
+| rff-1 | rff | Policy institute | Resources for the Future | Amazon | Amazon* | Listed, no amount printed | No year printed | https://www.rff.org/donate/our-supporters/ |  | 2026-12-25 |
+| rff-2 | rff | Policy institute | Resources for the Future | Microsoft | Microsoft Corporation* | Listed, no amount printed | No year printed | https://www.rff.org/donate/our-supporters/ |  | 2026-12-25 |
 | stimson-1 | stimson | Policy institute | Stimson Center | Microsoft | Microsoft Corporation | $330,000.00 | 2025 | https://www.stimson.org/about/transparency/funding-sources/ |  | 2026-12-25 |
 | stimson-2 | stimson | Policy institute | Stimson Center | Amazon | Amazon | $200,000.00 | 2025 | https://www.stimson.org/about/transparency/funding-sources/ |  | 2026-12-25 |
 | stimson-3 | stimson | Policy institute | Stimson Center | Nvidia | NVIDIA | $50,000.00 | 2025 | https://www.stimson.org/about/transparency/funding-sources/ |  | 2026-12-25 |

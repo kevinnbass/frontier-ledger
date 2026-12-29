@@ -2,11 +2,11 @@
 
 Table `congress-ai-bill-statements` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One statement of an organization on one AI bill of the 119th Congress.
+One row is: One record of a group’s words on a measure. A document may recur.
 
 Note: Holds the organizations of congress-ai-bill-groups only. No side is a comment, a list of concerns or support for one part.
 
-- Rows: 1811
+- Rows: 1816
 - CSV: [congress-ai-bill-statements.csv](congress-ai-bill-statements.csv)
 - Key: `row_key`
 - Shown on the site at: `#/analysis/who-backs-ai-bills-in-congress`
@@ -16,8 +16,8 @@ Note: Holds the organizations of congress-ai-bill-groups only. No side is a comm
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| organization | congress-ai-bill-groups | organization | 1811 | 0 |
-| bill_key | congress-ai-bill-backers | bill_key | 1811 | 0 |
+| organization | congress-ai-bill-groups | organization | 1815 | 1 |
+| bill_key | congress-ai-bill-backers | bill_key | 1816 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -40,7 +40,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 1811 rows. The whole table is the CSV.
+First 20 of 1816 rows. The whole table is the CSV.
 
 | row_key | organization | printed_name | measure_key | bill | title | bill_key | day | counted_as | words | record | document_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

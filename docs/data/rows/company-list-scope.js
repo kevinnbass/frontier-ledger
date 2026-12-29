@@ -1,0 +1,1 @@
+window.ledgerPut("company-list-scope",[{"key":"edition","checked":"2026-12-28","statute":"1260H","rule":"805","procurement":"2026-06-30","through_goods":"2027-06-30","first_year":"2025","prior_month":"January 2025","old_case":"2024","provision":"4663"}]);

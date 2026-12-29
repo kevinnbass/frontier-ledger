@@ -1,0 +1,546 @@
+{
+ "card": "what-chatbots-told-congress",
+ "files_read": {
+  "data/tables/chatbots-in-congress.csv": "ebd5f2a46988563e5cb368b64ee01a2ee370c4af53fc9b5483e039d42dfb4efd"
+ },
+ "texts": [
+  "Chatbots in Congress",
+  "At least 19 members of Congress told hearings what chatbots answered, wrote or drew",
+  "27",
+  "hearings with such an account, from 12 House members and 7 senators",
+  "Member",
+  "Chatbot",
+  "What for",
+  "Nancy Mace",
+  "ChatGPT",
+  "An opening statement",
+  "Amy Klobuchar",
+  "ChatGPT",
+  "A tweet about a polling place",
+  "Glenn Ivey",
+  "ChatGPT",
+  "A sermon “by” Martin Luther King",
+  "Bill Huizenga",
+  "ChatGPT",
+  "A question for witnesses",
+  "Ro Khanna",
+  "ChatGPT",
+  "What to fight China with",
+  "Ted Cruz",
+  "ChatGPT",
+  "A poster on the Moon race",
+  "Mark Alford",
+  "Grok",
+  "The hottest wing sauce",
+  "Angus S. King, Jr.",
+  "Claude",
+  "AI’s share of new power demand",
+  "Printed hearings, Nov. 1, 2022 through Dec. 9, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "members": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace",
+    "blumenthal",
+    "blackburn",
+    "klobuchar",
+    "issa",
+    "mccormick",
+    "bentz",
+    "coons",
+    "blumenthal-july",
+    "king-energy",
+    "blumenthal-sept",
+    "lieu",
+    "king-intelligence",
+    "klobuchar-sept",
+    "blumenthal-nov",
+    "gimenez",
+    "plaskett",
+    "klobuchar-march",
+    "ivey",
+    "coons-again",
+    "huizenga",
+    "king-service",
+    "khanna",
+    "hill",
+    "king-va",
+    "cruz",
+    "alford",
+    "schmitt",
+    "king-grid"
+   ],
+   "arithmetic": "distinct bioguide over rows where {\"counted\": \"yes\"}"
+  },
+  "hearings": {
+   "value": 27,
+   "format": "int",
+   "shown": "27",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace",
+    "blumenthal",
+    "blackburn",
+    "klobuchar",
+    "issa",
+    "mccormick",
+    "bentz",
+    "coons",
+    "blumenthal-july",
+    "king-energy",
+    "blumenthal-sept",
+    "lieu",
+    "king-intelligence",
+    "klobuchar-sept",
+    "blumenthal-nov",
+    "gimenez",
+    "plaskett",
+    "klobuchar-march",
+    "ivey",
+    "coons-again",
+    "huizenga",
+    "king-service",
+    "khanna",
+    "hill",
+    "king-va",
+    "cruz",
+    "alford",
+    "schmitt",
+    "king-grid"
+   ],
+   "arithmetic": "distinct document over rows where {\"counted\": \"yes\"}"
+  },
+  "house": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace",
+    "issa",
+    "mccormick",
+    "bentz",
+    "lieu",
+    "gimenez",
+    "plaskett",
+    "ivey",
+    "huizenga",
+    "khanna",
+    "hill",
+    "alford"
+   ],
+   "arithmetic": "distinct bioguide over rows where {\"counted\": \"yes\", \"chamber\": \"House\"}"
+  },
+  "senate": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "blumenthal",
+    "blackburn",
+    "klobuchar",
+    "coons",
+    "blumenthal-july",
+    "king-energy",
+    "blumenthal-sept",
+    "king-intelligence",
+    "klobuchar-sept",
+    "blumenthal-nov",
+    "klobuchar-march",
+    "coons-again",
+    "king-service",
+    "king-va",
+    "cruz",
+    "schmitt",
+    "king-grid"
+   ],
+   "arithmetic": "distinct bioguide over rows where {\"counted\": \"yes\", \"chamber\": \"Senate\"}"
+  },
+  "since": {
+   "value": "2022-11-01",
+   "format": "date",
+   "shown": "Nov. 1, 2022",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace",
+    "schweikert",
+    "blumenthal",
+    "blackburn",
+    "klobuchar",
+    "hirono",
+    "issa",
+    "mccormick",
+    "bentz",
+    "coons",
+    "blumenthal-july",
+    "king-energy",
+    "blumenthal-sept",
+    "lieu-energy",
+    "khanna-speech",
+    "lieu",
+    "king-intelligence",
+    "klobuchar-sept",
+    "johnson",
+    "blumenthal-nov",
+    "gimenez",
+    "blackburn-screen",
+    "plaskett",
+    "obernolte",
+    "klobuchar-march",
+    "tillis",
+    "gaetz",
+    "ivey",
+    "coons-again",
+    "massie",
+    "huizenga",
+    "king-service",
+    "khanna",
+    "schatz",
+    "hill",
+    "king-va",
+    "vargas-housing",
+    "king-space",
+    "lalota",
+    "cruz",
+    "alford",
+    "crane",
+    "king-batteries",
+    "schmitt",
+    "blunt-rochester",
+    "mcguire",
+    "foster",
+    "sherman",
+    "vargas",
+    "mullin",
+    "sanders",
+    "king-grid",
+    "donfried-bills",
+    "donfried-test",
+    "donfried",
+    "griffith",
+    "donfried-letter",
+    "murphy",
+    "johnson-texas",
+    "subramanyam",
+    "schweikert-house"
+   ],
+   "arithmetic": "the one value of since"
+  },
+  "hearing_through": {
+   "value": "2026-12-09",
+   "format": "date",
+   "shown": "Dec. 9, 2026",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace",
+    "schweikert",
+    "blumenthal",
+    "blackburn",
+    "klobuchar",
+    "hirono",
+    "issa",
+    "mccormick",
+    "bentz",
+    "coons",
+    "blumenthal-july",
+    "king-energy",
+    "blumenthal-sept",
+    "lieu-energy",
+    "khanna-speech",
+    "lieu",
+    "king-intelligence",
+    "klobuchar-sept",
+    "johnson",
+    "blumenthal-nov",
+    "gimenez",
+    "blackburn-screen",
+    "plaskett",
+    "obernolte",
+    "klobuchar-march",
+    "tillis",
+    "gaetz",
+    "ivey",
+    "coons-again",
+    "massie",
+    "huizenga",
+    "king-service",
+    "khanna",
+    "schatz",
+    "hill",
+    "king-va",
+    "vargas-housing",
+    "king-space",
+    "lalota",
+    "cruz",
+    "alford",
+    "crane",
+    "king-batteries",
+    "schmitt",
+    "blunt-rochester",
+    "mcguire",
+    "foster",
+    "sherman",
+    "vargas",
+    "mullin",
+    "sanders",
+    "king-grid",
+    "donfried-bills",
+    "donfried-test",
+    "donfried",
+    "griffith",
+    "donfried-letter",
+    "murphy",
+    "johnson-texas",
+    "subramanyam",
+    "schweikert-house"
+   ],
+   "arithmetic": "the one value of hearing_through"
+  },
+  "r1.speaker": {
+   "value": "Nancy Mace",
+   "format": "raw",
+   "shown": "Nancy Mace",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace"
+   ],
+   "arithmetic": "column speaker of row 1 in the table's order"
+  },
+  "r1.chatbot": {
+   "value": "ChatGPT",
+   "format": "raw",
+   "shown": "ChatGPT",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace"
+   ],
+   "arithmetic": "column chatbot of row 1 in the table's order"
+  },
+  "r1.card": {
+   "value": "An opening statement",
+   "format": "raw",
+   "shown": "An opening statement",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "mace"
+   ],
+   "arithmetic": "column card of row 1 in the table's order"
+  },
+  "r2.speaker": {
+   "value": "Amy Klobuchar",
+   "format": "raw",
+   "shown": "Amy Klobuchar",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "klobuchar"
+   ],
+   "arithmetic": "column speaker of row 2 in the table's order"
+  },
+  "r2.chatbot": {
+   "value": "ChatGPT",
+   "format": "raw",
+   "shown": "ChatGPT",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "klobuchar"
+   ],
+   "arithmetic": "column chatbot of row 2 in the table's order"
+  },
+  "r2.card": {
+   "value": "A tweet about a polling place",
+   "format": "raw",
+   "shown": "A tweet about a polling place",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "klobuchar"
+   ],
+   "arithmetic": "column card of row 2 in the table's order"
+  },
+  "r3.speaker": {
+   "value": "Glenn Ivey",
+   "format": "raw",
+   "shown": "Glenn Ivey",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "ivey"
+   ],
+   "arithmetic": "column speaker of row 3 in the table's order"
+  },
+  "r3.chatbot": {
+   "value": "ChatGPT",
+   "format": "raw",
+   "shown": "ChatGPT",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "ivey"
+   ],
+   "arithmetic": "column chatbot of row 3 in the table's order"
+  },
+  "r3.card": {
+   "value": "A sermon “by” Martin Luther King",
+   "format": "raw",
+   "shown": "A sermon “by” Martin Luther King",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "ivey"
+   ],
+   "arithmetic": "column card of row 3 in the table's order"
+  },
+  "r4.speaker": {
+   "value": "Bill Huizenga",
+   "format": "raw",
+   "shown": "Bill Huizenga",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "huizenga"
+   ],
+   "arithmetic": "column speaker of row 4 in the table's order"
+  },
+  "r4.chatbot": {
+   "value": "ChatGPT",
+   "format": "raw",
+   "shown": "ChatGPT",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "huizenga"
+   ],
+   "arithmetic": "column chatbot of row 4 in the table's order"
+  },
+  "r4.card": {
+   "value": "A question for witnesses",
+   "format": "raw",
+   "shown": "A question for witnesses",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "huizenga"
+   ],
+   "arithmetic": "column card of row 4 in the table's order"
+  },
+  "r5.speaker": {
+   "value": "Ro Khanna",
+   "format": "raw",
+   "shown": "Ro Khanna",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "khanna"
+   ],
+   "arithmetic": "column speaker of row 5 in the table's order"
+  },
+  "r5.chatbot": {
+   "value": "ChatGPT",
+   "format": "raw",
+   "shown": "ChatGPT",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "khanna"
+   ],
+   "arithmetic": "column chatbot of row 5 in the table's order"
+  },
+  "r5.card": {
+   "value": "What to fight China with",
+   "format": "raw",
+   "shown": "What to fight China with",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "khanna"
+   ],
+   "arithmetic": "column card of row 5 in the table's order"
+  },
+  "r6.speaker": {
+   "value": "Ted Cruz",
+   "format": "raw",
+   "shown": "Ted Cruz",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "cruz"
+   ],
+   "arithmetic": "column speaker of row 6 in the table's order"
+  },
+  "r6.chatbot": {
+   "value": "ChatGPT",
+   "format": "raw",
+   "shown": "ChatGPT",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "cruz"
+   ],
+   "arithmetic": "column chatbot of row 6 in the table's order"
+  },
+  "r6.card": {
+   "value": "A poster on the Moon race",
+   "format": "raw",
+   "shown": "A poster on the Moon race",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "cruz"
+   ],
+   "arithmetic": "column card of row 6 in the table's order"
+  },
+  "r7.speaker": {
+   "value": "Mark Alford",
+   "format": "raw",
+   "shown": "Mark Alford",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "alford"
+   ],
+   "arithmetic": "column speaker of row 7 in the table's order"
+  },
+  "r7.chatbot": {
+   "value": "Grok",
+   "format": "raw",
+   "shown": "Grok",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "alford"
+   ],
+   "arithmetic": "column chatbot of row 7 in the table's order"
+  },
+  "r7.card": {
+   "value": "The hottest wing sauce",
+   "format": "raw",
+   "shown": "The hottest wing sauce",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "alford"
+   ],
+   "arithmetic": "column card of row 7 in the table's order"
+  },
+  "r8.speaker": {
+   "value": "Angus S. King, Jr.",
+   "format": "raw",
+   "shown": "Angus S. King, Jr.",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "king-grid"
+   ],
+   "arithmetic": "column speaker of row 8 in the table's order"
+  },
+  "r8.chatbot": {
+   "value": "Claude",
+   "format": "raw",
+   "shown": "Claude",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "king-grid"
+   ],
+   "arithmetic": "column chatbot of row 8 in the table's order"
+  },
+  "r8.card": {
+   "value": "AI’s share of new power demand",
+   "format": "raw",
+   "shown": "AI’s share of new power demand",
+   "source": "chatbots-in-congress",
+   "rows": [
+    "king-grid"
+   ],
+   "arithmetic": "column card of row 8 in the table's order"
+  }
+ }
+}

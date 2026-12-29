@@ -1,7 +1,8 @@
 'use strict';
 // Missing under an index.html kept from before this edition (rows.js, first lines)
 if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);bringAdded();}
-// The front page: Anthropic and its network, in screens, one point a screen. Every number comes from the code that the section's own page uses.
+// Two pages: the front page of the site (frontPage), and Anthropic and its network in screens, one point a screen (anthropicPage). Every number comes from the
+// code that the section's own page uses.
 const frontAmount=s=>{const [,n,unit]=s.match(/^(\S+)(?: (.+))?$/);return esc(n)+(unit?`<span> ${esc(unit)}</span>`:'');};
 // A figure with the number (data-figure names it for the checks), the words under it, and beside it the tiny bar graph of its series, if it has one.
 const frontNumber=([key,value,words,graph='',cls=''])=>`<div class="${graph?'has-spark '+cls:''}"><div><strong data-figure="${key}">${frontAmount(value)}</strong><p>${esc(words)}</p></div>${graph}</div>`;
@@ -86,20 +87,33 @@ const frontOpen=s=>anchor(href(s.open),'Open the records'+icon('next',15)+`<span
 const frontScreen=s=>s.sweep?`<section class="front-screen front-sweep" id="front-${s.id}"><div class="wrap"><div class="front-text"><h2 class="eyebrow">${esc(s.label)}</h2>${sweepBlock()}${frontOpen(s)}</div></div></section>`:
   `<section class="front-screen${s.figure?'':' front-wide'}" id="front-${s.id}"><div class="wrap"><div class="front-text"><h2 class="eyebrow">${esc(s.label)}</h2><div class="front-numbers">${s.numbers.map(frontNumber).join('')}</div>
   <p class="front-say">${esc(s.say)}</p>${frontOpen(s)}</div>${s.figure||''}</div></section>`;
-const frontSections=()=>[['congress','Congress','Capitol Ledger'],['government','Government','Who moved between'],['safety','AI safety','Who pays for the work'],['people','People','One page each'],['organizations','Organizations','Who they are'],['analysis','Analysis','Stories from the filings']];
-function frontPage(){
+// Anthropic and its network: the study this site began with, whole. Until Dec. 28, 2026 it was the front page.
+function anthropicPage(){
   setTitle('Anthropic and its network');
-  return `<section class="hero front-hero"><div class="wrap hero-main">
-    <div class="hero-content"><h1>Frontier<br>Ledger</h1>
-      <p>Public records on Anthropic and its network of organizations in Washington: the money, the people and the rules, each line with its source.</p>
-      <button class="search-open" data-action="search">${icon('search',22)}<span>Search people, committees and organizations</span><kbd>/</kbd></button>
-    </div>
-    <div class="hero-image"><img alt="" src="${localAsset('capitol.webp')}" width="1536" height="1024" fetchpriority="high"></div></div></section>
-    <nav class="wrap deep-links front-sections" aria-label="Sections">${frontSections().map(([path,title,sub])=>anchor(href(path),`<strong>${esc(title)}</strong><small>${esc(sub)}</small>`)).join('')}</nav>
-    ${briefsNewest('wrap')}
-    ${frontScreens().map(frontScreen).join('')}
+  return container(headline('Companies','Anthropic and its network','Public records on Anthropic and its network of organizations in Washington: the money, the people and the rules, each line with its source.',[link('ledger','Gifts on record','btn primary')])+
+      `<nav class="linkset" aria-label="On this page">${frontScreens().map(x=>`<button type="button" class="textlink" data-action="jump" data-key="front-${x.id}">${esc(x.label)}</button>`).join('')}</nav>`)+
+    frontScreens().map(frontScreen).join('')+`
     <section class="front-screen front-checks" id="front-checks"><div class="wrap"><h2 class="eyebrow">How it is checked</h2>
       <ul><li>Records link to the filings and pages they come from.</li><li>Each new section is checked a second time against its sources before it goes out.</li><li>Every table can be downloaded.</li></ul>
       <p class="front-say">A record is not an allegation, and a contribution alone cannot establish influence.</p>
       ${links([link('methodology','Methodology','btn subtle'),link('kinds','Records in full','btn subtle'),link('data','Download data','btn subtle')],'actions')}</div></section>`;
+}
+// The front page of the whole site: what it is, a search, my state and my member, one finding a subject, the subjects, what is new, what was wrong.
+const correctionsMade=()=>heldFacts()?.corrections??(data.corrections||[]).length;
+function frontPage(){
+  setTitle('Public records on frontier AI');
+  const asked=picked(frontPicks.ask,6),shown=menu.map(m=>[m,picked(frontPicks.front[m.key]||[],1)[0]||(findingsOf(m).find(f=>f.brief&&f.brief.card)||{}).brief]).filter(([,b])=>b),wrong=correctionsMade();
+  return `<section class="hero home-hero"><div class="wrap hero-main"><div class="hero-content"><h1>Frontier Ledger</h1>
+      <p>Who pays, who lobbies and who decides on artificial intelligence in the United States, from public records. Every number leads to its source.</p>
+      <button class="search-open" data-action="search">${icon('search',22)}<span>Ask a question or type a name</span><kbd>/</kbd></button></div>
+    <div class="hero-image"><img alt="" src="${localAsset('capitol.webp')}" width="1536" height="1024" fetchpriority="high"></div></div></section>
+  <div class="wrap home">
+    <section class="home-start" aria-label="Start here"><div class="home-mine"><h2>Look up your own</h2>${stateSelect()}${memberSelect()}</div>
+      <div class="home-asked"><h2>Questions people ask</h2><ul>${asked.map(b=>`<li>${link('analysis/'+b.slug,b.question,'textlink')}</li>`).join('')}</ul></div></section>
+    <section>${band('What the records show',link('analysis','All '+count(findings().length)+' findings','textlink'))}<div class="find-cards">${shown.map(([m,b])=>findingCard({slug:b.slug,brief:b,headline:b.headline},m.label)).join('')}</div></section>
+    <section>${band('Every subject')}${subjectTiles()}</section>
+    ${briefsNewest()}
+    <section class="home-honest">${band('How far you can trust this')}<div><p>${link('updates','What we got wrong','textlink')}${wrong?': '+wordCount(wrong,'statement')+' on this site '+(wrong===1?'was':'were')+' wrong or left out something that mattered. Each is listed with the old words and the new ones.':''}</p>
+      <p>${link('methodology','How this is made','textlink')}: the sources, the counting rules and their limits. A record is not an allegation, and a contribution alone cannot establish influence.</p>
+      <p>${link('data','Download the data','textlink')}: every table on this site, for people and for programs.</p></div></section></div>`;
 }

@@ -1,0 +1,308 @@
+{
+ "card": "home-power-prices-and-data-centers",
+ "files_read": {
+  "data/tables/home-power-prices-by-state.csv": "6721d88e4ce2f71de27c503b3027e489a6f74fe41f18137f9f73f14a14db5d90",
+  "data/tables/home-power-and-data-centers.csv": "470ceb798e164b543e1cce012b1d056c7140aee546e5fd216a4630d4485effc4",
+  "data/tables/power-use-by-state-and-year.csv": "1db2b78439edee8e4c9ed3e05f8658639082e2d64674e5d5792ec31c21105ec5"
+ },
+ "texts": [
+  "Electricity and data centers",
+  "Power for homes outran other prices. Washington, D.C., saw the largest rise",
+  "39%",
+  "more for a kilowatt-hour at home in the 12 months to Oct. 31, 2026, than in 2019. Prices in general rose 30%",
+  "Rise since 2019: the largest, the U.S. and the smallest",
+  "Washington, D.C.",
+  "13.05 to 24.82 cents",
+  "90%",
+  "Maine",
+  "17.70 to 30.14 cents",
+  "70%",
+  "California",
+  "19.14 to 32.18 cents",
+  "68%",
+  "United States",
+  "12.98 to 18.10 cents",
+  "39%",
+  "Alaska",
+  "22.72 to 27.14 cents",
+  "19%",
+  "Iowa",
+  "12.40 to 14.31 cents",
+  "15%",
+  "Nevada",
+  "11.97 to 13.45 cents",
+  "12%",
+  "Energy Information Administration, Bureau of Labor Statistics.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "us": {
+   "value": "39%",
+   "format": "raw",
+   "shown": "39%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "US"
+   ],
+   "arithmetic": "the one value of rise_shown over rows where {\"code\": \"US\"}"
+  },
+  "gen": {
+   "value": "30%",
+   "format": "raw",
+   "shown": "30%",
+   "source": "home-power-and-data-centers",
+   "rows": [
+    "share-high-2019"
+   ],
+   "arithmetic": "the one value of general_rise_shown over rows where {\"row_id\": \"share-high-2019\"}"
+  },
+  "last": {
+   "value": "2026-10-31",
+   "format": "date",
+   "shown": "Oct. 31, 2026",
+   "source": "power-use-by-state-and-year",
+   "rows": [
+    "US-2026"
+   ],
+   "arithmetic": "the one value of year_end over rows where {\"row_id\": \"US-2026\"}"
+  },
+  "y": {
+   "value": "2019-10-31",
+   "format": "year",
+   "shown": "2019",
+   "source": "power-use-by-state-and-year",
+   "rows": [
+    "US-2019"
+   ],
+   "arithmetic": "the one value of year_end over rows where {\"row_id\": \"US-2019\"}"
+  },
+  "months": {
+   "value": "12",
+   "format": "raw",
+   "shown": "12",
+   "source": "power-use-by-state-and-year",
+   "rows": [
+    "US-2026"
+   ],
+   "arithmetic": "the one value of months_counted over rows where {\"row_id\": \"US-2026\"}"
+  },
+  "bar1.label": {
+   "value": "Washington, D.C.",
+   "format": "raw",
+   "shown": "Washington, D.C.",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "DC"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar1.value": {
+   "value": 0.9017,
+   "format": "pct0",
+   "shown": "90%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "DC"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"DC\"}"
+  },
+  "bar1.sub": {
+   "value": "13.05 to 24.82 cents",
+   "format": "raw",
+   "shown": "13.05 to 24.82 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "DC"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "bar2.label": {
+   "value": "Maine",
+   "format": "raw",
+   "shown": "Maine",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "ME"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar2.value": {
+   "value": 0.7029,
+   "format": "pct0",
+   "shown": "70%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "ME"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"ME\"}"
+  },
+  "bar2.sub": {
+   "value": "17.70 to 30.14 cents",
+   "format": "raw",
+   "shown": "17.70 to 30.14 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "ME"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "bar3.label": {
+   "value": "California",
+   "format": "raw",
+   "shown": "California",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "CA"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar3.value": {
+   "value": 0.6813,
+   "format": "pct0",
+   "shown": "68%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "CA"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"CA\"}"
+  },
+  "bar3.sub": {
+   "value": "19.14 to 32.18 cents",
+   "format": "raw",
+   "shown": "19.14 to 32.18 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "CA"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "bar4.label": {
+   "value": "United States",
+   "format": "raw",
+   "shown": "United States",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "US"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar4.value": {
+   "value": 0.3942,
+   "format": "pct0",
+   "shown": "39%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "US"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"US\"}"
+  },
+  "bar4.sub": {
+   "value": "12.98 to 18.10 cents",
+   "format": "raw",
+   "shown": "12.98 to 18.10 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "US"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "bar5.label": {
+   "value": "Alaska",
+   "format": "raw",
+   "shown": "Alaska",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "AK"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar5.value": {
+   "value": 0.1949,
+   "format": "pct0",
+   "shown": "19%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "AK"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"AK\"}"
+  },
+  "bar5.sub": {
+   "value": "22.72 to 27.14 cents",
+   "format": "raw",
+   "shown": "22.72 to 27.14 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "AK"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "bar6.label": {
+   "value": "Iowa",
+   "format": "raw",
+   "shown": "Iowa",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "IA"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar6.value": {
+   "value": 0.1538,
+   "format": "pct0",
+   "shown": "15%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "IA"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"IA\"}"
+  },
+  "bar6.sub": {
+   "value": "12.40 to 14.31 cents",
+   "format": "raw",
+   "shown": "12.40 to 14.31 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "IA"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "bar7.label": {
+   "value": "Nevada",
+   "format": "raw",
+   "shown": "Nevada",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "NV"
+   ],
+   "arithmetic": "column place"
+  },
+  "bar7.value": {
+   "value": 0.1234,
+   "format": "pct0",
+   "shown": "12%",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "NV"
+   ],
+   "arithmetic": "sum of rise_fraction over rows where {\"code\": \"NV\"}"
+  },
+  "bar7.sub": {
+   "value": "11.97 to 13.45 cents",
+   "format": "raw",
+   "shown": "11.97 to 13.45 cents",
+   "source": "home-power-prices-by-state",
+   "rows": [
+    "NV"
+   ],
+   "arithmetic": "column price_line"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "home-power-prices-by-state",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

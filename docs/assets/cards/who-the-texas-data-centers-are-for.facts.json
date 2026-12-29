@@ -1,0 +1,162 @@
+{
+ "card": "who-the-texas-data-centers-are-for",
+ "files_read": {
+  "data/tables/texas-grid-customers.csv": "59079133fa77149489b7b3a77f96bdea949b4543472e2a64de36807c0e0d2831",
+  "data/tables/texas-grid-survey.csv": "84fd33f80542cf29083bcb302d3c0ad34334cd9ee711bef73d6cae4fd6973541"
+ },
+ "texts": [
+  "Data centers and the Texas grid",
+  "Most data centers asking to join the Texas grid had no customer yet",
+  "286 of 429",
+  "sites said by Oct. 20, 2026, that they had no customer for their computers. Together all sites ask for 177.4 gigawatts.",
+  "Sites by their own answer",
+  "No customer",
+  "286",
+  "Customers for a part",
+  "39",
+  "Customers for all of it",
+  "104",
+  "Texas grid operator ERCOT, survey published Dec. 10, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "none": {
+   "value": 286,
+   "format": "int",
+   "shown": "286",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No"
+   ],
+   "arithmetic": "sum of sites over rows where {\"answer\": \"No\"}"
+  },
+  "of": {
+   "value": 429,
+   "format": "int",
+   "shown": "429",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No",
+    "Partially",
+    "Yes"
+   ],
+   "arithmetic": "sum of sites"
+  },
+  "cut": {
+   "value": "2026-10-20",
+   "format": "date",
+   "shown": "Oct. 20, 2026",
+   "source": "texas-grid-survey",
+   "rows": [
+    "counted"
+   ],
+   "arithmetic": "the one value of day over rows where {\"number_id\": \"counted\"}"
+  },
+  "power": {
+   "value": "177.4 gigawatts",
+   "format": "raw",
+   "shown": "177.4 gigawatts",
+   "source": "texas-grid-survey",
+   "rows": [
+    "power"
+   ],
+   "arithmetic": "the one value of shown over rows where {\"number_id\": \"power\"}"
+  },
+  "pub": {
+   "value": "2026-12-10",
+   "format": "date",
+   "shown": "Dec. 10, 2026",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No",
+    "Partially",
+    "Yes"
+   ],
+   "arithmetic": "the one value of published"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No",
+    "Partially",
+    "Yes"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "total": {
+   "value": 429,
+   "format": "int",
+   "shown": "429",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No",
+    "Partially",
+    "Yes"
+   ],
+   "arithmetic": "sum of sites over all rows"
+  },
+  "bar1.label": {
+   "value": "No customer",
+   "format": "raw",
+   "shown": "No customer",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No"
+   ],
+   "arithmetic": "column label of rank 1 in the order the spec gives"
+  },
+  "bar1.value": {
+   "value": 286,
+   "format": "int",
+   "shown": "286",
+   "source": "texas-grid-customers",
+   "rows": [
+    "No"
+   ],
+   "arithmetic": "column sites"
+  },
+  "bar2.label": {
+   "value": "Customers for a part",
+   "format": "raw",
+   "shown": "Customers for a part",
+   "source": "texas-grid-customers",
+   "rows": [
+    "Partially"
+   ],
+   "arithmetic": "column label of rank 2 in the order the spec gives"
+  },
+  "bar2.value": {
+   "value": 39,
+   "format": "int",
+   "shown": "39",
+   "source": "texas-grid-customers",
+   "rows": [
+    "Partially"
+   ],
+   "arithmetic": "column sites"
+  },
+  "bar3.label": {
+   "value": "Customers for all of it",
+   "format": "raw",
+   "shown": "Customers for all of it",
+   "source": "texas-grid-customers",
+   "rows": [
+    "Yes"
+   ],
+   "arithmetic": "column label of rank 3 in the order the spec gives"
+  },
+  "bar3.value": {
+   "value": 104,
+   "format": "int",
+   "shown": "104",
+   "source": "texas-grid-customers",
+   "rows": [
+    "Yes"
+   ],
+   "arithmetic": "column sites"
+  }
+ }
+}

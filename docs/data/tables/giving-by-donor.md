@@ -361,8 +361,8 @@ All 531 rows.
 | LOFGREN,PETER | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | LOFGREN,PETER | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 9 | 45000.00 |
 | LOFGREN,PETER | record donors | 2025 on | super_hybrid | Super PACs and hybrid PACs | names Anthropic on the line | 3 | 1009900.00 |
-| LUCY,MICHAEL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 15 | 86900.00 |
-| LUCY,MICHAEL | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | a campaign’s share of a gift to its joint committee, held on a second line, taken out | 2 | -7000.00 |
+| LUCY,MICHAEL | record donors | 2025 on | members | Members of Congress | names Anthropic on the line | 16 | 91900.00 |
+| LUCY,MICHAEL | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | a campaign’s share of a gift to its joint committee, held on a second line, taken out | 3 | -12000.00 |
 | LUCY,MICHAEL | record donors | 2025 on | joint_other | Joint fundraising committees not tied to one member | names Anthropic on the line | 2 | 12000.00 |
 | LUCY,MICHAEL | record donors | 2025 on | company_pac | AnthroPAC | names Anthropic on the line | 1 | 5000.00 |
 | LUCY,MICHAEL | record donors | 2025 on | other_pacs | Other PACs | names Anthropic on the line | 1 | 5000.00 |

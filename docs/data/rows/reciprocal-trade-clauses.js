@@ -1,0 +1,1 @@
+window.ledgerPut("reciprocal-trade-clauses",{"~o":["clause","agreements","potential","basis","through"],"n":4,"c":[["Controls article","Transfer clause","All unilateral controls","Advanced chip diversion"],["10","5","3","1"],["10","10","10","10"],["controls","transfer_clause","all_unilateral","advanced_diversion"],{"~v":["2026-12-28"],"at":[0,0,0,0]}]});

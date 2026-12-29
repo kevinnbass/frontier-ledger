@@ -34,8 +34,8 @@ No joins are declared for this table.
 | expenses_usd | usd | Lobbying expenses for the period, not part of pay_usd. |
 | activity | string | yes where the report names a subject and an official. |
 | subjects | string | Subjects as filed. Blank where the report says N/A. |
-| offices | string | Offices contacted, without the names of their staff. |
-| council_members | string | Council members contacted, in person or through their staff. |
+| offices | string | Offices named as targets, without staff names. |
+| council_members | string | Council members or their staff named as targets. |
 | ai_bill | string | yes where a report of the newest year names one of the Council’s AI bills or the package. |
 | source_url | url | The report’s row in the city’s open data. |
 

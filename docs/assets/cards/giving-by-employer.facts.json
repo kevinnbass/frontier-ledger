@@ -1,8 +1,8 @@
 {
  "card": "giving-by-employer",
  "files_read": {
-  "data/tables/giving-by-employer.csv": "b2f7d1a195b2f029ca67ef67fdbe4dffba975431fefe306ba71a7a602c417eb0",
-  "data/tables/giving-by-employer-facts.csv": "3671cf92af7be250235d4d901ca39146b93251e1a9f2ab253f139417cddabb54"
+  "data/tables/giving-by-employer.csv": "6a4b217ce1261dd8c982258a715f196a247800e706143b9da997d30aa0c00ccd",
+  "data/tables/giving-by-employer-facts.csv": "4a9325632921ebfa64c087a1431c336586344c9966e96944ec64fda78155223b"
  },
  "texts": [
   "Giving by employer",
@@ -15,17 +15,17 @@
   "Anthropic",
   "$17,444,661",
   "Google",
-  "$10,307,672",
+  "$10,297,082",
   "JPMorgan Chase",
-  "$5,676,982",
+  "$5,671,982",
   "Boeing",
-  "$4,909,577",
+  "$4,909,527",
   "Microsoft",
-  "$4,758,429",
+  "$4,758,276",
   "Lockheed Martin",
-  "$4,424,327",
+  "$4,424,227",
   "Amazon",
-  "$4,144,684",
+  "$4,144,403",
   "The OpenAI total includes two receipts for $12,500,000 each from one donor on the same day. Counting just one would reverse the top pair.",
   "Federal filings received through Dec. 9, 2026. The study counts gifts dated Jan. 1, 2025 or later.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
@@ -119,9 +119,9 @@
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 78193223.48,
+   "value": 78177048.91,
    "format": "dollars0",
-   "shown": "$78,193,223",
+   "shown": "$78,177,049",
    "source": "giving-by-employer",
    "rows": [
     "openai|ALL",
@@ -186,9 +186,9 @@
    "arithmetic": "column employer of rank 3 by counted_once_usd, descending"
   },
   "bar3.value": {
-   "value": 10307672.1,
+   "value": 10297082.1,
    "format": "dollars0",
-   "shown": "$10,307,672",
+   "shown": "$10,297,082",
    "source": "giving-by-employer",
    "rows": [
     "google|ALL"
@@ -206,9 +206,9 @@
    "arithmetic": "column employer of rank 4 by counted_once_usd, descending"
   },
   "bar4.value": {
-   "value": 5676982.18,
+   "value": 5671982.18,
    "format": "dollars0",
-   "shown": "$5,676,982",
+   "shown": "$5,671,982",
    "source": "giving-by-employer",
    "rows": [
     "jpmorgan_chase|ALL"
@@ -226,9 +226,9 @@
    "arithmetic": "column employer of rank 5 by counted_once_usd, descending"
   },
   "bar5.value": {
-   "value": 4909576.57,
+   "value": 4909526.57,
    "format": "dollars0",
-   "shown": "$4,909,577",
+   "shown": "$4,909,527",
    "source": "giving-by-employer",
    "rows": [
     "boeing|ALL"
@@ -246,9 +246,9 @@
    "arithmetic": "column employer of rank 6 by counted_once_usd, descending"
   },
   "bar6.value": {
-   "value": 4758428.63,
+   "value": 4758275.54,
    "format": "dollars0",
-   "shown": "$4,758,429",
+   "shown": "$4,758,276",
    "source": "giving-by-employer",
    "rows": [
     "microsoft|ALL"
@@ -266,9 +266,9 @@
    "arithmetic": "column employer of rank 7 by counted_once_usd, descending"
   },
   "bar7.value": {
-   "value": 4424327.26,
+   "value": 4424227.26,
    "format": "dollars0",
-   "shown": "$4,424,327",
+   "shown": "$4,424,227",
    "source": "giving-by-employer",
    "rows": [
     "lockheed_martin|ALL"
@@ -286,9 +286,9 @@
    "arithmetic": "column employer of rank 8 by counted_once_usd, descending"
   },
   "bar8.value": {
-   "value": 4144684.24,
+   "value": 4144402.76,
    "format": "dollars0",
-   "shown": "$4,144,684",
+   "shown": "$4,144,403",
    "source": "giving-by-employer",
    "rows": [
     "amazon|ALL"

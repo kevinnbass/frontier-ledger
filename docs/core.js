@@ -1,4 +1,14 @@
 'use strict';
+// An index.html that the browser kept from before the subjects names other scripts than this edition: it is asked for anew. Reloading asks the server for
+// the page itself, which names its files with their marks; if the old page comes back once more, an address of its own gets past every kept copy; then no further.
+function askAnew(){
+  try{const n=+(sessionStorage.getItem('asked-anew')||0);if(n>1)return;sessionStorage.setItem('asked-anew',String(n+1));n?location.replace('./?new='+Date.now().toString(36)+location.hash):location.reload();}catch{}
+}
+{
+  const script=k=>document.querySelector?.(`script[src^="./${k}"]`);
+  if(script('core.js')&&!script('subjects.js'))askAnew();
+  else try{sessionStorage.removeItem('asked-anew');if(/^\?new=/.test(location.search))history.replaceState(history.state,'','./'+location.hash);}catch{}
+}
 // All amounts are integer cents. Each funding channel has a separate balance.
 const $ = (sel,root=document) => root.querySelector(sel);
 const $$ = (sel,root=document) => Array.from(root.querySelectorAll(sel));
@@ -91,7 +101,9 @@ function singular(w){
 }
 const pluralOf=w=>/lysis$/.test(w)?w.slice(0,-2)+'es':/[^aeiou]y$/.test(w)?w.slice(0,-1)+'ies':w+(/(s|x|z|ch|sh)$/.test(w)?'es':'s');
 // the word as typed, the beginnings that count for it
-const alike=[[/^licen[cs]/,['licenc','licens']],[/^donat/,['donat','gift']],[/^stock/,['stock','trade']],[/^datacent/,['data cent']],[/^lobb(y|ies|ied|ying)$/,['lobb']]];
+// everyday words beside the words of the records: who types donations finds gifts
+const alike=[[/^licen[cs]/,['licenc','licens']],[/^(donat|donor)/,['donat','donor','gift']],[/^contribut/,['contribut','gift']],[/^electric/,['electric','power']],[/^(sue|sues|sued|suing|lawsuits?)$/,['sue ','sued','suing','suit','lawsuit']],
+  [/^congress(man|men|woman|women)$/,['member','representative']],[/^(layoffs?|fired)$/,['layoff','laid off','job']],[/^funds$/,['fund','grant','award','money']],[/^stock/,['stock','trade']],[/^datacent/,['data cent']],[/^lobb(y|ies|ied|ying)$/,['lobb']]];
 const searchWords=query=>norm(query).replace(/\brevolving door\b/,'government posts').split(' ').map(t=>{
   const a=alike.find(([w])=>w.test(t)),s=singular(t);
   return a?a[1].map(x=>' '+x):[' '+t,' '+s+' ',' '+pluralOf(s)+' '];
@@ -325,7 +337,7 @@ const sections=[
 // Two scopes of one site, chosen at the top left beside the wordmark. A section belongs to one scope or both; an alias section (Rules, Bills
 // in Congress) opens a page that another section holds and is drawn only in its scope. SCOPES_ON=false turns the switch off: the site then
 // reads as one scope, the sections without the aliases. A page held by one scope's sections only selects that scope; a shared page keeps it.
-const SCOPES_ON=true;
+const SCOPES_ON=false;
 const scopes={network:{label:'Anthropic and its network',home:''},industry:{label:'AI industry',home:'industry'}};
 let siteScope='network';
 const siteSections=()=>sections.filter(s=>!s.alias);
@@ -344,23 +356,30 @@ function pageScope(p=page,was=siteScope){
   return owners[0].scope[0];
 }
 // The two industry sections (scoped) stand in the bar of their scope and in the footer. With the switch off the bar leaves them out; their pages still open.
-const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):siteSections().filter(s=>!s.scoped);
-const sectionOf=(p=page)=>{const own=s=>s.owns.split(' ').includes(p);return navSections().find(own)||siteSections().find(own);};
+// Since Dec. 29, 2026 the bar draws the subjects of subjects.js; the sections here are the record pages with their tabs, and the footer.
+const navSections=()=>SCOPES_ON?sections.filter(s=>s.scope.includes(siteScope=pageScope(page,siteScope))):[...menu.map(m=>({...m,path:'subject/'+m.key,tabs:menuRecords(m)})),aboutMenu];
+const sectionOf=(p=page)=>{const own=s=>s.owns.split(' ').includes(p);return (SCOPES_ON?navSections().find(own):null)||siteSections().find(own);};
+// The entry of the bar that the page shown belongs to: its own address first (industry/lobbying), then its page; an analysis by its shelf
+function menuOf(p=page,a=param){
+  const owner=x=>[...menu,aboutMenu].find(m=>m.owns.split(' ').includes(x));
+  if(p==='subject')return menuNamed(a);
+  if(p==='analysis'&&a){const f=findings().find(x=>x.slug===a);return owner(p+'/'+a)||(f?findingHome(f):null);}
+  return (a&&owner(p+'/'+a))||owner(p)||null;
+}
 const sectionNamed=path=>sections.find(s=>s.path===path);
 const tabHere=t=>(t.routes||[t.path]).includes(param?page+'/'+param:page);
-// The tab row under the title of a section page, with a second, smaller row where the tab has one. Profile pages have none.
+// Under the title of a page of records: the pages of records of its subject, in the order of the menu, this one marked. On a phone one line that moves sideways
+// (app.js brings the marked one into view). Profile pages have none.
 function sectionTabs(){
-  const s=sectionOf(), t=s?.tabs?.find(tabHere);
-  if(!t)return '';
-  const row=(items,label,cls='')=>`<nav class="tabs subnav ${cls}" aria-label="${esc(label)}">${items.map(x=>activeLink(x.path,x.label,tabHere(x))).join('')}</nav>`;
-  return row(s.tabs,s.label+' pages','section-tabs')+(t.sub?row(t.sub,t.label+' pages','second-tabs'):'');
+  const m=menuOf(),here=param?page+'/'+param:page,all=m&&m!==aboutMenu?menuRecords(m):[];
+  if(!all.some(t=>t.path===here))return '';
+  return `<nav class="tabs subnav section-tabs" aria-label="Records on ${esc(m.label)}">${all.map(t=>activeLink(t.path,t.label,t.path===here)).join('')}</nav>`;
 }
-// The site is Frontier Ledger. Capitol Ledger is its Congress section: these routes say so in the breadcrumb or in the label above the title.
-const ledgerPages=new Set(sectionNamed('congress').owns.split(' '));
-const ledgerLabel=()=>ledgerPages.has(page)&&!param&&page!=='compare'?'Capitol Ledger  /  ':'';
 function setTitle(title){document.title=title+' · Frontier Ledger';}
 function bread(items){
-  return `<nav class="crumbs" aria-label="Breadcrumb">${[ledgerPages.has(page)?['congress','Capitol Ledger']:['','Frontier Ledger'],...items].map(([path,label],i)=>`${i?icon('next',13):''}${path==null?`<span aria-current="page">${esc(label)}</span>`:link(path,label)}`).join('')}</nav>`;
+  // Companies, under Companies: said once
+  if(items.length>1&&items[0][1]===menuOf()?.label)items=items.slice(1);
+  return `<nav class="crumbs" aria-label="Breadcrumb">${[menuOf()&&page!=='subject'&&!aboutMenu.owns.split(' ').includes(page)?['subject/'+menuOf().key,menuOf().label]:['','Frontier Ledger'],...items].map(([path,label],i)=>`${i?icon('next',13):''}${path==null?`<span aria-current="page">${esc(label)}</span>`:link(path,label)}`).join('')}</nav>`;
 }
 const anchor=(href,html,cls='')=>`<a class="${esc(cls)}" href="${esc(href)}">${html}</a>`;
 const shared=(label='Copy link')=>`<button class="btn subtle small" data-action="copy">${icon('link',16)}${label}</button>`;
@@ -413,7 +432,7 @@ const stats=(items,cls='')=>`<dl class="stats ${cls}">${items.join('')}</dl>`;
 const clickable=(target,summary,cls='',label='')=>`<a class="${cls}" href="${esc(target)}"${label?' aria-label="'+esc(label)+'"':''}>${summary}</a>`;
 const container=(html,cls='')=>`<div class="wrap inner ${cls}">${html}</div>`;
 const activeLink=(path,title,yes,params={})=>`<a href="${esc(href(path,params))}" ${yes?'aria-current="page"':''}>${esc(title)}</a>`;
-const headline=(kicker,title,desc,buttons='')=>`<div class="page-intro"><div>${stamp(ledgerLabel()+kicker)}<h1>${esc(title)}</h1>${desc?`<p class="lead">${desc}</p>`:''}</div>${buttons?links(buttons,'actions'):''}</div>`+sectionTabs();
+const headline=(kicker,title,desc,buttons='')=>`<div class="page-intro"><div>${stamp(kicker)}<h1>${esc(title)}</h1>${desc?`<p class="lead">${desc}</p>`:''}</div>${buttons?links(buttons,'actions'):''}</div>`+sectionTabs();
 const noResults=(path=page,extras={})=>empty('No matches for these filters','Try a different search or clear your filters.',resetLink(path,extras));
 const fstate=(extra={})=>select('state','State',{'':'All states',...allStates,...extra});
 const fchamber=()=>select('house','Chamber',{'':'Both chambers',House:'House',Senate:'Senate'});

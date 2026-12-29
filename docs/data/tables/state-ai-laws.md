@@ -2,9 +2,9 @@
 
 Table `state-ai-laws` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: Bills introduced and laws with an AI part in the last text: in all places, or in one year, state or subject.
+One row is: Listed measures and laws counted for AI, including estimates.
 
-Note: Broad acts, drafts and resolutions are left out. A law has several subjects, so the rows of subjects must not be added.
+Note: Only flagged broad acts are removed as such. The bill category includes prefilings and a resolution. A law has several subjects, so the rows of subjects must not be added.
 
 - Rows: 98
 - CSV: [state-ai-laws.csv](state-ai-laws.csv)
@@ -23,9 +23,9 @@ No joins are declared for this table.
 | row_key | id | Group and name. |
 | group | string | All, Year, State or Subject. |
 | name | string | The year the law was made, the state or the subject. |
-| bills_introduced | integer | Bills on AI introduced, each counted once. Blank for a year. |
+| bills_introduced | integer | Listed measures classified as bills, counted once. Includes prefilings, potential AI links and Rhode Island H 6423, a resolution. Blank for a year. |
 | became_law | integer | Of these, bills that became law, with or without the part on AI. |
-| ai_laws | integer | Laws whose last text still has a part on AI. Left out of the list, as counted on Dec. 27, 2026: 702 state bills whose text prints the words artificial intelligence; and, in part the same, 573 bills left out that this site looked at, found by their text or as related programs such as face recognition, among them 67 laws with a part on AI, budgets and other broad acts included. |
+| ai_laws | integer | Listed laws judged to include AI, including estimates from earlier texts. Subject counts use assigned tags only. Left out of the list, as counted on Dec. 27, 2026: 702 state bills whose text prints the words artificial intelligence; and, in part the same, 573 bills left out that this site looked at, found by their text or as related programs such as face recognition, among them 67 laws with a part on AI, budgets and other broad acts included. |
 | ai_laws_twins_once | integer | The same laws with two bills of one text counted once. |
 | laws_from_an_earlier_text | integer | Of these, laws whose enacted text could not be opened. The answer is read from the last text that could. |
 | laws_without_ai | integer | Laws whose part on AI was taken out before they passed. |
@@ -103,7 +103,7 @@ All 98 rows.
 | State\|Alaska | State | Alaska | 14 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
 | State\|District of Columbia | State | District of Columbia | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
 | State\|Ohio | State | Ohio | 27 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| Subject\|labels on AI content | Subject | labels on AI content | 689 | 104 | 101 | 97 | 3 | 3 | 0 | 0 | 6.8 |
+| Subject\|disclosure and provenance | Subject | disclosure and provenance | 689 | 104 | 101 | 97 | 3 | 3 | 0 | 0 | 6.8 |
 | Subject\|crimes and penalties | Subject | crimes and penalties | 449 | 89 | 85 | 83 | 6 | 3 | 0 | 1 | 5.3 |
 | Subject\|sexual deepfakes | Subject | sexual deepfakes | 283 | 75 | 72 | 72 | 8 | 2 | 0 | 1 | 3.9 |
 | Subject\|liability for harm | Subject | liability for harm | 540 | 65 | 63 | 62 | 2 | 1 | 0 | 1 | 8.6 |

@@ -25,8 +25,8 @@ No joins are declared for this table.
 | all_rules | integer | Documents of every kind in the Register’s rules section, by its own count. |
 | all_proposed | integer | Documents of every kind in its proposed rules section. |
 | all_documents | integer | The two sections together. |
-| naming_ai | integer | Documents of the two sections that name AI. |
-| about_ai | integer | Of these, about AI. |
+| naming_ai | integer | Documents this search identified as naming AI in the two sections. |
+| about_ai | integer | Matches this site classified as about AI. |
 | among_other_things | integer | Of these, AI is one of several things. |
 | only_mentioned | integer | Of these, AI is only mentioned. |
 | chips | integer | Of these, on chips and the trade blacklist. |

@@ -1,7 +1,7 @@
 'use strict';
 // Missing under an index.html kept from before this edition (rows.js, first lines)
 if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
-bringGained('core.js');
+if(typeof bringGained!=='undefined')bringGained('core.js');  // a rows.js kept from before has it not: core.js asks for the new page then
 // Editorial views recalculate from the very same amounts and membership keys as the directories.
 const employeeRows=groups.get('employee'),pacRows=groups.get('pac'),lobbyRows=groups.get('lobbyist');
 const empDonors=descending(donors.filter(d=>d.channel==='employee'),d=>d.amount);
@@ -13,8 +13,10 @@ const partyGap=Math.abs(partyTally('D','employee')-partyTally('R','employee'));
 const sep=sum(employeeRows.filter(r=>r.date.startsWith('2026-09')));
 const jointNet=sum(employeeRows.filter(r=>r.basis==='joint'));
 // the study's published rows; the gifts first filed Nov. 29 to Dec. 9, 2026 (edition-late-20261218) are apart
-const preReturns=employeeRows.filter(r=>r.amount>0&&!r.late);
+const preReturns=employeeRows.filter(r=>r.amount>0&&!r.late&&!r.found);
 const lateRows=employeeRows.filter(r=>r.late);
+// added to the ledger on Dec. 27, 2026 from the conduits’ and committees’ own reports (edition-late-20261227)
+const foundRows=employeeRows.filter(r=>r.found);
 const returned=employeeRows.filter(r=>r.amount<0);
 const anyKey=m=>channelOrder.filter(k=>active(m,k)).join('-')||'none';
 const overlap=groupBy(people,anyKey);
@@ -110,11 +112,7 @@ function featureLink(story,full=false){
   const tag=full?'h2':'h3';
   return anchor(href('analysis/'+s.id),`${artSvg(s.id)}<div>${stamp(s.topic)}<${tag}>${esc(s.title)}</${tag}>${full?`<p>${esc(s.description)}</p><small>${esc(s.period)}</small>`:''}</div>`,'feature'+(full?' story-card':''));
 }
-function analysisPage(){
-  setTitle('Analysis');
-  return container(headline('Stories from the filings','Analysis','Explore the patterns behind the totals. Each story links to the members, records and methods used in the comparison.',inIndustry()?'':[link('ledger','Explore the filings','btn primary')])+
-    briefsTop()+releaseLine()+gallery()+briefsGroup()+briefsOther()+(inIndustry()?'':postedGroup())+chipsAnalysisLine());
-}
+const analysisPage=()=>findingsPage();
 const prose=(...para)=>`<div class="prose">${para.map(t=>`<p>${t}</p>`).join('')}</div>`;
 const subhead=title=>`<h2 class="story-heading">${esc(title)}</h2>`;
 const sourceLinks=(items,label='Explore the evidence')=>`<nav class="reading-list" aria-label="${esc(label)}">${stamp(label)+links(items)}</nav>`;
@@ -301,8 +299,8 @@ function refundsStory(){
   const original=sum(people,m=>m.originalPac);
   const refunds=descending(returned,r=>-r.amount).map(r=>({name:members.get(r.b).name,sub:date(r.date)+' · '+refundNames[r.refund],href:recordUrl(r),n:-r.amount,text:cash(r.amount)}));
   const earlier=sum(preReturns);
-  const examples=`<div class="calc"><div><span>Original employee series</span><b>${cash(earlier)}</b></div><div><span>Four reversals</span><b>${cash(sum(returned))}</b></div>${lateRows.length?`<div><span>First filed Nov. 29 to Dec. 9, 2026</span><b>${cash(sum(lateRows))}</b></div>`:''}<div><span>Updated net</span><b>${cash(totalsAll.employee)}</b></div></div>`;
-  return prose(`The original employee table assigns ${cash(earlier)} to the November roster. Four reversals reduce it to ${cash(earlier+sum(returned))}.${lateRows.length?` ${wordCount(lateRows.length,'gift','gifts')} first filed in reports received Nov. 29 to Dec. 9, 2026 add ${cash(sum(lateRows))}, for ${cash(totalsAll.employee)}.`:''} Of these four, three were returned by recipients. The largest reversal happened before the money could reach a campaign.`+(briefIs('blunt-rochester-refunds')?` Refunds that the study had already taken out are not here. ${memberText('bluntrochester')}’s campaign also received and returned gifts of other Anthropic employees in September 2026. ${link('analysis/blunt-rochester-refunds','See those refunds','textlink')}.`:'')+` Committees of ${['craig','carter','degette','gottheimer','krishnamoorthi','magaziner'].map(k=>memberText(k)).join(', ')} and ${memberText('pappas')} returned some employee gifts too, and only what they kept is counted. ${link('methodology','How returns were checked','textlink',{section:'returns'})}.`)+
+  const examples=`<div class="calc"><div><span>Original employee series</span><b>${cash(earlier)}</b></div><div><span>Four reversals</span><b>${cash(sum(returned))}</b></div>${lateRows.length?`<div><span>First filed Nov. 29 to Dec. 9, 2026</span><b>${cash(sum(lateRows))}</b></div>`:''}${foundRows.length?`<div><span>Added Dec. 27, 2026</span><b>${cash(sum(foundRows))}</b></div>`:''}<div><span>Updated net</span><b>${cash(totalsAll.employee)}</b></div></div>`;
+  return prose(`The original employee table assigns ${cash(earlier)} to the November roster. Four reversals reduce it to ${cash(earlier+sum(returned))}.${lateRows.length?` ${wordCount(lateRows.length,'gift','gifts')} first filed in reports received Nov. 29 to Dec. 9, 2026 add ${cash(sum(lateRows))}.`:''}${foundRows.length?` ${wordCount(foundRows.length,'entry','entries')} this ledger added on Dec. 27, 2026 ${foundRows.length===1?'adds':'add'} ${cash(sum(foundRows))}.`:''} The net is ${cash(totalsAll.employee)}. Of these four, three were returned by recipients. The largest reversal happened before the money could reach a campaign.`+(briefIs('blunt-rochester-refunds')?` Refunds that the study had already taken out are not here. ${memberText('bluntrochester')}’s campaign also received and returned gifts of other Anthropic employees in September 2026. ${link('analysis/blunt-rochester-refunds','See those refunds','textlink')}.`:'')+` Committees of ${['craig','carter','degette','gottheimer','krishnamoorthi','magaziner'].map(k=>memberText(k)).join(', ')} and ${memberText('pappas')} returned some employee gifts too, and only what they kept is counted. ${link('methodology','How returns were checked','textlink',{section:'returns'})}.`)+
     articleView('From published rows to net dollars',examples+rankRows(refunds),'Source · '+external(studyFile(sourcePaths.employee),'Original employee entries')+'. Select a refund to see its filing and possible related entries.')+
     subhead('The check that never arrived')+
     prose(`An earmark for ${memberText('bluntrochester')} appeared on the conduit’s Sept 20, 2026 report lines. A second entry on that same date reversed it. Matching identifiers link the entries. Treating the ${cash(-returned.find(r=>r.source==='conduit').amount)} as campaign money would leave out half the record.`,
@@ -346,12 +344,12 @@ function storyPage(s){
   if(!s)return missing('analysis','analysis');
   setTitle(s.title);
   const views={...studyViews,parties:partyStory,concentration:donorStory,employers:employerStory,posts:postingStory,seats:seatsStory,identities:identitiesStory,joint:jointStory,'public-first':publicFirstStory,timing:timingStory,lobbying:lobbyingStory,overlap:overlapStory,refunds:refundsStory};
-  const list=scopeStories(), more=[1,2].map(n=>list[(list.indexOf(s)+n)%list.length]);
-  return container(bread([['analysis','Analysis'],[null,s.topic]])+
+  const near=findings().filter(f=>f.slug!==s.id&&f.place===storyPlace[s.id]).sort((a,b)=>b.update-a.update).slice(0,3);
+  return container(bread([[null,s.topic]])+
     `<article class="story"><header><div>${stamp(s.topic)}<h1>${esc(s.title)}</h1><p class="lead">${esc(s.description)}</p>
     <div class="article-meta"><span>${esc(s.period)}</span>${shared('Copy story link')}</div></div>${artSvg(s.id)}</header>
     <div class="article-body">${typeof pageTop==='function'?pageTop('analysis/'+s.id,views[s.id]()):views[s.id]()}${note('The records describe documented activity and connections. They do not establish a motive or an effect on a decision. '+link('methodology','Read the methodology','textlink')+'.')}</div>
-    </article><section>${band('More analysis',link('analysis','All stories','textlink'))}<div class="more-stories">${more.map(s=>featureLink(s)).join('')}</div></section>`);
+    </article><section>${band('More on this subject',link('subject/'+shelfHome(...storyPlace[s.id].split('-')).key,'All on this subject','textlink'))}<div class="find-lines">${near.map(f=>findingLine(f,'','h3')).join('')}</div></section>`);
 }
 
 const comparisonPath='figures/EM11-gifts-by-month-anthropic-beside-four-employers/';

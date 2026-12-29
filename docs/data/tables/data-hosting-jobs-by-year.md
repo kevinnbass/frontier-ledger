@@ -2,9 +2,9 @@
 
 Table `data-hosting-jobs-by-year` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One year of private jobs in data processing and hosting in the United States, beside the spending of five technology companies.
+One row is: One year of covered private jobs in data processing and hosting in the United States, beside the spending of five technology companies.
 
-Note: The industry list changed in 2022. Do not compare the years before with those after. The spending is worldwide and by fiscal year.
+Note: The title changed in 2022. The Census lists map the code one to one. Spending is cash paid for property and equipment by fiscal year.
 
 - Rows: 7
 - CSV: [data-hosting-jobs-by-year.csv](data-hosting-jobs-by-year.csv)
@@ -22,11 +22,11 @@ No joins are declared for this table.
 | --- | --- | --- |
 | year | integer | Calendar year of the average. |
 | workplaces | integer | Workplaces, yearly average. |
-| jobs | integer | Jobs at private employers in industry 518210, yearly average. |
-| average_pay_usd | usd | All wages divided by the average number of jobs. |
-| all_private_jobs | integer | Jobs at private employers in all industries. |
-| all_private_pay_usd | usd | Average pay in all industries, private employers. |
-| five_companies_spending_usd | usd | Spending of Amazon, Alphabet, Microsoft, Meta and Oracle on property and equipment in the fiscal year. Blank before 2021. |
+| jobs | integer | Covered private jobs at workplaces in industry 518210, average of monthly counts. |
+| average_pay_usd | usd | Wages divided by the average count of covered private jobs. |
+| all_private_jobs | integer | Covered private jobs across industries, yearly average. |
+| all_private_pay_usd | usd | Average annual pay per covered private job across industries. |
+| five_companies_spending_usd | usd | Cash paid for property and equipment in each fiscal year, excluding finance leases. Blank before 2021. |
 | spending_shown | string | The same in words. |
 | industry_list | string | Edition of the industry list used in the file. |
 | file_url | url | Address of the Bureau’s file. |

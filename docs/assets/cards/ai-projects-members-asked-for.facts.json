@@ -1,28 +1,28 @@
 {
  "card": "ai-projects-members-asked-for",
  "files_read": {
-  "data/tables/ai-projects-asked-for.csv": "0acb0d3bdc11b0f3b4f32bbc874c568bcb2abb8a4e03dacd21ca3e17942a72b1"
+  "data/tables/ai-projects-asked-for.csv": "911ab8e1c7ced64842c939099ca236a089035138bf63f2e220af78a24ea609d9"
  },
  "texts": [
   "AI projects back home",
-  "House members asked for 55 AI projects by name. Spending bills hold them all",
-  "$57.2 million",
-  "for 55 projects with AI in the name in House spending bills for 2027, which are not law. Colleges and universities would get 48 of them",
+  "House spending bills hold $56.1 million for 54 projects with AI in the name",
+  "$56.1 million",
+  "for 54 projects with AI in the name in House spending bills for 2027, which are not law. 48 are for higher education.",
   "What AI is in the project’s name",
   "The subject: 32 projects",
   "$33.5 million",
-  "A tool for another aim: 13 projects",
-  "$15.7 million",
+  "A tool for another aim: 12 projects",
+  "$14.7 million",
   "One of several subjects: 10 projects",
   "$8.0 million",
   "House Committee on Appropriations, project tables.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
-  "np": {
-   "value": 55,
+  "matches": {
+   "value": 54,
    "format": "int",
-   "shown": "55",
+   "shown": "54",
    "source": "ai-projects-asked-for",
    "rows": [
     "2027-654",
@@ -35,7 +35,6 @@
     "2027-753",
     "2027-805",
     "2027-681",
-    "2027-1804",
     "2027-6083",
     "2027-6584",
     "2027-815",
@@ -83,10 +82,10 @@
    ],
    "arithmetic": "count of rows over rows where {\"fiscal_year\": \"2027\"}"
   },
-  "usd": {
-   "value": 57173800.0,
+  "proposed": {
+   "value": 56123800.0,
    "format": "m1",
-   "shown": "$57.2 million",
+   "shown": "$56.1 million",
    "source": "ai-projects-asked-for",
    "rows": [
     "2027-654",
@@ -99,7 +98,6 @@
     "2027-753",
     "2027-805",
     "2027-681",
-    "2027-1804",
     "2027-6083",
     "2027-6584",
     "2027-815",
@@ -162,7 +160,6 @@
     "2027-753",
     "2027-805",
     "2027-681",
-    "2027-1804",
     "2027-6584",
     "2027-815",
     "2027-5392",
@@ -172,6 +169,7 @@
     "2027-746",
     "2027-646",
     "2027-831",
+    "2027-778",
     "2027-599",
     "2027-644",
     "2027-629",
@@ -220,7 +218,6 @@
     "2027-753",
     "2027-805",
     "2027-681",
-    "2027-1804",
     "2027-6083",
     "2027-6584",
     "2027-815",
@@ -309,17 +306,16 @@
    ],
    "arithmetic": "count of rows over rows where {\"fiscal_year\": \"2027\", \"ai_in_name\": \"subject\"}"
   },
-  "tool": {
-   "value": 13,
+  "tools": {
+   "value": 12,
    "format": "int",
-   "shown": "13",
+   "shown": "12",
    "source": "ai-projects-asked-for",
    "rows": [
     "2027-1492",
     "2027-1559",
     "2027-1006",
     "2027-627",
-    "2027-1804",
     "2027-831",
     "2027-778",
     "2027-599",
@@ -433,16 +429,15 @@
    "arithmetic": "sum of house_bill_usd over rows where {\"fiscal_year\": \"2027\", \"ai_in_name\": \"subject\"}"
   },
   "bar2.label": {
-   "value": "A tool for another aim: 13 projects",
+   "value": "A tool for another aim: 12 projects",
    "format": "raw",
-   "shown": "A tool for another aim: 13 projects",
+   "shown": "A tool for another aim: 12 projects",
    "source": "ai-projects-asked-for",
    "rows": [
     "2027-1492",
     "2027-1559",
     "2027-1006",
     "2027-627",
-    "2027-1804",
     "2027-831",
     "2027-778",
     "2027-599",
@@ -455,16 +450,15 @@
    "arithmetic": "the label the spec gives rows where {\"fiscal_year\": \"2027\", \"ai_in_name\": \"tool\"}"
   },
   "bar2.value": {
-   "value": 15701900.0,
+   "value": 14651900.0,
    "format": "m1",
-   "shown": "$15.7 million",
+   "shown": "$14.7 million",
    "source": "ai-projects-asked-for",
    "rows": [
     "2027-1492",
     "2027-1559",
     "2027-1006",
     "2027-627",
-    "2027-1804",
     "2027-831",
     "2027-778",
     "2027-599",

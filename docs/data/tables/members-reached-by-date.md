@@ -4,7 +4,7 @@ Table `members-reached-by-date` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One year end or the last gift date, with net personal gifts to committees linked to members.
 
-Note: The gifts study groups donors by employer. Individual lines can have a different or blank entry. The ledger keeps first reports for the gifts in first-filed-then-amended. Joint funds can route money to others. See owned_usd in contributions for amounts reported by members’ own committees. The roster is fixed and the last year partial.
+Note: The gifts study groups donors by employer. Individual lines can have a different or blank entry. The ledger keeps first reports for the gifts in first-filed-then-amended. The last row includes the eight entries this site added to contributions on Dec. 27, 2026. Joint funds can route money to others. See owned_usd in contributions for amounts reported by members’ own committees. The roster is fixed and the last year partial.
 
 - Rows: 5
 - CSV: [members-reached-by-date.csv](members-reached-by-date.csv)
@@ -38,4 +38,4 @@ All 5 rows.
 | 2023-12-31 | end of 2023 | 3 | 3 | 4150.00 | 250.00 | 3 |
 | 2024-12-31 | end of 2024 | 16 | 16 | 22535.00 | 18385.00 | 23 |
 | 2025-12-31 | end of 2025 | 66 | 66 | 514131.12 | 491596.12 | 172 |
-| 2026-11-22 | last gift date on file | 217 | 217 | 7447047.98 | 6932916.86 | 1364 |
+| 2026-11-22 | last gift date on file | 218 | 218 | 7453215.29 | 6939084.17 | 1372 |

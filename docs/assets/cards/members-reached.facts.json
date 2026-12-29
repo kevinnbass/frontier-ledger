@@ -1,16 +1,16 @@
 {
  "card": "members-reached",
  "files_read": {
-  "data/tables/contributions.csv": "4a86f0b149079bba1c5083326822109f7a2142d53419ca82db26c80cdf82f36c",
-  "data/tables/members-reached-by-date.csv": "7017910b6c51aa49b1714e7a119465a409f6e11479a6fe20f64389f088e98edd",
-  "data/tables/members.csv": "c06d971adfbe74cbea7ff3edd95911b4e80d4ec0caf8d3eea5a3a9c90def24dc"
+  "data/tables/contributions.csv": "251a43a63ebb016de77fb0b11242008f67655ca76eb6cd02e5ee3b93a358ef3c",
+  "data/tables/members-reached-by-date.csv": "4878271b3467431fbeff012fa95d4b3ce9456027388692b4b592abeb696e875e",
+  "data/tables/members.csv": "96b9de1b64bdce11a28a33ce1ab75bf94b2d032a9a8164c7eda4a18ff200b616"
  },
  "texts": [
   "Personal campaign gifts",
-  "Donors who listed Anthropic as employer gave to committees linked to 217 members",
+  "Donors who listed Anthropic as employer gave to committees linked to 218 members",
   "16",
   "members by Dec. 31, 2024",
-  "217",
+  "218",
   "members by Nov. 22, 2026",
   "Members with positive net gifts to linked committees",
   "Dec. 31, 2022",
@@ -22,8 +22,8 @@
   "Dec. 31, 2025",
   "66",
   "Nov. 22, 2026",
-  "217",
-  "Net gifts to linked committees totaled $7,447,047.98 through Nov. 22, 2026. Joint fundraisers can divide gifts among participants.",
+  "218",
+  "Net gifts to linked committees totaled $7,453,215.29 through Nov. 22, 2026. Joint fundraisers can divide gifts among participants.",
   "Gifts study of Federal Election Commission filings. Same Nov. 26, 2026 roster at every date, so members who left before are missing.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -660,6 +660,7 @@
     "n-2053516-11569499",
     "n-2053516-11569520",
     "n-2052617-SA11AI.5340",
+    "n-2057183-8522651",
     "n-2052617-SA11AI.5349",
     "n-2058894-10424626"
    ],
@@ -676,9 +677,9 @@
    "arithmetic": "sum of members_net_positive over rows where {\"as_of\": \"2024-12-31\"}"
   },
   "last_members": {
-   "value": 217,
+   "value": 218,
    "format": "int",
-   "shown": "217",
+   "shown": "218",
    "source": "members-reached-by-date",
    "rows": [
     "2026-11-22"
@@ -696,9 +697,9 @@
    "arithmetic": "the one value of as_of over rows where {\"as_of\": \"2026-11-22\"}"
   },
   "last_usd": {
-   "value": 7447047.98,
+   "value": 7453215.29,
    "format": "cash",
-   "shown": "$7,447,047.98",
+   "shown": "$7,453,215.29",
    "source": "members-reached-by-date",
    "rows": [
     "2026-11-22"
@@ -1388,9 +1389,9 @@
    "arithmetic": "the label the spec gives rows where {\"as_of\": \"2026-11-22\"}"
   },
   "bar5.value": {
-   "value": 217,
+   "value": 218,
    "format": "int",
-   "shown": "217",
+   "shown": "218",
    "source": "members-reached-by-date",
    "rows": [
     "2026-11-22"

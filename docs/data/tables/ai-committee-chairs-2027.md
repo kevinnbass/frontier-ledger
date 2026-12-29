@@ -2,9 +2,9 @@
 
 Table `ai-committee-chairs-2027` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One congressional committee that gets many AI bills or writes the spending bills, with its old and its next chair.
+One row is: One congressional committee listed often in the sample of AI bills and resolutions or writes the spending bills, with its old and its next chair.
 
-Note: The next chairs are chosen by their party. The chambers vote in January 2027. The gift columns come from the table contributions, source Employees. A person’s gift is that person’s own.
+Note: Democratic caucus choices include an independent. Chamber action is pending. The gift columns come from the table contributions, source Employees. A person’s gift is that person’s own.
 
 - Rows: 18
 - CSV: [ai-committee-chairs-2027.csv](ai-committee-chairs-2027.csv)
@@ -28,26 +28,26 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | committee_id | id | Chamber and committee. |
 | chamber | string | House or Senate. |
 | committee | string | Committee, by its present name. |
-| ai_bills | integer | AI bills and resolutions of the 119th Congress sent to it. A bill can be sent to several. |
+| ai_bills | integer | AI bills and resolutions in the Dec. 24 sample listed under this committee, including activity other than referrals. |
 | chair_id | id | Bioguide identifier of the old chair. |
 | chair | string | Chair on the official list read on Dec. 24, 2026. |
 | chair_party | string | Party letter of the old chair. |
 | chair_next | string | Whether the old chair sits in the next Congress: stays or not in the next Congress. |
 | new_chair_id | id | Bioguide identifier of the next chair. |
-| new_chair | string | Next chair, chosen by the party. |
+| new_chair | string | Chair chosen by the Democratic caucus, subject to chamber action. |
 | new_party | string | Party letter: D or I. The independent sits with the Democrats. |
 | new_state | string | State of the next chair. |
 | was_on_committee | string | yes where the next chair already sits on the committee. |
 | old_title | string | Title of the next chair on the present list, where it gives one. |
-| ai_signed | integer | AI bills of the 119th Congress the next chair signed as sponsor or cosponsor. |
-| ai_sponsored | integer | Of these, bills introduced as sponsor. |
-| chair_own_usd | usd | Net gifts from people at Anthropic, by the table contributions, made directly to the campaign and leadership PAC of the old chair. |
+| ai_signed | integer | Sampled AI bills and resolutions listing the incoming chair as sponsor or cosponsor, including earlier versions. |
+| ai_sponsored | integer | Of these, measures introduced as sponsor. |
+| chair_own_usd | usd | Net gifts from people at Anthropic, by the table contributions, including conduit gifts but excluding joint shares, assigned to the campaign and leadership PAC of the old chair. |
 | chair_joint_usd | usd | Net shares of their gifts to joint fundraising committees, by the table contributions, credited to the old chair. |
 | chair_all_usd | usd | Both together for the old chair, equal to employee_net_usd in the table members. |
-| new_own_usd | usd | Net gifts from people at Anthropic, by the table contributions, made directly to the campaign and leadership PAC of the next chair. |
+| new_own_usd | usd | Net gifts from people at Anthropic, by the table contributions, including conduit gifts but excluding joint shares, assigned to the campaign and leadership PAC of the next chair. |
 | new_joint_usd | usd | Net shares of their gifts to joint fundraising committees, by the table contributions, credited to the next chair. |
 | new_all_usd | usd | Both together for the next chair, equal to employee_net_usd in the table members. |
-| seats | integer | Seats of voting members of this site’s directory, by the official lists read on 2026-12-24. |
+| seats | integer | Seats of voting members of the Nov. 26, 2026 directory, by the official lists read on 2026-12-24. |
 | seats_leaving | integer | Of these, seats whose holder does not sit in the next Congress. |
 | seats_to_senate | integer | House seats whose holder moves to the Senate. |
 | seats_governor | integer | Seats of senators due to leave to become governors. |

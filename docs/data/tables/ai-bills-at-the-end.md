@@ -4,7 +4,7 @@ Table `ai-bills-at-the-end` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One AI bill or resolution of the 118th or 119th Congress, with how far it got and whether it came back.
 
-Note: unfinished=yes marks what ends with its Congress. The result is the furthest step, not the last one. came_back is filled only for House and Senate bills of the 118th Congress that did not become law.
+Note: unfinished=yes marks the pending group, which can change before Congress ends. The result is the furthest step, not the last one. came_back is filled only for House and Senate bills of the 118th Congress that did not become law.
 
 - Rows: 783
 - CSV: [ai-bills-at-the-end.csv](ai-bills-at-the-end.csv)
@@ -30,7 +30,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | title | string | Title as the official status file displays it. |
 | broad | string | yes for yearly defense, intelligence and spending bills and for bills with more than 40,000 words in a printed text. |
 | yearly | string | yes for yearly defense, intelligence and spending bills, by title. |
-| result | string | Furthest step reached, such as No committee vote or Became law. No committee vote means that the official file has no vote to approve the bill. |
+| result | string | Furthest step recorded. Cleared a committee means reported or ordered reported. No committee vote is the code for neither that full committee action nor passage, even if a vote failed. |
 | introduced | date | Day of introduction. |
 | last_act | string | Latest action in the official status file. For a bill signed after that file was written: Signed by President. |
 | last_act_day | date | Day of that action. |
@@ -39,12 +39,12 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | sponsor_id | id | Bioguide identifier of the sponsor. |
 | sponsor | string | Sponsor as the official file prints the name, with party, state and district. |
 | sponsor_next | string | For the 119th Congress: stays, not in the next Congress, or due to become governor. By the House Clerk’s list of Dec. 17, 2026, delegates included, and the Senate’s lists. Blank for the 118th. |
-| came_back | string | For House and Senate bills of the 118th that did not become law: yes where a bill of the 119th has the same title and a tenth of the wording, or half of the wording. |
+| came_back | string | For H.R. and S. measures that did not become law in the 118th, a match found in the 119th by display or short title with a tenth of wording shared, or half by wording alone. |
 | came_back_as | string | The bill of the 119th with the most shared wording. There can be others. |
 | came_back_id | id | Congress and number of that bill. |
 | shared_words | integer | Percent of wording the two first texts share: common runs of eight words over all runs of both, from a sample of one run in four. |
 | library_link | string | For the same bills: yes where an official status file names a related bill in the other Congress. The Library of Congress adds these links. |
-| same_title | string | For the same bills: yes where a bill of the 119th has the same title, the year aside. |
+| same_title | string | H.R. and S. matches found by display or short title ignoring terminal years. |
 | earlier_bill | string | For the 119th: the bill of the 118th that this one repeats, by the same rule. Blank for two bills whose first text, on another subject, was later replaced. |
 | earlier_id | id | Congress and number of that bill. |
 | words_in | string | Bill of the same Congress that became law or awaits a signature and whose final text holds at least half of this bill’s first wording. Blank for yearly bills. |
@@ -52,7 +52,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | words_in_result | string | Result of that bill. |
 | congress_url | url | Address of the bill on congress.gov. |
 | status_file | url | Address of the official status file. |
-| unfinished | string | yes where the bill did not become law, does not await a signature and is not a resolution agreed to. |
+| unfinished | string | Measures still pending in Congress in the snapshot that would lapse if unfinished at adjournment. |
 
 ## Rows
 

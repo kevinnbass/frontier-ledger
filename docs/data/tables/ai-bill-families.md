@@ -2,7 +2,7 @@
 
 Table `ai-bill-families` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One proposal on AI with all its bills in two or more Congresses.
+One row is: One proposal with bills traced from its first AI listing over two or more Congresses.
 
 Note: Includes versions after a skipped Congress. Congresses are counted since 2017. ai_congresses says in how many of them a version was on the list of AI bills.
 
@@ -27,18 +27,18 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | family_id | id | Short key, from the first bill. |
 | title | string | Title of the latest version, without the year. |
 | first_id | id | Congress and number of the first bill. |
-| congresses | integer | Congresses in which a version was introduced. |
+| congresses | integer | Congresses with versions traced from the first listing as an AI bill. Earlier versions can be missed. |
 | which | string | Years of these Congresses. |
 | ai_congresses | integer | Those of them with a version on the site’s list of AI bills. |
 | bills | integer | Bills, House and Senate counted apart. |
 | bill_list | string | These bills, each with its Congress. |
 | sponsors | integer | Different sponsors. |
 | sponsor_list | string | The sponsors in the order of their first bill, as the official files print them. |
-| furthest | string | Furthest step, such as No committee vote or Became law. Waits for a signature: both chambers had passed it by Dec. 24, 2026. |
+| furthest | string | Furthest step, such as No committee vote or Became law. Waits for a signature: both chambers had passed it by Dec. 24, 2026. No committee vote means no full committee approval or passage recorded. Subcommittees may have voted. |
 | furthest_bill | string | The bill that got there; the latest one where several did. |
 | passed_in | integer | Congresses in which a version passed at least one chamber. |
 | house_passed_in | integer | Congresses in which a House bill passed the House and no more. |
-| still_open | string | yes where a version of the 119th Congress has not passed both chambers. |
+| still_open | string | Yes if there is a version in the 119th Congress and no version in it has passed both chambers. |
 | latest_bill | string | Number of the latest bill of the family. |
 | latest_url | url | Address of the latest bill on congress.gov. |
 
@@ -56,7 +56,7 @@ All 135 rows.
 | family-117-s3663 | Kids Online Safety Act | us-117-S3663 | 3 | 2021–22, 2023–24, 2025–26 | 3 | 6 | S. 3663 (117th); H.R. 7891 (118th); S. 1409 (118th); S. 2073 (118th); H.R. 6484 (119th); S. 1748 (119th) | 4 | Sen. Blumenthal, Richard [D-CT]; Sen. Ossoff, Jon [D-GA]; Rep. Bilirakis, Gus M. [R-FL-12]; Sen. Blackburn, Marsha [R-TN] | Passed one chamber | S. 2073 (118th) | 1 | 0 | yes | H.R. 6484 | https://www.congress.gov/bill/119th-congress/house-bill/6484 |
 | family-117-hr5314 | Protecting Our Democracy Act | us-117-HR5314 | 3 | 2021–22, 2023–24, 2025–26 | 1 | 4 | H.R. 5314 (117th); H.R. 5048 (118th); H.R. 8831 (119th); S. 2838 (119th) | 2 | Rep. Schiff, Adam B. [D-CA-28]; Rep. Raskin, Jamie [D-MD-8] | Passed one chamber | H.R. 5314 (117th) | 1 | 1 | yes | H.R. 8831 | https://www.congress.gov/bill/119th-congress/house-bill/8831 |
 | family-117-hr6336 | Western Wildfire Support Act | us-117-S2404 | 3 | 2021–22, 2023–24, 2025–26 | 2 | 6 | H.R. 6336 (117th); S. 2404 (117th); H.R. 482 (118th); S. 1764 (118th); H.R. 5782 (119th); S. 91 (119th) | 2 | Sen. Cortez Masto, Catherine [D-NV]; Rep. Neguse, Joe [D-CO-2] | Cleared a committee | S. 91 (119th) | 0 | 0 | yes | H.R. 5782 | https://www.congress.gov/bill/119th-congress/house-bill/5782 |
-| family-116-hr6142 | Black Maternal Health Momnibus Act | us-116-HR6142 | 3 | 2019–20, 2021–22, 2023–24 | 1 | 6 | H.R. 6142 (116th); S. 3424 (116th); H.R. 959 (117th); S. 346 (117th); H.R. 3305 (118th); S. 1606 (118th) | 3 | Rep. Underwood, Lauren [D-IL-14]; Sen. Harris, Kamala D. [D-CA]; Sen. Booker, Cory A. [D-NJ] | No committee vote | H.R. 3305 (118th) | 0 | 0 | no | S. 1606 | https://www.congress.gov/bill/118th-congress/senate-bill/1606 |
+| family-116-hr6142 | Momnibus Act | us-116-HR6142 | 4 | 2019–20, 2021–22, 2023–24, 2025–26 | 1 | 8 | H.R. 6142 (116th); S. 3424 (116th); H.R. 959 (117th); S. 346 (117th); H.R. 3305 (118th); S. 1606 (118th); H.R. 7973 (119th); S. 5283 (119th) | 3 | Rep. Underwood, Lauren [D-IL-14]; Sen. Harris, Kamala D. [D-CA]; Sen. Booker, Cory A. [D-NJ] | No committee vote | S. 5283 (119th) | 0 | 0 | yes | S. 5283 | https://www.congress.gov/bill/119th-congress/senate-bill/5283 |
 | family-116-hr3230 | DEEPFAKES Accountability Act | us-116-HR3230 | 3 | 2019–20, 2021–22, 2023–24 | 3 | 3 | H.R. 3230 (116th); H.R. 2395 (117th); H.R. 5586 (118th) | 1 | Rep. Clarke, Yvette D. [D-NY-9] | No committee vote | H.R. 5586 (118th) | 0 | 0 | no | H.R. 5586 | https://www.congress.gov/bill/118th-congress/house-bill/5586 |
 | family-117-s2134 | Data Protection Act | us-117-S2134 | 3 | 2021–22, 2023–24, 2025–26 | 3 | 3 | S. 2134 (117th); S. 5170 (118th); S. 5594 (119th) | 1 | Sen. Gillibrand, Kirsten E. [D-NY] | No committee vote | S. 5594 (119th) | 0 | 0 | yes | S. 5594 | https://www.congress.gov/bill/119th-congress/senate-bill/5594 |
 | family-117-hr7585 | Health Equity and Accountability Act | us-117-HR7585 | 3 | 2021–22, 2023–24, 2025–26 | 3 | 6 | H.R. 7585 (117th); S. 4486 (117th); H.R. 9161 (118th); S. 4773 (118th); H.R. 9877 (119th); S. 5066 (119th) | 6 | Rep. Kelly, Robin L. [D-IL-2]; Sen. Booker, Cory A. [D-NJ]; Rep. Lee, Barbara [D-CA-12]; Sen. Hirono, Mazie K. [D-HI]; Rep. Ruiz, Raul [D-CA-25]; Sen. Padilla, Alex [D-CA] | No committee vote | S. 5066 (119th) | 0 | 0 | yes | S. 5066 | https://www.congress.gov/bill/119th-congress/senate-bill/5066 |

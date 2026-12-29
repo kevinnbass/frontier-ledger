@@ -29,7 +29,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | committee | string | Committee that held the hearing, in short form. |
 | title | string | Title of the hearing. |
 | witnesses | integer | Witnesses listed for the hearing. |
-| policy_group_witnesses | integer | Of these, witnesses from one of the nine policy groups with a grant in policy-funding or ai-safety-grants. Universities as a whole are not among them. |
+| policy_group_witnesses | integer | Of these, witnesses from nine policy groups that have a grant in policy-funding or ai-safety-grants. More groups with a grant sent no witness to these hearings. Universities as a whole are not among them. |
 | asked | integer | Witnesses who asked Congress to pass a named AI bill. Requests for bills on chips or other subjects are in other-bill-testimony. |
 | print_id | string | Number of the printed record. |
 | print_url | url | Address of the printed record. |

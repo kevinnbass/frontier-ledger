@@ -19,7 +19,7 @@ Note: Office, district, party and roster as of Nov. 26, 2026. Gift 1752 counts o
 | bioguide | members | bioguide | 192 | 0 |
 | member_key | members | member_key | 192 | 0 |
 | committee_id | giving-recipients | recipient_id | 298 | 33 |
-| committee_id | contributions | payee_id | 191 | 140 |
+| committee_id | contributions | payee_id | 192 | 139 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 

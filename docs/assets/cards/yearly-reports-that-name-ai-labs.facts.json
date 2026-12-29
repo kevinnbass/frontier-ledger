@@ -1,17 +1,18 @@
 {
  "card": "yearly-reports-that-name-ai-labs",
  "files_read": {
-  "data/tables/yearly-report-names-by-year.csv": "28a0ceea67d535f578055d300e62d9279722e4f2df03ea01d64eaa1d18ea86d3",
-  "data/tables/yearly-report-names-by-kind.csv": "8c7c8cab0f92594dbb950a5cef34afe5dee4d1091786bd1352ea85f72fd821e6"
+  "data/tables/yearly-reports-naming-labs.md": "a525519a89c10626034d4b69316cd34e1c6a65b940b278d14873449f92a8353f",
+  "data/tables/yearly-report-names-by-year.csv": "cb3f29e921982c0e6fb2fd7a0feaf72f023dce5f82142972d55773f8bcae5586",
+  "data/tables/yearly-report-names-by-kind.csv": "def6bd85f4d725cee47db3b83b93c3c365222cb9116825fb790e0ff71c3499fc"
  },
  "texts": [
   "AI labs in yearly reports",
-  "In 2026, 36 companies named Anthropic in their yearly report, 65 named OpenAI",
+  "In 2026, at least 36 companies named Anthropic in yearly reports; 65 named OpenAI",
   "21 of 36",
-  "use Anthropic’s models or work with it",
+  "use Anthropic’s models, connect a product to them or work with the company",
   "37 of 65",
-  "use OpenAI’s models or work with it",
-  "Companies that name the lab, by year of filing",
+  "use OpenAI’s models, connect a product to them or work with the company",
+  "Companies found naming the lab, by year of filing",
   "Anthropic",
   "2023",
   "0",
@@ -36,10 +37,18 @@
   "OpenAI",
   "2026",
   "65",
-  "Yearly reports (10-K) of operating companies filed to Dec. 24, 2026, Securities and Exchange Commission. Foreign companies on form 20-F are not counted.",
+  "SEC 10-K filings including amendments. Searched Dec. 24, 2026 with an index through the previous day. Excludes 20-F.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
+  "searched": {
+   "value": "Dec. 24, 2026",
+   "format": "raw",
+   "shown": "Dec. 24, 2026",
+   "source": "data/tables/yearly-reports-naming-labs.md",
+   "rows": [],
+   "arithmetic": "the one match of /(Dec\\. 24, 2026)/ in data/tables/yearly-reports-naming-labs.md"
+  },
   "a26": {
    "value": 36,
    "format": "int",
@@ -100,10 +109,10 @@
    ],
    "arithmetic": "the one value of form over rows where {\"row_id\": \"20-f-2026\"}"
   },
-  "to": {
-   "value": "2026-12-24",
+  "index_end": {
+   "value": "2026-12-23",
    "format": "date",
-   "shown": "Dec. 24, 2026",
+   "shown": "Dec. 23, 2026",
    "source": "yearly-report-names-by-year",
    "rows": [
     "10-k-2026"

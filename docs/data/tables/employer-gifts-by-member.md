@@ -4,9 +4,9 @@ Table `employer-gifts-by-member` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One employer and one member whose own committees received gifts from its people. One row an employer holds all gifts not assigned to a member.
 
-Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. campaign_usd and leadership_usd count only committees that were the member’s own on the day of the gift. Six committees changed kind during the period. The day the FEC received the form decides, which leaves $8,274.03 out of the members’ columns. Joint fundraising committees, parties, super PACs, other PACs and other candidates stand in the row with member_key not-assigned. The three amount columns together give the employer’s total in giving-by-employer to the cent. Leave out the not-assigned rows before counting members. Do not add this table to two-companies-by-member or contributions: they hold many of the same gifts and also share out joint gifts. Pairs whose gifts were all refunded have no row.
+Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. A gift that two reports print counts once, and refunds the study missed or took off twice are corrected, as in counted_once_usd there. campaign_usd and leadership_usd count only committees that were the member’s own on the day of the gift. Six committees changed kind during the period. The day the FEC received the form decides, which leaves $8,274.03 out of the members’ columns. Joint fundraising committees, parties, super PACs, other PACs and other candidates stand in the row with member_key not-assigned. The three amount columns together give the employer’s counted_once_usd in giving-by-employer to the cent. Leave out the not-assigned rows before counting members. Do not add this table to two-companies-by-member or contributions: they hold many of the same gifts and also share out joint gifts. Pairs whose gifts were all refunded have no row.
 
-- Rows: 3996
+- Rows: 3991
 - CSV: [employer-gifts-by-member.csv](employer-gifts-by-member.csv)
 - Key: `employer_key`, `member_key`
 - Shown on the site at: `#/analysis/employers-by-member`
@@ -16,8 +16,8 @@ Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through De
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bioguide | members | bioguide | 3975 | 0 |
-| employer_key | employers-member-reach | employer_key | 3996 | 0 |
+| bioguide | members | bioguide | 3970 | 0 |
+| employer_key | employers-member-reach | employer_key | 3991 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -43,7 +43,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 3996 rows. The whole table is the CSV.
+First 20 of 3991 rows. The whole table is the CSV.
 
 | employer | employer_key | member_key | bioguide | member | chamber | state | party | campaign_usd | leadership_usd | not_assigned_usd | gifts | givers | first_gift | last_gift |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

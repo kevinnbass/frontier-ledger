@@ -4,7 +4,7 @@ Table `actblue-checks` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One ActBlue receipt ID cited by the study of federal gifts, with any member allocations using that receipt ID.
 
-Note: A matching return uses the same transaction suffix. Blank return fields leave other identifiers open. The two studies overlap. Do not add them. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns.
+Note: A matching return uses the same transaction suffix. Blank return fields leave other identifiers open. Six of the receipts got their member entry on Dec. 27, 2026. The two studies overlap. Do not add them. See https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns.
 
 - Rows: 298
 - CSV: [actblue-checks.csv](actblue-checks.csv)

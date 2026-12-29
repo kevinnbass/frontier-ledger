@@ -2,7 +2,7 @@
 
 > Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 26 short analyses, each with the tables behind it. This guide lists 53 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 27 short analyses, each with the tables behind it. This guide lists 58 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -38,7 +38,7 @@ For 112 of the 216 clients found behind them, this site found no lobbying record
 
 Question: How much do tech trade groups and AI safety groups spend on lobbying?
 
-They are the Software & Information Industry Association and Americans for Responsible Innovation. Each reported the most on its side of this page, which sets 10 trade groups this site chose beside nine AI safety groups. A trade group is an association that companies pay to speak for all of them.
+They are the Software & Information Industry Association and Americans for Responsible Innovation. Each reported the most on its side of this page, which sets 10 trade groups this site chose beside nine AI safety groups. A trade group promotes the interests of its industry.
 
 - [tech-groups](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-groups.md): One group: ten trade groups that speak for tech and data centers, nine nonprofits that lobby on AI safety. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-groups.csv), 19 rows)
 - [tech-group-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-companies.md): One of ten large companies in AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-companies.csv), 10 rows)
@@ -52,6 +52,18 @@ A client is whoever pays for lobbying in Washington. The subjects must be report
 
 - [data-center-lobbying-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying-by-year.md): One year of lobbying reports that named data centers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying-by-year.csv), 11 rows)
 - [data-center-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying.md): One client whose quarterly lobbying reports named data centers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-lobbying.csv), 260 rows)
+
+### [Britain’s technology ministers list Google or DeepMind in 17 of 515 meeting records](https://kevinnbass.github.io/frontier-ledger/analysis/ai-companies-in-brussels-and-london.html)
+
+Question: Which AI companies appear in British and European Commission meeting records?
+
+From January through June 2026, the records name Google or DeepMind on 15 different dates. Of the 17 entries, 12 list the company alone and five include others.
+
+- [ai-europe-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-companies.md): A company or name group followed across the files ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-companies.csv), 29 rows)
+- [ai-eu-lobbying-declarations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-eu-lobbying-declarations.md): A separate registration representing its own interests ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-eu-lobbying-declarations.csv), 24 rows)
+- [ai-europe-meeting-files](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-meeting-files.md): A published meeting file ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-meeting-files.csv), 3 rows)
+- [ai-uk-minister-meetings](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-uk-minister-meetings.md): A selected meeting record or a decision about a date or name ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-uk-minister-meetings.csv), 66 rows)
+- [ai-eu-office-meetings](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-eu-office-meetings.md): A Commission meeting entry naming a selected firm ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-eu-office-meetings.csv), 91 rows)
 
 ### [Chinese technology companies reported spending $20.6 million on their own federal lobbying in 2025](https://kevinnbass.github.io/frontier-ledger/analysis/chinese-tech-lobbying.html)
 
@@ -124,7 +136,7 @@ TechNet is a trade group of technology companies. The counts depend on which sta
 
 Question: Did the White House AI plan include what AI companies asked for?
 
-The asks stand in letters to the White House, which published its AI Action Plan on July 23, 2025. One ask is counted for each heading in a letter. For nine nothing was found. How many are there in full is a judgment: readings for this site put it anywhere from 22 to 30. The same ask can come from many letters: a match does not show whose letter counted.
+The asks stand in letters to the White House, which published its AI Action Plan on July 23, 2025. This site counted one ask for each heading it chose in a letter, up to twelve a letter. How many are there in full is a judgment: this site’s readings ranged from 22 to 31. The same ask can come from many letters, and a match does not show whose letter counted.
 
 - [ai-plan-subjects](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-plan-subjects.md): One of seven subjects, with the companies and groups that ask for something on it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-plan-subjects.csv), 7 rows)
 - [ai-plan-letters](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-plan-letters.md): One letter by a company or group on the AI Action Plan, with the results of its asks counted. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-plan-letters.csv), 12 rows)
@@ -167,14 +179,14 @@ The typical outside lobbyist for Anthropic has 21 other clients, for Google 19 a
 - [anthropic-outside-lobbyists](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-outside-lobbyists.md): One person an outside firm named as lobbyist for Anthropic since 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-outside-lobbyists.csv), 36 rows)
 - [anthropic-lobbyist-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-lobbyist-clients.md): One other client for which the same firm named one of Anthropic’s outside lobbyists. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/anthropic-lobbyist-clients.csv), 1399 rows)
 
-### [293 clients lobbied on California’s AB 1018, the most on any state AI bill](https://kevinnbass.github.io/frontier-ledger/analysis/lobbying-on-state-ai-bills.html)
+### [293 clients lobbied on California’s AB 1018, the most found on any state AI bill](https://kevinnbass.github.io/frontier-ledger/analysis/lobbying-on-state-ai-bills.html)
 
 Question: Which state AI bill drew the most lobbying?
 
-The bill would have set rules for automated systems that help decide on jobs, housing, loans and health care. It did not pass. No other state AI bill has as many in the 15 registers that print bill numbers and could be read.
+The bill would have set rules for automated systems that help decide on jobs, housing, loans and health care. It did not pass. The comparison covers the 15 state registers that print bill numbers and could be read.
 
-- [state-ai-bills-lobbied](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-lobbied.md): One state bill on AI, with the number of clients that named it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-lobbied.csv), 565 rows)
-- [state-ai-bill-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bill-clients.md): One company or group, with the state AI bills it named. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bill-clients.csv), 754 rows)
+- [state-ai-bills-lobbied](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-lobbied.md): One state measure on AI, with the number of clients that named it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-lobbied.csv), 568 rows)
+- [state-ai-bill-clients](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bill-clients.md): One company or group, with the state AI measures it named. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bill-clients.csv), 759 rows)
 - [state-ai-bill-registers](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bill-registers.md): One state or territory, with what its lobbying register prints. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bill-registers.csv), 53 rows)
 
 ### [100 organizations reported lobbying on California’s SB 1047, an AI safety bill](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-safety-bill-lobbying.html)
@@ -195,11 +207,11 @@ OpenAI’s sum is mostly payments to one group: $1,681,385.60 went to the Parent
 - [state-ai-lobbying-payees](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-payees.md): One organization that one filer paid to influence California’s government, other than a lobbying firm. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying-payees.csv), 108 rows)
 - [state-ai-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying.md): One lobbying report filed in California or New York by an AI company, technology company, investor or AI policy group. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lobbying.csv), 574 rows)
 
-### [AI and tech firms’ pay to lobby New York City, January to October: $0.9 million in 2021, $2.6 million in 2026](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-in-new-york-city.html)
+### [AI and tech firms’ pay to lobby New York City, Jan.–Oct.: at least $2.6 million in 2026, $0.9 million in 2021](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-in-new-york-city.html)
 
-Question: How much do AI and tech companies spend to lobby New York City?
+Question: How much do AI and tech companies pay to lobby New York City?
 
-The pay covers everything these companies lobbied the city on, not only AI. Of the companies on this site’s list, 19 appear in the city’s register between 2021 and 2026, and 14 filed reports in 2026. One of those, Apple, reported no pay. One report for 2026 is missing, so that year’s sum is at least this much.
+Both sums are for January to October and cover every subject, not only AI. Of the companies on this site’s list, 14 had reports in 2026, and those for Apple show no pay. One report for Amazon is missing, so the 2026 sum is at least this much.
 
 - [nyc-ai-lobbying-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-companies.md): One listed company, with its pay for lobbying New York City by year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-companies.csv), 19 rows)
 - [nyc-ai-lobbying-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-reports.md): One report to New York City’s lobbying register by a lobbyist for one of the listed AI and tech companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-reports.csv), 860 rows)
@@ -240,9 +252,9 @@ Apple reported $6 million to the Barack Obama Foundation and Palantir $5.2 milli
 
 Question: Which AI companies give money to think tanks?
 
-Policy institutes, often called think tanks, publish studies and advice on what the government should do. Some print the names of their donors, most of them with a range for the amount, such as “$100,000 - $249,999.” Microsoft is on 11 of the 14 lists, Meta on 10 and Nvidia on five. None names xAI.
+Think tanks publish studies, and many advise on what the government should do. Some print who pays them, with gifts, contracts or sponsorships, often as a range such as “$100,000 - $249,999.” Microsoft is on 11 of the 14 lists, Meta on 10 and Nvidia on five. None names xAI.
 
-- [think-tank-donor-lists](https://kevinnbass.github.io/frontier-ledger/data/tables/think-tank-donor-lists.md): One large policy institute in or near Washington, with the companies on its newest donor list. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/think-tank-donor-lists.csv), 33 rows)
+- [think-tank-donor-lists](https://kevinnbass.github.io/frontier-ledger/data/tables/think-tank-donor-lists.md): One large policy institute in or near Washington, with the companies on the funding list read here. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/think-tank-donor-lists.csv), 33 rows)
 - [think-tank-donor-listings](https://kevinnbass.github.io/frontier-ledger/data/tables/think-tank-donor-listings.md): One entry of an AI, chip or software company on a policy institute’s donor list, or among the partners of the governors’ association, as printed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/think-tank-donor-listings.csv), 95 rows)
 
 ## Other subjects

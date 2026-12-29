@@ -2,7 +2,7 @@
 
 Table `air-permit-data-centers-by-company` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One company and the sites marked as operating that print its name.
+One row is: One company and the entries marked as operating that print its name.
 
 Note: Only names printed in the file. Zero does not mean the company has no site.
 
@@ -22,16 +22,16 @@ No joins are declared for this table.
 | --- | --- | --- |
 | company | id | Company whose name is searched. |
 | kind | string | Group in this site’s words. |
-| entries | integer | Sites marked as operating that the page counts. |
+| entries | integer | Matching entries marked as operating in this count. |
 | major | integer | Of these, major sources. |
 | held_below_major | integer | Of these, held below major by the permit. |
 | minor | integer | Of these, minor sources. |
 | size_not_stated | integer | Of these, without a size class in the file. |
-| inspected_in_full | integer | Of these, with a full compliance evaluation in the five years. |
-| orders | integer | Formal enforcement actions in the five years. |
+| inspected_in_full | integer | Entries with a recorded full evaluation, including linked repeats. |
+| orders | integer | Formal actions with a settlement recorded in the five years. |
 | penalties_usd | usd | Penalties in these actions. |
 | states | string | States of the sites, the one with the most first. |
-| other_codes | integer | More sites marked as operating that print the name but have another industry code. They are not in the count. |
+| other_codes | integer | Additional entries marked as operating matching a name under other codes. |
 
 ## Rows
 
@@ -41,8 +41,8 @@ All 29 rows.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amazon | AI or big tech | 54 | 5 | 49 | 0 | 0 | 32 | 2 | 82887.80 | Virginia, Indiana, Maryland, Colorado, Georgia, Mississippi, North Carolina, Oregon, Pennsylvania | 1 |
 | Microsoft | AI or big tech | 26 | 3 | 22 | 0 | 1 | 18 | 1 | 99000.00 | Virginia, North Carolina, Wyoming, Arizona, Illinois, Iowa, Maryland, Texas, Washington, Wisconsin | 7 |
-| QTS | Data centers, technology or bank | 12 | 4 | 7 | 1 | 0 | 10 | 1 | 51939.25 | Virginia, Colorado, Georgia, Ohio, Arizona, Illinois | 6 |
-| CyrusOne | Data centers, technology or bank | 11 | 0 | 10 | 1 | 0 | 7 | 4 | 35337.87 | Virginia, Arizona, Illinois, Iowa, Kentucky, Ohio | 0 |
+| CyrusOne | Data centers, technology or bank | 11 | 0 | 10 | 1 | 0 | 8 | 4 | 35337.87 | Virginia, Arizona, Illinois, Iowa, Kentucky, Ohio | 0 |
+| QTS | Data centers, technology or bank | 11 | 3 | 7 | 1 | 0 | 9 | 1 | 51939.25 | Virginia, Colorado, Ohio, Arizona, Georgia, Illinois | 4 |
 | Equinix | Data centers, technology or bank | 7 | 1 | 3 | 3 | 0 | 5 | 2 | 16953.00 | Illinois, New Jersey, Texas, Virginia | 13 |
 | NTT | Data centers, technology or bank | 6 | 2 | 4 | 0 | 0 | 6 | 2 | 18820.00 | Virginia, California, Illinois | 0 |
 | TierPoint | Data centers, technology or bank | 6 | 0 | 3 | 3 | 0 | 3 | 1 | 1343.00 | Pennsylvania, Illinois, Nebraska, Oklahoma | 1 |
@@ -51,7 +51,7 @@ All 29 rows.
 | CoreSite | Data centers, technology or bank | 5 | 0 | 4 | 1 | 0 | 4 | 1 | 1749.25 | Colorado, Virginia, Florida | 3 |
 | Compass | Data centers, technology or bank | 4 | 1 | 2 | 1 | 0 | 2 | 4 | 70440.00 | Arizona, Illinois, Mississippi, Virginia | 0 |
 | DXC Technology | Data centers, technology or bank | 4 | 0 | 4 | 0 | 0 | 3 | 0 | 0.00 | Oklahoma, Delaware, Michigan | 2 |
-| H5 Data Centers | Data centers, technology or bank | 4 | 0 | 2 | 2 | 0 | 2 | 2 | 3438.33 | Virginia, Pennsylvania, Tennessee | 1 |
+| H5 | Data centers, technology or bank | 4 | 0 | 2 | 2 | 0 | 2 | 2 | 3438.33 | Virginia, Pennsylvania, Tennessee | 1 |
 | JPMorgan Chase | Data centers, technology or bank | 4 | 0 | 4 | 0 | 0 | 4 | 0 | 0.00 | Colorado, Delaware | 11 |
 | Oracle | AI or big tech | 4 | 0 | 2 | 2 | 0 | 4 | 0 | 0.00 | Missouri, Colorado | 1 |
 | Digital Realty | Data centers, technology or bank | 3 | 1 | 2 | 0 | 0 | 3 | 0 | 0.00 | Virginia, Arizona | 4 |

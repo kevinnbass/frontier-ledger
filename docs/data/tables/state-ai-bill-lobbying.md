@@ -2,11 +2,11 @@
 
 Table `state-ai-bill-lobbying` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One client that named one state AI bill in one lobbying register.
+One row is: One client that named one state AI measure in one lobbying register.
 
 Note: Count distinct client for a bill and distinct bill_key for a client. Naming a bill is not a side.
 
-- Rows: 9032
+- Rows: 9071
 - CSV: [state-ai-bill-lobbying.csv](state-ai-bill-lobbying.csv)
 - Key: `row_key`
 - Shown on the site at: `#/analysis/lobbying-on-state-ai-bills`
@@ -16,9 +16,9 @@ Note: Count distinct client for a bill and distinct bill_key for a client. Namin
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bill_key | state-ai-bills-lobbied | bill_key | 9032 | 0 |
-| client | state-ai-bill-clients | client | 7219 | 1813 |
-| state | state-ai-bill-registers | state | 9032 | 0 |
+| bill_key | state-ai-bills-lobbied | bill_key | 9071 | 0 |
+| client | state-ai-bill-clients | client | 7268 | 1803 |
+| state | state-ai-bill-registers | state | 9071 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -30,7 +30,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | bill_key | id | Place, session and number of the bill. Copies of one bill in both chambers share a key. |
 | state | string | State or District of Columbia. |
 | session | string | Years of the legislature or session. |
-| bill | string | Number of the bill. Two numbers are the copies of both chambers. |
+| bill | string | Measure numbers named by this client, grouping chamber copies. |
 | client | string | Company or group that lobbied, under one name. Spellings were joined. |
 | printed_name | string | One spelling as the register prints it. |
 | register | string | Kind of report. In California a lobbying firm’s report has a line only for a client whose own reports do not name the bill. |
@@ -42,7 +42,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 9032 rows. The whole table is the CSV.
+First 20 of 9071 rows. The whole table is the CSV.
 
 | row_key | bill_key | state | session | bill | client | printed_name | register | first_period | last_period | periods | side | address |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

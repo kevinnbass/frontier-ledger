@@ -1,0 +1,1 @@
+window.ledgerPut("ai-copyright-status",{"~o":["status","suits"],"n":6,"c":[["Open","Joined with another","Dismissed by the court","Dropped by who sued","Settled","Judgment"],["113","42","7","7","2","1"]]});

@@ -1,0 +1,223 @@
+{
+ "card": "what-the-ai-super-pacs-have-left",
+ "files_read": {
+  "data/tables/ai-committee-money-by-group.csv": "6cdcbf067e9a5384f4193bb12a48a98eccf322c73ad73ae29b0b4f9c9eb2f768",
+  "data/tables/ai-committee-cash.csv": "853a32006e8bc6675c803daec9684d612330eb61c9bb35454fbde2b88a32fed2"
+ },
+ "texts": [
+  "AI committees after the election",
+  "Leading the Future’s AI committees still held $28.9 million. Public First’s held $323,041.92",
+  "$30.3 million",
+  "left in the 11 federal AI committees on this site’s list on Nov. 23, 2026",
+  "Money in, out and left",
+  "Leading the Future: in",
+  "$78.0 million",
+  "Leading the Future: out",
+  "$49.1 million",
+  "Leading the Future: left",
+  "$28.9 million",
+  "Public First: in",
+  "$29.8 million",
+  "Public First: out",
+  "$29.5 million",
+  "Public First: left",
+  "$0.3 million",
+  "In: outside gifts, refunds and interest. Money passed inside a group is left out.",
+  "Committee reports to the Federal Election Commission.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "ltf_held": {
+   "value": 28930272.28,
+   "format": "m1",
+   "shown": "$28.9 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "sum of held_usd over rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "pf_held": {
+   "value": 323041.92,
+   "format": "cash",
+   "shown": "$323,041.92",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "sum of held_usd over rows where {\"money_group\": \"Public First group\"}"
+  },
+  "all_held": {
+   "value": 30273545.650000002,
+   "format": "m1",
+   "shown": "$30.3 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group",
+    "Public First group",
+    "Other committees"
+   ],
+   "arithmetic": "sum of held_usd"
+  },
+  "day": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group",
+    "Public First group",
+    "Other committees"
+   ],
+   "arithmetic": "the one value of held_day"
+  },
+  "n_all": {
+   "value": 11,
+   "format": "int",
+   "shown": "11",
+   "source": "ai-committee-cash",
+   "rows": [
+    "C00916114",
+    "C00923417",
+    "C00916692",
+    "C00930503",
+    "C00928374",
+    "C00928390",
+    "C00922229",
+    "C00949487",
+    "C00960328",
+    "C00562777",
+    "C00946855"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar1.label": {
+   "value": "Leading the Future: in",
+   "format": "raw",
+   "shown": "Leading the Future: in",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "bar1.value": {
+   "value": 78034215.54,
+   "format": "m1",
+   "shown": "$78.0 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "sum of received_usd over rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "bar2.label": {
+   "value": "Leading the Future: out",
+   "format": "raw",
+   "shown": "Leading the Future: out",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "bar2.value": {
+   "value": 49103943.26,
+   "format": "m1",
+   "shown": "$49.1 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "sum of paid_out_usd over rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "bar3.label": {
+   "value": "Leading the Future: left",
+   "format": "raw",
+   "shown": "Leading the Future: left",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "bar3.value": {
+   "value": 28930272.28,
+   "format": "m1",
+   "shown": "$28.9 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Leading the Future group"
+   ],
+   "arithmetic": "sum of held_usd over rows where {\"money_group\": \"Leading the Future group\"}"
+  },
+  "bar4.label": {
+   "value": "Public First: in",
+   "format": "raw",
+   "shown": "Public First: in",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"money_group\": \"Public First group\"}"
+  },
+  "bar4.value": {
+   "value": 29803446.0,
+   "format": "m1",
+   "shown": "$29.8 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "sum of received_usd over rows where {\"money_group\": \"Public First group\"}"
+  },
+  "bar5.label": {
+   "value": "Public First: out",
+   "format": "raw",
+   "shown": "Public First: out",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"money_group\": \"Public First group\"}"
+  },
+  "bar5.value": {
+   "value": 29480404.08,
+   "format": "m1",
+   "shown": "$29.5 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "sum of paid_out_usd over rows where {\"money_group\": \"Public First group\"}"
+  },
+  "bar6.label": {
+   "value": "Public First: left",
+   "format": "raw",
+   "shown": "Public First: left",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"money_group\": \"Public First group\"}"
+  },
+  "bar6.value": {
+   "value": 323041.92,
+   "format": "m1",
+   "shown": "$0.3 million",
+   "source": "ai-committee-money-by-group",
+   "rows": [
+    "Public First group"
+   ],
+   "arithmetic": "sum of held_usd over rows where {\"money_group\": \"Public First group\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-committee-money-by-group",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

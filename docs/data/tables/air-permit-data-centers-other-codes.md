@@ -27,7 +27,7 @@ No joins are declared for this table.
 | industry_codes | string | Industry codes (NAICS) in the file. |
 | management_code | string | Yes if one is 541513, computer facilities management. |
 | size | string | Major; held below major by its permit (EPA: synthetic minor); minor; or not stated. |
-| company_in_name | string | Company whose name is printed in the site’s name, from the same fixed list; else blank. |
+| company_in_name | string | Printed name match. Quality Investment Properties is shown separately and excluded from QTS. |
 | company_counted | string | Yes if the line is in the number of more sites of that company. |
 | why_not | string | Why a line with a company’s name is not in that number. |
 | orders | integer | Formal enforcement actions settled in the five years. |
@@ -61,7 +61,7 @@ All 130 rows.
 | GA0000001312100969 | MICROSOFT CORPORATION - ATL06 FACILITY | EAST POINT | Georgia | 541513 | Yes | Held below major by its permit | Microsoft | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=GA0000001312100969 |
 | GA0000001309700097 | MICROSOFT CORPORATION - FTY01 FACILITY | DOUGLASVILLE | Georgia | 541513 | Yes | Held below major by its permit | Microsoft | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=GA0000001309700097 |
 | GA0000001312100968 | MICROSOFT CORPORATION- CCO06 FACILITY | PALMETTO | Georgia | 541513 | Yes | Major | Microsoft | Yes |  | 1 | 1000.00 | https://echo.epa.gov/detailed-facility-report?fid=GA0000001312100968 |
-| GA0000001313500235 | QUALITY INVESTMENT PROPERTIES SUWANEE, LLC | SUWANEE | Georgia | 541513 | Yes | Held below major by its permit | QTS | Yes |  | 1 | 9270.00 | https://echo.epa.gov/detailed-facility-report?fid=GA0000001313500235 |
+| GA0000001313500235 | QUALITY INVESTMENT PROPERTIES SUWANEE, LLC | SUWANEE | Georgia | 541513 | Yes | Held below major by its permit | Quality Investment Properties | No | Name does not say QTS or Quality Technology Services | 1 | 9270.00 | https://echo.epa.gov/detailed-facility-report?fid=GA0000001313500235 |
 | GA0000001313500345 | SERVERFARM, LLC | SUWANEE | Georgia | 541513 | Yes | Minor |  | No |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=GA0000001313500345 |
 | 0900000015003R9740 | AMAZON CONSTRUCTION INC | HONOLULU | Hawaii | 238910 | No | Minor | Amazon | No | Amazon’s stores, deliveries or building work, not its data center company | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=0900000015003R9740 |
 | IL000031600GWW | 1547 CSR CHICAGO WELLS LLC | CHICAGO | Illinois | 541513 | Yes | Minor |  | No |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=IL000031600GWW |
@@ -135,7 +135,7 @@ All 130 rows.
 | OK0000004014300454 | AMAZON.COM SERVICES LLC / AMAZON.COM SERVICES LLC TUL5 | TULSA | Oklahoma | 493110 | No | Minor | Amazon | No | Amazon’s stores, deliveries or building work, not its data center company | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=OK0000004014300454 |
 | OK0000004012100533 | AMAZON.COM SERVICES LLC / AMAZON.COM SERVICES WOM5 | MCALESTER | Oklahoma | 493110 | No | Minor | Amazon | No | Amazon’s stores, deliveries or building work, not its data center company | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=OK0000004012100533 |
 | OK0000004000300198 | BCE MACH LLC / H J DAVIS 24 29 10 1H AND AMAZON 1 25 | AMORITA | Oklahoma | 211120 | No | Minor | Amazon | No | An oil or gas site | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=OK0000004000300198 |
-| OK0000004006300150 | MUSTANG FUEL CORP / POD H5 | WETUMKA | Oklahoma | 211130 | No | Held below major by its permit | H5 Data Centers | No | An oil or gas site | 1 | 9450.00 | https://echo.epa.gov/detailed-facility-report?fid=OK0000004006300150 |
+| OK0000004006300150 | MUSTANG FUEL CORP / POD H5 | WETUMKA | Oklahoma | 211130 | No | Held below major by its permit | H5 | No | An oil or gas site | 1 | 9450.00 | https://echo.epa.gov/detailed-facility-report?fid=OK0000004006300150 |
 | OK0000004009700080 | TMOBILE CENTRAL LLC / GOOGLE | PRYOR | Oklahoma | 517112 | No | Minor | Google | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=OK0000004009700080 |
 | PA000821005 | AMAZON/NORRISTOWN | NORRISTOWN | Pennsylvania | 323113 | No | Minor | Amazon | No | Amazon’s stores, deliveries or building work, not its data center company | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=PA000821005 |
 | PAACH0004200302054 | DATABANK PITTSBURGH | PITTSBURGH | Pennsylvania | 531312 | No | Minor | DataBank | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=PAACH0004200302054 |
@@ -147,8 +147,8 @@ All 130 rows.
 | TN0000004718700358 | FLEXENTIAL CORP. | BRENTWOOD | Tennessee | 622110 | No | Held below major by its permit | Flexential | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=TN0000004718700358 |
 | TX0000004832500481 | MICROSOFT SAT CAMPUS SAT09 13 40 46 | SAN ANTONIO | Texas | 541513 | Yes | Major | Microsoft | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=TX0000004832500481 |
 | TX0000004802900723 | MICROSOFT SAT15 | SAN ANTONIO | Texas | 541513 | Yes | Major | Microsoft | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=TX0000004802900723 |
-| TX0000004811300817 | QUALITY INVESTMENT PROPERTIES IRVING | IRVING | Texas | 334413 541519 | No | Major | QTS | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=TX0000004811300817 |
-| VA0000005105900761 | CHANTILLY TECHNOLOGY PARTNERS, LLC/H5 VA | CHANTILLY | Virginia | 517110 517111 | No | Held below major by its permit | H5 Data Centers | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=VA0000005105900761 |
+| TX0000004811300817 | QUALITY INVESTMENT PROPERTIES IRVING | IRVING | Texas | 334413 541519 | No | Major | Quality Investment Properties | No | Name does not say QTS or Quality Technology Services | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=TX0000004811300817 |
+| VA0000005105900761 | CHANTILLY TECHNOLOGY PARTNERS, LLC/H5 VA | CHANTILLY | Virginia | 517110 517111 | No | Held below major by its permit | H5 | Yes |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=VA0000005105900761 |
 | VA0000005110774235 | COLOGIX ASH1 | ASHBURN | Virginia | 541513 | Yes | Held below major by its permit |  | No |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=VA0000005110774235 |
 | VA0000005115300144 | COMCAST CABLEVISION OF VIRGINIA INCORPORATED | MANASSAS | Virginia | 541513 | Yes | Minor |  | No |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=VA0000005115300144 |
 | VA0000005110700890 | DIGITAL LOUDOUN PKWY CENTER N LLC | ASHBURN | Virginia | 541513 | Yes | Major |  | No |  | 0 | 0.00 | https://echo.epa.gov/detailed-facility-report?fid=VA0000005110700890 |

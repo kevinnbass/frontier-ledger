@@ -33,7 +33,7 @@ All 10 rows.
 
 | company | pages | pages_read | pages_label | on_pages_of | not_on_pages_of |
 | --- | --- | --- | --- | --- | --- |
-| Amazon | 6 | 7 | 6 of 7 | ITI, Data Center Coalition, TechNet, CCIA, Chamber of Progress, NetChoice | SIA |
+| Amazon | 6 | 7 | 6 of 7 including AWS at DCC | ITI, Data Center Coalition, TechNet, CCIA, Chamber of Progress, NetChoice | SIA |
 | Google | 6 | 7 | 6 of 7 | ITI, Data Center Coalition, TechNet, CCIA, Chamber of Progress, NetChoice | SIA |
 | Meta | 5 | 7 | 5 of 7 | ITI, Data Center Coalition, TechNet, CCIA, NetChoice | SIA, Chamber of Progress |
 | OpenAI | 5 | 7 | 5 of 7 | ITI, Data Center Coalition, TechNet, Chamber of Progress, NetChoice | SIA, CCIA |

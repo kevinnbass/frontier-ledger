@@ -4,7 +4,7 @@ Table `house-members-ai-shares-by-member` of Frontier Ledger. Roster as of 2026-
 
 One row is: One voting House member, with the annual report for 2025 that was read.
 
-Note: A member without a report has blanks, not zeros. Counts of lines, not of money.
+Note: Missing reports and incomplete holdings have blank counts. Counts are minimums from reported rows.
 
 - Rows: 433
 - CSV: [house-members-ai-shares-by-member.csv](house-members-ai-shares-by-member.csv)
@@ -33,9 +33,9 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | listed_shares | string | Whether the report lists shares, options or stock units of a listed company at the end of 2025. Blank without a report. |
 | companies | integer | Listed companies with at least one line. |
 | company_names | list | Names of these companies. |
-| lines | integer | Lines in the report. One company held in several accounts makes several lines. |
+| lines | integer | Reported rows including repeats and rows grouping several positions. Blank for missing or incomplete holdings. |
 | lines_spouse_or_child | integer | Lines with a spouse or dependent child as the owner. |
-| any_single_company | string | Whether the report lists shares of any publicly traded company, on the list or not. Funds and private companies do not count. Blank without a report. 16 members marked no list stock of a private company. Their note says so. |
+| any_single_company | string | Whether a report lists shares or equity awards such as restricted stock units in a publicly traded company, including family holdings. Excludes funds and private companies. Blank without a report. 16 members marked no list stock of a private company. |
 | on_ai_committee | string | Yes if the member held a seat on one of seven House committees that handle AI or chips: Energy and Commerce, Science, Foreign Affairs, Armed Services, Intelligence, Financial Services and the Select Committee on China. Seats of Dec. 7, 2026. |
 | ai_committees | list | Those of the seven committees on which the member held a seat on Dec. 7, 2026. |
 | report_id | id | House document number of the report used. |

@@ -4,7 +4,7 @@ Table `ai-rule-comments` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One comment by an AI company, policy group or trade association on one federal request about AI or chips.
 
-Note: The sentence is the first one found, read by eye, in which the commenter itself asks for something and that can be read alone. It is not a summary. Only comments whose file opens at a government address are listed.
+Note: The sentence gives one standalone request from the commenter. It is not a summary. Only comments whose file opens at a government address are listed.
 
 - Rows: 317
 - CSV: [ai-rule-comments.csv](ai-rule-comments.csv)
@@ -37,7 +37,7 @@ No joins are declared for this table.
 | pages | integer | Pages in the file. |
 | url | url | The comment’s page or file at the government’s address. |
 | file_url | url | The file that was read. |
-| asked_for | string | One thing the commenter asked for: the first sentence found, read by eye, in which it asks for or recommends something itself and that can be read alone. Exact. |
+| asked_for | string | One standalone request or recommendation by the commenter, quoted exactly. |
 | asked_for_page | integer | Page of the file that holds the sentence. |
 | no_sentence | string | Why there is no sentence. Blank where there is one. |
 | file_sha256 | id | SHA-256 of the file that was read. |

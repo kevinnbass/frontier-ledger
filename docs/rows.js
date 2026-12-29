@@ -6,7 +6,7 @@
 // tests every table is whole, and nothing waits.
 // An index.html that a browser kept from before (the host lets it keep a file for minutes) names every data file whole, and neither this file nor a script that
 // is newer than it. Each script that asks for something of this file fetches it first where it is missing (its first lines); app.js, the last one, brings the rest.
-const ADDED=[['statebills.js',()=>typeof stateBills!=='undefined'],['figures.js',()=>window.ledgerFigures]];
+const ADDED=[['statebills.js',()=>typeof stateBills!=='undefined'],['frontpicks.js',()=>typeof frontPicks!=='undefined'],['subjects.js',()=>typeof menu!=='undefined'],['figures.js',()=>window.ledgerFigures]];
 // functions that moved into an older file with this edition: where the browser kept the older copy, they are taken from the new one, run apart
 const GAINED=[['core.js',()=>typeof finds!=='undefined'&&typeof firstSentence!=='undefined'&&typeof barMark!=='undefined',['finds','firstSentence','barMark','barRoom']],['briefs.js',()=>typeof briefsNewest!=='undefined',['briefsNewest']]];
 // a script that needs barMark asks for it in its first lines: bringGained('core.js')
@@ -18,6 +18,7 @@ function bringGained(only=''){
 }
 function bringAdded(){
   bringGained();
+  if(!document.querySelector('link[href^="./subjects.css"]')){const look=document.createElement('link');look.rel='stylesheet';look.href='./subjects.css';document.head.append(look);}
   for(const [file,here] of ADDED)if(!here()){
     const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./'+file,false);ask.send();
     if(ask.status===200){script.textContent=ask.responseText;document.head.append(script);}
@@ -122,10 +123,12 @@ function laterDraw(id){
     if(e instanceof Waiting){part.names=e.names;laterLoad(id);return;}
     console.error(e);html=`<p class="note">This part of the page could not be shown.</p>`;
   }
+  // asked before the part is filled in: the browser itself moves the page when something above the reader grows
+  const stay=placeKept&&Math.abs(scrollY-placeKept.at)<2;
   laterParts.delete(id);el.outerHTML=html;
   if(had)$('#main').focus({preventScroll:true});
   // Back: the place on the page is found again once the parts above it have their height, unless the reader has moved
-  if(placeKept){if(Math.abs(scrollY-placeKept.at)<2){scrollTo(0,placeKept.y);placeKept.at=scrollY;}else placeKept=null;}
+  if(placeKept){if(stay){scrollTo(0,placeKept.y);placeKept.at=scrollY;}else placeKept=null;}
   if(!laterParts.size){placeKept=null;sayRows('The table is here.');}
 }
 function laterFailed(id){

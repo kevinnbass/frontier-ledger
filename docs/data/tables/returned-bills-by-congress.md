@@ -25,7 +25,7 @@ No joins are declared for this table.
 | years | string | Years in which that Congress sat. |
 | ended_on | date | Day on which it ended and the next one began. |
 | counted | string | AI bills or All bills. |
-| ended | integer | House and Senate bills that did not become law, without yearly bills. |
+| ended | integer | H.R. and S. records without a law of their own, excluding yearly bills. All subjects may include reserved numbers. |
 | came_back | integer | Those that came back in the next Congress. |
 | per_100 | number | These among every 100. |
 | by_rule | integer | Those that came back by the rule alone, before the pairs were read by eye. |

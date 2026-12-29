@@ -1,0 +1,178 @@
+{
+ "card": "losses-to-ai-scams-reported-to-the-fbi",
+ "files_read": {
+  "data/tables/fbi-ai-age.csv": "2ec00d781162d96df44df7b85270174513027a73fb2db3b323b78e1a14c33fca",
+  "data/tables/fbi-ai-crime-types.csv": "46463c4cd8b50a847c24086dd0015cc32f702cb2a68a46d97596fa477a318ed2"
+ },
+ "texts": [
+  "Crime reports to the FBI",
+  "FBI complaints mentioning AI in 2025 reported $893 million in losses",
+  "$632 million",
+  "in investment complaints, out of $893 million across 22,364 complaints mentioning AI.",
+  "Largest reported losses by crime type",
+  "Investment",
+  "$632.0 million",
+  "Business email compromise",
+  "$30.3 million",
+  "Tech or customer support",
+  "$19.5 million",
+  "Confidence or romance",
+  "$19.0 million",
+  "Personal data breach",
+  "$18.8 million",
+  "FBI, 2025 annual report · An AI reference does not prove AI use.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "cyear": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "fbi-ai-age",
+   "rows": [
+    "Overall",
+    "Age 17 or younger",
+    "Age 60 or older"
+   ],
+   "arithmetic": "the one value of year"
+  },
+  "reported": {
+   "value": 893346472,
+   "format": "m0",
+   "shown": "$893 million",
+   "source": "fbi-ai-age",
+   "rows": [
+    "Overall"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"reports\": \"Overall\"}"
+  },
+  "invest": {
+   "value": 632041188,
+   "format": "m0",
+   "shown": "$632 million",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Investment"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"category\": \"Investment\"}"
+  },
+  "ncases": {
+   "value": 22364,
+   "format": "int",
+   "shown": "22,364",
+   "source": "fbi-ai-age",
+   "rows": [
+    "Overall"
+   ],
+   "arithmetic": "sum of ai_count over rows where {\"reports\": \"Overall\"}"
+  },
+  "bar1.label": {
+   "value": "Investment",
+   "format": "raw",
+   "shown": "Investment",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Investment"
+   ],
+   "arithmetic": "column category"
+  },
+  "bar1.value": {
+   "value": 632041188,
+   "format": "m1",
+   "shown": "$632.0 million",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Investment"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"category\": \"Investment\"}"
+  },
+  "bar2.label": {
+   "value": "Business email compromise",
+   "format": "raw",
+   "shown": "Business email compromise",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Business email compromise"
+   ],
+   "arithmetic": "column category"
+  },
+  "bar2.value": {
+   "value": 30256592,
+   "format": "m1",
+   "shown": "$30.3 million",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Business email compromise"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"category\": \"Business email compromise\"}"
+  },
+  "bar3.label": {
+   "value": "Tech or customer support",
+   "format": "raw",
+   "shown": "Tech or customer support",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Tech or customer support"
+   ],
+   "arithmetic": "column category"
+  },
+  "bar3.value": {
+   "value": 19457078,
+   "format": "m1",
+   "shown": "$19.5 million",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Tech or customer support"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"category\": \"Tech or customer support\"}"
+  },
+  "bar4.label": {
+   "value": "Confidence or romance",
+   "format": "raw",
+   "shown": "Confidence or romance",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Confidence or romance"
+   ],
+   "arithmetic": "column category"
+  },
+  "bar4.value": {
+   "value": 19041653,
+   "format": "m1",
+   "shown": "$19.0 million",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Confidence or romance"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"category\": \"Confidence or romance\"}"
+  },
+  "bar5.label": {
+   "value": "Personal data breach",
+   "format": "raw",
+   "shown": "Personal data breach",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Personal data breach"
+   ],
+   "arithmetic": "column category"
+  },
+  "bar5.value": {
+   "value": 18767964,
+   "format": "m1",
+   "shown": "$18.8 million",
+   "source": "fbi-ai-crime-types",
+   "rows": [
+    "Personal data breach"
+   ],
+   "arithmetic": "sum of ai_usd over rows where {\"category\": \"Personal data breach\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "fbi-ai-crime-types",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

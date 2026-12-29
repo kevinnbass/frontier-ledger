@@ -6,7 +6,7 @@ One row is: One document that names a group or office behind one AI bill.
 
 Note: A bill without a row is not said, never nobody. States differ in what they print.
 
-- Rows: 456
+- Rows: 451
 - CSV: [ai-bill-proposers.csv](ai-bill-proposers.csv)
 - Key: `row_key`
 - Shown on the site at: `#/analysis/who-asked-for-ai-bills`
@@ -24,26 +24,26 @@ No joins are declared for this table.
 | organization | string | Group or office under one name. Spellings were joined by hand. “The bill’s own author” stands for the legislator who introduced it. |
 | kind | string | Union, company, trade or professional association, nonprofit or other group, government office, or committee of the legislature. The kinds are this site’s own. |
 | printed_name | string | Name as the document prints it. |
-| role | string | What the document says. Named as sponsor or source: California’s term for the group behind a bill. Asked for the bill: the bill’s papers say who proposed, sponsored, recommended or requested it, or the body itself or the bill’s sponsor says that the body asked for it. Named beside the bill: the papers print the name and nothing more. Worked on the text, or advised or helped: in the words shown. The bill uses its recommendations: the bill’s sponsor or the group says so. Says it advised on or promoted: Secure AI Project’s one general sentence over a list of bills it supports. It does not say what the group did on each. |
-| place | string | State, or Congress. Of the 188 AI bills in California, 158 have a report that names a source or sponsor. |
+| role | string | Role as supported by the document. A name beside the measure, a proposal by a chair and help with a model bill are distinct from a request by the body. Advice or promotion can cover a list as a whole. |
+| place | string | State, district or Congress. On this list of California measures 155 have a report naming a sponsor or source. |
 | bill | string | Number of the bill. |
 | title | string | Title, cut at 110 characters. |
 | measure_key | id | Place, session and number of the bill. |
-| bill_key | id | One key for a bill that stands under two numbers: House and Senate copies that the record joins, a docket or draft and the bill that replaced it, the same file under two numbers, or two years of one legislature. Counts of bills use this key. |
+| bill_key | id | Groups identical companion versions, successive numbers of one proposal and refiled records. Distinct proposals remain separate. |
 | ai_share_pct | number | Share of the text near an AI or chip word, in percent. A low share means that the bill is mostly about something else. |
 | words | string | Words of the document, cut at 240 characters. |
-| record | string | Kind of document. Not in the table, as counted on Dec. 23, 2026: 46 bills name only a staff lawyer who wrote up the text, and 7 bills rest on press reports or outsiders. |
+| record | string | Kind of document. Excluded evidence as counted on Dec. 23, 2026 covers 46 measures with staff drafting credits and 7 measures with press or outsider reports. Other records can still count. |
 | document_url | url | The document. For California, the list of the bill’s analyses. |
-| organization_bills | integer | AI bills on which a document names this group or office, from documents collected through Dec. 27, 2026. |
+| organization_bills | integer | Distinct listed measures naming the body, including resolutions, memorials and drafts, from documents collected through Dec. 27, 2026. |
 | california_sponsor_bills | integer | Bills in California on which a committee or floor report names the group as sponsor or source. |
 | organization_places | integer | States of these bills, with Congress as one. |
-| organization_where | string | The same by name. Papers that name who is behind an AI bill stand here for 20 of 53 states and territories. In five more the papers name only a staff lawyer, or only bills left out here. A body’s own page or a sponsor’s statement does not count as such a paper. |
+| organization_where | string | The jurisdictions by name. Names in official records stand here for 20 of 53 jurisdictions including DC. This includes names printed without a request. |
 | organization_roles | string | All that the documents say of this group or office. |
 | one_per_organization | string | Yes on one row for each group or office, for a list of them. Else no. |
 
 ## Rows
 
-First 20 of 456 rows. The whole table is the CSV.
+First 20 of 451 rows. The whole table is the CSV.
 
 | row_key | organization | kind | printed_name | role | place | bill | title | measure_key | bill_key | ai_share_pct | words | record | document_url | organization_bills | california_sponsor_bills | organization_places | organization_where | organization_roles | one_per_organization |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

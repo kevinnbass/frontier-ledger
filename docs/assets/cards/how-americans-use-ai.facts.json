@@ -1,0 +1,186 @@
+{
+ "card": "how-americans-use-ai",
+ "files_read": {
+  "data/tables/adult-ai-survey-wording.csv": "b31cfec22c172efdadc5cf98f27af81efc7f2ed5ccda9c51afdadf2051df6bda",
+  "data/tables/adult-ai-use.csv": "a9901cff3f195f8558ac28e311e04450eaef1f3f27eb001366da7d1c1ac6adff"
+ },
+ "texts": [
+  "AI in daily life",
+  "How U.S. adults used AI in the past 2 months",
+  "158.3 million",
+  "reported a use, or 60.5% of 261.5 million adults. Survey through Nov. 23, 2026.",
+  "Selected uses as a share of all adults",
+  "Finding facts",
+  "37.5%",
+  "Writing or translation",
+  "28.1%",
+  "Generating ideas",
+  "27.2%",
+  "Creative tasks",
+  "18.4%",
+  "Health information",
+  "18.3%",
+  "Census Bureau · Experimental estimates · Includes search summaries · Answers overlap.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "months": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "adult-ai-survey-wording",
+   "rows": [
+    "In the LAST 2 MONTHS, have YOU used these kinds of tools for any of the following activities?"
+   ],
+   "arithmetic": "the one value of months"
+  },
+  "used": {
+   "value": "158.3 million",
+   "format": "raw",
+   "shown": "158.3 million",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-any"
+   ],
+   "arithmetic": "the one value of reported_m over rows where {\"cell_id\": \"si1-8-any\"}"
+  },
+  "p": {
+   "value": 0.605359844,
+   "format": "pct1",
+   "shown": "60.5%",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-any"
+   ],
+   "arithmetic": "sum of all_share over rows where {\"cell_id\": \"si1-8-any\"}"
+  },
+  "pop": {
+   "value": "261.5 million",
+   "format": "raw",
+   "shown": "261.5 million",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-any"
+   ],
+   "arithmetic": "the one value of population_m over rows where {\"cell_id\": \"si1-8-any\"}"
+  },
+  "end": {
+   "value": "2026-11-23",
+   "format": "date",
+   "shown": "Nov. 23, 2026",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-any"
+   ],
+   "arithmetic": "the one value of end over rows where {\"cell_id\": \"si1-8-any\"}"
+  },
+  "bar1.label": {
+   "value": "Finding facts",
+   "format": "raw",
+   "shown": "Finding facts",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-3"
+   ],
+   "arithmetic": "column short_label"
+  },
+  "bar1.value": {
+   "value": 0.375064999,
+   "format": "pct1",
+   "shown": "37.5%",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-3"
+   ],
+   "arithmetic": "sum of all_share over rows where {\"cell_id\": \"si1-8-3\"}"
+  },
+  "bar2.label": {
+   "value": "Writing or translation",
+   "format": "raw",
+   "shown": "Writing or translation",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-5"
+   ],
+   "arithmetic": "column short_label"
+  },
+  "bar2.value": {
+   "value": 0.280723528,
+   "format": "pct1",
+   "shown": "28.1%",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-5"
+   ],
+   "arithmetic": "sum of all_share over rows where {\"cell_id\": \"si1-8-5\"}"
+  },
+  "bar3.label": {
+   "value": "Generating ideas",
+   "format": "raw",
+   "shown": "Generating ideas",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-4"
+   ],
+   "arithmetic": "column short_label"
+  },
+  "bar3.value": {
+   "value": 0.272203703,
+   "format": "pct1",
+   "shown": "27.2%",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-4"
+   ],
+   "arithmetic": "sum of all_share over rows where {\"cell_id\": \"si1-8-4\"}"
+  },
+  "bar4.label": {
+   "value": "Creative tasks",
+   "format": "raw",
+   "shown": "Creative tasks",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-7"
+   ],
+   "arithmetic": "column short_label"
+  },
+  "bar4.value": {
+   "value": 0.184198141,
+   "format": "pct1",
+   "shown": "18.4%",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-7"
+   ],
+   "arithmetic": "sum of all_share over rows where {\"cell_id\": \"si1-8-7\"}"
+  },
+  "bar5.label": {
+   "value": "Health information",
+   "format": "raw",
+   "shown": "Health information",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-11"
+   ],
+   "arithmetic": "column short_label"
+  },
+  "bar5.value": {
+   "value": 0.182872609,
+   "format": "pct1",
+   "shown": "18.3%",
+   "source": "adult-ai-use",
+   "rows": [
+    "si1-8-11"
+   ],
+   "arithmetic": "sum of all_share over rows where {\"cell_id\": \"si1-8-11\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "adult-ai-use",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

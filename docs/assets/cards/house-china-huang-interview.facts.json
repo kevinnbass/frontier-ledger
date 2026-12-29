@@ -2,21 +2,21 @@
  "card": "house-china-huang-interview",
  "files_read": {
   "data/tables/house-china-huang-interview-record.csv": "da08f0be85247ff9742558fd353dc8347838470ea8c15aebba0cd1d9fc16a5ee",
-  "data/tables/house-china-huang-interview.csv": "1e41117d8ce951f2dcbe7e36da760328ab3d54dff922783a372db50fe1864439",
-  "data/tables/panels.csv": "b14b0e2d37bdeae578410af7e82e1e30666e4b1eb59c41ec59e3f98eb32e4140"
+  "data/tables/house-china-huang-interview.csv": "8d03fb1bd437c6251801afe4ee42a20e81124457be6817cd5a09c1537b867f09",
+  "data/tables/panels.csv": "e312852457b8e28a953e1794816cba8e5031b15d7d6ca2eeafd8dc1f36497717"
  },
  "texts": [
   "House interview with Jensen Huang / Dec. 1, 2026",
   "Donors listing Anthropic gave to committees linked to 13 of 24 China panel members",
-  "$327,456.93",
+  "$327,649.24",
   "Net gifts from people listing Anthropic as employer. The Dec. 7, 2026 roster identifies panel members, regardless of who attended.",
   "Campaign committees",
-  "$174,669.93",
+  "$174,862.24",
   "Joint fundraising committees",
   "$101,287",
   "Leadership PACs",
   "$51,500",
-  "The Dec. 19, 2026 ledger traced $319,169.93 to members’ own committees and $1,000 to other participants. It left $7,287 untraced. Joint gifts can be split among recipients.",
+  "The Dec. 19, 2026 ledger, with one gift added later, traced $319,362.24 to members’ own committees and $1,000 to other participants. It left $7,287 untraced. Joint gifts can be split among recipients.",
   "Frontier Ledger, Dec. 19, 2026. Employee gifts in reports received through Dec. 9, 2026.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -190,9 +190,9 @@
    "arithmetic": "the one value of employee_reports_through"
   },
   "employee": {
-   "value": 327456.93,
+   "value": 327649.24,
    "format": "cash",
-   "shown": "$327,456.93",
+   "shown": "$327,649.24",
    "source": "house-china-huang-interview",
    "rows": [
     "M001224",
@@ -223,9 +223,9 @@
    "arithmetic": "sum of employee_net_usd"
   },
   "owned": {
-   "value": 319169.93,
+   "value": 319362.24,
    "format": "cash",
-   "shown": "$319,169.93",
+   "shown": "$319,362.24",
    "source": "house-china-huang-interview",
    "rows": [
     "M001224",
@@ -355,9 +355,9 @@
    "arithmetic": "the label the spec gives rows where null"
   },
   "bar1.value": {
-   "value": 174669.93,
+   "value": 174862.24,
    "format": "cash",
-   "shown": "$174,669.93",
+   "shown": "$174,862.24",
    "source": "house-china-huang-interview",
    "rows": [
     "M001224",

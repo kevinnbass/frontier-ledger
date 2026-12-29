@@ -1,7 +1,7 @@
 'use strict';
 // Missing under an index.html kept from before this edition (rows.js, first lines)
 if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
-bringGained('core.js');
+if(typeof bringGained!=='undefined')bringGained('core.js');  // a rows.js kept from before has it not: core.js asks for the new page then
 // The chamber of dots, the ties in full and the industry front page. One dot a seat, divided by the kinds of record the member has.
 // Two views: "Anthropic and its network" (the story series' current cover, read from data/story.js, which tools/network454.py builds from a
 // pinned table and stops unless the counts the current story build prints hold, then joins the site's own gift records of the three money channels:
@@ -213,7 +213,7 @@ function tiesPage(){
     <td data-label="Open">${r.held?anchor(r.url,'Open the records','textlink')+(r.whatShown?`<small data-shown="${r.shown}">${esc(r.whatShown)}</small>`:''):`<span class="quiet">${esc(r.why)}</span>`}</td></tr>`).join('');
   const any=hasFilters(['q','party','house','state','kind'])?resetLink('kinds',{view:query.view}):'';
   const viewTabs=views.length>1?`<div class="tabs">${views.map(x=>`<a href="${esc(href('kinds',{view:x===views[0]?'':x}))}" class="${x===view?'active':''}" ${x===view?'aria-current="true"':''}>${esc(sweepViews[x].label)}</a>`).join('')}</div>`:'';
-  return container(headline('One row per member per kind of record','Records in full','The records behind the chamber of dots on the front page, member by member and kind by kind. Each row opens the records where this site holds them. A record is not an allegation.',[shared()])+
+  return container(headline('One row per member per kind of record','Records in full','The records behind the chamber of dots on the page Anthropic and its network, member by member and kind by kind. Each row opens the records where this site holds them. A record is not an allegation.',[shared()])+
     viewTabs+filterbar([filter('Find a member or state'),fchamber(),fparty(),fstate()])+tabs({'':'All kinds',...kinds},'kind',query.kind||'','kind-tabs')+
     resultbar(rows.length,'of '+count(all.length)+' rows',any+exportButton('records-in-full',rows,tieCsv))+
     (rows.length?table(head,body,'directory ties-grid')+pag.html:noResults('kinds',{view:query.view}))+
@@ -256,7 +256,8 @@ function twoCompaniesSection(){
     filterbar([filter('Find a member, state or district'),select('sort','Sort by',order,sort)])+
     resultbar(rows.length,'of '+wordCount(t.rows.length,'member'),clear+exportButton(twoCompaniesTable,rows,twoCompaniesCsv))+
     (rows.length?table(head,body,'directory donors-grid')+pager.html:empty('No matching members','Try a different name, state or district.'))+
-    note('A zero means the study counted no net amount for that employer. Member profiles cover a longer period. Keep these figures separate from the ledger and other employer comparisons.')+
+    note('On '+longDate(giving.foundHere.day)+' this site added '+cash(giving.foundHere.usd+giving.foundHere.moved)+' to the Anthropic column: seven small gifts and one share of a joint gift that the study does not count for a member. The Nvidia column was not searched for such gifts.')+
+    note('A zero means no net amount is counted for that employer. Member profiles cover a longer period. Keep these figures separate from the ledger and other employer comparisons.')+
     '<details class="details"><summary>How the study counts joint gifts and amendments</summary><div>'+
     note('The study keeps gifts as first filed, even when an amendment later changes the record. It includes a member’s reported share of gifts to a shared joint committee.')+
     note('The Nvidia series can miss an employer withheld or misspelled in every filing. It omits '+esc(t.omitted)+' joint committees with no participants on file. For shared joint committees, the study publishes each member’s share without an itemized list of the gifts behind it.')+
@@ -281,7 +282,7 @@ function inaugSection(){
 }
 // Methodology: what the chamber of dots and the records in full count.
 const sweepMethods=()=>[['sweep','The chamber of dots',prose(
-  'The front page draws one dot for each seat of '+longDate(studyDate)+', Democrats from the left, then independents, then Republicans, each party by state and name, in the rows of the Congress overview’s semicircle. A dot is divided by the kinds of record the member has; a member with none is a faint ring.',
+  'The page Anthropic and its network draws one dot for each seat of '+longDate(studyDate)+', Democrats from the left, then independents, then Republicans, each party by state and name, in the rows of the Congress overview’s semicircle. A dot is divided by the kinds of record the member has; a member with none is a faint ring.',
   'Anthropic and its network: the four groups of the story series’ opening slide, which overlap. They are read from the story’s own per-member data in its current build, pinned with the site’s sources, and the build stops unless they give the counts that build prints. The site then joins its own gift records of Anthropic’s employees, AnthroPAC and its lobbyists, by the rule of the story’s own table: a member with such a gift counts among the campaign gifts, and a gift of employees or AnthroPAC is a record of the network’s own people; a lobbyist’s own gift alone is not. The story counts '+count(storyData?storyData.printed.any:0)+'; the joined count is '+count(storyData?storyData.joinedCounts.any:0)+'. Records in full marks each row the join adds or changes. The figure posted on X in '+longDate(storyData?storyData.posted.when:'')+' came from an earlier build; its table is kept and printed beside the current figure. Outside spending is by committees that took network money, from all their donors.',
   'Anthropic alone: money to the member’s committees from Anthropic’s employees, AnthroPAC or its lobbyists (net, as on the member page); ads that name the member, for or against, by committees Public First Action paid, on or after its first gift to the committee; bills the member sponsored or cosponsored that Anthropic’s lobbying reports name, and former staff who lobby for Anthropic; statements naming Anthropic and joint letters. Each is computed from the same data as the Money and actions page.',
   'Records in full gives one row per member per kind of record. A row opens the records where this site holds them; where it does not, the row says so and names where the group comes from. A record is not an allegation.')+links([link('','The chamber of dots','textlink'),link('kinds','Records in full','textlink')])]];

@@ -4,7 +4,7 @@ Table `house-china-huang-interview` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One member on the Dec. 7, 2026 House Select Committee on China roster, also on the Clerk roster saved Dec. 4.
 
-Note: The Nov. 26 date is for the member directory. This table uses the panel roster dated Dec. 7. Amounts come from the Dec. 19, 2026 Frontier Ledger edition. Keep the three sources separate. The employee correction covers reports received through Dec. 9. The allocation is the one this site published and can change with later filings. Membership does not establish attendance or a connection to the interview.
+Note: The Nov. 26 date is for the member directory. This table uses the panel roster dated Dec. 7. Amounts come from the Dec. 19, 2026 Frontier Ledger edition, plus one gift of $192.31 to Kathy Castor added on Dec. 27, 2026. Keep the three sources separate. The employee correction covers reports received through Dec. 9. The allocation is the one this site published and can change with later filings. Membership does not establish attendance or a connection to the interview.
 
 - Rows: 24
 - CSV: [house-china-huang-interview.csv](house-china-huang-interview.csv)
@@ -41,7 +41,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | campaign_net_usd | usd | Part of employee_net_usd given to campaign committees after refunds. |
 | leadership_net_usd | usd | Part of employee_net_usd given to leadership PACs after refunds. |
 | joint_net_usd | usd | Part of employee_net_usd routed through joint fundraising committees. Such gifts can be split among participants. |
-| owned_usd | usd | Part of employee_net_usd the dated ledger traced to the member’s own committees. |
+| owned_usd | usd | Part of employee_net_usd the dated ledger, with the gift added on Dec. 27, 2026, traced to the member’s own committees. |
 | other_usd | usd | Part of employee_net_usd that edition traced to other participants, such as party committees. |
 | untraced_usd | usd | Part of employee_net_usd that edition left untraced. Together with owned_usd and other_usd this accounts for the employee total. |
 | records | integer | Number of contribution ledger entries across the three separate sources, including adjustments. |
@@ -59,7 +59,7 @@ All 24 rows.
 | K000391 | krishnamoorthi | Raja Krishnamoorthi | IL-08 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 37035.00 | 0.00 | 500.00 | 21035.00 | 14000.00 | 2000.00 | 37035.00 | 0.00 | 0.00 | 13 |
 | M001194 | moolenaar | John R. Moolenaar | MI-02 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 31750.00 | 0.00 | 0.00 | 31750.00 | 0.00 | 0.00 | 31750.00 | 0.00 | 0.00 | 7 |
 | L000585 | lahood | Darin LaHood | IL-16 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 30500.00 | 1500.00 | 10500.00 | 0.00 | 0.00 | 30500.00 | 30500.00 | 0.00 | 0.00 | 11 |
-| C001066 | castor | Kathy Castor | FL-14 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 16111.11 | 0.00 | 2500.00 | 11111.11 | 5000.00 | 0.00 | 16111.11 | 0.00 | 0.00 | 8 |
+| C001066 | castor | Kathy Castor | FL-14 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 16303.42 | 0.00 | 2500.00 | 11303.42 | 5000.00 | 0.00 | 16303.42 | 0.00 | 0.00 | 9 |
 | H001091 | hinson | Ashley Hinson | IA-02 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 7000.00 | 0.00 | 16000.00 | 7000.00 | 0.00 | 0.00 | 7000.00 | 0.00 | 0.00 | 10 |
 | S001201 | suozzi | Thomas R. Suozzi | NY-03 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 3800.00 | 0.00 | 0.00 | 3800.00 | 0.00 | 0.00 | 3800.00 | 0.00 | 0.00 | 2 |
 | S001211 | stanton | Greg Stanton | AZ-04 | ZS00 | 2026-12-07 | 2026-12-04 | 2026-12-19 | 2026-12-18 | 2026-12-09 | 2500.00 | 0.00 | 0.00 | 0.00 | 2500.00 | 0.00 | 2500.00 | 0.00 | 0.00 | 1 |

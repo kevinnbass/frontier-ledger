@@ -6,7 +6,7 @@ One row is: One organization that supports at least three AI bills of the 119th 
 
 Note: The search misses names, so the true counts are likely higher. Sponsors publish lists of supporters and seldom of opponents.
 
-- Rows: 409
+- Rows: 414
 - CSV: [congress-ai-bill-groups.csv](congress-ai-bill-groups.csv)
 - Key: `organization`
 - Shown on the site at: `#/analysis/who-backs-ai-bills-in-congress`
@@ -22,9 +22,9 @@ No joins are declared for this table.
 | --- | --- | --- |
 | organization | string | Organization, spellings joined. |
 | kind | string | Kind, for the organizations shown on the page. |
-| bills_supported | integer | AI bills it says it supports. An organization is here if it supports at least three bills or opposes one. |
-| bills_praised | integer | AI bills where it is only quoted with praise, without a word of support. |
-| bills_opposed | integer | AI bills it opposes. |
+| bills_supported | integer | Measures with support found. Lists groups found supporting at least three measures or opposing one. |
+| bills_praised | integer | Measures with praise found without explicit support. |
+| bills_opposed | integer | Measures with opposition found to a version. A later switch to support takes precedence. |
 | bill_numbers_supported | integer | Bill numbers under which its statements of support stand. One statement on both versions may stand under one number. |
 | opposed_which | string | Titles of the bills opposed. |
 | first_day | date | Day of its first dated statement with a side or praise. |
@@ -32,30 +32,30 @@ No joins are declared for this table.
 
 ## Rows
 
-All 409 rows.
+All 414 rows.
 
 | organization | kind | bills_supported | bills_praised | bills_opposed | bill_numbers_supported | opposed_which | first_day | last_day |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Public Citizen | Civil rights or consumer group | 19 | 4 | 3 | 23 | Comment Integrity and Management Act; SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-02-05 | 2026-12-23 |
+| Public Citizen | Civil rights or consumer group | 19 | 4 | 4 | 23 | Comment Integrity and Management Act; KIDS Act; SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-02-05 | 2026-12-23 |
 | Americans for Responsible Innovation | AI policy group | 17 | 4 | 1 | 24 | KIDS Act | 2025-03-25 | 2026-12-03 |
 | Software & Information Industry Association | Tech trade group | 16 | 0 | 3 | 20 | GUARD Act; Kids Online Safety Act; NO FAKES Act of 2026 | 2025-04-07 | 2026-12-16 |
 | American Federation of Teachers | Union | 14 | 0 | 3 | 19 | KIDS Act; SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-02-05 | 2026-12-23 |
 | Information Technology Industry Council | Tech trade group | 14 | 1 | 0 | 17 |  | 2025-03-31 | 2026-07-23 |
-| SAG-AFTRA | Union | 14 | 0 | 0 | 18 |  | 2025-03-06 | 2026-06-25 |
+| SAG-AFTRA | Union | 13 | 0 | 0 | 17 |  | 2025-03-06 | 2026-06-25 |
 | Alliance for Secure AI | AI policy group | 13 | 2 | 1 | 13 | KIDS Act | 2025-11-19 | 2026-09-09 |
 | Encode AI | AI policy group | 13 | 1 | 1 | 15 | KIDS Act | 2025-03-25 | 2026-12-18 |
 | OpenAI | AI company | 13 | 1 | 0 | 18 |  | 2025-04-09 | 2026-12-16 |
 | SeedAI | AI policy group | 12 | 1 | 0 | 14 |  | 2025-12-15 | 2026-07-23 |
-| Consumer Federation of America | Civil rights or consumer group | 11 | 0 | 2 | 14 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-07-23 | 2026-12-15 |
+| Consumer Federation of America | Civil rights or consumer group | 11 | 0 | 3 | 14 | KIDS Act; SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-07-23 | 2026-12-15 |
 | Google | AI company | 11 | 2 | 0 | 15 |  | 2025-04-08 | 2026-12-16 |
-| Authors Guild | Arts group | 10 | 0 | 0 | 10 |  | 2025-04-09 | 2026-12-21 |
+| Authors Guild | Arts group | 9 | 0 | 0 | 9 |  | 2025-04-09 | 2026-12-21 |
 | Microsoft | AI company | 9 | 1 | 0 | 13 |  | 2025-04-07 | 2026-12-23 |
-| Public Knowledge | Civil rights or consumer group | 8 | 0 | 4 | 9 | GUARD Act; Kids Off Social Media Act; NO FAKES Act of 2026; SANDBOX Act | 2025-06-10 | 2026-09-24 |
+| Public Knowledge | Civil rights or consumer group | 8 | 0 | 5 | 9 | GUARD Act; Kids Off Social Media Act; NO FAKES Act of 2025; NO FAKES Act of 2026; SANDBOX Act | 2025-06-10 | 2026-09-24 |
 | Electronic Privacy Information Center | Civil rights or consumer group | 8 | 0 | 3 | 12 | SANDBOX Act; SECURE Data Act; Unleashing AI Innovation in Financial Services Act | 2025-09-22 | 2026-09-30 |
 | Common Sense Media | Civil rights or consumer group | 8 | 0 | 1 | 10 | KIDS Act | 2025-03-25 | 2026-12-23 |
 | National Center on Sexual Exploitation | Group against sexual exploitation | 8 | 0 | 1 | 11 | KIDS Act | 2025-04-07 | 2026-12-23 |
-| Recording Academy | Arts group | 8 | 0 | 0 | 11 |  | 2025-04-07 | 2026-05-21 |
-| Society of Composers & Lyricists | Arts group | 8 | 0 | 0 | 8 |  | 2025-04-10 | 2026-12-16 |
+| Recording Academy | Arts group | 7 | 0 | 0 | 10 |  | 2025-04-07 | 2026-05-21 |
+| Society of Composers & Lyricists | Arts group | 7 | 0 | 0 | 7 |  | 2025-04-10 | 2026-12-16 |
 | Tech Oversight Project | Civil rights or consumer group | 7 | 0 | 2 | 9 | KIDS Act; SANDBOX Act | 2025-03-25 | 2026-12-15 |
 | Open Markets Institute | Group against monopolies | 7 | 0 | 1 | 11 | SANDBOX Act | 2025-02-06 | 2026-12-10 |
 | Bria | AI company | 7 | 0 | 0 | 7 |  | 2025-09-29 | 2026-07-23 |
@@ -63,23 +63,23 @@ All 409 rows.
 | Consumer Action | Civil rights or consumer group | 6 | 0 | 2 | 6 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-05-08 | 2026-12-23 |
 | Lawyers’ Committee for Civil Rights Under Law | Civil rights or consumer group | 6 | 0 | 1 | 9 | SANDBOX Act | 2025-08-06 | 2026-10-21 |
 | AI Policy Network | AI policy group | 6 | 0 | 0 | 6 |  | 2026-04-29 | 2026-09-09 |
-| American Association of Independent Music |  | 6 | 0 | 0 | 7 |  | 2025-04-09 | 2026-12-21 |
+| American Association of Independent Music |  | 5 | 0 | 0 | 6 |  | 2025-04-09 | 2026-12-21 |
 | American Society for Collective Rights Licensing |  | 6 | 0 | 0 | 6 |  | 2025-07-25 | 2026-07-23 |
 | BSA, the software industry group | Tech trade group | 6 | 3 | 0 | 7 |  | 2025-03-31 | 2026-06-03 |
 | Digital Progress Institute |  | 6 | 0 | 0 | 6 |  | 2025-02-05 | 2026-08-19 |
-| Enough is Enough |  | 6 | 0 | 0 | 8 |  | 2025-04-07 | 2026-05-20 |
+| Enough is Enough |  | 6 | 0 | 1 | 8 | KIDS Act | 2025-04-07 | 2026-07-01 |
 | Fairplay | Civil rights or consumer group | 6 | 0 | 0 | 6 |  | 2025-05-14 | 2026-09-30 |
 | Institute for Family Studies |  | 6 | 0 | 0 | 6 |  | 2025-04-07 | 2026-12-23 |
 | Nashville Songwriters Association International |  | 6 | 0 | 0 | 7 |  | 2025-04-09 | 2026-05-21 |
-| National Music Publishers Association |  | 6 | 0 | 0 | 7 |  | 2025-04-09 | 2026-05-21 |
+| National Music Publishers Association |  | 5 | 0 | 0 | 6 |  | 2025-04-09 | 2026-05-21 |
 | National Employment Law Project |  | 5 | 0 | 1 | 8 | SANDBOX Act | 2025-06-10 | 2026-09-24 |
 | Parents RISE |  | 5 | 0 | 1 | 5 | KIDS Act | 2025-09-29 | 2026-10-01 |
 | Street Grace |  | 5 | 0 | 1 | 7 | KIDS Act | 2025-04-07 | 2026-06-26 |
 | AARP | Civil rights or consumer group | 5 | 0 | 0 | 6 |  | 2025-02-06 | 2026-06-29 |
-| American Federation of Musicians |  | 5 | 0 | 0 | 5 |  | 2026-01-22 | 2026-05-21 |
+| American Federation of Musicians |  | 4 | 0 | 0 | 4 |  | 2026-01-22 | 2026-05-21 |
 | American Medical Association |  | 5 | 0 | 0 | 5 |  | 2026-05-20 | 2026-12-10 |
 | American Psychological Association |  | 5 | 0 | 0 | 5 |  | 2025-04-07 | 2026-12-23 |
-| Artist Rights Alliance |  | 5 | 0 | 0 | 6 |  | 2025-04-10 | 2026-12-21 |
+| Artist Rights Alliance |  | 4 | 0 | 0 | 5 |  | 2025-04-10 | 2026-12-21 |
 | Bull Moose Project |  | 5 | 0 | 0 | 6 |  | 2025-01-28 | 2026-07-17 |
 | Center for American Progress |  | 5 | 0 | 0 | 7 |  | 2025-04-07 | 2026-10-09 |
 | Concerned Women for America Legislative Action Committee |  | 5 | 0 | 0 | 5 |  | 2025-02-05 | 2026-04-28 |
@@ -89,13 +89,13 @@ All 409 rows.
 | Human Artistry Campaign |  | 5 | 0 | 0 | 8 |  | 2025-04-07 | 2026-05-21 |
 | IBM |  | 5 | 0 | 0 | 8 |  | 2025-04-07 | 2026-07-23 |
 | National Organization for Women |  | 5 | 0 | 0 | 5 |  | 2025-02-05 | 2025-12-08 |
-| National Taxpayers Union |  | 5 | 0 | 0 | 5 |  | 2025-05-21 | 2026-09-15 |
+| National Taxpayers Union |  | 4 | 0 | 0 | 4 |  | 2025-05-21 | 2026-09-15 |
 | NETWORK Lobby for Catholic Social Justice |  | 5 | 0 | 0 | 9 |  | 2025-04-30 | 2026-10-21 |
 | RAINN |  | 5 | 0 | 0 | 8 |  | 2025-03-06 | 2026-06-04 |
 | Recording Industry Association of America |  | 5 | 0 | 0 | 7 |  | 2025-04-09 | 2026-05-21 |
-| Songwriters Guild of America |  | 5 | 0 | 0 | 5 |  | 2025-04-10 | 2026-06-25 |
-| Writers Guild of America East |  | 5 | 0 | 0 | 6 |  | 2025-12-02 | 2026-06-26 |
-| Center for Democracy and Technology |  | 4 | 1 | 3 | 7 | NO FAKES Act of 2026; SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-06-10 | 2026-06-18 |
+| Songwriters Guild of America |  | 4 | 0 | 0 | 4 |  | 2025-04-10 | 2026-06-25 |
+| Writers Guild of America East |  | 4 | 0 | 0 | 5 |  | 2025-12-02 | 2026-06-26 |
+| Center for Democracy and Technology |  | 4 | 1 | 4 | 7 | NO FAKES Act of 2025; NO FAKES Act of 2026; SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-06-10 | 2026-06-18 |
 | National Association of Consumer Advocates |  | 4 | 0 | 2 | 5 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-02 | 2026-09-30 |
 | 3Strands Global Foundation |  | 4 | 0 | 1 | 5 | KIDS Act | 2025-04-07 | 2026-04-28 |
 | All Girls Allowed |  | 4 | 0 | 1 | 4 | KIDS Act | 2025-10-15 | 2026-10-01 |
@@ -119,14 +119,14 @@ All 409 rows.
 | JED Foundation |  | 4 | 0 | 0 | 4 |  | 2025-10-15 | 2026-12-23 |
 | Joyful Heart Foundation |  | 4 | 0 | 0 | 6 |  | 2025-03-06 | 2025-10-15 |
 | KidsToo |  | 4 | 0 | 0 | 4 |  | 2025-02-05 | 2025-11-19 |
-| Music Artists Coalition |  | 4 | 0 | 0 | 5 |  | 2026-02-10 | 2026-12-21 |
+| Music Artists Coalition |  | 3 | 0 | 0 | 4 |  | 2026-02-10 | 2026-12-21 |
 | National Association of Social Workers |  | 4 | 0 | 0 | 4 |  | 2025-02-05 | 2026-12-23 |
 | National Association of Voice Actors |  | 4 | 0 | 0 | 5 |  | 2025-12-11 | 2026-06-25 |
 | ParentsSOS |  | 4 | 0 | 0 | 4 |  | 2025-05-14 | 2026-08-04 |
-| Songwriters Of North America |  | 4 | 0 | 0 | 4 |  | 2026-02-10 | 2026-05-21 |
+| Songwriters Of North America |  | 3 | 0 | 0 | 3 |  | 2026-02-10 | 2026-05-21 |
 | Television Academy |  | 4 | 0 | 0 | 5 |  | 2025-04-09 | 2026-05-20 |
 | U.S. Chamber of Commerce |  | 4 | 1 | 0 | 6 |  | 2025-04-07 | 2025-11-21 |
-| American Civil Liberties Union |  | 3 | 0 | 3 | 5 | KIDS Act; NO FAKES Act of 2026; Unleashing AI Innovation in Financial Services Act | 2025-12-02 | 2026-06-29 |
+| American Civil Liberties Union |  | 3 | 0 | 4 | 5 | KIDS Act; NO FAKES Act of 2025; NO FAKES Act of 2026; Unleashing AI Innovation in Financial Services Act | 2025-07-08 | 2026-06-29 |
 | Americans for Financial Reform |  | 3 | 0 | 2 | 4 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2026-12-15 |
 | Center for Digital Democracy |  | 3 | 0 | 2 | 4 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-10-15 | 2026-12-23 |
 | National Consumer Law Center |  | 3 | 0 | 2 | 4 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-04-30 | 2026-04-24 |
@@ -158,11 +158,10 @@ All 409 rows.
 | AbolitionNC |  | 3 | 0 | 0 | 3 |  | 2025-04-09 | 2025-11-19 |
 | Alliance for a Better Future |  | 3 | 1 | 0 | 4 |  | 2026-04-30 | 2026-12-14 |
 | Alliance to End Human Trafficking |  | 3 | 0 | 0 | 3 |  | 2025-04-09 | 2025-11-19 |
-| American Fintech Council |  | 3 | 0 | 0 | 3 |  | 2026-04-30 | 2026-05-13 |
+| American Fintech Council |  | 4 | 0 | 0 | 4 |  | 2026-04-30 | 2026-05-13 |
 | American Foundation for Suicide Prevention |  | 3 | 0 | 0 | 3 |  | 2026-07-27 | 2026-12-23 |
 | American Psychological Association Services (APA Services) |  | 3 | 0 | 0 | 3 |  | 2025-04-09 | 2026-09-30 |
 | American Society of Composers, Authors and Publishers |  | 3 | 0 | 0 | 4 |  | 2025-04-09 | 2026-05-20 |
-| Americans for Prosperity |  | 3 | 0 | 0 | 3 |  | 2025-09-10 | 2026-07-16 |
 | Black Music Action Coalition |  | 3 | 0 | 0 | 4 |  | 2026-02-10 | 2026-12-21 |
 | Broadcast Music, Inc. |  | 3 | 0 | 0 | 3 |  | 2026-01-22 | 2026-06-18 |
 | Bumble |  | 3 | 0 | 0 | 5 |  | 2025-04-07 | 2026-06-24 |
@@ -219,7 +218,7 @@ All 409 rows.
 | Economic Policy Institute |  | 2 | 0 | 1 | 4 | SANDBOX Act | 2025-07-24 | 2025-12-09 |
 | Erik’s Cause |  | 2 | 0 | 1 | 2 | KIDS Act | 2026-06-26 | 2026-12-23 |
 | Food and Water Watch |  | 2 | 0 | 1 | 3 | SANDBOX Act | 2025-12-09 | 2026-07-23 |
-| Future of Music Coalition |  | 2 | 0 | 1 | 2 | SANDBOX Act | 2025-12-09 | 2026-05-21 |
+| Future of Music Coalition |  | 1 | 0 | 1 | 1 | SANDBOX Act | 2025-12-09 | 2026-05-21 |
 | Interfaith Center on Corporate Responsibility |  | 2 | 0 | 1 | 3 | SANDBOX Act | 2025-12-02 | 2025-12-09 |
 | League of United Latin American Citizens |  | 2 | 0 | 1 | 3 | Unleashing AI Innovation in Financial Services Act | 2025-12-02 | 2026-01-26 |
 | Marsh Law Firm |  | 2 | 0 | 1 | 2 | KIDS Act | 2025-10-15 | 2026-03-05 |
@@ -247,7 +246,7 @@ All 409 rows.
 | Walk Her Home |  | 2 | 0 | 1 | 2 | KIDS Act | 2025-04-09 | 2026-03-05 |
 | Wired Human |  | 2 | 0 | 1 | 2 | KIDS Act | 2025-05-14 | 2026-06-26 |
 | Women Graduates USA |  | 2 | 0 | 1 | 2 | KIDS Act | 2025-04-09 | 2026-03-05 |
-| NetChoice |  | 1 | 0 | 3 | 1 | KIDS Act; NO FAKES Act of 2025; NO FAKES Act of 2026 | 2025-05-21 | 2026-06-30 |
+| NetChoice |  | 1 | 0 | 2 | 1 | KIDS Act; NO FAKES Act of 2026 | 2025-09-10 | 2026-06-30 |
 | Coalition on Human Needs |  | 1 | 0 | 2 | 1 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-08 | 2025-12-10 |
 | Economic Security Project Action |  | 1 | 0 | 2 | 2 | KIDS Act; Unleashing AI Innovation in Financial Services Act | 2025-05-15 | 2026-03-05 |
 | Equal Rights Advocates |  | 1 | 0 | 2 | 1 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-08 | 2025-12-10 |
@@ -266,7 +265,7 @@ All 409 rows.
 | Devin J Norring Foundation |  | 1 | 0 | 1 | 1 | KIDS Act | 2025-10-15 | 2026-12-23 |
 | Disability Rights Education and Defense Fund |  | 1 | 0 | 1 | 2 | KIDS Act | 2025-12-02 | 2026-03-05 |
 | Emmy’s Champions |  | 1 | 0 | 1 | 1 | KIDS Act | 2025-10-15 | 2026-03-05 |
-| Fight for the Future |  | 1 | 0 | 1 | 2 | NO FAKES Act of 2026 | 2025-12-02 | 2026-06-16 |
+| Fight for the Future |  | 1 | 0 | 2 | 2 | NO FAKES Act of 2025; NO FAKES Act of 2026 | 2025-07-08 | 2026-06-16 |
 | Foundation for Individual Rights and Expression |  | 1 | 0 | 1 | 1 | NO FAKES Act of 2026 | 2026-06-11 | 2026-06-16 |
 | Guided Purposes |  | 1 | 0 | 1 | 1 | KIDS Act | 2025-10-15 | 2026-03-05 |
 | Hickey Family Foundation |  | 1 | 0 | 1 | 1 | KIDS Act | 2025-10-15 | 2026-06-26 |
@@ -299,14 +298,14 @@ All 409 rows.
 | WE ACT for Environmental Justice |  | 1 | 0 | 1 | 1 | SANDBOX Act | 2025-12-09 | 2026-04-24 |
 | Center for Justice & Democracy |  | 0 | 0 | 2 | 0 | KIDS Act; SANDBOX Act | 2025-12-09 | 2026-03-05 |
 | Consumers for Auto Reliability and Safety |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
-| Electronic Frontier Foundation |  | 0 | 0 | 2 | 0 | NO FAKES Act of 2026; TAKE IT DOWN Act | 2025-02-25 | 2026-06-17 |
+| Electronic Frontier Foundation |  | 0 | 0 | 3 | 0 | NO FAKES Act of 2025; NO FAKES Act of 2026; TAKE IT DOWN Act | 2025-02-25 | 2026-06-17 |
 | HEAL (Health, Environment, Agriculture, Labor) Food Alliance |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
 | Housing and Economic Rights Advocates |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
 | Public Good Law Center |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
-| R Street Institute |  | 0 | 0 | 2 | 0 | CHAT Act; NO FAKES Act of 2026 | 2025-10-02 | 2026-06-16 |
+| R Street Institute |  | 0 | 0 | 1 | 0 | NO FAKES Act of 2026 | 2026-06-16 | 2026-06-16 |
 | Tzedek DC |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
 | Virginia Citizens Consumer Council |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
-| Woodhull Freedom Foundation |  | 0 | 0 | 2 | 0 | KIDS Act; NO FAKES Act of 2026 | 2026-03-05 | 2026-06-16 |
+| Woodhull Freedom Foundation |  | 0 | 0 | 3 | 0 | KIDS Act; NO FAKES Act of 2025; NO FAKES Act of 2026 | 2025-07-08 | 2026-06-16 |
 | Woodstock Institute |  | 0 | 0 | 2 | 0 | SANDBOX Act; Unleashing AI Innovation in Financial Services Act | 2025-12-09 | 2025-12-10 |
 | 20/20 Vision |  | 0 | 0 | 1 | 0 | SANDBOX Act | 2025-12-09 | 2025-12-09 |
 | 24th Century Education |  | 0 | 0 | 1 | 0 | KIDS Act | 2026-06-26 | 2026-06-26 |
@@ -399,7 +398,7 @@ All 409 rows.
 | Ok to Delay Hoboken |  | 0 | 0 | 1 | 0 | KIDS Act | 2026-03-05 | 2026-03-05 |
 | On Our On 2 Feet |  | 0 | 0 | 1 | 0 | KIDS Act | 2026-03-05 | 2026-03-05 |
 | Open Intelligence Foundation |  | 0 | 0 | 1 | 0 | TRACE Act | 2026-12-12 | 2026-12-12 |
-| Organization for Transformative Works |  | 0 | 0 | 1 | 0 | NO FAKES Act of 2026 | 2026-06-16 | 2026-06-16 |
+| Organization for Transformative Works |  | 0 | 0 | 2 | 0 | NO FAKES Act of 2025; NO FAKES Act of 2026 | 2025-07-08 | 2026-06-16 |
 | OSAI Defense |  | 0 | 0 | 1 | 0 | TRACE Act |  |  |
 | Outdoor Alliance |  | 0 | 0 | 1 | 0 | American Voices in Federal Lands Act | 2025-12-16 | 2025-12-16 |
 | Parent Coalition for Student Privacy |  | 0 | 0 | 1 | 0 | KIDS Act | 2026-03-05 | 2026-03-05 |
@@ -445,3 +444,9 @@ All 409 rows.
 | WithYou Foundation |  | 0 | 0 | 1 | 0 | KIDS Act | 2026-03-05 | 2026-03-05 |
 | World Freedom Network |  | 0 | 0 | 1 | 0 | KIDS Act | 2026-03-05 | 2026-03-05 |
 | Wyoming Wildlife Advocates |  | 0 | 0 | 1 | 0 | SANDBOX Act | 2025-12-09 | 2025-12-09 |
+| Consumer Bankers Association |  | 3 | 0 | 0 | 3 |  | 2026-05-13 | 2026-05-13 |
+| America’s Credit Unions |  | 3 | 0 | 0 | 3 |  | 2026-05-13 | 2026-05-13 |
+| Independent Community Bankers of America |  | 3 | 0 | 0 | 3 |  | 2025-09-03 | 2026-05-11 |
+| U.S. Conference of Catholic Bishops |  | 0 | 0 | 1 | 0 | KIDS Act |  |  |
+| Copia Institute |  | 0 | 0 | 1 | 0 | NO FAKES Act of 2025 | 2025-07-08 | 2025-07-08 |
+| Defending Rights & Dissent |  | 0 | 0 | 1 | 0 | NO FAKES Act of 2025 | 2025-07-08 | 2025-07-08 |

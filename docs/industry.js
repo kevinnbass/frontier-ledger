@@ -1,7 +1,7 @@
 'use strict';
 // Missing under an index.html kept from before this edition (rows.js, first lines)
 if(!window.ledgerFirst){const ask=new XMLHttpRequest(),script=document.createElement('script');ask.open('GET','./rows.js',false);ask.send();script.textContent=ask.responseText;document.head.append(script);}
-bringGained('core.js');
+if(typeof bringGained!=='undefined')bringGained('core.js');  // a rows.js kept from before has it not: core.js asks for the new page then
 // The AI industry side: Washington (seven tabs), the companies and one page a company. The tabs stand in core.js `sections`; a tab is drawn when
 // its tables are on the site and its name is not in INDUSTRY_HOLD. Every number on these pages is computed from the tables, never typed.
 const indT=name=>industryTable(name)?data.analyses.tables[name]:[];
@@ -29,7 +29,7 @@ const indMoney=c=>c==null?'<span class="muted">Not given</span>':cash(c);
 const indCsv=(name,label)=>external(briefData().base+'data/tables/'+name+'.md',label,'textlink');
 const indRead=slugs=>{const list=slugs.filter(briefIs).slice(0,3);return list.length?`<nav class="reading-list" aria-label="Analyses on this subject">${stamp('Analyses on this subject')+links(list.map(s=>link('analysis/'+s,briefOf(s).headline,'textlink')))}</nav>`:'';};
 const indHow=(...text)=>details('How this was counted',prose(...text.filter(Boolean)));
-const indStamp='AI industry  /  Washington';
+const indStamp='AI companies in Washington';
 // Horizontal bars, the list the giving page already uses (.em-bars). items: {name,n,text,url,sub}
 function indBars(items,label){
   const high=Math.max(...items.map(x=>x.n),1);
@@ -399,7 +399,7 @@ function companyPage(c){
   const trades=industryOn('trades')&&c.trade?indT('member-ai-trades').filter(r=>r.company===c.trade).length:0;
   const see=[orgPlainPage('companies/'+c.key,c.name),c.key==='anthropic'?link('','Anthropic and its network: the other side of this site','textlink'):'',c.key==='anthropic'?link('congress','Gifts from Anthropic’s people to members of Congress','textlink'):'',c.org&&orgMap.has(c.org)?link('organization/'+c.org,c.name+' in the organizations list','textlink'):'',
     trades?link('industry/trades',wordCount(trades,'reported trade')+' by members of Congress in '+c.trade,'textlink',{company:c.trade}):''].filter(Boolean);
-  return container(bread([['companies','Companies'],[null,c.name]])+headline('AI industry  /  Companies',c.name,'Official records that name the company, one kind at a time. Amounts of different kinds are not added together.',[shared()])+b.join('')+
+  return container(bread([['companies','Companies'],[null,c.name]])+headline('Companies  /  One by one',c.name,'Official records that name the company, one kind at a time. Amounts of different kinds are not added together.',[shared()])+b.join('')+
     (see.length?`<nav class="reading-list" aria-label="More on ${name}">${stamp('More on '+c.name)+links(see)}</nav>`:''),'ind-company');
 }
 const companyRoute=()=>industryOn('companies')?companyPage(indCompanies().find(c=>c.key===param)):missing('page','industry');

@@ -1,7 +1,7 @@
 {
  "card": "frontier-act-beside-framework",
  "files_read": {
-  "data/tables/frontier-act-provisions.csv": "40d0989f5e75532f96b04888b3f78d92c23762711e184157373e32814fc13973"
+  "data/tables/frontier-act-provisions.csv": "5db8e69dc32d0365bf0602da4b243fa3176fb0544c767d49d7d73200a13a397b"
  },
  "texts": [
   "The FRONTIER Act and Anthropic’s framework",
@@ -22,7 +22,7 @@
   "Loss of control",
   "When it causes death or bodily injury",
   "Loss of control itself",
-  "If an incident poses imminent risk of death or serious physical injury, the bill would require developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
+  "If a critical safety incident poses imminent risk of death or serious physical injury, the bill would require frontier developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
   "Anthropic’s Advanced AI Framework and the FRONTIER Act as introduced, including § 4(h)(2).",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -48,9 +48,9 @@
    "arithmetic": "the one value of bill_summary over rows where {\"measure_id\": \"deadline\"}"
   },
   "danger": {
-   "value": "If an incident poses imminent risk of death or serious physical injury, the bill would require developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
+   "value": "If a critical safety incident poses imminent risk of death or serious physical injury, the bill would require frontier developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
    "format": "raw",
-   "shown": "If an incident poses imminent risk of death or serious physical injury, the bill would require developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
+   "shown": "If a critical safety incident poses imminent risk of death or serious physical injury, the bill would require frontier developers to notify law enforcement with jurisdiction within 24 hours of discovery.",
    "source": "frontier-act-provisions",
    "rows": [
     "danger"

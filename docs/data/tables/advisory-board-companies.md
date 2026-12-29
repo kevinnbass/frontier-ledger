@@ -2,11 +2,11 @@
 
 Table `advisory-board-companies` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One company named as employer of a member on at least one of the boards.
+One row is: One company other than an investment firm linked to a member on at least one of the boards.
 
 Note: Two boards print no employers, so the counts are at least so high.
 
-- Rows: 61
+- Rows: 62
 - CSV: [advisory-board-companies.csv](advisory-board-companies.csv)
 - Key: `company`
 - Shown on the site at: `#/analysis/who-advises-the-government-on-ai`
@@ -21,8 +21,8 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | company | id | Company under one common name. |
-| seats | integer | Seats its people hold or held. |
-| boards | integer | Boards on which they sit or sat. The science councils of 2021 and 2026 count as two. |
+| seats | integer | Seats identified for the company, a minimum. |
+| boards | integer | Boards identified for the company, a minimum. Science councils count separately. |
 | boards_one_council | integer | The same count with the two science councils taken as one board. |
 | people | string | Names of the members the company employs. |
 | on | string | Names of the boards they sit on. |
@@ -30,7 +30,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 61 rows.
+All 62 rows.
 
 | company | seats | boards | boards_one_council | people | on | kind |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -95,3 +95,4 @@ All 61 rows.
 | Trusted Space | 1 | 1 | 1 | Bradford Tousley | Science, Technology and Innovation Board | Other company |
 | USA Rare Earth | 1 | 1 | 1 | Gregory Bowman | Science, Technology and Innovation Board | Other company |
 | Workday | 1 | 1 | 1 | Sayan Chakraborty | National Artificial Intelligence Advisory Committee | Tech or chip company |
+| Wolfspeed | 1 | 1 | 1 | Elif Balkas | Industrial Advisory Committee (chips) | Tech or chip company |

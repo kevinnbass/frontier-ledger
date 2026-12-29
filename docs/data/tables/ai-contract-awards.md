@@ -26,10 +26,10 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | --- | --- | --- |
 | award_key | id | Identifier of the contract at USAspending.gov. |
 | award_id | string | Number of the contract or order. |
-| seller | string | Parent company that the newest action with a named parent gives, else the recipient. Spellings joined. |
+| seller | string | Seller group linked by names and IDs across actions. Earlier commitments go to the latest recipient’s group. |
 | recipient | string | Recipient as the record prints it. |
 | recipient_uei | id | The recipient’s number in the government’s register. |
-| parent | string | Parent company as printed. Blank where the records name none. |
+| parent | string | Parent retained for grouping. Blank where this site treated the parent as the recipient. |
 | agency | string | Agency that awarded the contract. |
 | office | string | Part of the agency. |
 | description | string | Description in the agency’s words. On Dec. 24, 2026, the same search for machine learning finds 491 contracts. |
@@ -42,7 +42,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | first_action | date | Day of the first action. |
 | last_action | date | Day of the newest action. |
 | under_award | string | Number of the larger contract under which this is an order. Blank for a contract that stands alone. |
-| small_business_research | string | yes for awards under the research programs for small businesses. |
+| small_business_research | string | yes for an SBIR or STTR code or an explicit SBIR or STTR description. |
 | read_in | string | Which group read by hand the contract belongs to: ten largest sellers, random sample or both. |
 | bought | string | What the contract buys, judged from its description. Blank where not read. |
 | url | url | Page of the contract at USAspending.gov. |

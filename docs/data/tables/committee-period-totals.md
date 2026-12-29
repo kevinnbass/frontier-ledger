@@ -17,7 +17,7 @@ Note: FEC electronic archives from January 1, 2025 through December 9, 2026. Eac
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
 | committee_id | giving-recipients | recipient_id | 5146 | 1121 |
-| committee_id | recipients | committee_id | 4165 | 2102 |
+| committee_id | recipients | committee_id | 4175 | 2092 |
 | committee_id | outside-committees | committee_id | 127 | 6140 |
 | committee_id | signals-committees | committee_id | 79 | 6188 |
 | committee_id | giving-candidates | committee_id | 2849 | 3418 |

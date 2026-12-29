@@ -1,0 +1,413 @@
+{
+ "card": "ai-in-congress-hearings",
+ "files_read": {
+  "data/tables/ai-in-hearings-by-congress.csv": "988bc2a8e4edd500b41995c49232b8077d59fc09bb1f723016774379619be9c0"
+ },
+ "texts": [
+  "AI in hearings",
+  "AI is named in 477 of 1,156 congressional hearings printed for 2025-26",
+  "41%",
+  "of printed hearings of 2025-26 name artificial intelligence, up from 2% in 2015-16",
+  "Printed hearings that name AI",
+  "2015-16",
+  "49 of 2,626",
+  "2017-18",
+  "340 of 2,374",
+  "2019-20",
+  "434 of 2,024",
+  "2021-22",
+  "500 of 2,104",
+  "2023-24",
+  "634 of 2,180",
+  "2025-26",
+  "477 of 1,156",
+  "Hearings through Dec. 9, 2026. Not all of the latest are printed.",
+  "Government Publishing Office, printed hearings of Congress.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "counted": {
+   "value": 477,
+   "format": "int",
+   "shown": "477",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"119\"}"
+  },
+  "of": {
+   "value": 1156,
+   "format": "int",
+   "shown": "1,156",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"119\"}"
+  },
+  "pc": {
+   "value": 41.3,
+   "format": "rint",
+   "shown": "41",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of percent over rows where {\"congress\": \"119\"}"
+  },
+  "opc": {
+   "value": 1.9,
+   "format": "rint",
+   "shown": "2",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "sum of percent over rows where {\"congress\": \"114\"}"
+  },
+  "new_years": {
+   "value": "2025-26",
+   "format": "raw",
+   "shown": "2025-26",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "the one value of years over rows where {\"congress\": \"119\"}"
+  },
+  "old_years": {
+   "value": "2015-16",
+   "format": "raw",
+   "shown": "2015-16",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "the one value of years over rows where {\"congress\": \"114\"}"
+  },
+  "last": {
+   "value": "2026-12-09",
+   "format": "date",
+   "shown": "Dec. 9, 2026",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114",
+    "115",
+    "116",
+    "117",
+    "118",
+    "119"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "bar1.n": {
+   "value": 49,
+   "format": "int",
+   "shown": "49",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"114\"}"
+  },
+  "bar1.of": {
+   "value": 2626,
+   "format": "int",
+   "shown": "2,626",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"114\"}"
+  },
+  "bar1.share": {
+   "value": 0.018659558263518658,
+   "format": "pct1",
+   "shown": "1.9%",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "2015-16",
+   "format": "raw",
+   "shown": "2015-16",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "column years"
+  },
+  "bar1.value": {
+   "value": "49 of 2,626",
+   "format": "raw",
+   "shown": "49 of 2,626",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "114"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 340,
+   "format": "int",
+   "shown": "340",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"115\"}"
+  },
+  "bar2.of": {
+   "value": 2374,
+   "format": "int",
+   "shown": "2,374",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"115\"}"
+  },
+  "bar2.share": {
+   "value": 0.14321819713563605,
+   "format": "pct1",
+   "shown": "14.3%",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "2017-18",
+   "format": "raw",
+   "shown": "2017-18",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "column years"
+  },
+  "bar2.value": {
+   "value": "340 of 2,374",
+   "format": "raw",
+   "shown": "340 of 2,374",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "115"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 434,
+   "format": "int",
+   "shown": "434",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"116\"}"
+  },
+  "bar3.of": {
+   "value": 2024,
+   "format": "int",
+   "shown": "2,024",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"116\"}"
+  },
+  "bar3.share": {
+   "value": 0.21442687747035574,
+   "format": "pct1",
+   "shown": "21.4%",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "2019-20",
+   "format": "raw",
+   "shown": "2019-20",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "column years"
+  },
+  "bar3.value": {
+   "value": "434 of 2,024",
+   "format": "raw",
+   "shown": "434 of 2,024",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "116"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar4.n": {
+   "value": 500,
+   "format": "int",
+   "shown": "500",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"117\"}"
+  },
+  "bar4.of": {
+   "value": 2104,
+   "format": "int",
+   "shown": "2,104",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"117\"}"
+  },
+  "bar4.share": {
+   "value": 0.2376425855513308,
+   "format": "pct1",
+   "shown": "23.8%",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "2021-22",
+   "format": "raw",
+   "shown": "2021-22",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "column years"
+  },
+  "bar4.value": {
+   "value": "500 of 2,104",
+   "format": "raw",
+   "shown": "500 of 2,104",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "117"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar5.n": {
+   "value": 634,
+   "format": "int",
+   "shown": "634",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"118\"}"
+  },
+  "bar5.of": {
+   "value": 2180,
+   "format": "int",
+   "shown": "2,180",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"118\"}"
+  },
+  "bar5.share": {
+   "value": 0.2908256880733945,
+   "format": "pct1",
+   "shown": "29.1%",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "2023-24",
+   "format": "raw",
+   "shown": "2023-24",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "column years"
+  },
+  "bar5.value": {
+   "value": "634 of 2,180",
+   "format": "raw",
+   "shown": "634 of 2,180",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "118"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar6.n": {
+   "value": 477,
+   "format": "int",
+   "shown": "477",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of name_ai over rows where {\"congress\": \"119\"}"
+  },
+  "bar6.of": {
+   "value": 1156,
+   "format": "int",
+   "shown": "1,156",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "sum of hearings over rows where {\"congress\": \"119\"}"
+  },
+  "bar6.share": {
+   "value": 0.4126297577854671,
+   "format": "pct1",
+   "shown": "41.3%",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "2025-26",
+   "format": "raw",
+   "shown": "2025-26",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "column years"
+  },
+  "bar6.value": {
+   "value": "477 of 1,156",
+   "format": "raw",
+   "shown": "477 of 1,156",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [
+    "119"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-in-hearings-by-congress",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

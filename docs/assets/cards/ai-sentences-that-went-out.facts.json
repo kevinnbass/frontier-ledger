@@ -1,25 +1,25 @@
 {
  "card": "ai-sentences-that-went-out",
  "files_read": {
-  "data/tables/ai-law-sentence-origins.csv": "a6b4b1c1c9b0807a7f89b8243dd903c42c07251fc4605c9eee425a0d229b2bb8",
-  "data/tables/ai-law-first-versions.csv": "6d5a30a7c2ef84c9fb64cab11ad45b823a74e951a58a6a7dd0ed50570058ceb9"
+  "data/tables/ai-law-sentence-origins.csv": "207ab726d5a0e1fa4dc9d864c574ad818d8b48ab12a357511e545e810aa4959d",
+  "data/tables/ai-law-first-versions.csv": "f006fd281a0ed9ba786046285f537aef05e79d4bdb88b004b25e42d577eef1a5"
  },
  "texts": [
   "What went out",
-  "31% of the AI sentences in the first versions of 285 laws are gone",
-  "868",
-  "sentences on AI in first versions are gone from the law",
-  "The 2,772 sentences on AI in the first versions",
+  "31% of AI sentences in the first drafts of 285 laws are gone",
+  "828",
+  "sentences on AI in first versions are no longer in the last",
+  "The 2,698 sentences on AI in first versions",
   "Gone",
-  "868",
+  "828",
   "31%",
   "Still there with changes",
-  "531",
+  "523",
   "19%",
   "Still there word for word",
-  "1,373",
+  "1,347",
   "50%",
-  "Bill texts of the states and Congress, the newest of Sept. 30, 2026. Large acts on many subjects are left out.",
+  "State, Puerto Rico and congressional prints through Sept. 30, 2026. Both prints have a hit. Large acts are separate.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
@@ -386,9 +386,9 @@
    "arithmetic": "largest of last_version_day over rows where {\"large_act\": \"no\"}"
   },
   "s": {
-   "value": 2772,
+   "value": 2698,
    "format": "int",
-   "shown": "2,772",
+   "shown": "2,698",
    "source": "ai-law-sentence-origins",
    "rows": [
     "first|Still in the law",
@@ -398,9 +398,9 @@
    "arithmetic": "sum of sentences over rows where {\"group\": \"Sentences in the first versions\"}"
   },
   "gone": {
-   "value": 868,
+   "value": 828,
    "format": "int",
-   "shown": "868",
+   "shown": "828",
    "source": "ai-law-sentence-origins",
    "rows": [
     "first|Gone"
@@ -408,7 +408,7 @@
    "arithmetic": "sum of sentences where {\"outcome\": \"Gone\"}"
   },
   "gone_share": {
-   "value": 0.31313131313131315,
+   "value": 0.30689399555226093,
    "format": "pct0",
    "shown": "31%",
    "source": "ai-law-sentence-origins",
@@ -416,9 +416,9 @@
    "arithmetic": "gone / s"
   },
   "ch": {
-   "value": 531,
+   "value": 523,
    "format": "int",
-   "shown": "531",
+   "shown": "523",
    "source": "ai-law-sentence-origins",
    "rows": [
     "first|Still there with changes"
@@ -426,7 +426,7 @@
    "arithmetic": "sum of sentences where {\"outcome\": \"Still there with changes\"}"
   },
   "ch_share": {
-   "value": 0.19155844155844157,
+   "value": 0.1938472942920682,
    "format": "pct0",
    "shown": "19%",
    "source": "ai-law-sentence-origins",
@@ -434,9 +434,9 @@
    "arithmetic": "ch / s"
   },
   "still": {
-   "value": 1373,
+   "value": 1347,
    "format": "int",
-   "shown": "1,373",
+   "shown": "1,347",
    "source": "ai-law-sentence-origins",
    "rows": [
     "first|Still in the law"
@@ -444,7 +444,7 @@
    "arithmetic": "sum of sentences over the rows no part takes"
   },
   "still_share": {
-   "value": 0.4953102453102453,
+   "value": 0.49925871015567086,
    "format": "pct0",
    "shown": "50%",
    "source": "ai-law-sentence-origins",

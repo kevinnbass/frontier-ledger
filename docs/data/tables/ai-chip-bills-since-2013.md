@@ -33,7 +33,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | on_ai | string | yes where the bill has a provision on AI, automated decisions or deepfakes. |
 | ai_in_title | string | yes where one of the bill’s titles holds the words artificial intelligence or AI. 495 of the AI bills are listed on the reading of a program alone. |
 | names_chip | string | For a bill on export controls: yes where any printed version names a chip, semiconductor, integrated circuit, supercomputer or the like. Blank for other bills. |
-| introduced | date | Day of introduction. The table is complete through Dec. 21, 2026. |
+| introduced | date | Day of introduction. Coverage is incomplete through Dec. 21, 2026. |
 | sponsor_id | id | Bioguide identifier of the sponsor. |
 | sponsor | string | Member who introduced the bill, which may have been on another subject then. |
 | party | string | Party letter of the sponsor in the official file. |

@@ -1,0 +1,172 @@
+{
+ "card": "chips-in-the-new-trade-deals",
+ "files_read": {
+  "data/tables/reciprocal-trade-controls.csv": "10d37bcf90d07c02993b9499b0f5ffc023b90c2967c3ee2d267ec958121cc6ef",
+  "data/tables/reciprocal-trade-clauses.csv": "dcde41bb5e67d9be62969dc83ef90e3166161c5ee72407c5b7069592b91b2950"
+ },
+ "texts": [
+  "Chips in trade agreements",
+  "1 of 10 agreements names advanced chips in its export rules",
+  "Taiwan",
+  "The AIT and TECRO agreement addresses diversion of advanced semiconductors.",
+  "Signed agreements containing each provision",
+  "Controls article",
+  "10",
+  "Transfer clause",
+  "5",
+  "All unilateral controls",
+  "3",
+  "Advanced chip diversion",
+  "1",
+  "U.S. trade office list · Dec. 28, 2026 · Provisions overlap · Signed texts.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "advanced": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "reciprocal-trade-controls",
+   "rows": [
+    "Taiwan"
+   ],
+   "arithmetic": "count of rows over rows where {\"advanced_diversion\": \"Yes\"}"
+  },
+  "whole": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "reciprocal-trade-controls",
+   "rows": [
+    "Malaysia",
+    "Cambodia",
+    "El Salvador",
+    "Guatemala",
+    "Argentina",
+    "Bangladesh",
+    "Taiwan",
+    "Indonesia",
+    "Ecuador",
+    "Jordan"
+   ],
+   "arithmetic": "count of rows over rows where {\"controls\": \"Yes\"}"
+  },
+  "advpartner": {
+   "value": "Taiwan",
+   "format": "raw",
+   "shown": "Taiwan",
+   "source": "reciprocal-trade-controls",
+   "rows": [
+    "Taiwan"
+   ],
+   "arithmetic": "the one value of partner over rows where {\"advanced_diversion\": \"Yes\"}"
+  },
+  "listday": {
+   "value": "2026-12-28",
+   "format": "date",
+   "shown": "Dec. 28, 2026",
+   "source": "reciprocal-trade-controls",
+   "rows": [
+    "Malaysia",
+    "Cambodia",
+    "El Salvador",
+    "Guatemala",
+    "Argentina",
+    "Bangladesh",
+    "Taiwan",
+    "Indonesia",
+    "Ecuador",
+    "Jordan"
+   ],
+   "arithmetic": "the one value of list_day"
+  },
+  "bar1.label": {
+   "value": "Controls article",
+   "format": "raw",
+   "shown": "Controls article",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "Controls article"
+   ],
+   "arithmetic": "column clause"
+  },
+  "bar1.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "Controls article"
+   ],
+   "arithmetic": "sum of agreements over rows where {\"clause\": \"Controls article\"}"
+  },
+  "bar2.label": {
+   "value": "Transfer clause",
+   "format": "raw",
+   "shown": "Transfer clause",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "Transfer clause"
+   ],
+   "arithmetic": "column clause"
+  },
+  "bar2.value": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "Transfer clause"
+   ],
+   "arithmetic": "sum of agreements over rows where {\"clause\": \"Transfer clause\"}"
+  },
+  "bar3.label": {
+   "value": "All unilateral controls",
+   "format": "raw",
+   "shown": "All unilateral controls",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "All unilateral controls"
+   ],
+   "arithmetic": "column clause"
+  },
+  "bar3.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "All unilateral controls"
+   ],
+   "arithmetic": "sum of agreements over rows where {\"clause\": \"All unilateral controls\"}"
+  },
+  "bar4.label": {
+   "value": "Advanced chip diversion",
+   "format": "raw",
+   "shown": "Advanced chip diversion",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "Advanced chip diversion"
+   ],
+   "arithmetic": "column clause"
+  },
+  "bar4.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "reciprocal-trade-clauses",
+   "rows": [
+    "Advanced chip diversion"
+   ],
+   "arithmetic": "sum of agreements over rows where {\"clause\": \"Advanced chip diversion\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "reciprocal-trade-clauses",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

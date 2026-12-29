@@ -1,9 +1,9 @@
 {
  "card": "employers-by-member",
  "files_read": {
-  "briefs.js": "701a6a925fd8b7255c207f4b198e7bef3ecfda61da5188769bba4bb823f6ef1d",
-  "data/tables/employers-member-reach.csv": "dfb540ee0928c43728215fb79e9c0bb92f499435ee4bd29da33905af1c76553b",
-  "data/tables/giving-by-employer-facts.csv": "21a837c21ac7c67020f40366d629b34ba85c44f86c5f0a8f53cfbeddaf420b53"
+  "briefs.js": "2f19c5e172ab81aadd1d21c0d769eb0ac121d1329e972a62b077c9a722bad722",
+  "data/tables/employers-member-reach.csv": "243fc04a81113121f6ea5e1a1e161dd6c0d67d9fbde6d6f914ebab440b7509af",
+  "data/tables/giving-by-employer-facts.csv": "4a9325632921ebfa64c087a1431c336586344c9966e96944ec64fda78155223b"
  },
  "texts": [
   "Giving by employer and member",
@@ -21,19 +21,19 @@
   "115",
   "Amazon",
   "104",
-  "AT&T",
-  "87",
   "Apple",
   "87",
-  "Meta",
+  "AT&T",
   "86",
   "JPMorgan Chase",
   "85",
+  "Meta",
+  "81",
   "Comcast",
   "75",
   "Goldman Sachs",
-  "72",
-  "$1,000 or more in all since Jan. 1, 2025, after refunds.",
+  "71",
+  "$1,000 or more in all since Jan. 1, 2025, after refunds. Each gift counts once.",
   "Federal filings received through Dec. 9, 2026. Personal gifts, after refunds.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -146,29 +146,29 @@
     "anthropic",
     "microsoft",
     "amazon",
-    "att",
     "apple",
-    "meta",
+    "att",
     "jpmorgan_chase",
+    "meta",
     "comcast",
     "goldman_sachs"
    ],
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 1040,
+   "value": 1033,
    "format": "int",
-   "shown": "1,040",
+   "shown": "1,033",
    "source": "employers-member-reach",
    "rows": [
     "google",
     "anthropic",
     "microsoft",
     "amazon",
-    "att",
     "apple",
-    "meta",
+    "att",
     "jpmorgan_chase",
+    "meta",
     "comcast",
     "goldman_sachs"
    ],
@@ -255,12 +255,12 @@
    "arithmetic": "column members_1000"
   },
   "bar5.label": {
-   "value": "AT&T",
+   "value": "Apple",
    "format": "raw",
-   "shown": "AT&T",
+   "shown": "Apple",
    "source": "employers-member-reach",
    "rows": [
-    "att"
+    "apple"
    ],
    "arithmetic": "column employer of rank 5 by members_1000, descending"
   },
@@ -270,51 +270,31 @@
    "shown": "87",
    "source": "employers-member-reach",
    "rows": [
-    "att"
+    "apple"
    ],
    "arithmetic": "column members_1000"
   },
   "bar6.label": {
-   "value": "Apple",
+   "value": "AT&T",
    "format": "raw",
-   "shown": "Apple",
+   "shown": "AT&T",
    "source": "employers-member-reach",
    "rows": [
-    "apple"
+    "att"
    ],
    "arithmetic": "column employer of rank 6 by members_1000, descending"
   },
   "bar6.value": {
-   "value": 87,
-   "format": "int",
-   "shown": "87",
-   "source": "employers-member-reach",
-   "rows": [
-    "apple"
-   ],
-   "arithmetic": "column members_1000"
-  },
-  "bar7.label": {
-   "value": "Meta",
-   "format": "raw",
-   "shown": "Meta",
-   "source": "employers-member-reach",
-   "rows": [
-    "meta"
-   ],
-   "arithmetic": "column employer of rank 7 by members_1000, descending"
-  },
-  "bar7.value": {
    "value": 86,
    "format": "int",
    "shown": "86",
    "source": "employers-member-reach",
    "rows": [
-    "meta"
+    "att"
    ],
    "arithmetic": "column members_1000"
   },
-  "bar8.label": {
+  "bar7.label": {
    "value": "JPMorgan Chase",
    "format": "raw",
    "shown": "JPMorgan Chase",
@@ -322,15 +302,35 @@
    "rows": [
     "jpmorgan_chase"
    ],
-   "arithmetic": "column employer of rank 8 by members_1000, descending"
+   "arithmetic": "column employer of rank 7 by members_1000, descending"
   },
-  "bar8.value": {
+  "bar7.value": {
    "value": 85,
    "format": "int",
    "shown": "85",
    "source": "employers-member-reach",
    "rows": [
     "jpmorgan_chase"
+   ],
+   "arithmetic": "column members_1000"
+  },
+  "bar8.label": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "employers-member-reach",
+   "rows": [
+    "meta"
+   ],
+   "arithmetic": "column employer of rank 8 by members_1000, descending"
+  },
+  "bar8.value": {
+   "value": 81,
+   "format": "int",
+   "shown": "81",
+   "source": "employers-member-reach",
+   "rows": [
+    "meta"
    ],
    "arithmetic": "column members_1000"
   },
@@ -365,9 +365,9 @@
    "arithmetic": "column employer of rank 10 by members_1000, descending"
   },
   "bar10.value": {
-   "value": 72,
+   "value": 71,
    "format": "int",
-   "shown": "72",
+   "shown": "71",
    "source": "employers-member-reach",
    "rows": [
     "goldman_sachs"

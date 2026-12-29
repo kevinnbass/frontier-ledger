@@ -2,7 +2,7 @@
 
 Table `congress-ai-bill-backers` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One AI bill of the 119th Congress, with the number of organizations that support, praise or oppose it.
+One row is: One AI measure, with groups found supporting, praising or opposing a version.
 
 Note: The House and the Senate version are one row. Zero means that none was found.
 
@@ -24,11 +24,11 @@ No joins are declared for this table.
 | bill | string | Numbers of the bill. |
 | bill_numbers | integer | How many bill numbers it has. |
 | title | string | Title, cut at 110 characters. |
-| supporters | integer | Organizations that say they support it, or that a release lists as supporters. Zero means that none was found. |
-| only_praised | integer | Further organizations that a release quotes with praise for it, or that praise it themselves, without a word of support. |
-| opponents | integer | Organizations that oppose it. Zero means that none was found. |
+| supporters | integer | Named groups found supporting this measure. Same-title reintroductions require a separate match. |
+| only_praised | integer | Further groups found praising the measure without explicit support. |
+| opponents | integer | Groups found opposing a version, excluding mere concerns and groups later backing the rewrite. |
 | standing | string | What the search found, in one of four groups. |
-| release_found | string | Whether a release of a sponsor, cosponsor or committee on the bill was found. |
+| release_found | string | Whether a sponsor, cosponsor or committee release was matched to this measure. |
 | web_search | string | Whether the bill was also searched on the open web. |
 | result | string | Furthest step reached. |
 | share_percent | integer | Percent of the text that stands near a word on AI. Blank where no text was printed yet. |
@@ -52,7 +52,7 @@ First 20 of 405 rows. The whole table is the CSV.
 | us-119-HR8915 | H.R. 8915, S. 4591 | 2 | NO FAKES Act of 2026 | 42 | 0 | 14 | A group says it supports it | yes | no | Cleared a committee | 52 | 52% | yes | https://www.congress.gov/bill/119th-congress/house-bill/8915 |
 | us-119-S3813 | S. 3813 | 1 | CLEAR Act | 34 | 0 | 0 | A group says it supports it | yes | no | No committee vote | 64 | 64% | yes | https://www.congress.gov/bill/119th-congress/senate-bill/3813 |
 | us-119-HR5078 | H.R. 5078 | 1 | PILLAR Act | 33 | 0 | 0 | A group says it supports it | yes | no | Passed one chamber | 63 | 63% | yes | https://www.congress.gov/bill/119th-congress/house-bill/5078 |
-| us-119-HR2794 | H.R. 2794, S. 1367 | 2 | NO FAKES Act of 2025 | 29 | 0 | 1 | A group says it supports it | yes | no | No committee vote | 58 | 58% | yes | https://www.congress.gov/bill/119th-congress/house-bill/2794 |
+| us-119-HR2794 | H.R. 2794, S. 1367 | 2 | NO FAKES Act of 2025 | 29 | 0 | 9 | A group says it supports it | yes | no | No committee vote | 58 | 58% | yes | https://www.congress.gov/bill/119th-congress/house-bill/2794 |
 | us-119-HR10530 | H.R. 10530, S. 5549 | 2 | Quality Educator Partnership Act | 29 | 0 | 0 | A group says it supports it | yes | no | No committee vote | 6 | 6% | yes | https://www.congress.gov/bill/119th-congress/house-bill/10530 |
 | us-119-HR5079 | H.R. 5079 | 1 | Widespread Information Management for the Welfare of Infrastructure and Government Act | 29 | 0 | 0 | A group says it supports it | yes | no | Cleared a committee | 29 | 29% | yes | https://www.congress.gov/bill/119th-congress/house-bill/5079 |
 | us-119-S5518 | S. 5518 | 1 | Make AI Work for Americans Act | 29 | 0 | 0 | A group says it supports it | yes | no | No committee vote | 38 | 38% | yes | https://www.congress.gov/bill/119th-congress/senate-bill/5518 |

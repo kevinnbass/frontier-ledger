@@ -1,0 +1,602 @@
+{
+ "card": "government-ai-that-matches-faces",
+ "files_read": {
+  "data/tables/face-matching-ai-tools.csv": "85833832840a0129884e39a001c680f429b8da388f2220168cc19438cb3b7ffe"
+ },
+ "texts": [
+  "Face recognition in federal agencies",
+  "Agencies list at least 34 AI tools that match faces. 10 check travelers",
+  "24",
+  "of the 34 are at Homeland Security, in its list of June 12, 2026. The lists a year earlier had 26 such tools at all agencies",
+  "What the tools are used for",
+  "Photo searches in investigations",
+  "13",
+  "Travelers",
+  "10",
+  "People that officers meet",
+  "3",
+  "Immigration cases",
+  "3",
+  "People in custody",
+  "2",
+  "Buildings",
+  "2",
+  "Online accounts",
+  "1",
+  "AI lists of the federal agencies.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "n25": {
+   "value": 34,
+   "format": "int",
+   "shown": "34",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398",
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "HHS-FDA-VIDEO",
+    "DHS-2619",
+    "DHS-407",
+    "DHS-413",
+    "DHS-365",
+    "DOJ-0234",
+    "DOJ-0327",
+    "DHS-401",
+    "USDA-025",
+    "GSA-LOGIN"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_2025\": \"yes\"}"
+  },
+  "n24": {
+   "value": 26,
+   "format": "int",
+   "shown": "26",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-327",
+    "DHS-345",
+    "DHS-398",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "DHS-407",
+    "DHS-413",
+    "DHS-365",
+    "DOJ-0234",
+    "DHS-401",
+    "USDA-025",
+    "GSA-LOGIN",
+    "DHS-381",
+    "DHS-2409",
+    "DHS-172"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_2024\": \"yes\"}"
+  },
+  "trav": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2619"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_2025\": \"yes\", \"purpose\": \"Travelers at borders and airports\"}"
+  },
+  "dhs": {
+   "value": 24,
+   "format": "int",
+   "shown": "24",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398",
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DHS-2619",
+    "DHS-407",
+    "DHS-413",
+    "DHS-365",
+    "DHS-401"
+   ],
+   "arithmetic": "count of rows over rows where {\"in_2025\": \"yes\", \"agency\": \"Homeland Security\"}"
+  },
+  "dhsday": {
+   "value": "2026-06-12",
+   "format": "date",
+   "shown": "June 12, 2026",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-327"
+   ],
+   "arithmetic": "the one value of list_day over rows where {\"tool_id\": \"DHS-327\"}"
+  },
+  "n": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398",
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "HHS-FDA-VIDEO",
+    "DHS-2619",
+    "DHS-407",
+    "DHS-413",
+    "DHS-365",
+    "DOJ-0234",
+    "DOJ-0327",
+    "DHS-401",
+    "USDA-025",
+    "GSA-LOGIN"
+   ],
+   "arithmetic": "count of distinct purpose"
+  },
+  "bar1.label": {
+   "value": "Photo searches in investigations",
+   "format": "raw",
+   "shown": "Photo searches in investigations",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "HHS-FDA-VIDEO"
+   ],
+   "arithmetic": "value of purpose, place 1 in the order the spec gives"
+  },
+  "bar1.words": {
+   "value": "Photo searches in investigations",
+   "format": "raw",
+   "shown": "Photo searches in investigations",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "HHS-FDA-VIDEO"
+   ],
+   "arithmetic": "the words the spec gives purpose value Photo searches in investigations"
+  },
+  "bar1.value": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "HHS-FDA-VIDEO"
+   ],
+   "arithmetic": "count of rows where purpose is Photo searches in investigations"
+  },
+  "bar1.count": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2729",
+    "DHS-2570",
+    "DHS-2457",
+    "DHS-2458",
+    "DHS-2459",
+    "DHS-362",
+    "DHS-415",
+    "DOJ-0122",
+    "DOJ-0126",
+    "DOJ-0137",
+    "DOJ-0135",
+    "DOJ-0226",
+    "HHS-FDA-VIDEO"
+   ],
+   "arithmetic": "count of rows where purpose is Photo searches in investigations"
+  },
+  "bar2.label": {
+   "value": "Travelers at borders and airports",
+   "format": "raw",
+   "shown": "Travelers at borders and airports",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2619"
+   ],
+   "arithmetic": "value of purpose, place 2 in the order the spec gives"
+  },
+  "bar2.words": {
+   "value": "Travelers",
+   "format": "raw",
+   "shown": "Travelers",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2619"
+   ],
+   "arithmetic": "the words the spec gives purpose value Travelers at borders and airports"
+  },
+  "bar2.value": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2619"
+   ],
+   "arithmetic": "count of rows where purpose is Travelers at borders and airports"
+  },
+  "bar2.count": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2412",
+    "DHS-2413",
+    "DHS-2414",
+    "DHS-2415",
+    "DHS-2416",
+    "DHS-2417",
+    "DHS-2669",
+    "DHS-327",
+    "DHS-345",
+    "DHS-2619"
+   ],
+   "arithmetic": "count of rows where purpose is Travelers at borders and airports"
+  },
+  "bar3.label": {
+   "value": "People that officers meet",
+   "format": "raw",
+   "shown": "People that officers meet",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398"
+   ],
+   "arithmetic": "value of purpose, place 3 in the order the spec gives"
+  },
+  "bar3.words": {
+   "value": "People that officers meet",
+   "format": "raw",
+   "shown": "People that officers meet",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398"
+   ],
+   "arithmetic": "the words the spec gives purpose value People that officers meet"
+  },
+  "bar3.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398"
+   ],
+   "arithmetic": "count of rows where purpose is People that officers meet"
+  },
+  "bar3.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-2731",
+    "DHS-2577",
+    "DHS-398"
+   ],
+   "arithmetic": "count of rows where purpose is People that officers meet"
+  },
+  "bar4.label": {
+   "value": "Immigration applications and check-ins",
+   "format": "raw",
+   "shown": "Immigration applications and check-ins",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-407",
+    "DHS-413",
+    "DHS-365"
+   ],
+   "arithmetic": "value of purpose, place 4 in the order the spec gives"
+  },
+  "bar4.words": {
+   "value": "Immigration cases",
+   "format": "raw",
+   "shown": "Immigration cases",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-407",
+    "DHS-413",
+    "DHS-365"
+   ],
+   "arithmetic": "the words the spec gives purpose value Immigration applications and check-ins"
+  },
+  "bar4.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-407",
+    "DHS-413",
+    "DHS-365"
+   ],
+   "arithmetic": "count of rows where purpose is Immigration applications and check-ins"
+  },
+  "bar4.count": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-407",
+    "DHS-413",
+    "DHS-365"
+   ],
+   "arithmetic": "count of rows where purpose is Immigration applications and check-ins"
+  },
+  "bar5.label": {
+   "value": "People in custody",
+   "format": "raw",
+   "shown": "People in custody",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DOJ-0234",
+    "DOJ-0327"
+   ],
+   "arithmetic": "value of purpose, place 5 in the order the spec gives"
+  },
+  "bar5.words": {
+   "value": "People in custody",
+   "format": "raw",
+   "shown": "People in custody",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DOJ-0234",
+    "DOJ-0327"
+   ],
+   "arithmetic": "the words the spec gives purpose value People in custody"
+  },
+  "bar5.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DOJ-0234",
+    "DOJ-0327"
+   ],
+   "arithmetic": "count of rows where purpose is People in custody"
+  },
+  "bar5.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DOJ-0234",
+    "DOJ-0327"
+   ],
+   "arithmetic": "count of rows where purpose is People in custody"
+  },
+  "bar6.label": {
+   "value": "Buildings and storerooms",
+   "format": "raw",
+   "shown": "Buildings and storerooms",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-401",
+    "USDA-025"
+   ],
+   "arithmetic": "value of purpose, place 6 in the order the spec gives"
+  },
+  "bar6.words": {
+   "value": "Buildings",
+   "format": "raw",
+   "shown": "Buildings",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-401",
+    "USDA-025"
+   ],
+   "arithmetic": "the words the spec gives purpose value Buildings and storerooms"
+  },
+  "bar6.value": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-401",
+    "USDA-025"
+   ],
+   "arithmetic": "count of rows where purpose is Buildings and storerooms"
+  },
+  "bar6.count": {
+   "value": 2,
+   "format": "int",
+   "shown": "2",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "DHS-401",
+    "USDA-025"
+   ],
+   "arithmetic": "count of rows where purpose is Buildings and storerooms"
+  },
+  "bar7.label": {
+   "value": "Online accounts",
+   "format": "raw",
+   "shown": "Online accounts",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "GSA-LOGIN"
+   ],
+   "arithmetic": "value of purpose, place 7 in the order the spec gives"
+  },
+  "bar7.words": {
+   "value": "Online accounts",
+   "format": "raw",
+   "shown": "Online accounts",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "GSA-LOGIN"
+   ],
+   "arithmetic": "the words the spec gives purpose value Online accounts"
+  },
+  "bar7.value": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "GSA-LOGIN"
+   ],
+   "arithmetic": "count of rows where purpose is Online accounts"
+  },
+  "bar7.count": {
+   "value": 1,
+   "format": "int",
+   "shown": "1",
+   "source": "face-matching-ai-tools",
+   "rows": [
+    "GSA-LOGIN"
+   ],
+   "arithmetic": "count of rows where purpose is Online accounts"
+  }
+ }
+}

@@ -2,7 +2,7 @@
 
 Table `ai-contract-sellers` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One seller of these contracts, subsidiaries counted with the parent company that the records name.
+One row is: One group linked by recipient names and identifiers, including parent records.
 
 Note: Sums of ai-contract-awards. Not a total of what the seller earns from AI.
 
@@ -20,7 +20,7 @@ No joins are declared for this table.
 
 | name | type | meaning |
 | --- | --- | --- |
-| seller | string | Seller, by parent company. |
+| seller | string | Seller group linked by names and IDs across actions. Earlier commitments go to the latest recipient’s group. |
 | awards | integer | Contracts of this seller in ai-contract-awards. |
 | four_years_usd | usd | Net obligations in fiscal 2023 to 2026. |
 | fy2026_usd | usd | Of these, in fiscal 2026. |

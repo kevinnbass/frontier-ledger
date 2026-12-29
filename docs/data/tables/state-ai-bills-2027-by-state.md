@@ -4,7 +4,7 @@ Table `state-ai-bills-2027-by-state` of Frontier Ledger. Roster as of 2026-11-26
 
 One row is: One state, with its bills and drafts on AI for 2027 where its list was read.
 
-Note: Zero means that no title names AI. A blank means that the state’s list was not read; that is no zero.
+Note: Zero means this site saw no match in the list read. A blank means that the state’s list was not read; that is no zero.
 
 - Rows: 50
 - CSV: [state-ai-bills-2027-by-state.csv](state-ai-bills-2027-by-state.csv)
@@ -25,12 +25,12 @@ No joins are declared for this table.
 | bills_accepted_from | date | Day from which the state takes bills for 2027, by MultiState’s calendar. Blank where it names none. |
 | read | string | yes where the list of bills was read, no where none was found or opened. |
 | list_read | string | Whose list was read. |
-| true_to | date | Day up to which the list is true. Blank where no list was read. |
+| true_to | date | Date used for this list, with earlier draft coverage noted separately. Blank if unread. |
 | source_url | url | Address of the list, or of MultiState’s calendar where no list was read. |
-| bills | integer | Bills and resolutions whose title names AI. Blank where no list was read. |
-| drafts | integer | Drafts whose title names AI. Blank where no list was read. |
+| bills | integer | Numbered measures seen under the title rule, including resolutions. Blank if unread. |
+| drafts | integer | Unnumbered draft requests seen under the title rule. Blank if unread. |
 | has_bill | string | yes where bills is above zero, no where it is zero, blank where no list was read. |
-| has_any | string | yes where the state has a bill or a draft, no where it has none, blank where no list was read. |
+| has_any | string | Whether a matching measure or request was seen. Blank if unread. |
 
 ## Rows
 
@@ -45,13 +45,13 @@ All 50 rows.
 | Washington | 2027-01-11 | 2026-12-01 | yes | the state’s own list | 2026-12-25 | https://wslwebservices.leg.wa.gov/LegislationService.asmx/GetPreFiledLegislationInfo | 8 | 0 | yes | yes |
 | Utah | 2027-01-19 | 2026-05-06 | yes | the state’s own list | 2026-12-25 | https://le.utah.gov/billlist.jsp?session=2027GS | 4 | 0 | yes | yes |
 | Arizona | 2027-01-11 | 2026-11-15 | yes | the state’s own list | 2026-12-25 | https://apps.azleg.gov/BillStatus/BillOverview/85886?SessionId=131 | 3 | 0 | yes | yes |
-| New Hampshire | 2027-01-06 | 2026-09-01 | yes | the state’s own list | 2026-12-25 | https://gc.nh.gov/lsr_search/LSR_Results.aspx | 2 | 17 | yes | yes |
-| Nevada | 2027-02-01 | 2026-05-11 | yes | the state’s own list | 2026-12-25 | https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List | 2 | 4 | yes | yes |
+| New Hampshire | 2027-01-06 | 2026-09-01 | yes | the state’s own list | 2026-12-25 | https://gc.nh.gov/lsr_search/LSR_Results.aspx | 2 | 19 | yes | yes |
+| Nevada | 2027-02-01 | 2026-05-11 | yes | State list. Draft requests as of Dec. 18, 2026. | 2026-12-24 | https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List | 2 | 4 | yes | yes |
 | Indiana | 2027-01-11 | 2026-11-17 | yes | Open States’ copy | 2026-12-25 | https://iga.in.gov/legislative/2027/bills | 2 | 0 | yes | yes |
 | Oklahoma | 2027-02-01 | 2026-11-18 | yes | Open States’ copy | 2026-12-25 | http://www.oklegislature.gov/BasicSearchForm.aspx | 2 | 0 | yes | yes |
 | Virginia | 2027-01-13 | 2026-07-20 | yes | the state’s own list | 2026-12-25 | https://lis.blob.core.windows.net/lisfiles/20271/BILLS.CSV | 2 | 0 | yes | yes |
 | Montana | 2027-01-04 | 2026-05-11 | yes | the state’s own list | 2026-12-25 | https://bills.legmt.gov/ | 1 | 38 | yes | yes |
-| North Dakota | 2027-01-05 | 2026-12-01 | yes | the state’s own list | 2026-12-25 | https://ndlegis.gov/api/assembly/70-2027/data/bills.json | 1 | 0 | yes | yes |
+| North Dakota | 2027-01-05 | 2026-12-01 | yes | the state’s own list | 2026-12-24 | https://ndlegis.gov/api/assembly/70-2027/data/bills.json | 1 | 0 | yes | yes |
 | Arkansas | 2027-01-11 | 2026-11-15 | yes | the state’s own list | 2026-12-25 | https://arkleg.state.ar.us/Bills/ViewBills?type=HB&ddBienniumSession=2027%2F2027R | 0 | 0 | no | no |
 | Florida | 2027-03-02 | 2026-08-01 | yes | the state’s own list | 2026-12-25 | https://www.flsenate.gov/Session/Bills/2027 | 0 | 0 | no | no |
 | Iowa | 2027-01-11 | 2026-12-01 | yes | the state’s own list | 2026-12-25 | https://www.legis.iowa.gov/legislation/billTracking/prefiledBills | 0 | 0 | no | no |

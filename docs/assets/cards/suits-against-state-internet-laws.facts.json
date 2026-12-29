@@ -1,0 +1,428 @@
+{
+ "card": "suits-against-state-internet-laws",
+ "files_read": {
+  "data/tables/state-internet-law-suits.csv": "0e1276983348375b27147cf28444c0925e74d4ba4bb3ffd37099e075f9bc839b"
+ },
+ "texts": [
+  "Suits over state tech laws",
+  "At least 47 suits target state internet laws; 6 are over AI laws",
+  "19 of 47",
+  "suits, in 22 states, have all or part of the law blocked, by papers found through Dec. 26, 2026",
+  "The AI suits",
+  "Law",
+  "Standing",
+  "X",
+  "California: false AI election posts",
+  "Blocked for good; on appeal",
+  "Rumble",
+  "California: false AI election posts",
+  "Blocked for good; on appeal",
+  "X",
+  "Minnesota: election deepfakes",
+  "Not blocked; case on hold",
+  "xAI",
+  "California: AI training data",
+  "Not blocked; on appeal",
+  "xAI, joined by the U.S. government",
+  "Colorado: bias in AI decisions",
+  "Dropped; law replaced",
+  "xAI",
+  "Minnesota: AI nude pictures",
+  "Blocked during appeal",
+  "Court papers and dockets; NetChoice, CCIA, Justice Department, AI Lawsuit Tracker.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "suits": {
+   "value": 47,
+   "format": "int",
+   "shown": "47",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "fl-2021",
+    "tx-2021",
+    "ny-2022",
+    "ca-2022",
+    "mt-2023",
+    "ar-2023",
+    "ca-x-587",
+    "ut-2023",
+    "oh-2024",
+    "ms-2024",
+    "tx-2024",
+    "tn-2024",
+    "fl-2024",
+    "ca-2024",
+    "ca-x-2655",
+    "ca-rumble-2655",
+    "md-2025",
+    "la-2025",
+    "mn-x-2025",
+    "ga-2025",
+    "ny-x-2025",
+    "ar-2025",
+    "mn-2025",
+    "co-2025",
+    "tx-2025",
+    "ca-google-976",
+    "ca-meta-976",
+    "ca-tiktok-976",
+    "va-2025",
+    "ca-xai-2013",
+    "ut-ccia-2026",
+    "sc-2026a",
+    "co-xai-2026",
+    "mn-2026",
+    "ne-2026",
+    "mn-xai-2026",
+    "il-2026",
+    "ca-2026",
+    "al-2026",
+    "ca-google-1709",
+    "ca-meta-1709",
+    "ca-tiktok-1709",
+    "ny-2026a",
+    "in-2026",
+    "ny-2026b",
+    "vt-2026",
+    "sc-2026b"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "ai": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-x-2655",
+    "ca-rumble-2655",
+    "mn-x-2025",
+    "ca-xai-2013",
+    "co-xai-2026",
+    "mn-xai-2026"
+   ],
+   "arithmetic": "count of rows over rows where {\"topic\": \"AI\"}"
+  },
+  "blocked": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "fl-2021",
+    "tx-2021",
+    "ny-2022",
+    "ca-2022",
+    "ar-2023",
+    "ca-x-587",
+    "ut-2023",
+    "oh-2024",
+    "tx-2024",
+    "ca-2024",
+    "ca-x-2655",
+    "ca-rumble-2655",
+    "la-2025",
+    "ar-2025",
+    "mn-2025",
+    "co-2025",
+    "va-2025",
+    "ne-2026",
+    "mn-xai-2026"
+   ],
+   "arithmetic": "count of rows over rows where {\"standing\": \"blocked\"}"
+  },
+  "states": {
+   "value": 22,
+   "format": "int",
+   "shown": "22",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "fl-2021",
+    "tx-2021",
+    "ny-2022",
+    "ca-2022",
+    "mt-2023",
+    "ar-2023",
+    "ca-x-587",
+    "ut-2023",
+    "oh-2024",
+    "ms-2024",
+    "tx-2024",
+    "tn-2024",
+    "fl-2024",
+    "ca-2024",
+    "ca-x-2655",
+    "ca-rumble-2655",
+    "md-2025",
+    "la-2025",
+    "mn-x-2025",
+    "ga-2025",
+    "ny-x-2025",
+    "ar-2025",
+    "mn-2025",
+    "co-2025",
+    "tx-2025",
+    "ca-google-976",
+    "ca-meta-976",
+    "ca-tiktok-976",
+    "va-2025",
+    "ca-xai-2013",
+    "ut-ccia-2026",
+    "sc-2026a",
+    "co-xai-2026",
+    "mn-2026",
+    "ne-2026",
+    "mn-xai-2026",
+    "il-2026",
+    "ca-2026",
+    "al-2026",
+    "ca-google-1709",
+    "ca-meta-1709",
+    "ca-tiktok-1709",
+    "ny-2026a",
+    "in-2026",
+    "ny-2026b",
+    "vt-2026",
+    "sc-2026b"
+   ],
+   "arithmetic": "distinct state"
+  },
+  "checked": {
+   "value": "2026-12-26",
+   "format": "date",
+   "shown": "Dec. 26, 2026",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "fl-2021",
+    "tx-2021",
+    "ny-2022",
+    "ca-2022",
+    "mt-2023",
+    "ar-2023",
+    "ca-x-587",
+    "ut-2023",
+    "oh-2024",
+    "ms-2024",
+    "tx-2024",
+    "tn-2024",
+    "fl-2024",
+    "ca-2024",
+    "ca-x-2655",
+    "ca-rumble-2655",
+    "md-2025",
+    "la-2025",
+    "mn-x-2025",
+    "ga-2025",
+    "ny-x-2025",
+    "ar-2025",
+    "mn-2025",
+    "co-2025",
+    "tx-2025",
+    "ca-google-976",
+    "ca-meta-976",
+    "ca-tiktok-976",
+    "va-2025",
+    "ca-xai-2013",
+    "ut-ccia-2026",
+    "sc-2026a",
+    "co-xai-2026",
+    "mn-2026",
+    "ne-2026",
+    "mn-xai-2026",
+    "il-2026",
+    "ca-2026",
+    "al-2026",
+    "ca-google-1709",
+    "ca-meta-1709",
+    "ca-tiktok-1709",
+    "ny-2026a",
+    "in-2026",
+    "ny-2026b",
+    "vt-2026",
+    "sc-2026b"
+   ],
+   "arithmetic": "the one value of checked"
+  },
+  "r1.plaintiff": {
+   "value": "X",
+   "format": "raw",
+   "shown": "X",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-x-2655"
+   ],
+   "arithmetic": "column plaintiff of row 1 in the table's order"
+  },
+  "r1.card_law": {
+   "value": "California: false AI election posts",
+   "format": "raw",
+   "shown": "California: false AI election posts",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-x-2655"
+   ],
+   "arithmetic": "column card_law of row 1 in the table's order"
+  },
+  "r1.card_standing": {
+   "value": "Blocked for good; on appeal",
+   "format": "raw",
+   "shown": "Blocked for good; on appeal",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-x-2655"
+   ],
+   "arithmetic": "column card_standing of row 1 in the table's order"
+  },
+  "r2.plaintiff": {
+   "value": "Rumble",
+   "format": "raw",
+   "shown": "Rumble",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-rumble-2655"
+   ],
+   "arithmetic": "column plaintiff of row 2 in the table's order"
+  },
+  "r2.card_law": {
+   "value": "California: false AI election posts",
+   "format": "raw",
+   "shown": "California: false AI election posts",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-rumble-2655"
+   ],
+   "arithmetic": "column card_law of row 2 in the table's order"
+  },
+  "r2.card_standing": {
+   "value": "Blocked for good; on appeal",
+   "format": "raw",
+   "shown": "Blocked for good; on appeal",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-rumble-2655"
+   ],
+   "arithmetic": "column card_standing of row 2 in the table's order"
+  },
+  "r3.plaintiff": {
+   "value": "X",
+   "format": "raw",
+   "shown": "X",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "mn-x-2025"
+   ],
+   "arithmetic": "column plaintiff of row 3 in the table's order"
+  },
+  "r3.card_law": {
+   "value": "Minnesota: election deepfakes",
+   "format": "raw",
+   "shown": "Minnesota: election deepfakes",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "mn-x-2025"
+   ],
+   "arithmetic": "column card_law of row 3 in the table's order"
+  },
+  "r3.card_standing": {
+   "value": "Not blocked; case on hold",
+   "format": "raw",
+   "shown": "Not blocked; case on hold",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "mn-x-2025"
+   ],
+   "arithmetic": "column card_standing of row 3 in the table's order"
+  },
+  "r4.plaintiff": {
+   "value": "xAI",
+   "format": "raw",
+   "shown": "xAI",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-xai-2013"
+   ],
+   "arithmetic": "column plaintiff of row 4 in the table's order"
+  },
+  "r4.card_law": {
+   "value": "California: AI training data",
+   "format": "raw",
+   "shown": "California: AI training data",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-xai-2013"
+   ],
+   "arithmetic": "column card_law of row 4 in the table's order"
+  },
+  "r4.card_standing": {
+   "value": "Not blocked; on appeal",
+   "format": "raw",
+   "shown": "Not blocked; on appeal",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "ca-xai-2013"
+   ],
+   "arithmetic": "column card_standing of row 4 in the table's order"
+  },
+  "r5.plaintiff": {
+   "value": "xAI, joined by the U.S. government",
+   "format": "raw",
+   "shown": "xAI, joined by the U.S. government",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "co-xai-2026"
+   ],
+   "arithmetic": "column plaintiff of row 5 in the table's order"
+  },
+  "r5.card_law": {
+   "value": "Colorado: bias in AI decisions",
+   "format": "raw",
+   "shown": "Colorado: bias in AI decisions",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "co-xai-2026"
+   ],
+   "arithmetic": "column card_law of row 5 in the table's order"
+  },
+  "r5.card_standing": {
+   "value": "Dropped; law replaced",
+   "format": "raw",
+   "shown": "Dropped; law replaced",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "co-xai-2026"
+   ],
+   "arithmetic": "column card_standing of row 5 in the table's order"
+  },
+  "r6.plaintiff": {
+   "value": "xAI",
+   "format": "raw",
+   "shown": "xAI",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "mn-xai-2026"
+   ],
+   "arithmetic": "column plaintiff of row 6 in the table's order"
+  },
+  "r6.card_law": {
+   "value": "Minnesota: AI nude pictures",
+   "format": "raw",
+   "shown": "Minnesota: AI nude pictures",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "mn-xai-2026"
+   ],
+   "arithmetic": "column card_law of row 6 in the table's order"
+  },
+  "r6.card_standing": {
+   "value": "Blocked during appeal",
+   "format": "raw",
+   "shown": "Blocked during appeal",
+   "source": "state-internet-law-suits",
+   "rows": [
+    "mn-xai-2026"
+   ],
+   "arithmetic": "column card_standing of row 6 in the table's order"
+  }
+ }
+}

@@ -4,7 +4,7 @@ Table `employers-member-reach` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One of the 21 employers, with the members its people reached at any amount and at $200, $1,000 and $3,500 or more.
 
-Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. A member counts at a line when gifts from the employer’s people to the member’s own committees come to that much in all, after refunds. The lines are this site’s choice. A giver is one name, ZIP code and state as filed, so one person can count twice. five_names_usd leaves out ZIP code and state, so one person with two addresses counts once and two people of one name count as one. ten_largest_percent is the share of members_usd that went to the ten members who received the most, rounded to a whole percent. all_giving_usd is the employer’s total in giving-by-employer.
+Note: Personal gifts dated Jan. 1, 2025 or later, in filings received through Dec. 9, 2026, after matched refunds. Each is the giver’s own money. The employer match is that of WG2, the source of giving-by-employer. A gift that two reports print counts once, and refunds the study missed or took off twice are corrected, as in counted_once_usd there. A member counts at a line when gifts from the employer’s people to the member’s own committees come to that much in all, after refunds. The lines are this site’s choice. A giver is one name, ZIP code and state as filed, so one person can count twice. five_names_usd leaves out ZIP code and state, so one person with two addresses counts once and two people of one name count as one. ten_largest_percent is the share of members_usd that went to the ten members who received the most, rounded to a whole percent. all_giving_usd is the employer’s counted_once_usd in giving-by-employer.
 
 - Rows: 21
 - CSV: [employers-member-reach.csv](employers-member-reach.csv)
@@ -44,7 +44,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | largest_member | string | Member who received the most. |
 | largest_member_key | id | The site’s key for that member. |
 | largest_member_usd | usd | What that member’s committees received. |
-| all_giving_usd | usd | All federal giving by the employer’s people, the study’s sum dollars_usd in giving-by-employer. |
+| all_giving_usd | usd | All federal giving by the employer’s people, each gift once: counted_once_usd in giving-by-employer. |
 
 ## Rows
 
@@ -52,24 +52,24 @@ All 21 rows.
 
 | employer | employer_key | members_reached | members_200 | members_1000 | members_3500 | place_1000 | members_usd | ten_largest_usd | ten_largest_percent | givers | givers_200 | givers_1000 | givers_3500 | five_names_usd | five_names_percent | median_gift_usd | largest_member | largest_member_key | largest_member_usd | all_giving_usd |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| OpenAI | openai | 82 | 76 | 55 | 36 | 13 | 255198.05 | 105749.98 | 41 | 74 | 70 | 57 | 51 | 130800.00 | 51 | 500.00 | Ro Khanna | khanna | 23500.00 | 26564391.02 |
-| Anthropic | anthropic | 170 | 165 | 161 | 154 | 2 | 3216680.06 | 670900.74 | 21 | 106 | 104 | 102 | 101 | 1445787.12 | 45 | 3500.00 | Ben Ray Luján | lujan | 84500.00 | 17496687.13 |
-| Google | google | 279 | 213 | 168 | 119 | 1 | 1702044.19 | 722799.27 | 42 | 2553 | 2531 | 2481 | 2369 | 411149.93 | 24 | 20.00 | Ro Khanna | khanna | 201151.50 | 10325654.10 |
-| JPMorgan Chase | jpmorgan_chase | 221 | 133 | 85 | 44 | 8 | 573513.16 | 270154.12 | 47 | 1209 | 1157 | 1073 | 957 | 157731.85 | 28 | 20.00 | Mark R. Warner | warner | 41535.00 | 5768432.68 |
-| Boeing | boeing | 288 | 124 | 57 | 22 | 12 | 334989.24 | 162089.72 | 48 | 1632 | 1596 | 1436 | 1244 | 59200.00 | 18 | 10.00 | Jon Ossoff | ossoff | 27940.08 | 4909593.07 |
-| Microsoft | microsoft | 243 | 160 | 115 | 78 | 3 | 914947.41 | 332255.19 | 36 | 1857 | 1837 | 1767 | 1679 | 377703.57 | 41 | 20.00 | Adam Smith | smith | 52217.00 | 4797201.87 |
-| Lockheed Martin | lockheed_martin | 230 | 114 | 58 | 17 | 11 | 385370.89 | 256390.52 | 67 | 973 | 932 | 845 | 677 | 68003.00 | 18 | 15.00 | Roger F. Wicker | wicker | 49500.00 | 4424422.01 |
-| Amazon | amazon | 334 | 188 | 104 | 40 | 4 | 679404.91 | 284575.45 | 42 | 4128 | 4053 | 3855 | 3520 | 127062.75 | 19 | 10.00 | Alexandria Ocasio-Cortez | ocasiocortez | 52632.77 | 4156450.55 |
-| Goldman Sachs | goldman_sachs | 111 | 94 | 72 | 41 | 10 | 511384.65 | 257722.12 | 50 | 131 | 117 | 109 | 93 | 158300.00 | 31 | 500.00 | Mark R. Warner | warner | 98400.00 | 3155920.50 |
-| Walmart | walmart | 321 | 140 | 54 | 15 | 14 | 274055.54 | 132992.85 | 49 | 2879 | 2792 | 2522 | 1963 | 31782.93 | 12 | 5.00 | Jon Ossoff | ossoff | 24898.53 | 2961250.94 |
-| AT&T | att | 289 | 154 | 87 | 30 | 5 | 478999.87 | 242939.58 | 51 | 1714 | 1666 | 1535 | 1313 | 164880.49 | 34 | 10.00 | Mark R. Warner | warner | 73132.20 | 2725962.58 |
-| Apple | apple | 232 | 152 | 87 | 41 | 5 | 564747.40 | 291397.97 | 52 | 1879 | 1859 | 1792 | 1676 | 108813.46 | 19 | 12.50 | Jon Ossoff | ossoff | 69519.98 | 2686269.14 |
-| Nvidia | nvidia | 142 | 77 | 51 | 14 | 15 | 246959.11 | 147446.23 | 60 | 359 | 338 | 309 | 288 | 85457.50 | 35 | 25.00 | Jon Ossoff | ossoff | 30112.90 | 2494090.02 |
-| Meta | meta | 180 | 141 | 86 | 46 | 7 | 471541.92 | 196461.79 | 42 | 1087 | 1060 | 1013 | 949 | 117328.13 | 25 | 25.00 | Alexandria Ocasio-Cortez | ocasiocortez | 39130.00 | 2311051.30 |
-| Comcast | comcast | 191 | 109 | 75 | 32 | 9 | 418065.70 | 211215.07 | 51 | 735 | 688 | 631 | 499 | 169580.00 | 41 | 15.00 | John W. Hickenlooper | hickenlooper | 38688.00 | 2010972.44 |
-| AMD | amd | 79 | 41 | 24 | 8 | 19 | 100836.89 | 67499.56 | 67 | 195 | 178 | 146 | 67 | 69493.06 | 69 | 25.00 | Raja Krishnamoorthi | krishnamoorthi | 17550.00 | 1515904.30 |
-| Pfizer | pfizer | 138 | 65 | 30 | 8 | 17 | 112397.56 | 64236.08 | 57 | 513 | 477 | 430 | 311 | 34325.00 | 31 | 25.00 | Jon Ossoff | ossoff | 11640.12 | 1225197.04 |
-| Intel | intel | 155 | 72 | 43 | 11 | 16 | 165723.22 | 84939.00 | 51 | 665 | 641 | 599 | 493 | 55990.00 | 34 | 15.00 | Mark Kelly | kelly | 16363.28 | 988795.66 |
-| Broadcom | broadcom | 142 | 61 | 30 | 16 | 17 | 166844.19 | 97641.79 | 59 | 319 | 293 | 249 | 206 | 57275.00 | 34 | 25.00 | Sam T. Liccardo | liccardo | 16250.00 | 910769.21 |
-| Qualcomm | qualcomm | 91 | 40 | 20 | 9 | 20 | 91839.73 | 62032.53 | 68 | 203 | 182 | 162 | 84 | 33735.00 | 37 | 20.00 | Alex Padilla | padilla | 17160.00 | 764569.37 |
+| OpenAI | openai | 79 | 73 | 52 | 34 | 14 | 225198.05 | 89749.98 | 40 | 74 | 70 | 57 | 51 | 107800.00 | 48 | 300.00 | Ro Khanna | khanna | 23500.00 | 26526891.02 |
+| Anthropic | anthropic | 170 | 165 | 161 | 154 | 2 | 3200180.06 | 663900.74 | 21 | 106 | 104 | 102 | 101 | 1428787.12 | 45 | 3500.00 | Ben Ray Luján | lujan | 84500.00 | 17444661.48 |
+| Google | google | 280 | 214 | 168 | 119 | 1 | 1697544.19 | 721699.27 | 43 | 2553 | 2531 | 2480 | 2368 | 411149.93 | 24 | 20.00 | Ro Khanna | khanna | 201151.50 | 10297082.10 |
+| JPMorgan Chase | jpmorgan_chase | 221 | 133 | 85 | 44 | 7 | 573513.16 | 270154.12 | 47 | 1209 | 1157 | 1073 | 957 | 157731.85 | 28 | 20.00 | Mark R. Warner | warner | 41535.00 | 5671982.18 |
+| Boeing | boeing | 288 | 124 | 57 | 22 | 12 | 335054.24 | 162169.72 | 48 | 1632 | 1596 | 1436 | 1244 | 59200.00 | 18 | 10.00 | Jon Ossoff | ossoff | 27940.08 | 4909526.57 |
+| Microsoft | microsoft | 243 | 160 | 115 | 79 | 3 | 911247.41 | 331655.19 | 36 | 1857 | 1837 | 1766 | 1683 | 374203.57 | 41 | 20.00 | Adam Smith | smith | 52217.00 | 4758275.54 |
+| Lockheed Martin | lockheed_martin | 230 | 114 | 58 | 17 | 11 | 385510.89 | 256390.52 | 67 | 973 | 932 | 845 | 677 | 68003.00 | 18 | 15.00 | Roger F. Wicker | wicker | 49500.00 | 4424227.26 |
+| Amazon | amazon | 334 | 188 | 104 | 40 | 4 | 678370.67 | 284326.45 | 42 | 4128 | 4053 | 3855 | 3520 | 127062.75 | 19 | 10.00 | Alexandria Ocasio-Cortez | ocasiocortez | 52632.77 | 4144402.76 |
+| Goldman Sachs | goldman_sachs | 111 | 94 | 71 | 41 | 10 | 505684.65 | 254222.12 | 50 | 131 | 117 | 109 | 93 | 154800.00 | 31 | 500.00 | Mark R. Warner | warner | 98400.00 | 3150220.50 |
+| Walmart | walmart | 321 | 140 | 54 | 15 | 13 | 274107.59 | 133016.40 | 49 | 2879 | 2792 | 2522 | 1963 | 31782.93 | 12 | 5.00 | Jon Ossoff | ossoff | 24898.53 | 2959231.71 |
+| AT&T | att | 289 | 154 | 86 | 30 | 6 | 478601.75 | 242939.58 | 51 | 1714 | 1666 | 1531 | 1313 | 164880.49 | 34 | 10.00 | Mark R. Warner | warner | 73132.20 | 2721527.91 |
+| Apple | apple | 232 | 152 | 87 | 41 | 5 | 564732.40 | 291382.97 | 52 | 1879 | 1859 | 1792 | 1676 | 108813.46 | 19 | 12.50 | Jon Ossoff | ossoff | 69519.98 | 2672138.34 |
+| Nvidia | nvidia | 142 | 78 | 51 | 14 | 15 | 246909.11 | 147196.23 | 60 | 360 | 340 | 309 | 288 | 85457.50 | 35 | 25.00 | Jon Ossoff | ossoff | 30112.90 | 2492040.02 |
+| Meta | meta | 178 | 136 | 81 | 37 | 8 | 437521.92 | 193094.79 | 44 | 1086 | 1057 | 1010 | 930 | 99328.13 | 23 | 25.00 | Alexandria Ocasio-Cortez | ocasiocortez | 39110.00 | 2200871.30 |
+| Comcast | comcast | 191 | 109 | 75 | 32 | 9 | 418065.70 | 211215.07 | 51 | 735 | 688 | 631 | 499 | 169580.00 | 41 | 15.00 | John W. Hickenlooper | hickenlooper | 38688.00 | 2010324.44 |
+| AMD | amd | 79 | 41 | 24 | 8 | 19 | 105836.89 | 72499.56 | 69 | 195 | 178 | 146 | 68 | 69662.06 | 66 | 25.00 | Raja Krishnamoorthi | krishnamoorthi | 17550.00 | 1520179.30 |
+| Pfizer | pfizer | 137 | 64 | 29 | 7 | 18 | 105547.56 | 59736.08 | 57 | 513 | 477 | 431 | 311 | 27325.00 | 26 | 25.00 | Jon Ossoff | ossoff | 11640.12 | 1218442.04 |
+| Intel | intel | 155 | 72 | 43 | 11 | 16 | 163023.22 | 82439.00 | 51 | 664 | 640 | 598 | 492 | 55990.00 | 34 | 15.00 | Alexandria Ocasio-Cortez | ocasiocortez | 14169.17 | 985600.66 |
+| Broadcom | broadcom | 142 | 61 | 30 | 16 | 17 | 166744.19 | 97641.79 | 59 | 319 | 293 | 249 | 206 | 57275.00 | 34 | 25.00 | Sam T. Liccardo | liccardo | 16250.00 | 910334.21 |
+| Qualcomm | qualcomm | 91 | 40 | 20 | 9 | 20 | 91839.73 | 62032.53 | 68 | 203 | 182 | 162 | 84 | 33735.00 | 37 | 20.00 | Alex Padilla | padilla | 17160.00 | 764499.37 |
 | Micron | micron | 57 | 15 | 5 | 1 | 21 | 26246.79 | 22540.97 | 86 | 92 | 70 | 32 | 3 | 17475.00 | 67 | 10.00 | Ro Khanna | khanna | 13650.00 | 257016.34 |

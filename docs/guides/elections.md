@@ -2,7 +2,7 @@
 
 > Gifts, refunds and ads in campaign records, and who received the money.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 31 short analyses, each with the tables behind it. This guide lists 47 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 32 short analyses, each with the tables behind it. This guide lists 52 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -12,9 +12,9 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 Question: Do people at OpenAI or at Anthropic give more to federal politics?
 
-In a comparison of 21 employers, donors linked to OpenAI gave $26,526,891.02. Those linked to Anthropic gave $17,444,661.48 and those linked to Google gave $10,307,672.10. Each total reflects personal gifts after matched refunds.
+In a comparison of 21 employers, donors linked to OpenAI gave $26,526,891.02. Those linked to Anthropic gave $17,444,661.48 and those linked to Google gave $10,297,082.10. Each total reflects personal gifts after matched refunds.
 
-- Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+- Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 ### [People naming OpenAI as employer gave at least $26.5 million for 2026; those naming Anthropic, $17.4 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-employees-giving-since-2016.html)
 
@@ -30,16 +30,16 @@ These are personal gifts to federal candidates, parties and political committees
 
 Question: How many members of Congress get money from Google or Anthropic employees?
 
-The order depends on that line. Counting any amount, people at Amazon reached 334 members and people at Walmart 321, ahead of Google with 279 and Anthropic with 170. Each gift is the giver’s own money, not the company’s.
+The order depends on that line. Counting any amount, people at Amazon reached 334 members and people at Walmart 321, ahead of Google with 280 and Anthropic with 170. Each gift is the giver’s own money, not the company’s.
 
 - [employers-member-reach](https://kevinnbass.github.io/frontier-ledger/data/tables/employers-member-reach.md): One of the 21 employers, with the members its people reached at any amount and at $200, $1,000 and $3,500 or more. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employers-member-reach.csv), 21 rows)
 - [members-by-employers](https://kevinnbass.github.io/frontier-ledger/data/tables/members-by-employers.md): One member on the roster, with the number of the 21 employers whose people gave to the member’s own committees. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-by-employers.csv), 533 rows)
 
-### [Donors listing Anthropic gave to 217 members in office on Nov. 26, 2026, up from 16 at the end of 2024](https://kevinnbass.github.io/frontier-ledger/analysis/members-reached.html)
+### [Donors listing Anthropic gave to 218 members in office on Nov. 26, 2026, up from 16 at the end of 2024](https://kevinnbass.github.io/frontier-ledger/analysis/members-reached.html)
 
 Question: How many members of Congress got gifts from people at Anthropic?
 
-The count rose from 16 members by Dec. 31, 2024 to 217 by Nov. 22, 2026. Net personal gifts to linked committees rose from $22,535 to $7,447,047.98.
+The count rose from 16 members by Dec. 31, 2024 to 218 by Nov. 22, 2026. Net personal gifts to linked committees rose from $22,535 to $7,453,215.29.
 
 - [members-reached-by-date](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.md): One year end or the last gift date, with net personal gifts to committees linked to members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.csv), 5 rows)
 
@@ -74,8 +74,8 @@ Question: How much did Anthropic employees give to Tim Scott’s fund?
 
 People who name Anthropic as their employer gave nine gifts to Tim Scott's joint fundraising committee from July 13, 2026 to Aug. 10, 2026. Five came on the first day.
 
-- Shows [contributions](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.csv), 2100 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
-- Shows [reports-by-bill](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.csv), 83 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md).
+- Shows [contributions](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.md): One entry of the contribution ledger: a gift, a share of a gift, a PAC disbursement, or a refund, void or reversal credited to one member. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/contributions.csv), 2108 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+- Shows [reports-by-bill](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.md): One lobbying report for Anthropic that names one bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/reports-by-bill.csv), 83 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 ### [Lisa Blunt Rochester’s campaign returned $35,000 to five donors](https://kevinnbass.github.io/frontier-ledger/analysis/blunt-rochester-refunds.html)
 
@@ -216,6 +216,18 @@ The study linked 21 Public First Action ad records to 20 members of Congress. It
 
 - [pfa-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/pfa-ads.md): One ad record linked to a member in the published study of the nonprofit Public First Action. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/pfa-ads.csv), 21 rows)
 
+### [After the election, Leading the Future’s AI committees held $28.9 million. Public First’s held $323,041.92](https://kevinnbass.github.io/frontier-ledger/analysis/what-the-ai-super-pacs-have-left.html)
+
+Question: How much money do the AI super PACs have left after the election?
+
+The sums are cash on Nov. 23, 2026, from the reports of three committees in the one group and three in the other. What the nonprofits that gave to AI committees hold now is not public.
+
+- [ai-committee-money-by-group](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-money-by-group.md): One group of AI political committees, with money in, out and left after the 2026 election. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-money-by-group.csv), 3 rows)
+- [ai-committee-cash](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-cash.md): One AI political committee, with what it took in, paid out and held after the 2026 election. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-cash.csv), 11 rows)
+- [ai-committee-payees](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-payees.md): One payee, by the name on the bill, that AI political committees paid for spending for or against candidates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-payees.csv), 45 rows)
+- [ai-committee-google-ads](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-google-ads.md): One advertiser account at Google of an AI political committee, or of a nonprofit that gave to one. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-google-ads.csv), 14 rows)
+- [ai-campaign-nonprofits](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-campaign-nonprofits.md): One of the two nonprofits that gave the AI political committees the most, with its first tax return. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-campaign-nonprofits.csv), 2 rows)
+
 ### [Donors listing Anthropic gave $343,550 to committees linked to seven of eight leaders of four committees](https://kevinnbass.github.io/frontier-ledger/analysis/eight-leaders.html)
 
 Question: Do leaders of four key committees have gifts from Anthropic employees?
@@ -263,7 +275,7 @@ That is 49 of 62 members found posting in 48 hours of December, and 250 of the 4
 
 Question: How many House Intelligence members got gifts from Anthropic employees?
 
-The gifts study puts that share at 48% on the Dec. 7, 2026 roster. The site’s later ledger shows 153 of 433 representatives on the Nov. 26, 2026 House roster, or 35%. That comparison includes the panel.
+The gifts study puts that share at 48% on the Dec. 7, 2026 roster. The site’s later ledger shows 154 of 433 representatives on the Nov. 26, 2026 House roster, or 36%. That comparison includes the panel.
 
 - [house-intelligence-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-gifts.md): One representative on the House Intelligence roster in the published gifts study. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-gifts.csv), 25 rows)
 - [house-intelligence-session-record](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-session-record.md): One official House account of the closed hearing with Jensen Huang. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-intelligence-session-record.csv), 3 rows)

@@ -2,9 +2,9 @@
 
 **[Open Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/)**
 
-Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source. The front page tells the story one point at a time, and each point opens its records. [Capitol Ledger](https://kevinnbass.github.io/frontier-ledger/#/congress) is the section on Congress.
+Public records on the money, the people and the rules around frontier AI companies in Washington, each line with its source. Start with [your state](https://kevinnbass.github.io/frontier-ledger/#/subject/states), [your member of Congress](https://kevinnbass.github.io/frontier-ledger/#/members) or [all findings](https://kevinnbass.github.io/frontier-ledger/#/analysis), sorted by subject.
 
-Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. Use the topic filters in Anthropic and its network to browse [28 analyses](https://kevinnbass.github.io/frontier-ledger/#/analysis). Both sections also offer short studies below the gallery. The [industry overview](https://kevinnbass.github.io/frontier-ledger/#/industry) compares personal giving by employer and separates it from company donations. Browse [congressional hearings](https://kevinnbass.github.io/frontier-ledger/#/analysis/hearings-in-the-record) by date and committee, with links to the original records.
+Search for a member of Congress by name, state or district. Open a contribution to see the amount, date, reported donor and filing references. The menu has eight subjects; each opens its findings and its records. The list of all findings holds the [28 analyses](https://kevinnbass.github.io/frontier-ledger/#/analysis) and every short study. The [industry overview](https://kevinnbass.github.io/frontier-ledger/#/industry) compares personal giving by employer and separates it from company donations. Browse [congressional hearings](https://kevinnbass.github.io/frontier-ledger/#/analysis/hearings-in-the-record) by date and committee, with links to the original records.
 
 [Find a candidate](https://kevinnbass.github.io/frontier-ledger/#/federal?view=candidates) by name, state, district, party or FEC ID. The directory lists direct campaign entries only. It keeps personal gifts and AnthroPAC payments apart. The PAC series covers members through Nov. 23, 2026. Blank PAC figures mean outside that source. Office and party reflect the Nov. 26, 2026 snapshot. See each profile for the signed entries and original filings.
 
@@ -16,11 +16,11 @@ Search for a member of Congress by name, state or district. Open a contribution 
 
 [Browse federal gifts](https://kevinnbass.github.io/frontier-ledger/#/federal) by giver, committee or line. The [gift study](https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/0f689c336143c80369e2b74cca0f3b345b7da8db/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record) counts personal gifts it links to Anthropic through donors’ reported work. On some lines in the study table, Anthropic appears under occupation, the name has a different spelling or both work fields are blank. The study covers gifts dated from Jan. 1, 2025, in reports received through Dec. 9, 2026. Each line links to the study and its FEC source.
 
-To reproduce the published total, add the signed amounts in `giving-lines.usd_counted` once across 3,227 gift lines and 171 adjustments. Only the study’s recorded adjustments count. The total still includes [a $512.83 gift](https://kevinnbass.github.io/frontier-ledger/#/gift/3343) that [ActBlue refunded in full](https://kevinnbass.github.io/frontier-ledger/#/methodology?check=actblue-checks&entry=SA11AI_772708038) on July 30, 2026. The member ledger overlaps the federal study. Keep the two totals separate.
+To reproduce the published total, add the signed amounts in `giving-lines.usd_counted` once across 3,228 gift lines and 172 adjustments. One of each is this site’s: since Dec. 27, 2026 they move a member’s $5,000 share of a joint gift to the member. The other adjustments are the study’s. The total still includes [a $512.83 gift](https://kevinnbass.github.io/frontier-ledger/#/gift/3343) that [ActBlue refunded in full](https://kevinnbass.github.io/frontier-ledger/#/methodology?check=actblue-checks&entry=SA11AI_772708038) on July 30, 2026. The member ledger overlaps the federal study. Keep the two totals separate.
 
 | Explore | What you can do |
 | --- | --- |
-| [Capitol Ledger](https://kevinnbass.github.io/frontier-ledger/#/congress) | Start here for Congress: totals by source, top recipients and funding by state. |
+| [Gifts to members of Congress](https://kevinnbass.github.io/frontier-ledger/#/congress) | Totals by source, top recipients and funding by state. |
 | [Government](https://kevinnbass.github.io/frontier-ledger/#/government) | See which people around Anthropic held federal posts, and follow dated events and lobbying reports. |
 | [People](https://kevinnbass.github.io/frontier-ledger/#/people) | Explore 215 profiles drawn from records on government, AI research and testing, grantmaking, lobbying and congressional staff. |
 | [Members](https://kevinnbass.github.io/frontier-ledger/#/members) | Compare profiles and follow contributions to campaign committees. |
@@ -35,7 +35,7 @@ To reproduce the published total, add the signed amounts in `giving-lines.usd_co
 | [Analysis](https://kevinnbass.github.io/frontier-ledger/#/analysis) | Explore how the picture changes by party, donor and fundraising channel. |
 | [Records](https://kevinnbass.github.io/frontier-ledger/#/ledger) | Filter individual entries and trace refunds and adjustments. |
 | [How returns were checked](https://kevinnbass.github.io/frontier-ledger/#/methodology?section=returns) | Compare disclosures, original receipts and returns. An exact receipt can remain uncertain even when a balance agrees. |
-| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 634 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
+| [Download data](https://kevinnbass.github.io/frontier-ledger/#/data) | Get 767 CSV tables, their field guide and a printable directory. The same tables are plain files for programs and AI tools. |
 
 The U.S.–China Economic and Security Review Commission’s [bulletin of October 7, 2020, page 3](https://www.uscc.gov/sites/default/files/2020-10/October_2020_Trade_Bulletin.pdf#page=3) explains “presumption of denial” in its discussion of SMIC. The [chip timeline](https://kevinnbass.github.io/frontier-ledger/#/chips) uses that account for context at E23 and E49. The phrase does not say how Commerce decided any individual application.
 

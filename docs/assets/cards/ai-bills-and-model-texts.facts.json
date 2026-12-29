@@ -1,14 +1,14 @@
 {
  "card": "ai-bills-and-model-texts",
  "files_read": {
-  "data/tables/ai-bill-model-text-matches.csv": "0fdead47a8f2e8d3e7b6a81a0e52a3322c4b98cf1d0db5deb527e81623cb66cc"
+  "data/tables/ai-bill-model-text-matches.csv": "73be4224e41a8ddf0b338efe16e0e432b63860c90b804dc2b31cc0e0686f1521"
  },
  "texts": [
   "AI bills and model texts",
-  "169 AI bills share wording with model texts. 42 came first",
-  "169",
-  "AI bills share a long passage with a model text",
-  "42",
+  "160 AI bills share passages with model texts. In 36, the bill came first",
+  "160",
+  "AI bills share a passage with a model text, once words from older laws are set aside",
+  "36",
   "of them are older than every model text they match",
   "Model text",
   "Published by",
@@ -16,7 +16,7 @@
   "Bill is older",
   "Online Civil Rights Act",
   "Lawyers’ Committee for Civil Rights Under Law",
-  "58",
+  "56",
   "13",
   "Model law on deepfakes in elections",
   "Public Citizen",
@@ -28,21 +28,21 @@
   "19",
   "Model Age-Appropriate Design Code",
   "Electronic Privacy Information Center",
-  "28",
   "21",
+  "16",
   "Model law on intimate deepfakes",
   "Public Citizen",
   "11",
   "5",
-  "A bill can match several texts.",
+  "A bill can match several texts. Amendments count with their bill.",
   "Published model texts and state and federal bill texts.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "all": {
-   "value": 169,
+   "value": 160,
    "format": "int",
-   "shown": "169",
+   "shown": "160",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "us-117-HR8152|online-civil-rights-act",
@@ -142,7 +142,6 @@
     "ms-2024-HB1689|model-law-on-deepfakes-in-elections",
     "ok-2025-SB894|model-law-on-deepfakes-in-elections",
     "ok-2026-SB894|model-law-on-deepfakes-in-elections",
-    "wa-20192020-SB6513|model-law-on-deepfakes-in-elections",
     "nh-2024-HB1596|model-law-on-deepfakes-in-elections",
     "nh-2025-HB630|model-law-on-deepfakes-in-elections",
     "hi-2024-HB1766|model-law-on-deepfakes-in-elections",
@@ -161,6 +160,7 @@
     "vt-20252026-S23|model-law-on-deepfakes-in-elections",
     "wa-20232024-HB1442|model-law-on-deepfakes-in-elections",
     "wa-20232024-SB5152|model-law-on-deepfakes-in-elections",
+    "wa-20192020-SB6513|model-law-on-deepfakes-in-elections",
     "wa-20212022-SB5242|model-law-on-deepfakes-in-elections",
     "wa-20212022-SB5817|model-law-on-deepfakes-in-elections",
     "mt-2025-SB25|model-law-on-deepfakes-in-elections",
@@ -225,9 +225,7 @@
     "ma-20252026-S2516|model-age-appropriate-design-code",
     "wi-20252026-AB1161|model-age-appropriate-design-code",
     "wi-20252026-SB978|model-age-appropriate-design-code",
-    "ca-20252026-AB1337|model-age-appropriate-design-code",
     "mi-20252026-SB760|model-age-appropriate-design-code",
-    "nc-20252026-HB462|model-age-appropriate-design-code",
     "ga-20252026-SB167|model-age-appropriate-design-code",
     "ma-20252026-H4746|model-age-appropriate-design-code",
     "ma-20232024-H4632|model-age-appropriate-design-code",
@@ -248,10 +246,6 @@
     "us-118-S3975|model-age-appropriate-design-code",
     "vt-20252026-H812|model-age-appropriate-design-code",
     "wa-20252026-HB1671|model-age-appropriate-design-code",
-    "ma-20232024-S2539|model-age-appropriate-design-code",
-    "ma-20252026-S301|model-age-appropriate-design-code",
-    "ma-20252026-S49|model-age-appropriate-design-code",
-    "ma-20252026-SD2355|model-age-appropriate-design-code",
     "us-117-HR9631|model-law-on-intimate-deepfakes",
     "us-118-HR3106|model-law-on-intimate-deepfakes",
     "us-119-HR1941|model-law-on-intimate-deepfakes",
@@ -319,9 +313,6 @@
     "wv-2025-SB170|stop-deepfake-csam-act",
     "wv-2026-HB5548|stop-deepfake-csam-act",
     "wv-2026-SB454|stop-deepfake-csam-act",
-    "ut-2025-HB452|ai-mental-health-transparency-and-accountability-act",
-    "pa-20252026-HB2100|ai-mental-health-transparency-and-accountability-act",
-    "ky-2026-HB641|ai-mental-health-transparency-and-accountability-act",
     "ut-2024-SB149|model-state-artificial-intelligence-act",
     "nc-20252026-SB747|model-state-artificial-intelligence-act",
     "in-2024-SB150|model-state-artificial-intelligence-act",
@@ -342,18 +333,19 @@
     "ia-20252026-HSB766|ai-clinical-services-act-alec",
     "id-2026-H945|ai-medical-services-act",
     "ia-20252026-HSB766|ai-medical-services-act",
+    "ut-2025-HB452|ai-mental-health-transparency-and-accountability-act",
+    "ky-2026-HB641|ai-mental-health-transparency-and-accountability-act",
     "wy-2026-HB102|model-state-ai-innovation-and-child-protection-act",
     "az-2026-HB2592|model-state-ai-innovation-and-child-protection-act",
-    "mt-2025-SB212|right-to-compute-act",
-    "sc-20252026-H4657|right-to-compute-act",
-    "az-2026-HB2592|model-state-ai-regulatory-reform-and-government-modernization-act"
+    "az-2026-HB2592|model-state-ai-regulatory-reform-and-government-modernization-act",
+    "mt-2025-SB212|right-to-compute-act"
    ],
    "arithmetic": "distinct bill_key over rows where {\"counted\": \"yes\"}"
   },
   "old": {
-   "value": 42,
+   "value": 36,
    "format": "int",
-   "shown": "42",
+   "shown": "36",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "us-117-HR8152|online-civil-rights-act",
@@ -374,9 +366,9 @@
     "us-118-HR5576|online-civil-rights-act",
     "ca-20232024-AB331|online-civil-rights-act",
     "sc-20232024-H4660|model-law-on-deepfakes-in-elections",
-    "wa-20192020-SB6513|model-law-on-deepfakes-in-elections",
     "wa-20232024-HB1442|model-law-on-deepfakes-in-elections",
     "wa-20232024-SB5152|model-law-on-deepfakes-in-elections",
+    "wa-20192020-SB6513|model-law-on-deepfakes-in-elections",
     "wa-20212022-SB5242|model-law-on-deepfakes-in-elections",
     "wa-20212022-SB5817|model-law-on-deepfakes-in-elections",
     "ny-20232024-A6319|people-first-chatbot-bill",
@@ -388,15 +380,9 @@
     "vt-20252026-S69|model-age-appropriate-design-code",
     "vt-20252026-H210|model-age-appropriate-design-code",
     "sc-20252026-S268|model-age-appropriate-design-code",
-    "ca-20252026-AB1337|model-age-appropriate-design-code",
-    "nc-20252026-HB462|model-age-appropriate-design-code",
     "ga-20252026-SB167|model-age-appropriate-design-code",
     "ny-20232024-A6319|model-age-appropriate-design-code",
     "us-117-HR8152|model-age-appropriate-design-code",
-    "ma-20232024-S2539|model-age-appropriate-design-code",
-    "ma-20252026-S301|model-age-appropriate-design-code",
-    "ma-20252026-S49|model-age-appropriate-design-code",
-    "ma-20252026-SD2355|model-age-appropriate-design-code",
     "us-117-HR9631|model-law-on-intimate-deepfakes",
     "us-118-HR3106|model-law-on-intimate-deepfakes",
     "us-118-S4409|model-law-on-intimate-deepfakes",
@@ -406,23 +392,22 @@
     "tn-20252026-HB1382|model-law-on-ai-in-health-coverage-decisions",
     "tn-20252026-SB1261|model-law-on-ai-in-health-coverage-decisions",
     "ca-20232024-SB1120|model-law-on-ai-in-health-coverage-decisions",
-    "ut-2025-HB452|ai-mental-health-transparency-and-accountability-act",
-    "pa-20252026-HB2100|ai-mental-health-transparency-and-accountability-act",
-    "ky-2026-HB641|ai-mental-health-transparency-and-accountability-act",
     "ut-2024-SB149|model-state-artificial-intelligence-act",
     "in-2024-SB150|model-state-artificial-intelligence-act",
     "fl-2025-SB794|model-act-on-insurers-use-of-ai-draft",
     "fl-2025-HB1433|model-act-on-insurers-use-of-ai-draft",
     "fl-2025-SB1740|model-act-on-insurers-use-of-ai-draft",
     "ny-20252026-A6767|safe-chat-act",
+    "ut-2025-HB452|ai-mental-health-transparency-and-accountability-act",
+    "ky-2026-HB641|ai-mental-health-transparency-and-accountability-act",
     "mt-2025-SB212|right-to-compute-act"
    ],
    "arithmetic": "distinct bill_key over rows where {\"counted\": \"yes\", \"bill_first\": \"yes\"}"
   },
   "new": {
-   "value": 53,
+   "value": 52,
    "format": "int",
-   "shown": "53",
+   "shown": "52",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "us-118-HR8858|online-civil-rights-act",
@@ -436,14 +421,13 @@
     "ri-2026-HB7767|online-civil-rights-act",
     "us-118-HR10092|online-civil-rights-act",
     "us-119-HR7110|online-civil-rights-act",
-    "ma-20252026-H5472|online-civil-rights-act",
-    "ma-20252026-H5479|online-civil-rights-act",
     "us-119-S4833|online-civil-rights-act",
     "ne-20252026-LB615|model-law-on-deepfakes-in-elections",
-    "de-20232024-HB316|model-law-on-deepfakes-in-elections",
+    "nh-2024-HB1596|model-law-on-deepfakes-in-elections",
     "nh-2025-HB630|model-law-on-deepfakes-in-elections",
     "hi-2024-HB1766|model-law-on-deepfakes-in-elections",
     "de-20232024-HB353|model-law-on-deepfakes-in-elections",
+    "ar-2025-HB1041|model-law-on-deepfakes-in-elections",
     "me-20252026-LD1690|model-law-on-deepfakes-in-elections",
     "vt-20252026-S23|model-law-on-deepfakes-in-elections",
     "mt-2025-SB25|model-law-on-deepfakes-in-elections",
@@ -489,9 +473,9 @@
    "arithmetic": "distinct bill_key over rows where {\"counted\": \"yes\", \"older\": \"The model text\", \"one_per_bill\": \"yes\"}"
   },
   "ocrn": {
-   "value": 58,
+   "value": 56,
    "format": "int",
-   "shown": "58",
+   "shown": "56",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "Online Civil Rights Act"
@@ -549,9 +533,9 @@
    "arithmetic": "column publisher of row 1 in the table's order"
   },
   "r1.text_bills": {
-   "value": "58",
+   "value": "56",
    "format": "raw",
-   "shown": "58",
+   "shown": "56",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "Online Civil Rights Act"
@@ -669,9 +653,9 @@
    "arithmetic": "column publisher of row 4 in the table's order"
   },
   "r4.text_bills": {
-   "value": "28",
+   "value": "21",
    "format": "raw",
-   "shown": "28",
+   "shown": "21",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "Model Age-Appropriate Design Code"
@@ -679,9 +663,9 @@
    "arithmetic": "column text_bills of row 4 in the table's order"
   },
   "r4.text_bill_older": {
-   "value": "21",
+   "value": "16",
    "format": "raw",
-   "shown": "21",
+   "shown": "16",
    "source": "ai-bill-model-text-matches",
    "rows": [
     "Model Age-Appropriate Design Code"

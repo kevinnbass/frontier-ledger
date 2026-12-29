@@ -27,12 +27,12 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | company_key | id | Key of the company, as in member-ai-trades-by-company. |
 | company | string | Company on the fixed list of member-ai-trades. |
 | kind | string | Kind of company on that list. |
-| members | integer | House members whose report lists it at the end of 2025. |
-| members_electronic | integer | The same, in the 395 electronic reports alone. For comparison with companies off the list: in these reports Procter & Gamble is listed by 35 members and JPMorgan Chase by 31. |
+| members | integer | Minimum reports listing shares, options or restricted stock units, including family interests at year end. |
+| members_electronic | integer | Minimum in the 395 electronic reports alone, in these reports Procter & Gamble is listed by 35 members and JPMorgan Chase by 31 counting common stock only. |
 | lines | integer | Lines in the reports. |
 | lines_spouse_or_child | integer | Lines with a spouse or dependent child as the owner. |
-| lines_joint | integer | Lines with joint ownership. |
-| lines_not_stated | integer | Lines that leave the owner blank. |
+| lines_joint | integer | Rows counted as joint, including one Microsoft row classified from the account heading. |
+| lines_not_stated | integer | Rows without an assigned owner. One more blank Microsoft row is classified from its joint account. |
 
 ## Rows
 

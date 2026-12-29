@@ -29,7 +29,7 @@ All 8 rows.
 
 | kind | members_with_answer | members_present | members_no_race |
 | --- | --- | --- | --- |
-| employee_gifts | 533 | 217 | 0 |
+| employee_gifts | 533 | 218 | 0 |
 | anthropac | 533 | 88 | 0 |
 | lobbyists | 533 | 230 | 0 |
 | lobbied_bills | 533 | 264 | 0 |

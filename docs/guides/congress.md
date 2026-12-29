@@ -2,7 +2,7 @@
 
 > How it voted, what its bills say, who testified, and what members own, trade and spend.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 44 short analyses, each with the tables behind it. This guide lists 89 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 49 short analyses, each with the tables behind it. This guide lists 105 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -36,11 +36,11 @@ Unanimous consent is the Senate’s shortcut: a senator asks to take up or pass 
 - [senate-consent-requests](https://kevinnbass.github.io/frontier-ledger/data/tables/senate-consent-requests.md): One request on the Senate floor since 2023 to take up or pass an AI bill, or a bill near the subject, by unanimous consent, with the answer. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/senate-consent-requests.csv), 26 rows)
 - [senate-ai-bills-refused](https://kevinnbass.github.io/frontier-ledger/data/tables/senate-ai-bills-refused.md): One AI bill that an objection stopped on the Senate floor since 2023, with what happened since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/senate-ai-bills-refused.csv), 8 rows)
 
-### [House members filed at least 43 AI amendments to the 2027 defense bill. Nine were let onto the floor](https://kevinnbass.github.io/frontier-ledger/analysis/ai-amendments-to-the-defense-bill.html)
+### [House members filed at least 43 AI amendments to the 2027 defense bill. At least nine were let onto the floor](https://kevinnbass.github.io/frontier-ledger/analysis/ai-amendments-to-the-defense-bill.html)
 
 Question: What happened to the AI amendments to the defense bill?
 
-The House Rules Committee picks which ones may come before the whole House. It let through 21% of the AI amendments and 23% of those on all subjects (320 of 1,400). The Senate has not taken up its own defense bill for 2027, so none of the 886 amendments filed to it has had a vote, among them at least 25 about AI.
+The House Rules Committee picks which amendments may come before the whole House. It let through 21% of the AI amendments found, against 23% of those on all subjects (320 of 1,400). The Senate has not taken up its own defense bill for 2027. At least 25 of the 886 amendments filed to it are about AI.
 
 - [defense-bill-house-ai-amendments](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-bill-house-ai-amendments.md): One amendment to the yearly House defense bill whose summary names AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-bill-house-ai-amendments.csv), 123 rows)
 - [defense-bill-amendments-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-bill-amendments-by-year.md): One yearly House defense bill, with the amendments filed and let onto the floor. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-bill-amendments-by-year.csv), 8 rows)
@@ -65,23 +65,23 @@ A program searched every printed bill and resolution of seven Congresses. The hi
 - [ai-chip-bills-by-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-by-congress.md): One two-year Congress, with its AI bills by sponsor and result, its export control bills, and all bills and resolutions introduced. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-by-congress.csv), 7 rows)
 - [ai-chip-bills-since-2013](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-since-2013.md): One bill or resolution in Congress since 2013 with a provision on AI or on export controls. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bills-since-2013.csv), 1188 rows)
 
-### [This Congress wrote 515 AI bills: seven became law, five await a signature, 500 end on Jan. 3, 2027](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-ending-in-january.html)
+### [500 of 515 AI bills and resolutions are unfinished and die if they do not pass by Jan. 3, 2027](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-ending-in-january.html)
 
 Question: What happens to unfinished AI bills when this Congress ends?
 
-A bill that is not finished when a Congress ends is dead. The next Congress has to start it again from the first step. Unfinished bills are counted as of Dec. 23, 2026, laws and waiting bills as of Dec. 24, 2026. A few bills could still pass before the last day. The other three of the 515 are resolutions that one chamber agreed to, which cannot become law.
+A bill that is not finished when a Congress ends is dead, and the next Congress has to start it again. The unfinished ones are counted as of Dec. 23, 2026, and a few could still pass before the last day. By Dec. 24, 2026, seven had become law, five awaited a signature and three resolutions had been agreed to.
 
 - [congress-bills-by-result](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-bills-by-result.md): One Congress, with either its AI bills or all its bills, by how far they got. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-bills-by-result.csv), 4 rows)
 - [ai-bills-at-the-end](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-at-the-end.md): One AI bill or resolution of the 118th or 119th Congress, with how far it got and whether it came back. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-at-the-end.csv), 783 rows)
 
-### [At least 44 AI bills and resolutions came after the 2026 election. 41 are unfinished](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-written-after-the-election.html)
+### [At least 44 AI bills and resolutions came after the 2026 election. 41 were unfinished on Dec. 24, 2026](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-written-after-the-election.html)
 
 Question: How many AI bills has Congress written since the election?
 
-A Congress lasts two years. A bill that is unfinished on its last day is dead, and the next Congress has to start it again from the first step. Of the 515 AI bills and resolutions on this site’s list for this Congress, 44 were introduced after the election of Nov. 3, 2026. By Dec. 24, 2026, 41 of the 44 were unfinished.
+A bill that is unfinished when a Congress ends is dead, and the next one has to start it again. Of the 515 AI bills and resolutions on this site’s list for this Congress, 44 were introduced after the election of Nov. 3, 2026. The list can miss bills whose text was not out yet.
 
 - [ai-bills-after-the-election](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election.md): One AI bill or resolution introduced after the election of 2026, 2024 or 2022, with its sponsor and what became of it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election.csv), 78 rows)
-- [ai-bills-after-the-election-by-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election-by-congress.md): One Congress, with its AI bills and how many were introduced after the election. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election-by-congress.csv), 3 rows)
+- [ai-bills-after-the-election-by-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election-by-congress.md): One Congress with its listed AI bills and resolutions and how many came after the election. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election-by-congress.csv), 3 rows)
 - [ai-bills-after-the-election-by-title](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election-by-title.md): One bill of the 119th Congress introduced after the election that names AI in an official title and is not on the site’s list of AI bills. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-after-the-election-by-title.csv), 16 rows)
 
 ### [Of the House AI task force’s 85 recommendations, at least 33 have a law on the same subject](https://kevinnbass.github.io/frontier-ledger/analysis/what-became-of-the-house-ai-plan.html)
@@ -95,14 +95,14 @@ For 28 of the 33, the law reaches one department or field of a wider subject. An
 - [house-ai-task-force-members](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-task-force-members.md): One member of the House AI task force of 2024, and whether the member is on the House Clerk’s list for the next Congress. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-task-force-members.csv), 24 rows)
 - [house-ai-caucus-leaders](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-caucus-leaders.md): One leader of a House caucus with AI in its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-caucus-leaders.csv), 7 rows)
 
-### [At least 141 of the 252 AI bills that died in January 2025 were introduced again. Three proposals are law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-that-come-back.html)
+### [At least 141 of 252 AI bills that died in January 2025 were introduced again. Three proposals are law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-that-come-back.html)
 
 Question: Do AI bills that die in Congress come back?
 
-A Congress lasts two years, and a bill that is unfinished at its end is dead. In the next Congress any member can introduce it again. At least 56% of the AI bills that ended on Jan. 3, 2025 came back in this way. Counted by computer alone, without reading the bills, it is 54% for AI bills and 55% for bills on all subjects.
+A bill that is unfinished when a Congress ends is dead, but any member can introduce it again in the next one. At least 56% of the AI bills that ended on Jan. 3, 2025 came back this way, with yearly bills left out. Counted by computer alone, it is 54% for AI bills and 55% for bills on all subjects.
 
 - [returned-bills-by-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/returned-bills-by-congress.md): One Congress that ended, with either its AI bills or all its House and Senate bills, and how many came back. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/returned-bills-by-congress.csv), 8 rows)
-- [ai-bill-families](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-families.md): One proposal on AI with all its bills in two or more Congresses. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-families.csv), 135 rows)
+- [ai-bill-families](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-families.md): One proposal with bills traced from its first AI listing over two or more Congresses. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-families.csv), 135 rows)
 - [ai-bills-introduced-again](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-introduced-again.md): One bill on AI that ended with its Congress, paired with one bill of the next Congress that brought it back. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-introduced-again.csv), 324 rows)
 
 ### [500 of 533 voting members of Congress have signed a bill with AI provisions in this Congress](https://kevinnbass.github.io/frontier-ledger/analysis/members-behind-ai-bills.html)
@@ -113,22 +113,31 @@ To sign means to introduce a bill or resolution as its sponsor or to join it as 
 
 - [ai-chip-bill-members](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bill-members.md): One member of Congress, past or present, who signed at least one AI or export control bill since 2013. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-bill-members.csv), 985 rows)
 
-### [At least 178 of 405 AI bills in this Congress have a named supporter. At least 18 have a named opponent](https://kevinnbass.github.io/frontier-ledger/analysis/who-backs-ai-bills-in-congress.html)
+### [At least 176 of 405 AI measures in Congress have a named supporter. At least 17 have a named opponent](https://kevinnbass.github.io/frontier-ledger/analysis/who-backs-ai-bills-in-congress.html)
 
-Question: How many AI bills in Congress have a named supporter or opponent?
+Question: Who backs the AI bills in Congress?
 
-Another 23 bills have groups quoted with praise, but none that says it supports the bill. For 151 more, a release was found that names no group in favor. For 53, this search found no release. None found does not mean that there is none.
+Another 23 have groups quoted with praise, but none that says it supports the bill. For 156 more, a release was found that names no group in favor. For 50, no release was matched. The search can miss names.
 
-- [congress-ai-bill-groups](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-groups.md): One organization that supports at least three AI bills of the 119th Congress or opposes one. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-groups.csv), 409 rows)
-- [congress-ai-bill-backers](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-backers.md): One AI bill of the 119th Congress, with the number of organizations that support, praise or oppose it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-backers.csv), 405 rows)
+- [congress-ai-bill-groups](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-groups.md): One organization that supports at least three AI bills of the 119th Congress or opposes one. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-groups.csv), 414 rows)
+- [congress-ai-bill-backers](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-backers.md): One AI measure, with groups found supporting, praising or opposing a version. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-ai-bill-backers.csv), 405 rows)
 
-### [The last six defense laws hold 73 sections on AI. The bills for fiscal 2027 are stuck in Congress](https://kevinnbass.github.io/frontier-ledger/analysis/ai-in-the-defense-law.html)
+### [At least 170 requests by Congress for AI-related reports or briefings: of 44 due in writing, none found online](https://kevinnbass.github.io/frontier-ledger/analysis/ai-reports-congress-ordered.html)
 
-Question: How many parts of the yearly defense laws are about AI?
+Question: Which AI reports did Congress ask agencies for, and were they published?
 
-Congress passes a defense law every year, and it also carries orders for other agencies. On Dec. 16, 2026 the House voted down its latest bill for fiscal 2027, and on Dec. 20, 2026 a vote to take up the Senate’s own bill failed. This is how things stood on Dec. 24, 2026.
+AI is the subject of most of these requests and one part of the others. They stand in defense laws and in committee papers on spending bills for fiscal 2025 to 2027. The search was made on Dec. 26, 2026. A paper that was not found may still have reached Congress.
 
-- [defense-law-ai-texts](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-law-ai-texts.md): One yearly defense law or bill, with the number of its sections on AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-law-ai-texts.csv), 9 rows)
+- [ai-reports-ordered-by-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-reports-ordered-by-congress.md): One request to an agency for a report, briefing, plan or update on AI, in a defense law or a spending committee’s report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-reports-ordered-by-congress.csv), 170 rows)
+- [fiscal-2027-bills-and-ai-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/fiscal-2027-bills-and-ai-reports.md): One bill on spending or defense policy for fiscal 2027. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/fiscal-2027-bills-and-ai-reports.csv), 16 rows)
+
+### [The last six defense laws have 73 sections with AI in the heading](https://kevinnbass.github.io/frontier-ledger/analysis/ai-in-the-defense-law.html)
+
+Question: How much of the yearly defense laws is about AI?
+
+Congress passes a defense law every year. The one for fiscal 2027 is not done: on Dec. 16, 2026 the House voted down its latest bill, and on Dec. 20, 2026 a Senate vote to end debate on taking up its own bill fell short. This is how things stood on Dec. 24, 2026.
+
+- [defense-law-ai-texts](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-law-ai-texts.md): One yearly defense law or bill, with the number of its sections with AI in the heading. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-law-ai-texts.csv), 9 rows)
 - [defense-law-ai-sections](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-law-ai-sections.md): One section with AI in its heading, in a yearly defense law or in one of three bills for fiscal 2027. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/defense-law-ai-sections.csv), 130 rows)
 
 ### [The FRONTIER Act would generally give frontier AI developers 72 hours to report critical safety incidents](https://kevinnbass.github.io/frontier-ledger/analysis/frontier-act-beside-framework.html)
@@ -141,7 +150,7 @@ Anthropic’s June 2026 Advanced AI Framework proposes a general reporting deadl
 
 ### [24% of the FRONTIER Act’s eight-word phrases also stand in Rep. Obernolte’s June discussion draft](https://kevinnbass.github.io/frontier-ledger/analysis/frontier-act-shared-wording.html)
 
-Question: Which earlier texts share wording with the FRONTIER Act?
+Question: Which texts share wording with the FRONTIER Act?
 
 For two proposals that Anthropic published, the figures are 0.16% and none. Shared wording shows no authorship, and different wording does not show that nobody was consulted.
 
@@ -164,15 +173,15 @@ None of them has become law, and two have been approved by a committee. Data cen
 
 - [data-center-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-bills.md): One bill of the 119th Congress that names data centers in a title or official summary, from status files of Dec. 23, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-bills.csv), 79 rows)
 
-### [Members of Congress spoke of data centers in 143 floor speeches in 2026, up from 70 the year before](https://kevinnbass.github.io/frontier-ledger/analysis/data-centers-in-congress-speeches.html)
+### [Data centers came up in 143 floor speeches in Congress in 2026, up from 70 the year before](https://kevinnbass.github.io/frontier-ledger/analysis/data-centers-in-congress-speeches.html)
 
-Question: How often do members of Congress speak about data centers?
+Question: How often do data centers come up on the floor of Congress?
 
 The 143 speeches are 1.5% of all 9,694 floor speeches in 2026. In 2024 there were 15, and in 2023 only one. Of the 143 speeches in 2026, 101 were given in September or later. The count runs to Dec. 21, 2026.
 
-- [data-center-speeches-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-year.md): One year of the Congressional Record, with the floor speeches that speak of data centers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-year.csv), 4 rows)
+- [data-center-speeches-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-year.md): One year of the Congressional Record, with the floor speeches containing the search terms. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-year.csv), 4 rows)
 - [data-center-speeches-by-topic](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-topic.md): One topic that members tied to data centers in floor speeches since January 2023. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-topic.csv), 8 rows)
-- [data-center-speeches](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches.md): One speech or statement by a member of Congress that speaks of data centers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches.csv), 234 rows)
+- [data-center-speeches](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches.md): One speech or statement by a member of Congress containing the search terms. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches.csv), 234 rows)
 
 ### [21 of 259 Democrats and 1 of 271 Republicans sponsored or cosponsored a data center pause bill](https://kevinnbass.github.io/frontier-ledger/analysis/pause-bills-by-party.html)
 
@@ -282,14 +291,56 @@ The records name a witness from Anthropic or Nvidia at eight hearings. This inde
 
 - [hearings](https://kevinnbass.github.io/frontier-ledger/data/tables/hearings.md): One selected congressional hearing or meeting with an official record or calendar entry. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/hearings.csv), 37 rows)
 
-### [After the election, Democrats take over all 18 main committees on AI law](https://kevinnbass.github.io/frontier-ledger/analysis/who-will-run-the-ai-committees.html)
+### [AI is named in 477 of 1,156 congressional hearings printed for 2025-26 (41%), up from 2% in 2015-16](https://kevinnbass.github.io/frontier-ledger/analysis/ai-in-congress-hearings.html)
+
+Question: How often does AI come up in hearings of Congress?
+
+The words artificial intelligence stand somewhere in the printed record of these hearings. The newest one was held on Dec. 9, 2026. The collection was read on Dec. 26, 2026, and many recent hearings are not printed yet.
+
+- [ai-in-hearings-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-in-hearings-by-year.md): One year of printed congressional hearings, with the number that name AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-in-hearings-by-year.csv), 12 rows)
+- [ai-companies-in-hearings](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-companies-in-hearings.md): One of ten companies, with the hearings since 2023 that name AI and the company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-companies-in-hearings.csv), 10 rows)
+- [ai-in-hearings-by-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-in-hearings-by-committee.md): One committee, with its printed hearings and those that name AI, since 2023 and before. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-in-hearings-by-committee.csv), 45 rows)
+- [hearings-that-name-ai](https://kevinnbass.github.io/frontier-ledger/data/tables/hearings-that-name-ai.md): One printed hearing since 2015 that names AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/hearings-that-name-ai.csv), 2434 rows)
+
+### [At least 19 members of Congress told a hearing what a chatbot had answered, written or drawn for them](https://kevinnbass.github.io/frontier-ledger/analysis/what-chatbots-told-congress.html)
+
+Question: Which members of Congress told a hearing what a chatbot had said?
+
+They are 12 House members, a delegate among them, and 7 senators: 11 Republicans, 7 Democrats and one independent. They spoke at 27 hearings. The search covers hearings held from Nov. 1, 2022, through Dec. 9, 2026, as far as they are printed.
+
+- [chatbots-in-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/chatbots-in-congress.md): One speaker in one hearing or speech, with the chatbot, what it was asked for and the printed words. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/chatbots-in-congress.csv), 61 rows)
+
+### [At least 105 of 143 hearings on AI or chips since 2023 can be read in the official printed record](https://kevinnbass.github.io/frontier-ledger/analysis/what-is-missing-from-ai-hearing-records.html)
+
+Question: Can I read what was said at the AI hearings in Congress?
+
+For 11 more, the House has posted a transcript. For the other 27, this site found neither. The hearings ran through Dec. 10, 2026, and the search was made on Dec. 26, 2026.
+
+- [ai-hearing-record-kinds](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-record-kinds.md): One kind of official text, with the number of hearings on AI or chips. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-record-kinds.csv), 3 rows)
+- [ai-hearing-records](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-records.md): One hearing on AI or chips since 2023, with its printed record or House transcript. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-records.csv), 143 rows)
+- [ai-hearing-record-pace](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-record-pace.md): One group of hearings from 2023 through 2025, in all or in one chamber, with the time to the printed record. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-record-pace.csv), 6 rows)
+- [ai-hearing-records-by-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-records-by-committee.md): One committee, with the printed records of its AI hearings and of its others. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-hearing-records-by-committee.csv), 28 rows)
+
+### [Asked about foreign governments, 22 of 161 House AI witness forms describe customers or payments; 115 say none](https://kevinnbass.github.io/frontier-ledger/analysis/foreign-money-in-ai-witness-forms.html)
+
+Question: What do witnesses at House AI hearings say about foreign government money?
+
+The House asks its witnesses about money from foreign governments. This site read every form posted for the 48 House hearings on AI from Feb. 12, 2025, through Dec. 10, 2026.
+
+- [ai-witness-answers](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-answers.md): One kind of answer, with the number of forms that give it on foreign and on federal money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-answers.csv), 5 rows)
+- [ai-witness-forms](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-forms.md): One witness at one House hearing on AI since January 2025, with the answers on foreign and federal money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-forms.csv), 175 rows)
+- [ai-witness-foreign-payers](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-foreign-payers.md): One payer that a witness names in the answer on foreign governments. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-foreign-payers.csv), 23 rows)
+- [ai-witness-forms-by-hearing](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-forms-by-hearing.md): One House hearing on AI since January 2025, with the forms posted and how they answer. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-forms-by-hearing.csv), 48 rows)
+- [ai-witness-form-rule](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-form-rule.md): One passage of the House rule on what witnesses disclose, or one question of a committee’s form. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-witness-form-rule.csv), 4 rows)
+
+### [Democrats pick new chairs for all 18 main committees on AI and spending](https://kevinnbass.github.io/frontier-ledger/analysis/who-will-run-the-ai-committees.html)
 
 Question: Who will lead the committees on AI in the new Congress?
 
-Democrats won both chambers, so every chair passes to them or, on one committee, to an independent who sits with them. The new chairs were chosen by their party, in lists published on Dec. 10, 2026 and Dec. 16, 2026. The chambers vote in January. People at Anthropic gave to nine of the new chairs and to nine of the old ones, or to 10 and 11 when joint fundraising is counted in full.
+Democrats won both chambers. They chose Democrats for every chair but one, which goes to Bernie Sanders, an independent who sits with them. The lists came out on Dec. 10, 2026 and Dec. 16, 2026, and the chambers still have to act on them. People at Anthropic gave to nine of the new chairs and to nine of the old ones, or to 10 and 11 when joint fundraising is counted in full.
 
-- [ai-committee-chairs-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-2027.md): One congressional committee that gets many AI bills or writes the spending bills, with its old and its next chair. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-2027.csv), 18 rows)
-- [ai-committee-chairs-compared](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-compared.md): One group of members, such as the next chairs or all voting members, with gifts and AI bills signed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-compared.csv), 5 rows)
+- [ai-committee-chairs-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-2027.md): One congressional committee listed often in the sample of AI bills and resolutions or writes the spending bills, with its old and its next chair. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-2027.csv), 18 rows)
+- [ai-committee-chairs-compared](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-compared.md): One group of members, such as the next chairs or the Nov. 26, 2026 voting members in the ledger, with gifts and AI bills and resolutions signed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-committee-chairs-compared.csv), 5 rows)
 
 ### [At least 55 of 118 new members of Congress named AI on campaign sites, and at least 58 named data centers](https://kevinnbass.github.io/frontier-ledger/analysis/new-members-on-ai.html)
 
@@ -322,15 +373,15 @@ Of the 136 letters found that ask about AI, Meta got 58, Google 55 and OpenAI 48
 - [ai-letter-search-test](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-letter-search-test.md): One member, or all three, with the letters that the first search had and those added later. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-letter-search-test.csv), 4 rows)
 - [ai-letters-set-apart](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-letters-set-apart.md): One letter that was looked at and is not counted, with the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-letters-set-apart.csv), 20 rows)
 
-### [Congress’s researchers began 32 reports on AI, chips and data centers in 2026 and 16 the year before](https://kevinnbass.github.io/frontier-ledger/analysis/what-congress-experts-write-on-ai.html)
+### [Congress’s researchers wrote 32 new reports on AI, chips and data centers in 2026, up from 16 the year before](https://kevinnbass.github.io/frontier-ledger/analysis/what-congress-experts-write-on-ai.html)
 
-Question: How many reports on AI, chips and data centers do Congress’s researchers write?
+Question: How many reports on AI do Congress’s own researchers write?
 
-The count runs from 2021 to Dec. 23, 2026: 76 reports, each counted once, in the year of its first version. Another office of Congress estimates what bills would cost. This site found its estimate for 43 of the 73 bills with AI in their text that got past a committee.
+The count runs from 2021 to Dec. 23, 2026: 76 reports, each counted once, in the year of the oldest version in a public copy. Another office of Congress estimates what bills would cost. The files show an estimate for 43 of the 73 AI and automation bills that got past a committee or a chamber.
 
 - [crs-ai-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/crs-ai-reports.md): One report of the Congressional Research Service whose title was read. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/crs-ai-reports.csv), 97 rows)
-- [crs-ai-reports-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/crs-ai-reports-by-year.md): One year in which counted reports began. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/crs-ai-reports-by-year.csv), 6 rows)
-- [ai-bill-cost-estimates](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-cost-estimates.md): One bill of the 119th Congress with AI in its text that got past a committee, yearly bills and resolutions left out. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-cost-estimates.csv), 73 rows)
+- [crs-ai-reports-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/crs-ai-reports-by-year.md): Year of the oldest saved version. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/crs-ai-reports-by-year.csv), 6 rows)
+- [ai-bill-cost-estimates](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-cost-estimates.md): One bill of the 119th Congress on the site list, including automation, approved in committee or on the floor, yearly bills and resolutions left out. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-cost-estimates.csv), 73 rows)
 
 ### [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](https://kevinnbass.github.io/frontier-ledger/analysis/slotkin-ai-committee.html)
 
@@ -349,15 +400,15 @@ Reports filed from Jan. 1, 2023 that could be read list 5,073 trades in 31 compa
 - [member-ai-trades-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-company.md): One company on the fixed list of AI and chip companies, with its reported trades. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-company.csv), 33 rows)
 - [member-ai-trades-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-member.md): One sitting member who reported a trade in a listed AI or chip company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/member-ai-trades-by-member.csv), 103 rows)
 
-### [At least 104 of 424 House members listed stock in AI or chip companies at the end of 2025](https://kevinnbass.github.io/frontier-ledger/analysis/house-members-ai-shares.html)
+### [At least 104 of 424 House members reported AI or chip stock for 2025, their own or their family’s](https://kevinnbass.github.io/frontier-ledger/analysis/house-members-ai-shares.html)
 
-Question: How many House members own AI stocks?
+Question: How many House members report AI stocks?
 
-That is 25%. Counting every publicly traded company, whatever its business, 175 members or 41% listed shares. Funds are left out, though an index fund can hold the same companies.
+That is 25%. The reports cover the member, the spouse and dependent children, and options and stock units count too. Counting every publicly traded company, at least 175 members, or 41%, reported holdings. Funds are left out, though an index fund can hold the same companies.
 
 - [house-members-ai-shares-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares-by-company.md): One company on the fixed list of AI and chip companies, with the House members who listed it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares-by-company.csv), 33 rows)
 - [house-members-ai-shares-by-member](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares-by-member.md): One voting House member, with the annual report for 2025 that was read. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares-by-member.csv), 433 rows)
-- [house-members-ai-shares](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares.md): One holding of shares, options or stock units in a listed AI or chip company in a House member’s report for 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares.csv), 946 rows)
+- [house-members-ai-shares](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares.md): One reported row of shares, options or stock units in a listed AI or chip company in a House member’s report for 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-members-ai-shares.csv), 946 rows)
 
 ### [68 of 339 members who sat on AI-related committees reported AI stock trades; so did 32 of the 194 others](https://kevinnbass.github.io/frontier-ledger/analysis/ai-stock-trades-by-committee.html)
 
@@ -378,14 +429,14 @@ One report, filed on Dec. 22, 2026, holds 524 of them. With it, 18.2% of 5,073 t
 - [late-ai-stock-reports-by-group](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports-by-group.md): One group of trades, such as a chamber, a year or a length of delay. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports-by-group.csv), 13 rows)
 - [late-ai-stock-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports.md): One trade in a listed AI or chip company first reported more than 45 days after it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/late-ai-stock-reports.csv), 923 rows)
 
-### [Technology sponsors have paid for 541 House trips since 2023, 518 of them by staff](https://kevinnbass.github.io/frontier-ledger/analysis/technology-paid-trips.html)
+### [Technology sponsors have paid for at least 541 House trips since 2023, 518 of them by staff](https://kevinnbass.github.io/frontier-ledger/analysis/technology-paid-trips.html)
 
 Question: Do tech groups pay for trips by members of Congress and their staff?
 
-The biggest draw was CES, the electronics trade show in Las Vegas, with 169 trips. In all, technology sponsors paid for 7.7% of the 6,999 privately paid House trips that began in 2023 or later.
+The biggest draw was CES, the electronics trade show in Las Vegas, with 169 trips. In all, technology sponsors paid for 7.7% of the 6,997 privately paid House trips found since 2023.
 
 - [house-technology-trips](https://kevinnbass.github.io/frontier-ledger/data/tables/house-technology-trips.md): One trip of a House member or staff member since 2023 that a technology sponsor paid for. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-technology-trips.csv), 541 rows)
-- [house-trip-sponsors](https://kevinnbass.github.io/frontier-ledger/data/tables/house-trip-sponsors.md): One sponsor of House trips since 2023: every technology sponsor counted, the largest of all kinds, and those near the line. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-trip-sponsors.csv), 41 rows)
+- [house-trip-sponsors](https://kevinnbass.github.io/frontier-ledger/data/tables/house-trip-sponsors.md): One sponsor or program grouping for House trips since 2023: every technology sponsor counted, the largest of all kinds, and those near the line. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-trip-sponsors.csv), 41 rows)
 - [house-trip-names](https://kevinnbass.github.io/frontier-ledger/data/tables/house-trip-names.md): One AI company or AI group named in the form of one trip that a technology sponsor paid for. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-trip-names.csv), 703 rows)
 
 ### [109 House members’ offices have bought ChatGPT, Claude or Grok; the House paid $2.9 million for Copilot](https://kevinnbass.github.io/frontier-ledger/analysis/house-offices-buy-ai.html)
@@ -397,13 +448,13 @@ House offices of all kinds paid $235,006.35 for ChatGPT, Claude and Grok from Ap
 - [house-ai-by-quarter](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-by-quarter.md): One quarter of the House’s spending report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-by-quarter.csv), 14 rows)
 - [house-ai-offices](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-offices.md): One House office that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-offices.csv), 135 rows)
 
-### [House members asked for 55 AI projects by name. Spending bills in the House hold them all, for $57.2 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-projects-members-asked-for.html)
+### [House members asked for 54 projects with AI in the name. House spending bills hold them all, for $56.1 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-projects-members-asked-for.html)
 
 Question: How much money is in the House spending bills for AI projects?
 
-These are bills, not law, and nothing has been paid. A House committee approved the two bills that hold the AI projects. As of Dec. 24, 2026, no version passed by the full House was posted. Each project is money for one named recipient, most often a college.
+These are bills, not law. A House committee approved the two bills that hold the projects. Each project is money for one named recipient, most often a college.
 
-- [ai-projects-asked-for](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-projects-asked-for.md): One project with AI in its name that members of Congress asked for in the spending bills of fiscal 2026 or 2027. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-projects-asked-for.csv), 78 rows)
+- [ai-projects-asked-for](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-projects-asked-for.md): One project with AI in its name that members of Congress asked for in the spending bills of fiscal 2026 or 2027. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-projects-asked-for.csv), 77 rows)
 - [house-project-requests-by-party](https://kevinnbass.github.io/frontier-ledger/data/tables/house-project-requests-by-party.md): One party in one budget year, with its requests for projects of all kinds and for AI projects. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-project-requests-by-party.csv), 6 rows)
 
 ## Other subjects

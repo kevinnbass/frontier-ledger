@@ -1,22 +1,22 @@
 {
  "card": "technology-paid-trips",
  "files_read": {
-  "data/tables/house-technology-trips.csv": "51371b9abc5c0e0b68c427b3af3a896d6d88e8f494ed0c0d10c64ba838e94ec8",
-  "data/tables/house-trip-sponsors.csv": "440d03b8b1016796cfbe93b57b1aa236e332b865ef53a676223ac6e6b554f6fb"
+  "data/tables/house-technology-trips.csv": "74b49ab71ff52ba9bfc0f3b394812d8b3d2ae390435e355e01c20d56e849752a",
+  "data/tables/house-trip-sponsors.csv": "c58026d6aa3c2fc7107ac0897a4f7386bb6bd286789767c4ca00929e5a593cc8"
  },
  "texts": [
   "Who pays for House trips",
-  "Technology sponsors have paid for 541 House trips since 2023",
+  "Technology sponsors have paid for at least 541 House trips since 2023",
   "541",
-  "trips by House members and staff. Staff took 518 of them",
-  "Sponsors with the most trips",
+  "trips by House members and staff. Staff took 518 of them.",
+  "Sponsors with the most trips found",
   "Consumer Technology Association, CES show",
   "169",
   "Stanford, AI and technology programs",
   "66",
   "Information Technology and Innovation Foundation",
   "52",
-  "Software.org, software trade group",
+  "Software.org, the BSA Foundation",
   "45",
   "MIT, seminars on AI",
   "39",
@@ -1950,9 +1950,9 @@
    "arithmetic": "sum of trips over rows where {\"sponsor\": \"Information Technology and Innovation Foundation\"}"
   },
   "bar4.label": {
-   "value": "Software.org, software trade group",
+   "value": "Software.org, the BSA Foundation",
    "format": "raw",
-   "shown": "Software.org, software trade group",
+   "shown": "Software.org, the BSA Foundation",
    "source": "house-trip-sponsors",
    "rows": [
     "Software.org: the BSA Foundation"

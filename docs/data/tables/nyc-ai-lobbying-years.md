@@ -4,7 +4,7 @@ Table `nyc-ai-lobbying-years` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One year, January to October, for all listed companies together.
 
-Note: The same ten months of each year, but for pay_whole_year_usd. Red Hat, which IBM owns, and Wiz, which Google bought in March 2026, are not in the sums.
+Note: The same ten months of each year, but for pay_whole_year_usd. Red Hat and Wiz are separate clients outside the list. The 2026 total lacks an expected report for Amazon.
 
 - Rows: 6
 - CSV: [nyc-ai-lobbying-years.csv](nyc-ai-lobbying-years.csv)
@@ -22,16 +22,16 @@ No joins are declared for this table.
 | --- | --- | --- |
 | year | year | Calendar year, January to October. |
 | companies | integer | Companies with a report. |
-| companies_paid | integer | Companies that reported pay above zero. |
+| companies_paid | integer | Companies with positive compensation reported. |
 | lobbyists | integer | Number of outside lobbying firms. |
 | reports | integer | Number of reports. |
 | reports_with_activity | integer | Reports that name a subject and an official. |
-| pay_ten_months_usd | usd | Pay for January to October, all subjects. |
-| expenses_ten_months_usd | usd | Expenses for January to October, not part of the pay. As a rule, whoever has pay and expenses above $5,000 a year must register, by the City Clerk’s training paper. |
+| pay_ten_months_usd | usd | Compensation on file for January to October, all subjects. One expected Amazon report is missing in 2026. |
+| expenses_ten_months_usd | usd | Expenses, January to October, excluded from pay. Clerk training says lobbyists generally register above $5,000 a year in city compensation and expenses across clients, or $10,000 for architects and engineers. |
 | pay_whole_year_usd | usd | Pay for all twelve months. Blank for the unfinished year. |
 | red_hat_pay_ten_months_usd | usd | Pay for January to October in reports of Red Hat, Inc., not part of the pay. |
 | wiz_pay_ten_months_usd | usd | Pay for January to October in reports of Wiz, Inc., not part of the pay. |
-| register_pay_ten_months_usd | usd | Pay for January to October of all clients in the register. |
+| register_pay_ten_months_usd | usd | Gross compensation reported citywide for January to October. Fees passed to a second lobbyist may count twice. |
 
 ## Rows
 

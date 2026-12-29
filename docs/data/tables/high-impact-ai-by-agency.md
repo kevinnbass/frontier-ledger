@@ -2,7 +2,7 @@
 
 Table `high-impact-ai-by-agency` of Frontier Ledger. Roster as of 2026-11-26.
 
-One row is: One agency that lists, or listed, AI tools of high impact in use, with how many have the five checks done.
+One row is: One agency that lists, or listed, entries marked deployed and high-impact, with how many have the five checks done.
 
 Note: budget_in_use counts the same agency in an older file. Never add it to in_use.
 
@@ -22,17 +22,17 @@ No joins are declared for this table.
 | --- | --- | --- |
 | agency | string | Name of the agency. |
 | agency_code | id | Short code of the agency in the budget office’s file. |
-| list_day | date | Day of the newest list. Blank where the list gives none. |
+| list_day | date | List date where given, Justice file modification date or date the budget office retrieved the copy it supplies. |
 | list_source | string | Agency’s own list, or the budget office’s copy where the agency’s site refused. |
-| entries | integer | All AI uses in that list, at every stage. At least 63 in use were first presumed to be of high impact, then ruled out; in the budget office’s file 426 have no answer on it. |
-| in_use | integer | Tools marked as in use and of high impact. Since the January lists, five tools of Homeland Security left this group and two joined; four of Veterans Affairs left. |
-| all_five | integer | Of these, tools with yes to the five checks that apply to every tool. |
-| some_done | integer | Tools with yes to one to four of the five. |
-| none_yet | integer | Tools with an answer but no yes to any of the five. |
-| no_answer | integer | Tools with no answer to any of the eight questions. |
-| budget_in_use | integer | Tools in use and of high impact in the budget office’s joined file, in its version of May 14, 2026. |
-| budget_all_five | integer | Of these, tools with yes to all five in that file. |
-| budget_no_answer | integer | Of these, tools with no answer in that file. |
+| entries | integer | All AI uses in that list, at every stage. At least 63 marked deployed were first presumed to be of high impact, then ruled out; in the budget office’s file 426 have no answer on it. |
+| in_use | integer | Entries marked as marked deployed and of high impact. Since the January lists, five entries of Homeland Security left this group and two joined; four of Veterans Affairs left. |
+| all_five | integer | Of these, entries with yes to the five checks that apply to every entry. |
+| some_done | integer | Entries with yes to one to four of the five. |
+| none_yet | integer | Entries with an answer but no yes to any of the five. |
+| no_answer | integer | Entries with no answer to any of the eight questions. |
+| budget_in_use | integer | Entries marked deployed and of high impact in the budget office’s joined file, in its version of May 14, 2026. |
+| budget_all_five | integer | Of these, entries with yes to all five in that file. |
+| budget_no_answer | integer | Of these, entries with no answer in that file. |
 | list_url | url | The list, as posted on Dec. 24, 2026. |
 
 ## Rows
@@ -43,7 +43,7 @@ All 12 rows.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Department of Veterans Affairs | VA | 2026-04-03 | Agency’s own list | 367 | 90 | 90 | 0 | 0 | 0 | 94 | 0 | 94 | https://department.va.gov/ai/wp-content/uploads/sites/26/2026/04/VA-AI-Use-Case-Inventory-2025-Web-Compliance-Updates.xlsx |
 | Department of Justice | DOJ | 2026-01-28 | Agency’s own list | 314 | 73 | 0 | 0 | 73 | 0 | 73 | 0 | 0 | https://www.justice.gov/media/1426076/dl?inline |
-| Department of Homeland Security | DHS | 2026-06-12 | Agency’s own list | 236 | 35 | 35 | 0 | 0 | 0 | 38 | 26 | 0 | https://www.dhs.gov/sites/default/files/2026-07/26_0612_mgmt_cx_2025-june-update-dhs-ai-use-case-inventory.xlsx |
+| Department of Homeland Security | DHS | 2026-06-12 | Agency’s own list | 235 | 35 | 35 | 0 | 0 | 0 | 38 | 26 | 0 | https://www.dhs.gov/sites/default/files/2026-07/26_0612_mgmt_cx_2025-june-update-dhs-ai-use-case-inventory.xlsx |
 | Social Security Administration | SSA | 2026-02-17 | Budget office’s copy | 33 | 8 | 7 | 0 | 1 | 0 | 8 | 7 | 0 | https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory/blob/06c7ebeef5b376524211042bd9673b2a7fefd3e3/Data/2025_individually_reported_AI_use_cases.csv |
 | Department of State | STATE | 2026-02-17 | Budget office’s copy | 60 | 2 | 0 | 2 | 0 | 0 | 2 | 0 | 0 | https://github.com/ombegov/2025-Federal-Agency-AI-Use-Case-Inventory/blob/06c7ebeef5b376524211042bd9673b2a7fefd3e3/Data/2025_individually_reported_AI_use_cases.csv |
 | Department of Agriculture | USDA |  | Agency’s own list | 162 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | https://www.usda.gov/sites/default/files/documents/usda-ai-use-case-inventory.csv |

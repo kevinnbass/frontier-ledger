@@ -4,7 +4,7 @@ Table `tech-group-lobbying` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One quarter’s lobbying report by a group, or by a firm it hired.
 
-Note: Never add a hired firm’s row to a group’s own: the group’s sum already holds the fee. CTIA, NCTA and the Entertainment Software Association are not in tech-groups; their 2026 reports are here to show size.
+Note: Group and firm estimates can overlap. Never add them. CTIA, NCTA and the Entertainment Software Association are not in tech-groups; their 2026 reports are here to show size.
 
 - Rows: 336
 - CSV: [tech-group-lobbying.csv](tech-group-lobbying.csv)
@@ -29,10 +29,10 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | group | string | The group whose lobbying is reported. |
 | year | string | Year of the report. |
 | quarter | string | Quarter, 1 to 4. |
-| reported_by | string | Its own report, or a firm it hired. Never add the two: the group’s own sum already holds the firms’ fees. Firms are listed only for NetChoice and the Future of Life Institute. |
+| reported_by | string | Own estimate or firm income. They can overlap and must not be added. Firm rows cover NetChoice and Future of Life Institute. |
 | firm | string | The hired firm. Blank for the group’s own reports. |
 | amount_usd | number | What the group spent on lobbying, or what the firm was paid. Blank where the report gives no amount. |
-| amount_label | string | That amount in words. Under $5,000 where the report gives none. |
+| amount_label | string | Amount in words, marked omitted when the filing gives no figure. |
 | change_percent | number | Change in percent from the group’s own report for the quarter before. Blank for firms, and where one of the two gives no amount. |
 | method | string | Counting rule marked on the report: A, B or C. Blank for firms. |
 | method_label | string | That rule in words. |

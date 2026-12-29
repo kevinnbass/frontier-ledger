@@ -139,6 +139,6 @@ All 110 rows.
 | em13_members | 533 | EM13 | README.md | line 16, members on the roster |
 | em13_archive | Dec. 3, 2026 | EM13 | README.md | line 16, matched filing archive date |
 | em13_conduit | Nov. 23 | EM13 | README.md | line 16, last day covered by conduit reports |
-| site_twice_lines | 247 | SITE | lines.tsv | lines of gifts the study counts twice, taken out of counted_once_usd |
-| site_refunds_missed | 21 | SITE | lines.tsv | refunds the study missed in whole or in part, taken off counted_once_usd |
-| site_refunds_put_back | 103 | SITE | lines.tsv | refund lines put back: refunds the study took off twice, from two reports, or although the gift counts under another employer or the check was voided |
+| site_twice_lines | 299 | SITE | lines.tsv | lines of gifts the study counts twice, taken out of counted_once_usd |
+| site_refunds_missed | 32 | SITE | lines.tsv | refunds the study missed in whole or in part, taken off counted_once_usd |
+| site_refunds_put_back | 102 | SITE | lines.tsv | refund lines put back: refunds the study took off twice, from two reports, or although the gift counts under another employer or the check was voided |

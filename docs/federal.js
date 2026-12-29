@@ -34,6 +34,7 @@ const federal = (() => {
   const profilePath = g=>'giver/'+g.giver_id;
   const committeePath = c=>'receiving/'+c.recipient_id;
   const rowPath = r=>'gift/'+r.line_no;
+  const rowSource = r=>r.part.startsWith('this site')?'Committee’s filings':'Study row';
   const base = 'https://kevinnbass.github.io/frontier-ledger/';
   const sourceRoot = 'https://github.com/kevinnbass/congress-nvidia-posts-anthropic-gifts/tree/'+summary.revision+
     '/figures/WG1-all-federal-giving-by-people-who-name-anthropic-by-category/record';
@@ -344,7 +345,7 @@ const federal = (() => {
       <span>${c?profileLink(committeePath(c),c.name):'Committee unresolved'}
         <small>${esc(labels[r.category])}${m?' · '+anchor(mlink(m),esc(m.name),'textlink'):''}</small></span>
       <b>${anchor(href(rowPath(r)),stampAmount(r))}</b>
-      <span>${profileLink(rowPath(r),'Open line')}<small>${primaryReport(d)}</small><small>${external(r.source_url,'Study row')}</small></span>
+      <span>${profileLink(rowPath(r),'Open line')}<small>${primaryReport(d)}</small><small>${external(r.source_url,rowSource(r))}</small></span>
     </li>`;
   };
   function showRows(rows,profile=false){
@@ -482,7 +483,7 @@ const federal = (() => {
       unresolved:'The study could not place these cents with one committee. They count in the category and under the giver.'};
     setTitle(title+' · '+date(r.date));
     return container(bread([[home,'Federal gifts'],[null,'Line '+r.line_no]])+
-      headline('Federal gifts  /  '+date(r.date),title,intro(),[primaryReport(d,'btn primary'),external(r.source_url,'Study row','btn subtle'),shared()])+
+      headline('Federal gifts  /  '+date(r.date),title,intro(),[primaryReport(d,'btn primary'),external(r.source_url,rowSource(r),'btn subtle'),shared()])+
       (amended?note(esc(amendedLine(amended))+' The study uses the original employer entry. '+
         external('https://docquery.fec.gov/dcdev/posted/'+amended.amended_report+'.fec','Amended FEC filing (.fec)','textlink')+'.'):'')+
       fieldList([['Giver group',profileLink(profilePath(g),g.name),true],['Study grouping',g.giver_key],

@@ -1,0 +1,201 @@
+{
+ "card": "works-registered-as-made-with-ai",
+ "files_read": {
+  "data/tables/ai-copyright-by-year.csv": "896f011159e9960b4b5a7fd956d25540f9536986fc95e2a03465b152d747bfac"
+ },
+ "texts": [
+  "Copyright and AI",
+  "At least 6,148 copyright registrations of 2025 say AI generated part of the work",
+  "1.32%",
+  "of all 465,162 registrations of 2025",
+  "Registrations that say so, by year",
+  "2022",
+  "7",
+  "2023",
+  "392",
+  "2024",
+  "1,640",
+  "2025",
+  "6,148",
+  "2026",
+  "5,796",
+  "2026 runs through Dec. 23, 2026, and more will be added.",
+  "Public catalog of the U.S. Copyright Office.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "y25": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of period over rows where {\"period\": \"2025\"}"
+  },
+  "n25": {
+   "value": 6148,
+   "format": "int",
+   "shown": "6,148",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of registrations over rows where {\"period\": \"2025\"}"
+  },
+  "all25": {
+   "value": 465162,
+   "format": "int",
+   "shown": "465,162",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of all_registrations over rows where {\"period\": \"2025\"}"
+  },
+  "s25": {
+   "value": "1.32",
+   "format": "raw",
+   "shown": "1.32",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "the one value of share_percent over rows where {\"period\": \"2025\"}"
+  },
+  "y26": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "the one value of period over rows where {\"period\": \"2026\"}"
+  },
+  "last": {
+   "value": "2026-12-23",
+   "format": "date",
+   "shown": "Dec. 23, 2026",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026",
+    "2022 to 2026"
+   ],
+   "arithmetic": "largest of last_day"
+  },
+  "bar1.label": {
+   "value": "2022",
+   "format": "raw",
+   "shown": "2022",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "column period"
+  },
+  "bar1.value": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2022"
+   ],
+   "arithmetic": "sum of registrations over rows where {\"period\": \"2022\"}"
+  },
+  "bar2.label": {
+   "value": "2023",
+   "format": "raw",
+   "shown": "2023",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "column period"
+  },
+  "bar2.value": {
+   "value": 392,
+   "format": "int",
+   "shown": "392",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2023"
+   ],
+   "arithmetic": "sum of registrations over rows where {\"period\": \"2023\"}"
+  },
+  "bar3.label": {
+   "value": "2024",
+   "format": "raw",
+   "shown": "2024",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "column period"
+  },
+  "bar3.value": {
+   "value": 1640,
+   "format": "int",
+   "shown": "1,640",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2024"
+   ],
+   "arithmetic": "sum of registrations over rows where {\"period\": \"2024\"}"
+  },
+  "bar4.label": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "column period"
+  },
+  "bar4.value": {
+   "value": 6148,
+   "format": "int",
+   "shown": "6,148",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2025"
+   ],
+   "arithmetic": "sum of registrations over rows where {\"period\": \"2025\"}"
+  },
+  "bar5.label": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "column period"
+  },
+  "bar5.value": {
+   "value": 5796,
+   "format": "int",
+   "shown": "5,796",
+   "source": "ai-copyright-by-year",
+   "rows": [
+    "2026"
+   ],
+   "arithmetic": "sum of registrations over rows where {\"period\": \"2026\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-copyright-by-year",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -4,7 +4,7 @@ Table `ai-law-papers-by-state` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One state and what it posts of the papers people hand in to lawmakers.
 
-Note: Only states with a law whose words on AI changed. Where the pages did not open to this site’s program, the row says so.
+Note: States represented in the screen. Where the pages did not open to this site’s program, the row says so.
 
 - Rows: 42
 - CSV: [ai-law-papers-by-state.csv](ai-law-papers-by-state.csv)
@@ -23,8 +23,8 @@ No joins are declared for this table.
 | state | string | State whose legislature it is. |
 | posts | string | Posts the papers; Posts them in part; Names and sides only; or Nothing this site could see. |
 | what_we_saw | string | What the state’s pages held when read on Dec. 24, 2026. |
-| laws_changed | integer | Laws whose words on AI changed. |
-| with_a_paper | integer | Of these, laws with a paper. |
+| laws_changed | integer | Laws screened for changes. |
+| with_a_paper | integer | Laws for which this site counted a paper. |
 | example_url | url | A page that shows it. |
 
 ## Rows
@@ -34,11 +34,11 @@ All 42 rows.
 | state | posts | what_we_saw | laws_changed | with_a_paper | example_url |
 | --- | --- | --- | --- | --- | --- |
 | Colorado | Posts the papers | Hearing summaries with the papers handed in. | 11 | 5 | https://leg.colorado.gov/summary_attachments/39650/download |
-| Connecticut | Posts the papers | Every letter to a committee, by bill. | 4 | 4 | https://www.cga.ct.gov/2023/JFR/S/PDF/2023SB-01103-R00GL-JFR.PDF |
-| Hawaii | Posts the papers | Every letter, by hearing; committee reports repeat requests. | 8 | 7 | https://www.capitol.hawaii.gov/sessions/session2026/testimony/HB2137_HD1_TESTIMONY_CPC_02-18-26_.PDF |
+| Connecticut | Posts the papers | Letters to a committee, by bill. | 4 | 4 | https://www.cga.ct.gov/2023/JFR/S/PDF/2023SB-01103-R00GL-JFR.PDF |
+| Hawaii | Posts the papers | Letters, by hearing; committee reports repeat requests. | 8 | 7 | https://www.capitol.hawaii.gov/sessions/session2026/testimony/HB2137_HD1_TESTIMONY_CPC_02-18-26_.PDF |
 | Kansas | Posts the papers | Testimony by bill. | 3 | 1 | https://kslegislature.gov/b2025_26/committees/testimony/pdf/?apn=b2025_26/year2/house/committees/ctte_h_jud_1/testimony/published/ctte_h_jud_1_20260127_22_testimony.html |
 | Maine | Posts the papers | Testimony by bill. | 3 | 1 | https://www.mainelegislature.org/legis/bills/getTestimonyDoc.asp?id=197452 |
-| Maryland | Posts the papers | Every letter, by hearing. | 12 | 6 | https://mgaleg.maryland.gov/mgawebsite/Legislation/WitnessSignup/SB0141?ys=2026RS |
+| Maryland | Posts the papers | Letters, by hearing. | 12 | 6 | https://mgaleg.maryland.gov/mgawebsite/Legislation/WitnessSignup/SB0141?ys=2026RS |
 | Nevada | Posts the papers | Minutes with papers and proposed amendments. | 3 | 2 | https://www.leg.state.nv.us/Session/83rd2025/Bills/AB/AB73.pdf |
 | North Dakota | Posts the papers | Testimony by bill; the full history of a bill adds minutes and papers missing from that list. | 5 | 3 | https://ndlegis.gov/sites/default/files/resource/69-2025/library/hb1167.pdf |
 | Oregon | Posts the papers | Testimony and proposed amendments with “Requested by”. | 4 | 3 | https://olis.oregonlegislature.gov/liz/2024R1/Downloads/ProposedAmendment/25770 |

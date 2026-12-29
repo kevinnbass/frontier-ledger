@@ -1,0 +1,272 @@
+{
+ "card": "the-ai-chip-tariff",
+ "files_read": {
+  "data/tables/chip-tariff-rule.csv": "438ff7f75ce768aa17586587bfad629e9a1c85369f8119aed2a3c2982b91e2e9",
+  "data/tables/chip-tariff-money.csv": "738c96bc4ef727995c17733e28b603ca9e027db9a7f5a875889cbfd023c78228",
+  "data/tables/chip-tariff-uses.csv": "95b02a1d1392f493af3a3f3a0310888c24f3a3638a27effcfb13ad9758d7e731"
+ },
+ "texts": [
+  "Tariffs",
+  "Big new U.S. AI data centers are spared the 25% chip tariff",
+  "$974.6 million",
+  "due on AI chips since Jan. 15, 2026",
+  "7",
+  "uses that do not pay",
+  "Duties due under national security tariffs",
+  "Metals",
+  "$75.6 billion",
+  "Cars",
+  "$30.6 billion",
+  "Car parts",
+  "$9.9 billion",
+  "Lumber",
+  "$2.8 billion",
+  "Trucks",
+  "$2.8 billion",
+  "Truck parts",
+  "$2.3 billion",
+  "AI chips",
+  "$1.0 billion",
+  "Drones",
+  "$0.1 billion",
+  "From October 2025 through Dec. 6, 2026. Some tariffs began later. Drugs and polysilicon, the smallest, are left out.",
+  "U.S. Customs and Border Protection; the president’s order on chips.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "from": {
+   "value": "October 2025",
+   "format": "raw",
+   "shown": "October 2025",
+   "source": "chip-tariff-rule",
+   "rows": [
+    "money_from"
+   ],
+   "arithmetic": "the one value of value over rows where {\"key\": \"money_from\"}"
+  },
+  "rate": {
+   "value": "25%",
+   "format": "raw",
+   "shown": "25%",
+   "source": "chip-tariff-rule",
+   "rows": [
+    "rate"
+   ],
+   "arithmetic": "the one value of value over rows where {\"key\": \"rate\"}"
+  },
+  "sum": {
+   "value": 974551697,
+   "format": "m1",
+   "shown": "$974.6 million",
+   "source": "chip-tariff-money",
+   "rows": [
+    "AI chips"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"AI chips\"}"
+  },
+  "thru": {
+   "value": "2026-12-06",
+   "format": "date",
+   "shown": "Dec. 6, 2026",
+   "source": "chip-tariff-money",
+   "rows": [
+    "AI chips"
+   ],
+   "arithmetic": "the one value of through over rows where {\"goods\": \"AI chips\"}"
+  },
+  "start": {
+   "value": "2026-01-15",
+   "format": "date",
+   "shown": "Jan. 15, 2026",
+   "source": "chip-tariff-money",
+   "rows": [
+    "AI chips"
+   ],
+   "arithmetic": "the one value of start_day over rows where {\"goods\": \"AI chips\"}"
+  },
+  "uses": {
+   "value": 7,
+   "format": "int",
+   "shown": "7",
+   "source": "chip-tariff-uses",
+   "rows": [
+    "9903.79.03",
+    "9903.79.04",
+    "9903.79.05",
+    "9903.79.06",
+    "9903.79.07",
+    "9903.79.08",
+    "9903.79.09"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "bar1.label": {
+   "value": "Metals",
+   "format": "raw",
+   "shown": "Metals",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Metals"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar1.value": {
+   "value": 75631929438,
+   "format": "b1",
+   "shown": "$75.6 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Metals"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Metals\"}"
+  },
+  "bar2.label": {
+   "value": "Cars",
+   "format": "raw",
+   "shown": "Cars",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Cars"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar2.value": {
+   "value": 30588178032,
+   "format": "b1",
+   "shown": "$30.6 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Cars"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Cars\"}"
+  },
+  "bar3.label": {
+   "value": "Car parts",
+   "format": "raw",
+   "shown": "Car parts",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Car parts"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar3.value": {
+   "value": 9885533847,
+   "format": "b1",
+   "shown": "$9.9 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Car parts"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Car parts\"}"
+  },
+  "bar4.label": {
+   "value": "Lumber",
+   "format": "raw",
+   "shown": "Lumber",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Lumber"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar4.value": {
+   "value": 2791126897,
+   "format": "b1",
+   "shown": "$2.8 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Lumber"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Lumber\"}"
+  },
+  "bar5.label": {
+   "value": "Trucks",
+   "format": "raw",
+   "shown": "Trucks",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Trucks"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar5.value": {
+   "value": 2782591939,
+   "format": "b1",
+   "shown": "$2.8 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Trucks"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Trucks\"}"
+  },
+  "bar6.label": {
+   "value": "Truck parts",
+   "format": "raw",
+   "shown": "Truck parts",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Truck parts"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar6.value": {
+   "value": 2265194955,
+   "format": "b1",
+   "shown": "$2.3 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Truck parts"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Truck parts\"}"
+  },
+  "bar7.label": {
+   "value": "AI chips",
+   "format": "raw",
+   "shown": "AI chips",
+   "source": "chip-tariff-money",
+   "rows": [
+    "AI chips"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar7.value": {
+   "value": 974551697,
+   "format": "b1",
+   "shown": "$1.0 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "AI chips"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"AI chips\"}"
+  },
+  "bar8.label": {
+   "value": "Drones",
+   "format": "raw",
+   "shown": "Drones",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Drones"
+   ],
+   "arithmetic": "column goods"
+  },
+  "bar8.value": {
+   "value": 119407190,
+   "format": "b1",
+   "shown": "$0.1 billion",
+   "source": "chip-tariff-money",
+   "rows": [
+    "Drones"
+   ],
+   "arithmetic": "sum of total_usd over rows where {\"goods\": \"Drones\"}"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "chip-tariff-money",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}
