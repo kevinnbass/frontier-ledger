@@ -17,20 +17,21 @@ This folder holds the tables of the site's Data page as plain files. Each table 
 
 ## All tables in one JSON file
 
-Download [political-records.json](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) separately. The CSV archive contains the catalog and this guide. The catalog’s `political_records` entry gives the JSON file’s byte length and SHA-256. The file’s `data_sha256` identifies the CSV tables in the same edition.
+Download [political-records.json.gz](https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz) separately. It is packed with gzip. The CSV archive contains the catalog and this guide. The catalog’s `political_records` entry gives the byte length and SHA-256 of the file, packed and unpacked. [political-records.json](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) is not packed and leaves out the rows of the largest tables. It names them under `without`. The file’s `data_sha256` identifies the CSV tables in the same edition.
 
 Look up a table by name under `tables`. Each array in `rows` follows the order of `columns`. Each cell is the exact text of the corresponding CSV field. An empty string means a blank. Keep identifiers as text. For money, use decimal arithmetic. The table’s `csv` entry describes the original CSV file.
 
 Read `guide_text`, `one_row_is` and the table’s `note` when present. The federal giving lines, member ledger and employer comparisons cover overlapping groups under different rules. Keep personal gifts, PAC payments and independent spending separate. The roster date applies to the roster. Check the coverage of each table.
 
-Save the file as `political-records.json`. This Python example reads one signed amount without rounding it.
+Save the file as `political-records.json.gz`. This Python example reads one signed amount without rounding it.
 
 ```python
+import gzip
 import json
 from decimal import Decimal
 from pathlib import Path
 
-data = json.loads(Path("political-records.json").read_bytes())
+data = json.loads(gzip.decompress(Path("political-records.json.gz").read_bytes()))
 table = data["tables"]["giving-lines"]
 names = [column["name"] for column in table["columns"]]
 line = dict(zip(names, table["rows"][0]))
@@ -43,7 +44,7 @@ The guide the Data page puts in its download follows as written.
 ```
 FRONTIER LEDGER
 
-All tables in one JSON file are available separately at https://kevinnbass.github.io/frontier-ledger/data/political-records.json
+All tables in one JSON file are available separately at https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz
 Each row is an array of strings in column order. A blank stays empty. Read dollar amounts as exact decimals. See the field guide and Python example at https://kevinnbass.github.io/frontier-ledger/data/README.md.
 
 Research snapshot. Roster as of 2026-11-26. Check the website methodology for coverage, dates and qualifications.
@@ -1258,6 +1259,15 @@ capitol-ledger-company-list-rulings.csv  4 rows
 capitol-ledger-china-company-notices.csv  16 rows
 capitol-ledger-china-company-entries.csv  151 rows
 capitol-ledger-company-list-scope.csv  1 row
+capitol-ledger-asia-trade-periods.csv  20 rows
+capitol-ledger-asia-trade-years.csv  27 rows
+capitol-ledger-asia-trade-months.csv  368 rows
+capitol-ledger-asia-trade-partners.csv  27,186 rows
+capitol-ledger-malaysia-import-origins.csv  69 rows
+capitol-ledger-asia-trade-comparisons.csv  1,043 rows
+capitol-ledger-taiwan-us-trade-codes.csv  31 rows
+capitol-ledger-china-taiwan-circuit-tables.csv  1,366 rows
+capitol-ledger-taiwan-processing-exports.csv  5 rows
 capitol-ledger-ai-europe-companies.csv  29 rows
 capitol-ledger-ai-europe-meeting-files.csv  3 rows
 capitol-ledger-ai-uk-minister-meetings.csv  66 rows
@@ -1313,7 +1323,7 @@ capitol-ledger-search-results.csv  860 rows
 capitol-ledger-anthropic-routes.csv  43 rows
 capitol-ledger-evaluation-records.csv  413 rows
 capitol-ledger-metr-commitments.csv  6 rows
-capitol-ledger-site-updates.csv  241 rows
-capitol-ledger-site-corrections.csv  841 rows
+capitol-ledger-site-updates.csv  242 rows
+capitol-ledger-site-corrections.csv  846 rows
 
 ```

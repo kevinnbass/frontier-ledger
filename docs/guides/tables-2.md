@@ -2,7 +2,7 @@
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 768 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 777 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 

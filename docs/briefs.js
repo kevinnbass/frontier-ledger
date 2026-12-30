@@ -1094,6 +1094,18 @@ ANALYSES_SHEETS.push(
   ["china-company-entries", "Names in China’s notices", "An entry in a notice of addition"],
   ["company-list-scope", "Company lists and procurement dates", "The coverage and dates used here"]
 );
+// Servers and chips in Asia. From analyses_asiaservers17.py.
+ANALYSES_SHEETS.push(
+  ["asia-trade-periods", "Imports and exports over the same months", "A reporting economy and flow in a matched period"],
+  ["asia-trade-years", "Trade in processing units and circuits by year", "A reporting area in a full year"],
+  ["asia-trade-months", "Monthly trade in processing units and circuits", "A monthly world total for a reporter, product and direction"],
+  ["asia-trade-partners", "Trade by partner in processing units and circuits", "A published partner entry for a period, reporter, code and direction"],
+  ["malaysia-import-origins", "Malaysia’s imports of processing units by source", "A partner in either January–October period"],
+  ["asia-trade-comparisons", "Trade reported at both ends", "An export and the corresponding import over the same period and product code"],
+  ["taiwan-us-trade-codes", "U.S. imports and Taiwan exports under related codes", "A month in the Federal Reserve comparison"],
+  ["china-taiwan-circuit-tables", "Electronic integrated circuits in national tables", "An import or export entry in a monthly bulletin"],
+  ["taiwan-processing-exports", "Taiwan’s processing unit exports in ministry charts", "A publication figure on exports or the share going to the United States"]
+);
 // AI companies in Brussels and London. From analyses_europe17.py.
 ANALYSES_SHEETS.push(
   ["ai-europe-companies", "AI companies in EU and British disclosures", "A company or name group followed across the files"],

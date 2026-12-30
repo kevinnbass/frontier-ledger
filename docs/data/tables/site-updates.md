@@ -6,7 +6,7 @@ One row is: One short analysis page of this site, with the update that first pub
 
 Note: The day is the day in US Central time on which the page’s file first entered the site’s public repository. A blank day means that the page belongs to the newest update, whose day is filled in with the next one. Updates are numbered in order and count every publication that added a page or a table. A later change to a page does not change its row.
 
-- Rows: 241
+- Rows: 242
 - CSV: [site-updates.csv](site-updates.csv)
 - Key: `page_key`
 - Shown on the site at: `#/updates`
@@ -30,7 +30,7 @@ No joins are declared for this table.
 
 ## Rows
 
-All 241 rows.
+All 242 rows.
 
 | page_key | headline | subject | side | update | first_published | address |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -169,6 +169,7 @@ All 241 rows.
 | government-shares-in-chip-companies | The U.S. government took a stake in at least nine companies for their CHIPS Act awards | Chips and export rules | AI industry | 18 | 2026-12-26 | https://kevinnbass.github.io/frontier-ledger/analysis/government-shares-in-chip-companies.html |
 | where-us-computer-imports-come-from | 74.8% of U.S. computer imports now come from Mexico and Taiwan. China, at 65.9% in 2017, is at 1.7% | Chips and export rules | AI industry | 18 | 2026-12-26 | https://kevinnbass.github.io/frontier-ledger/analysis/where-us-computer-imports-come-from.html |
 | nvidia-ecosystem-warning | Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence | Chips and export rules | AI industry | 13 | 2026-12-23 | https://kevinnbass.github.io/frontier-ledger/analysis/nvidia-ecosystem-warning.html |
+| where-the-servers-go-in-asia | Malaysia imported $7.95 billion in servers and other processing units from January through October 2026 | Chips and export rules | AI industry | 23 |  | https://kevinnbass.github.io/frontier-ledger/analysis/where-the-servers-go-in-asia.html |
 | the-ai-chip-tariff | A 25% tariff on some AI chips: $974.6 million due by Dec. 6, 2026, and big new U.S. AI data centers are spared | Chips and export rules | AI industry | 21 | 2026-12-29 | https://kevinnbass.github.io/frontier-ledger/analysis/the-ai-chip-tariff.html |
 | who-sells-ai-to-the-government | Agencies committed $1.58 billion in four years to 951 contracts that mention AI. ECS Federal led | The government and AI | AI industry | 18 | 2026-12-26 | https://kevinnbass.github.io/frontier-ledger/analysis/who-sells-ai-to-the-government.html |
 | ai-federal-contracts | Palantir and Anduril account for 96% of $8.65 billion in federal contracts with 11 AI companies | The government and AI | AI industry | 13 | 2026-12-23 | https://kevinnbass.github.io/frontier-ledger/analysis/ai-federal-contracts.html |

@@ -2,7 +2,7 @@
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 768 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 777 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -45,6 +45,15 @@ The link on a table’s name opens a page that explains every column and shows r
 - [china-company-notices](https://kevinnbass.github.io/frontier-ledger/data/tables/china-company-notices.md): A numbered notice reviewed for U.S. additions ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/china-company-notices.csv), 16 rows)
 - [china-company-entries](https://kevinnbass.github.io/frontier-ledger/data/tables/china-company-entries.md): An entry in a notice of addition ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/china-company-entries.csv), 151 rows)
 - [company-list-scope](https://kevinnbass.github.io/frontier-ledger/data/tables/company-list-scope.md): The coverage and dates used here ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-list-scope.csv), 1 rows)
+- [asia-trade-periods](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-periods.md): A reporting economy and flow in a matched period ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-periods.csv), 20 rows)
+- [asia-trade-years](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-years.md): A reporting area in a full year ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-years.csv), 27 rows)
+- [asia-trade-months](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-months.md): A monthly world total for a reporter, product and direction ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-months.csv), 368 rows)
+- [asia-trade-partners](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-partners.md): A published partner entry for a period, reporter, code and direction ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-partners.csv), 27186 rows)
+- [malaysia-import-origins](https://kevinnbass.github.io/frontier-ledger/data/tables/malaysia-import-origins.md): A partner in either January–October period ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/malaysia-import-origins.csv), 69 rows)
+- [asia-trade-comparisons](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-comparisons.md): An export and the corresponding import over the same period and product code ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-comparisons.csv), 1043 rows)
+- [taiwan-us-trade-codes](https://kevinnbass.github.io/frontier-ledger/data/tables/taiwan-us-trade-codes.md): A month in the Federal Reserve comparison ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/taiwan-us-trade-codes.csv), 31 rows)
+- [china-taiwan-circuit-tables](https://kevinnbass.github.io/frontier-ledger/data/tables/china-taiwan-circuit-tables.md): An import or export entry in a monthly bulletin ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/china-taiwan-circuit-tables.csv), 1366 rows)
+- [taiwan-processing-exports](https://kevinnbass.github.io/frontier-ledger/data/tables/taiwan-processing-exports.md): A publication figure on exports or the share going to the United States ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/taiwan-processing-exports.csv), 5 rows)
 - [ai-europe-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-companies.md): A company or name group followed across the files ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-companies.csv), 29 rows)
 - [ai-europe-meeting-files](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-meeting-files.md): A published meeting file ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-europe-meeting-files.csv), 3 rows)
 - [ai-uk-minister-meetings](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-uk-minister-meetings.md): A selected meeting record or a decision about a date or name ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-uk-minister-meetings.csv), 66 rows)
@@ -245,8 +254,8 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### updates (`#/updates`)
 
-- [site-updates](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.csv), 241 rows)
-- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 841 rows)
+- [site-updates](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.csv), 242 rows)
+- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 846 rows)
 
 ### Study tables shown inside analysis pages
 

@@ -15,7 +15,7 @@ A guide gives every short analysis of its subject by headline and, under it, the
 - [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) (32 analyses, 52 tables): Gifts, refunds and ads in campaign records, and who received the money.
 - [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) (27 analyses, 58 tables): Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
 - [Congress](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) (49 analyses, 105 tables): How it voted, what its bills say, who testified, and what members own, trade and spend.
-- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) (28 analyses, 63 tables): Export rules, bills, licenses, the blacklist and claims about AI chips sold abroad.
+- [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) (29 analyses, 70 tables): Export rules, bills, licenses, the blacklist and claims about AI chips sold abroad.
 - [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) (47 analyses, 125 tables): What agencies buy and use, who advises and meets officials, and what the states do about AI. [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/government-2.md)
 - [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) (19 analyses, 20 tables): Who pays for work on AI safety, who tests AI models, and what the groups earn.
 - [AI companies and AI in business](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) (33 analyses, 87 tables): Who owns the companies, what they promise and pay, how firms use AI, and the lawsuits and penalties.
@@ -69,15 +69,15 @@ Each line gives a question, the one table that answers it, its columns, and what
 - [Questions](questions.html): each short analysis as one plain question with its answer, by subject. [Part 2](questions-2.html) [Part 3](questions-3.html) [Part 4](questions-4.html)
 - [AI bills in Congress](bills/index.html): one page an AI or AI chip bill, by how far it got: status, sponsors, votes, objections, other versions, who supports or opposes it, lobbying reports, cost. For a bill read bills/{congress}-{type}{number}.html, such as bills/119-hr1.html; its rows are data/bills/119-hr1.json.
 - [What was added when](updates.html): each update with its new analyses and tables, newest first. [Feed](updates.xml).
-- [Corrections](corrections.html): 841 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
+- [Corrections](corrections.html): 846 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json) (103241320 bytes). Cells are strings in column order. [Python example](data/README.md).
-- [SQLite](data/frontier-ledger.sqlite) (103636992 bytes). See `_about`, `_tables`, `_columns` and `_joins`.
-- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 768 tables.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz) (13673607 bytes, packed with gzip). Cells are strings in column order. [Python example](data/README.md). [Unpacked](data/political-records.json), it lacks the rows of the 12 largest tables.
+- [SQLite](data/frontier-ledger.sqlite.gz) (17587485 bytes, packed with gzip) holds every table. See `_about`, `_tables`, `_columns` and `_joins`. [Unpacked](data/frontier-ledger.sqlite), it lacks the 12 largest tables; `rows_in` in `_tables` names them.
+- [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 777 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 85 tables).
 
 ## Joining and adding up
@@ -732,6 +732,15 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 - [china-company-notices](data/tables/china-company-notices.md): A numbered notice reviewed for U.S. additions ([CSV](data/tables/china-company-notices.csv), 16 rows)
 - [china-company-entries](data/tables/china-company-entries.md): An entry in a notice of addition ([CSV](data/tables/china-company-entries.csv), 151 rows)
 - [company-list-scope](data/tables/company-list-scope.md): The coverage and dates used here ([CSV](data/tables/company-list-scope.csv), 1 rows)
+- [asia-trade-periods](data/tables/asia-trade-periods.md): A reporting economy and flow in a matched period ([CSV](data/tables/asia-trade-periods.csv), 20 rows)
+- [asia-trade-years](data/tables/asia-trade-years.md): A reporting area in a full year ([CSV](data/tables/asia-trade-years.csv), 27 rows)
+- [asia-trade-months](data/tables/asia-trade-months.md): A monthly world total for a reporter, product and direction ([CSV](data/tables/asia-trade-months.csv), 368 rows)
+- [asia-trade-partners](data/tables/asia-trade-partners.md): A published partner entry for a period, reporter, code and direction ([CSV](data/tables/asia-trade-partners.csv), 27186 rows)
+- [malaysia-import-origins](data/tables/malaysia-import-origins.md): A partner in either January–October period ([CSV](data/tables/malaysia-import-origins.csv), 69 rows)
+- [asia-trade-comparisons](data/tables/asia-trade-comparisons.md): An export and the corresponding import over the same period and product code ([CSV](data/tables/asia-trade-comparisons.csv), 1043 rows)
+- [taiwan-us-trade-codes](data/tables/taiwan-us-trade-codes.md): A month in the Federal Reserve comparison ([CSV](data/tables/taiwan-us-trade-codes.csv), 31 rows)
+- [china-taiwan-circuit-tables](data/tables/china-taiwan-circuit-tables.md): An import or export entry in a monthly bulletin ([CSV](data/tables/china-taiwan-circuit-tables.csv), 1366 rows)
+- [taiwan-processing-exports](data/tables/taiwan-processing-exports.md): A publication figure on exports or the share going to the United States ([CSV](data/tables/taiwan-processing-exports.csv), 5 rows)
 - [ai-europe-companies](data/tables/ai-europe-companies.md): A company or name group followed across the files ([CSV](data/tables/ai-europe-companies.csv), 29 rows)
 - [ai-europe-meeting-files](data/tables/ai-europe-meeting-files.md): A published meeting file ([CSV](data/tables/ai-europe-meeting-files.csv), 3 rows)
 - [ai-uk-minister-meetings](data/tables/ai-uk-minister-meetings.md): A selected meeting record or a decision about a date or name ([CSV](data/tables/ai-uk-minister-meetings.csv), 66 rows)
@@ -932,8 +941,8 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 
 ### updates (`#/updates`)
 
-- [site-updates](data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](data/tables/site-updates.csv), 241 rows)
-- [site-corrections](data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](data/tables/site-corrections.csv), 841 rows)
+- [site-updates](data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](data/tables/site-updates.csv), 242 rows)
+- [site-corrections](data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](data/tables/site-corrections.csv), 846 rows)
 
 ### Study tables shown inside analysis pages
 
@@ -1144,6 +1153,7 @@ Export rules, bills, licenses, the blacklist and claims about AI chips sold abro
 - [The U.S. government took a stake in at least nine companies for their CHIPS Act awards](analysis/government-shares-in-chip-companies.html): Stakes and chip awards. Table [government-chip-stakes](data/tables/government-chip-stakes.md). Question: Does the U.S. government own shares in chip companies?
 - [74.8% of U.S. computer imports now come from Mexico and Taiwan. China, at 65.9% in 2017, is at 1.7%](analysis/where-us-computer-imports-come-from.html): Computer and chip imports. Table [computer-imports-by-year](data/tables/computer-imports-by-year.md). Question: Where do U.S. computer imports come from?
 - [Nvidia told investors losing China “helped” its rivals. Its newest report drops the sentence](analysis/nvidia-ecosystem-warning.html): Nvidia filings. Table [nvidia-ecosystem-warning](data/tables/nvidia-ecosystem-warning.md). Question: What did Nvidia tell investors about losing China?
+- [Malaysia imported $7.95 billion in servers and other processing units from January through October 2026](analysis/where-the-servers-go-in-asia.html): Servers and chips in Asia. Table [asia-trade-periods](data/tables/asia-trade-periods.md). Question: Where do servers and chips go in Asia?
 - [A 25% tariff on some AI chips: $974.6 million due by Dec. 6, 2026, and big new U.S. AI data centers are spared](analysis/the-ai-chip-tariff.html): Tariffs. Table [chip-tariff-uses](data/tables/chip-tariff-uses.md). Question: Is there a tariff on AI chips, and who has to pay it?
 
 ### The government and AI

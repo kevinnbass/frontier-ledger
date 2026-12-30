@@ -2,7 +2,7 @@
 
 > Export rules, bills, licenses, the blacklist and claims about AI chips sold abroad.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 28 short analyses, each with the tables behind it. This guide lists 63 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 29 short analyses, each with the tables behind it. This guide lists 70 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -252,6 +252,20 @@ Question: What did Nvidia tell investors about losing China?
 Reports dated Feb. 25, 2026, May 20, 2026, and Aug. 26, 2026, say being shut out of China’s market for data center chips “helped” competitors. The report dated Dec. 9, 2026, does not, and this site found no explanation in it.
 
 - [nvidia-ecosystem-warning](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-ecosystem-warning.md): One passage in an Nvidia filing, or one press account, about export limits and competitors. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nvidia-ecosystem-warning.csv), 15 rows)
+
+### [Malaysia imported $7.95 billion in servers and other processing units from January through October 2026](https://kevinnbass.github.io/frontier-ledger/analysis/where-the-servers-go-in-asia.html)
+
+Question: Where do servers and chips go in Asia?
+
+That was a 34% fall in value from $12.03 billion in the same months of 2025. Malaysia’s exports rose from $8.85 billion to $9.8 billion. The customs code covers machines used for AI and for other work.
+
+- [asia-trade-periods](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-periods.md): A reporting economy and flow in a matched period ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-periods.csv), 20 rows)
+- [malaysia-import-origins](https://kevinnbass.github.io/frontier-ledger/data/tables/malaysia-import-origins.md): A partner in either January–October period ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/malaysia-import-origins.csv), 69 rows)
+- [asia-trade-years](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-years.md): A reporting area in a full year ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-years.csv), 27 rows)
+- [asia-trade-partners](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-partners.md): A published partner entry for a period, reporter, code and direction ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-partners.csv), 27186 rows)
+- [asia-trade-comparisons](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-comparisons.md): An export and the corresponding import over the same period and product code ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/asia-trade-comparisons.csv), 1043 rows)
+- [taiwan-us-trade-codes](https://kevinnbass.github.io/frontier-ledger/data/tables/taiwan-us-trade-codes.md): A month in the Federal Reserve comparison ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/taiwan-us-trade-codes.csv), 31 rows)
+- [china-taiwan-circuit-tables](https://kevinnbass.github.io/frontier-ledger/data/tables/china-taiwan-circuit-tables.md): An import or export entry in a monthly bulletin ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/china-taiwan-circuit-tables.csv), 1366 rows)
 
 ### [A 25% tariff on some AI chips: $974.6 million due by Dec. 6, 2026, and big new U.S. AI data centers are spared](https://kevinnbass.github.io/frontier-ledger/analysis/the-ai-chip-tariff.html)
 

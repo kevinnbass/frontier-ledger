@@ -1,0 +1,154 @@
+{
+ "card": "where-the-servers-go-in-asia",
+ "files_read": {
+  "data/tables/asia-trade-periods.csv": "241a4d2276f75db7f2afd59a45d5d693c280055fec9dfcb576325f14ee2cc767",
+  "data/tables/asia-trade-years.csv": "02dc454b3da06e4ddef817669d0ebf7058dea096b52701fd816c3364e514f4b3"
+ },
+ "texts": [
+  "Servers and chips in Asia",
+  "Malaysia’s imports of servers and other processing units fell as exports rose",
+  "$7.95 billion",
+  "Malaysia’s imports, January through October 2026",
+  "Processing units, January through October",
+  "Imports, 2025",
+  "$12.03 billion",
+  "Imports, 2026",
+  "$7.95 billion",
+  "Exports, 2025",
+  "$8.85 billion",
+  "Exports, 2026",
+  "$9.80 billion",
+  "UN Comtrade · Checked Dec. 28, 2026 · Includes machines used outside AI.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "now": {
+   "value": 7953091389,
+   "format": "b2",
+   "shown": "$7.95 billion",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-M"
+   ],
+   "arithmetic": "sum of machines over rows where {\"reporter\": \"458\", \"flow\": \"M\", \"year\": \"2026\"}"
+  },
+  "window": {
+   "value": "January through October",
+   "format": "raw",
+   "shown": "January through October",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-M"
+   ],
+   "arithmetic": "the one value of window over rows where {\"reporter\": \"458\", \"flow\": \"M\", \"year\": \"2026\"}"
+  },
+  "current": {
+   "value": "2026",
+   "format": "raw",
+   "shown": "2026",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-M"
+   ],
+   "arithmetic": "the one value of year over rows where {\"reporter\": \"458\", \"flow\": \"M\", \"year\": \"2026\"}"
+  },
+  "checkday": {
+   "value": "2026-12-28",
+   "format": "date",
+   "shown": "Dec. 28, 2026",
+   "source": "asia-trade-years",
+   "rows": [
+    "2025-458"
+   ],
+   "arithmetic": "the one value of checked over rows where {\"reporter\": \"458\", \"year\": \"2025\"}"
+  },
+  "bar1.label": {
+   "value": "Imports, 2025",
+   "format": "raw",
+   "shown": "Imports, 2025",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2025-458-M"
+   ],
+   "arithmetic": "column direction"
+  },
+  "bar1.value": {
+   "value": 12031785062,
+   "format": "b2",
+   "shown": "$12.03 billion",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2025-458-M"
+   ],
+   "arithmetic": "sum of machines over rows where {\"key\": \"2025-458-M\"}"
+  },
+  "bar2.label": {
+   "value": "Imports, 2026",
+   "format": "raw",
+   "shown": "Imports, 2026",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-M"
+   ],
+   "arithmetic": "column direction"
+  },
+  "bar2.value": {
+   "value": 7953091389,
+   "format": "b2",
+   "shown": "$7.95 billion",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-M"
+   ],
+   "arithmetic": "sum of machines over rows where {\"key\": \"2026-458-M\"}"
+  },
+  "bar3.label": {
+   "value": "Exports, 2025",
+   "format": "raw",
+   "shown": "Exports, 2025",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2025-458-X"
+   ],
+   "arithmetic": "column direction"
+  },
+  "bar3.value": {
+   "value": 8845155553,
+   "format": "b2",
+   "shown": "$8.85 billion",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2025-458-X"
+   ],
+   "arithmetic": "sum of machines over rows where {\"key\": \"2025-458-X\"}"
+  },
+  "bar4.label": {
+   "value": "Exports, 2026",
+   "format": "raw",
+   "shown": "Exports, 2026",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-X"
+   ],
+   "arithmetic": "column direction"
+  },
+  "bar4.value": {
+   "value": 9798657962,
+   "format": "b2",
+   "shown": "$9.80 billion",
+   "source": "asia-trade-periods",
+   "rows": [
+    "2026-458-X"
+   ],
+   "arithmetic": "sum of machines over rows where {\"key\": \"2026-458-X\"}"
+  },
+  "n": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "asia-trade-periods",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

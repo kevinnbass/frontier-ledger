@@ -20,11 +20,12 @@ const insideLaw=(()=>{
     return ()=>new Promise((ok,no)=>{const el=document.createElement('script');el.src='./data/inside/'+key+'.js';el.onload=()=>laws()[key]?ok():no(new Error('empty'));el.onerror=()=>{el.remove();no(new Error('Could not load the versions of this law'));};document.head.append(el);});
   }
   const NOTE=()=>[
-    'A passage is a sentence or a numbered part of the bill’s own text with five words or more. It counts as standing in an earlier version when at least half of its runs of five words in a row stand there. Bare numbers and list letters are left out. A passage rewritten more heavily than that counts as new, even when the idea is old.',
+    'A passage is a sentence or a numbered part of the bill’s own text with five words or more. It counts as standing in an earlier version when at least half of its runs of five words in a row stand there. For that count, bare numbers and list letters are left out. A line that only says which section of the law is changed counts only when the same section was named there. A passage rewritten more heavily than that counts as new, even when the idea is old.',
     'A bill also prints the older law that it changes. Those lines count too, so a passage can be older than the bill itself.',
     'Some first drafts are only a few lines that say what the bill is for. Then nearly the whole law came in later.',
     'The same text can fall into a few more or fewer passages in two versions, because states set their texts differently.',
-    'Orange underlines mark words that do not stand in the version where the passage first appears. Words the state prints as crossed out are shown crossed out and count for nothing.',
+    'Word for word means that the words and numbers of a passage stand there in one unbroken stretch. Only the letter or number in front of a part may differ.',
+    'Orange underlines mark words and numbers, such as a new deadline, that do not stand in the passage it comes from. Words the state prints as crossed out are shown crossed out and count for nothing. California’s texts are shown without the words it crossed out.',
     'Yellow marks words for AI and its uses. The search can miss some.',
     'The first draft is the first version held here. Versions of the whole bill are compared; an amendment on its own paper appears with the next version. A veto of single parts does not show.',
     'The record shows when words came in. It does not show who asked for them.',

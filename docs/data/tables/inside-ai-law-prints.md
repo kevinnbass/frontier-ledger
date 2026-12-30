@@ -33,7 +33,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | print_day | date | Day of the version. |
 | passages | integer | Sentences and numbered parts of the bill’s own text with five words or more, older law that the bill reprints included. Crossed-out words are left out. |
 | in_first_draft | integer | Of these passages, how many have at least half of their runs of five words in the first draft. |
-| word_for_word | integer | Of these passages, how many have all of their runs of five words in the first draft. |
+| word_for_word | integer | Of these passages, how many stand in the first draft in one unbroken stretch, numbers included. |
 | naming_ai | integer | Passages with a word for AI or one of its uses. Found by a word search that can miss some. |
 | naming_ai_in_first_draft | integer | Of the passages that name AI, how many stood in the first draft. |
 | new_in_this_print | integer | Passages that stand in no earlier version. Blank for the first draft. |
@@ -47,9 +47,9 @@ First 20 of 481 rows. The whole table is the CSV.
 | row_key | bill_key | print | prints | label | print_day | passages | in_first_draft | word_for_word | naming_ai | naming_ai_in_first_draft | new_in_this_print | cut_since_last_print | print_url |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | al-2024-HB168\|1 | al-2024-HB168 | 1 | 4 | Introduced | 2024-02-14 | 78 | 78 | 78 | 2 | 2 |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB168-int.pdf |
-| al-2024-HB168\|2 | al-2024-HB168 | 2 | 4 | Amendment LRVFAWW-1 | 2024-02-22 | 100 | 71 | 67 | 5 | 2 | 29 | 3 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/LRVFAWW-1.pdf |
-| al-2024-HB168\|3 | al-2024-HB168 | 3 | 4 | Engrossed | 2024-02-22 | 107 | 75 | 71 | 5 | 2 | 0 | 0 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB168-eng.pdf |
-| al-2024-HB168\|4 | al-2024-HB168 | 4 | 4 | Enrolled | 2024-04-11 | 108 | 77 | 72 | 5 | 2 | 0 | 0 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB168-enr.pdf |
+| al-2024-HB168\|2 | al-2024-HB168 | 2 | 4 | Amendment LRVFAWW-1 | 2024-02-22 | 100 | 71 | 61 | 5 | 2 | 29 | 3 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/LRVFAWW-1.pdf |
+| al-2024-HB168\|3 | al-2024-HB168 | 3 | 4 | Engrossed | 2024-02-22 | 107 | 75 | 65 | 5 | 2 | 0 | 0 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB168-eng.pdf |
+| al-2024-HB168\|4 | al-2024-HB168 | 4 | 4 | Enrolled | 2024-04-11 | 108 | 75 | 66 | 5 | 2 | 2 | 0 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB168-enr.pdf |
 | al-2024-HB172\|1 | al-2024-HB172 | 1 | 4 | Introduced | 2024-02-15 | 39 | 39 | 39 | 1 | 1 |  |  | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-int.pdf |
 | al-2024-HB172\|2 | al-2024-HB172 | 2 | 4 | Amendment L84TWYW-1 | 2024-03-21 | 45 | 41 | 40 | 2 | 2 | 4 | 0 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/L84TWYW-1.pdf |
 | al-2024-HB172\|3 | al-2024-HB172 | 3 | 4 | Engrossed | 2024-03-21 | 45 | 41 | 40 | 2 | 2 | 0 | 0 | https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/HB172-eng.pdf |

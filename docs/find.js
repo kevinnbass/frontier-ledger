@@ -1,12 +1,12 @@
 'use strict';
 // The Data page (#/data) and the page of updates (#/updates): loaded by app.js when one of them opens (partsOf), so that no other page carries it.
 const AGENT_PROMPT='Use the public records in Frontier Ledger to answer my questions. Start at https://kevinnbass.github.io/frontier-ledger/llms.txt, which has a guide for each subject and says where to fetch every table; https://kevinnbass.github.io/frontier-ledger/llms-full.txt adds what one row of each table is, and data/catalog.json what each column means and how the tables join. Give amounts and dates as the tables give them, and link the page for each record. My question:';
-const recordsURL='https://kevinnbass.github.io/frontier-ledger/data/political-records.json';
+const recordsURL='https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz';
 const downloadSize=f=>f&&f.bytes?' ('+(f.bytes/1e6).toFixed(1)+' MB)':'';
 function recordsLink(){
   const label='all tables in one JSON file'+downloadSize(window.agentFiles?.political_records);
   if(window.ledgerFiles)return external(recordsURL,label);
-  return '<a class="external" download="political-records.json" href="./data/political-records.json">'+label+icon('download',14)+'</a>';
+  return '<a class="external" download="political-records.json.gz" href="./data/political-records.json.gz">'+label+icon('download',14)+'</a>';
 }
 function agentBlock(){
   // sizes come from data/agentfiles.js, which tools/agentdata.cjs writes from the files it makes
@@ -14,9 +14,9 @@ function agentBlock(){
   const size=downloadSize;
   return note('Copy this prompt into any chatbot, then add your question.')+`<pre class="agentprompt" style="${box}">${esc(AGENT_PROMPT)}</pre>`+
     `<p><button class="btn subtle small" data-action="copy-prompt">${icon('link',16)}Copy prompt</button></p>`+
-    note('Or give an AI tool one file: '+external(pub+'data/frontier-ledger.sqlite','all tables in one SQLite file'+size(files.sqlite))+' or '+external(pub+'data/frontier-ledger-data.zip','all tables as CSV files in one ZIP'+size(files.archive))+'.')+
+    note('Or give an AI tool one file: '+external(pub+'data/frontier-ledger.sqlite.gz','all tables in one SQLite file'+size(files.sqlite))+' or '+external(pub+'data/frontier-ledger-data.zip','all tables as CSV files in one ZIP'+size(files.archive))+'. The SQLite and JSON files are packed with gzip.')+
     note('The JSON download keeps identifiers and dollar amounts as text. '+external(pub+'data/README.md','Read one amount in Python')+'.')+
-    note('A coding agent can fetch the SQLite file with this command:')+`<pre class="agentprompt" style="${box}">${esc('curl -LO '+pub+'data/frontier-ledger.sqlite')}</pre>`;
+    note('A coding agent can fetch and unpack the SQLite file with this command:')+`<pre class="agentprompt" style="${box}">${esc('curl -LO '+pub+'data/frontier-ledger.sqlite.gz && gunzip frontier-ledger.sqlite.gz')}</pre>`;
 }
 // The Data page: each module hands its tables to sheet(), which leaves a mark in the page's text. dataView reads the marks back in their order, so
 // every table belongs to the heading above it, whoever adds one. The contents group the headings under the site's subjects; a heading not named
