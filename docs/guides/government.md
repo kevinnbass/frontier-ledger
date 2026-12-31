@@ -222,19 +222,19 @@ In trade reports, President Trump listed at least 754 trades in these companies,
 - [officials-ai-trades](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.md): One trade in a listed AI or chip company in a report of an executive branch official. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.csv), 1970 rows)
 - [officials-ai-trades-by-official](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-official.md): One of 36 officials whose reports were looked up. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-official.csv), 36 rows)
 
-### [States and territories have passed at least 404 laws with a part on AI](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-laws.html)
+### [States and territories have passed at least 441 laws with a part on AI](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-laws.html)
 
 Question: How many AI laws have states passed?
 
-They stand on this site’s list of 3,059 state measures on AI, about one law for every eight. The list is not complete, so there are more. For 18 of the laws the final text could not be opened, and the last text that could is used instead.
+They stand on this site’s list of 3,118 state measures on AI. The list is not complete, so there are more. The answer comes from the final text of each law, or from the last version that passed.
 
-- [state-ai-laws](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.md): Listed measures and laws counted for AI, including estimates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.csv), 98 rows)
+- [state-ai-laws](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.md): Listed measures and laws counted for AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.csv), 99 rows)
 
-### [Governors have vetoed at least 40 bills with a part on AI, while at least 404 became law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-governors-vetoed.html)
+### [Governors have vetoed at least 37 bills with a part on AI, while at least 441 became law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-governors-vetoed.html)
 
 Question: How many AI bills have governors vetoed?
 
-The vetoes run from Oct. 2, 2019 to Dec. 19, 2026. A veto is a governor’s refusal of a bill that lawmakers have passed, and in some states a governor can also let it lapse unsigned. California has 12 of these, the most found. In Maryland, lawmakers overrode both vetoes, so those bills are in both numbers.
+The vetoes run from Oct. 2, 2019 to Dec. 19, 2026. A veto is a governor’s refusal of a bill that lawmakers have passed, and in some states a governor can also let it lapse unsigned. California has 11 of these, the most found. In Maryland, lawmakers overrode both vetoes, so those bills are in both numbers.
 
 - [ai-bill-vetoes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-vetoes.md): One state bill on AI that a governor vetoed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-vetoes.csv), 51 rows)
 - [ai-bill-vetoes-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-vetoes-by-state.md): One place, or a group of places, with its vetoed bills on AI and its laws with a part on AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-vetoes-by-state.csv), 18 rows)
@@ -269,15 +269,15 @@ Missouri has 24, Texas 20, California 19 and South Carolina 17. This site read t
 - [state-ai-bills-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.md): One bill, resolution or draft on AI for a 2027 state session. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.csv), 168 rows)
 - [state-ai-bills-2027-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027-by-state.md): One state, with its bills and drafts on AI for 2027 where its list was read. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027-by-state.csv), 50 rows)
 
-### [Maryland state Sen. Katie Hester is first sponsor of eight of 404 state AI laws on this site’s list, the most](https://kevinnbass.github.io/frontier-ledger/analysis/state-lawmakers-behind-ai-laws.html)
+### [Maryland state Sen. Katie Hester is first sponsor of eight of 441 state AI laws on this site’s list, the most](https://kevinnbass.github.io/frontier-ledger/analysis/state-lawmakers-behind-ai-laws.html)
 
 Question: Which state lawmakers are behind the most AI laws?
 
-Marc Berman of California is next with seven. Democrats are first sponsors of 243 of the 404 laws, Republicans of 122. Another 30 name a committee first.
+Marc Berman and Rebecca Bauer-Kahan of California are next with seven each. Democrats are first sponsors of 250 of the 441 laws, Republicans of 149. Another 32 name a committee first.
 
-- [state-ai-law-lawmakers](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-lawmakers.md): One lawmaker who is first sponsor of a state law with a part on AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-lawmakers.csv), 272 rows)
+- [state-ai-law-lawmakers](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-lawmakers.md): One lawmaker who is first sponsor of a state law with a part on AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-lawmakers.csv), 300 rows)
 - [state-ai-law-sponsor-groups](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-sponsor-groups.md): One party, or committees, or governors’ bills, with the laws they are first sponsor of. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-sponsor-groups.csv), 6 rows)
-- [state-ai-law-sponsors](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-sponsors.md): One state law with a part on AI, with its first sponsor. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-sponsors.csv), 404 rows)
+- [state-ai-law-sponsors](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-sponsors.md): One state law with a part on AI, with its first sponsor. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-law-sponsors.csv), 441 rows)
 
 ### [77 of 456 state AI bills set a size line. In 20 the line moved, and in 13 of them firms were let off](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-bills-size-lines.html)
 

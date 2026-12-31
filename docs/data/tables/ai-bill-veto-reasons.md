@@ -31,11 +31,11 @@ All 9 rows.
 | reason | reason_words | vetoes |
 | --- | --- | --- |
 | not needed | Not needed: overlap with a law or proposal, possible without a new law, or no problem to solve | 9 |
-| cost or burden | Cost, or a burden on agencies or business | 8 |
-| too broad or unclear | Too broad or unclear | 8 |
+| cost or burden | Cost, or a burden on agencies or business | 7 |
+| too broad or unclear | Too broad or unclear | 7 |
 | would not work | Would not do what it is meant to do | 7 |
 | free speech | Free speech | 2 |
-| too early | Too early | 2 |
 | protects companies | Protects companies more than children | 1 |
+| too early | Too early | 1 |
 | other | Another reason | 2 |
 | no message read | No message read | 1 |

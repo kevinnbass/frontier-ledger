@@ -10,8 +10,6 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### analysis (`#/analysis`), continued
 
-- [state-ai-about-people](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-about-people.md): One system on a state’s list whose words tie it to a step in a person’s case. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-about-people.csv), 22 rows)
-- [state-ai-entries-set-aside](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-entries-set-aside.md): One entry that an agency withdrew or that this site read and did not count. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-entries-set-aside.csv), 21 rows)
 - [state-ai-list-facts](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-list-facts.md): One number or passage from a state’s paper on its AI or decision systems. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-list-facts.csv), 21 rows)
 - [data-center-pause-results](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-pause-results.md): One outcome. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-pause-results.csv), 6 rows)
 - [data-center-pause-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-pause-bills.md): One proposal: a bill, or the same bill in both chambers. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-pause-bills.csv), 32 rows)
@@ -240,8 +238,8 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### state-bills (`#/state-bills`)
 
-- [state-ai-measures](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measures.md): One bill, resolution, rule, order or local measure on AI of a state, the District of Columbia, Puerto Rico or Guam. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measures.csv), 3850 rows)
-- [state-ai-measure-reasons](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measure-reasons.md): One reason why a status, subject, position, witness or lobbying record of a state measure cannot be told. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measure-reasons.csv), 782 rows)
+- [state-ai-measures](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measures.md): One bill, resolution, rule, order or local measure on AI of a state, the District of Columbia, Puerto Rico or Guam. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measures.csv), 3912 rows)
+- [state-ai-measure-reasons](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measure-reasons.md): One reason why a status, subject, position, witness or lobbying record of a state measure cannot be told. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-measure-reasons.csv), 830 rows)
 - [state-ai-records-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-records-by-state.md): One kind of record in one state: whether testimony, positions or lobbying can be read by bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-records-by-state.csv), 159 rows)
 
 ### statements (`#/statements`)
@@ -255,7 +253,7 @@ The link on a table’s name opens a page that explains every column and shows r
 ### updates (`#/updates`)
 
 - [site-updates](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.csv), 242 rows)
-- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 846 rows)
+- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 857 rows)
 
 ### Study tables shown inside analysis pages
 

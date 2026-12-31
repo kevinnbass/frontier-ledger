@@ -374,8 +374,8 @@ const tabHere=t=>(t.routes||[t.path]).includes(param?page+'/'+param:page);
 // (app.js brings the marked one into view). Profile pages have none.
 function sectionTabs(){
   const m=menuOf(),here=param?page+'/'+param:page,all=m&&m!==aboutMenu?menuRecords(m):[];
-  if(!all.some(t=>t.path===here))return '';
-  return `<nav class="tabs subnav section-tabs" aria-label="Records on ${esc(m.label)}">${all.map(t=>activeLink(t.path,t.label,t.path===here)).join('')}</nav>`;
+  if(!all.some(t=>t.path===here))return findingTop();
+  return `<nav class="tabs subnav section-tabs" aria-label="Records on ${esc(m.label)}">${all.map(t=>activeLink(t.path,t.label,t.path===here)).join('')}</nav>`+findingTop();
 }
 function setTitle(title){document.title=title+' · Frontier Ledger';}
 function bread(items){

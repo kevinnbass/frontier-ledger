@@ -582,10 +582,10 @@ capitol-ledger-joint-letters.csv  22 rows
 capitol-ledger-letter-signers.csv  348 rows
 capitol-ledger-staff-moves.csv  42 rows
 capitol-ledger-funded-travel.csv  35 rows
-capitol-ledger-state-ai-measures.csv  3,850 rows
-capitol-ledger-state-ai-measure-reasons.csv  782 rows
+capitol-ledger-state-ai-measures.csv  3,912 rows
+capitol-ledger-state-ai-measure-reasons.csv  830 rows
 capitol-ledger-state-ai-records-by-state.csv  159 rows
-capitol-ledger-state-ai-laws.csv  98 rows
+capitol-ledger-state-ai-laws.csv  99 rows
 capitol-ledger-ai-bill-prints.csv  7,736 rows
 capitol-ledger-ai-law-sentences.csv  4,019 rows
 capitol-ledger-traveling-sentences.csv  647 rows
@@ -1038,8 +1038,8 @@ capitol-ledger-driverless-crashes-deadly-or-serious.csv  17 rows
 capitol-ledger-crash-accounts-withheld.csv  84 rows
 capitol-ledger-waymo-california-trips-and-crashes.csv  38 rows
 capitol-ledger-driverless-software-recalls.csv  19 rows
-capitol-ledger-state-ai-law-sponsors.csv  404 rows
-capitol-ledger-state-ai-law-lawmakers.csv  272 rows
+capitol-ledger-state-ai-law-sponsors.csv  441 rows
+capitol-ledger-state-ai-law-lawmakers.csv  300 rows
 capitol-ledger-state-ai-law-sponsor-groups.csv  6 rows
 capitol-ledger-chat-firm-user-data-requests.csv  11 rows
 capitol-ledger-user-data-request-reports.csv  11 rows
@@ -1324,6 +1324,6 @@ capitol-ledger-anthropic-routes.csv  43 rows
 capitol-ledger-evaluation-records.csv  413 rows
 capitol-ledger-metr-commitments.csv  6 rows
 capitol-ledger-site-updates.csv  242 rows
-capitol-ledger-site-corrections.csv  846 rows
+capitol-ledger-site-corrections.csv  857 rows
 
 ```

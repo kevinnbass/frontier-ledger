@@ -8,7 +8,7 @@ Under each headline: what the analysis answers, then its tables. The link on a t
 
 ## Analyses and their tables
 
-### [Anthropic’s lobbying spending is 12 times its 2024 level. Meta’s and Amazon’s barely moved](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-growth.html)
+### [Anthropic’s lobbying spending from January to September is 12 times that of the same months of 2024](https://kevinnbass.github.io/frontier-ledger/analysis/ai-lobbying-growth.html)
 
 Question: How has AI companies’ spending on lobbying changed?
 
@@ -122,7 +122,7 @@ These numbers depend on which states print positions and which companies write p
 - [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows)
 - [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3395 rows)
 
-### [TechNet opposed 92 state AI bills on record, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
+### [In state records, TechNet opposed 92 state AI bills, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
 
 Question: Who opposes state AI bills the most?
 

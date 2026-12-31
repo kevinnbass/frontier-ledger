@@ -10,7 +10,7 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### analysis (`#/analysis`)
 
-- [state-ai-laws](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.md): Listed measures and laws counted for AI, including estimates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.csv), 98 rows)
+- [state-ai-laws](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.md): Listed measures and laws counted for AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.csv), 99 rows)
 - [times-spy-claim-statements](https://kevinnbass.github.io/frontier-ledger/data/tables/times-spy-claim-statements.md): One statement of the spy claim in a Times report, with its source. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/times-spy-claim-statements.csv), 30 rows)
 - [times-attributions-by-kind](https://kevinnbass.github.io/frontier-ledger/data/tables/times-attributions-by-kind.md): One Times report and kind of source: attributions in two readings. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/times-attributions-by-kind.csv), 66 rows)
 - [h200-licence-applications](https://kevinnbass.github.io/frontier-ledger/data/tables/h200-licence-applications.md): One licence application on the Commerce table of May 11, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/h200-licence-applications.csv), 54 rows)
@@ -203,6 +203,7 @@ The link on a table’s name opens a page that explains every column and shows r
 - [foreign-technology-lobbying-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying-reports.md): One quarterly lobbying report for such a company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying-reports.csv), 1526 rows)
 - [ai-company-offices-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.md): One AI company in one year, with the number of lobbying reports that name each group of offices. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.csv), 117 rows)
 - [ai-company-offices-as-printed](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-as-printed.md): One federal office named in one AI company’s lobbying reports of one year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-as-printed.csv), 1833 rows)
+- [big-tech-spending-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.md): One amount a company reported for property and equipment: a fiscal year, or the months since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.csv), 32 rows)
 
 ## Other guides
 

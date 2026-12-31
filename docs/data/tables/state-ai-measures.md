@@ -6,7 +6,7 @@ One row is: One bill, resolution, rule, order or local measure on AI of a state,
 
 Note: In the list are measures that name AI, or a use of it, in the title, subject line or summary, and others found to be about it. Most bills of these kinds are left out on purpose unless they name AI there: on face recognition, on risk scores in bail, parole or domestic violence cases, and on how social media rank or remove posts; and most bills that name AI only in their text. Became law says that the bill passed. Only ai_part_in_final_text says whether its AI part was still in it. Count distinct counted_as so that a bill listed in two years counts once, and leave out rows whose broad_act is yes when you ask what bills are about. Spellings of one organization are joined where a register, a document or the spelling shows that they are one; others stand apart. A blank number is unknown and never a zero. States differ in what they print: compare them only with state-ai-records-by-state.
 
-- Rows: 3850
+- Rows: 3912
 - CSV: [state-ai-measures.csv](state-ai-measures.csv)
 - Key: `measure_key`
 - Shown on the site at: `#/state-bills`
@@ -18,10 +18,10 @@ Note: In the list are measures that name AI, or a use of it, in the title, subje
 | --- | --- | --- | --- | --- |
 | subjects_reason_id | state-ai-measure-reasons | reason_id | 56 | 0 |
 | status_reason_id | state-ai-measure-reasons | reason_id | 1 | 0 |
-| positions_reason_id | state-ai-measure-reasons | reason_id | 2284 | 0 |
-| testimony_reason_id | state-ai-measure-reasons | reason_id | 2151 | 0 |
-| lobbying_reason_id | state-ai-measure-reasons | reason_id | 2726 | 0 |
-| counted_as | state-ai-measures | measure_key | 3850 | 0 |
+| positions_reason_id | state-ai-measure-reasons | reason_id | 2325 | 0 |
+| testimony_reason_id | state-ai-measure-reasons | reason_id | 2192 | 0 |
+| lobbying_reason_id | state-ai-measure-reasons | reason_id | 2779 | 0 |
+| counted_as | state-ai-measures | measure_key | 3912 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -46,7 +46,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | read_on | date | Day the record was read. |
 | status_as_printed | string | The record’s own words. Dots in brackets mark words left out. |
 | law_number | string | Chapter, act or public law number as printed. Blank where the record read gives none. |
-| ai_part_in_final_text | string | For a bill that became law: yes; yes, in an earlier text (the enacted text could not be opened); no; only older law on AI (printed again); or cannot be told. Blank for every other measure. |
+| ai_part_in_final_text | string | For a bill that became law: yes; yes, in an earlier text (the enacted text could not be opened); no; only older law on AI (printed again); a related tool, AI not named; AI only as background (in its reasons or in a list for a report); no text read names AI (listed because an index or another list names it); or cannot be told. Blank for every other measure. |
 | final_text_note | string | Why the answer on the final text is not a plain yes, and whether the text read here never prints “AI” or “artificial intelligence”. |
 | first_sponsor | string | First sponsor or issuing office the record prints. Blank where it prints none. |
 | sponsors | integer | Number of sponsors and cosponsors, each name once. |
@@ -71,7 +71,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | twin_group | id | One key for all listings of a bill and its twins. Count distinct values to count twins once too. |
 | official_url | url | Address of the measure at the legislature, council or agency. |
 | address_opens | string | What the address opens: its page, its text, or a list or record that names it. |
-| status_source | string | Open States where the latest action was read through its monthly file. Open States alone for 44 of the 550 laws with a day: the day on which they became law comes from that file and could not be checked at the legislature. |
+| status_source | string | Open States where the latest action was read through its monthly file. Open States alone for 59 of the 611 laws with a day: the day on which they became law comes from that file and could not be checked at the legislature. |
 | subjects_reason_id | id | Why the subjects cannot be told. |
 | status_reason_id | id | Why the status cannot be told. |
 | positions_reason_id | id | Why the positions cannot be told, or are not public yet. |
@@ -80,7 +80,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 3850 rows. The whole table is the CSV.
+First 20 of 3912 rows. The whole table is the CSV.
 
 | measure_key | state | place | session | session_year | number | docket_number | title | kind | about | status | status_date | last_action_date | session_ended | read_on | status_as_printed | law_number | ai_part_in_final_text | final_text_note | first_sponsor | sponsors | subjects | ai_share_pct | broad_act | organizations_for | organizations_against | organizations_other | organizations | positions_not_named | positions_answer | testimony | testimony_answer | lobbying_organizations | lobbying_answer | twins | carried_over | went_on_with | went_on_with_number | counted_as | twin_group | official_url | address_opens | status_source | subjects_reason_id | status_reason_id | positions_reason_id | testimony_reason_id | lobbying_reason_id |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

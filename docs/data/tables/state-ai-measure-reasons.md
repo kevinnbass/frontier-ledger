@@ -6,7 +6,7 @@ One row is: One reason why a status, subject, position, witness or lobbying reco
 
 Note: The columns that end in _reason_id in state-ai-measures lead here.
 
-- Rows: 782
+- Rows: 830
 - CSV: [state-ai-measure-reasons.csv](state-ai-measure-reasons.csv)
 - Key: `reason_id`
 - Shown on the site at: `#/state-bills`
@@ -25,7 +25,7 @@ No joins are declared for this table.
 
 ## Rows
 
-First 20 of 782 rows. The whole table is the CSV.
+First 20 of 830 rows. The whole table is the CSV.
 
 | reason_id | reason |
 | --- | --- |

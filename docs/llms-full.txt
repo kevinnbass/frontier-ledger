@@ -69,14 +69,14 @@ Each line gives a question, the one table that answers it, its columns, and what
 - [Questions](questions.html): each short analysis as one plain question with its answer, by subject. [Part 2](questions-2.html) [Part 3](questions-3.html) [Part 4](questions-4.html)
 - [AI bills in Congress](bills/index.html): one page an AI or AI chip bill, by how far it got: status, sponsors, votes, objections, other versions, who supports or opposes it, lobbying reports, cost. For a bill read bills/{congress}-{type}{number}.html, such as bills/119-hr1.html; its rows are data/bills/119-hr1.json.
 - [What was added when](updates.html): each update with its new analyses and tables, newest first. [Feed](updates.xml).
-- [Corrections](corrections.html): 846 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
+- [Corrections](corrections.html): 857 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz) (13673607 bytes, packed with gzip). Cells are strings in column order. [Python example](data/README.md). [Unpacked](data/political-records.json), it lacks the rows of the 12 largest tables.
-- [SQLite](data/frontier-ledger.sqlite.gz) (17587485 bytes, packed with gzip) holds every table. See `_about`, `_tables`, `_columns` and `_joins`. [Unpacked](data/frontier-ledger.sqlite), it lacks the 12 largest tables; `rows_in` in `_tables` names them.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz) (13694628 bytes, packed with gzip). Cells are strings in column order. [Python example](data/README.md). [Unpacked](data/political-records.json), it lacks the rows of the 12 largest tables.
+- [SQLite](data/frontier-ledger.sqlite.gz) (17608412 bytes, packed with gzip) holds every table. See `_about`, `_tables`, `_columns` and `_joins`. [Unpacked](data/frontier-ledger.sqlite), it lacks the 12 largest tables; `rows_in` in `_tables` names them.
 - [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 777 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 85 tables).
 
@@ -115,7 +115,7 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 
 ### analysis (`#/analysis`)
 
-- [state-ai-laws](data/tables/state-ai-laws.md): Listed measures and laws counted for AI, including estimates. ([CSV](data/tables/state-ai-laws.csv), 98 rows)
+- [state-ai-laws](data/tables/state-ai-laws.md): Listed measures and laws counted for AI. ([CSV](data/tables/state-ai-laws.csv), 99 rows)
 - [times-spy-claim-statements](data/tables/times-spy-claim-statements.md): One statement of the spy claim in a Times report, with its source. ([CSV](data/tables/times-spy-claim-statements.csv), 30 rows)
 - [times-attributions-by-kind](data/tables/times-attributions-by-kind.md): One Times report and kind of source: attributions in two readings. ([CSV](data/tables/times-attributions-by-kind.csv), 66 rows)
 - [h200-licence-applications](data/tables/h200-licence-applications.md): One licence application on the Commerce table of May 11, 2026. ([CSV](data/tables/h200-licence-applications.csv), 54 rows)
@@ -514,8 +514,8 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 - [crash-accounts-withheld](data/tables/crash-accounts-withheld.md): One company and one kind of system. ([CSV](data/tables/crash-accounts-withheld.csv), 84 rows)
 - [waymo-california-trips-and-crashes](data/tables/waymo-california-trips-and-crashes.md): One month of Waymo’s passenger service without a driver in California. ([CSV](data/tables/waymo-california-trips-and-crashes.csv), 38 rows)
 - [driverless-software-recalls](data/tables/driverless-software-recalls.md): One recall of an automated driving system. ([CSV](data/tables/driverless-software-recalls.csv), 19 rows)
-- [state-ai-law-sponsors](data/tables/state-ai-law-sponsors.md): One state law with a part on AI, with its first sponsor. ([CSV](data/tables/state-ai-law-sponsors.csv), 404 rows)
-- [state-ai-law-lawmakers](data/tables/state-ai-law-lawmakers.md): One lawmaker who is first sponsor of a state law with a part on AI. ([CSV](data/tables/state-ai-law-lawmakers.csv), 272 rows)
+- [state-ai-law-sponsors](data/tables/state-ai-law-sponsors.md): One state law with a part on AI, with its first sponsor. ([CSV](data/tables/state-ai-law-sponsors.csv), 441 rows)
+- [state-ai-law-lawmakers](data/tables/state-ai-law-lawmakers.md): One lawmaker who is first sponsor of a state law with a part on AI. ([CSV](data/tables/state-ai-law-lawmakers.csv), 300 rows)
 - [state-ai-law-sponsor-groups](data/tables/state-ai-law-sponsor-groups.md): One party, or committees, or governors’ bills, with the laws they are first sponsor of. ([CSV](data/tables/state-ai-law-sponsor-groups.csv), 6 rows)
 - [chat-firm-user-data-requests](data/tables/chat-firm-user-data-requests.md): One half-year in OpenAI’s or Anthropic’s reports on government requests for user data. ([CSV](data/tables/chat-firm-user-data-requests.csv), 11 rows)
 - [user-data-request-reports](data/tables/user-data-request-reports.md): One of eleven companies and services, with or without a published count of government requests. ([CSV](data/tables/user-data-request-reports.csv), 11 rows)
@@ -927,8 +927,8 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 
 ### state-bills (`#/state-bills`)
 
-- [state-ai-measures](data/tables/state-ai-measures.md): One bill, resolution, rule, order or local measure on AI of a state, the District of Columbia, Puerto Rico or Guam. ([CSV](data/tables/state-ai-measures.csv), 3850 rows)
-- [state-ai-measure-reasons](data/tables/state-ai-measure-reasons.md): One reason why a status, subject, position, witness or lobbying record of a state measure cannot be told. ([CSV](data/tables/state-ai-measure-reasons.csv), 782 rows)
+- [state-ai-measures](data/tables/state-ai-measures.md): One bill, resolution, rule, order or local measure on AI of a state, the District of Columbia, Puerto Rico or Guam. ([CSV](data/tables/state-ai-measures.csv), 3912 rows)
+- [state-ai-measure-reasons](data/tables/state-ai-measure-reasons.md): One reason why a status, subject, position, witness or lobbying record of a state measure cannot be told. ([CSV](data/tables/state-ai-measure-reasons.csv), 830 rows)
 - [state-ai-records-by-state](data/tables/state-ai-records-by-state.md): One kind of record in one state: whether testimony, positions or lobbying can be read by bill. ([CSV](data/tables/state-ai-records-by-state.csv), 159 rows)
 
 ### statements (`#/statements`)
@@ -942,7 +942,7 @@ The same list, in files small enough for one fetch: [guides/tables.md](https://k
 ### updates (`#/updates`)
 
 - [site-updates](data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](data/tables/site-updates.csv), 242 rows)
-- [site-corrections](data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](data/tables/site-corrections.csv), 846 rows)
+- [site-corrections](data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](data/tables/site-corrections.csv), 857 rows)
 
 ### Study tables shown inside analysis pages
 
@@ -1040,7 +1040,7 @@ Gifts, refunds and ads in campaign records, and who received the money.
 
 Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
 
-- [Anthropic’s lobbying spending is 12 times its 2024 level. Meta’s and Amazon’s barely moved](analysis/ai-lobbying-growth.html): Lobbying spending. Table [ai-lobbying-growth](data/tables/ai-lobbying-growth.md). Question: How has AI companies’ spending on lobbying changed?
+- [Anthropic’s lobbying spending from January to September is 12 times that of the same months of 2024](analysis/ai-lobbying-growth.html): Lobbying spending. Table [ai-lobbying-growth](data/tables/ai-lobbying-growth.md). Question: How has AI companies’ spending on lobbying changed?
 - [AI is named in 39% of the lines in Google’s 2026 lobbying reports, up from 6% in 2021](analysis/ai-lobbying-ai-share.html): What lobbying reports name. Table [ai-lobbying-ai-share](data/tables/ai-lobbying-ai-share.md). Question: How many lines in tech companies’ lobbying reports name AI?
 - [At least 247 new lobbying registrations name AI in 2026 so far, up from at least 19 in all of 2020](analysis/new-lobbying-registrations-on-ai.html): Newcomers to lobbying. Table [new-ai-lobbying-by-year](data/tables/new-ai-lobbying-by-year.md). Question: How many new lobbying registrations name AI?
 - [Lobbying, January to September 2026: trade group SIIA reported $4.2 million, AI safety group ARI $1.7 million](analysis/tech-trade-groups-money-and-members.html): Tech and AI safety lobbies. Table [tech-groups](data/tables/tech-groups.md). Question: How much do tech trade groups and AI safety groups spend on lobbying?
@@ -1053,7 +1053,7 @@ Who lobbies on AI, what it costs, which bills they name, and what companies pay 
 - [Other lobbying clients also named 39 of the 41 bills in Anthropic’s federal lobbying reports](analysis/anthropic-bills-other-clients.html): Anthropic’s bills. Table [anthropic-bills-other-clients](data/tables/anthropic-bills-other-clients.md). Question: Do others lobby on the same bills as Anthropic?
 - [Three bills in lobbying reports for Anthropic list Tom Cotton as sponsor](analysis/cotton-three-listed-bills.html): Senate bills · 2026 Q2 and 2026 Q3. Table [cotton-bill-mentions](data/tables/cotton-bill-mentions.md). Question: Which bills that Anthropic lobbied on did Tom Cotton sponsor?
 - [AI companies opposed 22 state AI bills on record and backed 32](analysis/ai-companies-on-ai-bills.html): AI companies on AI bills. Table [ai-bill-position-counts](data/tables/ai-bill-position-counts.md). Question: How many AI bills have AI companies supported or opposed?
-- [TechNet opposed 92 state AI bills on record, more than any other group](analysis/who-opposes-state-ai-bills.html): State AI bills. Table [ai-bill-position-counts](data/tables/ai-bill-position-counts.md). Question: Who opposes state AI bills the most?
+- [In state records, TechNet opposed 92 state AI bills, more than any other group](analysis/who-opposes-state-ai-bills.html): State AI bills. Table [ai-bill-position-counts](data/tables/ai-bill-position-counts.md). Question: Who opposes state AI bills the most?
 - [55 of 64 asks by seven AI companies and an investor are at least partly in the U.S. AI plan or an order since](analysis/what-ai-companies-asked-the-white-house.html): What AI companies asked for. Table [ai-plan-subjects](data/tables/ai-plan-subjects.md). Question: Did the White House AI plan include what AI companies asked for?
 - [966 of the 1,220 lobbyists named for AI and tech companies list a past government post](analysis/ai-lobbyists-former-posts.html): Past government posts. Table [ai-lobbyists-former-posts](data/tables/ai-lobbyists-former-posts.md). Question: How many AI lobbyists used to work for the government?
 - [12 of 30 lobbying reports for Anthropic in 2026 name a White House office. For OpenAI it is 7 of 15](analysis/offices-ai-companies-lobby.html): Beyond Congress. Table [ai-company-offices-by-year](data/tables/ai-company-offices-by-year.md). Question: How many lobbying reports for Anthropic and OpenAI name the White House?
@@ -1114,7 +1114,7 @@ How it voted, what its bills say, who testified, and what members own, trade and
 - [Members of Congress sent companies at least 136 letters about AI since 2023. Public answers were found to 11](analysis/letters-to-ai-companies.html): Letters to AI companies. Table [ai-letter-companies](data/tables/ai-letter-companies.md). Question: How many letters has Congress sent AI companies?
 - [Congress’s researchers wrote 32 new reports on AI, chips and data centers in 2026, up from 16 the year before](analysis/what-congress-experts-write-on-ai.html): Congress’s own experts. Table [crs-ai-reports](data/tables/crs-ai-reports.md). Question: How many reports on AI do Congress’s own researchers write?
 - [Elissa Slotkin proposed a joint AI committee. Her office later reported a caucus vote](analysis/slotkin-ai-committee.html): AI oversight in Congress. Table [slotkin-ai-committee](data/tables/slotkin-ai-committee.md). Question: Is there a plan for a special committee on AI in Congress?
-- [At least 103 of 533 members of Congress reported trades in AI and chip companies](analysis/member-ai-trades.html): Trades reported by members of Congress. Table [member-ai-trades-by-company](data/tables/member-ai-trades-by-company.md). Question: How many members of Congress trade AI stocks?
+- [Since 2023, at least 103 of 533 members of Congress reported trades in AI and chip companies](analysis/member-ai-trades.html): Trades reported by members of Congress. Table [member-ai-trades-by-company](data/tables/member-ai-trades-by-company.md). Question: How many members of Congress trade AI stocks?
 - [At least 104 of 424 House members reported AI or chip stock for 2025, their own or their family’s](analysis/house-members-ai-shares.html): Holdings reported by House members. Table [house-members-ai-shares-by-company](data/tables/house-members-ai-shares-by-company.md). Question: How many House members report AI stocks?
 - [68 of 339 members who sat on AI-related committees reported AI stock trades; so did 32 of the 194 others](analysis/ai-stock-trades-by-committee.html): Trades reported by members of Congress. Table [ai-stock-trades-by-committee](data/tables/ai-stock-trades-by-committee.md). Question: Are members on AI committees more likely to trade AI stocks?
 - [Members of Congress reported 923 AI and chip trades more than 45 days after the trade, 524 in one report](analysis/late-ai-stock-reports.html): Trades reported by members of Congress. Table [late-ai-stock-reports-by-member](data/tables/late-ai-stock-reports-by-member.md). Question: How often do members of Congress report AI stock trades late?
@@ -1182,12 +1182,12 @@ What agencies buy and use, who advises and meets officials, and what the states 
 - [Anthropic was the main destination listed for three of 27 Biden officials](analysis/biden-officials-destinations.html): Biden administration · AI policy. Table [biden-officials-destinations](data/tables/biden-officials-destinations.md). Question: How many former Biden officials on this site’s list went to Anthropic?
 - [At least 77 members of Congress and 6 senior officials reported trades in AI and chip companies](analysis/ai-stock-trades-congress-and-officials.html): Trades reported by Congress and the executive branch. Table [ai-stock-trades-people](data/tables/ai-stock-trades-people.md). Question: Do members of Congress and senior officials trade AI stocks?
 - [At least 6 of 36 senior officials reported trades in AI and chip companies](analysis/officials-ai-stock-reports.html): Trades reported by executive branch officials. Table [officials-ai-trades-by-company](data/tables/officials-ai-trades-by-company.md). Question: Did Trump and senior officials trade AI stocks?
-- [States and territories have passed at least 404 laws with a part on AI](analysis/state-ai-laws.html): State laws on AI. Table [state-ai-laws](data/tables/state-ai-laws.md). Question: How many AI laws have states passed?
-- [Governors have vetoed at least 40 bills with a part on AI, while at least 404 became law](analysis/ai-bills-governors-vetoed.html): Vetoed AI bills. Table [ai-bill-vetoes](data/tables/ai-bill-vetoes.md). Question: How many AI bills have governors vetoed?
+- [States and territories have passed at least 441 laws with a part on AI](analysis/state-ai-laws.html): State laws on AI. Table [state-ai-laws](data/tables/state-ai-laws.md). Question: How many AI laws have states passed?
+- [Governors have vetoed at least 37 bills with a part on AI, while at least 441 became law](analysis/ai-bills-governors-vetoed.html): Vetoed AI bills. Table [ai-bill-vetoes](data/tables/ai-bill-vetoes.md). Question: How many AI bills have governors vetoed?
 - [Of 44 governors’ yearly addresses in 2026, 22 named AI and 12 named data centers](analysis/governors-on-ai.html): Governors on AI. Table [governor-addresses](data/tables/governor-addresses.md). Question: How many governors talk about AI in their yearly speeches?
 - [Attorneys general of at least 18 states have sued over AI products, and 12 of the 20 suits found name OpenAI](analysis/state-attorneys-general-on-ai.html): State attorneys general. Table [attorney-general-ai-acts](data/tables/attorney-general-ai-acts.md). Question: How many states have sued over AI products?
 - [By Dec. 25, 2026, at least 107 AI bills and resolutions were filed for the 2027 sessions of 14 states](analysis/state-ai-bills-waiting-for-2027.html): State AI bills. Table [state-ai-bills-2027](data/tables/state-ai-bills-2027.md). Question: Which states have AI bills ready for their next sessions?
-- [Maryland state Sen. Katie Hester is first sponsor of eight of 404 state AI laws on this site’s list, the most](analysis/state-lawmakers-behind-ai-laws.html): State AI laws. Table [state-ai-law-lawmakers](data/tables/state-ai-law-lawmakers.md). Question: Which state lawmakers are behind the most AI laws?
+- [Maryland state Sen. Katie Hester is first sponsor of eight of 441 state AI laws on this site’s list, the most](analysis/state-lawmakers-behind-ai-laws.html): State AI laws. Table [state-ai-law-lawmakers](data/tables/state-ai-law-lawmakers.md). Question: Which state lawmakers are behind the most AI laws?
 - [77 of 456 state AI bills set a size line. In 20 the line moved, and in 13 of them firms were let off](analysis/state-ai-bills-size-lines.html): State AI bills. Table [state-ai-size-changes](data/tables/state-ai-size-changes.md). Question: Do state AI bills treat small and large companies differently?
 - [Three state laws make large AI developers guard only the model weights they have not released](analysis/open-weights-in-ai-laws.html): Open models. Table [model-weights-in-law](data/tables/model-weights-in-law.md). Question: What do state laws say about AI models whose weights are released?
 - [At least 45 state AI bodies since 2019: 10 must include the tech industry, 11 labor, six consumers](analysis/state-ai-task-forces.html): State task forces on AI. Table [state-ai-bodies](data/tables/state-ai-bodies.md). Question: Who must have a seat on state AI task forces?

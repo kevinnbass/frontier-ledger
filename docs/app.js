@@ -653,6 +653,8 @@ function show(token,options,savedY,arrived=false){
   exportData=[];
   try{
     main.innerHTML=Object.hasOwn(routes,page)?routes[page]():missing();
+    // under the last block of the page: the page on gifts to Congress has a block with a picture before it
+    {const more=findingFoot();if(more)(Array.from(main.children).filter(e=>e.classList.contains('wrap')).pop()||main).insertAdjacentHTML('beforeend',more);}
     shownPage=cleanURL();rendered=true;
     if(page==='bill-text')billText.after();if(page==='inside')insideLaw.after();
     if(page==='state')stateMore();

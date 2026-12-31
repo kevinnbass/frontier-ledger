@@ -151,3 +151,10 @@ html{scroll-padding-top:92px}
 /* the pages of records of a subject: on a phone one line that moves sideways */
 .subnav.section-tabs{gap:0 22px}
 @media(max-width:730px){.subnav.section-tabs{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin-inline:calc(-1*var(--gutter));padding-inline:var(--gutter)}.subnav.section-tabs::-webkit-scrollbar{display:none}.subnav.section-tabs a{flex:none}}
+/* findings that go with a page of records: one line above them, the list under them */
+.page-finding{display:grid;gap:5px;margin:18px 0 22px;padding:13px 16px 14px;border-left:3px solid var(--accent);background:var(--soft,transparent);max-width:860px}
+.page-finding a{font:520 20px/1.26 var(--serif);letter-spacing:-.016em;text-wrap:pretty}
+.page-finding a:hover{color:var(--accent)}
+.page-findings{margin-top:44px}
+.page-findings .find-lines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px}
+@media(max-width:730px){.page-finding{margin:14px 0 18px;padding:11px 13px 12px}.page-finding a{font-size:18px}.page-findings .find-lines{grid-template-columns:minmax(0,1fr)}}

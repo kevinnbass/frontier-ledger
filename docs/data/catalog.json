@@ -19589,11 +19589,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "88ac40aedcfe8578661ff2ad4f45886e74c03bcddcb55520ba53f9044d362186",
+  "data_sha256": "f4ea149129c4f144973904e206145976f5ac5d03960ae3e3cd61d26783f580cb",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 13873878,
-    "sha256": "5c9729c73ac868e0fb0c11622bda69b945242c62b236aec900d60d400db80598"
+    "bytes": 13893928,
+    "sha256": "fba42aed4c826c4379331985efcb0d12ee16764732da333d9d435e8b1a3c7cf3"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -20734,14 +20734,14 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite.gz",
-    "bytes": 17587485,
-    "sha256": "9ace71d308642d1b0c7367da7fc9d16d37c78715b0160d7ccbe01b6d890cdcfb",
-    "unpacked_bytes": 113917952,
-    "unpacked_sha256": "ea08de51b9ad655d7ec9004e852e66b28585d3481e27d2dfceb205135f52dd0e",
+    "bytes": 17608412,
+    "sha256": "3a30f1f7246d5eba1c1c88e81e45a37a10189c236ca1c3cbd102474ba62a5cc6",
+    "unpacked_bytes": 113999872,
+    "unpacked_sha256": "c786db6114e9abb7ba850fc765a097e9d8fdca3f362c35de58587eb26cc92a54",
     "plain": {
       "path": "data/frontier-ledger.sqlite",
-      "bytes": 82272256,
-      "sha256": "ed01fa167984d7fd976260038932301cbde143930f7375d028b205187500f7a4",
+      "bytes": 82354176,
+      "sha256": "02d1bd58bc79be137600c803ab309587f91eccc754d8b2758cd7307a4304f565",
       "without": [
         "ai-bill-prints",
         "ai-chip-bill-lobbying-clients",
@@ -25957,9 +25957,9 @@
       "page": "state-bills",
       "path": "data/tables/state-ai-measures.csv",
       "about": "data/tables/state-ai-measures.md",
-      "rows": 3850,
-      "bytes": 2741008,
-      "sha256": "53dd43158ff74ff7e4c84639d297d6a38b9294b59b768377660a5f77cfdeab9b",
+      "rows": 3912,
+      "bytes": 2780904,
+      "sha256": "6400d98ebde200081e81042ab22413433e1ee46bcbac72eef898a4faad792731",
       "key": [
         "measure_key"
       ],
@@ -25996,7 +25996,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 2284,
+          "matched": 2325,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -26008,7 +26008,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 2151,
+          "matched": 2192,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -26020,7 +26020,7 @@
           "to": [
             "reason_id"
           ],
-          "matched": 2726,
+          "matched": 2779,
           "unmatched": 0,
           "note": "Why the record is unknown."
         },
@@ -26032,7 +26032,7 @@
           "to": [
             "measure_key"
           ],
-          "matched": 3850,
+          "matched": 3912,
           "unmatched": 0,
           "note": "The later listing of a bill listed in two years."
         }
@@ -26126,7 +26126,7 @@
         {
           "name": "ai_part_in_final_text",
           "type": "string",
-          "meaning": "For a bill that became law: yes; yes, in an earlier text (the enacted text could not be opened); no; only older law on AI (printed again); or cannot be told. Blank for every other measure."
+          "meaning": "For a bill that became law: yes; yes, in an earlier text (the enacted text could not be opened); no; only older law on AI (printed again); a related tool, AI not named; AI only as background (in its reasons or in a list for a report); no text read names AI (listed because an index or another list names it); or cannot be told. Blank for every other measure."
         },
         {
           "name": "final_text_note",
@@ -26251,7 +26251,7 @@
         {
           "name": "status_source",
           "type": "string",
-          "meaning": "Open States where the latest action was read through its monthly file. Open States alone for 44 of the 550 laws with a day: the day on which they became law comes from that file and could not be checked at the legislature."
+          "meaning": "Open States where the latest action was read through its monthly file. Open States alone for 59 of the 611 laws with a day: the day on which they became law comes from that file and could not be checked at the legislature."
         },
         {
           "name": "subjects_reason_id",
@@ -26288,9 +26288,9 @@
       "page": "state-bills",
       "path": "data/tables/state-ai-measure-reasons.csv",
       "about": "data/tables/state-ai-measure-reasons.md",
-      "rows": 782,
-      "bytes": 269289,
-      "sha256": "d8ef8186ed9663246047916dd9324e36318c0b04a9f80ab14e019caafed6d8f2",
+      "rows": 830,
+      "bytes": 292156,
+      "sha256": "2bd71674bb7e62dfc5afd9d3eae32830717adc09802e5253f32ea5325cd90c07",
       "key": [
         "reason_id"
       ],
@@ -26317,8 +26317,8 @@
       "path": "data/tables/state-ai-records-by-state.csv",
       "about": "data/tables/state-ai-records-by-state.md",
       "rows": 159,
-      "bytes": 39349,
-      "sha256": "521f2b4ab0281b0255910179b5b5954122766abf2bd4dacbdc4e7642bfd73296",
+      "bytes": 39348,
+      "sha256": "74cc6d271e15cac4c49f7cd5b8d6f59dcd9e283094e77ed0f872d1d8cb03985d",
       "key": [
         "row_key"
       ],
@@ -26393,13 +26393,13 @@
     {
       "name": "state-ai-laws",
       "title": "State laws with a part on AI",
-      "one_row_is": "Listed measures and laws counted for AI, including estimates.",
+      "one_row_is": "Listed measures and laws counted for AI.",
       "page": "analysis/state-ai-laws",
       "path": "data/tables/state-ai-laws.csv",
       "about": "data/tables/state-ai-laws.md",
-      "rows": 98,
-      "bytes": 8778,
-      "sha256": "e96324803593ed850b9aaa2fd2005cf9fe51f10e86bf620826a07471ffa8eab7",
+      "rows": 99,
+      "bytes": 10115,
+      "sha256": "147515986d0fd8ea8a281e2c821532d87c62833a04dc68804aea8628d274a297",
       "key": [
         "row_key"
       ],
@@ -26423,7 +26423,7 @@
         {
           "name": "bills_introduced",
           "type": "integer",
-          "meaning": "Listed measures classified as bills, counted once. Includes prefilings, potential AI links and Rhode Island H 6423, a resolution. Blank for a year."
+          "meaning": "Listed measures classified as bills, counted once. Includes prefilings and potential AI links. Blank for a year."
         },
         {
           "name": "became_law",
@@ -26433,7 +26433,7 @@
         {
           "name": "ai_laws",
           "type": "integer",
-          "meaning": "Listed laws judged to include AI, including estimates from earlier texts. Subject counts use assigned tags only. Left out of the list, as counted on Dec. 27, 2026: 702 state bills whose text prints the words artificial intelligence; and, in part the same, 573 bills left out that this site looked at, found by their text or as related programs such as face recognition, among them 67 laws with a part on AI, budgets and other broad acts included."
+          "meaning": "Laws whose final text has a part with effect that names AI or machine learning, or that is about pictures, voices or likenesses made or altered by computer. Counted on Dec. 29, 2026. Budgets and other broad acts are left out. Subject counts use assigned tags only."
         },
         {
           "name": "ai_laws_twins_once",
@@ -26448,7 +26448,7 @@
         {
           "name": "laws_without_ai",
           "type": "integer",
-          "meaning": "Laws whose part on AI was taken out before they passed."
+          "meaning": "Laws whose part on AI was taken out before they passed, or hung on another bill that was vetoed."
         },
         {
           "name": "laws_with_older_ai_only",
@@ -26458,7 +26458,22 @@
         {
           "name": "laws_not_known",
           "type": "integer",
-          "meaning": "Laws where it cannot be told, for want of a text or because the text names no AI."
+          "meaning": "Laws whose final text could not be opened, so that it cannot be told."
+        },
+        {
+          "name": "laws_on_related_tools",
+          "type": "integer",
+          "meaning": "Laws about a related tool or practice, such as risk scores, face recognition or profiling, whose final text does not name AI."
+        },
+        {
+          "name": "laws_with_ai_as_background",
+          "type": "integer",
+          "meaning": "Laws that name AI only in their reasons, in an opening paragraph or as one example in a list for a report."
+        },
+        {
+          "name": "laws_that_never_name_ai",
+          "type": "integer",
+          "meaning": "Laws that are on the list because an index or another list names them, while no text of theirs that was read names AI."
         },
         {
           "name": "introduced_per_ai_law",
@@ -26466,7 +26481,7 @@
           "meaning": "Bills introduced for each law with a part on AI. Blank for a year."
         }
       ],
-      "note": "Only flagged broad acts are removed as such. The bill category includes prefilings and a resolution. A law has several subjects, so the rows of subjects must not be added."
+      "note": "Flagged broad acts, budgets among them, are left out. The bill category includes prefilings. A law has several subjects, so the rows of subjects must not be added."
     },
     {
       "name": "ai-bill-prints",
@@ -75145,9 +75160,9 @@
       "page": "analysis/state-lawmakers-behind-ai-laws",
       "path": "data/tables/state-ai-law-sponsors.csv",
       "about": "data/tables/state-ai-law-sponsors.md",
-      "rows": 404,
-      "bytes": 251170,
-      "sha256": "a3794e539aca4eb4eeb12f6556226ad1b3f77c706291648819a03eadf48df9c1",
+      "rows": 441,
+      "bytes": 274750,
+      "sha256": "c29bc14ea1f37cba137c50b0534b68b76bce502965ee4f1d36ad08ba235122ba",
       "key": [
         "law_id"
       ],
@@ -75160,7 +75175,7 @@
           "to": [
             "measure_key"
           ],
-          "matched": 404,
+          "matched": 441,
           "unmatched": 0,
           "note": "The law in the list of state bills."
         },
@@ -75172,7 +75187,7 @@
           "to": [
             "lawmaker_id"
           ],
-          "matched": 372,
+          "matched": 407,
           "unmatched": 0,
           "note": "The first sponsor. Blank for committees and governor’s bills."
         },
@@ -75184,7 +75199,7 @@
           "to": [
             "sponsor_group"
           ],
-          "matched": 404,
+          "matched": 441,
           "unmatched": 0,
           "note": "The party or kind of the first sponsor."
         }
@@ -75315,9 +75330,9 @@
       "page": "analysis/state-lawmakers-behind-ai-laws",
       "path": "data/tables/state-ai-law-lawmakers.csv",
       "about": "data/tables/state-ai-law-lawmakers.md",
-      "rows": 272,
-      "bytes": 36002,
-      "sha256": "53fa889ed3ea07306a4c9e23e1b00125aef69529d0440f1592b9f0feaeff9a4f",
+      "rows": 300,
+      "bytes": 39501,
+      "sha256": "57c7b61ecd6ce4504f804c3f04e22ae257bae1d36fab4dac56ade6bf9dc163b8",
       "key": [
         "lawmaker_id"
       ],
@@ -75384,8 +75399,8 @@
       "path": "data/tables/state-ai-law-sponsor-groups.csv",
       "about": "data/tables/state-ai-law-sponsor-groups.md",
       "rows": 6,
-      "bytes": 706,
-      "sha256": "3e6c6e02eeb14da9850f283ead1502ee6a9c08ae9cf35fb0c83d6cd78a1d3534",
+      "bytes": 701,
+      "sha256": "9b02d531c376a4d353751e612d9d9a7d433ddecf74d06b86b6705584ac8abecb",
       "key": [
         "sponsor_group"
       ],
@@ -79753,8 +79768,8 @@
       "path": "data/tables/ai-bill-vetoes.csv",
       "about": "data/tables/ai-bill-vetoes.md",
       "rows": 51,
-      "bytes": 42058,
-      "sha256": "4dd22944c4f93946e12c52d58f3013496e59e7fcbb6057a6c0afc3b43f5a71e2",
+      "bytes": 42103,
+      "sha256": "670812d94417315d4084a71abe5ee3f5fb31087b4c6dfe4b708ea13c11a45df0",
       "key": [
         "veto_key"
       ],
@@ -79806,7 +79821,7 @@
         {
           "name": "counted",
           "type": "string",
-          "meaning": "yes, broad act, resolution, only older law on AI, or no AI in the text that passed."
+          "meaning": "yes, broad act, resolution, only older law on AI, a related tool, AI not named, or no AI in the text that passed."
         },
         {
           "name": "part",
@@ -79889,7 +79904,7 @@
           "meaning": "The quote in quotation marks, or why there is none."
         }
       ],
-      "note": "Rows with counted yes are the number of the page. The others are broad acts, joint resolutions, bills whose passed text has no part on AI, and one that only prints older law on AI. A floor: the list starts from state-ai-measures, which leaves out most bills that name AI only somewhere in their text. New York’s S9934 of 2026 and Louisiana’s HB154 of 2024 were vetoed and are not in the table. The two of Maryland are vetoes that were overridden; state-ai-measures has them as became law. Vetoes of single budget lines are left out. The labels part and reason were given by an AI model. A second model gave the same reason for 35 of 37 counted bills with a message and the same part for all; it did not read Puerto Rico’s."
+      "note": "Rows with counted yes are the number of the page. The others are broad acts, joint resolutions, bills whose passed text has no part on AI, bills about a related tool that never name AI, and one that only prints older law on AI. A floor: the list starts from state-ai-measures, which leaves out most bills that name AI only somewhere in their text. New York’s S9934 of 2026 and Louisiana’s HB154 of 2024 were vetoed and are not in the table. The two of Maryland are vetoes that were overridden; state-ai-measures has them as became law. Vetoes of single budget lines are left out. The labels part and reason were given by an AI model. A second model gave the same reason for 33 of 34 counted bills with a message and the same part for all; it did not read Puerto Rico’s."
     },
     {
       "name": "ai-bill-vetoes-by-state",
@@ -79900,7 +79915,7 @@
       "about": "data/tables/ai-bill-vetoes-by-state.md",
       "rows": 18,
       "bytes": 1609,
-      "sha256": "f6390e99eeeabf4cbcee75710943f098c534f953beea02490d647d8acefb37d1",
+      "sha256": "26dabefaac4a57a3904a237952eeee1a8f58e7c797ea0e69bfe38f9c250e2e36",
       "key": [
         "row_key"
       ],
@@ -79963,7 +79978,7 @@
       "about": "data/tables/ai-bill-veto-reasons.md",
       "rows": 9,
       "bytes": 515,
-      "sha256": "9470496e9344de8c0b8617422d1d5f8482ad9ef790bfb336d77bed670774d6a8",
+      "sha256": "f6920a4563130fb18eb71aa48f342c6b20eb0a6564e45861740740ec669d15cc",
       "key": [
         "reason"
       ],
@@ -99172,8 +99187,8 @@
       "path": "data/tables/site-updates.csv",
       "about": "data/tables/site-updates.md",
       "rows": 242,
-      "bytes": 64221,
-      "sha256": "d701bedf8066f5ba23e0d1163805656a142211dc033ac2ddd2fecf820b062738",
+      "bytes": 64256,
+      "sha256": "123a36769a810b796d3431a44210b2f268ff9c338d8dc7f81516bec29369d827",
       "key": [
         "page_key"
       ],
@@ -99224,9 +99239,9 @@
       "page": "updates",
       "path": "data/tables/site-corrections.csv",
       "about": "data/tables/site-corrections.md",
-      "rows": 846,
-      "bytes": 438089,
-      "sha256": "e5d023aabfb8958d21667867cec4d594d2403892937cb9430ab424f557e1e9e2",
+      "rows": 857,
+      "bytes": 443730,
+      "sha256": "1af9a0a56cad83908f25e0fd3bfeef71305aca58dbfa2854a2eb953b73d25934",
       "key": [
         "page_address",
         "what_it_said"
@@ -99346,7 +99361,7 @@
       "directory-tables-3.html"
     ],
     "sha256": {
-      "directory.html": "988205e958503d49f7d09c7336a86efd286112a3526747fbbb084f64bbbe9f96",
+      "directory.html": "a20527296f8670c873d2c764b84d220cc563d772f3b0f26ec76a2954d4575f3b",
       "directory-members.html": "0cfe723ef6d7d75271999b0883f4e2df4cf1f51bb1ceb52a48b751497dfa43a8",
       "directory-members-2.html": "67bb97d13cd2b586314ef74ba44fcd806cf2d805fe3d5644c898817eade1f140",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -99384,10 +99399,10 @@
       "directory-background-5.html": "5cfefeda6f7c2979e857608443b7708faeb8a88ee327144e5f9ff6dcb5d32a1e",
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
-      "directory-analysis.html": "697df2f8e55fb396b83cd8001d0959dfa5b030cb7ed3998918dc285b45696cf3",
-      "directory-analysis-2.html": "40b1702f0359ee1cb110002e8dc990ce50e174dc3d59602a3c707b8bcbce6631",
-      "directory-analysis-3.html": "a063463c34edae75a612a10c2a0c4852094a68659ef9929e377354b6cb686e81",
-      "directory-analysis-4.html": "75994f1adad34429caf2a27bb67acaa1ddb17ed6712c152ab30d8ccabb80c10b",
+      "directory-analysis.html": "cc8b3c9d8406b5b3d02247ce41bc8aea9d70a00aaefeb60c584e6ce7a939807e",
+      "directory-analysis-2.html": "3471336ed355d6a979f9b34e5536700196a3e9a6a527987cb9aecfb2e52a9dd8",
+      "directory-analysis-3.html": "45cf48aec5f2d9366e2f2735219d007f478cb5da01462a2477de8c44b388cf0c",
+      "directory-analysis-4.html": "d13505f4c2d538caa525ca02a86acaa790c51772653b5b9bbc6ef6d2008d1509",
       "directory-cards.html": "946d3857a7433217ae01618aea4447218cba62db6172022ad07151958e6e5aa2",
       "directory-pages.html": "f290e14ae0378efbd7f1a15eff9fb730df025bc87bcf29fbc572ea7f60e0a5b9",
       "directory-tables.html": "60f1c9d55f8d37a2807142850e978ce003a2f2f6a58dc52e9be4011837f2d969",
@@ -100076,8 +100091,8 @@
           "think-tank-donor-lists",
           "think-tank-donor-listings"
         ],
-        "bytes": 32951,
-        "sha256": "12cdf8b29118f369efb09fb99e2e0c3009e254873614f53754fbad031a773404"
+        "bytes": 32964,
+        "sha256": "65801613727ff7fb5d3dd617607914ba91f2ecd74add6c5036009619987de0ad"
       },
       {
         "subject": "congress",
@@ -100244,8 +100259,8 @@
           "ai-projects-asked-for",
           "house-project-requests-by-party"
         ],
-        "bytes": 58176,
-        "sha256": "41ee44efd16c9bd73f0f2e4331c6d05ef071c55756449dd4254f5fb7828f20e3"
+        "bytes": 58188,
+        "sha256": "10a8b86bd1fb3c7eeae9c93f2eb556f6e2099357cd622cd64ab111e31f90bd60"
       },
       {
         "subject": "chips",
@@ -100531,8 +100546,8 @@
           "data-center-votes",
           "data-center-votes-apart"
         ],
-        "bytes": 59979,
-        "sha256": "92d015662a8b1e042725a14283a8f205f5b4d2938197d6841f427beb2ec80234"
+        "bytes": 59944,
+        "sha256": "e662864b5f8f813590b03887ff938d0bddae7b9d36ae7ac31ef20486f9eae5d8"
       },
       {
         "subject": "government",
@@ -100982,10 +100997,11 @@
           "foreign-technology-lobbying-years",
           "foreign-technology-lobbying-reports",
           "ai-company-offices-by-year",
-          "ai-company-offices-as-printed"
+          "ai-company-offices-as-printed",
+          "big-tech-spending-reports"
         ],
-        "bytes": 59691,
-        "sha256": "8c0ca6559cec9b451af662a16fc9d8fa6343e4ac29970e153f2d1d6be2dcb89f"
+        "bytes": 59987,
+        "sha256": "5c70c7040f5d8dfddca2f48c60145d7cf1915108612276f152e286c0a93e66ba"
       },
       {
         "label": "Every table by section",
@@ -100996,7 +101012,6 @@
           "analysis"
         ],
         "tables": [
-          "big-tech-spending-reports",
           "big-tech-spending-by-company",
           "ai-lab-named-pools",
           "ai-lab-pools-by-lab",
@@ -101189,10 +101204,12 @@
           "nyc-ai-lobbying-companies",
           "nyc-ai-lobbying-years",
           "nyc-ai-lobbying-offices",
-          "nyc-council-ai-bills"
+          "nyc-council-ai-bills",
+          "ai-chip-posts",
+          "ai-chip-post-nominations"
         ],
-        "bytes": 59823,
-        "sha256": "8710025b4759052a06c3fee30e67fc5b94f7be0ec439e7f398268d7a76cd985a"
+        "bytes": 59997,
+        "sha256": "4c6cf3abee43c8146bbe7bebebc586b95d6b15418e0690f45a0e412116d8b1a0"
       },
       {
         "label": "Every table by section",
@@ -101203,8 +101220,6 @@
           "analysis"
         ],
         "tables": [
-          "ai-chip-posts",
-          "ai-chip-post-nominations",
           "texas-data-centers",
           "texas-data-centers-by-name",
           "texas-data-centers-by-period",
@@ -101397,10 +101412,12 @@
           "home-power-prices-by-state",
           "power-use-by-state-and-year",
           "home-power-and-data-centers",
-          "state-ai-lists"
+          "state-ai-lists",
+          "state-ai-about-people",
+          "state-ai-entries-set-aside"
         ],
-        "bytes": 59786,
-        "sha256": "569e6ed7d8c568217b6166b252bda23ba381c3573c66f912043105f18d8ee170"
+        "bytes": 59890,
+        "sha256": "5cba580a6db285f4c31dda82dd53a31014f8ceee6e678db93d6362f981eb5b63"
       },
       {
         "label": "Every table by section",
@@ -101445,8 +101462,6 @@
           ""
         ],
         "tables": [
-          "state-ai-about-people",
-          "state-ai-entries-set-aside",
           "state-ai-list-facts",
           "data-center-pause-results",
           "data-center-pause-bills",
@@ -101641,8 +101656,8 @@
           "anthropic-routes",
           "evaluation-records"
         ],
-        "bytes": 57119,
-        "sha256": "fd694ece7da788054e76d28b187db3a1bedd5637be820eaf63f192553e60d2a3"
+        "bytes": 56524,
+        "sha256": "7a8879f4981096acafb3e448c101095aa70f18e2c89124fb9cd2497af2cec6b7"
       }
     ]
   },
@@ -101650,16 +101665,16 @@
     "path": "data/political-records.json.gz",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 13673607,
-    "sha256": "05741a5737aa054c9bb34234733fbc5372274aa5711095605743646a358a59f1",
-    "unpacked_bytes": 113954930,
-    "unpacked_sha256": "d42cb75e01a811d1c292d278eeedb903b877262d8eb71b7ce2a421974476475f",
+    "bytes": 13694628,
+    "sha256": "667faff2dca98ee1a2c960f2f613f4b406c80f2c962d1ab0737274b56637145c",
+    "unpacked_bytes": 114052695,
+    "unpacked_sha256": "fd14a60b576833f313508c5b047b817e66a156535c1de0cb7a7d6bc888a2b775",
     "note": "Packed with gzip. Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates.",
     "plain": {
       "path": "data/political-records.json",
       "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
-      "bytes": 81486039,
-      "sha256": "6fe18be1bc3461ba0255ceba744b877fe58188453bb92dff67cbce15c4018075",
+      "bytes": 81583804,
+      "sha256": "ec4265c8618b7cef3f1f3c80da2f5f8752e0ad4b1b77b24fe8a209327c4357d0",
       "without": [
         "ai-bill-prints",
         "ai-chip-bill-lobbying-clients",

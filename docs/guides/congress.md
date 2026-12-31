@@ -391,7 +391,7 @@ On Dec. 10, 2026, Sen. Elissa Slotkin said the incoming Senate Democratic caucus
 
 - [slotkin-ai-committee](https://kevinnbass.github.io/frontier-ledger/data/tables/slotkin-ai-committee.md): One public document from Senator Elissa Slotkin’s office or the separate resolution Senator Ruben Gallego submitted. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/slotkin-ai-committee.csv), 5 rows)
 
-### [At least 103 of 533 members of Congress reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/member-ai-trades.html)
+### [Since 2023, at least 103 of 533 members of Congress reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/member-ai-trades.html)
 
 Question: How many members of Congress trade AI stocks?
 

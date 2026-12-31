@@ -27,7 +27,8 @@ const indQuarterEnd=q=>{const [y,n]=q.split(' Q');return y+'-'+['03-31','06-30',
 const indOptions=(rows,k,all)=>({'':all,...Object.fromEntries(sorted(unique(rows.map(r=>r[k]).filter(Boolean))).map(v=>[v,v]))});
 const indMoney=c=>c==null?'<span class="muted">Not given</span>':cash(c);
 const indCsv=(name,label)=>external(briefData().base+'data/tables/'+name+'.md',label,'textlink');
-const indRead=slugs=>{const list=slugs.filter(briefIs).slice(0,3);return list.length?`<nav class="reading-list" aria-label="Analyses on this subject">${stamp('Analyses on this subject')+links(list.map(s=>link('analysis/'+s,briefOf(s).headline,'textlink')))}</nav>`:'';};
+// a page with a line in frontpicks.js (pages) shows its findings above and under its records; here only the others
+const indRead=slugs=>{const list=pageFindings().length?[]:slugs.filter(briefIs).slice(0,3);return list.length?`<nav class="reading-list" aria-label="Analyses on this subject">${stamp('Analyses on this subject')+links(list.map(s=>link('analysis/'+s,briefOf(s).headline,'textlink')))}</nav>`:'';};
 const indHow=(...text)=>details('How this was counted',prose(...text.filter(Boolean)));
 const indStamp='AI companies in Washington';
 // Horizontal bars, the list the giving page already uses (.em-bars). items: {name,n,text,url,sub}

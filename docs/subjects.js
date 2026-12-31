@@ -84,6 +84,14 @@ const goSelect=(label,first,options,id='')=>`<label class="select go-select"><sp
 const stateChoices=()=>sorted(Object.entries(stateNames),x=>x[1]);
 const stateSelect=(label='My state')=>goSelect(label,'Choose a state',stateChoices().map(([k,v])=>`<option value="state/${k.toLowerCase()}">${esc(v)}</option>`).join(''));
 const memberSelect=()=>goSelect('My member of Congress','Choose a member',stateChoices().filter(([k])=>people.some(m=>m.state===k)).map(([k,v])=>`<optgroup label="${esc(v)}">${sorted(people.filter(m=>m.state===k),m=>(m.chamber==='Senate'?'0':'1')+m.name).map(m=>`<option value="member/${esc(m.key)}">${esc(m.name)}, ${esc(shortSeat(m))}</option>`).join('')}</optgroup>`).join(''));
+// Findings that go with a page of records: the first above the records, the others under them (frontpicks.js, pages). Only the page itself, not a filtered or a single record.
+const pageFindings=()=>picked(frontPicks.pages[param?page+'/'+param:page]||[],6);
+const findingTop=()=>{const f=pageFindings()[0];return f?`<p class="page-finding"><span class="eyebrow">Start with this finding</span><a href="${esc(href('analysis/'+f.slug))}">${esc(f.headline)}</a></p>`:'';};
+function findingFoot(){
+  const list=pageFindings().slice(1).map(b=>({...b,brief:b,place:b.subject+'-'+b.shelf}));if(!list.length)return '';
+  const m=menuOf(),all=m&&menuNamed(m.key);
+  return `<section class="page-findings" aria-label="More findings on this">${band('More findings on this',all?link('subject/'+m.key,'All '+count(findingsOf(m).length)+' findings on '+m.label,'textlink'):'')}<div class="find-lines">${list.map(f=>findingLine(f,'','h3')).join('')}</div></section>`;
+}
 const recordGrid=m=>`<nav class="find-records" aria-label="Records on this subject">${menuRecords(m).map(t=>anchor(href(t.path),`<strong>${esc(t.label)}</strong><small>${esc(t.line())}</small>`)).join('')}</nav>`;
 function subjectPage(key){
   const m=menuNamed(key);if(!m)return missing('subject');

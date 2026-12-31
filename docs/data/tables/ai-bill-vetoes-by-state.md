@@ -36,21 +36,21 @@ All 18 rows.
 
 | row_key | group | name | governors | vetoes | ai_laws | overridden | first_day | last_day |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| all | All | All places |  | 40 | 404 | 2 | 2019-10-02 | 2026-12-19 |
-| california | State | California | Gavin Newsom | 12 | 66 | 0 | 2019-10-02 | 2026-09-30 |
-| arizona | State | Arizona | Katie Hobbs | 6 | 7 | 0 | 2023-04-18 | 2026-06-19 |
-| new-york | State | New York | Kathy Hochul | 5 | 21 | 0 | 2023-11-17 | 2026-12-19 |
-| virginia | State | Virginia | Glenn Youngkin | 3 | 11 | 0 | 2025-03-24 | 2025-03-25 |
-| colorado | State | Colorado | Jared Polis | 2 | 14 | 0 | 2025-05-29 | 2026-06-02 |
-| maryland | State | Maryland | Wes Moore | 2 | 26 | 2 | 2025-05-16 | 2025-05-16 |
+| all | All | All places |  | 37 | 441 | 2 | 2019-10-02 | 2026-12-19 |
+| california | State | California | Gavin Newsom | 11 | 66 | 0 | 2019-10-02 | 2026-09-30 |
+| arizona | State | Arizona | Katie Hobbs | 6 | 8 | 0 | 2023-04-18 | 2026-06-19 |
+| new-york | State | New York | Kathy Hochul | 4 | 20 | 0 | 2023-11-17 | 2026-12-19 |
+| virginia | State | Virginia | Glenn Youngkin | 3 | 14 | 0 | 2025-03-24 | 2025-03-25 |
+| maryland | State | Maryland | Wes Moore | 2 | 29 | 2 | 2025-05-16 | 2025-05-16 |
 | puerto-rico | State | Puerto Rico | Jenniffer González-Colón | 2 | 4 | 0 | 2026-03-12 | 2026-06-02 |
-| florida | State | Florida | Ron DeSantis | 1 | 5 | 0 | 2025-06-27 | 2025-06-27 |
-| louisiana | State | Louisiana | Jeff Landry | 1 | 10 | 0 | 2024-06-20 | 2024-06-20 |
-| nevada | State | Nevada | Joe Lombardo | 1 | 4 | 0 | 2025-06-10 | 2025-06-10 |
+| colorado | State | Colorado | Jared Polis | 1 | 13 | 0 | 2026-06-02 | 2026-06-02 |
+| florida | State | Florida | Ron DeSantis | 1 | 8 | 0 | 2025-06-27 | 2025-06-27 |
+| louisiana | State | Louisiana | Jeff Landry | 1 | 12 | 0 | 2024-06-20 | 2024-06-20 |
+| nevada | State | Nevada | Joe Lombardo | 1 | 5 | 0 | 2025-06-10 | 2025-06-10 |
 | new-mexico | State | New Mexico | Michelle Lujan Grisham | 1 | 3 | 0 | 2025-04-11 | 2025-04-11 |
 | texas | State | Texas | Greg Abbott | 1 | 17 | 0 | 2025-06-22 | 2025-06-22 |
 | washington | State | Washington | Jay Inslee | 1 | 9 | 0 | 2021-05-18 | 2021-05-18 |
 | west-virginia | State | West Virginia | Jim Justice | 1 | 5 | 0 | 2024-03-27 | 2024-03-27 |
-| wisconsin | State | Wisconsin | Tony Evers | 1 | 2 | 0 | 2026-03-20 | 2026-03-20 |
-| one-veto | Group | States with one veto each |  | 8 | 55 | 0 | 2021-05-18 | 2026-03-20 |
-| no-veto | Group | Places with no such veto found |  | 0 | 200 | 0 |  |  |
+| wisconsin | State | Wisconsin | Tony Evers | 1 | 4 | 0 | 2026-03-20 | 2026-03-20 |
+| one-veto | Group | States with one veto each |  | 9 | 76 | 0 | 2021-05-18 | 2026-06-02 |
+| no-veto | Group | Places with no such veto found |  | 0 | 224 | 0 |  |  |

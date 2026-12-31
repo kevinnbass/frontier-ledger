@@ -10,7 +10,6 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### analysis (`#/analysis`), continued
 
-- [big-tech-spending-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.md): One amount a company reported for property and equipment: a fiscal year, or the months since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.csv), 32 rows)
 - [big-tech-spending-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.md): One of five technology companies, with its spending on property and equipment by fiscal year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.csv), 5 rows)
 - [ai-lab-named-pools](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.md): One private pool with Anthropic, OpenAI or xAI in its name that filed a Form D notice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.csv), 208 rows)
 - [ai-lab-pools-by-lab](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.md): One AI company, with the private pools that carry its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.csv), 3 rows)
@@ -204,6 +203,8 @@ The link on a table’s name opens a page that explains every column and shows r
 - [nyc-ai-lobbying-years](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-years.md): One year, January to October, for all listed companies together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-years.csv), 6 rows)
 - [nyc-ai-lobbying-offices](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-offices.md): One city office or council member named in the reports of the listed companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-offices.csv), 145 rows)
 - [nyc-council-ai-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-council-ai-bills.md): One bill before the City Council’s hearing on AI, with the listed companies whose reports give its number. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-council-ai-bills.csv), 10 rows)
+- [ai-chip-posts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.md): One post that needs the Senate’s consent. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.csv), 6 rows)
+- [ai-chip-post-nominations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.md): One nomination paper sent to the Senate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.csv), 16 rows)
 
 ## Other guides
 
