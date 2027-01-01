@@ -29,7 +29,7 @@ No joins are declared for this table.
 | registrations | integer | Registrations that say AI generated some of the material. |
 | all_registrations | integer | All registrations in the catalog, as the Copyright Office’s search counts them. |
 | share_percent | number | The first as a share of all, in percent. |
-| all_2026 | integer | All registrations of the kind in 2026 so far. |
+| all_2026 | integer | All registrations of the kind in 2026, to the last day counted. |
 | share_2026 | number | Share of those of 2026, in percent. |
 
 ## Rows

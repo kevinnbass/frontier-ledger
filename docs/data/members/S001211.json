@@ -1000,6 +1000,28 @@
         "not_traced_usd": "0.00"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00657304",
+        "committee": "STANTON FOR CONGRESS",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "DEM",
+        "member_key": "stanton",
+        "bioguide": "S001211",
+        "member": "Greg Stanton",
+        "payments": "2",
+        "paid_usd": "864.45",
+        "openai_usd": "864.45",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-10-03",
+        "last_paid": "2026-11-10",
+        "fec_page": "https://www.fec.gov/data/committee/C00657304/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "chip-bill-path": [
       {
         "measure_id": "us-119-HR8287",
@@ -1640,6 +1662,22 @@
         "last_day": "2026-03-03",
         "table": "house-ai-offices",
         "page": "house-offices-buy-ai"
+      },
+      {
+        "row_id": "S001211-campaign-tools",
+        "bioguide": "S001211",
+        "member_key": "stanton",
+        "member": "Greg Stanton",
+        "place": "13",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $864 for ChatGPT. Last payment: Nov. 10, 2026.",
+        "count": "2",
+        "amount_usd": "864.45",
+        "first_day": "2026-10-03",
+        "last_day": "2026-11-10",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -1675,6 +1713,47 @@
         "outside_support_usd": "162122.93",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "new-congress-gifts": [
+      {
+        "member": "Greg Stanton",
+        "candidate_id": "H8AZ09040",
+        "bioguide": "S001211",
+        "chamber": "House",
+        "state": "AZ",
+        "district": "04",
+        "party": "Democrat",
+        "status": "Returning",
+        "seat": "House, AZ-4, Democrat, returning",
+        "companies": "3",
+        "anthropic_usd": "2500.00",
+        "anthropic_givers": "1",
+        "anthropic_first": "2025-10-06",
+        "anthropic_last": "2025-10-06",
+        "anthropic_who": "1 person, Oct. 6, 2025",
+        "openai_usd": "0.00",
+        "openai_givers": "0",
+        "google_usd": "0.00",
+        "google_givers": "0",
+        "microsoft_usd": "1100.00",
+        "microsoft_givers": "2",
+        "microsoft_first": "2026-04-20",
+        "microsoft_last": "2026-08-16",
+        "microsoft_who": "2 people, April 20, 2026, to Aug. 16, 2026",
+        "meta_usd": "0.00",
+        "meta_givers": "0",
+        "nvidia_usd": "0.00",
+        "nvidia_givers": "0",
+        "amazon_usd": "275.00",
+        "amazon_givers": "2",
+        "amazon_first": "2025-03-03",
+        "amazon_last": "2026-11-03",
+        "amazon_who": "2 people, March 3, 2025, to Nov. 3, 2026",
+        "anthropic_one_day_usd": "0.00",
+        "anthropic_without_one_day_usd": "2500.00",
+        "anthropic_without_one_person_usd": "2500.00",
+        "candidate_url": "https://www.fec.gov/data/candidate/H8AZ09040/?cycle=2026"
       }
     ],
     "posts-in-48-hours": [

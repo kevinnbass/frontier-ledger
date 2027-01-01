@@ -31,6 +31,7 @@
 <p class="note">Stories published during fellowships, pages as seen in late 2026. The study counted visible mentions, including credits unrelated to a fellowship. · <a href="../assets/cards/tarbell-by-newsroom.png">Picture for sharing</a></p></section>
 <p>Scientific American and TechCrunch named Tarbell on every page the study read. Across TIME, The Guardian, CNBC and Fortune, none of the 538 pages did.</p>
 <p>Where the name appeared mattered. At The Verge, readers could see Tarbell on 207 of 410 pages without clicking. On another 101, a reader had to click the byline to open a box. Only mentions visible without a click count toward the share.</p>
+<p>A later count covers 31 newsrooms. The numbers differ because it adds 18 newsrooms and leaves out 11 stories written outside a fellow’s placement; at these 13 newsrooms both counts find the same 438 mentions.</p>
 <p>A visible mention need not describe a fellowship. The one mention at Platformer thanked Tarbell among a podcast’s funders.</p>
 <section><h2>Tarbell visible without a click</h2>
 <p class="note">From the table <a href="../data/tables/tarbell-by-newsroom.md">tarbell-by-newsroom</a> (<a href="../data/tables/tarbell-by-newsroom.csv">CSV</a>), rows included in the published comparison.</p>
@@ -64,9 +65,11 @@
 <li><a href="https://kevinnbass.github.io/frontier-ledger/data/tables/reporting.md">A separate count of reporting on Nvidia</a></li>
 </ul></section>
 <section><h2>Related pages</h2><ul>
+<li><a href="../index.html#/analysis/tarbell-credit-31-newsrooms">The later count of all newsrooms</a></li>
 <li><a href="../index.html#/analysis/journalism">Reporting and grants</a></li>
 </ul></section>
 <section><h2>More on this subject</h2><ul>
+<li><a href="tarbell-credit-over-time.html">1.4% of stories by 2023 Tarbell fellows name Tarbell, 41.8% by 2026 fellows; most of the rise is new newsrooms</a></li>
 <li><a href="ai-journalism-money.html">88% of Coefficient Giving’s AI journalism money went to the Tarbell Center: $22.1 million of $25.2 million</a></li>
 <li><a href="index.html#press-money">Money for AI reporting</a></li>
 <li><a href="index.html#press">All on this subject</a></li>
@@ -77,6 +80,11 @@
 <dt>n_not_drawn</dt><dd>six: count of rows where in_entry_chart is no (tarbell-by-newsroom, 6 rows)</dd>
 <dt>stories_read_drawn</dt><dd>1,426: sum of stories_read where in_entry_chart is yes (tarbell-by-newsroom, 13 rows)</dd>
 <dt>on_page_drawn</dt><dd>438: sum of names_tarbell_on_page where in_entry_chart is yes (tarbell-by-newsroom, 13 rows)</dd>
+<dt>new_n</dt><dd>31: count of rows (tarbell-credit-by-newsroom, 31 rows)</dd>
+<dt>same_read</dt><dd>1,415: sum of rows_read where in_older_comparison is yes (tarbell-credit-by-newsroom, 13 rows)</dd>
+<dt>same_named</dt><dd>438: sum of rows_naming_tarbell where in_older_comparison is yes (tarbell-credit-by-newsroom, 13 rows)</dd>
+<dt>added</dt><dd>18: new_n minus n_drawn ((figures of this page))</dd>
+<dt>left_out</dt><dd>11: stories_read_drawn minus same_read ((figures of this page))</dd>
 <dt>n_full</dt><dd>two: count of rows where in_entry_chart is yes and share_on_page is 1.000000 (tarbell-by-newsroom, 2 rows)</dd>
 <dt>full_names</dt><dd>Scientific American and TechCrunch: the distinct values of outlet where in_entry_chart is yes and share_on_page is 1.000000 (tarbell-by-newsroom, 2 rows)</dd>
 <dt>n_zero</dt><dd>four: count of rows where in_entry_chart is yes and names_tarbell_on_page is 0 (tarbell-by-newsroom, 4 rows)</dd>

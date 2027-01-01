@@ -59,7 +59,7 @@ No joins are declared for this table.
 | ostp_rules | string | Federal rules that hinder AI (OSTP-TECH-2025-0067, closed 2025-10-27). Yes: a comment is listed. A dash: none was found. |
 | ita_exports | string | American AI Exports Program (ITA-2025-0070, closed 2025-12-13). Yes: a comment is listed. A dash: none was found. |
 | nist_agents | string | Security of AI agents (NIST-2025-0035, closed 2026-03-09). Yes: a comment is listed. A dash: none was found. |
-| bis_remote | string | Remote access to advanced chips (BIS-2026-0628, closed 2027-01-19). Yes: a comment is listed. A dash: none was found. |
+| bis_remote | string | Remote access to advanced chips (BIS-2026-0628, comments due 2027-01-19). Yes: a comment is listed. A dash: none was found. |
 
 ## Rows
 

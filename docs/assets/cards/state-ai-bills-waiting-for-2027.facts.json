@@ -1,14 +1,14 @@
 {
  "card": "state-ai-bills-waiting-for-2027",
  "files_read": {
-  "data/tables/state-ai-bills-2027-by-state.csv": "106b4706ad3951ec9882326cbc3cb91f825dca2356142d45a97ec7aaf26b992e",
-  "data/tables/state-ai-bills-2027.csv": "b9dc6f8cda9f03713e75625fc181cc60c97523b9adec2bfb605e88c70c2106dd"
+  "data/tables/state-ai-bills-2027-by-state.csv": "6961cc50c12bfd6180462bbed2fbdcb39344dc06ca5b475808bdf5e6d41b24fb",
+  "data/tables/state-ai-bills-2027.csv": "ea465d784945fd7a8417835e0083afada68f36635f0db43f8bf875ba7bf521c2"
  },
  "texts": [
   "State AI bills",
-  "At least 107 state AI measures were filed for 2027 by Dec. 25, 2026",
-  "107",
-  "bills and resolutions in 14 states are on AI by their title or the state’s description. This site read the lists of 19 states and leaves out requests without a number.",
+  "At least 110 state AI measures were filed for the 2027 sessions",
+  "110",
+  "bills and resolutions in 15 states are on AI by their title or the state’s description. This site read the lists of 15 states on Dec. 30, 2026 and of 12 on Dec. 25, 2026 or earlier. Requests without a number are left out.",
   "AI bills and resolutions filed for 2027, by state",
   "Missouri",
   "24",
@@ -20,12 +20,12 @@
   "17",
   "Washington",
   "8",
+  "New Hampshire",
+  "4",
   "Utah",
   "4",
-  "Arizona",
-  "3",
-  "7 other states",
-  "12",
+  "8 other states",
+  "14",
   "State legislatures and Open States.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -41,19 +41,19 @@
    "arithmetic": "the one value of first_day over rows where {\"state\": \"Montana\"}"
   },
   "day": {
-   "value": "2026-12-25",
+   "value": "2026-12-30",
    "format": "date",
-   "shown": "Dec. 25, 2026",
+   "shown": "Dec. 30, 2026",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
-    "Missouri"
+    "California"
    ],
-   "arithmetic": "the one value of true_to over rows where {\"state\": \"Missouri\"}"
+   "arithmetic": "the one value of true_to over rows where {\"state\": \"California\"}"
   },
   "bills": {
-   "value": 107,
+   "value": 110,
    "format": "int",
-   "shown": "107",
+   "shown": "110",
    "source": "state-ai-bills-2027",
    "rows": [
     "arizona-hb2021",
@@ -80,6 +80,7 @@
     "california-sb30",
     "indiana-hb1049",
     "indiana-hb1057",
+    "maine-ld27",
     "missouri-hb112",
     "missouri-hb119",
     "missouri-hb120",
@@ -108,7 +109,9 @@
     "nevada-sb31",
     "nevada-sb99",
     "new-hampshire-hb189",
+    "new-hampshire-hb265",
     "new-hampshire-sb133",
+    "new-hampshire-sb268",
     "north-dakota-hb1026",
     "oklahoma-hb1015",
     "oklahoma-sb101",
@@ -167,9 +170,9 @@
    "arithmetic": "count of rows over rows where {\"stage\": \"bill\"}"
   },
   "nb": {
-   "value": 14,
+   "value": 15,
    "format": "int",
-   "shown": "14",
+   "shown": "15",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
     "Missouri",
@@ -177,50 +180,78 @@
     "California",
     "South Carolina",
     "Washington",
+    "New Hampshire",
     "Utah",
     "Arizona",
-    "New Hampshire",
     "Nevada",
     "Indiana",
     "Oklahoma",
     "Virginia",
     "Montana",
+    "Maine",
     "North Dakota"
    ],
    "arithmetic": "count of rows over rows where {\"has_bill\": \"yes\"}"
   },
-  "read": {
-   "value": 19,
+  "oldday": {
+   "value": "2026-12-25",
+   "format": "date",
+   "shown": "Dec. 25, 2026",
+   "source": "state-ai-bills-2027-by-state",
+   "rows": [
+    "Missouri"
+   ],
+   "arithmetic": "the one value of true_to over rows where {\"state\": \"Missouri\"}"
+  },
+  "newn": {
+   "value": 15,
    "format": "int",
-   "shown": "19",
+   "shown": "15",
+   "source": "state-ai-bills-2027-by-state",
+   "rows": [
+    "California",
+    "New Hampshire",
+    "Utah",
+    "Indiana",
+    "Oklahoma",
+    "Maine",
+    "North Dakota",
+    "Arkansas",
+    "Delaware",
+    "Kansas",
+    "Maryland",
+    "Oregon",
+    "Tennessee",
+    "Vermont",
+    "West Virginia"
+   ],
+   "arithmetic": "count of rows over rows where {\"true_to\": [\"2026-12-29\", \"2026-12-30\"]}"
+  },
+  "oldn": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
     "Missouri",
     "Texas",
-    "California",
     "South Carolina",
     "Washington",
-    "Utah",
     "Arizona",
-    "New Hampshire",
     "Nevada",
-    "Indiana",
-    "Oklahoma",
     "Virginia",
     "Montana",
-    "North Dakota",
-    "Arkansas",
     "Florida",
     "Iowa",
     "South Dakota",
     "Wyoming"
    ],
-   "arithmetic": "count of rows over rows where {\"read\": \"yes\"}"
+   "arithmetic": "count of rows over rows where {\"true_to\": [\"2026-12-18\", \"2026-12-24\", \"2026-12-25\"]}"
   },
   "n": {
-   "value": 14,
+   "value": 15,
    "format": "int",
-   "shown": "14",
+   "shown": "15",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
     "Missouri",
@@ -228,22 +259,23 @@
     "California",
     "South Carolina",
     "Washington",
+    "New Hampshire",
     "Utah",
     "Arizona",
     "Indiana",
     "Nevada",
-    "New Hampshire",
     "Oklahoma",
     "Virginia",
+    "Maine",
     "Montana",
     "North Dakota"
    ],
    "arithmetic": "count of rows"
   },
   "total": {
-   "value": 107,
+   "value": 110,
    "format": "int",
-   "shown": "107",
+   "shown": "110",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
     "Missouri",
@@ -251,13 +283,14 @@
     "California",
     "South Carolina",
     "Washington",
+    "New Hampshire",
     "Utah",
     "Arizona",
     "Indiana",
     "Nevada",
-    "New Hampshire",
     "Oklahoma",
     "Virginia",
+    "Maine",
     "Montana",
     "North Dakota"
    ],
@@ -364,12 +397,12 @@
    "arithmetic": "column bills"
   },
   "bar6.label": {
-   "value": "Utah",
+   "value": "New Hampshire",
    "format": "raw",
-   "shown": "Utah",
+   "shown": "New Hampshire",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
-    "Utah"
+    "New Hampshire"
    ],
    "arithmetic": "column state of rank 6 by bills, descending"
   },
@@ -379,57 +412,59 @@
    "shown": "4",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
-    "Utah"
+    "New Hampshire"
    ],
    "arithmetic": "column bills"
   },
   "bar7.label": {
-   "value": "Arizona",
+   "value": "Utah",
    "format": "raw",
-   "shown": "Arizona",
+   "shown": "Utah",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
-    "Arizona"
+    "Utah"
    ],
    "arithmetic": "column state of rank 7 by bills, descending"
   },
   "bar7.value": {
-   "value": 3,
+   "value": 4,
    "format": "int",
-   "shown": "3",
+   "shown": "4",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
-    "Arizona"
+    "Utah"
    ],
    "arithmetic": "column bills"
   },
   "others.n": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
+    "Arizona",
     "Indiana",
     "Nevada",
-    "New Hampshire",
     "Oklahoma",
     "Virginia",
+    "Maine",
     "Montana",
     "North Dakota"
    ],
    "arithmetic": "count of rows ranked below 7"
   },
   "others.value": {
-   "value": 12,
+   "value": 14,
    "format": "int",
-   "shown": "12",
+   "shown": "14",
    "source": "state-ai-bills-2027-by-state",
    "rows": [
+    "Arizona",
     "Indiana",
     "Nevada",
-    "New Hampshire",
     "Oklahoma",
     "Virginia",
+    "Maine",
     "Montana",
     "North Dakota"
    ],

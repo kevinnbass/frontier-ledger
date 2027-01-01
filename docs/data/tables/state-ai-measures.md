@@ -6,7 +6,7 @@ One row is: One bill, resolution, rule, order or local measure on AI of a state,
 
 Note: In the list are measures that name AI, or a use of it, in the title, subject line or summary, and others found to be about it. Most bills of these kinds are left out on purpose unless they name AI there: on face recognition, on risk scores in bail, parole or domestic violence cases, and on how social media rank or remove posts; and most bills that name AI only in their text. Became law says that the bill passed. Only ai_part_in_final_text says whether its AI part was still in it. Count distinct counted_as so that a bill listed in two years counts once, and leave out rows whose broad_act is yes when you ask what bills are about. Spellings of one organization are joined where a register, a document or the spelling shows that they are one; others stand apart. A blank number is unknown and never a zero. States differ in what they print: compare them only with state-ai-records-by-state.
 
-- Rows: 3912
+- Rows: 3971
 - CSV: [state-ai-measures.csv](state-ai-measures.csv)
 - Key: `measure_key`
 - Shown on the site at: `#/state-bills`
@@ -17,11 +17,11 @@ Note: In the list are measures that name AI, or a use of it, in the title, subje
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
 | subjects_reason_id | state-ai-measure-reasons | reason_id | 56 | 0 |
-| status_reason_id | state-ai-measure-reasons | reason_id | 1 | 0 |
-| positions_reason_id | state-ai-measure-reasons | reason_id | 2325 | 0 |
-| testimony_reason_id | state-ai-measure-reasons | reason_id | 2192 | 0 |
-| lobbying_reason_id | state-ai-measure-reasons | reason_id | 2779 | 0 |
-| counted_as | state-ai-measures | measure_key | 3912 | 0 |
+| status_reason_id | state-ai-measure-reasons | reason_id | 33 | 0 |
+| positions_reason_id | state-ai-measure-reasons | reason_id | 2384 | 0 |
+| testimony_reason_id | state-ai-measure-reasons | reason_id | 2251 | 0 |
+| lobbying_reason_id | state-ai-measure-reasons | reason_id | 2838 | 0 |
+| counted_as | state-ai-measures | measure_key | 3971 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -51,7 +51,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | first_sponsor | string | First sponsor or issuing office the record prints. Blank where it prints none. |
 | sponsors | integer | Number of sponsors and cosponsors, each name once. |
 | subjects | list | Assigned tags only. Disclosure and provenance includes notices about use and training data labels. Blank means untagged. |
-| ai_share_pct | number | Share of the longest saved text that lies within 300 characters of a word on AI or chips. Blank without a text. |
+| ai_share_pct | number | Share of the longest saved text that lies within 300 characters of a word on AI or chips. Blank without a text, and where it was not measured, as for the bills for 2027 added on Dec. 30, 2026. |
 | broad_act | string | Yes for a budget or another act of many subjects with only a passage on AI. Blank without a text. |
 | organizations_for | integer | Organizations on record for it, also those for it if amended. The latest record of each counts. Spellings of one organization are joined. |
 | organizations_against | integer | Organizations on record against it, also those against it unless amended. |
@@ -80,7 +80,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 3912 rows. The whole table is the CSV.
+First 20 of 3971 rows. The whole table is the CSV.
 
 | measure_key | state | place | session | session_year | number | docket_number | title | kind | about | status | status_date | last_action_date | session_ended | read_on | status_as_printed | law_number | ai_part_in_final_text | final_text_note | first_sponsor | sponsors | subjects | ai_share_pct | broad_act | organizations_for | organizations_against | organizations_other | organizations | positions_not_named | positions_answer | testimony | testimony_answer | lobbying_organizations | lobbying_answer | twins | carried_over | went_on_with | went_on_with_number | counted_as | twin_group | official_url | address_opens | status_source | subjects_reason_id | status_reason_id | positions_reason_id | testimony_reason_id | lobbying_reason_id |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

@@ -1,0 +1,246 @@
+{
+ "card": "new-congress-first-day-gifts",
+ "files_read": {
+  "data/tables/new-congress-gifts-by-company.md": "5dac643c99f456a7c9149e42897e5650114559827974474cadf097423c321b47",
+  "data/tables/new-congress-gifts-by-company.csv": "8653f8595e517483abe6ba7cb54aa0d0858cfb8c3d0bc44f1203219e8aa43738"
+ },
+ "texts": [
+  "Gifts to the new Congress",
+  "New Congress: 240 members have gifts from people at Anthropic. In January 2025: 14",
+  "240 of 535",
+  "members of the new Congress. Two years before, it was 14 of 533.",
+  "Members with gifts, by employer the givers name",
+  "Anthropic, January 2025",
+  "14",
+  "Anthropic, new Congress",
+  "240",
+  "OpenAI, January 2025",
+  "52",
+  "OpenAI, new Congress",
+  "120",
+  "Google, January 2025",
+  "291",
+  "Google, new Congress",
+  "310",
+  "Federal Election Commission, House Clerk, Senate",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "first_year": {
+   "value": "2025",
+   "format": "raw",
+   "shown": "2025",
+   "source": "data/tables/new-congress-gifts-by-company.md",
+   "rows": [],
+   "arithmetic": "the one match of /Seats filled on January 3, (\\d{4})\\./ in data/tables/new-congress-gifts-by-company.md"
+  },
+  "a27": {
+   "value": 240,
+   "format": "int",
+   "shown": "240",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_2027 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "seats": {
+   "value": 535,
+   "format": "int",
+   "shown": "535",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of seats_2027 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "a25": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_2025 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "filled": {
+   "value": 533,
+   "format": "int",
+   "shown": "533",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of filled_2025 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "g27": {
+   "value": 310,
+   "format": "int",
+   "shown": "310",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_2027 over rows where {\"company_key\": \"google\"}"
+  },
+  "g25": {
+   "value": 291,
+   "format": "int",
+   "shown": "291",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_2025 over rows where {\"company_key\": \"google\"}"
+  },
+  "o27": {
+   "value": 120,
+   "format": "int",
+   "shown": "120",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "openai"
+   ],
+   "arithmetic": "sum of members_2027 over rows where {\"company_key\": \"openai\"}"
+  },
+  "o25": {
+   "value": 52,
+   "format": "int",
+   "shown": "52",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "openai"
+   ],
+   "arithmetic": "sum of members_2025 over rows where {\"company_key\": \"openai\"}"
+  },
+  "bar1.label": {
+   "value": "Anthropic, January 2025",
+   "format": "raw",
+   "shown": "Anthropic, January 2025",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_key\": \"anthropic\"}"
+  },
+  "bar1.value": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_2025 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "bar2.label": {
+   "value": "Anthropic, new Congress",
+   "format": "raw",
+   "shown": "Anthropic, new Congress",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_key\": \"anthropic\"}"
+  },
+  "bar2.value": {
+   "value": 240,
+   "format": "int",
+   "shown": "240",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "anthropic"
+   ],
+   "arithmetic": "sum of members_2027 over rows where {\"company_key\": \"anthropic\"}"
+  },
+  "bar3.label": {
+   "value": "OpenAI, January 2025",
+   "format": "raw",
+   "shown": "OpenAI, January 2025",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "openai"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_key\": \"openai\"}"
+  },
+  "bar3.value": {
+   "value": 52,
+   "format": "int",
+   "shown": "52",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "openai"
+   ],
+   "arithmetic": "sum of members_2025 over rows where {\"company_key\": \"openai\"}"
+  },
+  "bar4.label": {
+   "value": "OpenAI, new Congress",
+   "format": "raw",
+   "shown": "OpenAI, new Congress",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "openai"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_key\": \"openai\"}"
+  },
+  "bar4.value": {
+   "value": 120,
+   "format": "int",
+   "shown": "120",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "openai"
+   ],
+   "arithmetic": "sum of members_2027 over rows where {\"company_key\": \"openai\"}"
+  },
+  "bar5.label": {
+   "value": "Google, January 2025",
+   "format": "raw",
+   "shown": "Google, January 2025",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_key\": \"google\"}"
+  },
+  "bar5.value": {
+   "value": 291,
+   "format": "int",
+   "shown": "291",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_2025 over rows where {\"company_key\": \"google\"}"
+  },
+  "bar6.label": {
+   "value": "Google, new Congress",
+   "format": "raw",
+   "shown": "Google, new Congress",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"company_key\": \"google\"}"
+  },
+  "bar6.value": {
+   "value": 310,
+   "format": "int",
+   "shown": "310",
+   "source": "new-congress-gifts-by-company",
+   "rows": [
+    "google"
+   ],
+   "arithmetic": "sum of members_2027 over rows where {\"company_key\": \"google\"}"
+  },
+  "n": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "new-congress-gifts-by-company",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

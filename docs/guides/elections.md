@@ -2,7 +2,7 @@
 
 > Gifts, refunds and ads in campaign records, and who received the money.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 32 short analyses, each with the tables behind it. This guide lists 52 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 34 short analyses, each with the tables behind it. This guide lists 57 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -16,11 +16,11 @@ In a comparison of 21 employers, donors linked to OpenAI gave $26,526,891.02. Th
 
 - Shows [giving-by-employer](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.md): One category of personal federal giving for one of 21 selected employers in WG2. ALL gives the employer total. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/giving-by-employer.csv), 231 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
-### [People naming OpenAI as employer gave at least $26.5 million for 2026; those naming Anthropic, $17.4 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-employees-giving-since-2016.html)
+### [OpenAI’s staff gave $26.5 million or more for 2026, $25.0 million by Greg Brockman; Anthropic’s, $17.4 million](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-employees-giving-since-2016.html)
 
 Question: How much do OpenAI and Anthropic employees give to election campaigns?
 
-These are personal gifts to federal candidates, parties and political committees. $25.0 million of the OpenAI sum came from one person, Greg Brockman: $12.5 million each to MAGA Inc. and Leading the Future, on Sept. 12, 2025. Leading the Future is a super PAC, a committee that may take gifts of any size. MAGA Inc. is a hybrid PAC, which may take them in a separate account. For 2024 the two sums were $0.5 million and $0.1 million. More reports for 2026 may come: the count covers those received through Dec. 9, 2026.
+These are personal gifts of people who name the company as employer, to federal candidates, parties and political committees. $25.0 million of the OpenAI sum came from one person, Greg Brockman: $12.5 million each to MAGA Inc. and Leading the Future, on Sept. 12, 2025. Leading the Future is a super PAC, a committee that may take gifts of any size. MAGA Inc. is a hybrid PAC, which may take them in a separate account. For 2024 the two sums were $0.5 million and $0.1 million. More reports for 2026 may come: the count covers those received through Dec. 9, 2026.
 
 - [employer-giving-side-by-side](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-side-by-side.md): One company as employer, with gifts and people for six elections. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-side-by-side.csv), 10 rows)
 - [employer-giving-by-election](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-by-election.md): One company as employer and one federal election since 2016, with the gifts of people who name it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/employer-giving-by-election.csv), 60 rows)
@@ -42,6 +42,15 @@ Question: How many members of Congress got gifts from people at Anthropic?
 The count rose from 16 members by Dec. 31, 2024 to 218 by Nov. 22, 2026. Net personal gifts to linked committees rose from $22,535 to $7,453,215.29.
 
 - [members-reached-by-date](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.md): One year end or the last gift date, with net personal gifts to committees linked to members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.csv), 5 rows)
+
+### [240 of 535 members of the new Congress have gifts from people at Anthropic, up from 14 of 533](https://kevinnbass.github.io/frontier-ledger/analysis/new-congress-first-day-gifts.html)
+
+Question: How many members of the new Congress have gifts from people at Anthropic?
+
+The new Congress begins on Jan. 3, 2027. The older count is for the last Congress on its first day, two years before. People at Amazon reached 349 of the new members and people at Google 310. The gifts are the people’s own money, not the companies’.
+
+- [new-congress-gifts-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/new-congress-gifts-by-company.md): One company, with the members of two Congresses who had gifts from people who name it as employer. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/new-congress-gifts-by-company.csv), 7 rows)
+- [new-congress-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/new-congress-gifts.md): One of the 535 members of the Congress that begins on January 3, 2027, with gifts from people at seven companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/new-congress-gifts.csv), 535 rows)
 
 ### [The study’s $76,665,649 includes a $40,000,000 commitment to Public First Action](https://kevinnbass.github.io/frontier-ledger/analysis/network-money-counted.html)
 
@@ -93,6 +102,16 @@ Both September editions reported a tally of $62,500 for Friends of Mark Warner. 
 
 - [september-gift-revision](https://kevinnbass.github.io/frontier-ledger/data/tables/september-gift-revision.md): One historical edition of the direct contribution study. Both September editions counted the same ARI PAC gift to Friends of Mark Warner twice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/september-gift-revision.csv), 2 rows)
 
+### [Eight tech PACs stopped gifts to members who objected to the 2020 election. All have since paid some](https://kevinnbass.github.io/frontier-ledger/analysis/tech-pacs-and-the-147.html)
+
+Question: Did tech company PACs go back to funding members who objected to the 2020 election?
+
+The 147 members who objected got 17.9% of what these PACs gave to candidates in the two years before the vote, 4.0% in the two years after it, and 19.5% from 2023 to Nov. 23, 2026. Three of the companies had named a period for the stop, and their PACs waited until it was over.
+
+- [tech-pac-stops-after-january-6](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-pac-stops-after-january-6.md): One company’s words on stopping its PAC’s gifts, with the PAC’s first gift to one of the 147 afterwards. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-pac-stops-after-january-6.csv), 9 rows)
+- [tech-pac-shares-to-objectors](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-pac-shares-to-objectors.md): One PAC or group of PACs in one period, with the share of its gifts that went to the 147. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-pac-shares-to-objectors.csv), 63 rows)
+- [election-objectors-2021](https://kevinnbass.github.io/frontier-ledger/data/tables/election-objectors-2021.md): One member of Congress who voted for an objection to the 2020 presidential election result. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/election-objectors-2021.csv), 147 rows)
+
 ### [Since it began giving June 29, Anthropic’s PAC paid committees of 87 members of Congress; Google’s paid 111](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-pac-reach.html)
 
 Question: How many members of Congress get money from Anthropic’s PAC, and from Google’s?
@@ -139,13 +158,13 @@ This is the company’s own money, which candidates for Congress may not take. T
 - [company-state-gifts-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.md): One tech company, with its gifts in six states since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.csv), 8 rows)
 - [company-state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.md): One gift from a tech company’s own funds to a candidate, party or committee in one of six states. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.csv), 3383 rows)
 
-### [All six national Democratic and Republican committees paid Anthropic; at least 160 committees bought AI tools](https://kevinnbass.github.io/frontier-ledger/analysis/campaigns-buy-ai.html)
+### [All six national Democratic and Republican committees paid Anthropic; at least 187 committees bought AI tools](https://kevinnbass.github.io/frontier-ledger/analysis/campaigns-buy-ai.html)
 
 Question: Do political parties and campaigns buy AI tools?
 
-Federal political committees reported $181,534.20 in payments to five AI companies, among them Anthropic and OpenAI, from Jan. 1, 2025 to Nov. 23, 2026. These are purchases of software, not gifts to or from the companies.
+Federal political committees reported $226,852.93 in payments to five AI companies, among them Anthropic and OpenAI, from Jan. 1, 2025 to Nov. 23, 2026. These are purchases of software, not gifts to or from the companies.
 
-- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 161 rows)
+- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 188 rows)
 
 ### [AI political committees took in $121.7 million from outside donors, counted once](https://kevinnbass.github.io/frontier-ledger/analysis/ai-committees-counted-once.html)
 

@@ -1,9 +1,9 @@
 {
  "card": "ai-bills-that-come-back",
  "files_read": {
-  "data/tables/returned-bills-by-congress.csv": "be7d27b868e3f1fcf3ac05e7ea228726114cce2af4360013a307bc0a448b87ea",
-  "data/tables/congress-bills-by-result.csv": "e1229c17e708cfea7a3e4009c8d77634f6d7f17fb06451e01f9034185aa5463b",
-  "data/tables/ai-bills-left-unfinished.csv": "cc8bcf3d3228eb06bf86c1125c539cd556d0af99e8d8a7504821d979014970e4"
+  "data/tables/returned-bills-by-congress.csv": "175439ef48bf3d6edde67d6b87d92967f194a454d2755277a7bd831a73de0a1e",
+  "data/tables/congress-bills-by-result.csv": "b3a5dbe3cf3b648f61b82f7ec41c3aa419440a373335c518a898483abc067a81",
+  "data/tables/ai-bills-left-unfinished.csv": "a9987c9edf514d241710a7c7653e3cbe8f533d243157469738e43422d80abada"
  },
  "texts": [
   "AI bills that come back",
@@ -11,14 +11,14 @@
   "141 of 252",
   "56.0%",
   "Each dot is an AI bill left unfinished on Jan. 3, 2025, excluding yearly bills. Full dots show returns this site traced. A new title or sponsor can hide a match.",
-  "Bill status files read Dec. 24, 2026 and bill texts, Government Publishing Office.",
+  "Bill status files read Dec. 30, 2026 and bill texts, Government Publishing Office.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "props": {
-   "value": "3",
+   "value": "4",
    "format": "cwords",
-   "shown": "Three",
+   "shown": "Four",
    "source": "returned-bills-by-congress",
    "rows": [
     "118-ai"
@@ -36,9 +36,9 @@
    "arithmetic": "the one value of ended_on over rows where {\"row_id\": \"118-ai\"}"
   },
   "seen": {
-   "value": "2026-12-24",
+   "value": "2026-12-30",
    "format": "date",
-   "shown": "Dec. 24, 2026",
+   "shown": "Dec. 30, 2026",
    "source": "congress-bills-by-result",
    "rows": [
     "119-ai"

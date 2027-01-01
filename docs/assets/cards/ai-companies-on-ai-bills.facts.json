@@ -1,15 +1,15 @@
 {
  "card": "ai-companies-on-ai-bills",
  "files_read": {
-  "data/tables/ai-bill-positions.csv": "efe0cc8d44e5e735ee875f24581396419775ccfa37e77d4426aaac84ea2a09e8",
-  "data/tables/ai-bill-position-counts.csv": "7107281e2f33a3ef109577b729117ff731c3e793e66c51dc612b8e5892c0d626"
+  "data/tables/ai-bill-positions.csv": "122522ae8afe6d9f1abd6ff21141157af96af0d19e7427e1ff7486d1cde45b24",
+  "data/tables/ai-bill-position-counts.csv": "ad6beb49882ac934fd21c4a3f27244dde1a375719742416583dee4f6bc31af3d"
  },
  "texts": [
   "AI companies on AI bills",
-  "AI companies opposed 22 state AI bills on record and backed 32",
-  "32",
+  "AI companies opposed 24 state AI bills on record and backed 35",
+  "35",
   "state AI bills backed by at least one company",
-  "22",
+  "24",
   "opposed by at least one. In Congress, 36 backed; sponsors’ releases do not list opponents",
   "Company",
   "States: for",
@@ -17,7 +17,7 @@
   "Congress: for",
   "Meta",
   "0",
-  "8",
+  "10",
   "5",
   "Amazon",
   "0",
@@ -31,20 +31,20 @@
   "0",
   "1",
   "15",
+  "Microsoft",
+  "13",
+  "0",
+  "17",
   "Google",
   "12",
   "10",
   "14",
-  "Microsoft",
-  "11",
-  "0",
-  "17",
   "Anthropic",
   "8",
   "1",
   "3",
   "OpenAI",
-  "4",
+  "8",
   "2",
   "14",
   "State lobbying registers, committee reports, letters and sponsors’ releases.",
@@ -52,9 +52,9 @@
  ],
  "facts": {
   "sa": {
-   "value": 22,
+   "value": 24,
    "format": "int",
-   "shown": "22",
+   "shown": "24",
    "source": "ai-bill-positions",
    "rows": [
     "LOBB-P00039",
@@ -62,6 +62,8 @@
     "STAB-P01704",
     "POSN-P00903",
     "LOBB-P00079",
+    "U08566",
+    "U10051",
     "STAB-P03517",
     "STAB-P02744",
     "STAB-P04776",
@@ -93,13 +95,18 @@
    "arithmetic": "distinct bill_key over rows where {\"kind\": \"AI company\", \"counted\": \"yes\", \"side\": [\"oppose\", \"oppose unless amended\"], \"congress\": \"no\"}"
   },
   "sf": {
-   "value": 32,
+   "value": 35,
    "format": "int",
-   "shown": "32",
+   "shown": "35",
    "source": "ai-bill-positions",
    "rows": [
+    "U02978",
+    "U04438",
+    "U02178",
+    "U02093",
     "STAC-P013768",
     "F1-P0013",
+    "U03547",
     "STAC-P006377",
     "STAC-P006711",
     "ADD-3",
@@ -128,11 +135,13 @@
     "STAC-P001734",
     "STAC-P001320",
     "FXOC-P00064",
+    "U10101",
     "STAC-P017771",
     "STAB-P04501",
     "STAC-P016609",
     "STAB-P00135",
     "STAC-P025385",
+    "U12094",
     "STAC-P022713",
     "STAC-P022678",
     "F1-P0020"
@@ -267,9 +276,9 @@
    "arithmetic": "sum of state_for over rows where {\"organization\": \"Google\"}"
   },
   "mf": {
-   "value": 11,
+   "value": 13,
    "format": "int",
-   "shown": "11",
+   "shown": "13",
    "source": "ai-bill-position-counts",
    "rows": [
     "Microsoft"
@@ -277,9 +286,9 @@
    "arithmetic": "sum of state_for over rows where {\"organization\": \"Microsoft\"}"
   },
   "xa": {
-   "value": 8,
+   "value": 10,
    "format": "int",
-   "shown": "8",
+   "shown": "10",
    "source": "ai-bill-position-counts",
    "rows": [
     "Meta"
@@ -317,9 +326,9 @@
    "arithmetic": "column state_for of row 1 in the table's order"
   },
   "r1.state_against": {
-   "value": "8",
+   "value": "10",
    "format": "raw",
-   "shown": "8",
+   "shown": "10",
    "source": "ai-bill-position-counts",
    "rows": [
     "Meta"
@@ -457,46 +466,6 @@
    "arithmetic": "column congress_for of row 4 in the table's order"
   },
   "r5.organization": {
-   "value": "Google",
-   "format": "raw",
-   "shown": "Google",
-   "source": "ai-bill-position-counts",
-   "rows": [
-    "Google"
-   ],
-   "arithmetic": "column organization of row 5 in the table's order"
-  },
-  "r5.state_for": {
-   "value": "12",
-   "format": "raw",
-   "shown": "12",
-   "source": "ai-bill-position-counts",
-   "rows": [
-    "Google"
-   ],
-   "arithmetic": "column state_for of row 5 in the table's order"
-  },
-  "r5.state_against": {
-   "value": "10",
-   "format": "raw",
-   "shown": "10",
-   "source": "ai-bill-position-counts",
-   "rows": [
-    "Google"
-   ],
-   "arithmetic": "column state_against of row 5 in the table's order"
-  },
-  "r5.congress_for": {
-   "value": "14",
-   "format": "raw",
-   "shown": "14",
-   "source": "ai-bill-position-counts",
-   "rows": [
-    "Google"
-   ],
-   "arithmetic": "column congress_for of row 5 in the table's order"
-  },
-  "r6.organization": {
    "value": "Microsoft",
    "format": "raw",
    "shown": "Microsoft",
@@ -504,19 +473,19 @@
    "rows": [
     "Microsoft"
    ],
-   "arithmetic": "column organization of row 6 in the table's order"
+   "arithmetic": "column organization of row 5 in the table's order"
   },
-  "r6.state_for": {
-   "value": "11",
+  "r5.state_for": {
+   "value": "13",
    "format": "raw",
-   "shown": "11",
+   "shown": "13",
    "source": "ai-bill-position-counts",
    "rows": [
     "Microsoft"
    ],
-   "arithmetic": "column state_for of row 6 in the table's order"
+   "arithmetic": "column state_for of row 5 in the table's order"
   },
-  "r6.state_against": {
+  "r5.state_against": {
    "value": "0",
    "format": "raw",
    "shown": "0",
@@ -524,15 +493,55 @@
    "rows": [
     "Microsoft"
    ],
-   "arithmetic": "column state_against of row 6 in the table's order"
+   "arithmetic": "column state_against of row 5 in the table's order"
   },
-  "r6.congress_for": {
+  "r5.congress_for": {
    "value": "17",
    "format": "raw",
    "shown": "17",
    "source": "ai-bill-position-counts",
    "rows": [
     "Microsoft"
+   ],
+   "arithmetic": "column congress_for of row 5 in the table's order"
+  },
+  "r6.organization": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column organization of row 6 in the table's order"
+  },
+  "r6.state_for": {
+   "value": "12",
+   "format": "raw",
+   "shown": "12",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column state_for of row 6 in the table's order"
+  },
+  "r6.state_against": {
+   "value": "10",
+   "format": "raw",
+   "shown": "10",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column state_against of row 6 in the table's order"
+  },
+  "r6.congress_for": {
+   "value": "14",
+   "format": "raw",
+   "shown": "14",
+   "source": "ai-bill-position-counts",
+   "rows": [
+    "Google"
    ],
    "arithmetic": "column congress_for of row 6 in the table's order"
   },
@@ -587,9 +596,9 @@
    "arithmetic": "column organization of row 8 in the table's order"
   },
   "r8.state_for": {
-   "value": "4",
+   "value": "8",
    "format": "raw",
-   "shown": "4",
+   "shown": "8",
    "source": "ai-bill-position-counts",
    "rows": [
     "OpenAI"

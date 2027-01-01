@@ -1,7 +1,7 @@
 {
  "card": "new-lobbying-registrations-on-ai",
  "files_read": {
-  "data/tables/new-ai-lobbying-by-year.csv": "0252b5921eabc2aa54169abbf1e9d75027c6ec8b52d9d41ef003133d6e3ab116",
+  "data/tables/new-ai-lobbying-by-year.csv": "0b20647095706a0dbf05f03658202f04f9934cccd0e9f42c975addef6b2213f2",
   "data/tables/new-ai-lobbying-registrations.csv": "8c44fa498057760c0b078875ec25b0ed3a1c545cd46d18c03526f81999c703be"
  },
  "texts": [
@@ -23,7 +23,7 @@
   "2025",
   "241",
   "2026",
-  "so far",
+  "not the whole year",
   "247",
   "The last year runs through Dec. 23, 2026.",
   "Registrations filed with Congress, lda.gov.",
@@ -977,9 +977,9 @@
    "arithmetic": "sum of registrations over rows where {\"year\": \"2026\"}"
   },
   "bar7.sub": {
-   "value": "so far",
+   "value": "not the whole year",
    "format": "raw",
-   "shown": "so far",
+   "shown": "not the whole year",
    "source": "new-ai-lobbying-by-year",
    "rows": [
     "2026"

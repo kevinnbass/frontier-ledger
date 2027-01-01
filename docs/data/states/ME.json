@@ -1,6 +1,6 @@
 {"state": "ME", "name": "Maine", "page": "https://kevinnbass.github.io/frontier-ledger/states/me.html", "tables": {
 "state-ai-laws": [
-{"group": "State", "name": "Maine", "bills_introduced": "22", "ai_laws": "6", "laws_from_an_earlier_text": "0"}
+{"group": "State", "name": "Maine", "bills_introduced": "23", "ai_laws": "6", "laws_from_an_earlier_text": "0"}
 ],
 
 "state-ai-law-sponsors": [
@@ -13,7 +13,11 @@
 ],
 
 "state-ai-bills-2027-by-state": [
-{"state": "Maine", "first_day": "2026-12-02", "read": "no", "true_to": "", "bills": "", "drafts": ""}
+{"state": "Maine", "first_day": "2026-12-02", "read": "yes", "list_read": "Open States’ copy", "true_to": "2026-12-30", "bills": "1", "drafts": "0"}
+],
+
+"state-ai-bills-2027": [
+{"state": "Maine", "number": "LD27", "title": "An Act Regarding the Use of Artificial Intelligence by Health Plans in Prior Authorization Determinations", "sponsor": "Lee of Auburn", "day": "", "stage": "bill", "kind": "Bill", "does": "Bars health plans from using AI as the only means to deny, delay or change care, from January 1, 2028.", "source_url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=HP0020&item=1&snum=133", "day_words": "Not printed"}
 ],
 
 "governor-addresses": [

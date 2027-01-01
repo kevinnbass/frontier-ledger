@@ -1,0 +1,452 @@
+{
+ "card": "ai-company-interests-map",
+ "files_read": {
+  "data/tables/ai-interest-kinds.csv": "fc2adf3ae9755b87df22cacde44ff5f501be36be64c5f5ad427e292ae0ebb3da",
+  "data/tables/ai-interest-companies.csv": "dcec19367d175c8be0b8619da080229d3b7371c0abe44abd77bfe5b7048c389b"
+ },
+ "texts": [
+  "Companies and AI bills · through Dec. 17, 2026",
+  "At least 13 of 16 AI companies backed public money for research or chips",
+  "6",
+  "of the 16 oppose duties on training data, such as licenses, consent or disclosure",
+  "Kind of law",
+  "For",
+  "Mixed",
+  "Against",
+  "Tighter chip export controls",
+  "2",
+  "8",
+  "3",
+  "Duties for the largest models",
+  "2",
+  "6",
+  "2",
+  "Required outside testing",
+  "2",
+  "2",
+  "3",
+  "Duties to protect minors",
+  "5",
+  "3",
+  "1",
+  "Duties on training data",
+  "0",
+  "2",
+  "6",
+  "Federal bar on state AI laws",
+  "6",
+  "3",
+  "0",
+  "Job training and visas",
+  "12",
+  "2",
+  "0",
+  "Public money",
+  "13",
+  "1",
+  "0",
+  "Companies with a view found, for some of the 14 kinds on the page. The others stated no side.",
+  "Company statements, state registers and lobbying reports.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "pm": {
+   "value": 13,
+   "format": "int",
+   "shown": "13",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "public-money"
+   ],
+   "arithmetic": "sum of yes over rows where {\"kind_key\": \"public-money\"}"
+  },
+  "rn": {
+   "value": 6,
+   "format": "int",
+   "shown": "6",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-data"
+   ],
+   "arithmetic": "sum of no over rows where {\"kind_key\": \"training-data\"}"
+  },
+  "co": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "ai-interest-companies",
+   "rows": [
+    "Anthropic",
+    "OpenAI",
+    "Google",
+    "Meta",
+    "Microsoft",
+    "Amazon",
+    "Apple",
+    "Nvidia",
+    "AMD",
+    "Intel",
+    "xAI",
+    "Palantir",
+    "IBM",
+    "Oracle",
+    "Salesforce",
+    "Andreessen Horowitz"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "kinds": {
+   "value": 14,
+   "format": "int",
+   "shown": "14",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "chips",
+    "largest-models",
+    "testing",
+    "minors",
+    "deepfakes",
+    "decisions",
+    "privacy",
+    "training-data",
+    "liability",
+    "federal-bar",
+    "data-centers",
+    "government-use",
+    "training-visas",
+    "public-money"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "last": {
+   "value": "2026-12-17",
+   "format": "date",
+   "shown": "Dec. 17, 2026",
+   "source": "ai-interest-companies",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "the one value of read_to over rows where {\"company\": \"Anthropic\"}"
+  },
+  "r1.kind": {
+   "value": "Tighter chip export controls",
+   "format": "raw",
+   "shown": "Tighter chip export controls",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "chips"
+   ],
+   "arithmetic": "column kind of row 1 in the table's order"
+  },
+  "r1.yes": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "chips"
+   ],
+   "arithmetic": "column yes of row 1 in the table's order"
+  },
+  "r1.mixed": {
+   "value": "8",
+   "format": "raw",
+   "shown": "8",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "chips"
+   ],
+   "arithmetic": "column mixed of row 1 in the table's order"
+  },
+  "r1.no": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "chips"
+   ],
+   "arithmetic": "column no of row 1 in the table's order"
+  },
+  "r2.kind": {
+   "value": "Duties for the largest models",
+   "format": "raw",
+   "shown": "Duties for the largest models",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "largest-models"
+   ],
+   "arithmetic": "column kind of row 2 in the table's order"
+  },
+  "r2.yes": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "largest-models"
+   ],
+   "arithmetic": "column yes of row 2 in the table's order"
+  },
+  "r2.mixed": {
+   "value": "6",
+   "format": "raw",
+   "shown": "6",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "largest-models"
+   ],
+   "arithmetic": "column mixed of row 2 in the table's order"
+  },
+  "r2.no": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "largest-models"
+   ],
+   "arithmetic": "column no of row 2 in the table's order"
+  },
+  "r3.kind": {
+   "value": "Required outside testing",
+   "format": "raw",
+   "shown": "Required outside testing",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "testing"
+   ],
+   "arithmetic": "column kind of row 3 in the table's order"
+  },
+  "r3.yes": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "testing"
+   ],
+   "arithmetic": "column yes of row 3 in the table's order"
+  },
+  "r3.mixed": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "testing"
+   ],
+   "arithmetic": "column mixed of row 3 in the table's order"
+  },
+  "r3.no": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "testing"
+   ],
+   "arithmetic": "column no of row 3 in the table's order"
+  },
+  "r4.kind": {
+   "value": "Duties to protect minors",
+   "format": "raw",
+   "shown": "Duties to protect minors",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "minors"
+   ],
+   "arithmetic": "column kind of row 4 in the table's order"
+  },
+  "r4.yes": {
+   "value": "5",
+   "format": "raw",
+   "shown": "5",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "minors"
+   ],
+   "arithmetic": "column yes of row 4 in the table's order"
+  },
+  "r4.mixed": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "minors"
+   ],
+   "arithmetic": "column mixed of row 4 in the table's order"
+  },
+  "r4.no": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "minors"
+   ],
+   "arithmetic": "column no of row 4 in the table's order"
+  },
+  "r5.kind": {
+   "value": "Duties on training data",
+   "format": "raw",
+   "shown": "Duties on training data",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-data"
+   ],
+   "arithmetic": "column kind of row 5 in the table's order"
+  },
+  "r5.yes": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-data"
+   ],
+   "arithmetic": "column yes of row 5 in the table's order"
+  },
+  "r5.mixed": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-data"
+   ],
+   "arithmetic": "column mixed of row 5 in the table's order"
+  },
+  "r5.no": {
+   "value": "6",
+   "format": "raw",
+   "shown": "6",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-data"
+   ],
+   "arithmetic": "column no of row 5 in the table's order"
+  },
+  "r6.kind": {
+   "value": "Federal bar on state AI laws",
+   "format": "raw",
+   "shown": "Federal bar on state AI laws",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "federal-bar"
+   ],
+   "arithmetic": "column kind of row 6 in the table's order"
+  },
+  "r6.yes": {
+   "value": "6",
+   "format": "raw",
+   "shown": "6",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "federal-bar"
+   ],
+   "arithmetic": "column yes of row 6 in the table's order"
+  },
+  "r6.mixed": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "federal-bar"
+   ],
+   "arithmetic": "column mixed of row 6 in the table's order"
+  },
+  "r6.no": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "federal-bar"
+   ],
+   "arithmetic": "column no of row 6 in the table's order"
+  },
+  "r7.kind": {
+   "value": "Job training and visas",
+   "format": "raw",
+   "shown": "Job training and visas",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-visas"
+   ],
+   "arithmetic": "column kind of row 7 in the table's order"
+  },
+  "r7.yes": {
+   "value": "12",
+   "format": "raw",
+   "shown": "12",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-visas"
+   ],
+   "arithmetic": "column yes of row 7 in the table's order"
+  },
+  "r7.mixed": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-visas"
+   ],
+   "arithmetic": "column mixed of row 7 in the table's order"
+  },
+  "r7.no": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "training-visas"
+   ],
+   "arithmetic": "column no of row 7 in the table's order"
+  },
+  "r8.kind": {
+   "value": "Public money",
+   "format": "raw",
+   "shown": "Public money",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "public-money"
+   ],
+   "arithmetic": "column kind of row 8 in the table's order"
+  },
+  "r8.yes": {
+   "value": "13",
+   "format": "raw",
+   "shown": "13",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "public-money"
+   ],
+   "arithmetic": "column yes of row 8 in the table's order"
+  },
+  "r8.mixed": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "public-money"
+   ],
+   "arithmetic": "column mixed of row 8 in the table's order"
+  },
+  "r8.no": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-interest-kinds",
+   "rows": [
+    "public-money"
+   ],
+   "arithmetic": "column no of row 8 in the table's order"
+  }
+ }
+}

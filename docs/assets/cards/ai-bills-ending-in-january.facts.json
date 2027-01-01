@@ -1,8 +1,8 @@
 {
  "card": "ai-bills-ending-in-january",
  "files_read": {
-  "data/tables/ai-bills-at-the-end.csv": "ada95100835c8ff4d894e3270dc7bc3884415c0068c676f674187461d2b7d48e",
-  "data/tables/congress-bills-by-result.csv": "e1229c17e708cfea7a3e4009c8d77634f6d7f17fb06451e01f9034185aa5463b"
+  "data/tables/ai-bills-at-the-end.csv": "0aa78a880ac287f0cd7ad9f12ffbe95186b8a3276e6888b9ab8e48cb0f9bfb44",
+  "data/tables/congress-bills-by-result.csv": "b3a5dbe3cf3b648f61b82f7ec41c3aa419440a373335c518a898483abc067a81"
  },
  "texts": [
   "AI bills at the end of a Congress",
@@ -17,9 +17,9 @@
   "Passed one chamber",
   "22",
   "Waits for a signature",
-  "5",
+  "4",
   "Became law",
-  "7",
+  "8",
   "Resolution agreed to",
   "3",
   "Bill status files, Government Publishing Office.",
@@ -541,6 +541,7 @@
    "shown": "515",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-HR9237",
     "us-119-HR11270",
     "us-119-HR1520",
     "us-119-HR2347",
@@ -548,10 +549,9 @@
     "us-119-S1071",
     "us-119-HR1",
     "us-119-S146",
+    "us-119-S3923",
     "us-119-HR7273",
     "us-119-HR8730",
-    "us-119-HR9237",
-    "us-119-S3923",
     "us-119-S6088",
     "us-119-HR2385",
     "us-119-HR5584",
@@ -1070,11 +1070,12 @@
    "arithmetic": "the one value of ends_on over rows where {\"result_id\": \"119-ai\"}"
   },
   "law": {
-   "value": 7,
+   "value": 8,
    "format": "words",
-   "shown": "seven",
+   "shown": "eight",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-HR9237",
     "us-119-HR11270",
     "us-119-HR1520",
     "us-119-HR2347",
@@ -1086,15 +1087,14 @@
    "arithmetic": "count of rows over rows where {\"congress\": \"119\", \"result\": \"Became law\"}"
   },
   "wait": {
-   "value": 5,
+   "value": 4,
    "format": "words",
-   "shown": "five",
+   "shown": "four",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-S3923",
     "us-119-HR7273",
     "us-119-HR8730",
-    "us-119-HR9237",
-    "us-119-S3923",
     "us-119-S6088"
    ],
    "arithmetic": "count of rows over rows where {\"congress\": \"119\", \"result\": \"Waits for a signature\"}"
@@ -1115,6 +1115,7 @@
    "shown": "6",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-HR9237",
     "us-119-HR11270",
     "us-119-HR1520",
     "us-119-HR2347",
@@ -1122,10 +1123,9 @@
     "us-119-S1071",
     "us-119-HR1",
     "us-119-S146",
+    "us-119-S3923",
     "us-119-HR7273",
     "us-119-HR8730",
-    "us-119-HR9237",
-    "us-119-S3923",
     "us-119-S6088",
     "us-119-HR2385",
     "us-119-HR5584",
@@ -3220,38 +3220,35 @@
    "shown": "Waits for a signature",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-S3923",
     "us-119-HR7273",
     "us-119-HR8730",
-    "us-119-HR9237",
-    "us-119-S3923",
     "us-119-S6088"
    ],
    "arithmetic": "value of result, place 4 in the order the spec gives"
   },
   "bar4.value": {
-   "value": 5,
+   "value": 4,
    "format": "int",
-   "shown": "5",
+   "shown": "4",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-S3923",
     "us-119-HR7273",
     "us-119-HR8730",
-    "us-119-HR9237",
-    "us-119-S3923",
     "us-119-S6088"
    ],
    "arithmetic": "count of rows where result is Waits for a signature"
   },
   "bar4.count": {
-   "value": 5,
+   "value": 4,
    "format": "int",
-   "shown": "5",
+   "shown": "4",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-S3923",
     "us-119-HR7273",
     "us-119-HR8730",
-    "us-119-HR9237",
-    "us-119-S3923",
     "us-119-S6088"
    ],
    "arithmetic": "count of rows where result is Waits for a signature"
@@ -3262,6 +3259,7 @@
    "shown": "Became law",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-HR9237",
     "us-119-HR11270",
     "us-119-HR1520",
     "us-119-HR2347",
@@ -3273,11 +3271,12 @@
    "arithmetic": "value of result, place 5 in the order the spec gives"
   },
   "bar5.value": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-HR9237",
     "us-119-HR11270",
     "us-119-HR1520",
     "us-119-HR2347",
@@ -3289,11 +3288,12 @@
    "arithmetic": "count of rows where result is Became law"
   },
   "bar5.count": {
-   "value": 7,
+   "value": 8,
    "format": "int",
-   "shown": "7",
+   "shown": "8",
    "source": "ai-bills-at-the-end",
    "rows": [
+    "us-119-HR9237",
     "us-119-HR11270",
     "us-119-HR1520",
     "us-119-HR2347",

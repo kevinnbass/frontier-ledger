@@ -80,7 +80,7 @@ In an experimental Census Bureau survey from Oct. 26, 2026 through Nov. 23, 2026
 
 Question: How many works registered for copyright say that AI made part of them?
 
-That is 1.32% of the 465,162 registrations of 2025. In 2026 it is 5,796 of 318,888 so far, through Dec. 23, 2026.
+That is 1.32% of the 465,162 registrations of 2025. In 2026 it is 5,796 of 318,888, through Dec. 23, 2026.
 
 - [ai-copyright-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-year.md): One year, with the copyright registrations that say AI generated some of the material and all registrations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-year.csv), 6 rows)
 - [ai-copyright-by-kind](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-kind.md): One kind of work, with the copyright registrations that say AI generated some of the material and all registrations. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-copyright-by-kind.csv), 11 rows)
@@ -188,7 +188,7 @@ Such comments are routine questions, not findings. Circle drew the most, 150, am
 
 Question: Do AI companies publish safety plans, as state laws ask?
 
-California’s law has been in force since Jan. 1, 2026. New York’s starts on Jan. 1, 2027. No official list of the companies they cover was found on Dec. 24, 2026.
+California’s law has been in force since Jan. 1, 2026. New York’s followed on Jan. 1, 2027. No official list of the companies they cover was found on Dec. 24, 2026.
 
 - [ai-safety-law-papers](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-law-papers.md): One kind of safety paper of one company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-law-papers.csv), 40 rows)
 - [ai-safety-law-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-law-companies.md): One of ten makers of large AI models. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-law-companies.csv), 10 rows)

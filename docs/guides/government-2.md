@@ -2,11 +2,31 @@
 
 > What agencies buy and use, who advises and meets officials, and what the states do about AI.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 47 short analyses, each with the tables behind it. This guide lists 125 tables, in 2 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/government.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/government-2.md).
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 48 short analyses, each with the tables behind it. This guide lists 128 tables, in 2 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/government.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/government-2.md).
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
 ## Analyses and their tables
+
+### [The federal air pollution file lists 458 data center and data processing entries in operation, 131 in Virginia](https://kevinnbass.github.io/frontier-ledger/analysis/data-centers-with-air-permits.html)
+
+Question: How many data centers are in the federal air pollution file?
+
+Data centers can keep engines or turbines that make electricity when the grid fails, and these can need an air permit. A permit is not a violation. The file can miss data centers, some states report more than others, and one campus can stand in it more than once.
+
+- [air-permit-data-centers-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-state.md): One state with its entries marked as operating in the air permit file. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-state.csv), 40 rows)
+- [air-permit-data-centers-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-company.md): One company and the entries marked as operating that print its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-company.csv), 29 rows)
+- [air-permit-data-center-orders](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-center-orders.md): One recorded formal action for a counted entry. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-center-orders.csv), 40 rows)
+- [air-permit-data-centers](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers.md): One line of EPA’s air permit file with the industry code for data processing or a data center name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers.csv), 560 rows)
+
+### [On Nov. 3, 2026, the side for limits won 27 of the 28 local votes on data centers that could be checked](https://kevinnbass.github.io/frontier-ledger/analysis/local-votes-on-data-centers.html)
+
+Question: How did local votes on data centers turn out?
+
+A data center is a building full of computers that run websites, apps and AI. The side for limits wanted to ban, pause or restrict them, or to refuse one. The votes were in cities, towns, villages and townships of 10 states. Another 19 votes of that day are listed below and not counted, as their official counts did not open.
+
+- [data-center-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes.md): One local vote of 2026 on data centers whose official count opened. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes.csv), 33 rows)
+- [data-center-votes-apart](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes-apart.md): One vote on data centers that is not counted, with the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes-apart.csv), 32 rows)
 
 ### [Eight power plants due to close were ordered to stay open, in 38 federal orders since 2025; 30 were renewals](https://kevinnbass.github.io/frontier-ledger/analysis/power-plants-ordered-to-stay-open.html)
 

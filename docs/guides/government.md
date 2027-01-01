@@ -2,7 +2,7 @@
 
 > What agencies buy and use, who advises and meets officials, and what the states do about AI.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 47 short analyses, each with the tables behind it. This guide lists 125 tables, in 2 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/government.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/government-2.md).
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 48 short analyses, each with the tables behind it. This guide lists 128 tables, in 2 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/government.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/government-2.md).
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -212,6 +212,17 @@ A trade on this list is not a sign of wrongdoing. Of 533 members of Congress, 77
 
 - [ai-stock-trades-people](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-people.md): One member of Congress or executive branch official whose reports were looked up, with trades in AI and chip companies since Jan. 20, 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-people.csv), 569 rows)
 
+### [Trump’s accounts traded Nvidia within a week of 19 of 21 chip decisions, and of 92% of all weekdays](https://kevinnbass.github.io/frontier-ledger/analysis/trump-nvidia-trades-and-chip-decisions.html)
+
+Question: Did Trump’s accounts trade Nvidia around chip decisions?
+
+A trade near a decision says little here, since the accounts traded Nvidia on 95 different days. President Trump’s reports to the ethics office list 106 Nvidia trades from Jan. 29, 2025 to Sept. 24, 2026, 79 of them purchases. This page sets them beside 21 dated steps of the administration on AI chips.
+
+- [trump-nvidia-trade-tests](https://kevinnbass.github.io/frontier-ledger/data/tables/trump-nvidia-trade-tests.md): One group of days in one test: how many had a trade of Nvidia in President Trump’s accounts nearby. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/trump-nvidia-trade-tests.csv), 29 rows)
+- [trump-nvidia-chip-decisions](https://kevinnbass.github.io/frontier-ledger/data/tables/trump-nvidia-chip-decisions.md): One dated step of the Trump administration on AI chips, with the Nvidia trades nearest to it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/trump-nvidia-chip-decisions.csv), 50 rows)
+- [trump-nvidia-single-trades](https://kevinnbass.github.io/frontier-ledger/data/tables/trump-nvidia-single-trades.md): One Nvidia trade that looks telling, with the chip decision nearest to it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/trump-nvidia-single-trades.csv), 6 rows)
+- [officials-ai-trades](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.md): One trade in a listed AI or chip company in a report of an executive branch official. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.csv), 1970 rows)
+
 ### [At least 6 of 36 senior officials reported trades in AI and chip companies](https://kevinnbass.github.io/frontier-ledger/analysis/officials-ai-stock-reports.html)
 
 Question: Did Trump and senior officials trade AI stocks?
@@ -219,14 +230,14 @@ Question: Did Trump and senior officials trade AI stocks?
 In trade reports, President Trump listed at least 754 trades in these companies, and 1,140 more stand only in an annual report. The trade reports of the others list at least 37 sales and no purchase. Of these sales, 30 were in companies they had agreed to sell. A trade here is one line on a form, and one order can fill several lines.
 
 - [officials-ai-trades-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-company.md): One company on the fixed list, with the trades officials reported in it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-company.csv), 33 rows)
-- [officials-ai-trades](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.md): One trade in a listed AI or chip company in a report of an executive branch official. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.csv), 1970 rows)
+- Shows [officials-ai-trades](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.md): One trade in a listed AI or chip company in a report of an executive branch official. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades.csv), 1970 rows). Listed above under “Trump’s accounts traded Nvidia within a week of 19 of 21 chip decisions, and of 92% of all weekdays”.
 - [officials-ai-trades-by-official](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-official.md): One of 36 officials whose reports were looked up. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-official.csv), 36 rows)
 
 ### [States and territories have passed at least 441 laws with a part on AI](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-laws.html)
 
 Question: How many AI laws have states passed?
 
-They stand on this site’s list of 3,118 state measures on AI. The list is not complete, so there are more. The answer comes from the final text of each law, or from the last version that passed.
+They stand on this site’s list of 3,159 state measures on AI. The list is not complete, so there are more. The answer comes from the final text of each law, or from the last version that passed.
 
 - [state-ai-laws](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.md): Listed measures and laws counted for AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-laws.csv), 99 rows)
 
@@ -260,13 +271,13 @@ All but two of the suits were filed in 2026. A suit says what a state claims, no
 - [attorney-general-ai-acts](https://kevinnbass.github.io/frontier-ledger/data/tables/attorney-general-ai-acts.md): One act of one or more state attorneys general on an AI company, an AI product or rules for AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/attorney-general-ai-acts.csv), 65 rows)
 - [attorney-general-ai-states](https://kevinnbass.github.io/frontier-ledger/data/tables/attorney-general-ai-states.md): One state, or the District of Columbia, with its acts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/attorney-general-ai-states.csv), 51 rows)
 
-### [By Dec. 25, 2026, at least 107 AI bills and resolutions were filed for the 2027 sessions of 14 states](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-bills-waiting-for-2027.html)
+### [In 15 states, at least 110 AI bills and resolutions were filed for the 2027 sessions](https://kevinnbass.github.io/frontier-ledger/analysis/state-ai-bills-waiting-for-2027.html)
 
 Question: Which states have AI bills ready for their next sessions?
 
-Missouri has 24, Texas 20, California 19 and South Carolina 17. This site read the lists of 19 states. It also saw 61 requests for bills that have no number yet.
+Missouri has 24, Texas 20, California 19 and South Carolina 17. This site read the lists of 27 states: 15 on Dec. 30, 2026 and 12 on Dec. 25, 2026 or earlier. It also saw 59 requests for bills that have no number yet.
 
-- [state-ai-bills-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.md): One bill, resolution or draft on AI for a 2027 state session. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.csv), 168 rows)
+- [state-ai-bills-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.md): One bill, resolution or draft on AI for a 2027 state session. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.csv), 169 rows)
 - [state-ai-bills-2027-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027-by-state.md): One state, with its bills and drafts on AI for 2027 where its list was read. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027-by-state.csv), 50 rows)
 
 ### [Maryland state Sen. Katie Hester is first sponsor of eight of 441 state AI laws on this site’s list, the most](https://kevinnbass.github.io/frontier-ledger/analysis/state-lawmakers-behind-ai-laws.html)
@@ -418,26 +429,6 @@ Each entry names one occupant, the company that places equipment there for its o
 - [texas-data-centers-by-name](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-name.md): One name that stands as occupant in the Texas list, or was looked for there. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-name.csv), 30 rows)
 - [texas-data-centers-by-period](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-period.md): One year, or span of years, in which registrations in the Texas list began. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-period.csv), 8 rows)
 - [texas-data-center-tax-cost](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-center-tax-cost.md): One fiscal year in one report of the Texas Comptroller, with the estimated cost of the data center sales tax break. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-center-tax-cost.csv), 12 rows)
-
-### [The federal air pollution file lists 458 data center and data processing entries in operation, 131 in Virginia](https://kevinnbass.github.io/frontier-ledger/analysis/data-centers-with-air-permits.html)
-
-Question: How many data centers are in the federal air pollution file?
-
-Data centers can keep engines or turbines that make electricity when the grid fails, and these can need an air permit. A permit is not a violation. The file can miss data centers, some states report more than others, and one campus can stand in it more than once.
-
-- [air-permit-data-centers-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-state.md): One state with its entries marked as operating in the air permit file. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-state.csv), 40 rows)
-- [air-permit-data-centers-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-company.md): One company and the entries marked as operating that print its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers-by-company.csv), 29 rows)
-- [air-permit-data-center-orders](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-center-orders.md): One recorded formal action for a counted entry. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-center-orders.csv), 40 rows)
-- [air-permit-data-centers](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers.md): One line of EPA’s air permit file with the industry code for data processing or a data center name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/air-permit-data-centers.csv), 560 rows)
-
-### [On Nov. 3, 2026, the side for limits won 27 of the 28 local votes on data centers that could be checked](https://kevinnbass.github.io/frontier-ledger/analysis/local-votes-on-data-centers.html)
-
-Question: How did local votes on data centers turn out?
-
-A data center is a building full of computers that run websites, apps and AI. The side for limits wanted to ban, pause or restrict them, or to refuse one. The votes were in cities, towns, villages and townships of 10 states. Another 19 votes of that day are listed below and not counted, as their official counts did not open.
-
-- [data-center-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes.md): One local vote of 2026 on data centers whose official count opened. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes.csv), 33 rows)
-- [data-center-votes-apart](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes-apart.md): One vote on data centers that is not counted, with the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-votes-apart.csv), 32 rows)
 
 ## Other subjects
 

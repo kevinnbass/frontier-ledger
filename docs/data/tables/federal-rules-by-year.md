@@ -4,7 +4,7 @@ Table `federal-rules-by-year` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One year of the Federal Register’s rules and proposed rules sections.
 
-Note: 2026 is not over: counted through Dec. 23. The sections also hold corrections, agendas and other papers.
+Note: 2026 is counted through Dec. 23. The sections also hold corrections, agendas and other papers.
 
 - Rows: 8
 - CSV: [federal-rules-by-year.csv](federal-rules-by-year.csv)

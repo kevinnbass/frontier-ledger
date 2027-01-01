@@ -884,6 +884,28 @@
         "date": "2026-09-17"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00895763",
+        "committee": "MOODY FOR FLORIDA",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "REP",
+        "member_key": "moody",
+        "bioguide": "M001244",
+        "member": "Ashley Moody",
+        "payments": "1",
+        "paid_usd": "300.00",
+        "openai_usd": "0.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "300.00",
+        "tools": "another tool",
+        "first_paid": "2026-10-02",
+        "last_paid": "2026-10-02",
+        "fec_page": "https://www.fec.gov/data/committee/C00895763/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "chip-bill-in-committee": [
       {
         "member_key": "moody",
@@ -3396,6 +3418,22 @@
         "last_day": "2025-03-25",
         "table": "member-ai-trades-by-member",
         "page": "member-ai-trades"
+      },
+      {
+        "row_id": "M001244-campaign-tools",
+        "bioguide": "M001244",
+        "member_key": "moody",
+        "member": "Ashley Moody",
+        "place": "10",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $300 for an AI tool other than ChatGPT and Claude. Last payment: Oct. 2, 2026.",
+        "count": "1",
+        "amount_usd": "300.00",
+        "first_day": "2026-10-02",
+        "last_day": "2026-10-02",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -3431,6 +3469,52 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "new-congress-gifts": [
+      {
+        "member": "Ashley Moody",
+        "candidate_id": "S6FL00640",
+        "bioguide": "M001244",
+        "chamber": "Senate",
+        "state": "FL",
+        "party": "Republican",
+        "status": "Returning",
+        "seat": "Senate, FL, Republican, returning",
+        "companies": "5",
+        "anthropic_usd": "5000.00",
+        "anthropic_givers": "1",
+        "anthropic_first": "2026-03-11",
+        "anthropic_last": "2026-03-11",
+        "anthropic_who": "1 person, March 11, 2026",
+        "openai_usd": "0.00",
+        "openai_givers": "0",
+        "google_usd": "37.50",
+        "google_givers": "1",
+        "google_first": "2026-06-19",
+        "google_last": "2026-10-29",
+        "google_who": "1 person, June 19, 2026, to Oct. 29, 2026",
+        "microsoft_usd": "98.00",
+        "microsoft_givers": "1",
+        "microsoft_first": "2026-03-11",
+        "microsoft_last": "2026-03-11",
+        "microsoft_who": "1 person, March 11, 2026",
+        "meta_usd": "2500.00",
+        "meta_givers": "1",
+        "meta_first": "2026-03-31",
+        "meta_last": "2026-03-31",
+        "meta_who": "1 person, March 31, 2026",
+        "nvidia_usd": "0.00",
+        "nvidia_givers": "0",
+        "amazon_usd": "70.78",
+        "amazon_givers": "7",
+        "amazon_first": "2025-03-01",
+        "amazon_last": "2026-11-01",
+        "amazon_who": "7 people, March 1, 2025, to Nov. 1, 2026",
+        "anthropic_one_day_usd": "0.00",
+        "anthropic_without_one_day_usd": "5000.00",
+        "anthropic_without_one_person_usd": "5000.00",
+        "candidate_url": "https://www.fec.gov/data/candidate/S6FL00640/?cycle=2026"
       }
     ],
     "pfa-ads": [

@@ -6,7 +6,7 @@ One row is: One sitting member of Congress and one kind of record on AI, as one 
 
 Note: The lines at the top of each member’s page. Each count or sum comes from the table named in the column table, by the rule of the page named in the column page. Kinds overlap, so rows cannot be added. A kind without records has a row only where a reader would look for one: bills, votes, speeches and company PACs.
 
-- Rows: 4717
+- Rows: 4724
 - CSV: [member-at-a-glance.csv](member-at-a-glance.csv)
 - Key: `row_id`
 - Shown on the site at: `#/members`
@@ -16,7 +16,7 @@ Note: The lines at the top of each member’s page. Each count or sum comes from
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| bioguide | members | bioguide | 4717 | 0 |
+| bioguide | members | bioguide | 4724 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -41,7 +41,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 4717 rows. The whole table is the CSV.
+First 20 of 4724 rows. The whole table is the CSV.
 
 | row_id | bioguide | member_key | member | place | section | kind | sentence | count | amount_usd | first_day | last_day | table | page |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

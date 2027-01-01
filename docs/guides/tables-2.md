@@ -1,8 +1,8 @@
-# Every table, part 2 of 4
+# Every table, part 2 of 5
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 777 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 812 tables in 35 sections, in 5 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md) [Part 5](https://kevinnbass.github.io/frontier-ledger/guides/tables-5.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -10,6 +10,7 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### analysis (`#/analysis`), continued
 
+- [big-tech-spending-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.md): One amount a company reported for property and equipment: a fiscal year, or the months since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.csv), 32 rows)
 - [big-tech-spending-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.md): One of five technology companies, with its spending on property and equipment by fiscal year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-by-company.csv), 5 rows)
 - [ai-lab-named-pools](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.md): One private pool with Anthropic, OpenAI or xAI in its name that filed a Form D notice. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-named-pools.csv), 208 rows)
 - [ai-lab-pools-by-lab](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.md): One AI company, with the private pools that carry its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lab-pools-by-lab.csv), 3 rows)
@@ -59,9 +60,9 @@ The link on a table’s name opens a page that explains every column and shows r
 - [officials-ai-trades-by-company](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-company.md): One company on the fixed list, with the trades officials reported in it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-ai-trades-by-company.csv), 33 rows)
 - [officials-trade-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-trade-reports.md): One disclosure report of these officials in the ethics office’s public index. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/officials-trade-reports.csv), 137 rows)
 - [ai-stock-trades-people](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-people.md): One member of Congress or executive branch official whose reports were looked up, with trades in AI and chip companies since Jan. 20, 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-stock-trades-people.csv), 569 rows)
-- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3395 rows)
-- [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows)
-- [ai-bill-position-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.md): One group and side, with the bills that became law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.csv), 26 rows)
+- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3765 rows)
+- [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 39 rows)
+- [ai-bill-position-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.md): One group and side, with the bills that became law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.csv), 30 rows)
 - [ai-spending-new-congress](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-new-congress.md): One member of the new Congress in whose 2026 race a listed AI committee spent money. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-new-congress.csv), 69 rows)
 - [ai-spending-not-elected](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-not-elected.md): One candidate a listed AI committee spent for or against in 2026 who did not win the seat. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-spending-not-elected.csv), 21 rows)
 - [donor-fund-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/donor-fund-grants.md): One line of a donor-advised fund’s tax return that names an AI group. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/donor-fund-grants.csv), 159 rows)
@@ -203,8 +204,6 @@ The link on a table’s name opens a page that explains every column and shows r
 - [nyc-ai-lobbying-years](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-years.md): One year, January to October, for all listed companies together. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-years.csv), 6 rows)
 - [nyc-ai-lobbying-offices](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-offices.md): One city office or council member named in the reports of the listed companies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-ai-lobbying-offices.csv), 145 rows)
 - [nyc-council-ai-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-council-ai-bills.md): One bill before the City Council’s hearing on AI, with the listed companies whose reports give its number. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/nyc-council-ai-bills.csv), 10 rows)
-- [ai-chip-posts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.md): One post that needs the Senate’s consent. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.csv), 6 rows)
-- [ai-chip-post-nominations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.md): One nomination paper sent to the Senate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.csv), 16 rows)
 
 ## Other guides
 

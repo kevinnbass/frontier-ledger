@@ -4,7 +4,7 @@ Table `new-ai-lobbying-by-year` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One year, with the new registrations that name artificial intelligence and all new registrations.
 
-Note: The last year is unfinished. Those that name AI are counted as found: there may be more.
+Note: The last year is not counted to its end. Those that name AI are counted as found: there may be more.
 
 - Rows: 7
 - CSV: [new-ai-lobbying-by-year.csv](new-ai-lobbying-by-year.csv)
@@ -21,7 +21,7 @@ No joins are declared for this table.
 | name | type | meaning |
 | --- | --- | --- |
 | year | year | Year under which the register files the form. |
-| months | string | so far for the unfinished year. |
+| months | string | so far for the year not counted to its end. |
 | all_registrations | integer | All new registrations of the year, as lda.gov counts them. |
 | registrations | integer | Those found to name artificial intelligence. There may be more. |
 | share_percent | number | Share of all that was found to name it, in percent. The true share may be higher. |
@@ -43,4 +43,4 @@ All 7 rows.
 | 2023 |  | 4271 | 79 | 1.8 | 65 | 41 | 24 | 3 | 59 |
 | 2024 |  | 3994 | 89 | 2.2 | 82 | 45 | 37 | 4 | 55 |
 | 2025 |  | 6998 | 241 | 3.4 | 201 | 103 | 98 | 7 | 132 |
-| 2026 | so far | 5313 | 247 | 4.6 | 216 | 112 | 104 | 7 | 129 |
+| 2026 | not the whole year | 5313 | 247 | 4.6 | 216 | 112 | 104 | 7 | 129 |

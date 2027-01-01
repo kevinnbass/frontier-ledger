@@ -1,14 +1,14 @@
 {
  "card": "state-ai-laws",
  "files_read": {
-  "data/tables/state-ai-measures.csv": "6400d98ebde200081e81042ab22413433e1ee46bcbac72eef898a4faad792731",
-  "data/tables/state-ai-laws.csv": "147515986d0fd8ea8a281e2c821532d87c62833a04dc68804aea8628d274a297"
+  "data/tables/state-ai-measures.csv": "9181532c230638164feff50792c0651269007d152e5601d782d5ffece1c837d9",
+  "data/tables/state-ai-laws.csv": "6e1f0eb3c2358ffcc65a8d96430615ee3eb949af0d3b0c1edc041c2cd660002d"
  },
  "texts": [
   "State laws on AI",
   "States and territories have passed at least 441 laws with a part on AI",
   "441",
-  "laws with a part on AI, among 3,118 state measures on this site’s list",
+  "laws with a part on AI, among 3,159 state measures on this site’s list",
   "Laws with a part on AI, by year",
   "2017",
   "1",
@@ -670,9 +670,9 @@
    "arithmetic": "sum of ai_laws over rows where {\"group\": \"All\"}"
   },
   "bills": {
-   "value": 3118,
+   "value": 3159,
    "format": "int",
-   "shown": "3,118",
+   "shown": "3,159",
    "source": "state-ai-laws",
    "rows": [
     "All|All places"

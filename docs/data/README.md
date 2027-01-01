@@ -2,7 +2,7 @@
 
 The short analyses and their tables have one text guide for each subject: [Money in elections](https://kevinnbass.github.io/frontier-ledger/guides/elections.md) · [Lobbying](https://kevinnbass.github.io/frontier-ledger/guides/lobbying.md) · [Congress](https://kevinnbass.github.io/frontier-ledger/guides/congress.md) · [Chips and export rules](https://kevinnbass.github.io/frontier-ledger/guides/chips.md) · [The government and AI](https://kevinnbass.github.io/frontier-ledger/guides/government.md) · [AI safety funding](https://kevinnbass.github.io/frontier-ledger/guides/safety.md) · [AI companies and AI in business](https://kevinnbass.github.io/frontier-ledger/guides/companies.md) · [Press and public claims](https://kevinnbass.github.io/frontier-ledger/guides/press.md).
 
-The guide to all tables lists each table once, by the section of the site that shows it: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) · [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) · [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) · [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+The guide to all tables lists each table once, by the section of the site that shows it: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) · [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) · [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) · [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md) · [Part 5](https://kevinnbass.github.io/frontier-ledger/guides/tables-5.md).
 
 The plain study [ai-grants-by-year](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) spans 3 parts. [Part 1 · Rows 1–225](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year.html) · [Part 2 · Rows 226–425](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-2.html) · [Part 3 · Rows 426–639](https://kevinnbass.github.io/frontier-ledger/analysis/ai-grants-by-year-part-3.html).
 
@@ -582,8 +582,8 @@ capitol-ledger-joint-letters.csv  22 rows
 capitol-ledger-letter-signers.csv  348 rows
 capitol-ledger-staff-moves.csv  42 rows
 capitol-ledger-funded-travel.csv  35 rows
-capitol-ledger-state-ai-measures.csv  3,912 rows
-capitol-ledger-state-ai-measure-reasons.csv  830 rows
+capitol-ledger-state-ai-measures.csv  3,971 rows
+capitol-ledger-state-ai-measure-reasons.csv  845 rows
 capitol-ledger-state-ai-records-by-state.csv  159 rows
 capitol-ledger-state-ai-laws.csv  99 rows
 capitol-ledger-ai-bill-prints.csv  7,736 rows
@@ -803,8 +803,8 @@ capitol-ledger-race-gifts-by-employer.csv  4 rows
 capitol-ledger-house-ai-subscriptions.csv  2,050 rows
 capitol-ledger-house-ai-offices.csv  135 rows
 capitol-ledger-house-ai-by-quarter.csv  14 rows
-capitol-ledger-campaign-ai-purchases.csv  1,412 rows
-capitol-ledger-campaign-ai-buyers.csv  161 rows
+capitol-ledger-campaign-ai-purchases.csv  1,753 rows
+capitol-ledger-campaign-ai-buyers.csv  188 rows
 capitol-ledger-ai-names-in-spending-records.csv  21 rows
 capitol-ledger-company-state-gifts.csv  3,383 rows
 capitol-ledger-company-state-gifts-by-state.csv  8 rows
@@ -882,9 +882,9 @@ capitol-ledger-officials-ai-trades-by-official.csv  36 rows
 capitol-ledger-officials-ai-trades-by-company.csv  33 rows
 capitol-ledger-officials-trade-reports.csv  137 rows
 capitol-ledger-ai-stock-trades-people.csv  569 rows
-capitol-ledger-ai-bill-positions.csv  3,395 rows
-capitol-ledger-ai-bill-position-counts.csv  35 rows
-capitol-ledger-ai-bill-position-outcomes.csv  26 rows
+capitol-ledger-ai-bill-positions.csv  3,765 rows
+capitol-ledger-ai-bill-position-counts.csv  39 rows
+capitol-ledger-ai-bill-position-outcomes.csv  30 rows
 capitol-ledger-ai-spending-new-congress.csv  69 rows
 capitol-ledger-ai-spending-not-elected.csv  21 rows
 capitol-ledger-donor-fund-grants.csv  159 rows
@@ -1072,7 +1072,7 @@ capitol-ledger-tech-group-returns.csv  63 rows
 capitol-ledger-tech-group-lobbying.csv  336 rows
 capitol-ledger-tech-group-members.csv  70 rows
 capitol-ledger-tech-group-companies.csv  10 rows
-capitol-ledger-state-ai-bills-2027.csv  168 rows
+capitol-ledger-state-ai-bills-2027.csv  169 rows
 capitol-ledger-state-ai-bills-2027-by-state.csv  50 rows
 capitol-ledger-data-center-speeches.csv  234 rows
 capitol-ledger-data-center-speeches-by-year.csv  4 rows
@@ -1126,7 +1126,7 @@ capitol-ledger-house-ai-caucus-leaders.csv  7 rows
 capitol-ledger-letters-to-ai-companies-by-signer.csv  277 rows
 capitol-ledger-defense-bill-ai-amendments-by-sponsor.csv  619 rows
 capitol-ledger-ai-bill-debate-speakers.csv  40 rows
-capitol-ledger-member-at-a-glance.csv  4,717 rows
+capitol-ledger-member-at-a-glance.csv  4,724 rows
 capitol-ledger-chip-bill-speakers.csv  16 rows
 capitol-ledger-chip-bill-praise-and-votes.csv  27 rows
 capitol-ledger-chip-votes-of-the-house.csv  12 rows
@@ -1276,6 +1276,41 @@ capitol-ledger-ai-eu-lobbying-declarations.csv  24 rows
 capitol-ledger-ai-eu-parliament-passes.csv  82 rows
 capitol-ledger-ai-eu-code-signatories.csv  23 rows
 capitol-ledger-ai-eu-name-decisions.csv  8 rows
+capitol-ledger-ai-slowdown-positions.csv  110 rows
+capitol-ledger-ai-slowdown-speakers.csv  68 rows
+capitol-ledger-ai-slowdown-kinds.csv  6 rows
+capitol-ledger-ai-slowdown-searches.csv  8 rows
+capitol-ledger-ai-interest-fields.csv  224 rows
+capitol-ledger-ai-interest-evidence.csv  2,754 rows
+capitol-ledger-ai-interest-companies.csv  16 rows
+capitol-ledger-ai-interest-kinds.csv  14 rows
+capitol-ledger-ai-interest-pac-signers.csv  180 rows
+capitol-ledger-ai-interest-large-gifts.csv  8 rows
+capitol-ledger-trump-nvidia-trade-tests.csv  29 rows
+capitol-ledger-trump-nvidia-chip-decisions.csv  50 rows
+capitol-ledger-trump-nvidia-single-trades.csv  6 rows
+capitol-ledger-trump-nvidia-weekdays.csv  429 rows
+capitol-ledger-amazon-california-ai-bills.csv  56 rows
+capitol-ledger-ai-bill-sides-by-client.csv  12 rows
+capitol-ledger-ai-bill-side-pairs.csv  483 rows
+capitol-ledger-amazon-sides-on-other-bills.csv  17 rows
+capitol-ledger-amazon-ai-bill-reports-read.csv  505 rows
+capitol-ledger-lobbying-side-rules.csv  7 rows
+capitol-ledger-former-boss-ties.csv  454 rows
+capitol-ledger-former-boss-lobbyists.csv  347 rows
+capitol-ledger-former-boss-gifts.csv  907 rows
+capitol-ledger-former-boss-comparison.csv  11 rows
+capitol-ledger-former-boss-members.csv  190 rows
+capitol-ledger-former-boss-companies.csv  26 rows
+capitol-ledger-tech-pac-gifts-to-candidates.csv  13,043 rows
+capitol-ledger-tech-pac-shares-to-objectors.csv  63 rows
+capitol-ledger-tech-pac-stops-after-january-6.csv  9 rows
+capitol-ledger-election-objectors-2021.csv  147 rows
+capitol-ledger-tech-pac-gifts-to-other-committees.csv  644 rows
+capitol-ledger-tarbell-credit-by-newsroom.csv  31 rows
+capitol-ledger-tarbell-credit-by-cohort.csv  4 rows
+capitol-ledger-new-congress-gifts.csv  535 rows
+capitol-ledger-new-congress-gifts-by-company.csv  7 rows
 capitol-ledger-outside-committees.csv  13 rows
 capitol-ledger-super.csv  23 rows
 capitol-ledger-pledge.csv  2 rows
@@ -1323,7 +1358,7 @@ capitol-ledger-search-results.csv  860 rows
 capitol-ledger-anthropic-routes.csv  43 rows
 capitol-ledger-evaluation-records.csv  413 rows
 capitol-ledger-metr-commitments.csv  6 rows
-capitol-ledger-site-updates.csv  242 rows
-capitol-ledger-site-corrections.csv  857 rows
+capitol-ledger-site-updates.csv  251 rows
+capitol-ledger-site-corrections.csv  870 rows
 
 ```

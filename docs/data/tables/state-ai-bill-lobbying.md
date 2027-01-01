@@ -34,9 +34,9 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | client | string | Company or group that lobbied, under one name. Spellings were joined. |
 | printed_name | string | One spelling as the register prints it. |
 | register | string | Kind of report. In California a lobbying firm’s report has a line only for a client whose own reports do not name the bill. |
-| first_period | string | First period reported: a quarter, month, day or session, as the register keeps it. |
-| last_period | string | Last period reported. California runs through Sept. 30, 2026. |
-| periods | integer | Number of periods with the bill. |
+| first_period | string | First period reported: a quarter, month, day or session, as the register keeps it. In California by the client or its lobbying firm, whichever is earlier. |
+| last_period | string | Last period reported, in California by the client or its lobbying firm, whichever is later. California runs through Sept. 30, 2026. |
+| periods | integer | Number of periods with the bill in the kind of report named in this line. |
 | side | string | What the register prints about the client’s side, in the order of the reports. Blank where the register prints none. |
 | address | url | The newest report, or the register’s page or search for the bill. Idaho, Maine, Washington, the District of Columbia and parts of New York have one address for the whole register. On long Iowa lists, click “load all declarations”. |
 

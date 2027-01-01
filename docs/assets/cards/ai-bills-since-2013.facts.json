@@ -2,13 +2,13 @@
  "card": "ai-bills-since-2013",
  "files_read": {
   "data/tables/ai-chip-bills-by-congress.md": "3418e826fde751c83b5b8ce2c159f7b02be15af31393d93df2178241a7750115",
-  "data/tables/ai-chip-bills-by-congress.csv": "cf4aa42103f884a493fca2fa51223d54780afa47aaa46f9629c35e7e9a7b9c36"
+  "data/tables/ai-chip-bills-by-congress.csv": "f2e7961fdfd6e1be86c705784a0e4ccf6e4b85ada8342893c6e72ff861928b42"
  },
  "texts": [
   "AI bills in Congress",
   "AI bills in Congress: 22 in 2017–18, 515 now",
   "515",
-  "AI bills in the Congress of 2025–26. By Dec. 24, 2026, seven had become law.",
+  "AI bills in the Congress of 2025–26. By Dec. 30, 2026, eight had become law.",
   "AI bills introduced in each two-year Congress",
   "2017–18",
   "22",
@@ -54,9 +54,9 @@
    "arithmetic": "sum of ai_bills over rows where {\"congress\": \"119\"}"
   },
   "l_low": {
-   "value": 7,
+   "value": 8,
    "format": "words",
-   "shown": "seven",
+   "shown": "eight",
    "source": "ai-chip-bills-by-congress",
    "rows": [
     "119"
@@ -104,9 +104,9 @@
    "arithmetic": "the one value of ai_per_100 over rows where {\"congress\": \"119\"}"
   },
   "as_of": {
-   "value": "2026-12-24",
+   "value": "2026-12-30",
    "format": "date",
-   "shown": "Dec. 24, 2026",
+   "shown": "Dec. 30, 2026",
    "source": "ai-chip-bills-by-congress",
    "rows": [
     "119"

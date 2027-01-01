@@ -33,7 +33,25 @@ function pageTop(route,html){
 }
 // one table of a brief: real row headers, links only where the page exists (the build checks), a second line under a name, a computed last
 // row of this table alone (the site's total row), and a long table in pages like the site's other long tables (pagination of core.js)
+// A table with "pick" (tools/briefs.cjs): the reader narrows it by a choice for each named column. The choice stands in the address, so a cell of
+// another table can link to it. All such tables of a page follow one filter, which stands over the first of them. A narrowed table shows all its rows.
+function briefPicked(b,t){
+  const all=b.tables||[b.table],first=all.find(x=>x.pick),at=p=>first.columns.findIndex(c=>c.key===p.column),{pick,...one}=t,chosen=pick.filter(p=>query[p.column]);
+  if(chosen.length){one.per_page=null;one.rows=t.rows.filter(r=>chosen.every(p=>r[t.columns.findIndex(c=>c.key===p.column)].text===query[p.column]));}
+  const tables=all.map(x=>x===t?one:x),had=query.open;
+  if(chosen.length)query.open=[had,'t'+all.indexOf(t)].filter(Boolean).join('.');
+  const none=chosen.length&&!one.rows.length?note('The table has no row for '+esc(chosen.map(p=>query[p.column]).join(', '))+'.'):'';
+  const drawn=briefTable({...b,tables},one),html=none?drawn.replace(/<\/section>$/,()=>none+'</section>'):drawn;
+  if(had===undefined)delete query.open;else query.open=had;
+  if(t!==first)return html;
+  const options=p=>({'':p.all,...Object.fromEntries([...new Set(t.rows.map(r=>r[at(p)].text))].map(x=>[x,x]))});
+  if(chosen.length&&typeof requestAnimationFrame==='function')requestAnimationFrame(()=>{
+    const el=document.getElementById('picked');if(!el||(window.history.state||{}).y>0||document.activeElement?.matches('[data-field]'))return;
+    el.scrollIntoView({block:'start'});el.setAttribute('tabindex','-1');el.focus({preventScroll:true});});
+  return `<div id="picked">${filterbar(pick.map(p=>select(p.column,p.label,options(p))).concat(chosen.length?[resetLink('analysis/'+b.slug)]:[]))}</div>`+html;
+}
 function briefTable(b,t){
+  if(t.pick)return briefPicked(b,t);
   const cols=t.columns;
   const head=cols.map(c=>th(c.heading,c.header?'namecol':c.numeric?'amount':'')).join('');
   const cell=(x,c)=>{let inner=x.parts?x.parts.map(y=>y.route?link(y.route,y.text,'textlink',{}):y.url?external(y.url,y.text,'textlink'):esc(y.text)).join(esc(x.sep)):x.route?link(x.route,x.text,'textlink',x.query||{}):x.url?external(x.url,x.text,'textlink'):esc(x.text);
@@ -1117,4 +1135,56 @@ ANALYSES_SHEETS.push(
   ["ai-eu-code-signatories", "Who appears on the general-purpose AI code list", "A listed signatory including the separate entry for a single chapter"],
   ["ai-eu-name-decisions", "Similar names in the EU register", "A registration kept separate from the indicated name"]
 );
+// Who wants AI slowed down. From analyses_slow28.py.
+ANALYSES_SHEETS.push(
+  ["ai-slowdown-positions", "Positions on slowing AI", "One position on slowing AI, by one person or group on one day."],
+  ["ai-slowdown-speakers", "Speakers on slowing AI", "One speaker with at least one counted position on slowing AI."],
+  ["ai-slowdown-kinds", "Kinds of position on slowing AI", "One kind of position on slowing AI, with the number of speakers and positions."],
+  ["ai-slowdown-searches", "Searches for a position on slowing AI", "One group searched for a position on slowing AI, with a control search."]);
+// The interests map. From analyses_map29.py.
+ANALYSES_SHEETS.push(
+  ["ai-interest-fields", "Interests map: cells", "One cell of the map: one company and one kind of bill, with its answer, lobbying entries and committee counts."],
+  ["ai-interest-evidence", "Interests map: evidence", "One line of evidence: words, day and address, or one entry in a lobbying report."],
+  ["ai-interest-companies", "Interests map: companies", "One company of the map, with its answers on each kind of bill and its political committee."],
+  ["ai-interest-kinds", "Interests map: kinds of bill", "One kind of bill of the map, with the number of companies for, against and mixed."],
+  ["ai-interest-pac-signers", "Interests map: committees and signers", "One company’s political committee and one list of bills: members paid and not paid who signed them."],
+  ["ai-interest-large-gifts", "Interests map: large gifts", "One large gift by a company of the map, or by a person who leads it, to a political group."]);
+// Trump’s accounts, Nvidia and chip decisions. From analyses_trump29.py.
+ANALYSES_SHEETS.push(
+  ["trump-nvidia-trade-tests", "Tests of Trump’s Nvidia trades", "One group of days in one test: how many had a trade of Nvidia in President Trump’s accounts nearby."],
+  ["trump-nvidia-chip-decisions", "Chip decisions and the nearest trade", "One dated step of the Trump administration on AI chips, with the Nvidia trades nearest to it."],
+  ["trump-nvidia-single-trades", "Single Nvidia trades and chip news", "One Nvidia trade that looks telling, with the chip decision nearest to it."],
+  ["trump-nvidia-weekdays", "Weekdays and Nvidia trades nearby", "One weekday, with the Nvidia trades of President Trump’s accounts that day and nearby."]);
+// Amazon on California’s AI bills. From analyses_amazon29.py.
+ANALYSES_SHEETS.push(
+  ["amazon-california-ai-bills", "California AI bills Amazon lobbied on", "One California AI bill that lobbying reports of Amazon or its lobbying firms name."],
+  ["ai-bill-sides-by-client", "AI bills lobbied on and sides on record", "One company, trade group or union with the California AI bills it lobbied on and those where a side is on record."],
+  ["ai-bill-side-pairs", "Clients, AI bills and sides", "One client and one California AI bill it lobbied on, with any side on record."],
+  ["amazon-sides-on-other-bills", "Other California bills with a side of Amazon", "One other California bill since 2019 on which a committee or floor report prints a side of Amazon or its robotaxi company Zoox."],
+  ["amazon-ai-bill-reports-read", "Bill reports searched for Amazon", "One committee or floor report on a bill that Amazon lobbied on."],
+  ["lobbying-side-rules", "What lobbying reports must say", "One passage on what California’s lobbying reports must say about a bill."]);
+// Lobbyists who give to a former boss in Congress. From analyses_bosses29.py.
+ANALYSES_SHEETS.push(
+  ["former-boss-ties", "Former boss ties", "One lobbyist and one member of Congress for whom the lobbyist once worked."],
+  ["former-boss-lobbyists", "Lobbyists with a former boss in Congress", "One lobbyist with at least one former boss who sits in Congress."],
+  ["former-boss-gifts", "Gifts to a former boss", "One campaign gift by a lobbyist to a former boss in Congress."],
+  ["former-boss-comparison", "Gifts to former bosses and to others", "One comparison of gifts to former bosses with gifts to others."],
+  ["former-boss-members", "Members with former staff among the lobbyists", "One member of Congress with at least one former staff member among these lobbyists."],
+  ["former-boss-companies", "Former bosses by company", "One company or group and its lobbyists with a former boss in Congress."]);
+// Company PACs and the members who objected. From analyses_pacs29.py.
+ANALYSES_SHEETS.push(
+  ["tech-pac-gifts-to-candidates", "Gifts by tech company PACs to candidates", "One payment by a company’s PAC to a candidate’s own campaign committee."],
+  ["tech-pac-shares-to-objectors", "Share of tech PAC gifts to members who objected", "One PAC or group of PACs in one period, with the share of its gifts that went to the 147."],
+  ["tech-pac-stops-after-january-6", "Tech companies that stopped PAC gifts after January 6", "One company’s words on stopping its PAC’s gifts, with the PAC’s first gift to one of the 147 afterwards."],
+  ["election-objectors-2021", "Members who objected to the 2020 election result", "One member of Congress who voted for an objection to the 2020 presidential election result."],
+  ["tech-pac-gifts-to-other-committees", "Gifts by tech company PACs to leadership PACs and party committees", "One payment by one of the eight PACs that stopped to a committee that is not a candidate’s own campaign."]);
+// Credits to Tarbell from analyses_tarbell43.py.
+ANALYSES_SHEETS.push(
+  ["tarbell-credit-by-newsroom", "Credits to Tarbell by newsroom", "One newsroom where Tarbell fellows were placed, with the stories read and how many name Tarbell on the page."],
+  ["tarbell-credit-by-cohort", "Credits to Tarbell by year of fellowship", "One year of Tarbell fellowships, with the stories read and how many name Tarbell on the page."]
+);
+// Gifts to the members of the new Congress on its first day. From analyses_newgifts46.py.
+ANALYSES_SHEETS.push(
+  ["new-congress-gifts", "Gifts to the members of the new Congress", "One of the 535 members of the Congress that begins on January 3, 2027, with gifts from people at seven companies."],
+  ["new-congress-gifts-by-company", "Members with gifts, by company, two Congresses", "One company, with the members of two Congresses who had gifts from people who name it as employer."]);
 const analysesSheets=sheet=>{const T=(data.analyses||{tables:{}}).tables;return band('Tables of the short analyses')+ANALYSES_SHEETS.filter(([n])=>T[n]).map(([n,t,d])=>sheet(t,d,n,T[n])).join('');};

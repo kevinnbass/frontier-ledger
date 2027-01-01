@@ -1,0 +1,234 @@
+{
+ "card": "who-wants-ai-slowed",
+ "files_read": {
+  "data/tables/ai-slowdown-speakers.csv": "a8c33124f7f508aca72d6aa9025227079ee38db7f5d7754d1d23fb8755b9d089",
+  "data/tables/ai-slowdown-kinds.csv": "de6aff1c1e64667b5c6197d63a14baaa062b507c0f3a9ae7263baf18b7407eb2"
+ },
+ "texts": [
+  "Calls to slow AI · through Dec. 30, 2026",
+  "At least 38 people and groups want AI slowed. At least 21 argue against",
+  "12",
+  "of the 38 ask for a pause on advanced AI",
+  "By the furthest-going thing they ask for",
+  "Pause AI development",
+  "12",
+  "Ban superintelligence or self-improving AI",
+  "4",
+  "International deal",
+  "3",
+  "Slower pace",
+  "19",
+  "Against slowing",
+  "21",
+  "A search result, not a poll. A group and the people who speak for it count once.",
+  "Public statements read by this site through Dec. 30, 2026.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "slow": {
+   "value": 38,
+   "format": "int",
+   "shown": "38",
+   "source": "ai-slowdown-speakers",
+   "rows": [
+    "Bernie Sanders",
+    "Greg Casar",
+    "Elizabeth Warren",
+    "Elissa Slotkin",
+    "Ro Khanna",
+    "Abdul El-Sayed",
+    "David Krueger",
+    "Public Citizen",
+    "Guardrails Action",
+    "Jerry McNerney",
+    "Yassamin Ansari",
+    "Chris Van Hollen",
+    "Daniel Kokotajlo",
+    "Future of Life Institute",
+    "A Google DeepMind engineer",
+    "An OpenAI researcher",
+    "Machine Intelligence Research Institute",
+    "PauseAI US",
+    "PauseAI",
+    "Chris Coons",
+    "Dario Amodei",
+    "Sam Altman",
+    "Elon Musk",
+    "Demis Hassabis",
+    "Josh Becker",
+    "Rebecca Bauer-Kahan",
+    "Alex Bores, Andrew Gounardes, Daniel Didech, Mary Edly-Allen and Scott Wiener",
+    "JB Pritzker",
+    "Chris Deluzio",
+    "Kamala Harris",
+    "Steve Bannon",
+    "Geoffrey Hinton",
+    "Rob Bonta",
+    "Jacob Coxon",
+    "Leonie Koessler",
+    "Tristan Harris",
+    "Steven Adler",
+    "Neel Nanda"
+   ],
+   "arithmetic": "count of rows over rows where {\"side\": \"Slower\", \"in_headline\": \"yes\"}"
+  },
+  "pause": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "pause"
+   ],
+   "arithmetic": "sum of headline_count over rows where {\"kind\": \"pause\"}"
+  },
+  "ag": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "ai-slowdown-speakers",
+   "rows": [
+    "Jensen Huang",
+    "Mark Zuckerberg",
+    "Donald Trump",
+    "Mike Johnson",
+    "Nancy Mace",
+    "Tim Sheehy",
+    "John Kennedy",
+    "Eddy Lazzarin",
+    "Ted Cruz",
+    "John Fetterman",
+    "Sam Liccardo",
+    "Anna Paulina Luna",
+    "Andrew Ng",
+    "Jack Dorsey",
+    "Aidan Gomez",
+    "Information Technology and Innovation Foundation",
+    "Adam Thierer and Nicholas Thielman",
+    "Jennifer Huddleston",
+    "Bret Swanson",
+    "Tyler Cowen",
+    "Anang Mittal"
+   ],
+   "arithmetic": "count of rows over rows where {\"side\": \"Against\", \"in_headline\": \"yes\"}"
+  },
+  "last": {
+   "value": "2026-12-30",
+   "format": "date",
+   "shown": "Dec. 30, 2026",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "pause"
+   ],
+   "arithmetic": "the one value of checked over rows where {\"kind\": \"pause\"}"
+  },
+  "bar1.label": {
+   "value": "Pause AI development",
+   "format": "raw",
+   "shown": "Pause AI development",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "pause"
+   ],
+   "arithmetic": "column kind_label"
+  },
+  "bar1.value": {
+   "value": 12,
+   "format": "int",
+   "shown": "12",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "pause"
+   ],
+   "arithmetic": "sum of headline_count over rows where {\"kind\": \"pause\"}"
+  },
+  "bar2.label": {
+   "value": "Ban superintelligence or self-improving AI",
+   "format": "raw",
+   "shown": "Ban superintelligence or self-improving AI",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "ban"
+   ],
+   "arithmetic": "column kind_label"
+  },
+  "bar2.value": {
+   "value": 4,
+   "format": "int",
+   "shown": "4",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "ban"
+   ],
+   "arithmetic": "sum of headline_count over rows where {\"kind\": \"ban\"}"
+  },
+  "bar3.label": {
+   "value": "International deal",
+   "format": "raw",
+   "shown": "International deal",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "deal"
+   ],
+   "arithmetic": "column kind_label"
+  },
+  "bar3.value": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "deal"
+   ],
+   "arithmetic": "sum of headline_count over rows where {\"kind\": \"deal\"}"
+  },
+  "bar4.label": {
+   "value": "Slower pace",
+   "format": "raw",
+   "shown": "Slower pace",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "pacing"
+   ],
+   "arithmetic": "column kind_label"
+  },
+  "bar4.value": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "pacing"
+   ],
+   "arithmetic": "sum of headline_count over rows where {\"kind\": \"pacing\"}"
+  },
+  "bar5.label": {
+   "value": "Against slowing",
+   "format": "raw",
+   "shown": "Against slowing",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "against"
+   ],
+   "arithmetic": "column kind_label"
+  },
+  "bar5.value": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "ai-slowdown-kinds",
+   "rows": [
+    "against"
+   ],
+   "arithmetic": "sum of headline_count over rows where {\"kind\": \"against\"}"
+  },
+  "n": {
+   "value": 5,
+   "format": "int",
+   "shown": "5",
+   "source": "ai-slowdown-kinds",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

@@ -1,0 +1,410 @@
+{
+ "card": "tarbell-credit-31-newsrooms",
+ "files_read": {
+  "data/tables/tarbell-credit-by-newsroom.md": "ddbe13cc8cdfda3e6521492339db4397e47080b9f6df1996963fccfc55964a21",
+  "data/tables/tarbell-credit-by-newsroom.csv": "bea052d2d937f9264afb61baab624e0a291ec732756bcb55980071d0ce26cc70"
+ },
+ "texts": [
+  "Tarbell journalism fellowships",
+  "Tarbell is named more often where newsrooms print a writer’s biography",
+  "545 of 2,186",
+  "stories name Tarbell on the page, as of December 2026",
+  "Stories naming Tarbell, by what the newsroom prints under its stories",
+  "Writer biography",
+  "274 of 448",
+  "No biography",
+  "261 of 1,268",
+  "Pages not seen",
+  "10 of 470",
+  "This site’s count at the newsrooms where fellows were placed.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "as_of": {
+   "value": "December 2026",
+   "format": "raw",
+   "shown": "December 2026",
+   "source": "data/tables/tarbell-credit-by-newsroom.md",
+   "rows": [],
+   "arithmetic": "the one match of /counts are as of ([A-Z][a-z]+ \\d{4})/ in data/tables/tarbell-credit-by-newsroom.md"
+  },
+  "named": {
+   "value": 545,
+   "format": "int",
+   "shown": "545",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Science",
+    "Rest of World",
+    "Transformer",
+    "Coda",
+    "Los Angeles Times",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "NBC News",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "South China Morning Post",
+    "The Information",
+    "The Guardian",
+    "CNBC",
+    "Fortune",
+    "Bloomberg",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism",
+    "Euractiv"
+   ],
+   "arithmetic": "sum of rows_naming_tarbell"
+  },
+  "read": {
+   "value": 2186,
+   "format": "int",
+   "shown": "2,186",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Science",
+    "Rest of World",
+    "Transformer",
+    "Coda",
+    "Los Angeles Times",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "NBC News",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "South China Morning Post",
+    "The Information",
+    "The Guardian",
+    "CNBC",
+    "Fortune",
+    "Bloomberg",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism",
+    "Euractiv"
+   ],
+   "arithmetic": "sum of rows_read"
+  },
+  "bar1.n": {
+   "value": 274,
+   "format": "int",
+   "shown": "274",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Rest of World",
+    "Coda",
+    "Los Angeles Times",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "NBC News",
+    "Fortune"
+   ],
+   "arithmetic": "sum of rows_naming_tarbell over rows where {\"prints_writer_biography\": \"yes\"}"
+  },
+  "bar1.of": {
+   "value": 448,
+   "format": "int",
+   "shown": "448",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Rest of World",
+    "Coda",
+    "Los Angeles Times",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "NBC News",
+    "Fortune"
+   ],
+   "arithmetic": "sum of rows_read over rows where {\"prints_writer_biography\": \"yes\"}"
+  },
+  "bar1.share": {
+   "value": 0.6116071428571429,
+   "format": "pct1",
+   "shown": "61.2%",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Rest of World",
+    "Coda",
+    "Los Angeles Times",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "NBC News",
+    "Fortune"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Writer biography",
+   "format": "raw",
+   "shown": "Writer biography",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Rest of World",
+    "Coda",
+    "Los Angeles Times",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "NBC News",
+    "Fortune"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"prints_writer_biography\": \"yes\"}"
+  },
+  "bar1.value": {
+   "value": "274 of 448",
+   "format": "raw",
+   "shown": "274 of 448",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Scientific American",
+    "TechCrunch",
+    "The Seattle Times",
+    "Rest of World",
+    "Coda",
+    "Los Angeles Times",
+    "USA TODAY",
+    "Lawfare",
+    "The Dispatch",
+    "NBC News",
+    "Fortune"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar2.n": {
+   "value": 261,
+   "format": "int",
+   "shown": "261",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Transformer",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism"
+   ],
+   "arithmetic": "sum of rows_naming_tarbell over rows where {\"prints_writer_biography\": \"no\"}"
+  },
+  "bar2.of": {
+   "value": 1268,
+   "format": "int",
+   "shown": "1,268",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Transformer",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism"
+   ],
+   "arithmetic": "sum of rows_read over rows where {\"prints_writer_biography\": \"no\"}"
+  },
+  "bar2.share": {
+   "value": 0.2058359621451104,
+   "format": "pct1",
+   "shown": "20.6%",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Transformer",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "No biography",
+   "format": "raw",
+   "shown": "No biography",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Transformer",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"prints_writer_biography\": \"no\"}"
+  },
+  "bar2.value": {
+   "value": "261 of 1,268",
+   "format": "raw",
+   "shown": "261 of 1,268",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Transformer",
+    "Defense One and Nextgov",
+    "San Francisco Standard",
+    "The Verge",
+    "ChinaTalk",
+    "Understanding AI",
+    "NPR",
+    "Platformer",
+    "MIT Technology Review",
+    "TIME",
+    "The Guardian",
+    "CNBC",
+    "Newcomer",
+    "CBS News",
+    "Bureau of Investigative Journalism"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar3.n": {
+   "value": 10,
+   "format": "int",
+   "shown": "10",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Science",
+    "South China Morning Post",
+    "The Information",
+    "Bloomberg",
+    "Euractiv"
+   ],
+   "arithmetic": "sum of rows_naming_tarbell over rows where {\"prints_writer_biography\": \"not seen\"}"
+  },
+  "bar3.of": {
+   "value": 470,
+   "format": "int",
+   "shown": "470",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Science",
+    "South China Morning Post",
+    "The Information",
+    "Bloomberg",
+    "Euractiv"
+   ],
+   "arithmetic": "sum of rows_read over rows where {\"prints_writer_biography\": \"not seen\"}"
+  },
+  "bar3.share": {
+   "value": 0.02127659574468085,
+   "format": "pct1",
+   "shown": "2.1%",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Science",
+    "South China Morning Post",
+    "The Information",
+    "Bloomberg",
+    "Euractiv"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Pages not seen",
+   "format": "raw",
+   "shown": "Pages not seen",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Science",
+    "South China Morning Post",
+    "The Information",
+    "Bloomberg",
+    "Euractiv"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"prints_writer_biography\": \"not seen\"}"
+  },
+  "bar3.value": {
+   "value": "10 of 470",
+   "format": "raw",
+   "shown": "10 of 470",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [
+    "Science",
+    "South China Morning Post",
+    "The Information",
+    "Bloomberg",
+    "Euractiv"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "n": {
+   "value": 3,
+   "format": "int",
+   "shown": "3",
+   "source": "tarbell-credit-by-newsroom",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

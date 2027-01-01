@@ -2,7 +2,7 @@
 
 > What news reports and public statements say, and the sources they give.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 6 short analyses, each with the tables behind it. This guide lists 8 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 8 short analyses, each with the tables behind it. This guide lists 10 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -57,6 +57,22 @@ Question: How often do newsrooms name Tarbell on its fellows’ stories?
 The study found Tarbell in visible text on 438 of 1,426 story pages across 13 newsrooms, counting each fellow’s byline separately.
 
 - [tarbell-by-newsroom](https://kevinnbass.github.io/frontier-ledger/data/tables/tarbell-by-newsroom.md): One newsroom in the published study of visible mentions on story pages by Tarbell fellows. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tarbell-by-newsroom.csv), 19 rows)
+
+### [545 of 2,186 stories by Tarbell fellows name Tarbell on the page; it depends mostly on how pages are built](https://kevinnbass.github.io/frontier-ledger/analysis/tarbell-credit-31-newsrooms.html)
+
+Question: How many stories by Tarbell fellows name Tarbell?
+
+The Tarbell Center for AI Journalism pays reporters to work in newsrooms. This count covers all 31 newsrooms where fellows were placed, as of December 2026.
+
+- [tarbell-credit-by-newsroom](https://kevinnbass.github.io/frontier-ledger/data/tables/tarbell-credit-by-newsroom.md): One newsroom where Tarbell fellows were placed, with the stories read and how many name Tarbell on the page. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tarbell-credit-by-newsroom.csv), 31 rows)
+
+### [1.4% of stories by 2023 Tarbell fellows name Tarbell, 41.8% by 2026 fellows; most of the rise is new newsrooms](https://kevinnbass.github.io/frontier-ledger/analysis/tarbell-credit-over-time.html)
+
+Question: Do newsrooms name Tarbell more often than they used to?
+
+The count goes from 4 of 286 stories to 412 of 986, on pages as of December 2026. Most of the rise comes with the newsrooms that took later fellows.
+
+- [tarbell-credit-by-cohort](https://kevinnbass.github.io/frontier-ledger/data/tables/tarbell-credit-by-cohort.md): One year of Tarbell fellowships, with the stories read and how many name Tarbell on the page. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tarbell-credit-by-cohort.csv), 4 rows)
 
 ## Other subjects
 

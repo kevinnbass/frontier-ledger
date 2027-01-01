@@ -1,8 +1,8 @@
-# Every table, part 3 of 4
+# Every table, part 3 of 5
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 777 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 812 tables in 35 sections, in 5 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md) [Part 5](https://kevinnbass.github.io/frontier-ledger/guides/tables-5.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -10,6 +10,8 @@ The link on a table’s name opens a page that explains every column and shows r
 
 ### analysis (`#/analysis`), continued
 
+- [ai-chip-posts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.md): One post that needs the Senate’s consent. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-posts.csv), 6 rows)
+- [ai-chip-post-nominations](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.md): One nomination paper sent to the Senate. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-chip-post-nominations.csv), 16 rows)
 - [texas-data-centers](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers.md): One registration in the Texas Comptroller’s list of data centers with a state sales tax break. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers.csv), 236 rows)
 - [texas-data-centers-by-name](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-name.md): One name that stands as occupant in the Texas list, or was looked for there. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-name.csv), 30 rows)
 - [texas-data-centers-by-period](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-period.md): One year, or span of years, in which registrations in the Texas list began. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/texas-data-centers-by-period.csv), 8 rows)
@@ -53,7 +55,7 @@ The link on a table’s name opens a page that explains every column and shows r
 - [tech-group-lobbying](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-lobbying.md): One quarter’s lobbying report by a group, or by a firm it hired. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-lobbying.csv), 336 rows)
 - [tech-group-members](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-members.md): One of ten companies and one trade group’s page of members or partners, read on December 25, 2026. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-members.csv), 70 rows)
 - [tech-group-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-companies.md): One of ten large companies in AI. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/tech-group-companies.csv), 10 rows)
-- [state-ai-bills-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.md): One bill, resolution or draft on AI for a 2027 state session. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.csv), 168 rows)
+- [state-ai-bills-2027](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.md): One bill, resolution or draft on AI for a 2027 state session. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027.csv), 169 rows)
 - [state-ai-bills-2027-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027-by-state.md): One state, with its bills and drafts on AI for 2027 where its list was read. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-bills-2027-by-state.csv), 50 rows)
 - [data-center-speeches](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches.md): One speech or statement by a member of Congress containing the search terms. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches.csv), 234 rows)
 - [data-center-speeches-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-year.md): One year of the Congressional Record, with the floor speeches containing the search terms. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/data-center-speeches-by-year.csv), 4 rows)
@@ -203,8 +205,6 @@ The link on a table’s name opens a page that explains every column and shows r
 - [power-use-by-state-and-year](https://kevinnbass.github.io/frontier-ledger/data/tables/power-use-by-state-and-year.md): One place and twelve months to October. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/power-use-by-state-and-year.csv), 884 rows)
 - [home-power-and-data-centers](https://kevinnbass.github.io/frontier-ledger/data/tables/home-power-and-data-centers.md): One group of states and one first year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/home-power-and-data-centers.csv), 24 rows)
 - [state-ai-lists](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lists.md): One state whose law or governor orders a list of AI or decision systems in its agencies. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-lists.csv), 9 rows)
-- [state-ai-about-people](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-about-people.md): One system on a state’s list whose words tie it to a step in a person’s case. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-about-people.csv), 22 rows)
-- [state-ai-entries-set-aside](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-entries-set-aside.md): One entry that an agency withdrew or that this site read and did not count. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/state-ai-entries-set-aside.csv), 21 rows)
 
 ## Other guides
 

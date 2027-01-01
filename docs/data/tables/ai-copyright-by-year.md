@@ -4,7 +4,7 @@ Table `ai-copyright-by-year` of Frontier Ledger. Roster as of 2026-11-26.
 
 One row is: One year, with the copyright registrations that say AI generated some of the material and all registrations.
 
-Note: The last year is unfinished and will grow.
+Note: The last year is not counted to its end and will grow.
 
 - Rows: 6
 - CSV: [ai-copyright-by-year.csv](ai-copyright-by-year.csv)

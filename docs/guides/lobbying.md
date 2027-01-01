@@ -2,7 +2,7 @@
 
 > Who lobbies on AI, what it costs, which bills they name, and what companies pay for beside it.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 27 short analyses, each with the tables behind it. This guide lists 58 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 30 short analyses, each with the tables behind it. This guide lists 70 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -24,7 +24,7 @@ A lobbying report lists its subjects line by line. Every line Anthropic, OpenAI 
 
 - [ai-lobbying-ai-share](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-ai-share.md): One company, with the lines of its own lobbying reports and how many name AI, for each year from 2021. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbying-ai-share.csv), 22 rows)
 
-### [At least 247 new lobbying registrations name AI in 2026 so far, up from at least 19 in all of 2020](https://kevinnbass.github.io/frontier-ledger/analysis/new-lobbying-registrations-on-ai.html)
+### [At least 247 new lobbying registrations name AI in 2026, up from at least 19 in all of 2020](https://kevinnbass.github.io/frontier-ledger/analysis/new-lobbying-registrations-on-ai.html)
 
 Question: How many new lobbying registrations name AI?
 
@@ -113,24 +113,47 @@ S. 1705 is the Chip Security Act. The others are S. 3741, the Biosecurity Modern
 
 - [cotton-bill-mentions](https://kevinnbass.github.io/frontier-ledger/data/tables/cotton-bill-mentions.md): One reference to a Senate bill in one lobbying activity filed for Anthropic, where the bill record lists Tom Cotton as sponsor. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/cotton-bill-mentions.csv), 14 rows)
 
-### [AI companies opposed 22 state AI bills on record and backed 32](https://kevinnbass.github.io/frontier-ledger/analysis/ai-companies-on-ai-bills.html)
+### [At least 13 of 16 AI firms backed public money for research or chips; at least 6 oppose training-data duties](https://kevinnbass.github.io/frontier-ledger/analysis/ai-company-interests-map.html)
+
+Question: Where do AI companies stand on each kind of AI bill?
+
+This map sets 16 companies against 14 kinds of bill, from chip exports to state AI laws. It shows a view in 139 of 224 cells and a flat no in 21. Each view opens its words and address, and the day where one is printed. Statements and lobbying reports were read through Dec. 17, 2026.
+
+- [ai-interest-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-companies.md): One company of the map, with its answers on each kind of bill and its political committee. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-companies.csv), 16 rows)
+- [ai-interest-fields](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-fields.md): One cell of the map: one company and one kind of bill, with its answer, lobbying entries and committee counts. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-fields.csv), 224 rows)
+- [ai-interest-evidence](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-evidence.md): One line of evidence: words, day and address, or one entry in a lobbying report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-evidence.csv), 2754 rows)
+- [ai-interest-large-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-large-gifts.md): One large gift by a company of the map, or by a person who leads it, to a political group. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-interest-large-gifts.csv), 8 rows)
+
+### [AI companies opposed 24 state AI bills on record and backed 35](https://kevinnbass.github.io/frontier-ledger/analysis/ai-companies-on-ai-bills.html)
 
 Question: How many AI bills have AI companies supported or opposed?
 
 These numbers depend on which states print positions and which companies write public letters. They do not show that a company is for or against regulation. In Congress the companies backed 36 bills and opposed none.
 
-- [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows)
-- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3395 rows)
+- [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 39 rows)
+- [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3765 rows)
 
-### [In state records, TechNet opposed 92 state AI bills, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
+### [Amazon lobbied on 56 California AI bills. The legislature’s reports on them give its side on none](https://kevinnbass.github.io/frontier-ledger/analysis/amazon-on-california-ai-bills.html)
+
+Question: What side does Amazon take on California’s AI bills?
+
+California law does not ask for one. Such sides are rare for AI companies: the reports give Meta’s on none of its 47 bills. The count runs from 2019 through Sept. 30, 2026.
+
+- [ai-bill-sides-by-client](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-sides-by-client.md): One company, trade group or union with the California AI bills it lobbied on and those where a side is on record. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-sides-by-client.csv), 12 rows)
+- [amazon-california-ai-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/amazon-california-ai-bills.md): One California AI bill that lobbying reports of Amazon or its lobbying firms name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/amazon-california-ai-bills.csv), 56 rows)
+- Shows [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3765 rows). Listed above under “AI companies opposed 24 state AI bills on record and backed 35”.
+- [amazon-sides-on-other-bills](https://kevinnbass.github.io/frontier-ledger/data/tables/amazon-sides-on-other-bills.md): One other California bill since 2019 on which a committee or floor report prints a side of Amazon or its robotaxi company Zoox. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/amazon-sides-on-other-bills.csv), 17 rows)
+- [lobbying-side-rules](https://kevinnbass.github.io/frontier-ledger/data/tables/lobbying-side-rules.md): One passage on what California’s lobbying reports must say about a bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/lobbying-side-rules.csv), 7 rows)
+
+### [In state records, TechNet opposed 108 state AI bills, more than any other group](https://kevinnbass.github.io/frontier-ledger/analysis/who-opposes-state-ai-bills.html)
 
 Question: Who opposes state AI bills the most?
 
 TechNet is a trade group of technology companies. The counts depend on which states print who is for and against a bill, California above all.
 
-- Shows [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 35 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
-- [ai-bill-position-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.md): One group and side, with the bills that became law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.csv), 26 rows)
-- Shows [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3395 rows). Listed above under “AI companies opposed 22 state AI bills on record and backed 32”.
+- Shows [ai-bill-position-counts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.md): One AI company or group, with the bills it backed and opposed. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-counts.csv), 39 rows). Listed above under “AI companies opposed 24 state AI bills on record and backed 35”.
+- [ai-bill-position-outcomes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.md): One group and side, with the bills that became law. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-position-outcomes.csv), 30 rows)
+- Shows [ai-bill-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.md): One statement of an AI company or a large group on one AI bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-positions.csv), 3765 rows). Listed above under “AI companies opposed 24 state AI bills on record and backed 35”.
 
 ### [55 of 64 asks by seven AI companies and an investor are at least partly in the U.S. AI plan or an order since](https://kevinnbass.github.io/frontier-ledger/analysis/what-ai-companies-asked-the-white-house.html)
 
@@ -150,6 +173,17 @@ For at least 915 of them the posts include Congress. At least 100 list one at th
 
 - [ai-lobbyists-former-posts](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbyists-former-posts.md): One company, with the people named as its lobbyists and how many list a covered government post. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbyists-former-posts.csv), 27 rows)
 - [ai-lobbyist-offices](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbyist-offices.md): One office, with the number of lobbyists whose listed posts name it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-lobbyist-offices.csv), 9 rows)
+
+### [At least 199 of at least 347 AI and tech lobbyists with a former boss in Congress gave that boss money](https://kevinnbass.github.io/frontier-ledger/analysis/lobbyists-who-give-to-former-bosses.html)
+
+Question: Do lobbyists give money to the members of Congress they used to work for?
+
+The gifts went to the members’ campaign or political funds. They came out of the lobbyists’ own pockets and add up to at least $1,485,116 from 2021 through June 30, 2026. A former boss got a gift in 52% of cases, other members of the same party and chamber in 10.5%.
+
+- [former-boss-comparison](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-comparison.md): One comparison of gifts to former bosses with gifts to others. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-comparison.csv), 11 rows)
+- [former-boss-members](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-members.md): One member of Congress with at least one former staff member among these lobbyists. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-members.csv), 190 rows)
+- [former-boss-companies](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-companies.md): One company or group and its lobbyists with a former boss in Congress. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-companies.csv), 26 rows)
+- [former-boss-ties](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-ties.md): One lobbyist and one member of Congress for whom the lobbyist once worked. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/former-boss-ties.csv), 454 rows)
 
 ### [12 of 30 lobbying reports for Anthropic in 2026 name a White House office. For OpenAI it is 7 of 15](https://kevinnbass.github.io/frontier-ledger/analysis/offices-ai-companies-lobby.html)
 

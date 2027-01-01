@@ -1370,6 +1370,28 @@
         "date": "2026-06-01"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00540500",
+        "committee": "CORY BOOKER FOR SENATE",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "DEM",
+        "member_key": "booker",
+        "bioguide": "B001288",
+        "member": "Cory A. Booker",
+        "payments": "3",
+        "paid_usd": "750.00",
+        "openai_usd": "0.00",
+        "anthropic_usd": "750.00",
+        "other_usd": "0.00",
+        "tools": "Claude",
+        "first_paid": "2026-11-10",
+        "last_paid": "2026-11-10",
+        "fec_page": "https://www.fec.gov/data/committee/C00540500/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "chip-bill-in-committee": [
       {
         "member_key": "booker",
@@ -3047,6 +3069,22 @@
         "last_day": "2026-08-11",
         "table": "member-ai-trades-by-member",
         "page": "member-ai-trades"
+      },
+      {
+        "row_id": "B001288-campaign-tools",
+        "bioguide": "B001288",
+        "member_key": "booker",
+        "member": "Cory A. Booker",
+        "place": "12",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $750 for Claude. Last payment: Nov. 10, 2026.",
+        "count": "3",
+        "amount_usd": "750.00",
+        "first_day": "2026-11-10",
+        "last_day": "2026-11-10",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
       }
     ],
     "members-by-employers": [
@@ -3082,6 +3120,58 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "new-congress-gifts": [
+      {
+        "member": "Cory A. Booker",
+        "candidate_id": "S4NJ00185",
+        "bioguide": "B001288",
+        "chamber": "Senate",
+        "state": "NJ",
+        "party": "Democrat",
+        "status": "Returning",
+        "seat": "Senate, NJ, Democrat, returning",
+        "companies": "7",
+        "anthropic_usd": "5050.00",
+        "anthropic_givers": "2",
+        "anthropic_first": "2025-04-01",
+        "anthropic_last": "2025-12-06",
+        "anthropic_who": "2 people, April 1, 2025, to Dec. 6, 2025",
+        "openai_usd": "525.00",
+        "openai_givers": "2",
+        "openai_first": "2025-04-02",
+        "openai_last": "2025-04-03",
+        "openai_who": "2 people, April 2, 2025, to April 3, 2025",
+        "google_usd": "20923.61",
+        "google_givers": "149",
+        "google_first": "2025-03-31",
+        "google_last": "2026-11-23",
+        "google_who": "149 people, March 31, 2025, to Nov. 23, 2026",
+        "microsoft_usd": "8299.42",
+        "microsoft_givers": "136",
+        "microsoft_first": "2025-02-19",
+        "microsoft_last": "2026-11-01",
+        "microsoft_who": "136 people, Feb. 19, 2025, to Nov. 1, 2026",
+        "meta_usd": "4368.00",
+        "meta_givers": "69",
+        "meta_first": "2025-04-01",
+        "meta_last": "2026-11-02",
+        "meta_who": "69 people, April 1, 2025, to Nov. 2, 2026",
+        "nvidia_usd": "6755.00",
+        "nvidia_givers": "22",
+        "nvidia_first": "2025-03-10",
+        "nvidia_last": "2026-11-15",
+        "nvidia_who": "22 people, March 10, 2025, to Nov. 15, 2026",
+        "amazon_usd": "6716.05",
+        "amazon_givers": "178",
+        "amazon_first": "2025-01-16",
+        "amazon_last": "2026-11-15",
+        "amazon_who": "178 people, Jan. 16, 2025, to Nov. 15, 2026",
+        "anthropic_one_day_usd": "0.00",
+        "anthropic_without_one_day_usd": "5050.00",
+        "anthropic_without_one_person_usd": "5050.00",
+        "candidate_url": "https://www.fec.gov/data/candidate/S4NJ00185/?cycle=2026"
       }
     ],
     "posts-in-48-hours": [

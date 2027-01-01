@@ -4,7 +4,7 @@ Table `federal-opinions-chatgpt-by-year` of Frontier Ledger. Roster as of 2026-1
 
 One row is: One year, with the federal court opinions that hold the word ChatGPT and all opinions in the same collection.
 
-Note: A mention of the word, not a finding. The last year is not over: see last_day.
+Note: A mention of the word, not a finding. The last year is not counted to its end: see last_day.
 
 - Rows: 5
 - CSV: [federal-opinions-chatgpt-by-year.csv](federal-opinions-chatgpt-by-year.csv)

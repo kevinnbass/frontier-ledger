@@ -1,0 +1,791 @@
+{
+ "card": "trump-nvidia-trades-and-chip-decisions",
+ "files_read": {
+  "data/tables/trump-nvidia-trade-tests.csv": "57a6cf7ad49083f5e881310d944f34ddfd82bfda3d9e235e25056594b4bdc324",
+  "data/tables/officials-ai-trades.csv": "b9aa680dfe0c925a3220737ddf600c525db78f85be5512773be5f557d9ec2d71"
+ },
+ "texts": [
+  "Trades reported by the President · through Sept. 24, 2026",
+  "Nvidia trades in Trump’s accounts: around 19 of 21 chip decisions, 92% of weekdays",
+  "95 days",
+  "with an Nvidia trade, so most dates have one within a week",
+  "Days with an Nvidia trade nearby",
+  "Within a week, chip decisions",
+  "90%",
+  "19 of 21",
+  "Within a week, all weekdays",
+  "92%",
+  "394 of 429",
+  "Within three days, chip decisions",
+  "76%",
+  "16 of 21",
+  "Within three days, all weekdays",
+  "66%",
+  "284 of 429",
+  "In the week before, chip decisions",
+  "71%",
+  "15 of 21",
+  "In the week before, all weekdays",
+  "68%",
+  "293 of 429",
+  "In the week after, chip decisions",
+  "81%",
+  "17 of 21",
+  "In the week after, all weekdays",
+  "68%",
+  "291 of 429",
+  "A count about as high as for all weekdays is not proof that no trade was made with knowledge of a decision.",
+  "The President’s reports to the Office of Government Ethics, federal papers and companies.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "m7": {
+   "value": "19",
+   "format": "raw",
+   "shown": "19",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "the one value of days_with_trade over rows where {\"row_id\": \"any-7-decisions\"}"
+  },
+  "m": {
+   "value": "21",
+   "format": "raw",
+   "shown": "21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "the one value of days over rows where {\"row_id\": \"any-7-decisions\"}"
+  },
+  "days": {
+   "value": 95,
+   "format": "int",
+   "shown": "95",
+   "source": "officials-ai-trades",
+   "rows": [
+    "0BDCCC-333",
+    "0BDCCC-933",
+    "0BDCCC-1132",
+    "0BDCCC-1313",
+    "0BDCCC-1614",
+    "0BDCCC-1716",
+    "20A622-413",
+    "20A622-816",
+    "20A622-1208",
+    "20A622-1715",
+    "20A622-1911",
+    "2BF91F-221",
+    "2BF91F-726",
+    "2BF91F-1108",
+    "2BF91F-1424",
+    "2BF91F-3230",
+    "405E4E-207",
+    "405E4E-311",
+    "405E4E-1130",
+    "405E4E-1616",
+    "405E4E-1621",
+    "405E4E-1624",
+    "405E4E-2607",
+    "405E4E-5609",
+    "405E4E-6706",
+    "405E4E-8109",
+    "405E4E-10428",
+    "405E4E-10931",
+    "405E4E-11106",
+    "405E4E-11116",
+    "405E4E-11129",
+    "69AEAA-1-293",
+    "69AEAA-1-440",
+    "69AEAA-1-564",
+    "69AEAA-1-911",
+    "69AEAA-1-1148",
+    "69AEAA-1-1367",
+    "69AEAA-1-1723",
+    "69AEAA-2-118",
+    "69AEAA-2-181",
+    "69AEAA-2-362",
+    "69AEAA-4-204",
+    "69AEAA-4-399",
+    "69AEAA-4-442",
+    "69AEAA-5-12",
+    "69AEAA-5-13",
+    "69AEAA-5-18",
+    "69AEAA-5-27",
+    "69AEAA-5-33",
+    "69AEAA-5-37",
+    "69AEAA-5-87",
+    "69AEAA-5-453",
+    "69AEAA-5-1633",
+    "69AEAA-6-224",
+    "69AEAA-6-391",
+    "69AEAA-6-574",
+    "69AEAA-6-746",
+    "69AEAA-6-1037",
+    "69AEAA-6-1317",
+    "69AEAA-6-1627",
+    "69AEAA-7-6430",
+    "69AEAA-7-6436",
+    "69AEAA-7-6441",
+    "69AEAA-7-6470",
+    "69AEAA-7-6501",
+    "69AEAA-7-6505",
+    "69AEAA-7-6535",
+    "69AEAA-7-6562",
+    "69AEAA-7-6640",
+    "69AEAA-7-6866",
+    "69AEAA-7-6903",
+    "69AEAA-7-7060",
+    "69AEAA-7-7072",
+    "69AEAA-7-8970",
+    "69AEAA-7-9636",
+    "69AEAA-7-9946",
+    "69AEAA-7-10311",
+    "69AEAA-8-1",
+    "69AEAA-8-6",
+    "69AEAA-8-9",
+    "69AEAA-8-416",
+    "69AEAA-8-1096",
+    "69AEAA-8-1199",
+    "69AEAA-8-1259",
+    "69AEAA-8-1495",
+    "69AEAA-8-1500",
+    "69AEAA-8-1505",
+    "69AEAA-8-1526",
+    "69AEAA-8-1529",
+    "69AEAA-8-1531",
+    "69AEAA-8-1626",
+    "69AEAA-8-3905",
+    "69AEAA-8-3940",
+    "AC4353-3021",
+    "AC4353-3022",
+    "AC4353-3023",
+    "AC4353-3024",
+    "AC4353-3025",
+    "AC4353-3026",
+    "CD7555-414",
+    "E59011-526",
+    "E59011-708",
+    "E59011-3212",
+    "F9CA13-1628",
+    "F9CA13-2817",
+    "F9CA13-3232"
+   ],
+   "arithmetic": "distinct trade_date over rows where {\"official_key\": \"trump\", \"company_key\": \"nvidia\", \"counted\": \"yes\"}"
+  },
+  "last": {
+   "value": "2026-09-24",
+   "format": "date",
+   "shown": "Sept. 24, 2026",
+   "source": "officials-ai-trades",
+   "rows": [
+    "0BDCCC-333",
+    "0BDCCC-933",
+    "0BDCCC-1132",
+    "0BDCCC-1313",
+    "0BDCCC-1614",
+    "0BDCCC-1716",
+    "20A622-413",
+    "20A622-816",
+    "20A622-1208",
+    "20A622-1715",
+    "20A622-1911",
+    "2BF91F-221",
+    "2BF91F-726",
+    "2BF91F-1108",
+    "2BF91F-1424",
+    "2BF91F-3230",
+    "405E4E-207",
+    "405E4E-311",
+    "405E4E-1130",
+    "405E4E-1616",
+    "405E4E-1621",
+    "405E4E-1624",
+    "405E4E-2607",
+    "405E4E-5609",
+    "405E4E-6706",
+    "405E4E-8109",
+    "405E4E-10428",
+    "405E4E-10931",
+    "405E4E-11106",
+    "405E4E-11116",
+    "405E4E-11129",
+    "69AEAA-1-293",
+    "69AEAA-1-440",
+    "69AEAA-1-564",
+    "69AEAA-1-911",
+    "69AEAA-1-1148",
+    "69AEAA-1-1367",
+    "69AEAA-1-1723",
+    "69AEAA-2-118",
+    "69AEAA-2-181",
+    "69AEAA-2-362",
+    "69AEAA-4-204",
+    "69AEAA-4-399",
+    "69AEAA-4-442",
+    "69AEAA-5-12",
+    "69AEAA-5-13",
+    "69AEAA-5-18",
+    "69AEAA-5-27",
+    "69AEAA-5-33",
+    "69AEAA-5-37",
+    "69AEAA-5-87",
+    "69AEAA-5-453",
+    "69AEAA-5-1633",
+    "69AEAA-6-224",
+    "69AEAA-6-391",
+    "69AEAA-6-574",
+    "69AEAA-6-746",
+    "69AEAA-6-1037",
+    "69AEAA-6-1317",
+    "69AEAA-6-1627",
+    "69AEAA-7-6430",
+    "69AEAA-7-6436",
+    "69AEAA-7-6441",
+    "69AEAA-7-6470",
+    "69AEAA-7-6501",
+    "69AEAA-7-6505",
+    "69AEAA-7-6535",
+    "69AEAA-7-6562",
+    "69AEAA-7-6640",
+    "69AEAA-7-6866",
+    "69AEAA-7-6903",
+    "69AEAA-7-7060",
+    "69AEAA-7-7072",
+    "69AEAA-7-8970",
+    "69AEAA-7-9636",
+    "69AEAA-7-9946",
+    "69AEAA-7-10311",
+    "69AEAA-8-1",
+    "69AEAA-8-6",
+    "69AEAA-8-9",
+    "69AEAA-8-416",
+    "69AEAA-8-1096",
+    "69AEAA-8-1199",
+    "69AEAA-8-1259",
+    "69AEAA-8-1495",
+    "69AEAA-8-1500",
+    "69AEAA-8-1505",
+    "69AEAA-8-1526",
+    "69AEAA-8-1529",
+    "69AEAA-8-1531",
+    "69AEAA-8-1626",
+    "69AEAA-8-3905",
+    "69AEAA-8-3940",
+    "AC4353-3021",
+    "AC4353-3022",
+    "AC4353-3023",
+    "AC4353-3024",
+    "AC4353-3025",
+    "AC4353-3026",
+    "CD7555-414",
+    "E59011-526",
+    "E59011-708",
+    "E59011-3212",
+    "F9CA13-1628",
+    "F9CA13-2817",
+    "F9CA13-3232"
+   ],
+   "arithmetic": "largest of trade_date over rows where {\"official_key\": \"trump\", \"company_key\": \"nvidia\", \"counted\": \"yes\"}"
+  },
+  "w7": {
+   "value": 0.9184,
+   "format": "pct0",
+   "shown": "92%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "sum of share over rows where {\"row_id\": \"any-7-weekdays\"}"
+  },
+  "bar1.n": {
+   "value": 19,
+   "format": "int",
+   "shown": "19",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-7-decisions\"}"
+  },
+  "bar1.of": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-7-decisions\"}"
+  },
+  "bar1.share": {
+   "value": 0.9047619047619048,
+   "format": "pct1",
+   "shown": "90.5%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "bar1.n / bar1.of"
+  },
+  "bar1.label": {
+   "value": "Within a week, chip decisions",
+   "format": "raw",
+   "shown": "Within a week, chip decisions",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar1.value": {
+   "value": "19 of 21",
+   "format": "raw",
+   "shown": "19 of 21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "bar1.n of bar1.of"
+  },
+  "bar1.sub": {
+   "value": "90%",
+   "format": "raw",
+   "shown": "90%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-decisions"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar2.n": {
+   "value": 394,
+   "format": "int",
+   "shown": "394",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-7-weekdays\"}"
+  },
+  "bar2.of": {
+   "value": 429,
+   "format": "int",
+   "shown": "429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-7-weekdays\"}"
+  },
+  "bar2.share": {
+   "value": 0.9184149184149184,
+   "format": "pct1",
+   "shown": "91.8%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "bar2.n / bar2.of"
+  },
+  "bar2.label": {
+   "value": "Within a week, all weekdays",
+   "format": "raw",
+   "shown": "Within a week, all weekdays",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar2.value": {
+   "value": "394 of 429",
+   "format": "raw",
+   "shown": "394 of 429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "bar2.n of bar2.of"
+  },
+  "bar2.sub": {
+   "value": "92%",
+   "format": "raw",
+   "shown": "92%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-7-weekdays"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar3.n": {
+   "value": 16,
+   "format": "int",
+   "shown": "16",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-decisions"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-3-decisions\"}"
+  },
+  "bar3.of": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-decisions"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-3-decisions\"}"
+  },
+  "bar3.share": {
+   "value": 0.7619047619047619,
+   "format": "pct1",
+   "shown": "76.2%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-decisions"
+   ],
+   "arithmetic": "bar3.n / bar3.of"
+  },
+  "bar3.label": {
+   "value": "Within three days, chip decisions",
+   "format": "raw",
+   "shown": "Within three days, chip decisions",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-decisions"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar3.value": {
+   "value": "16 of 21",
+   "format": "raw",
+   "shown": "16 of 21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-decisions"
+   ],
+   "arithmetic": "bar3.n of bar3.of"
+  },
+  "bar3.sub": {
+   "value": "76%",
+   "format": "raw",
+   "shown": "76%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-decisions"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar4.n": {
+   "value": 284,
+   "format": "int",
+   "shown": "284",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-weekdays"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-3-weekdays\"}"
+  },
+  "bar4.of": {
+   "value": 429,
+   "format": "int",
+   "shown": "429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-weekdays"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-3-weekdays\"}"
+  },
+  "bar4.share": {
+   "value": 0.662004662004662,
+   "format": "pct1",
+   "shown": "66.2%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-weekdays"
+   ],
+   "arithmetic": "bar4.n / bar4.of"
+  },
+  "bar4.label": {
+   "value": "Within three days, all weekdays",
+   "format": "raw",
+   "shown": "Within three days, all weekdays",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-weekdays"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar4.value": {
+   "value": "284 of 429",
+   "format": "raw",
+   "shown": "284 of 429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-weekdays"
+   ],
+   "arithmetic": "bar4.n of bar4.of"
+  },
+  "bar4.sub": {
+   "value": "66%",
+   "format": "raw",
+   "shown": "66%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-3-weekdays"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar5.n": {
+   "value": 15,
+   "format": "int",
+   "shown": "15",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-decisions"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-before-decisions\"}"
+  },
+  "bar5.of": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-decisions"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-before-decisions\"}"
+  },
+  "bar5.share": {
+   "value": 0.7142857142857143,
+   "format": "pct1",
+   "shown": "71.4%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-decisions"
+   ],
+   "arithmetic": "bar5.n / bar5.of"
+  },
+  "bar5.label": {
+   "value": "In the week before, chip decisions",
+   "format": "raw",
+   "shown": "In the week before, chip decisions",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-decisions"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar5.value": {
+   "value": "15 of 21",
+   "format": "raw",
+   "shown": "15 of 21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-decisions"
+   ],
+   "arithmetic": "bar5.n of bar5.of"
+  },
+  "bar5.sub": {
+   "value": "71%",
+   "format": "raw",
+   "shown": "71%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-decisions"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar6.n": {
+   "value": 293,
+   "format": "int",
+   "shown": "293",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-weekdays"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-before-weekdays\"}"
+  },
+  "bar6.of": {
+   "value": 429,
+   "format": "int",
+   "shown": "429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-weekdays"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-before-weekdays\"}"
+  },
+  "bar6.share": {
+   "value": 0.682983682983683,
+   "format": "pct1",
+   "shown": "68.3%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-weekdays"
+   ],
+   "arithmetic": "bar6.n / bar6.of"
+  },
+  "bar6.label": {
+   "value": "In the week before, all weekdays",
+   "format": "raw",
+   "shown": "In the week before, all weekdays",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-weekdays"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar6.value": {
+   "value": "293 of 429",
+   "format": "raw",
+   "shown": "293 of 429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-weekdays"
+   ],
+   "arithmetic": "bar6.n of bar6.of"
+  },
+  "bar6.sub": {
+   "value": "68%",
+   "format": "raw",
+   "shown": "68%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-before-weekdays"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar7.n": {
+   "value": 17,
+   "format": "int",
+   "shown": "17",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-decisions"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-after-decisions\"}"
+  },
+  "bar7.of": {
+   "value": 21,
+   "format": "int",
+   "shown": "21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-decisions"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-after-decisions\"}"
+  },
+  "bar7.share": {
+   "value": 0.8095238095238095,
+   "format": "pct1",
+   "shown": "81.0%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-decisions"
+   ],
+   "arithmetic": "bar7.n / bar7.of"
+  },
+  "bar7.label": {
+   "value": "In the week after, chip decisions",
+   "format": "raw",
+   "shown": "In the week after, chip decisions",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-decisions"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar7.value": {
+   "value": "17 of 21",
+   "format": "raw",
+   "shown": "17 of 21",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-decisions"
+   ],
+   "arithmetic": "bar7.n of bar7.of"
+  },
+  "bar7.sub": {
+   "value": "81%",
+   "format": "raw",
+   "shown": "81%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-decisions"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "bar8.n": {
+   "value": 291,
+   "format": "int",
+   "shown": "291",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-weekdays"
+   ],
+   "arithmetic": "sum of days_with_trade over rows where {\"row_id\": \"any-after-weekdays\"}"
+  },
+  "bar8.of": {
+   "value": 429,
+   "format": "int",
+   "shown": "429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-weekdays"
+   ],
+   "arithmetic": "sum of days over rows where {\"row_id\": \"any-after-weekdays\"}"
+  },
+  "bar8.share": {
+   "value": 0.6783216783216783,
+   "format": "pct1",
+   "shown": "67.8%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-weekdays"
+   ],
+   "arithmetic": "bar8.n / bar8.of"
+  },
+  "bar8.label": {
+   "value": "In the week after, all weekdays",
+   "format": "raw",
+   "shown": "In the week after, all weekdays",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-weekdays"
+   ],
+   "arithmetic": "column label"
+  },
+  "bar8.value": {
+   "value": "291 of 429",
+   "format": "raw",
+   "shown": "291 of 429",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-weekdays"
+   ],
+   "arithmetic": "bar8.n of bar8.of"
+  },
+  "bar8.sub": {
+   "value": "68%",
+   "format": "raw",
+   "shown": "68%",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [
+    "any-after-weekdays"
+   ],
+   "arithmetic": "column share_words"
+  },
+  "n": {
+   "value": 8,
+   "format": "int",
+   "shown": "8",
+   "source": "trump-nvidia-trade-tests",
+   "rows": [],
+   "arithmetic": "count of bars the spec lists"
+  }
+ }
+}

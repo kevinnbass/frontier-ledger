@@ -2,7 +2,7 @@
 
 > Who pays for work on AI safety, who tests AI models, and what the groups earn.
 
-A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 19 short analyses, each with the tables behind it. This guide lists 20 tables.
+A subject guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 20 short analyses, each with the tables behind it. This guide lists 23 tables.
 
 Under each headline: what the analysis answers, then its tables. The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -40,7 +40,7 @@ Question: How much did Coefficient Giving award to the groups this site tracks?
 
 The funder's own list shows 105 awards to them from March 1, 2015 to Aug. 25, 2026. These are the organizations the study traced that have awards on this list. Other grantees are outside the table. The list was last compared on Dec. 24, 2026.
 
-- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-5.md).
 
 ### [Donor-advised funds gave 34 AI groups $208.5 million in 2020 to 2025; $47.8 million matches public award lists](https://kevinnbass.github.io/frontier-ledger/analysis/anonymous-giving-to-ai-groups.html)
 
@@ -101,6 +101,16 @@ METR, a nonprofit that tests AI models, published two reports on Anthropic on De
 - [metr-review-roles](https://kevinnbass.github.io/frontier-ledger/data/tables/metr-review-roles.md): One question about who did part of METR’s review of Anthropic’s models, with the answer in METR’s report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/metr-review-roles.csv), 10 rows)
 - [metr-published-record](https://kevinnbass.github.io/frontier-ledger/data/tables/metr-published-record.md): One passage from METR’s reports of Dec. 22, 2026 on who did the work, who checked it and what Anthropic could do. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/metr-published-record.csv), 30 rows)
 
+### [At least 38 people and groups want AI slowed, and at least 21 argue against it](https://kevinnbass.github.io/frontier-ledger/analysis/who-wants-ai-slowed.html)
+
+Question: Who wants AI slowed down?
+
+Of the first group, at least 12 ask for a pause on advanced AI, and at least four for a ban on superintelligence or on AI that improves itself. Others want a deal between countries or a slower pace. This site read public statements through Dec. 30, 2026.
+
+- [ai-slowdown-kinds](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-slowdown-kinds.md): One kind of position on slowing AI, with the number of speakers and positions. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-slowdown-kinds.csv), 6 rows)
+- [ai-slowdown-positions](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-slowdown-positions.md): One position on slowing AI, by one person or group on one day. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-slowdown-positions.csv), 110 rows)
+- [ai-slowdown-searches](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-slowdown-searches.md): One group searched for a position on slowing AI, with a control search. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-slowdown-searches.csv), 8 rows)
+
 ### [RAND was awarded $1.7 billion in federal money for all its research, mostly defense, in fiscal 2021 to 2026](https://kevinnbass.github.io/frontier-ledger/analysis/rand-and-think-tanks-federal-money.html)
 
 Question: How much federal money has RAND been awarded?
@@ -116,7 +126,7 @@ Question: Who funds Georgetown’s CSET?
 
 Coefficient Giving's lists show $107.75 million in awards to CSET on all subjects and $104.42 million for advanced AI, under titles that also stand on the longer list. The three figures can cover the same grants and are not added.
 
-- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+- Shows [policy-funding](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.md): One funder and one organization, with the amounts the source records give under one verb (awarded, paid, disbursed or recommended), the number of entries and the dates. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/policy-funding.csv), 51 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-5.md).
 - Shows [ai-safety-grants](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.md): One grant on Coefficient Giving's list for work on advanced AI since 2015. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-safety-grants.csv), 639 rows). Listed in [Every table](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
 
 ### [4 of 9 groups named in Rep. Trahan’s FRONTIER Act release have Coefficient Giving awards](https://kevinnbass.github.io/frontier-ledger/analysis/frontier-supporters-funding.html)

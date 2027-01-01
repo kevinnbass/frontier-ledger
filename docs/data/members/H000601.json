@@ -1423,6 +1423,28 @@
         "vote_url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00011.htm"
       }
     ],
+    "campaign-ai-buyers": [
+      {
+        "committee_id": "C00718627",
+        "committee": "TEAM HAGERTY",
+        "committee_kind": "campaign",
+        "kind_name": "Candidate’s campaign",
+        "party": "REP",
+        "member_key": "hagerty",
+        "bioguide": "H000601",
+        "member": "Bill Hagerty",
+        "payments": "1",
+        "paid_usd": "20.00",
+        "openai_usd": "20.00",
+        "anthropic_usd": "0.00",
+        "other_usd": "0.00",
+        "tools": "ChatGPT",
+        "first_paid": "2026-09-28",
+        "last_paid": "2026-09-28",
+        "fec_page": "https://www.fec.gov/data/committee/C00718627/?cycle=2026",
+        "bought": "yes"
+      }
+    ],
     "chip-bill-in-committee": [
       {
         "member_key": "hagerty",
@@ -2482,6 +2504,22 @@
         "last_day": "2024-12-30",
         "table": "member-trade-reports-not-read",
         "page": "member-ai-trades"
+      },
+      {
+        "row_id": "H000601-campaign-tools",
+        "bioguide": "H000601",
+        "member_key": "hagerty",
+        "member": "Bill Hagerty",
+        "place": "11",
+        "section": "Own finances, trips and AI tools",
+        "kind": "campaign-tools",
+        "sentence": "The member’s campaign or leadership PAC paid $20 for ChatGPT. Last payment: Sept. 28, 2026.",
+        "count": "1",
+        "amount_usd": "20.00",
+        "first_day": "2026-09-28",
+        "last_day": "2026-09-28",
+        "table": "campaign-ai-buyers",
+        "page": "campaigns-buy-ai"
       }
     ],
     "member-trade-reports-not-read": [
@@ -2575,6 +2613,52 @@
         "outside_support_usd": "0.00",
         "outside_oppose_usd": "0.00",
         "outside_no_direction_usd": "0.00"
+      }
+    ],
+    "new-congress-gifts": [
+      {
+        "member": "Bill Hagerty",
+        "candidate_id": "S0TN00169",
+        "bioguide": "H000601",
+        "chamber": "Senate",
+        "state": "TN",
+        "party": "Republican",
+        "status": "Returning",
+        "seat": "Senate, TN, Republican, returning",
+        "companies": "5",
+        "anthropic_usd": "0.00",
+        "anthropic_givers": "0",
+        "openai_usd": "0.00",
+        "openai_givers": "0",
+        "google_usd": "3510.41",
+        "google_givers": "2",
+        "google_first": "2025-05-01",
+        "google_last": "2025-09-30",
+        "google_who": "2 people, May 1, 2025, to Sept. 30, 2025",
+        "microsoft_usd": "3720.00",
+        "microsoft_givers": "3",
+        "microsoft_first": "2025-01-10",
+        "microsoft_last": "2026-03-26",
+        "microsoft_who": "3 people, Jan. 10, 2025, to March 26, 2026",
+        "meta_usd": "3000.00",
+        "meta_givers": "1",
+        "meta_first": "2025-12-03",
+        "meta_last": "2025-12-03",
+        "meta_who": "1 person, Dec. 3, 2025",
+        "nvidia_usd": "15.00",
+        "nvidia_givers": "1",
+        "nvidia_first": "2025-11-03",
+        "nvidia_last": "2025-11-03",
+        "nvidia_who": "1 person, Nov. 3, 2025",
+        "amazon_usd": "10141.35",
+        "amazon_givers": "18",
+        "amazon_first": "2025-01-04",
+        "amazon_last": "2026-11-20",
+        "amazon_who": "18 people, Jan. 4, 2025, to Nov. 20, 2026",
+        "anthropic_one_day_usd": "0.00",
+        "anthropic_without_one_day_usd": "0.00",
+        "anthropic_without_one_person_usd": "0.00",
+        "candidate_url": "https://www.fec.gov/data/candidate/S0TN00169/?cycle=2026"
       }
     ],
     "seats": [

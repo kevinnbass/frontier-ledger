@@ -1,8 +1,8 @@
-# Every table, part 1 of 4
+# Every table, part 1 of 5
 
 > Each table of the site once, under the section that shows it: what one row is, the number of rows and the addresses.
 
-A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 777 tables in 35 sections, in 4 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md).
+A guide of [Frontier Ledger](https://kevinnbass.github.io/frontier-ledger/), a site of public records. 812 tables in 35 sections, in 5 parts: [Part 1](https://kevinnbass.github.io/frontier-ledger/guides/tables.md) [Part 2](https://kevinnbass.github.io/frontier-ledger/guides/tables-2.md) [Part 3](https://kevinnbass.github.io/frontier-ledger/guides/tables-3.md) [Part 4](https://kevinnbass.github.io/frontier-ledger/guides/tables-4.md) [Part 5](https://kevinnbass.github.io/frontier-ledger/guides/tables-5.md).
 
 The link on a table’s name opens a page that explains every column and shows rows. The CSV holds every row. Read the notes on that page before adding amounts.
 
@@ -174,8 +174,8 @@ The link on a table’s name opens a page that explains every column and shows r
 - [house-ai-subscriptions](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-subscriptions.md): One payment line in the House’s spending report that names an AI company or its product as the seller, or Copilot as the program. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-subscriptions.csv), 2050 rows)
 - [house-ai-offices](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-offices.md): One House office that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-offices.csv), 135 rows)
 - [house-ai-by-quarter](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-by-quarter.md): One quarter of the House’s spending report. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-by-quarter.csv), 14 rows)
-- [campaign-ai-purchases](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-purchases.md): One payment line in a federal committee’s report whose payee is an AI company or its product. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-purchases.csv), 1412 rows)
-- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 161 rows)
+- [campaign-ai-purchases](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-purchases.md): One payment line in a federal committee’s report whose payee is an AI company or its product. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-purchases.csv), 1753 rows)
+- [campaign-ai-buyers](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.md): One federal committee that paid for an AI tool. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/campaign-ai-buyers.csv), 188 rows)
 - [ai-names-in-spending-records](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-names-in-spending-records.md): One AI name searched in one set of spending records. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-names-in-spending-records.csv), 21 rows)
 - [company-state-gifts](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.md): One gift from a tech company’s own funds to a candidate, party or committee in one of six states. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts.csv), 3383 rows)
 - [company-state-gifts-by-state](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.md): One tech company, with its gifts in six states since January 2025. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/company-state-gifts-by-state.csv), 8 rows)
@@ -203,7 +203,6 @@ The link on a table’s name opens a page that explains every column and shows r
 - [foreign-technology-lobbying-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying-reports.md): One quarterly lobbying report for such a company. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/foreign-technology-lobbying-reports.csv), 1526 rows)
 - [ai-company-offices-by-year](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.md): One AI company in one year, with the number of lobbying reports that name each group of offices. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-by-year.csv), 117 rows)
 - [ai-company-offices-as-printed](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-as-printed.md): One federal office named in one AI company’s lobbying reports of one year. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-company-offices-as-printed.csv), 1833 rows)
-- [big-tech-spending-reports](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.md): One amount a company reported for property and equipment: a fiscal year, or the months since. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/big-tech-spending-reports.csv), 32 rows)
 
 ## Other guides
 

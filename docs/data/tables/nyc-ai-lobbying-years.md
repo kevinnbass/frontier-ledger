@@ -28,7 +28,7 @@ No joins are declared for this table.
 | reports_with_activity | integer | Reports that name a subject and an official. |
 | pay_ten_months_usd | usd | Compensation on file for January to October, all subjects. One expected Amazon report is missing in 2026. |
 | expenses_ten_months_usd | usd | Expenses, January to October, excluded from pay. Clerk training says lobbyists generally register above $5,000 a year in city compensation and expenses across clients, or $10,000 for architects and engineers. |
-| pay_whole_year_usd | usd | Pay for all twelve months. Blank for the unfinished year. |
+| pay_whole_year_usd | usd | Pay for all twelve months. Blank for the year not counted to its end. |
 | red_hat_pay_ten_months_usd | usd | Pay for January to October in reports of Red Hat, Inc., not part of the pay. |
 | wiz_pay_ten_months_usd | usd | Pay for January to October in reports of Wiz, Inc., not part of the pay. |
 | register_pay_ten_months_usd | usd | Gross compensation reported citywide for January to October. Fees passed to a second lobbyist may count twice. |

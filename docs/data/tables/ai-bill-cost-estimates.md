@@ -28,7 +28,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 | bill | string | Number of the bill. |
 | title | string | Title in the official status file. |
 | broad | string | yes for bills with more than 40,000 words in a printed text, as in ai-bills-at-the-end. |
-| result | string | Action in the site list, except H.R. 11270 where the saved Dec. 24 file ends with presentation Dec. 18. |
+| result | string | Furthest step, the same as in the table ai-bills-at-the-end. |
 | estimate | string | Cost read for budget effects in a committee report. Not read for other listings. None found where the bill’s official status file lists no estimate; one may stand elsewhere. |
 | estimate_day | date | Day of the estimate: of the e-mail where the cost was read there, else of the newest one listed. |
 | later_estimate_day | date | Day of a later listed estimate after an email, where applicable. |
@@ -95,7 +95,7 @@ All 73 rows.
 | us-119-S2 | S. 2 | Secure America Act | no | Became law | Not read | 2026-06-10 |  |  |  |  |  |  |  |  |  |  |  | 3 | https://www.cbo.gov/publication/62520 | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s2.xml |
 | us-119-S4570 | S. 4570 | U.S. Tech PATH Act | no | Cleared a committee | Not read | 2026-09-11 |  |  |  |  |  |  |  |  |  |  |  | 1 | https://www.cbo.gov/publication/62765 | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s4570.xml |
 | us-119-S5526 | S. 5526 | Agricultural Act of 2026 | yes | Cleared a committee | Not read | 2026-10-28 |  |  |  |  |  |  |  |  |  |  |  | 1 | https://www.cbo.gov/publication/62881 | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5526.xml |
-| us-119-HR11270 | H.R. 11270 | Farm, Food, and National Security Act of 2026 | yes | Presented to President | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml |
+| us-119-HR11270 | H.R. 11270 | Farm, Food, and National Security Act of 2026 | yes | Became law | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11270.xml |
 | us-119-HR1692 | H.R. 1692 | PATHS Act | no | Passed one chamber | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr1692.xml |
 | us-119-HR2385 | H.R. 2385 | CREATE AI Act of 2026 | no | Passed one chamber | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr2385.xml |
 | us-119-HR4503 | H.R. 4503 | ePermit Act | no | Passed one chamber | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4503.xml |
@@ -112,7 +112,7 @@ All 73 rows.
 | us-119-HR8730 | H.R. 8730 | Connected Vehicle Security Act of 2026 | no | Waits for a signature | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8730.xml |
 | us-119-HR8747 | H.R. 8747 | K–12 AI Literacy and Readiness Act of 2026 | no | Cleared a committee | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8747.xml |
 | us-119-HR9086 | H.R. 9086 | Foreign Service Modernization Act | no | Passed one chamber | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9086.xml |
-| us-119-HR9237 | H.R. 9237 | Major Richard Star Take Care of America’s Veterans Act | yes | Waits for a signature | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml |
+| us-119-HR9237 | H.R. 9237 | Major Richard Star Take Care of America’s Veterans Act | yes | Became law | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9237.xml |
 | us-119-HR9334 | H.R. 9334 | Workforce for AI Trust Act | no | Cleared a committee | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9334.xml |
 | us-119-HR9372 | H.R. 9372 | Data Infrastructure Energy Measurement and Standards Act | no | Cleared a committee | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9372.xml |
 | us-119-HR9381 | H.R. 9381 | AWARE Act | no | Cleared a committee | None found |  |  |  |  |  |  |  |  |  |  |  |  | 0 |  | https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr9381.xml |

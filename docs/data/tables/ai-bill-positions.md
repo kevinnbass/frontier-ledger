@@ -6,7 +6,7 @@ One row is: One statement of an AI company or a large group on one AI bill.
 
 Note: Take rows whose counted is yes and count distinct bill_key. Other is no side.
 
-- Rows: 3395
+- Rows: 3765
 - CSV: [ai-bill-positions.csv](ai-bill-positions.csv)
 - Key: `row_key`
 - Shown on the site at: `#/analysis/ai-companies-on-ai-bills`
@@ -16,8 +16,8 @@ Note: Take rows whose counted is yes and count distinct bill_key. Other is no si
 
 | columns | to table | to columns | matched | unmatched |
 | --- | --- | --- | --- | --- |
-| organization_id | organizations | organization_id | 342 | 0 |
-| organization | ai-bill-position-counts | organization | 3395 | 0 |
+| organization_id | organizations | organization_id | 354 | 0 |
+| organization | ai-bill-position-counts | organization | 3765 | 0 |
 
 matched counts the rows whose join columns are not all blank and find a row of the other table; unmatched counts those that find none.
 
@@ -46,7 +46,7 @@ matched counts the rows whose join columns are not all blank and find a row of t
 
 ## Rows
 
-First 20 of 3395 rows. The whole table is the CSV.
+First 20 of 3765 rows. The whole table is the CSV.
 
 | row_key | organization | kind | organization_id | printed_name | place | congress | bill | title | measure_key | bill_key | day | day_words | side | words | record | document_url | counted |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

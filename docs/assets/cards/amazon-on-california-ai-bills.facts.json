@@ -1,0 +1,379 @@
+{
+ "card": "amazon-on-california-ai-bills",
+ "files_read": {
+  "data/tables/amazon-california-ai-bills.csv": "17b6484a5561de3f2a75d453e9f6493c99385ed9f0b0d0014396ccb4acedb37c",
+  "data/tables/ai-bill-sides-by-client.csv": "2fc591bab0613f6b50b379055a7ac8ddeb81d68865a9604f133aec64ee989563"
+ },
+ "texts": [
+  "AI bills in California · lobbying through Sept. 30, 2026",
+  "Amazon lobbied on 56 California AI bills. Bill reports give its side on none",
+  "61",
+  "of 81: the bills on which the same reports give the side of TechNet, a trade group",
+  "Company",
+  "AI bills lobbied on",
+  "Side given in the legislature’s reports",
+  "Amazon",
+  "56",
+  "0",
+  "Meta",
+  "47",
+  "0",
+  "Google",
+  "44",
+  "3",
+  "Microsoft",
+  "21",
+  "3",
+  "OpenAI",
+  "19",
+  "2",
+  "IBM",
+  "13",
+  "1",
+  "Anthropic",
+  "9",
+  "3",
+  "Apple",
+  "9",
+  "0",
+  "California lobbying reports, which need not state a side, and the legislature’s committee and floor reports.",
+  "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
+ ],
+ "facts": {
+  "az": {
+   "value": 56,
+   "format": "int",
+   "shown": "56",
+   "source": "amazon-california-ai-bills",
+   "rows": [
+    "ca-20192020-AB2269",
+    "ca-20192020-AB976",
+    "ca-20212022-AB13",
+    "ca-20212022-AB1651",
+    "ca-20232024-AB2013",
+    "ca-20232024-AB2602",
+    "ca-20232024-AB2655",
+    "ca-20232024-AB2930",
+    "ca-20232024-AB302",
+    "ca-20232024-AB3030",
+    "ca-20232024-AB3204",
+    "ca-20232024-AB3211",
+    "ca-20232024-AB331",
+    "ca-20232024-SB1047",
+    "ca-20232024-SB1120",
+    "ca-20232024-SB1220",
+    "ca-20232024-SB892",
+    "ca-20232024-SB942",
+    "ca-20252026-AB1018",
+    "ca-20252026-AB1064",
+    "ca-20252026-AB1405",
+    "ca-20252026-AB1609",
+    "ca-20252026-AB1979",
+    "ca-20252026-AB2023",
+    "ca-20252026-AB2027",
+    "ca-20252026-AB2564",
+    "ca-20252026-AB2575",
+    "ca-20252026-AB316",
+    "ca-20252026-AB325",
+    "ca-20252026-AB410",
+    "ca-20252026-AB412",
+    "ca-20252026-AB489",
+    "ca-20252026-AB621",
+    "ca-20252026-AB853",
+    "ca-20252026-AB979",
+    "ca-20252026-SB1000",
+    "ca-20252026-SB1050",
+    "ca-20252026-SB11",
+    "ca-20252026-SB1146",
+    "ca-20252026-SB243",
+    "ca-20252026-SB259",
+    "ca-20252026-SB295",
+    "ca-20252026-SB300",
+    "ca-20252026-SB384",
+    "ca-20252026-SB420",
+    "ca-20252026-SB503",
+    "ca-20252026-SB52",
+    "ca-20252026-SB53",
+    "ca-20252026-SB7",
+    "ca-20252026-SB771",
+    "ca-20252026-SB813",
+    "ca-20252026-SB833",
+    "ca-20252026-SB867",
+    "ca-20252026-SB903",
+    "ca-20252026-SB947",
+    "ca-20252026-SB951"
+   ],
+   "arithmetic": "count of rows"
+  },
+  "last": {
+   "value": "2026-09-30",
+   "format": "date",
+   "shown": "Sept. 30, 2026",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "the one value of lobbying_through over rows where {\"client\": \"Amazon\"}"
+  },
+  "tn": {
+   "value": 81,
+   "format": "int",
+   "shown": "81",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "sum of bills_lobbied over rows where {\"client\": \"TechNet\"}"
+  },
+  "tnx": {
+   "value": 61,
+   "format": "int",
+   "shown": "61",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "TechNet"
+   ],
+   "arithmetic": "sum of side_in_reports over rows where {\"client\": \"TechNet\"}"
+  },
+  "r1.client": {
+   "value": "Amazon",
+   "format": "raw",
+   "shown": "Amazon",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column client of row 1 in the table's order"
+  },
+  "r1.bills_lobbied": {
+   "value": "56",
+   "format": "raw",
+   "shown": "56",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column bills_lobbied of row 1 in the table's order"
+  },
+  "r1.side_in_reports": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Amazon"
+   ],
+   "arithmetic": "column side_in_reports of row 1 in the table's order"
+  },
+  "r2.client": {
+   "value": "Meta",
+   "format": "raw",
+   "shown": "Meta",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column client of row 2 in the table's order"
+  },
+  "r2.bills_lobbied": {
+   "value": "47",
+   "format": "raw",
+   "shown": "47",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column bills_lobbied of row 2 in the table's order"
+  },
+  "r2.side_in_reports": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Meta"
+   ],
+   "arithmetic": "column side_in_reports of row 2 in the table's order"
+  },
+  "r3.client": {
+   "value": "Google",
+   "format": "raw",
+   "shown": "Google",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column client of row 3 in the table's order"
+  },
+  "r3.bills_lobbied": {
+   "value": "44",
+   "format": "raw",
+   "shown": "44",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column bills_lobbied of row 3 in the table's order"
+  },
+  "r3.side_in_reports": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Google"
+   ],
+   "arithmetic": "column side_in_reports of row 3 in the table's order"
+  },
+  "r4.client": {
+   "value": "Microsoft",
+   "format": "raw",
+   "shown": "Microsoft",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column client of row 4 in the table's order"
+  },
+  "r4.bills_lobbied": {
+   "value": "21",
+   "format": "raw",
+   "shown": "21",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column bills_lobbied of row 4 in the table's order"
+  },
+  "r4.side_in_reports": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Microsoft"
+   ],
+   "arithmetic": "column side_in_reports of row 4 in the table's order"
+  },
+  "r5.client": {
+   "value": "OpenAI",
+   "format": "raw",
+   "shown": "OpenAI",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column client of row 5 in the table's order"
+  },
+  "r5.bills_lobbied": {
+   "value": "19",
+   "format": "raw",
+   "shown": "19",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column bills_lobbied of row 5 in the table's order"
+  },
+  "r5.side_in_reports": {
+   "value": "2",
+   "format": "raw",
+   "shown": "2",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "OpenAI"
+   ],
+   "arithmetic": "column side_in_reports of row 5 in the table's order"
+  },
+  "r6.client": {
+   "value": "IBM",
+   "format": "raw",
+   "shown": "IBM",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "IBM"
+   ],
+   "arithmetic": "column client of row 6 in the table's order"
+  },
+  "r6.bills_lobbied": {
+   "value": "13",
+   "format": "raw",
+   "shown": "13",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "IBM"
+   ],
+   "arithmetic": "column bills_lobbied of row 6 in the table's order"
+  },
+  "r6.side_in_reports": {
+   "value": "1",
+   "format": "raw",
+   "shown": "1",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "IBM"
+   ],
+   "arithmetic": "column side_in_reports of row 6 in the table's order"
+  },
+  "r7.client": {
+   "value": "Anthropic",
+   "format": "raw",
+   "shown": "Anthropic",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column client of row 7 in the table's order"
+  },
+  "r7.bills_lobbied": {
+   "value": "9",
+   "format": "raw",
+   "shown": "9",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column bills_lobbied of row 7 in the table's order"
+  },
+  "r7.side_in_reports": {
+   "value": "3",
+   "format": "raw",
+   "shown": "3",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Anthropic"
+   ],
+   "arithmetic": "column side_in_reports of row 7 in the table's order"
+  },
+  "r8.client": {
+   "value": "Apple",
+   "format": "raw",
+   "shown": "Apple",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column client of row 8 in the table's order"
+  },
+  "r8.bills_lobbied": {
+   "value": "9",
+   "format": "raw",
+   "shown": "9",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column bills_lobbied of row 8 in the table's order"
+  },
+  "r8.side_in_reports": {
+   "value": "0",
+   "format": "raw",
+   "shown": "0",
+   "source": "ai-bill-sides-by-client",
+   "rows": [
+    "Apple"
+   ],
+   "arithmetic": "column side_in_reports of row 8 in the table's order"
+  }
+ }
+}
