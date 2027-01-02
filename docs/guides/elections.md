@@ -43,7 +43,7 @@ The count rose from 16 members by Dec. 31, 2024 to 218 by Nov. 22, 2026. Net per
 
 - [members-reached-by-date](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.md): One year end or the last gift date, with net personal gifts to committees linked to members. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/members-reached-by-date.csv), 5 rows)
 
-### [240 of 535 members of the new Congress have gifts from people at Anthropic, up from 14 of 533](https://kevinnbass.github.io/frontier-ledger/analysis/new-congress-first-day-gifts.html)
+### [At least 241 of 535 members of the new Congress have gifts from people at Anthropic, up from 14 of 533](https://kevinnbass.github.io/frontier-ledger/analysis/new-congress-first-day-gifts.html)
 
 Question: How many members of the new Congress have gifts from people at Anthropic?
 

@@ -12,6 +12,8 @@
   "Paid to Anthropic, the maker of Claude",
   "Democrats, House races",
   "$12,080",
+  "Democrats, Senate races",
+  "$6,286",
   "Democratic National Committee",
   "$1,782",
   "Republican National Committee",
@@ -20,8 +22,6 @@
   "$1,018",
   "Republicans, Senate races",
   "$600",
-  "Democrats, Senate races",
-  "$6,286",
   "Committees’ reports to the Federal Election Commission.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -905,86 +905,6 @@
    "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00000935\"}"
   },
   "bar2.label": {
-   "value": "Democratic National Committee",
-   "format": "raw",
-   "shown": "Democratic National Committee",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00010603"
-   ],
-   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00010603\"}"
-  },
-  "bar2.value": {
-   "value": 1781.79,
-   "format": "dollars0",
-   "shown": "$1,782",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00010603"
-   ],
-   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00010603\"}"
-  },
-  "bar3.label": {
-   "value": "Republican National Committee",
-   "format": "raw",
-   "shown": "Republican National Committee",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00003418"
-   ],
-   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00003418\"}"
-  },
-  "bar3.value": {
-   "value": 1294.96,
-   "format": "dollars0",
-   "shown": "$1,295",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00003418"
-   ],
-   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00003418\"}"
-  },
-  "bar4.label": {
-   "value": "Republicans, House races",
-   "format": "raw",
-   "shown": "Republicans, House races",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00075820"
-   ],
-   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00075820\"}"
-  },
-  "bar4.value": {
-   "value": 1017.6,
-   "format": "dollars0",
-   "shown": "$1,018",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00075820"
-   ],
-   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00075820\"}"
-  },
-  "bar5.label": {
-   "value": "Republicans, Senate races",
-   "format": "raw",
-   "shown": "Republicans, Senate races",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00027466"
-   ],
-   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00027466\"}"
-  },
-  "bar5.value": {
-   "value": 599.96,
-   "format": "dollars0",
-   "shown": "$600",
-   "source": "campaign-ai-buyers",
-   "rows": [
-    "C00027466"
-   ],
-   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00027466\"}"
-  },
-  "bar6.label": {
    "value": "Democrats, Senate races",
    "format": "raw",
    "shown": "Democrats, Senate races",
@@ -994,7 +914,7 @@
    ],
    "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00042366\"}"
   },
-  "bar6.value": {
+  "bar2.value": {
    "value": 6285.53,
    "format": "dollars0",
    "shown": "$6,286",
@@ -1003,6 +923,86 @@
     "C00042366"
    ],
    "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00042366\"}"
+  },
+  "bar3.label": {
+   "value": "Democratic National Committee",
+   "format": "raw",
+   "shown": "Democratic National Committee",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00010603"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00010603\"}"
+  },
+  "bar3.value": {
+   "value": 1781.79,
+   "format": "dollars0",
+   "shown": "$1,782",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00010603"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00010603\"}"
+  },
+  "bar4.label": {
+   "value": "Republican National Committee",
+   "format": "raw",
+   "shown": "Republican National Committee",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00003418"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00003418\"}"
+  },
+  "bar4.value": {
+   "value": 1294.96,
+   "format": "dollars0",
+   "shown": "$1,295",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00003418"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00003418\"}"
+  },
+  "bar5.label": {
+   "value": "Republicans, House races",
+   "format": "raw",
+   "shown": "Republicans, House races",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00075820"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00075820\"}"
+  },
+  "bar5.value": {
+   "value": 1017.6,
+   "format": "dollars0",
+   "shown": "$1,018",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00075820"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00075820\"}"
+  },
+  "bar6.label": {
+   "value": "Republicans, Senate races",
+   "format": "raw",
+   "shown": "Republicans, Senate races",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00027466"
+   ],
+   "arithmetic": "the label the spec gives rows where {\"committee_id\": \"C00027466\"}"
+  },
+  "bar6.value": {
+   "value": 599.96,
+   "format": "dollars0",
+   "shown": "$600",
+   "source": "campaign-ai-buyers",
+   "rows": [
+    "C00027466"
+   ],
+   "arithmetic": "sum of anthropic_usd over rows where {\"committee_id\": \"C00027466\"}"
   },
   "n": {
    "value": 6,

@@ -21351,11 +21351,11 @@
     }
   },
   "roster_as_of": "2026-11-26",
-  "data_sha256": "fccf0db808db5c4a01b114bef0c071ca9fe92654bbade190a6de3ba75ab3f3b4",
+  "data_sha256": "b07241d880e2478f498db614ad2cb3d79cea7e9a45e2eb4ad1383804f3717473",
   "archive": {
     "path": "data/frontier-ledger-data.zip",
-    "bytes": 14824135,
-    "sha256": "bfbf1612266eb156cbe874486a6fdd53a69f6fbc0aac5ebbeee0b629b65cda5a"
+    "bytes": 14825828,
+    "sha256": "90b94977f88a9a6fc13f67790963722fabd2d2aa8a9737451e01a1ac8957be2a"
   },
   "members": {
     "path_pattern": "data/members/{bioguide}.json",
@@ -22533,14 +22533,14 @@
   },
   "sqlite": {
     "path": "data/frontier-ledger.sqlite.gz",
-    "bytes": 18794121,
-    "sha256": "3f0120085539409e7da30c183e52169956f20c5ff653021fe0f8de090652a7f7",
-    "unpacked_bytes": 119906304,
-    "unpacked_sha256": "2657cf24f59d17bb0ec495071cc5963353c19b941e5894e0d3e6528ac31d5658",
+    "bytes": 18795781,
+    "sha256": "5c1af483c438519f7d1d8c706ceee30e2532fa000a5b9a32ff6902a18f0b7b2c",
+    "unpacked_bytes": 119914496,
+    "unpacked_sha256": "76fcadaf333173881f995579013f9753a428da12e0c6fca457eda62797756e80",
     "plain": {
       "path": "data/frontier-ledger.sqlite",
-      "bytes": 88260608,
-      "sha256": "a8315c1e07708703f05d93543bf57c440200a34a9284e80152d51694b2236f3a",
+      "bytes": 88268800,
+      "sha256": "81a3bedde32da222ddb7a29ac2463c62200261860f0d21e08f1ff46f23bc3ac3",
       "without": [
         "ai-bill-prints",
         "ai-chip-bill-lobbying-clients",
@@ -57230,8 +57230,8 @@
       "path": "data/tables/ai-chip-bills-since-2013.csv",
       "about": "data/tables/ai-chip-bills-since-2013.md",
       "rows": 1188,
-      "bytes": 533197,
-      "sha256": "e4262db842982b2f79dd7819559915aea215272a63e1897585a2725846f13a4f",
+      "bytes": 533297,
+      "sha256": "35bc1b9a7d8506876bb6ef39cc717f65a72ad909e7b94cb871ce3ca7f08a066a",
       "key": [
         "measure_id"
       ],
@@ -57512,8 +57512,8 @@
       "path": "data/tables/ai-chip-bills-by-congress.csv",
       "about": "data/tables/ai-chip-bills-by-congress.md",
       "rows": 7,
-      "bytes": 1216,
-      "sha256": "f2e7961fdfd6e1be86c705784a0e4ccf6e4b85ada8342893c6e72ff861928b42",
+      "bytes": 1217,
+      "sha256": "329aa12ce188efd4c9db70a08aa0db8bfd89cd6a839a746b3fc44b54a7224be1",
       "key": [
         "congress"
       ],
@@ -64583,8 +64583,8 @@
       "path": "data/tables/ai-bills-at-the-end.csv",
       "about": "data/tables/ai-bills-at-the-end.md",
       "rows": 783,
-      "bytes": 394757,
-      "sha256": "0aa78a880ac287f0cd7ad9f12ffbe95186b8a3276e6888b9ab8e48cb0f9bfb44",
+      "bytes": 394709,
+      "sha256": "62ecc5ce8ae129b429f40285b0975c44daa8aa1a1824a2ae5916d0673311cfd2",
       "key": [
         "measure_id"
       ],
@@ -64760,7 +64760,7 @@
       "about": "data/tables/congress-bills-by-result.md",
       "rows": 4,
       "bytes": 981,
-      "sha256": "b3a5dbe3cf3b648f61b82f7ec41c3aa419440a373335c518a898483abc067a81",
+      "sha256": "bcd479a74739cca0ced3e7560645415b493f16f385db8b9b3b7e1721f732939b",
       "key": [
         "result_id"
       ],
@@ -67947,8 +67947,8 @@
       "path": "data/tables/ai-bills-left-unfinished.csv",
       "about": "data/tables/ai-bills-left-unfinished.md",
       "rows": 429,
-      "bytes": 126647,
-      "sha256": "a9987c9edf514d241710a7c7653e3cbe8f533d243157469738e43422d80abada",
+      "bytes": 126636,
+      "sha256": "05f81994e6eb5889856ef0d4939d76cdfbc890a6c34e4048fd8e80841e884864",
       "key": [
         "measure_id"
       ],
@@ -68110,8 +68110,8 @@
       "path": "data/tables/ai-bills-introduced-again.csv",
       "about": "data/tables/ai-bills-introduced-again.md",
       "rows": 324,
-      "bytes": 176791,
-      "sha256": "5792c73a79f7b4b694a6a5805ab00668d439f79da1ddc862da87d187dd9c3e82",
+      "bytes": 176758,
+      "sha256": "454b8a5b9700866bfdc90a606bb8fc0103e7de3f9db0b39563bc5267a211a2ee",
       "key": [
         "pair_id"
       ],
@@ -68305,8 +68305,8 @@
       "path": "data/tables/ai-bill-families.csv",
       "about": "data/tables/ai-bill-families.md",
       "rows": 135,
-      "bytes": 47641,
-      "sha256": "7be9db3d68c54bac8a8fee28f13b58933a8c8cc8b3b76dd72215964ed109b89c",
+      "bytes": 47630,
+      "sha256": "e6f76b8c30256a48e7efe194d7388acaa6fa4e3578ab90b8ee8cfa3dfbacbec2",
       "key": [
         "family_id"
       ],
@@ -68422,7 +68422,7 @@
       "about": "data/tables/returned-bills-by-congress.md",
       "rows": 8,
       "bytes": 1254,
-      "sha256": "175439ef48bf3d6edde67d6b87d92967f194a454d2755277a7bd831a73de0a1e",
+      "sha256": "ef26b82f497bd89eccc97c100a50604a7b62dc10399171c940c1f5e61ae4137e",
       "key": [
         "row_id"
       ],
@@ -68660,8 +68660,8 @@
       "path": "data/tables/congress-ai-bill-backers.csv",
       "about": "data/tables/congress-ai-bill-backers.md",
       "rows": 405,
-      "bytes": 95310,
-      "sha256": "275855b5705e43617f7abff4a17f4ad12668d71a8ac8ef0a78c255f7f3103123",
+      "bytes": 95299,
+      "sha256": "db2cb0abf5022ab6e22e79b4549c3bfb392f75d6e12507a2ba1a094823a650ba",
       "key": [
         "bill_key"
       ],
@@ -77735,8 +77735,8 @@
       "path": "data/tables/ai-bill-cost-estimates.csv",
       "about": "data/tables/ai-bill-cost-estimates.md",
       "rows": 73,
-      "bytes": 24065,
-      "sha256": "14b0801dc312b3ef7d249ab3657c52095b3b48eede780b23270cafd6b0bb3899",
+      "bytes": 24043,
+      "sha256": "a972bbaf6f509f3aa207ce15315695bd201197fcbe5b72b8d1c4fd90c5f25c26",
       "key": [
         "measure_id"
       ],
@@ -85140,7 +85140,7 @@
       "about": "data/tables/house-ai-plan-recommendations.md",
       "rows": 85,
       "bytes": 60599,
-      "sha256": "cd244f2a89890f95f435db639cdf374158477f1a79de8417afe748c4ec8b7fb2",
+      "sha256": "ecc7e92babfe743b5af14469d2a84cff399303ffb1f7d72cfc4b5dd128007f8d",
       "key": [
         "rec_id"
       ],
@@ -85277,8 +85277,8 @@
       "path": "data/tables/house-ai-plan-pairings.csv",
       "about": "data/tables/house-ai-plan-pairings.md",
       "rows": 104,
-      "bytes": 64049,
-      "sha256": "e14e7d9074689705ac7927f5dd0a0e7b1db9b0432f1cbb97eb0188f21bc8506c",
+      "bytes": 64036,
+      "sha256": "35712506cbd4045b29250d85ef7aae3cb7bb6fc78c058ed4490a57d5b2a2eb10",
       "key": [
         "pair_id"
       ],
@@ -93683,7 +93683,7 @@
       "about": "data/tables/data-center-pause-results.md",
       "rows": 6,
       "bytes": 715,
-      "sha256": "089716ce1c8b70817625547a9f2aacf1321030518267af2ca7bedc96b820655d",
+      "sha256": "cb618096669e39b3a639b88faea8f9890bb583e963fb67b4ee6f4c9205843047",
       "key": [
         "row_id"
       ],
@@ -93735,8 +93735,8 @@
       "path": "data/tables/data-center-pause-bills.csv",
       "about": "data/tables/data-center-pause-bills.md",
       "rows": 32,
-      "bytes": 10369,
-      "sha256": "30a4de2369f8975dc999ddd27d7721f2110de3b62d4a70ea81f218782009730e",
+      "bytes": 10387,
+      "sha256": "9b2b6c13630db8ba664625ade94bc922589bbccdefd11395b8e238fb839ec595",
       "key": [
         "row_id"
       ],
@@ -100689,8 +100689,8 @@
       "path": "data/tables/new-congress-gifts.csv",
       "about": "data/tables/new-congress-gifts.md",
       "rows": 535,
-      "bytes": 285141,
-      "sha256": "e0c6f5a2f1005f8bb43a8dde5971cde2b24530ad44bf686bb861a711a55f9b66",
+      "bytes": 288147,
+      "sha256": "59c59fd3f66e76d301d851987006bdf2316124d7defb29bbc982a5a526086ce4",
       "key": [
         "candidate_id"
       ],
@@ -100950,6 +100950,11 @@
           "meaning": "anthropic_usd without any gift of that person."
         },
         {
+          "name": "anthropic_joint_share",
+          "type": "string",
+          "meaning": "Yes where the member’s own campaign or leadership PAC reports a share, sent on by a joint fundraising committee, of a gift from a person the report names as working at Anthropic. These shares are not in anthropic_usd."
+        },
+        {
           "name": "candidate_url",
           "type": "url",
           "meaning": "The candidate’s page at the Federal Election Commission."
@@ -100965,8 +100970,8 @@
       "path": "data/tables/new-congress-gifts-by-company.csv",
       "about": "data/tables/new-congress-gifts-by-company.md",
       "rows": 7,
-      "bytes": 1753,
-      "sha256": "8653f8595e517483abe6ba7cb54aa0d0858cfb8c3d0bc44f1203219e8aa43738",
+      "bytes": 1836,
+      "sha256": "74b96f3e8c02834dd901b91a2aa6fc04462587527a21e7368341c6e691af35d0",
       "key": [
         "company_key"
       ],
@@ -101116,6 +101121,16 @@
           "name": "staff_2026",
           "type": "integer",
           "meaning": "Employees on Sept. 30, 2026, about, from the company’s prospectus. Given for Anthropic only."
+        },
+        {
+          "name": "joint_only_2027",
+          "type": "integer",
+          "meaning": "Members of the new Congress who are not in members_2027 and whose own committees report a share of such a gift through a joint fundraising committee. Counted for Anthropic only."
+        },
+        {
+          "name": "with_joint_2027",
+          "type": "integer",
+          "meaning": "members_2027 and joint_only_2027 together. Counted for Anthropic only."
         }
       ],
       "note": "A blank means not counted, never zero. The two Congresses are each counted on their first day, with the gifts of the two years before."
@@ -104509,8 +104524,8 @@
       "path": "data/tables/site-updates.csv",
       "about": "data/tables/site-updates.md",
       "rows": 251,
-      "bytes": 66627,
-      "sha256": "0c587aeaadfdad1f867bded8c16d92d8c07ee9049200ea4a8d625b8b42d19bbc",
+      "bytes": 66723,
+      "sha256": "028c8e1f0372efbb1ff32a43fb34be3c1c76bbff03c9bace46f4a5b4f1db0135",
       "key": [
         "page_key"
       ],
@@ -104561,9 +104576,9 @@
       "page": "updates",
       "path": "data/tables/site-corrections.csv",
       "about": "data/tables/site-corrections.md",
-      "rows": 870,
-      "bytes": 454212,
-      "sha256": "13a19f0782c42324772be964bfdeec716420224fa501473da01e5dc33ad99d70",
+      "rows": 877,
+      "bytes": 460087,
+      "sha256": "d9e2883350abf9a21f3bc2c9ecf7eb7104bd8375329074651117dc624fc06129",
       "key": [
         "page_address",
         "what_it_said"
@@ -104683,7 +104698,7 @@
       "directory-tables-3.html"
     ],
     "sha256": {
-      "directory.html": "a696e95340afd89a292959713eef6e677c0f13cbdd5b677108f9632870a4ed4e",
+      "directory.html": "6fae076bb665abab89face01f6750fcbc3031c27365def37514628df821701d3",
       "directory-members.html": "0cfe723ef6d7d75271999b0883f4e2df4cf1f51bb1ceb52a48b751497dfa43a8",
       "directory-members-2.html": "67bb97d13cd2b586314ef74ba44fcd806cf2d805fe3d5644c898817eade1f140",
       "directory-members-3.html": "decf66798b29e8160267baad0e7918ccbf2782d65d5b50a247ca7a5c19f07d72",
@@ -104722,7 +104737,7 @@
       "directory-background-6.html": "98458c7f418aa4a71cb847cc58818a181a740e3152f3b840fd059c02abbb06e7",
       "directory-background-7.html": "66ea8bbad917ebaf73f34665f18b580ba57c9e6bf186d6e609b0fd0743360835",
       "directory-analysis.html": "aa4b6a653785646b8d5b276d7335ca02cf090f003629cb00a4a5fb5acb46b137",
-      "directory-analysis-2.html": "18f2812473d905c7745d5ccd4d53788fa9d15235692adeecbfa5977b772f95a4",
+      "directory-analysis-2.html": "94d609f2869012cbda6b453672a63cf297311424dcfde8e951347f3d2b62365a",
       "directory-analysis-3.html": "643fd1b94d414f6ceba033ad864f4901386bdb4d661f076c450842e4d75e55bf",
       "directory-analysis-4.html": "47d2e03601b4b35f15775a12a310d61e035448de18d29d8d3ec25af0468ae707",
       "directory-cards.html": "946d3857a7433217ae01618aea4447218cba62db6172022ad07151958e6e5aa2",
@@ -105321,8 +105336,8 @@
           "house-china-huang-interview",
           "house-china-huang-interview-record"
         ],
-        "bytes": 38510,
-        "sha256": "636915b69ce24dea6b1ec60a6818a733c2e09d499f45d12cf9056b848b0a8283"
+        "bytes": 38519,
+        "sha256": "a80c95a44819c45818225821545002e5a5c85c1697b97da1557afaf6b0bec385"
       },
       {
         "subject": "lobbying",
@@ -105603,8 +105618,8 @@
           "ai-projects-asked-for",
           "house-project-requests-by-party"
         ],
-        "bytes": 58204,
-        "sha256": "fdcf6e1d79d3a364d611caeb0637c9156c325fcf89d5df84250069539d1d64d7"
+        "bytes": 58197,
+        "sha256": "a676d5ec637f5724a6de6f1edf4b58721df0c89bd10d4cd7ca6a9de0226e0550"
       },
       {
         "subject": "chips",
@@ -106999,7 +107014,7 @@
           "site-corrections"
         ],
         "bytes": 54275,
-        "sha256": "c5baf01185adf706e1eb76087fd17c0efb8bf0660f9b9493189dbd12e1a0754d"
+        "sha256": "edee77aaf500974b8283f48bdebad62fd2b28ca48bc9d322b5a654929a3a7304"
       },
       {
         "label": "Every table by section",
@@ -107068,16 +107083,16 @@
     "path": "data/political-records.json.gz",
     "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz",
     "format": "frontier-ledger/political-records/v1",
-    "bytes": 14615093,
-    "sha256": "195d6d31b2e433b73c281e648e975ea6b6c1c18e76c85b38be75de5e6d679bb5",
-    "unpacked_bytes": 120294843,
-    "unpacked_sha256": "045a8c4c36cdc065d7947de33b552c46bf1814be737dc6c934d6eef8067feba7",
+    "bytes": 14616730,
+    "sha256": "dcc5c1054d95f56b2382872f4448bf18d3b25cb30b56567823b461663e719225",
+    "unpacked_bytes": 120304469,
+    "unpacked_sha256": "b9af05bc560cfe854ec04d413424ff74fd8a10835beb41f1470d29963b5b4b2b",
     "note": "Packed with gzip. Look up a table by name in tables. Each array in rows holds strings in the order given by columns. An empty string is a blank cell. Keep IDs as text and read dollar amounts as exact decimals. Read guide_text and each table’s note before joining or adding. The tables cover different groups and dates.",
     "plain": {
       "path": "data/political-records.json",
       "url": "https://kevinnbass.github.io/frontier-ledger/data/political-records.json",
-      "bytes": 87825952,
-      "sha256": "80723321546cdb9ca90b66ff4c98b30a520e5c2759d4d575fea9c9f2539feb07",
+      "bytes": 87835578,
+      "sha256": "92bb797aaa6bf07e7237600452595eeb8ab3d93649d1d5b5cd43c79b3876deb3",
       "without": [
         "ai-bill-prints",
         "ai-chip-bill-lobbying-clients",

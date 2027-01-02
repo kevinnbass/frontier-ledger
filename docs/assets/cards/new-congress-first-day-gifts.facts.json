@@ -1,19 +1,19 @@
 {
  "card": "new-congress-first-day-gifts",
  "files_read": {
-  "data/tables/new-congress-gifts-by-company.md": "5dac643c99f456a7c9149e42897e5650114559827974474cadf097423c321b47",
-  "data/tables/new-congress-gifts-by-company.csv": "8653f8595e517483abe6ba7cb54aa0d0858cfb8c3d0bc44f1203219e8aa43738"
+  "data/tables/new-congress-gifts-by-company.md": "ead4aed1ba20d36038a8920be90434b4fdb587cf98377c30fc859fb7c3d07c09",
+  "data/tables/new-congress-gifts-by-company.csv": "397feba1ba6f50fc1e6672ec4eb10709bdc5a1fcf6e212b77c080a0110b17d60"
  },
  "texts": [
   "Gifts to the new Congress",
-  "New Congress: 240 members have gifts from people at Anthropic. In January 2025: 14",
-  "240 of 535",
-  "members of the new Congress. Two years before, it was 14 of 533.",
+  "At least 241 members have gifts from people at Anthropic. In January 2025: 14",
+  "241 of 535",
+  "members of the new Congress, at least. Two years before, it was 14 of 533.",
   "Members with gifts, by employer the givers name",
   "Anthropic, January 2025",
   "14",
   "Anthropic, new Congress",
-  "240",
+  "241",
   "OpenAI, January 2025",
   "52",
   "OpenAI, new Congress",
@@ -35,9 +35,9 @@
    "arithmetic": "the one match of /Seats filled on January 3, (\\d{4})\\./ in data/tables/new-congress-gifts-by-company.md"
   },
   "a27": {
-   "value": 240,
+   "value": 241,
    "format": "int",
-   "shown": "240",
+   "shown": "241",
    "source": "new-congress-gifts-by-company",
    "rows": [
     "anthropic"
@@ -145,9 +145,9 @@
    "arithmetic": "the label the spec gives rows where {\"company_key\": \"anthropic\"}"
   },
   "bar2.value": {
-   "value": 240,
+   "value": 241,
    "format": "int",
-   "shown": "240",
+   "shown": "241",
    "source": "new-congress-gifts-by-company",
    "rows": [
     "anthropic"

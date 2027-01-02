@@ -69,14 +69,14 @@ Each line gives a question, the one table that answers it, its columns, and what
 - [Questions](questions.html): each short analysis as one plain question with its answer, by subject. [Part 2](questions-2.html) [Part 3](questions-3.html) [Part 4](questions-4.html)
 - [AI bills in Congress](bills/index.html): one page an AI or AI chip bill, by how far it got: status, sponsors, votes, objections, other versions, who supports or opposes it, lobbying reports, cost. For a bill read bills/{congress}-{type}{number}.html, such as bills/119-hr1.html; its rows are data/bills/119-hr1.json.
 - [What was added when](updates.html): each update with its new analyses and tables, newest first. [Feed](updates.xml).
-- [Corrections](corrections.html): 870 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
+- [Corrections](corrections.html): 877 statements on this site were wrong or left out something that mattered when published, and have been corrected. Old words, new words, reason and source. Table: data/tables/site-corrections.csv.
 - In a table page, a cell's | is written \| , a backslash \\ , and a line break \n .
 
 ## If you can run code
 
 - [Catalog](data/catalog.json) gives column types and meanings, keys, joins, counts and SHA-256 hashes.
-- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz) (14615093 bytes, packed with gzip). Cells are strings in column order. [Python example](data/README.md). [Unpacked](data/political-records.json), it lacks the rows of the 12 largest tables.
-- [SQLite](data/frontier-ledger.sqlite.gz) (18794121 bytes, packed with gzip) holds every table. See `_about`, `_tables`, `_columns` and `_joins`. [Unpacked](data/frontier-ledger.sqlite), it lacks the 12 largest tables; `rows_in` in `_tables` names them.
+- [All tables in JSON](https://kevinnbass.github.io/frontier-ledger/data/political-records.json.gz) (14616730 bytes, packed with gzip). Cells are strings in column order. [Python example](data/README.md). [Unpacked](data/political-records.json), it lacks the rows of the 12 largest tables.
+- [SQLite](data/frontier-ledger.sqlite.gz) (18795781 bytes, packed with gzip) holds every table. See `_about`, `_tables`, `_columns` and `_joins`. [Unpacked](data/frontier-ledger.sqlite), it lacks the 12 largest tables; `rows_in` in `_tables` names them.
 - [ZIP](data/frontier-ledger-data.zip) includes the catalog, guide and all 812 tables.
 - data/tables/{name}.csv and data/members/{bioguide}.json (533 members, 86 tables).
 

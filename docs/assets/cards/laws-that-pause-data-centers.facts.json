@@ -1,8 +1,8 @@
 {
  "card": "laws-that-pause-data-centers",
  "files_read": {
-  "data/tables/data-center-pause-results.csv": "089716ce1c8b70817625547a9f2aacf1321030518267af2ca7bedc96b820655d",
-  "data/tables/data-center-pause-bills.csv": "30a4de2369f8975dc999ddd27d7721f2110de3b62d4a70ea81f218782009730e"
+  "data/tables/data-center-pause-results.csv": "cb618096669e39b3a639b88faea8f9890bb583e963fb67b4ee6f4c9205843047",
+  "data/tables/data-center-pause-bills.csv": "9b2b6c13630db8ba664625ade94bc922589bbccdefd11395b8e238fb839ec595"
  },
  "texts": [
   "State laws on data centers",
@@ -17,8 +17,8 @@
   "Missouri, New Jersey, South Carolina, Texas, Virginia",
   "9",
   "In committee as the session ends",
-  "Illinois, Michigan, New York",
-  "3",
+  "Illinois",
+  "1",
   "Passed, then vetoed",
   "Maine",
   "1",
@@ -26,8 +26,8 @@
   "New Hampshire, South Dakota",
   "3",
   "Ended without passing",
-  "Delaware, Georgia, Maryland, Minnesota, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
-  "12",
+  "Delaware, Georgia, Maryland, Michigan, Minnesota, New York, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
+  "14",
   "State legislatures’ records and bill texts.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
@@ -59,8 +59,6 @@
     "virginia-sb-843",
     "virginia-sb-850",
     "illinois-hb-5844",
-    "michigan-hb-5594",
-    "new-york-a10141",
     "maine-ld-307",
     "new-hampshire-hb-1265",
     "south-dakota-sb-232",
@@ -69,7 +67,9 @@
     "georgia-hb-1012",
     "georgia-hb-1059",
     "maryland-hb-120",
+    "michigan-hb-5594",
     "minnesota-hf-4888",
+    "new-york-a10141",
     "oklahoma-sb-1488",
     "pennsylvania-sb-1359",
     "south-carolina-h-5286",
@@ -97,8 +97,6 @@
     "virginia-sb-843",
     "virginia-sb-850",
     "illinois-hb-5844",
-    "michigan-hb-5594",
-    "new-york-a10141",
     "maine-ld-307",
     "new-hampshire-hb-1265",
     "south-dakota-sb-232",
@@ -107,7 +105,9 @@
     "georgia-hb-1012",
     "georgia-hb-1059",
     "maryland-hb-120",
+    "michigan-hb-5594",
     "minnesota-hf-4888",
+    "new-york-a10141",
     "oklahoma-sb-1488",
     "pennsylvania-sb-1359",
     "south-carolina-h-5286",
@@ -232,9 +232,9 @@
    "arithmetic": "column outcome"
   },
   "bar3.value": {
-   "value": 3,
+   "value": 1,
    "format": "int",
-   "shown": "3",
+   "shown": "1",
    "source": "data-center-pause-results",
    "rows": [
     "session-about-to-end"
@@ -242,9 +242,9 @@
    "arithmetic": "sum of proposals over rows where {\"row_id\": \"session-about-to-end\"}"
   },
   "bar3.sub": {
-   "value": "Illinois, Michigan, New York",
+   "value": "Illinois",
    "format": "raw",
-   "shown": "Illinois, Michigan, New York",
+   "shown": "Illinois",
    "source": "data-center-pause-results",
    "rows": [
     "session-about-to-end"
@@ -322,9 +322,9 @@
    "arithmetic": "column outcome"
   },
   "bar6.value": {
-   "value": 12,
+   "value": 14,
    "format": "int",
-   "shown": "12",
+   "shown": "14",
    "source": "data-center-pause-results",
    "rows": [
     "ended-without-passing"
@@ -332,9 +332,9 @@
    "arithmetic": "sum of proposals over rows where {\"row_id\": \"ended-without-passing\"}"
   },
   "bar6.sub": {
-   "value": "Delaware, Georgia, Maryland, Minnesota, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
+   "value": "Delaware, Georgia, Maryland, Michigan, Minnesota, New York, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
    "format": "raw",
-   "shown": "Delaware, Georgia, Maryland, Minnesota, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
+   "shown": "Delaware, Georgia, Maryland, Michigan, Minnesota, New York, Oklahoma, Pennsylvania, South Carolina, Vermont, Virginia, Wisconsin",
    "source": "data-center-pause-results",
    "rows": [
     "ended-without-passing"

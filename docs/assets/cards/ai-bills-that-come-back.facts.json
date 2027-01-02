@@ -1,9 +1,9 @@
 {
  "card": "ai-bills-that-come-back",
  "files_read": {
-  "data/tables/returned-bills-by-congress.csv": "175439ef48bf3d6edde67d6b87d92967f194a454d2755277a7bd831a73de0a1e",
-  "data/tables/congress-bills-by-result.csv": "b3a5dbe3cf3b648f61b82f7ec41c3aa419440a373335c518a898483abc067a81",
-  "data/tables/ai-bills-left-unfinished.csv": "a9987c9edf514d241710a7c7653e3cbe8f533d243157469738e43422d80abada"
+  "data/tables/returned-bills-by-congress.csv": "bdfeb493dd86541e8dad503037a3efb42ffa7ff0887077a34997d665b0cf94c8",
+  "data/tables/congress-bills-by-result.csv": "bcd479a74739cca0ced3e7560645415b493f16f385db8b9b3b7e1721f732939b",
+  "data/tables/ai-bills-left-unfinished.csv": "05f81994e6eb5889856ef0d4939d76cdfbc890a6c34e4048fd8e80841e884864"
  },
  "texts": [
   "AI bills that come back",
@@ -11,14 +11,14 @@
   "141 of 252",
   "56.0%",
   "Each dot is an AI bill left unfinished on Jan. 3, 2025, excluding yearly bills. Full dots show returns this site traced. A new title or sponsor can hide a match.",
-  "Bill status files read Dec. 30, 2026 and bill texts, Government Publishing Office.",
+  "Bill status files read Dec. 31, 2026 and bill texts, Government Publishing Office.",
   "Frontier Ledger · kevinnbass.github.io/frontier-ledger"
  ],
  "facts": {
   "props": {
-   "value": "4",
+   "value": "5",
    "format": "cwords",
-   "shown": "Four",
+   "shown": "Five",
    "source": "returned-bills-by-congress",
    "rows": [
     "118-ai"
@@ -36,9 +36,9 @@
    "arithmetic": "the one value of ended_on over rows where {\"row_id\": \"118-ai\"}"
   },
   "seen": {
-   "value": "2026-12-30",
+   "value": "2026-12-31",
    "format": "date",
-   "shown": "Dec. 30, 2026",
+   "shown": "Dec. 31, 2026",
    "source": "congress-bills-by-result",
    "rows": [
     "119-ai"
@@ -52,9 +52,9 @@
    "source": "ai-bills-left-unfinished",
    "rows": [
     "us-118-HR8989",
+    "us-118-S4375",
     "us-118-S4569",
     "us-118-HR6093",
-    "us-118-S4375",
     "us-118-S5601",
     "us-118-HR4814",
     "us-118-HR5077",
@@ -313,9 +313,9 @@
    "source": "ai-bills-left-unfinished",
    "rows": [
     "us-118-HR8989",
+    "us-118-S4375",
     "us-118-S4569",
     "us-118-HR6093",
-    "us-118-S4375",
     "us-118-S5601",
     "us-118-HR4814",
     "us-118-HR5077",
@@ -463,9 +463,9 @@
    "source": "ai-bills-left-unfinished",
    "rows": [
     "us-118-HR8989",
+    "us-118-S4375",
     "us-118-S4569",
     "us-118-HR6093",
-    "us-118-S4375",
     "us-118-S5601",
     "us-118-HR4814",
     "us-118-HR5077",

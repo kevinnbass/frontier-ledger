@@ -56,7 +56,7 @@ In 132 of these cases nobody on the committee voted no. In the other 92 someone 
 - [ai-bill-backers-on-the-floor](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-backers-on-the-floor.md): One backer of an AI or export control bill and their vote when the House passed it, for bills a committee had approved. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-backers-on-the-floor.csv), 57 rows)
 - [ai-bill-committee-votes](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-committee-votes.md): One committee vote of the 119th Congress to approve an AI or export control bill. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bill-committee-votes.csv), 90 rows)
 
-### [AI bills in Congress: 22 in 2017–18, 515 in 2025–26. Eight of the 515 became law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-since-2013.html)
+### [AI bills in Congress: 22 in 2017–18, 515 in 2025–26. 10 of the 515 became law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-since-2013.html)
 
 Question: How many AI bills are there in Congress, and how many became law?
 
@@ -69,7 +69,7 @@ A program searched every printed bill and resolution of seven Congresses. The hi
 
 Question: What happens to unfinished AI bills when this Congress ends?
 
-A bill that is not finished when a Congress ends is dead, and the next Congress has to start it again. The unfinished ones are counted as of Dec. 23, 2026, and a few could still pass before the last day. By Dec. 30, 2026, eight had become law and four awaited a signature. Three resolutions had been agreed to by Dec. 23, 2026.
+A bill that is not finished when a Congress ends is dead, and the next Congress has to start it again. The unfinished ones are counted as of Dec. 23, 2026, and a few could still pass before the last day. By Dec. 31, 2026, 10 had become law and two awaited a signature. Three resolutions had been agreed to by Dec. 23, 2026.
 
 - [congress-bills-by-result](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-bills-by-result.md): One Congress, with either its AI bills or all its bills, by how far they got. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/congress-bills-by-result.csv), 4 rows)
 - [ai-bills-at-the-end](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-at-the-end.md): One AI bill or resolution of the 118th or 119th Congress, with how far it got and whether it came back. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/ai-bills-at-the-end.csv), 783 rows)
@@ -88,14 +88,14 @@ A bill that is unfinished when a Congress ends is dead, and the next one has to 
 
 Question: What happened to the House AI task force’s recommendations?
 
-For 28 of the 33, the law reaches one department or field of a wider subject. Another 13 have a bill that passed at least one chamber. For 36 there is only a bill or resolution that was introduced, and for three nothing was found that meets this page’s rule. The report came out on Dec. 17, 2024. Bills are read through Dec. 24, 2026.
+For 28 of the 33, the law reaches one department or field of a wider subject. Another 13 have a bill that passed at least one chamber. For 36 there is only a bill or resolution that was introduced, and for three nothing was found that meets this page’s rule. The report came out on Dec. 17, 2024. Bills are read through Dec. 31, 2026.
 
 - [house-ai-plan-recommendations](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-plan-recommendations.md): One recommendation of the House AI task force of 2024, with the paper on the same subject that got furthest. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-plan-recommendations.csv), 85 rows)
 - [house-ai-plan-pairings](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-plan-pairings.md): One paper set beside one recommendation of the House AI task force, counted or not, with the words of both. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-plan-pairings.csv), 104 rows)
 - [house-ai-task-force-members](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-task-force-members.md): One member of the House AI task force of 2024, and whether the member is on the House Clerk’s list for the next Congress. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-task-force-members.csv), 24 rows)
 - [house-ai-caucus-leaders](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-caucus-leaders.md): One leader of a House caucus with AI in its name. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/house-ai-caucus-leaders.csv), 7 rows)
 
-### [At least 141 of 252 AI bills that died in January 2025 were introduced again. Four proposals are law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-that-come-back.html)
+### [At least 141 of 252 AI bills that died in January 2025 were introduced again. Five proposals are law](https://kevinnbass.github.io/frontier-ledger/analysis/ai-bills-that-come-back.html)
 
 Question: Do AI bills that die in Congress come back?
 

@@ -290,7 +290,7 @@ The link on a table’s name opens a page that explains every column and shows r
 ### updates (`#/updates`)
 
 - [site-updates](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.md): One short analysis page of this site, with the update that first published it. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-updates.csv), 251 rows)
-- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 870 rows)
+- [site-corrections](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.md): One statement on this site that was wrong after it was published, with the words that replaced it and the reason. ([CSV](https://kevinnbass.github.io/frontier-ledger/data/tables/site-corrections.csv), 877 rows)
 
 ## Other guides
 
